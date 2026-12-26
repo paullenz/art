@@ -92,3 +92,8 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 ## Curriculum references
 
 [Oxford first-year papers and object-based essay](https://www.hoa.ox.ac.uk/first-year-prelims) · [Harvard HAA 10 and looking laboratories](https://haa.fas.harvard.edu/class/haa-10-introduction-history-art) · [Warwick, The Renaissance: North and South](https://courses.warwick.ac.uk/modules/2025/HA2F1-30). These inform the design. The syllabus and assessment scheme are original to this project.
+
+## Publication ledger
+
+- V01 · Oxford and London guides live and tested at b535a7c.
+- Y1-D01 · Giotto · in progress · claim D01-b535a7c-26dec2351. Next after live verification and testing is Y1-D02, perspective.
