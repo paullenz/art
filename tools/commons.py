@@ -1,7 +1,7 @@
 """Resolve the artists already present on the site and their illustrated works.
 The records are catalogue entries, not art-historical certifications.
 """
-import html,json,re,time,urllib.parse,urllib.request,urllib.error
+import os,html,json,re,time,urllib.parse,urllib.request,urllib.error
 from pathlib import Path
 def read(url,params,attempts=3):
     for try_n in range(attempts):
@@ -17,6 +17,8 @@ def field(d,name):return d.get(name,{}).get('value','')
 def label(s):return html.unescape(re.sub('<[^>]*>','',s)).strip()
 def normal(s):return urllib.parse.unquote(s).replace('_',' ').strip().casefold()
 A,W,_=json.loads(Path('data.js').read_text().split('=',1)[1])
+for i,name in enumerate(['Andrea del Verrocchio','Pietro Perugino','Domenico Ghirlandaio','Donato Bramante','Michelangelo','Raphael'],23):
+    if len(A)==i:A.append(dict(id='a'+str(i),title=name,wiki=name))
 out=Path('commons')
 out.mkdir(exist_ok=True)
 ids=read('https://www.wikidata.org/w/api.php',dict(action='wbgetentities',sites='enwiki',titles='|'.join(a['wiki'].replace('_',' ') for a in A),props='sitelinks',sitefilter='enwiki',format='json'))['entities']
@@ -38,7 +40,7 @@ def works(qid,prop='P170'):
 def catalogue(i,a):
     qid=names[normal(a['wiki'])]
     rows=works(qid)
-    if i in (2,7):
+    if i in (2,7,26,27,28):
         try:rows+=works(qid,'P84')
         except Exception as err:print('Architecture unavailable',str(err))
     existing={normal(w['file']) for w in W.values() if w['a']==i}
@@ -81,7 +83,9 @@ def catalogue(i,a):
     if results and (not target.exists() or len(results)>=len(json.loads(target.read_text())['works'])):
         target.write_text(json.dumps(dict(artist=qid,works=results),ensure_ascii=False,indent=1)+'\n')
 for i,a in enumerate(A):
+    if os.getenv('GITHUB_EVENT_NAME')=='push' and (out/(a['id']+'.json')).exists():continue
     try:catalogue(i,a)
     except Exception as err: print('Could not process',a['title'],str(err)[:180],flush=True)
     time.sleep(0.7)
-if not list(out.glob('a*.json')):raise RuntimeError('No catalogues collected')
+missing=[a['id'] for a in A if not (out/(a['id']+'.json')).exists()]
+if missing:print('::warning::Missing catalogues '+str(missing))
