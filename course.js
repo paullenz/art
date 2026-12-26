@@ -1,0 +1,137 @@
+const course=(()=>{
+const key='history-of-looking.course.v1'
+const titles=['Looking, belief and the city','Objects in motion, arguments in paint']
+const assessment=[
+[6,'Close looking','750 words',10,'Where does a Madonna’s weight rest? Argue from three details in one picture. Distinguish the represented body, its support and the real panel.'],
+[12,'Comparative essay','1,500 words',15,'How do two works place a spectator? Compare works from different media. Explain the consequences of an original site and address one rival reading.'],
+[16,'Source commentary','1,500 words',15,'Use the plague testimony in week 8 or the commissioning evidence in week 7. Who is speaking, with what interests and at what distance from events? Check the account against one object and one independent source.'],
+[21,'Historiography','2,500 words',20,'Do two readings of Bosch actually contradict one another? Identify the question each scholar asks, compare the evidence and test both against the same detail. Consult the arguments in full where available. Distinguish an author’s words from a reviewer’s summary.'],
+[23,'Timed visual analysis','90 minutes',15,'Choose a work you have not studied from the wider collection. Cover the caption. Spend 15 minutes recording observations, 55 building an argument and 20 challenging it. Reveal the catalogue afterwards. Assess the reasoning even if the attribution was wrong.'],
+[24,'Independent research','5,000 words',25,'Choose one object by week 8. Frame a question by week 12. Gather an object record, primary evidence and two conflicting scholarly accounts by week 16. Draft by week 21. Revise in response to the strongest objection. Explain the limits of studying a reproduction if you cannot visit.']
+]
+const sources={
+  7:['s7'],8:['p1','t7-ref-3'],11:['t9-ref-0'],17:['t19-ref-2'],18:['t19-ref-1'],19:['debc50','debc51'],21:['debd30','debb32'],22:['xray'],23:['lev']
+}
+let progress={}
+try{progress=JSON.parse(localStorage.getItem(key))||{}}catch{}
+function state(n){return progress[n]??={}}
+function saveCourse(){
+ const msg=$('#courseStatus')
+ try{localStorage.setItem(key,JSON.stringify(progress));if(msg)msg.textContent='Saved in this browser.'}
+ catch{if(msg)msg.textContent='Browser storage unavailable or full. Download your notes before leaving.'}
+}
+function exportCourse(){
+ const body=syllabus.map((w,i)=>{
+ const d=state(i+1)
+ return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...['initial','notes','draft'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',draft:'Response'}[k])+'\n'+d[k])].join('\n\n')
+ }).join('\n\n———\n\n')
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
+ a.download='History-of-Looking-portfolio.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+const actions=`<div class="row"><button id="courseDownload">Download course notes</button><span class="hint" id="courseStatus" role="status">Progress and writing stay in this browser. Download a copy for your records.</span></div>`
+const button=(n,label)=>`<a class="courseButton" href="#course/${n}">${label} →</a>`
+function board(){
+ const done=syllabus.filter((_,i)=>state(i+1).done).length
+ const next=syllabus.findIndex((_,i)=>!state(i+1).done)+1
+ const resume=progress.last&&!state(progress.last).done?progress.last:next
+ main.innerHTML=`<div class="course">
+ <div class="courseCover"><div><small>Independent study &nbsp; / &nbsp; 1250–1576</small>
+ <h1>The making of<br>European art</h1><p>What can you reasonably claim about a painting after ten minutes in front of it? Begin with two strangers in Venice.</p>
+ <div class="row">${button(resume||1,!next?'Revisit week 1':progress.last||done?'Continue week '+resume:'Begin week 1')}<span>${done} of 24 complete</span></div>
+ </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
+ <section><div class="courseIntro"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
+ <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
+ <p>This first syllabus concentrates on Italy and the Low Countries. Week 1 includes a full looking lesson. Weeks 2–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
+ <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
+ <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
+ <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study with no automatic marking or academic credit.</p>
+ ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
+ <h3>Reviewing your work</h3><p>Allocate 30 marks to precise visual evidence, 25 to the strength of the argument, 20 to critical use of appropriate sources, 15 to engaging a serious alternative and 10 to clarity and attribution. In the timed paper use the 20 source marks for identifying what would need checking and why.</p>
+ <p>For each judgement, quote the sentence that earned it. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p></details>
+ ${actions}
+ ${titles.map((title,t)=>`<div class="courseTerm"><small>Term ${t+1} &nbsp; / &nbsp; Weeks ${1+12*t}–${12+12*t}</small><h2>${title}</h2>
+ ${syllabus.slice(t*12,t*12+12).map((w,i)=>{
+ let n=12*t+i+1
+ return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n===1?'Full lesson':'Study guide'} →</small></a>`
+ }).join('')}</div>`).join('')}
+ </section></div>`
+}
+const input=(id,label)=>`<label class="courseNote">${label}<textarea id="${id}" aria-describedby="${id}Count"></textarea></label><div class="hint" id="${id}Count"></div>`
+const first=()=>`<div class="courseText"><small>Looking laboratory · 15 minutes</small>
+<h2>Keep the labels covered</h2><p>Imagine these men have just turned towards you. Which one expects an answer? Spend a minute with each portrait. Enlarge either image to inspect a detail. Write down where you looked first and the route your eye took next.</p></div>
+<div class="coursePair">${['30_4','32_7'].map((k,i)=>`<div><button class="blind" onclick="show('${k}')" aria-label="Enlarge portrait ${i?'B':'A'}">${img(k,i?'A bearded man surrounded by sculpture, one hand extended':'A bearded man turning over a large blue sleeve')}</button><small>Portrait ${i?'B':'A'} · Select to enlarge</small></div>`).join('')}</div>
+<div class="courseText">
+${input('initial','Record five things you see and one impression you cannot yet explain.')}
+<h2>The most expensive word in a description</h2>
+<p>Consider the sentence “He turns proudly towards us.” You could probably persuade a sceptical companion that the man in A has turned. There is the shoulder, presented almost broadside to us, and there are the eyes, looking in quite a different direction. Now try persuading your companion of the word “proudly”.</p>
+<p>You might point to the lifted brow. Your companion might see an enquiry there. For the price of one adverb you have undertaken to explain the inner life of a stranger dead for centuries. It is worth finding out how much support the rest of the picture can give you.</p>
+<h3>Start at the bottom</h3><p>Run a finger along the ledge in A. Where does the light strip disappear? Where does it reappear? Cover the elbow with a piece of paper and look at the head again. A very large part of the picture has gone, yet you can still recognise the man. What have you lost?</p>
+<p>The narrow ledge supplies a measure of distance. We know what it would feel like to rest an elbow there. We can lend the sitter our own experience of a hard edge pressing into a forearm. That helps us to place him, even though the painter has told us extraordinarily little about the room.</p>
+<h3>Try the other arm</h3><p>In B follow the folds of dark cloth until you find the palm. Take a small object and hold it out in the same way. Now imagine somebody stepping forward to take it. Do your fingers tighten? How much would have to change for an invitation to inspect something to become an offer to give it away?</p>
+<p>The second hand lies at the chest. Cover it. The outstretched arm now has less competition for your attention. Restore it and consider whether the most important object in the picture could be the one that is hardest to see.</p>
+<details class="courseBox"><summary>Reveal the sitters, records and an alternative reading</summary>
+<h3>A · Titian, <i>A Man with a Quilted Sleeve</i></h3>
+<p>The National Gallery catalogues this canvas as <i>Portrait of Gerolamo (?) Barbarigo</i>, about 1510, NG1944. Keep that question mark. The material on which it is painted is more securely established than the name of the sitter. At 81.2 × 66.3 cm the canvas is large enough for the elbow to come disconcertingly close to the scale of a real one. Measure that rectangle on a wall and stand an arm’s length away.</p>
+<p>${outside('https://www.nationalgallery.org.uk/paintings/titian-portrait-of-gerolamo-barbarigo','National Gallery · object record')} · ${link('30_4','Image and credit')}</p>
+<h3>B · Lorenzo Lotto, <i>Andrea Odoni</i></h3>
+<p>This portrait is signed and dated 1527. The Royal Collection identifies the small figure as Diana of Ephesus and the object at Odoni’s chest as a cross. Its catalogue offers a reading in which Christianity takes precedence over the ancient gods. Read the wording carefully. At what point does identification give way to interpretation?</p>
+<p>${outside(library.sources.odo[1],'Royal Collection · RCIN 405776')} · ${link('32_7','Image and credit')}</p>
+<h3>A case against my first impression</h3><p>I took the extended hand as an invitation. Yet Odoni has arranged matters so that I can see the statuette only from the angle he chooses. His hand supports it, his fingers still surround it, and his eyes seem to register my response. He could be examining my qualifications as a visitor. The outstretched hand might increase the social distance between us.</p>
+<p>That last sentence is vulnerable. A visitor could feel flattered to be shown a prized possession. What evidence about visitors to this household would help you decide? Keep an unanswered question in the margin.</p></details>
+<h3>Three levels of confidence</h3>
+<p><b>Observation.</b> The blue sleeve interrupts the top edge of the ledge. Another viewer can check the claim by looking.</p>
+<p><b>Inference.</b> The overlap brings the sitter towards our side of the ledge. A viewer might agree about the edge yet experience the ledge as a barrier.</p>
+<p><b>Historical claim.</b> The sitter chose this pose to assert his rank. This needs independent support. Who made the decision about the pose? What other uses did contemporaries make of it?</p>
+<p>Mark your opening notes with O, I or H. If a sentence needs two letters, split it. Keep the daring part of the sentence and decide how to test it.</p></div>`
+function week(n){
+ const w=syllabus[n-1],d=state(n),due=assessment.find(a=>a[0]===n)
+ progress.last=n
+ main.innerHTML=`<section class="course week">
+ <div class="courseNav">${link('course','← Course overview')}<span>Term ${Math.ceil(n/12)} &nbsp; / &nbsp; Week ${n} of 24</span></div>
+ <h1>${w.title}</h1><p class="lead">${w.question}</p>
+ <div class="courseText"><small>By the end of this week</small><p>${w.aim}</p></div>
+ ${n===1?first():`<div class="coursePair">${w.pair.map(k=>figure(k)).join('')}</div>`}
+ <div class="courseText"><small>Object study · 25 minutes</small><h2>Compare the works</h2><p>${w.lab}</p>
+ <a class="more" href="#compare/${w.pair.join('/')}">Open both works with shared zoom →</a>
+ <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
+ <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
+ ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
+ ${n===1?`<p>Read “An elbow at the window” and “The collector receives a visitor” in particular. The two painters have made very different uses of a sleeve. What is each able to tell you about the space beyond the frame? Give one reason to distrust the answer you have just given.</p>`:''}
+ ${input('notes','Study notes · details, sources and objections')}
+ <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
+ ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
+ ${input('draft','Your response')}
+ <details class="courseBox"><summary>Review your answer</summary><ol>
+ <li>Underline the sentence a reader could most reasonably dispute.</li>
+ <li>Can a reader find the exact detail that led to it? Name its location.</li>
+ <li>Check your historical claims against the source. Preserve any uncertainty about dates, identity or attribution.</li>
+ <li>Give the strongest rival explanation a full sentence. What would make you change your mind?</li>
+ </ol><p>${n===1?'Return to your first impressions. Identify one adjective you can now defend more precisely and one you would withdraw.':'Reread this week’s question. Answer it in a single revised sentence and keep both versions.'}</p></details>
+ ${actions}
+ <label class="finishWeek"><input type="checkbox" id="weekDone" ${d.done?'checked':''}> I’ve completed week ${n}</label>
+ </div><div class="courseNav">${n>1?link('course/'+(n-1),'← Week '+(n-1)):link('course','← All weeks')}${n<24?button(n+1,'Week '+(n+1)):button('','Review course')}</div></section>`
+ for(const id of ['initial','notes','draft']){
+ const el=$('#'+id)
+ if(!el)continue
+ el.value=d[id]||''
+ function count(){const n=el.value.trim().split(/\s+/).filter(Boolean).length;$('#'+id+'Count').textContent=n+(n===1?' word':' words')}
+ el.oninput=()=>{d[id]=el.value;count();saveCourse()}
+ count()
+ }
+ $('#weekDone').onchange=e=>{d.done=e.target.checked;saveCourse()}
+ saveCourse()
+}
+return {
+ render(id){
+ const n=Number(id)
+ if(Number.isInteger(n)&&n>0&&n<=syllabus.length)week(n)
+ else board()
+ $('#courseDownload').onclick=exportCourse
+ },
+ back(page,l,r){
+ const n=progress.last,w=syllabus[n-1]
+ if(w&&(w.readings.includes(page)||w.pair.includes(page)||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
+ }
+}
+})()

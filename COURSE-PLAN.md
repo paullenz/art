@@ -1,0 +1,84 @@
+# The History of Looking
+
+## Undergraduate course development plan
+
+[Course I · The making of European art, 1250–1576](https://paullenz.github.io/art/#course) · [Opening lesson](https://paullenz.github.io/art/#course/1)
+
+The course starts with a particular problem. How can a reader move from a picture they enjoy to an argument they could defend? Keep the chronological library available for browsing. Give independent students a second route through it, organised by questions and by the evidence needed to answer them.
+
+The first course concentrates on Italy and the Low Countries, with excursions into Burgundy and France. Its 24 weeks form two terms. Each week has a short core and space for longer research. The eventual target is six to eight hours of study a week including writing, visits and revision. It carries no academic credit.
+
+## What a student should be able to do
+
+| Ability | Where it is introduced | Evidence in the portfolio |
+| --- | --- | --- |
+| Locate and describe a feature another viewer can check | Weeks 1–3 | Close analysis, 750 words, week 6 |
+| Compare works across materials and original settings | Weeks 4–6 and 9–11 | Comparative essay, 1,500 words, week 12 |
+| Evaluate a document’s authorship, purpose and silences | Weeks 7–8 and 10–11 | Source commentary, 1,500 words, week 16 |
+| Test conflicting accounts of a single object | Weeks 13–15 and 17–21 | Historiographical essay, 2,500 words, week 21 |
+| Apply the method to unfamiliar material | Weekly comparisons, then weeks 22–23 | Timed visual exercise, 90 minutes, week 23 |
+| Frame and revise an independent research question | Object choice by week 8, proposal by 12, evidence by 16, draft by 21 | Research project, 5,000 words, week 24 |
+
+The live syllabus is maintained in [syllabus.js](syllabus.js). Keep week numbers stable so existing notes continue to belong to the right lessons. The [course interface](course.js) contains the assessment briefs, opening lesson and notebook.
+
+## Sequence of work
+
+### 1 · Course structure and opening lesson — implemented
+
+The syllabus connects 24 enquiries to paired works, reading paths, writing and portfolio deadlines. The opening lesson starts with two portraits before revealing catalogue information. Students can keep their first response, compare it with their later account, record progress and export a plain-text portfolio. The other 23 weeks are study guides built around existing content. They still need dedicated teaching material.
+
+### 2 · How art history is written — next
+
+Develop weeks 2–4 first. Begin with two accounts of Cimabue and Giotto. Put a passage from Vasari beside evidence about a particular commission. Ask the student to rewrite the account from the patron’s point of view. Introduce the difference between a retrospective biography and contemporary documentation. Then examine devotional use and the experience of moving through Gothic space.
+
+Create a short methods library. Start with description, comparative form, iconography, material examination, documentary criticism and historiography. Return to the same object through different methods. Introduce Panofsky, Baxandall, Nochlin and other scholars where their questions change what students can see. Use named texts and exact passages, including dissenting arguments. Explain the difference between an original text, a translation, a catalogue summary and a review.
+
+**Ready to review when** a reader can follow weeks 1–4 without outside instructions, compare two supported explanations and revise one answer against a worked critique.
+
+### 3 · Object records and source audit
+
+Prioritise the works assigned to the 24 weeks, then the rest of the curated gallery. Give each physical object a stable identity. Link details, alternate images, copies, casts and restorations to it. Preserve existing artwork URLs and notebook keys.
+
+Record title variants, attribution and degree of certainty, date range, medium, support, dimensions, original function and location, provenance with gaps, present collection, accession number, direct catalogue URL, image licence and verification date. Track changing display information separately. Check the two Baptistery competition panels first and distinguish Ghiberti’s later Abraham panel. Review the chronology and credits of extended Commons records before promoting them to the curriculum.
+
+For each core claim link the relevant source at the point of use, including an author, title, edition or catalogue identifier, page or section, and translation credit where applicable. Make missing evidence visible. Confirm that essential reading is accessible or provide a usable alternative.
+
+**Ready to review when** every weekly pair opens correctly, disputed names remain qualified, details do not masquerade as independent objects, and readers can retrace the evidence behind a sample argument in each lesson.
+
+### 4 · Oxford and London field guides — planned for a later release
+
+Start after the object records support reliable links. Develop an Oxford pilot, then London. Candidate research stops include the Ashmolean and Christ Church Picture Gallery in Oxford, then the National Gallery, V&A, British Museum, Wallace Collection and Courtauld Gallery in London. Confirm holdings, access and current opening arrangements before listing stops. These are prospective venues.
+
+- Build a city index, museum pages and short routes by period, subject and available time. Include a single-object visit, a 60–90 minute gallery route and a longer thematic walk. Allow time for looking, breaks and movement.
+- Link **week → artwork → museum → route** and **museum → object → related essays, comparisons and assignments**. Offer a compact mobile page and printable notes. Keep the picture available beside the task.
+- Distinguish ownership from display. Record the gallery or room, floor, official object and visitor links, date checked and status such as confirmed on view, on loan, off display or unknown. Flag stale information. Link to current admission, booking, closures, accessibility, photography and sketching rules. Never infer access from ownership.
+- Give every route a substitute nearby if an object is absent, a seated option where confirmed and a digital alternative. Avoid sending somebody across London for a single unverified work.
+- Start the Oxford research with [Uccello’s Hunt in the Forest](https://www.ashmolean.org/hunt-forest), linked to perspective, domestic display and the independent project. Test a London lesson against [Titian’s portrait, NG1944](https://www.nationalgallery.org.uk/paintings/titian-portrait-of-gerolamo-barbarigo) and the first week’s notes. No visit is assumed in the current syllabus.
+- Before the visit, write one prediction about size, light or material. During it, look before reading the label. Afterwards, identify what the reproduction concealed and revise one sentence with evidence.
+
+**Ready to review when** a visitor can start from either a lesson or a city, check a work against the museum’s own current information, switch to a substitute and return to the same study question.
+
+### 5 · Teaching, writing and feedback
+
+Develop the rest of term one in four-week groups, then term two. Each lesson needs an opening encounter, original teaching essay, annotated detail, short primary-source exercise, two readings with different interpretations, a seminar prompt, an independent task and an example of revision. Use the Black Death, Leonardo and Bosch essays as models for testing claims. Introduce a glossary when terms first become necessary.
+
+Build unseen exercises using works outside the assigned pairs, with a delayed reveal and a reasoning-based rubric. Provide annotated examples at several levels of achievement. Allow a student to export a tutorial brief for discussion. Keep writing private by default. Test two complete portfolios before relying on the marking guide.
+
+### 6 · Broaden the historical account
+
+Add patronage, money and labour, liturgy, domestic life, gender and access to training, religious communities, migration and trade. Include women makers, anonymous workshops, textiles, manuscripts, architecture and portable objects. Ask what survives and who received credit. Correct the Italian imbalance through exchanges with northern Europe and the wider Mediterranean. Tie each addition to a specific week, object or debate.
+
+### 7 · Extended studies and the next course
+
+Choose the first twenty extended studies by teaching need. Start with the Arnolfini Portrait, the Baptistery reliefs, Primavera, the Portinari Altarpiece and the Venetian banquets. Add further studies when they introduce a distinct problem. Review student workload, missing voices, broken sources and mobile use before restarting chronological expansion. The next course can then take up northern print culture, the Reformation and competing traditions of painting.
+
+## Editorial and technical checks for every release
+
+- Audit object identifications, quotations, credits, primary evidence and scholarly disagreements. Label conjecture. Avoid giving different impressions of certainty in captions and prose.
+- Test deep links, mobile and desktop layouts, keyboard access, shared zoom, note retention, export and the return path from readings. Include Safari on an actual Apple device when available.
+- Keep compulsory reading manageable. Give an estimated study time and a clear stopping point. Keep optional research separate.
+- Review progress against the student work produced. Additional words and images alone do not demonstrate learning.
+
+## Curriculum references
+
+[Oxford first-year papers and object-based essay](https://www.hoa.ox.ac.uk/first-year-prelims) · [Harvard HAA 10 and looking laboratories](https://haa.fas.harvard.edu/class/haa-10-introduction-history-art) · [Warwick, The Renaissance: North and South](https://courses.warwick.ac.uk/modules/2025/HA2F1-30). These inform the design. The syllabus and assessment scheme are original to this project.

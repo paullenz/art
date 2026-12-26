@@ -16,7 +16,7 @@ let filter='All entries',records=[],positions={},store={}
 try{store=JSON.parse(localStorage.looking1||'{}')}catch{}
 function save(id,key,value){store[id]={...store[id],[key]:value};try{localStorage.looking1=JSON.stringify(store)}catch{$('#status').textContent='Storage unavailable. These changes last until you reload.'}}
 function home(){
- main.innerHTML=`<div class="hero"><small>Western European art &nbsp; · &nbsp; 1250 — 1576</small><h1>The History<br><i>of Looking</i></h1><p>How did artists make a wall open into a room, a figure carry weight, or a face betray a thought?</p><a class="row" href="#start" onclick="event.preventDefault();$('.bar').scrollIntoView()"><span class="down">↓</span> Explore the timeline</a><a class="caption" href="#17_12">Sandro Botticelli, Primavera · c. 1482 ↗</a></div><div class="bar"><strong>1250</strong><input type="range" min="1250" max="1576" value="1250" aria-label="Jump to year" oninput="jump(+this.value)"><span>1576 &nbsp; |</span><select aria-label="Entry type" onchange="filter=this.value;events();$('.bar').scrollIntoView()">${options(['All entries','Artist','Movement','Technique','History','Work'],filter)}</select><select aria-label="Jump to period" onchange="jump(+this.value);this.selectedIndex=0"><option disabled selected>Jump to</option>${options([1250,1300,1350,1400,1425,1450,1475,1500,1510,1520,1527,1540,1550,1560,1576])}</select></div><section class="events"></section>`
+ main.innerHTML=`<div class="hero"><small>Western European art &nbsp; · &nbsp; 1250 — 1576</small><h1>The History<br><i>of Looking</i></h1><p>How did artists make a wall open into a room, a figure carry weight, or a face betray a thought?</p><a class="row" href="#start" onclick="event.preventDefault();$('.bar').scrollIntoView()"><span class="down">↓</span> Explore the timeline</a><a class="courseEntry" href="#course">Study the 24-week course →</a><a class="caption" href="#17_12">Sandro Botticelli, Primavera · c. 1482 ↗</a></div><div class="bar"><strong>1250</strong><input type="range" min="1250" max="1576" value="1250" aria-label="Jump to year" oninput="jump(+this.value)"><span>1576 &nbsp; |</span><select aria-label="Entry type" onchange="filter=this.value;events();$('.bar').scrollIntoView()">${options(['All entries','Artist','Movement','Technique','History','Work'],filter)}</select><select aria-label="Jump to period" onchange="jump(+this.value);this.selectedIndex=0"><option disabled selected>Jump to</option>${options([1250,1300,1350,1400,1425,1450,1475,1500,1510,1520,1527,1540,1550,1560,1576])}</select></div><section class="events"></section>`
  events()
 }
 function events(){
@@ -178,7 +178,7 @@ function answer(choice){
  $('#answer').innerHTML=`<small>${choice===a.id?'Correct':'Look again'}</small><h3>${link(a.id)} · ${W[a.im].title}</h3><p>${a.p}</p><button class="solid" onclick="quiz();$('#quiz').scrollIntoView()">Next work →</button>`
 }
 function study(){
- main.innerHTML=`<section><div class="quiz"><small>Recognition practice</small><h2>Who made this?</h2><div id="quiz"></div><h2>Three short walks</h2><div class="links">${[['How to seat a Madonna','0_1','1_6','2_10'],['What makes a room believable?','5_9','10_7','12_1'],['A journey from Bruges to Florence','19_7','20_4','17_5']].map(([t,...ids])=>'<h3>'+t+'</h3>'+ids.map(id=>link(id,artist(W[id]).title)).join(' → ')).join('')}</div></div><h2>My notebook</h2><p class="hint">Open Study notes &amp; bookmarks on any entry to save it here. Stored on this device only.</p><select aria-label="Saved filter" onchange="saved(this.value)">${options(['All saved','Favourite','Studied','Seen in person'])}</select><div id="saved"></div></section>`
+ main.innerHTML=`<section><div class="quiz"><a class="more" href="#course">Explore the 24-week course →</a><small>Recognition practice</small><h2>Who made this?</h2><div id="quiz"></div><h2>Three short walks</h2><div class="links">${[['How to seat a Madonna','0_1','1_6','2_10'],['What makes a room believable?','5_9','10_7','12_1'],['A journey from Bruges to Florence','19_7','20_4','17_5']].map(([t,...ids])=>'<h3>'+t+'</h3>'+ids.map(id=>link(id,artist(W[id]).title)).join(' → ')).join('')}</div></div><h2>My notebook</h2><p class="hint">Open Study notes &amp; bookmarks on any entry to save it here. Stored on this device only.</p><select aria-label="Saved filter" onchange="saved(this.value)">${options(['All saved','Favourite','Studied','Seen in person'])}</select><div id="saved"></div></section>`
  quiz();saved('All saved')
 }
 function saved(k){$('#saved').innerHTML=grid(all.filter(o=>k==='All saved'?Object.values(store[o.id]||{}).some(Boolean):store[o.id]?.[k]))}
@@ -187,7 +187,8 @@ history.scrollRestoration='manual'
 function render(){
  if(route)positions[route]=scrollY
  let [page,l,r]=location.hash.slice(1).split('/');page=page||'home';route=page;records=[]
- if(entry(page))detail(entry(page))
+ if(page==='course')course.render(l)
+ else if(entry(page))detail(entry(page))
  else if(page==='commons')archivePage(l)
  else if(page==='connections')connectionsPage()
  else if(page==='study')study()
@@ -197,8 +198,9 @@ function render(){
  category=({gallery:'Gallery',artists:'Artist',ideas:'Ideas',search:'Everything'})[page];catalogue(page)}
  else if(page==='about')main.innerHTML=`<section class="links"><h1>About this edition</h1><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>A selective history of Western European art, concentrated on Italy and the Low Countries. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline ends in 1576. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>Open any image’s page for the Commons file record and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
  else home()
+ course.back(page,l,r)
  document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+(page==='commons'?'gallery':page)))
- document.title=(entry(page)?.title||'Western European art')+' · The History of Looking'
+ document.title=(page==='course'?$('main h1').textContent:entry(page)?.title||'Western European art')+' · The History of Looking'
  scrollTo(0,entry(window.previous)&&!entry(page)?positions[page]||0:0);window.previous=page;scrollYear()
 }
 addEventListener('hashchange',render)
