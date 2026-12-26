@@ -1,0 +1,112 @@
+const $=s=>document.querySelector(s), main=$('main'), works=Object.values(W), artist=w=>A[w.a],img=(id,alt=W[id].title)=>`<img loading="lazy" src="${id}.webp" alt="${alt}">`,byDate=(a,b)=>a.year-b.year
+const topics=[...T,...A].sort(byDate),all=[...topics,...works]
+const entry=id=>all.find(o=>o.id===id), link=(id,label)=>`<a href="#${id}">${label||entry(id).title}</a>`,label=o=>o.kind||artist(o).title
+const options=(list,val)=>list.map(x=>`<option ${x==val?'selected':''}>${x}</option>`).join('')
+function grid(list){return '<div class="grid">'+list.map(o=>`<a class="tile" href="#${o.id}">${img(o.im||o.id)}<small>${o.year} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
+function figure(id){
+ let w=W[id], [name,lic]=w.credit.split('|')
+ return `<figure><div>${img(id).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${link(id,w.title+' ↗')} · c. ${w.year}<br>${link('a'+w.a,artist(w).title)}</figcaption><aside class="credit">${name} ${lic?`· <a href="https://creativecommons.org/licenses/${lic}/" target="_blank" rel="noopener">CC ${lic.replace('/',' ').toUpperCase()}</a>`:''} · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${w.file}">Original &amp; rights ↗</a></aside></figure>`
+}
+let scale=1
+function show(id){$('#viewer').innerHTML=img(id);scale=1;$('dialog').showModal();$('#viewer').scrollTo(0,0)}
+function zoom(step){scale=Math.max(1,Math.min(6,scale+step));$('#viewer img').style.cssText='width:'+scale*100+'%;height:'+scale*100+'%'}
+let filter='All entries',records=[],positions={},store={}
+try{store=JSON.parse(localStorage.looking1||'{}')}catch{}
+function save(id,key,value){store[id]={...store[id],[key]:value};try{localStorage.looking1=JSON.stringify(store)}catch{$('#status').textContent='Storage unavailable. These changes last until you reload.'}}
+function home(){
+ main.innerHTML=`<div class="hero"><small>Western European art &nbsp; · &nbsp; 1250 — 1500</small><h1>The History<br><i>of Looking</i></h1><p>How did artists make a wall open into a room, a figure carry weight, or a face betray a thought?</p><a class="row" href="#start" onclick="event.preventDefault();$('.bar').scrollIntoView()"><span class="down">↓</span> Explore the timeline</a><a class="caption" href="#17_12">Sandro Botticelli, Primavera · c. 1482 ↗</a></div><div class="bar"><strong>1250</strong><input type="range" min="1250" max="1500" value="1250" aria-label="Jump to year" oninput="jump(+this.value)"><span>1500 &nbsp; |</span><select aria-label="Entry type" onchange="filter=this.value;events();$('.bar').scrollIntoView()">${options(['All entries','Artist','Movement','Technique','History','Work'],filter)}</select><select aria-label="Jump to period" onchange="jump(+this.value);this.selectedIndex=0"><option disabled selected>Jump to</option>${options([1250,1300,1350,1400,1425,1450,1475,1500])}</select></div><section class="events"></section>`
+ events()
+}
+function events(){
+ let list=filter==='Work'?works.slice().sort(byDate):topics.filter(o=>filter==='All entries'||o.kind===filter)
+ $('.events').innerHTML=list.map(o=>`<div class="event" data-y="${o.year}"><div class="year">${o.year}</div><a href="#${o.id}">${img(o.im||o.id)}</a><div><small>${label(o)}${o.city?' &nbsp; / &nbsp; '+o.city:''}</small><h2>${link(o.id)}</h2><p>${o.p||'From the collection of works by '+artist(o).title+'.'}</p><a class="more" href="#${o.id}">Explore ${o.keys?'artist':(o.kind||'work').toLowerCase()} →</a></div></div>`).join('')
+ records=[...document.querySelectorAll('.event')];scrollYear()
+}
+function jump(y){let e=records.find(x=>+x.dataset.y>=y)||records.at(-1);e.scrollIntoView();scrollYear()}
+function scrollYear(){if(!records.length)return
+ let item=records.filter(x=>x.getBoundingClientRect().top<innerHeight*.42).at(-1)||records[0]
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)item=records.at(-1)
+ $('.bar strong').textContent=$('.bar input').value=item.dataset.y}
+addEventListener('scroll',scrollYear,{passive:true})
+function notebook(id){
+ let buttons=['Favourite','Studied','Seen in person'].map(k=>`<button class="${store[id]?.[k]?'solid':''}" onclick="save('${id}','${k}',this.classList.toggle('solid'))">${k}</button>`).join('')
+ return `<details><summary>Study notes &amp; bookmarks</summary><div class="row">${buttons}</div><textarea aria-label="Private note" placeholder="What did you notice?" oninput="save('${id}','note',this.value)"></textarea><div id="status" class="hint">Saved automatically in this browser on this device.</div></details>`
+}
+function detail(o){
+ let a=o.kind?o:A[o.a],id=o.im||o.id,w=W[id],owner=artist(w),second=o.keys?.[1],n=topics.indexOf(o)
+ let related=topics.filter(x=>x!==o&&W[x.im].a===w.a)
+ let others=A.filter(x=>x!==owner).sort((x,y)=>Math.abs(x.year-o.year)-Math.abs(y.year-o.year))
+ let guide=T.find(x=>x.im===id)
+ let narrative=o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${owner.title} · c. ${w.year}</p><p>${id===owner.im?owner.p:owner.keys[1]===id?owner.r:'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
+ main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1><div class="split">${figure(id)}<article>${narrative}
+ ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
+ <div class="row"><a class="more" href="#compare/${id}/${second||others[0].im}">Compare ↗</a>${o!==owner?link(owner.id,'Read about '+owner.title):''}</div>
+ <div class="links hint">Further reading &nbsp; <a href="${a.link}" target="_blank" rel="noopener">Smarthistory ↗</a> · <a href="https://en.wikipedia.org/wiki/${owner.wiki}" target="_blank" rel="noopener">Artist reference ↗</a></div><hr>${notebook(o.id)}</article></div>
+ <h2>Connections</h2>${grid([...related,...others].slice(0,4))}
+ ${o.keys?`<h2>Selected works</h2><div class="row"><select aria-label="Gallery order" onchange="sortGallery('${o.id}',this.value)">${options(['Curated order','By date','By title'])}</select><a href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(o.title)}" target="_blank" rel="noopener">Explore more on Commons ↗</a></div><div id="selected">${grid(o.keys.map(k=>W[k]))}</div>`:''}
+ <div class="row">${n>0?link(topics[n-1].id,'← '+topics[n-1].title):''} ${link('home','Timeline')} ${n>=0&&topics[n+1]?link(topics[n+1].id,topics[n+1].title+' →'):''}</div></section>`
+ $('textarea').value=store[o.id]?.note||''
+}
+function sortGallery(id,sort){let list=entry(id).keys.map(k=>W[k]);if(sort==='By date')list.sort(byDate);if(sort==='By title')list.sort((a,b)=>a.title.localeCompare(b.title));$('#selected').innerHTML=grid(list)}
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+function similar(s,t){if(s.length<5||Math.abs(s.length-t.length)>1)return false
+ for(let i=0;i<s.length;i++)if(s.slice(0,i)+s.slice(i+1)===t||s.slice(0,i)+s.slice(i+1)===t.slice(0,i)+t.slice(i+1)||s.slice(0,i)+s.slice(i+1,i+2)+s[i]+s.slice(i+2)===t)return true
+ return t.length>s.length&&similar(t,s)}
+let query='',category='Everything',region='All regions'
+function catalogue(page){
+ let title={artists:'Artists',ideas:'Movements, techniques & history',gallery:'The gallery',search:'Search the collection'}[page]
+ main.innerHTML=`<section><small>1250 — 1500 &nbsp; / &nbsp; Index</small><h1>${title}</h1><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe'],region)}</select><span id="count"></span></div><div id="results"></div></section>`
+ $('#query').value=query;find();if(page==='search')$('#query').focus()
+}
+function find(){
+ let before=9999,after=0,active=0,terms=norm(query).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
+ let hits=all.filter(o=>{
+ let a=A[W[o.im||o.id].a],north=[6,12,13,19,20,21].includes(A.indexOf(a))
+ if(category!=='Everything'&&(category==='Ideas'?!T.includes(o):category==='Gallery'?!!o.kind:category!==(o.kind||'Work')))return false
+ if(region!=='All regions'&&north!==(region==='Northern Europe'))return false
+ if(active&&(!o.keys||active<o.year||active>+(o.life.match(/\d{4}/g).at(-1))))return false
+ let s=norm([o.title,o.year,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,north?'northern europe burgundy netherlandish':'italian italy',o.keys?.map(k=>W[k].title)].join(' '))
+ return o.year<before&&o.year>after&&terms.every(t=>s.includes(t)||s.split(/\W+/).some(x=>similar(t,x)))})
+ if(terms.length)hits.sort((a,b)=>Number(norm(b.title).includes(terms[0]))-Number(norm(a.title).includes(terms[0])))
+ else hits.sort(category==='Artist'?(a,b)=>a.title.localeCompare(b.title):byDate)
+ $('#count').textContent=hits.length+' results';$('#results').innerHTML=hits.length?grid(hits):'No matches. Try fewer words or change the filters.'
+}
+function compare(left,right){
+ let ids=[W[left]?left:'0_1',W[right]?right:'2_10']
+ main.innerHTML=`<section><small>Looking exercise</small><h1>Compare two works</h1><div class="row"><button onclick="compare('0_1','2_10')">Two thrones</button><button onclick="compare('3_1','11_1')">Two Annunciations</button><button onclick="compare('10_7','12_1')">Two interiors</button><button onclick="compare('9_8','9_1')">Two Davids</button><label>Zoom <input aria-label="Zoom both works" type="range" min="1" max="4" step=".1" value="1" oninput="document.querySelectorAll('.pair img').forEach(i=>{i.style.width=this.value*100+'%';i.style.height=this.value*54+'vh'});document.querySelectorAll('.pair figure div').forEach(d=>d.style.maxHeight='54vh')"></label></div><div class="pair">${ids.map((id,i)=>`<div><select aria-label="Choose work ${i+1}" onchange="location.hash='compare/'+[...document.querySelectorAll('.pair select')].map(s=>s.value).join('/')">${works.map(w=>`<option value="${w.id}" ${w.id===id?'selected':''}>${artist(w).title} — ${w.title}</option>`).join('')}</select>${figure(id)}</div>`).join('')}</div><h3>Look again</h3><p class="lead">${({'0_1':'Look at the feet of the angels. Which could you imagine walking round the back of the throne?', '3_1':'Follow the line between Gabriel and Mary. How does each painter fill the interval?', '10_7':'Where would you stand in each room? Look at the ceiling in one and the mirror in the other.', '9_8':'Where does each boy carry his weight? What changes when the outline of the leg becomes visible?'})[ids[0]]||'Where did you look first in each work? Trace the lines that brought your eye there and compare the direction of the light.'}</p></section>`
+}
+let last=-1
+function quiz(){
+ let next;do{next=Math.floor(Math.random()*A.length)}while(next===last);last=next
+ let a=A[next],choices=[a,...A.filter(x=>x!==a).sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5)
+ $('#quiz').innerHTML=`<img class="question" src="${a.im}.webp" alt="Unidentified work for the attribution exercise"><div class="row">${choices.map(x=>`<button onclick="answer('${x.id}')">${x.title}</button>`).join('')}</div><div id="answer"></div>`
+}
+function answer(choice){
+ let a=A[last];document.querySelectorAll('#quiz button').forEach(b=>b.disabled=true)
+ $('#answer').innerHTML=`<small>${choice===a.id?'Correct':'Look again'}</small><h3>${link(a.id)} · ${W[a.im].title}</h3><p>${a.p}</p><button class="solid" onclick="quiz();$('#quiz').scrollIntoView()">Next work →</button>`
+}
+function study(){
+ main.innerHTML=`<section><div class="quiz"><small>Recognition practice</small><h2>Who made this?</h2><div id="quiz"></div><h2>Three short walks</h2><div class="links">${[['How to seat a Madonna','0_1','1_6','2_10'],['What makes a room believable?','5_9','10_7','12_1'],['A journey from Bruges to Florence','19_7','20_4','17_5']].map(([t,...ids])=>'<h3>'+t+'</h3>'+ids.map(id=>link(id,artist(W[id]).title)).join(' → ')).join('')}</div></div><h2>My notebook</h2><p class="hint">Open Study notes &amp; bookmarks on any entry to save it here. Stored on this device only.</p><select aria-label="Saved filter" onchange="saved(this.value)">${options(['All saved','Favourite','Studied','Seen in person'])}</select><div id="saved"></div></section>`
+ quiz();saved('All saved')
+}
+function saved(k){$('#saved').innerHTML=grid(all.filter(o=>k==='All saved'?Object.values(store[o.id]||{}).some(Boolean):store[o.id]?.[k]))}
+let route=''
+history.scrollRestoration='manual'
+function render(){
+ if(route)positions[route]=scrollY
+ let [page,l,r]=location.hash.slice(1).split('/');page=page||'home';route=page;records=[]
+ if(entry(page))detail(entry(page))
+ else if(page==='study')study()
+ else if(page==='compare')compare(l,r)
+ else if(['gallery','artists','search','ideas'].includes(page)){
+ if(!entry(window.previous)){query='';region='All regions'}
+ category=({gallery:'Gallery',artists:'Artist',ideas:'Ideas',search:'Everything'})[page];catalogue(page)}
+ else if(page==='about')main.innerHTML=`<section class="links"><h1>About this edition</h1><p>A selective history of Western European art, concentrated on Italy and the Low Countries. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. Some works straddle 1500.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>Open any image’s page for the Commons file record and licence. The gallery is a selection. Reproductions are resized and converted to WebP. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · Smarthistory ↗</a></li>`).join('')}</ul></section>`
+ else home()
+ document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+page))
+ document.title=(entry(page)?.title||'Western European art')+' · The History of Looking'
+ scrollTo(0,entry(window.previous)&&!entry(page)?positions[page]||0:0);window.previous=page;scrollYear()
+}
+addEventListener('hashchange',render)
+addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)&&!$('dialog').open){e.preventDefault();location.hash='search'}})
+render()
