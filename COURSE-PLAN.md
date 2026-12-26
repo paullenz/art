@@ -25,9 +25,13 @@ The live syllabus is maintained in [syllabus.js](syllabus.js). Keep week numbers
 
 ### 1 · Course structure and opening lesson — implemented
 
-The syllabus connects 24 enquiries to paired works, reading paths, writing and portfolio deadlines. The opening lesson starts with two portraits before revealing catalogue information. Students can keep their first response, compare it with their later account, record progress and export a plain-text portfolio. The other 23 weeks are study guides built around existing content. They still need dedicated teaching material.
+The syllabus connects 24 enquiries to paired works, reading paths, writing and portfolio deadlines. The opening lesson starts with two portraits before revealing catalogue information. Students can keep their first response, compare it with their later account, record progress and export a plain-text portfolio. Weeks 5–24 are study guides built around existing content. They still need dedicated teaching material.
 
-### 2 · How art history is written — next
+### 2 · How art history is written — opening unit implemented
+
+[Week 2](https://paullenz.github.io/art/#course/2) tests Dante and Vasari against a documented commission. [Week 3](https://paullenz.github.io/art/#course/3) reconstructs an encounter with a painted cross. [Week 4](https://paullenz.github.io/art/#course/4) considers restricted access and commemoration at Champmol. [Foundations](foundations.js) supplies seven methods, nine detail views and four tutorials. The objections are authored alternatives, with independent space to draft each defence. Test this first unit in use before extending the format.
+
+The original teaching brief follows.
 
 Develop weeks 2–4 first. Begin with two accounts of Cimabue and Giotto. Put a passage from Vasari beside evidence about a particular commission. Ask the student to rewrite the account from the patron’s point of view. Introduce the difference between a retrospective biography and contemporary documentation. Then examine devotional use and the experience of moving through Gothic space.
 
@@ -35,7 +39,7 @@ Create a short methods library. Start with description, comparative form, iconog
 
 **Ready to review when** a reader can follow weeks 1–4 without outside instructions, compare two supported explanations and revise one answer against a worked critique.
 
-### 3 · Object records and source audit
+### 3 · Object records and source audit — next
 
 Prioritise the works assigned to the 24 weeks, then the rest of the curated gallery. Give each physical object a stable identity. Link details, alternate images, copies, casts and restorations to it. Preserve existing artwork URLs and notebook keys.
 

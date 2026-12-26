@@ -55,3 +55,16 @@
 .coursePair{gap:24px}
 .courseText,.courseBox{overflow-wrap:anywhere}
 }
+.argument{border-top:1px solid var(--line);margin-top:36px;padding-top:25px}
+.argument h2{margin-top:.4em}
+.argument fieldset{border:0;padding:0;min-width:0;margin:16px 0}
+.argument legend{font:600 15px system-ui;margin-bottom:8px}
+.argument fieldset label{display:flex;align-items:baseline;gap:12px;cursor:pointer;padding:13px;border-top:1px solid var(--line)}
+.argument fieldset label:has(:checked){background:#e7ecdf}
+.argument fieldset input{flex-shrink:0;accent-color:var(--red);width:17px;height:17px}
+#objection:not(:empty){padding:20px 24px;border-left:3px solid var(--red);background:#efeadd}
+.courseBox details{margin:14px 0}
+.courseBox details summary{font-size:18px}
+.courseBox details a{display:inline-block;margin-bottom:14px}
+.courseText .plate{margin-block:26px}
+.courseText .guided{max-width:590px}

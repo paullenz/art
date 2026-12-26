@@ -23,7 +23,7 @@ function saveCourse(){
 function exportCourse(){
  const body=syllabus.map((w,i)=>{
  const d=state(i+1)
- return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...['initial','notes','draft'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',draft:'Response'}[k])+'\n'+d[k])].join('\n\n')
+ return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response'}[k])+'\n'+d[k])].join('\n\n')
  }).join('\n\n———\n\n')
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
@@ -31,6 +31,52 @@ function exportCourse(){
 }
 const actions=`<div class="row"><button id="courseDownload">Download course notes</button><span class="hint" id="courseStatus" role="status">Progress and writing stay in this browser. Download a copy for your records.</span></div>`
 const button=(n,label)=>`<a class="courseButton" href="#course/${n}">${label} →</a>`
+function methods(n){
+ return `<details class="courseBox"><summary>Ways of looking · seven methods to try</summary>
+ <p>Use one question on an object you have already studied. Choose a different one tomorrow. Keep the two accounts side by side.</p>
+ ${foundations.methods.map(([name,q,body,w])=>`<details><summary>${name} · ${q}</summary><p>${body}</p>${n===w?'':link('course/'+w,'Practise in week '+w+' →')}</details>`).join('')}</details>`
+}
+function lesson(n){
+ const [title,prompt,...lines]=foundations.lessons[n-2]
+ return `<div class="courseText"><small>Looking laboratory · 30 minutes</small><h2>${title}</h2>${input('initial',prompt)}
+ ${lines.map(l=>{
+ if(l==='%')return guidedLooking('course'+n)
+ const text=l.slice(1)
+ if(l[0]==='#')return `<h3>${text}</h3>`
+ if(l[0]==='!')return figure(text)
+ if(l[0]==='@'){
+ const [label,url]=foundations.sources[text]
+ return `<div class="reading-link">${outside(url,label)}</div>`
+ }
+ return `<p>${l}</p>`
+ }).join('')}</div>`
+}
+function challenge(n,d){
+ const choices=foundations.cases[n-1], [before,after]=foundations.revisions[n-1]
+ return `<div class="argument"><small>Tutorial · 15 minutes</small><h2>Defend a position</h2>
+ <p>Choose a claim you are willing to defend. Read the objection and use one detail to answer it. Each position keeps its own answer. Switch between them to compare your arguments.</p>
+ <fieldset><legend>My starting claim</legend>${choices.map(([label],i)=>`<label><input type="radio" name="claim" value="${i}" ${i===d.choice?'checked':''}><span>${label}</span></label>`).join('')}</fieldset>
+ <div id="objection" aria-live="polite">${choices[d.choice]?.[1]||''}</div>
+ ${input('reply','Your defence or change of mind')}
+ <details class="courseBox"><summary>Compare a first draft with a revision</summary><p><i>${before}</i></p><p>${after}</p>
+ <p>Identify one claim the revision has given up and one it has made easier to check. What further objection could you raise?</p></details></div>`
+}
+function wireLesson(n,d){
+ const guide=main.querySelector('.guided')
+ if(guide)initLooking(guide)
+ for(const el of main.querySelectorAll('input[name="claim"]')){
+ el.onchange=()=>{
+ d.choice=+el.value
+ const reply=$('#reply')
+ reply.disabled=false
+ reply.value=d['claim'+d.choice]||''
+ reply.oninput()
+ $('#objection').textContent=foundations.cases[n-1][d.choice][1]
+ saveCourse()
+ }
+ }
+}
+
 function board(){
  const done=syllabus.filter((_,i)=>state(i+1).done).length
  const next=syllabus.findIndex((_,i)=>!state(i+1).done)+1
@@ -42,18 +88,19 @@ function board(){
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
  <section><div class="courseIntro"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
- <p>This first syllabus concentrates on Italy and the Low Countries. Week 1 includes a full looking lesson. Weeks 2–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
+ <p>This first syllabus concentrates on Italy and the Low Countries. Weeks 1–4 include full lessons and interactive tutorials. Weeks 5–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study with no automatic marking or academic credit.</p>
  ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
  <h3>Reviewing your work</h3><p>Allocate 30 marks to precise visual evidence, 25 to the strength of the argument, 20 to critical use of appropriate sources, 15 to engaging a serious alternative and 10 to clarity and attribution. In the timed paper use the 20 source marks for identifying what would need checking and why.</p>
  <p>For each judgement, quote the sentence that earned it. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p></details>
+ ${methods(0)}
  ${actions}
  ${titles.map((title,t)=>`<div class="courseTerm"><small>Term ${t+1} &nbsp; / &nbsp; Weeks ${1+12*t}–${12+12*t}</small><h2>${title}</h2>
  ${syllabus.slice(t*12,t*12+12).map((w,i)=>{
  let n=12*t+i+1
- return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n===1?'Full lesson':'Study guide'} →</small></a>`
+ return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=4?'Full lesson':'Study guide'} →</small></a>`
  }).join('')}</div>`).join('')}
  </section></div>`
 }
@@ -92,6 +139,7 @@ function week(n){
  <h1>${w.title}</h1><p class="lead">${w.question}</p>
  <div class="courseText"><small>By the end of this week</small><p>${w.aim}</p></div>
  ${n===1?first():`<div class="coursePair">${w.pair.map(k=>figure(k)).join('')}</div>`}
+ ${n>=2&&n<=4?lesson(n):''}
  <div class="courseText"><small>Object study · 25 minutes</small><h2>Compare the works</h2><p>${w.lab}</p>
  <a class="more" href="#compare/${w.pair.join('/')}">Open both works with shared zoom →</a>
  <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
@@ -99,6 +147,8 @@ function week(n){
  ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
  ${n===1?`<p>Read “An elbow at the window” and “The collector receives a visitor” in particular. The two painters have made very different uses of a sleeve. What is each able to tell you about the space beyond the frame? Give one reason to distrust the answer you have just given.</p>`:''}
  ${input('notes','Study notes · details, sources and objections')}
+ ${n<=4?challenge(n,d):''}
+ ${methods(n)}
  <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
  ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
  ${input('draft','Your response')}
@@ -111,14 +161,17 @@ function week(n){
  ${actions}
  <label class="finishWeek"><input type="checkbox" id="weekDone" ${d.done?'checked':''}> I’ve completed week ${n}</label>
  </div><div class="courseNav">${n>1?link('course/'+(n-1),'← Week '+(n-1)):link('course','← All weeks')}${n<24?button(n+1,'Week '+(n+1)):button('','Review course')}</div></section>`
- for(const id of ['initial','notes','draft']){
+ for(const id of ['initial','notes','reply','draft']){
  const el=$('#'+id)
  if(!el)continue
- el.value=d[id]||''
+ const field=()=>id==='reply'?'claim'+d.choice:id
+ el.disabled=id==='reply'&&d.choice==null
+ el.value=d[field()]||''
  function count(){const n=el.value.trim().split(/\s+/).filter(Boolean).length;$('#'+id+'Count').textContent=n+(n===1?' word':' words')}
- el.oninput=()=>{d[id]=el.value;count();saveCourse()}
+ el.oninput=()=>{d[field()]=el.value;count();saveCourse()}
  count()
  }
+ wireLesson(n,d)
  $('#weekDone').onchange=e=>{d.done=e.target.checked;saveCourse()}
  saveCourse()
 }
@@ -131,7 +184,7 @@ return {
  },
  back(page,l,r){
  const n=progress.last,w=syllabus[n-1]
- if(w&&(w.readings.includes(page)||w.pair.includes(page)||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
+ if(w&&(w.readings.includes(page)||w.pair.includes(page)||(n===2&&page==="1_6")||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
  }
 }
 })()
