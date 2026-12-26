@@ -96,4 +96,5 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 ## Publication ledger
 
 - V01 · Oxford and London guides live and tested at b535a7c.
-- Y1-D01 · Giotto · in progress · claim D01-b535a7c-26dec2351. Next after live verification and testing is Y1-D02, perspective.
+- Y1-D01 · Giotto · complete · [What did the banker buy?](https://paullenz.github.io/art/#course/giotto) · 3fb3c08 verified live. Chromium 320, 390 and 1280 px, tutorial choices, persistence, export, comparison, zoom and museum routes passed.
+- Y1-D02 · Perspective · next.
