@@ -26,7 +26,7 @@ function exportCourse(){
  return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...assessmentTools.extras(d), ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
  }).join('\n\n———\n\n')
  const visitsText=visits.exportNotes()
- const body=lessons+(visitsText?'\n\nGallery visits\n\n'+visitsText:'')
+ const body=lessons+giottoSeminar.notes(progress.giotto)+(visitsText?'\n\nGallery visits\n\n'+visitsText:'')
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
  a.download='History-of-Looking-portfolio.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
@@ -104,6 +104,7 @@ function board(){
  ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
  <h3>Reviewing your work</h3><p>Allocate 30 marks to precise visual evidence, 25 to the strength of the argument, 20 to critical use of appropriate sources, 15 to engaging a serious alternative and 10 to clarity and attribution. In the timed paper use the 20 source marks for identifying what would need checking and why.</p>
  <p>For each judgement, quote the sentence that earned it. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p></details>
+ <p class="fieldBack"><a href="#course/giotto">Year One debate · Giotto and the banker →</a></p>
  <p class="fieldBack">${link('visits','Oxford &amp; London gallery guides →')} · Take the course into the galleries with a 20, 75 or 120 minute visit.</p>
  ${marking.records()}
  ${methods(0)}
@@ -159,6 +160,7 @@ function week(n){
  <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
  ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
  ${n===1?`<p>Read “An elbow at the window” and “The collector receives a visitor” in particular. The two painters have made very different uses of a sleeve. What is each able to tell you about the space beyond the frame? Give one reason to distrust the answer you have just given.</p>`:''}
+ ${[2,10].includes(n)?'<p><a href="#course/giotto">Research seminar · What did the banker buy? →</a></p>':''}
  ${visits.lesson(n)}
  ${input('notes','Study notes · details, sources and objections')}
  ${n<=foundations.cases.length?challenge(n,d):''}
@@ -199,7 +201,8 @@ return {
  firstNotes(){return state(1).initial},
  render(id){
  const n=Number(id)
- if(Number.isInteger(n)&&n>0&&n<=syllabus.length)week(n)
+ if(id==="giotto")giottoSeminar.render(progress.giotto??={},saveCourse,input,actions)
+ else if(Number.isInteger(n)&&n>0&&n<=syllabus.length)week(n)
  else board()
  $('#courseDownload').onclick=exportCourse
  },
