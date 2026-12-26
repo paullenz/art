@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/commons.yml', 'tools/commons.py']
+    paths: ['.github/workflows/commons.yml', 'tools/commons.py', 'tools/plates.py', 'tools/selection.json']
 permissions:
   contents: write
 jobs:
@@ -14,11 +14,13 @@ jobs:
       - uses: actions/checkout@v6
       - name: Collect illustrated works and file credits
         run: python3 tools/commons.py
+      - name: Cache selected illustrations
+        run: python3 tools/plates.py
       - name: Save the catalogues
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- commons/*.json
+          git add -- commons/*.json plates/
           if ! git diff --staged --quiet; then
             git commit -m 'Refresh Wikimedia Commons artwork records and licences'
             git push origin HEAD:main
