@@ -501,16 +501,31 @@ const library={
     "#How many people made a window?",
     "At Chartres, rebuilt after the fire of 1194, begin at the bottom of a narrative window. Beneath the life of a saint you may find somebody cutting leather or selling cloth. The appearance of a trade in a window has often been taken to mean its practitioners paid for it. The exact relations between finance, representation and the authority of the cathedral chapter need to be argued case by case.",
     "A designer had to divide a scene into shapes that could be cut in coloured glass. The glazier could add a face or the folds of a garment with fired paint. Lead strips held the pieces together. Look at a dark line from the nave and it may be doing three things at once, making a joint, defining a shoulder and carrying your eye into the next episode.",
-    "!3_7",
     "#What crossed the Alps?",
     "Look for the pointed arches, miniature towers and elaborate canopies that migrated from buildings into the frames of paintings and objects made by goldsmiths. In Simone Martini’s civic picture the roof has become a textile. In Siena Cathedral the pulpit carved by Nicola Pisano and his collaborators combines Gothic architectural members with massive figures indebted to Roman sculpture. Several different historical languages could be spoken in one building.",
-    "The word Gothic itself carries a judgement imposed later by admirers of ancient Rome. A mason in thirteenth-century France could regard a building that we call Gothic as the newest work imaginable. Keep that reversal in mind when another textbook announces the arrival of modernity in Florence."
+    "The word Gothic itself carries a judgement imposed later by admirers of ancient Rome. A mason in thirteenth-century France could regard a building that we call Gothic as the newest work imaginable. Keep that reversal in mind when another textbook announces the arrival of modernity in Florence.",
+    "#Two encounters at the door of Reims",
+    "On the west front of Reims Cathedral, Mary appears twice within a few feet. Gabriel comes to tell her that she will bear a child. Next to them, Mary visits her older relative Elizabeth, herself pregnant with John the Baptist. Take a moment to decide which of the two Marys looks the older sculpture. A surprisingly large piece of the history of European art hangs on the answer.",
+    "The women in the Visitation have an air of Roman matrons about them. Each rests her weight on one leg. Cloth pulls across a projecting knee and gathers in deep, looping folds. Turn to the Mary of the Annunciation and the body becomes harder to recover from the long channels of her dress. Gabriel, meanwhile, seems about to draw the passer-by into his conversation with a smile.",
+    "It would be easy to arrange photographs of these figures in a persuasive sequence ending with the recovery of classical sculpture. The conspicuously classical pair is generally dated earlier. Several sculptors worked on the cathedral over many years, and the present grouping brings their different solutions into unusually intimate contact. The date at which a figure was carved and the date at which someone decided where it should stand are two separate questions.",
+    "!6_10",
+    "Try the same exercise with the prophets carved by Claus Sluter and his workshop at Champmol more than a century later. Follow the hem of a garment until you can find a foot. How much room would you need to make for one of these men if he stepped off his pedestal? A figure can belong to a building and still give a powerful impression of being in somebody else’s way.",
+    "#Who could get upstairs?",
+    "In Paris in 1248 Louis IX had a new chapel consecrated in the royal palace on the Île de la Cité. He had acquired the Crown of Thorns from the Latin emperor of Constantinople, followed by other relics of the Passion. Anyone who had seen a goldsmith’s shrine with little gables, pinnacles and compartments for precious objects would have recognised something of its form in the Sainte-Chapelle. Here you could walk inside the shrine.",
+    "Which part you walked into depended considerably on who you were. The palace household could worship in the low, crowded forest of vaults below. The king could reach the luminous upper chapel directly from his apartments. A section through this building would make a remarkably good diagram of the French court.",
+    "Upstairs, try to locate the boundary between biblical time and the history of France. Across the great windows episodes from scripture accumulate in hundreds of small compartments. One window follows the relics on their journey into the keeping of the French king. The act of collecting has acquired a place in sacred history. The royal lilies repeated across the interior make it difficult to forget whose keeping that was.",
+    "#When architecture becomes a piece of furniture",
+    "!3_7",
+    "Return to Simone Martini’s painted assembly in Siena. Start at the very top, where the pattern on the canopy is quite easy to enjoy as ornament. Now count the poles and try to identify the hands responsible for keeping the canopy aloft. Suddenly much of the celestial court has a practical occupation.",
+    "The distinction between permanent and temporary magnificence mattered in a medieval city. A great stone portal could take generations to complete. A canopy could turn a stretch of street into a place of honour for the few minutes it took a procession to pass. Simone could make that passing arrangement last for centuries on a council chamber wall. One of the pleasures of following Gothic forms from one trade to another is discovering how often painters give us evidence for splendid things made of cloth and timber that have all but disappeared."
    ],
    "refs": [
     "23.0",
     "23.5",
     "23.3",
-    "27.2"
+    "27.2",
+    "t0study0",
+    "t0study1"
    ]
   },
   "t2": {
@@ -524,13 +539,31 @@ const library={
     "In the type called Hodegetria, the Virgin indicates the child who is the way to salvation. In images of tenderness often grouped under the name Eleousa, the two faces draw close. These are useful families of gestures. A painter was free to combine characteristics. Keep track of which hand bears weight, which points, and which returns a touch.",
     "#A picture with a job to do",
     "A panel carried through the streets must remain legible while moving. A little picture held close can afford an almost invisible exchange between a finger and a veil. In a dark church narrow strokes of gold can make a robe seem to emit its own light. Judge these solutions only by their success at reproducing afternoon daylight and you will miss much of the intelligence in them.",
-    "Compare Cimabue’s great enthroned Virgin with Duccio’s small Madonna and Child. The increase in physical intimacy is striking. So is the difference in the distance from which each was meant to be seen. Before turning that contrast into a story about two periods, allow for the fact that two kinds of object were being asked to do different things."
+    "Compare Cimabue’s great enthroned Virgin with Duccio’s small Madonna and Child. The increase in physical intimacy is striking. So is the difference in the distance from which each was meant to be seen. Before turning that contrast into a story about two periods, allow for the fact that two kinds of object were being asked to do different things.",
+    "#A saint almost within living memory",
+    "Francis of Assisi died in 1226 and was canonised in 1228. In 1235 Bonaventura Berlinghieri signed and dated a panel of him for the church of San Francesco in Pescia. Some of the people who stood in front of it could perfectly well have encountered Francis on the road. What was a painter to do with a saint for whom the memories were still so fresh?",
+    "Berlinghieri gave him a great expanse of gold, a frontal stance, a book and a prominently displayed hand. At the edges, in six little scenes, Francis acquires a landscape, companions, an audience of birds and people in need of a cure. The picture offers two very different answers to the question of how you know who somebody is. At the centre you recognise him instantly. At the sides you find out what he did.",
+    "Look again at the hand. The wound in it makes the likeness to Christ physically specific. Follow that clue to the little scene in which Francis receives the stigmata. What first appeared to be a fixed attribute turns out to have a history. Your eye can make the journey between the event and its lasting consequence as often as you please. This way of arranging a saint’s life around a commanding central presence had a long history in the eastern Mediterranean. It proved extraordinarily adaptable to the needs of a new Italian religious order.",
+    "#The dangerous business of furnishing a throne",
+    "!0_1",
+    "In Cimabue’s Santa Trinita Maestà, cover the bottom fifth of the painting. The Virgin sits high among the angels. Uncover the base and a problem appears. There are four men under the floor.",
+    "These Old Testament figures have scrolls, opinions and an extraordinary piece of architecture to accommodate them. The outer two look up towards the child. The arches allow people who lived long before the birth of Christ to witness the fulfilment of the promises associated with their writings. The throne works rather like a commentary printed immediately beneath a text.",
+    "!2_10",
+    "Giotto’s Ognissanti Madonna offers a useful second test. Find the openings at the sides of the throne and look for faces through them. Imagine the carpenter who had to build each of these two structures. Then imagine the theologian who had to explain who was entitled to stand closest to the Virgin. A painter had to be able to satisfy both sorts of curiosity. The emphasis on Giotto’s achievement in giving bodies weight can make it easy to miss how much thought his predecessor had already given to the spaces between them.",
+    "#Evidence left by a flame",
+    "!1_2",
+    "A tiny painted ledge runs across the bottom of Duccio’s Madonna and Child in New York. Below it is another strip of wood, the lower edge of the original frame. This one carries marks left by burning candles. They are among the most eloquent surviving comments on a painting by an early Italian viewer.",
+    "Place yourself close enough to tend the wick. At that distance the child’s fingers moving the veil from his mother’s face become a considerable event. The painted ledge keeps the pair just beyond reach. The actual frame records how close somebody came. A museum can give us steadier illumination and a magnifying lens, yet lose precisely the alternation between glinting gold and gathering shadow that a person attending to a candle would have known.",
+    "The evidence has its limits. Scorch marks cannot name the owner, recover a prayer or tell us how often the panel changed hands. They do establish a history of use independent of anything we may feel about the tenderness of the image. It is worth keeping those two kinds of evidence separate, especially when a work seems unusually easy to understand."
    ],
    "refs": [
     "24.1",
     "24.4",
     "0.0",
-    "25.1"
+    "25.1",
+    "t2study0",
+    "t2study1",
+    "t2study2"
    ]
   },
   "t3": {
@@ -545,14 +578,30 @@ const library={
     "!5_9",
     "#Siena on both sides of the Campo",
     "Walk downhill from the cathedral to the Palazzo Pubblico and the Virgin is there again, this time receiving the city under a canopy in Simone’s painting. In the room of the Nine, Ambrogio tries a different form of address. A citizen could see what justice looked like by looking at a working town. The sacred and the civic occupied adjacent rooms and employed many of the same hands.",
-    "After 1348 artists such as the brothers Andrea, Nardo and Jacopo di Cione in Florence and the painter Bartolo di Fredi in Siena inherited markets transformed by mortality. In Siena, designs by Duccio continued to be useful long after his death. A decision to repeat one could express allegiance to a particularly powerful local image. Innovation and fidelity were both available to a client with money to spend."
+    "After 1348 artists such as the brothers Andrea, Nardo and Jacopo di Cione in Florence and the painter Bartolo di Fredi in Siena inherited markets transformed by mortality. In Siena, designs by Duccio continued to be useful long after his death. A decision to repeat one could express allegiance to a particularly powerful local image. Innovation and fidelity were both available to a client with money to spend.",
+    "#Follow the piece of string",
+    "In the room where Siena’s governing Nine met, Ambrogio Lorenzetti had to explain how a city might hold together. His solution included a long piece of cord. It is easy to miss in reproductions, particularly if your eye goes straight to the extraordinarily comfortable woman in white who represents Peace.",
+    "Start on the left of the Allegory of Good Government, at the scales of Justice. From the two sides cords descend to Concord, who brings them together. A line of twenty-four citizens takes up the cord and conducts it towards the enthroned figure representing the community of Siena. Concord also has a carpenter’s plane on her lap. Anybody who had watched a board being smoothed could supply the action missing from the image.",
+    "Try translating that sequence into a sentence. Who gives authority to whom? Begin at Justice and the citizens appear to transmit a principle to their government. Begin at the other end and the same cord looks remarkably like something by which a ruler might keep his subjects in hand. The pleasure of the device is that every link in the argument can be inspected. So can every place where the arrangement could come apart.",
+    "#The price of a safe road",
+    "!4_11",
+    "On the adjacent wall, leave the city through the gate. The traffic is going both ways. Riders head out to enjoy the countryside while people and beasts bring supplies towards town. Follow the diminishing patches of cultivated ground into the distance. All that beautiful open country has been divided up, worked and connected to a market. The view is an account of what it takes to feed a city.",
+    "Over the road flies Security. In one hand she displays a gallows with a body hanging from it. Crop the picture just below her and you have a wonderfully persuasive advertisement for a holiday in Tuscany. Restore her to the sky and you have a government explaining what makes travel possible. The threat is given exceptional visibility. It has to be as easy to read from the council benches as the promise of prosperity.",
+    "!4_10",
+    "Back inside the walls, look up at the men working on a roof. A city that can commit labour and materials to a building that will yield a return only in the future is making a claim about its confidence in tomorrow. Now look for anyone arguing over a wage or collecting a debt. The skill with which Ambrogio makes a town appear busy can persuade us that he has given us a representative sample of its activities. His employers had good reason to be selective.",
+    "#A second city inside a house",
+    "!5_2",
+    "For a different account of the division of labour, go to Assisi. In Pietro Lorenzetti’s Last Supper the most famous meal in Christian history has acquired a service room. The polygonal dining pavilion takes considerable ingenuity to draw. Yet it is the opening into the adjoining kitchen, with its fire and domestic animals, that can hold a modern visitor longest.",
+    "Ask what the servants could see or hear of the event taking place a few feet away. The answer depends on the thickness of walls, the position of a doorway and how preoccupied they are with their own jobs. Pietro has given us the means to imagine a person present at the Last Supper who might have gone home with very little to report.",
+    "The brothers worked for different institutions in these examples. One painting addressed magistrates, the other formed part of a Franciscan church. Both brothers made a spectator curious about what was happening next door. That shared habit of mind is a more interesting family resemblance than matching the shapes of their painted eyes."
    ],
    "refs": [
     "90.1",
     "25.1",
     "25.5",
     "51.0",
-    "4.1"
+    "4.1",
+    "t3study0"
    ]
   },
   "t5": {
@@ -566,34 +615,65 @@ const library={
     "Look at the division between the arms and the trunk of the crucified Christ. Does the weight appear to hang from the nails? Put the Rimini cross beside Cimabue’s at Santa Croce. Then reverse the historical question. What expressive resources of the older, more sweeping outline have disappeared in the newer arrangement?",
     "#The archive in the wall",
     "Assisi shows why attribution matters. The upper church contains a great cycle of Francis’s life traditionally associated with Giotto. Arguments over its authorship involve Roman as well as Tuscan painters, different ways of organising scaffold levels, and the division of labour between a designer and those who put colour on plaster. Giving all the decisive discoveries to a single young visitor makes a very different history from allowing several established workshops to exchange procedures on site.",
-    "A quieter way to test what changed is to look for an unsuccessful gesture. Someone reaches for a body too late, turns away from a humiliation or cannot see past a neighbour. The obstacle makes us infer what that person wanted. A new power of these pictures lies in the amount of thinking we find ourselves doing on behalf of the people inside them."
+    "A quieter way to test what changed is to look for an unsuccessful gesture. Someone reaches for a body too late, turns away from a humiliation or cannot see past a neighbour. The obstacle makes us infer what that person wanted. A new power of these pictures lies in the amount of thinking we find ourselves doing on behalf of the people inside them.",
+    "#A building that tells you when to turn round",
+    "The Arena Chapel in Padua is small enough for a visitor to take in much of Giotto’s work at once. That is a considerable inconvenience if you want to follow the story. Start high on the wall with Joachim, the father of the Virgin, and follow his fortunes. To continue through the lives of Mary and Christ you must repeatedly cross from one side of the building to the other and return to familiar parts of the room at a different height.",
+    "By the time you reach the Passion you are appreciably closer to the people in the story. Below them, near the level of the visitor, colour largely drains away. Figures resembling stone sculptures occupy separate compartments. These are the Virtues and Vices. Across the chapel Justice has an opposite number in Injustice. Beneath each of these figures a tiny scene shows the kind of society in which you might find yourself living under its rule.",
+    "The sequence offers a revealing comparison with Ambrogio Lorenzetti’s later council chamber in Siena. A subject that there takes up great stretches of wall can fit into the space beneath a single seated figure in Padua. Imagine enlarging one of those little strips until you could recognise individual trades. What extra questions about government would the painter have to answer?",
+    "#Two ways of making a crowd",
+    "!2_6",
+    "At the arrest of Christ, cover the top half of the Kiss of Judas. Much of the struggle vanishes. Two men look steadily into one another’s eyes at a distance at which most of us would find it quite difficult to focus. Judas’s cloak has swallowed almost all the body of the man he is identifying. The person who has come to point Christ out to the authorities is doing a remarkably effective job of concealing him.",
+    "Uncover the upper half. Clubs, torches and poles give a register of excitement quite independent of the expressions below. Try to assign each implement to a particular hand. The impossibility of doing so swells the number of people you imagine behind the front rank. A relatively small area of blue sky has enabled Giotto to bring in reinforcements.",
+    "!2_7",
+    "In the Lamentation several mourners turn their backs on us. It is worth spending a minute trying to decide exactly what the nearest one is doing. The answer lies partly in the position of Christ’s head and partly in the way the weight of a seated body spreads across the ground. Above, the angels are free to express grief with their entire bodies. Down below, somebody has to hold the corpse.",
+    "#What the patron gets to keep",
+    "On the entrance wall, amid the Last Judgement, Enrico Scrovegni offers a model of his chapel to the Virgin. He has had himself painted giving away the very building in which the spectator stands. It is an exceptionally ingenious way of ensuring that the gift and the giver will continue to be seen together.",
+    "The family fortune was associated with lending money at interest. Dante gave Enrico’s father a place among the usurers in the Inferno, identifying him through the blue sow on his purse. It is tempting to imagine the entire commission as an anxious son’s attempt to settle a family account with God. The picture supplies evidence for an act of devotion and for the public commemoration of a family. The exact balance of fear, faith, affection and ambition in the mind of the man paying the bills is much harder to recover.",
+    "Walk mentally towards the exit. Having watched Judas receive his money and Enrico part with his building, you leave under an image of judgement. The chapel has spent a great deal of its painted surface asking what one human being can give to another, and what can be expected in return."
    ],
    "refs": [
     "26.0",
     "50.2",
     "67.1",
-    "25.5"
+    "25.5",
+    "t5study0",
+    "t5study1",
+    "t5study2"
    ]
   },
   "t8": {
    "lines": [
-    "#An object that could travel with a king",
-    "Open the Wilton Diptych in the National Gallery. Richard II kneels on one wing with three saints behind him. Across the hinge the Virgin and Child are surrounded by angels wearing the white hart associated with Richard. A king has managed to equip heaven with his own household badge. Close the object and the painted backs still announce ownership. The whole arrangement is small enough to accompany a travelling court.",
+    "#The king’s badge in heaven",
+    "Find the Wilton Diptych in the National Gallery’s online collection and begin with the painted exterior. On the outside a white hart rests on a bed of flowers, a crown round its neck and a gold chain trailing away from it. This was one of Richard II’s personal badges. A person inclined to wonder to whom the object belonged could have had a fairly good idea before opening it.",
+    "Open it again and look for the hart on Richard’s breast. Now cross the hinge and examine the blue dresses of the eleven angels. They too are wearing his badge. Imagine the effect on someone accustomed to seeing a lord’s device on members of his household. What exactly is the relationship between this young man and the company of heaven?",
+    "Richard has some formidable sponsors. John the Baptist introduces him in the company of two English royal saints, Edmund and Edward the Confessor. Edmund carries the arrow of his martyrdom. Edward displays a ring. The figures can be read almost as a collection of credentials. Yet the king has come on his knees and the child opposite him is scarcely old enough to stand. It takes an extremely assured command of court etiquette to make so many gradations of power intelligible across two panels small enough to pack for a journey.",
     "The painter’s nationality remains disputed. That difficulty is part of the subject. A costly object made for an English ruler could participate in a visual culture shared with France, Bohemia and northern Italy. Marriages moved people between households. Embassies carried gifts in which a ruler’s judgement was on display. A piece of enamel or a manuscript might reach a new court more readily than the person who made it.",
     "#Luxury measured in hours",
     "Jean, Duke of Berry, brother of Philip the Bold of Burgundy, collected manuscripts on an extraordinary scale. The Limbourg brothers, Herman, Paul and Jean, came from Nijmegen and worked for both branches of the family. They were nephews of Jean Malouel, the painter associated with the colour on Sluter’s sculptures at Champmol. A folded sheet of parchment in France and a carved prophet in Dijon come surprisingly close together once we know whose relatives were on the payroll.",
     "A book of hours organised prayer through the day. Its calendar could also organise an estate owner’s view of the year. A peasant bends to work, a finely dressed rider goes hawking, and behind them an identifiable castle establishes who possesses the landscape. Look for the person permitted to enjoy the weather and the person whose livelihood depends upon it.",
     "!6_13",
+    "#February at the duke’s fireside",
+    "The February miniature in the Très Riches Heures of the Duke of Berry has the unreasonable power to make one feel cold. Sheep crowd together under cover. Birds search for something to eat in the snow. A figure approaching the house breathes into cupped hands. Inside, people have lifted their clothing to get the greatest possible benefit from the fire.",
+    "Try drawing the wall that would have kept those people warm. It would cut off our view of the most intimate part of the scene. The painters have opened the farmhouse for the owner of the book with much the same freedom that a maker of a doll’s house gives a child. He can examine a world of labour in exhaustive detail while remaining comfortably outside it.",
+    "Turn back a page in the calendar to January. Here is the duke himself entertaining guests at table. The warmth of this room is measured in textiles, food, bodies in close company and the elaborate business of serving a great household. Imagine swapping the two interiors while leaving the headings in place. Much of what appeared to be a description of the seasons turns out to be a description of class.",
     "#A Florentine counterexample",
     "In 1423 the banker Palla Strozzi received an Adoration of the Magi by Gentile da Fabriano for his family chapel at Santa Trinita. A procession winds down through an extraordinarily varied landscape. On the frame and the surface, relief and gold catch the light like jewellery. In the smaller scenes below, the painter studies the way a light source behaves in darkness.",
-    "Masaccio was already working in Florence. The coexistence matters. Buyers could choose between different sorts of virtuosity at the same moment. The wonderfully specific observation of an animal, a cold morning or the surface of a sleeve helped make an aristocratic vision of the world persuasive. Realism was perfectly at home in a fairy-tale procession."
+    "Masaccio was already working in Florence. The coexistence matters. Buyers could choose between different sorts of virtuosity at the same moment. The wonderfully specific observation of an animal, a cold morning or the surface of a sleeve helped make an aristocratic vision of the world persuasive. Realism was perfectly at home in a fairy-tale procession.",
+    "#How long does it take to arrive?",
+    "In Gentile da Fabriano’s Adoration of the Magi, begin in the little landscapes at the very top. The kings have seen the star and set off. Follow their progress over the hills and through a city until their procession arrives in the foreground. The painter has used the lobes of a richly carved frame to divide a long journey into stages. Goldsmith’s work and storytelling are intimately connected here.",
+    "At the destination the oldest king is already down on the ground. The next has begun to remove his crown. An attendant is busy at the youngest king’s feet. The final few seconds of the journey have been divided up between three men. The closer we get to the child, the more slowly time appears to pass.",
+    "!15_4",
+    "Carry that experience over to Paolo Uccello’s mounted soldiers at San Romano. Look first for the pieces of equipment, extravagant headgear and individual horses that might have pleased an admirer of Gentile’s procession. Only then look at the broken lances on the ground. The painter whose name has become almost synonymous with the study of perspective invested a remarkable amount of effort in the old courtly pleasure of watching a magnificent company ride past."
    ],
    "refs": [
     "27.1",
     "27.2",
     "54.1",
     "54.2",
-    "27.0"
+    "27.0",
+    "t8study0",
+    "t8study1",
+    "t8study2"
    ]
   },
   "t10": {
@@ -609,14 +689,31 @@ const library={
     "Alberti’s treatise on painting circulated in Latin and Italian in the 1430s. Its Italian dedication addresses Brunelleschi and celebrates a remarkable group of living practitioners. The text makes the construction of a pictured space available as a sequence of operations. It spends a great deal of time on what the people inside that space ought to do. A convincing pavement was only the beginning of an ambitious history painting.",
     "!10_3",
     "Try drawing a plan of the people in Masaccio’s Tribute Money. Then draw only the directions of their looks and pointing fingers. The first drawing will tell you where their bodies stand. The second should tell you what has happened and who is about to move. Florence’s great achievement was to bring both kinds of organisation into productive contact.",
-    "The term early Renaissance stretches across a peninsula whose governments had very different needs. In Mantua a salaried court painter made the Gonzaga family present to its visitors. At Urbino a military ruler wanted pictures that could stand comparison with his library and palace. Follow the clients as carefully as the artists and the supposed single movement quickly becomes several related experiments."
+    "The term early Renaissance stretches across a peninsula whose governments had very different needs. In Mantua a salaried court painter made the Gonzaga family present to its visitors. At Urbino a military ruler wanted pictures that could stand comparison with his library and palace. Follow the clients as carefully as the artists and the supposed single movement quickly becomes several related experiments.",
+    "#Four men discussing a contract",
+    "The stone and wood workers of Florence chose four sculptors for their niche at Orsanmichele. According to one version of their legend, the men were early Christian craftsmen ordered to make a pagan idol for the emperor. They refused and were killed. The guild was paying a sculptor to celebrate the most consequential decision a member of his profession could take. He could decline a commission.",
+    "Nanni di Banco arranged the Four Crowned Saints in a shallow arc. Look at the two on the right, pressed so close that their clothes almost make one continuous surface. Follow the directions of the heads across the gap to the other pair. With striking economy Nanni has made room for something difficult to carve in marble, the interval in a conversation during which one man has finished speaking and the others are considering what to say.",
+    "Below, a relief shows the work of the trade. There are tools, men bending to their tasks and a piece of sculpture in the making. Compare the working clothes here with the Roman dignity of the figures upstairs. A group of Florentine craftsmen could claim a pedigree in antiquity, advertise their present competence and express a view about the moral obligations of their calling on a few feet of public frontage.",
+    "#Where will you be standing when you die?",
+    "!10_7",
+    "In Santa Maria Novella, Masaccio painted a skeleton at a remarkably sociable height. The inscription addresses the person reading it. In effect, the speaker once was what you are, and you will be what the speaker is. Above the tomb two patrons kneel at the threshold of a chapel apparently excavated from the thickness of the church wall.",
+    "Follow the coffers of the barrel vault backwards. The lines descend towards a point close to the level of the ledge on which the patrons kneel. Stand in the right place and the imagined chapel shares your horizon. The donors command almost as much space as the sacred figures. What separates them from the Virgin and Saint John is now largely a question of where they are permitted to kneel.",
+    "Mary turns outwards and indicates her son. It is an economical gesture, familiar from generations of images in which she presents the infant Christ. Here the spectator who follows her hand finds an adult body nailed to a cross. A very old pictorial convention has acquired a devastating force in this carefully measured new room.",
+    "#What lies behind a face?",
+    "At the Uffizi, Piero della Francesca’s portraits of Federico da Montefeltro and Battista Sforza present the rulers of Urbino in strict profile. A fly on the surface could walk from the skyline of one panel to the other with scarcely a change in altitude. The sitters occupy separate pieces of wood but appear to command a continuous territory. Far below them boats go about their business on a winding stretch of water.",
+    "Turn the pair round. On the reverse the couple ride in triumphal cars accompanied by personifications of virtues. Latin inscriptions help direct the verdict of posterity. The severe outlines of the heads have already invited comparison with ancient coins and medals. Like a medal, the object has a second side on which a claim about character can be made explicit.",
+    "!14_4",
+    "Now find Federico again in the Montefeltro Altarpiece. He has kept the unmistakable profile and put on armour, but he has come down to the floor. Look for the helmet and the gauntlets. Think about the time and assistance he would need to get ready to fight. The man who earned a living commanding armies has arranged to be seen with his hands free for prayer. At Urbino, the recovery of antiquity and the cultivation of Christian humility could occupy successive pages in the same ruler’s account book."
    ],
    "refs": [
     "28.0",
     "28.2",
     "28.3",
     "38.0",
-    "28.5"
+    "28.5",
+    "t10study0",
+    "t10study1",
+    "t10study2"
    ]
   },
   "t13": {
@@ -633,14 +730,32 @@ const library={
     "!19_8",
     "#Following a shipment south",
     "The Medici bank in Bruges supplies an unusually good experiment in transmission. Angelo Tani ordered Memling’s Last Judgement and saw it diverted to the Baltic. Tommaso Portinari’s altarpiece by Hugo reached Florence. The first picture had a long career in Gdańsk. The second left recognisable descendants in Tuscany. To explain influence it helps to know where the ship actually landed.",
-    "Alongside these large commissions came little portraits, drawings, tapestries and prints. The exchange went both ways. Italian fashions in architecture and figure design became available to northern artists. The familiar opposition between a calculating south and an observant north breaks down very quickly in front of an actual building painted by Rogier or a plant painted by Leonardo."
+    "Alongside these large commissions came little portraits, drawings, tapestries and prints. The exchange went both ways. Italian fashions in architecture and figure design became available to northern artists. The familiar opposition between a calculating south and an observant north breaks down very quickly in front of an actual building painted by Rogier or a plant painted by Leonardo.",
+    "#The crossbowmen’s chapel",
+    "!13_1",
+    "Start in the two upper corners of Rogier van der Weyden’s Descent from the Cross. Among the curls of imitation carved wood hang two tiny crossbows. The Great Crossbowmen’s Guild of Leuven commissioned the picture for its chapel. Having found their emblems, step back far enough for the whole panel to fit comfortably within your field of vision.",
+    "A narrow extension rises from the middle of the picture to accommodate the top of the cross and the young man on the ladder. The rest of the company must manage in a shallow box. A gilded shrine containing carved and painted figures might have looked something like this. Rogier has even supplied the delicate tracery that a woodcarver might put across the corners. Imagine closing a pair of heavy doors across the front. Whose elbows would get caught?",
+    "The trick becomes especially disconcerting when you get close enough to see the tears. A carved group has apparently begun to weep. Follow the line from Christ’s head along his torso and down to his feet. A little lower the swooning Virgin repeats the movement, her hand coming close to his. The idea that Mary shared her son’s suffering has been made available to anyone capable of recognising the same curve twice.",
+    "There is a considerable practical difficulty here. In a real emergency the sensible thing would be to move the fainting woman away from the men handling the weight of a dead body on a ladder. Rogier makes any such rescue almost impossible. One of the most emotionally convincing pictures in Europe depends on some thoroughly improbable arrangements of space.",
+    "#A hospital with a view of the docks",
+    "In 1479 Hans Memling signed and dated a triptych for the hospital of Saint John in Bruges. Open, it brings the two Johns, Baptist and Evangelist, into the company of the Virgin and Child. Saint Catherine receives a ring from the infant. Look past this extraordinary gathering, between the columns, and there is a large wooden crane.",
+    "A visitor to Bruges could have recognised equipment used to unload barrels of wine. The hospital enjoyed the valuable right to gauge wine coming into the city. An apparently casual glimpse of commercial life identifies a source of revenue for the institution in which the painting stood. Imagine a modern hospital commissioning a chapel window and finding room in a corner for the premises from which it collected rent.",
+    "The outer faces of the wings show members of the hospital community with their patron saints. Mentally turn the panels on their hinges. The people responsible for the place disappear and their city comes into view. The familiar distinction between a religious painting and a picture of everyday life becomes very difficult to maintain in front of this particular object.",
+    "#What can a mirror prove?",
+    "!12_10",
+    "The little convex mirror in Jan van Eyck’s Arnolfini Portrait is a useful safeguard against becoming too confident about details. It gives us the backs of the couple, the doorway and two more figures. Around its edge are tiny episodes from the Passion. Above it the painter has recorded, in an unusually elaborate hand, that he was here in 1434.",
+    "The temptation to turn these observations into a legal document is almost irresistible. A couple join hands. Other people are present. A man has put his name on the wall. For much of the twentieth century an influential interpretation treated the picture as a record of a marriage with the painter acting as a witness. Each step beyond the visible evidence requires a further assumption about identity, custom or intention.",
+    "Try describing the two people in the doorway to somebody who has never seen the picture. At what point do you find yourself supplying a name, an occupation or a reason for coming into the room? The precision of the mirror makes the limits of our knowledge especially tantalising. We can see all the way round these people and still be unsure what they are doing."
    ],
    "refs": [
     "29.2",
     "29.1",
     "29.5",
     "12.1",
-    "45.0"
+    "45.0",
+    "t13study0",
+    "t13study1",
+    "t13study2"
    ]
   },
   "t18": {
@@ -655,14 +770,31 @@ const library={
     "In the great Venetian altarpieces of the later fifteenth century, saints who once occupied separate framed compartments increasingly share a single architectural enclosure. The term sacra conversazione can be misleading if you expect the figures to chat. Some look down, some out, some towards a child. Their common possession is a volume of luminous air.",
     "Look up reproductions of Bellini’s San Giobbe Altarpiece, now in the Accademia. Above the figures a painted mosaic apse recalls the actual surfaces of San Marco. The architecture of the frame once helped the eye cross from the building occupied by the worshipper to the building occupied by the saints. Something is lost when a museum visitor encounters only the portable part of that arrangement.",
     "#A city sees itself",
-    "The great lay confraternities, or scuole, wanted narrative cycles for their meeting rooms. Gentile Bellini and Vittore Carpaccio supplied bridges, canals, processions and crowds in which a member might recognise a neighbour. Canvas could be prepared in a workshop and installed in large sections. The choice of support had practical attractions in a city of damp masonry, experienced sailmakers and ambitious committees. Yet Giovanni continued to make extraordinary use of wooden panels. A material advantage does not become a universal rule overnight."
+    "The great lay confraternities, or scuole, wanted narrative cycles for their meeting rooms. Gentile Bellini and Vittore Carpaccio supplied bridges, canals, processions and crowds in which a member might recognise a neighbour. Canvas could be prepared in a workshop and installed in large sections. The choice of support had practical attractions in a city of damp masonry, experienced sailmakers and ambitious committees. Yet Giovanni continued to make extraordinary use of wooden panels. A material advantage does not become a universal rule overnight.",
+    "#Finding the miracle in the square",
+    "Around 1496 Gentile Bellini painted a great procession crossing the Piazza San Marco. The members of the Scuola Grande di San Giovanni Evangelista had commissioned a series of pictures celebrating the powers of their most prized possession, a fragment of the True Cross. A reasonable first move would be to look for somebody being cured.",
+    "Instead there are long files of white-robed men, candles, canopies, spectators, patterned paving and an almost indecent amount of information about the façade of the basilica. Find the reliquary under its canopy. Close to it a man has fallen to his knees. This is Jacopo de’ Salis, a merchant from Brescia, appealing for help for his seriously injured son. The boy whose recovery gives the painting its subject is somewhere else.",
+    "A member of the confraternity showing a visitor round the meeting house had a considerable advantage over us. He could point out the father and tell the story. He could also identify his fellows, explain the order in which they walked and say why it was their privilege to carry the relic. The canvas gives him enough material for a long and rather satisfying afternoon. The importance of an institution could be demonstrated by showing how much space it was entitled to occupy in the middle of Venice.",
+    "#A wilderness within reach of a town",
+    "!18_8",
+    "Giovanni Bellini gives Saint Francis a great deal of space too. Try to establish how far the saint has travelled from ordinary life. There is a town on the hill, a shepherd with his flock, a donkey, a path, a vine trained over a shelter and a remarkably well-equipped place to read. The longer one spends in this wilderness the more carefully inhabited it appears.",
+    "Begin again at the saint’s bare feet. His discarded footwear recalls the command to Moses to take off his shoes on holy ground. Behind him are the practical arrangements that allow a man to live, study and pray here. In front of him there is very little to explain the extraordinary position of his hands and face. The strongest invitation to look beyond the frame comes from the light on the rocks.",
+    "Compare this with the little scene of Francis receiving the stigmata on Bonaventura Berlinghieri’s panel at Pescia. There the source of the encounter is visible in the sky. Bellini leaves the precise nature of the experience open to discussion. Is this the reception of the wounds, a song of praise, a moment of revelation? Try covering Francis himself. How much of the sense that something has just happened survives in the landscape?",
+    "#A family resemblance at daybreak",
+    "!16_2",
+    "Andrea Mantegna married Nicolosia Bellini, sister of Giovanni and Gentile. In London the National Gallery owns two versions of the Agony in the Garden, one by Mantegna and one by Giovanni. Here is a rare chance to watch two members of an extended family take on much the same arrangement of a kneeling Christ, sleeping friends, an approaching arrest party and a distant city.",
+    "In Mantegna’s version the rock has split into ledges that look almost ready for a mason to take away. Follow the route the soldiers must travel. Every bend and change of level gives a little more time to the men asleep in the foreground. The landscape acts as a remarkably effective clock.",
+    "In Giovanni’s version a pink light is spreading along the horizon. The sleepers are running out of night. The extraordinary thing about putting the pictures together is how much they share before the differences begin to register. Each painter understood the dramatic value of letting the spectator see danger before the people in the picture do. One makes you measure the remaining distance. The other makes you feel the hour."
    ],
    "refs": [
     "70.0",
     "49.0",
     "49.1",
     "60.0",
-    "30.1"
+    "30.1",
+    "t18study0",
+    "t18study1",
+    "t18study2"
    ]
   }
  },
@@ -1657,6 +1789,90 @@ const library={
   "90.2": [
    "Lippo Memmi",
    "https://www.nga.gov/artists/1713-lippo-memmi"
+  ],
+  "t0study0": [
+   "Smarthistory – Reims Cathedral",
+   "https://smarthistory.org/reims-cathedral/"
+  ],
+  "t0study1": [
+   "Smarthistory – Sainte-Chapelle, Paris",
+   "https://smarthistory.org/sainte-chapelle-paris/"
+  ],
+  "t2study0": [
+   "Smarthistory – Bonaventura Berlinghieri, Saint Francis Altarpiece",
+   "https://smarthistory.org/bonaventura-berlinghieri-saint-francis-altarpiece/"
+  ],
+  "t2study1": [
+   "Virgin and Child Enthroned, and Prophets (Santa Trinita Maestà)",
+   "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-and-prophets-santa-trinita-maesta"
+  ],
+  "t2study2": [
+   "Duccio di Buoninsegna - Madonna and Child - The Metropolitan Museum of Art",
+   "https://www.metmuseum.org/art/collection/search/438754?searchField=ArtistCulture"
+  ],
+  "t3study0": [
+   "Buon Governo | Visit Siena Official",
+   "https://www.visitsiena.it/en/buon-governo"
+  ],
+  "t5study0": [
+   "Smarthistory – Giotto, Arena (Scrovegni) Chapel (part 1 of 4)",
+   "https://smarthistory.org/giotto-arena-scrovegni-chapel-part-1-of-4/"
+  ],
+  "t5study1": [
+   "Smarthistory – Giotto, Arena (Scrovegni) Chapel (part 4 of 4)",
+   "https://smarthistory.org/giotto-arena-scrovegni-chapel-part-4-of-4/"
+  ],
+  "t5study2": [
+   "Reginaldo Scrovegni",
+   "https://divinacommedia.dante.global/inferno/person/scrovegn.htm"
+  ],
+  "t8study0": [
+   "Château de Chantilly · January",
+   "https://les-tres-riches-heures.chateaudechantilly.fr/explication8.html"
+  ],
+  "t8study1": [
+   "Château de Chantilly · February",
+   "https://les-tres-riches-heures.chateaudechantilly.fr/explication10.html"
+  ],
+  "t8study2": [
+   "Adoration of the magi by Gentile da Fabriano",
+   "https://www.uffizi.it/en/artworks/adoration-of-the-magi"
+  ],
+  "t10study0": [
+   "Smarthistory – Nanni di Banco, Four Crowned Saints",
+   "https://smarthistory.org/nanni-di-banco-four-crowned-saints/"
+  ],
+  "t10study1": [
+   "Smarthistory – Masaccio, Holy Trinity",
+   "https://smarthistory.org/masaccio-holy-trinity/"
+  ],
+  "t10study2": [
+   "The Duke and Duchess of Urbino Federico da Montefeltro and Battista Sforza by Piero della Francesca",
+   "https://www.uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza"
+  ],
+  "t13study0": [
+   "Smarthistory – Rogier van der Weyden, The Descent from the Cross",
+   "https://smarthistory.org/rogier-van-der-weyden-deposition/"
+  ],
+  "t13study1": [
+   "Musea Brugge · Memling’s Saint John Triptych",
+   "https://www.museabrugge.be/en/collection/work/id/o_sj0175_i"
+  ],
+  "t13study2": [
+   "Jan van Eyck | The Arnolfini Portrait | NG186 | National Gallery, London",
+   "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+  ],
+  "t18study0": [
+   "Smarthistory – Gentile Bellini, Procession in Piazza San Marco",
+   "https://smarthistory.org/gentile-bellini-procession-piazza-san-marco/"
+  ],
+  "t18study1": [
+   "Smarthistory – Giovanni Bellini, St. Francis in the Desert (or St. Francis in Ecstasy)",
+   "https://smarthistory.org/bellini-st-francis-in-the-desert-st-francis-in-ecstasy/"
+  ],
+  "t18study2": [
+   "Giovanni Bellini | The Agony in the Garden | NG726 | National Gallery, London",
+   "https://www.nationalgallery.org.uk/paintings/giovanni-bellini-the-agony-in-the-garden"
   ]
  },
  "people": {
@@ -1721,6 +1937,7 @@ const library={
   "Giorgione": "https://en.wikipedia.org/wiki/Giorgione",
   "Titian": "https://en.wikipedia.org/wiki/Titian",
   "Bartolomeo Bellano": "https://en.wikipedia.org/wiki/Bartolomeo_Bellano",
-  "Andrea di Giusto": "https://en.wikipedia.org/wiki/Andrea_di_Giusto"
+  "Andrea di Giusto": "https://en.wikipedia.org/wiki/Andrea_di_Giusto",
+  "Bonaventura Berlinghieri": "https://smarthistory.org/bonaventura-berlinghieri-saint-francis-altarpiece/"
  }
 }
