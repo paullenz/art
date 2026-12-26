@@ -17,7 +17,7 @@ def field(d,name):return d.get(name,{}).get('value','')
 def label(s):return html.unescape(re.sub('<[^>]*>','',s)).strip()
 def normal(s):return urllib.parse.unquote(s).replace('_',' ').strip().casefold()
 A,W,_=json.loads(Path('data.js').read_text().split('=',1)[1])
-for i,name in enumerate(['Andrea del Verrocchio','Pietro Perugino','Domenico Ghirlandaio','Donato Bramante','Michelangelo','Raphael'],23):
+for i,name in enumerate(['Andrea del Verrocchio','Pietro Perugino','Domenico Ghirlandaio','Donato Bramante','Michelangelo','Raphael','Giorgione','Titian','Sebastiano del Piombo','Lorenzo Lotto','Tintoretto','Paolo Veronese'],23):
     if len(A)==i:A.append(dict(id='a'+str(i),title=name,wiki=name))
 out=Path('commons')
 out.mkdir(exist_ok=True)
