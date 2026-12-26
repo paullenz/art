@@ -34,17 +34,84 @@ function notebook(id){
  let buttons=['Favourite','Studied','Seen in person'].map(k=>`<button class="${store[id]?.[k]?'solid':''}" onclick="save('${id}','${k}',this.classList.toggle('solid'))">${k}</button>`).join('')
  return `<details><summary>Study notes &amp; bookmarks</summary><div class="row">${buttons}</div><textarea aria-label="Private note" placeholder="What did you notice?" oninput="save('${id}','note',this.value)"></textarea><div id="status" class="hint">Saved automatically in this browser on this device.</div></details>`
 }
+const essays=library.chapters, connections=library.ties
+const subjects={t0:[0,1,3,6],t2:[0,1,2],t3:[1,3,4,5],t5:[0,1,2,4,5],t8:[3,6,11,15],t10:[7,8,9,10,11,14,15,16,17,22],t13:[12,13,19,20,21],t18:[18,16,15]}
+const aliases={Cimabue:0,Duccio:1,Giotto:2,'Simone Martini':3,'Ambrogio Lorenzetti':4,'Pietro Lorenzetti':5,Sluter:6,Brunelleschi:7,Ghiberti:8,Donatello:9,Masaccio:10,'Fra Angelico':11,Angelico:11,'Jan van Eyck':12,'Rogier van der Weyden':13,Rogier:13,'Piero della Francesca':14,'Paolo Uccello':15,Uccello:15,Mantegna:16,Botticelli:17,'Giovanni Bellini':18,Memling:19,'Hugo van der Goes':20,Bosch:21,Leonardo:22}
+A.forEach((a,i)=>aliases[a.title]=i)
+const people=library.people
+const namePattern=new RegExp('\\b('+[...Object.keys(aliases),...Object.keys(people)].sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}])','gu')
+function outside(url,title){return `<a href="${url}" target="_blank" rel="noopener">${title} ↗</a>`}
+function annotate(s,id,seen=new Set()){
+ return s.replace(namePattern,name=>{
+  let dest=people[name]||'a'+aliases[name]
+  if(dest===id||seen.has(dest))return name
+  seen.add(dest)
+  return people[name]?outside(dest,name):link(dest,name)
+ })
+}
+function tiesFor(id){return connections.filter(c=>c.ids.includes(id))}
+function relatedTo(o){
+ let ids=subjects[o.id]?.map(i=>'a'+i)||Object.keys(subjects).filter(k=>subjects[k].includes(A.indexOf(o)))
+ return ids.map(entry)
+}
+function references(o){
+ let ids=essays[o.id].refs
+ return '<div class="bibliog"><small>Sources &amp; further reading</small><ul>'+ids.map(key=>{
+ let [title,url]=library.sources[key]
+ let host=new URL(url).hostname.replace('www.','')
+ return '<li>'+outside(url,title.replace(/^Smarthistory – /,'').replace(/ \| (National Gallery.*|Glossary.*|Uffizi.*|Past exhibitions.*|Gallerie.*)$/,'').replace(' - The Metropolitan Museum of Art','').replaceAll('&','&amp;').replaceAll('<','&lt;'))+' <span class="hint">'+host+'</span></li>'
+ }).join('')+'</ul></div>'
+}
+function thread(c,id){
+ let pair=c.ids.filter(x=>x!==id).map(x=>link(x)).join(' &amp; ')
+ return `<div class="thread"><small>${c.type}</small><h3>${pair}</h3><p>${c.text}</p>${c.pics?`<a class="more" href="#compare/${c.pics.join('/')}">Compare the works →</a>`:''}</div>`
+}
+function connectionsPage(){
+ main.innerHTML=`<section class="reading"><small>People &amp; patronage</small><h1>How artists were connected</h1><p class="lead">Follow a commission, an apprenticeship or a family tie. The comparisons suggest things to look for where a meeting between artists is uncertain.</p><div class="row"><input type="search" id="person" aria-label="Search connections" placeholder="Try Rolin or Medici" oninput="filterTies()"><select id="tieType" aria-label="Connection type" onchange="filterTies()">${options(['All connections','Training and collaboration','Patrons and courts','Family','Influence and comparison'])}</select><span id="total"></span></div><div id="threads" class="threads"></div></section>`
+ filterTies()
+}
+function filterTies(){
+ let val=norm($('#person').value),idx=$('#tieType').selectedIndex
+ let found=connections.filter(c=>(!idx||idx===c.group)&&norm(c.ids.map(x=>entry(x).title).join(' ')+' '+c.type+' '+c.text).includes(val))
+ $('#threads').innerHTML=found.map(c=>thread(c)).join('')||'No results. Try a surname or another connection type.'
+ $('#total').textContent=found.length+(found.length===1?' connection':' connections')
+}
+function essayLinks(o){
+ if(!essays[o.id])return ''
+ const jump=(cls,title)=>`<button onclick="document.querySelector('.${cls}').scrollIntoView()">${title} ↓</button>`
+ return `<div class="row">${jump('reading','Read the essay')}${o.keys?jump('workshop','Training &amp; connections'):''}${jump('bibliog','Sources')}${link('connections','All connections →')}</div>`
+}
+function chapters(o){
+ let e=essays[o.id], seen=new Set(), figures=[],html='',parts=[]
+ function flush(){if(html){parts.push(`<div class="passage"><div>${html}</div><aside>${figures.join('')}</aside></div>`);html='';figures=[]}}
+ for(let line of e.lines){
+  if(line.startsWith('#')){flush();html='<h2>'+line.slice(1)+'</h2>'}
+  else if(line.startsWith('!'))figures.push(figure(line.slice(1)))
+  else html+='<p>'+annotate(line,o.id,seen)+'</p>'
+ }
+ flush()
+ let ties=tiesFor(o.id)
+ return `<div class="reading">${parts.join('')}${e.shop?`<div class="workshop"><small>Training, colleagues &amp; successors</small><p>${annotate(e.shop,o.id)}</p></div>`:''}
+ ${ties.length?`<h2>People &amp; patronage</h2><div class="threads">${ties.map(c=>thread(c,o.id)).join('')}</div>`:''}
+ <a class="more" href="#connections">Browse all artist connections →</a>
+ ${references(o)}</div><h2>${o.keys?'Movements to explore':'Artists to explore'}</h2>${grid(relatedTo(o))}`
+}
+for(let o of topics){
+ let e=essays[o.id];if(!e)continue
+ o.extra=[...e.lines,e.shop,...tiesFor(o.id).map(c=>c.type+' '+c.text+' '+c.ids.map(i=>entry(i).title).join(' ')),...relatedTo(o).map(x=>x.title)].join(' ')
+}
+
 function detail(o){
  let a=o.kind?o:A[o.a],id=o.im||o.id,w=W[id],owner=artist(w),second=o.keys?.[1],n=topics.indexOf(o)
  let related=topics.filter(x=>x!==o&&W[x.im].a===w.a)
  let others=A.filter(x=>x!==owner).sort((x,y)=>Math.abs(x.year-o.year)-Math.abs(y.year-o.year))
  let guide=T.find(x=>x.im===id)
  let narrative=o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${owner.title} · c. ${w.year}</p><p>${id===owner.im?owner.p:owner.keys[1]===id?owner.r:'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
- main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1><div class="split">${figure(id)}<article>${narrative}
+ main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1>${essayLinks(o)}<div class="split">${figure(id)}<article>${narrative}
  ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
  <div class="row"><a class="more" href="#compare/${id}/${second||others[0].im}">Compare ↗</a>${o!==owner?link(owner.id,'Read about '+owner.title):''}</div>
  <div class="links hint">Further reading &nbsp; <a href="${a.link}" target="_blank" rel="noopener">Smarthistory ↗</a> · <a href="https://en.wikipedia.org/wiki/${owner.wiki}" target="_blank" rel="noopener">Artist reference ↗</a></div><hr>${notebook(o.id)}</article></div>
- <h2>Connections</h2>${grid([...related,...others].slice(0,4))}
+ ${essays[o.id]?chapters(o):'<h2>Connections</h2>'+grid([...related,...others].slice(0,4))}
  ${o.keys?`<h2>Selected works</h2><div class="row"><select aria-label="Gallery order" onchange="sortGallery('${o.id}',this.value)">${options(['Curated order','By date','By title'])}</select><a href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(o.title)}" target="_blank" rel="noopener">Explore more on Commons ↗</a></div><div id="selected">${grid(o.keys.map(k=>W[k]))}</div>`:''}
  <div class="row">${n>0?link(topics[n-1].id,'← '+topics[n-1].title):''} ${link('home','Timeline')} ${n>=0&&topics[n+1]?link(topics[n+1].id,topics[n+1].title+' →'):''}</div></section>`
  $('textarea').value=store[o.id]?.note||''
@@ -57,7 +124,7 @@ function similar(s,t){if(s.length<5||Math.abs(s.length-t.length)>1)return false
 let query='',category='Everything',region='All regions'
 function catalogue(page){
  let title={artists:'Artists',ideas:'Movements, techniques & history',gallery:'The gallery',search:'Search the collection'}[page]
- main.innerHTML=`<section><small>1250 — 1500 &nbsp; / &nbsp; Index</small><h1>${title}</h1><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe'],region)}</select><span id="count"></span></div><div id="results"></div></section>`
+ main.innerHTML=`<section><small>1250 — 1500 &nbsp; / &nbsp; Index</small><h1>${title}</h1><a class="more" href="#connections">Explore artist connections →</a><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe'],region)}</select><span id="count"></span></div><div id="results"></div></section>`
  $('#query').value=query;find();if(page==='search')$('#query').focus()
 }
 function find(){
@@ -67,7 +134,7 @@ function find(){
  if(category!=='Everything'&&(category==='Ideas'?!T.includes(o):category==='Gallery'?!!o.kind:category!==(o.kind||'Work')))return false
  if(region!=='All regions'&&north!==(region==='Northern Europe'))return false
  if(active&&(!o.keys||active<o.year||active>+(o.life.match(/\d{4}/g).at(-1))))return false
- let s=norm([o.title,o.year,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,north?'northern europe burgundy netherlandish':'italian italy',o.keys?.map(k=>W[k].title)].join(' '))
+ let s=norm([o.title,o.year,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,o.extra,north?'northern europe burgundy netherlandish':'italian italy',o.keys?.map(k=>W[k].title)].join(' '))
  return o.year<before&&o.year>after&&terms.every(t=>s.includes(t)||s.split(/\W+/).some(x=>similar(t,x)))})
  if(terms.length)hits.sort((a,b)=>Number(norm(b.title).includes(terms[0]))-Number(norm(a.title).includes(terms[0])))
  else hits.sort(category==='Artist'?(a,b)=>a.title.localeCompare(b.title):byDate)
@@ -75,7 +142,7 @@ function find(){
 }
 function compare(left,right){
  let ids=[W[left]?left:'0_1',W[right]?right:'2_10']
- main.innerHTML=`<section><small>Looking exercise</small><h1>Compare two works</h1><div class="row"><button onclick="compare('0_1','2_10')">Two thrones</button><button onclick="compare('3_1','11_1')">Two Annunciations</button><button onclick="compare('10_7','12_1')">Two interiors</button><button onclick="compare('9_8','9_1')">Two Davids</button><label>Zoom <input aria-label="Zoom both works" type="range" min="1" max="4" step=".1" value="1" oninput="document.querySelectorAll('.pair img').forEach(i=>{i.style.width=this.value*100+'%';i.style.height=this.value*54+'vh'});document.querySelectorAll('.pair figure div').forEach(d=>d.style.maxHeight='54vh')"></label></div><div class="pair">${ids.map((id,i)=>`<div><select aria-label="Choose work ${i+1}" onchange="location.hash='compare/'+[...document.querySelectorAll('.pair select')].map(s=>s.value).join('/')">${works.map(w=>`<option value="${w.id}" ${w.id===id?'selected':''}>${artist(w).title} — ${w.title}</option>`).join('')}</select>${figure(id)}</div>`).join('')}</div><h3>Look again</h3><p class="lead">${({'0_1':'Look at the feet of the angels. Which could you imagine walking round the back of the throne?', '3_1':'Follow the line between Gabriel and Mary. How does each painter fill the interval?', '10_7':'Where would you stand in each room? Look at the ceiling in one and the mirror in the other.', '9_8':'Where does each boy carry his weight? What changes when the outline of the leg becomes visible?'})[ids[0]]||'Where did you look first in each work? Trace the lines that brought your eye there and compare the direction of the light.'}</p></section>`
+ main.innerHTML=`<section><small>Looking exercise</small><h1>Compare two works</h1><div class="row"><button onclick="compare('0_1','2_10')">Two thrones</button><button onclick="compare('3_1','11_1')">Two Annunciations</button><button onclick="compare('10_7','12_1')">Two interiors</button><button onclick="compare('9_8','9_1')">Two Davids</button><label>Zoom <input aria-label="Zoom both works" type="range" min="1" max="4" step=".1" value="1" oninput="document.querySelectorAll('.pair img').forEach(i=>{i.style.width=this.value*100+'%';i.style.height=this.value*54+'vh'});document.querySelectorAll('.pair figure div').forEach(d=>d.style.maxHeight='54vh')"></label></div><div class="pair">${ids.map((id,i)=>`<div><select aria-label="Choose work ${i+1}" onchange="location.hash='compare/'+[...document.querySelectorAll('.pair select')].map(s=>s.value).join('/')">${works.map(w=>`<option value="${w.id}" ${w.id===id?'selected':''}>${artist(w).title} — ${w.title}</option>`).join('')}</select>${figure(id)}</div>`).join('')}</div><h3>Look again</h3><p class="lead">${(({'0_1':'2_10','3_1':'11_1','10_7':'12_1','9_8':'9_1'})[ids[0]]===ids[1]&&({'0_1':'Look at the feet of the angels. Which could you imagine walking round the back of the throne?', '3_1':'Follow the line between Gabriel and Mary. How does each painter fill the interval?', '10_7':'Where would you stand in each room? Look at the ceiling in one and the mirror in the other.', '9_8':'Where does each boy carry his weight? What changes when the outline of the leg becomes visible?'})[ids[0]])||'Where did you look first in each work? Trace the lines that brought your eye there and compare the direction of the light.'}</p></section>`
 }
 let last=-1
 function quiz(){
@@ -98,12 +165,13 @@ function render(){
  if(route)positions[route]=scrollY
  let [page,l,r]=location.hash.slice(1).split('/');page=page||'home';route=page;records=[]
  if(entry(page))detail(entry(page))
+ else if(page==='connections')connectionsPage()
  else if(page==='study')study()
  else if(page==='compare')compare(l,r)
  else if(['gallery','artists','search','ideas'].includes(page)){
  if(!entry(window.previous)){query='';region='All regions'}
  category=({gallery:'Gallery',artists:'Artist',ideas:'Ideas',search:'Everything'})[page];catalogue(page)}
- else if(page==='about')main.innerHTML=`<section class="links"><h1>About this edition</h1><p>A selective history of Western European art, concentrated on Italy and the Low Countries. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. Some works straddle 1500.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>Open any image’s page for the Commons file record and licence. The gallery is a selection. Reproductions are resized and converted to WebP. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · Smarthistory ↗</a></li>`).join('')}</ul></section>`
+ else if(page==='about')main.innerHTML=`<section class="links"><h1>About this edition</h1><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>A selective history of Western European art, concentrated on Italy and the Low Countries. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. Some works straddle 1500.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>Open any image’s page for the Commons file record and licence. The gallery is a selection. Reproductions are resized and converted to WebP. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · Smarthistory ↗</a></li>`).join('')}</ul></section>`
  else home()
  document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+page))
  document.title=(entry(page)?.title||'Western European art')+' · The History of Looking'
