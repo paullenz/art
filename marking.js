@@ -9,7 +9,7 @@ const marking=(()=>{
  function panel(n,due){
  return `<details class="courseBox handin"><summary>Submit for marking</summary>
  <p>Prepare one response for your tutor. Your other weeks, study notes and first impressions stay in this browser.</p>
- <label>Work to submit<select id="workType"><option value="exercise">Weekly response</option>${n<=4?'<option value="tutorial">Selected tutorial defence</option>':''}${due?`<option value="portfolio">Portfolio · ${due[1]}</option>`:''}</select></label>
+ <label>Work to submit<select id="workType"><option value="exercise">Weekly response</option>${n<=foundations.cases.length?'<option value="tutorial">Selected tutorial defence</option>':''}${due?`<option value="portfolio">Portfolio · ${due[1]}</option>`:''}</select></label>
  ${due?'<div id="longWork" hidden><label>Portfolio essay, including references<textarea id="portfolio" placeholder="Paste your separate essay here"></textarea></label><p class="hint">This essay is saved in this browser and included in your course download.</p></div>':''}
  <label>Earlier issue number for a revision (optional)<textarea rows="1" id="priorNumber" inputmode="numeric" placeholder="e.g. 12"></textarea></label>
  <label>Exact copy for submission<textarea id="markPreview" readonly spellcheck="false"></textarea></label>

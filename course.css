@@ -76,3 +76,8 @@
 .handin button:disabled{opacity:.55;cursor:default}
 .handin #markPreview{font:16px/1.45 monospace;background:#f2eee4}
 .handin #priorNumber{height:52px}
+
+.plate .objectFile{margin:.7rem 0 1rem;border-top:1px solid #98876b66;padding:.7rem 0;font:normal .96rem/1.5 Georgia,serif;text-align:left;overflow-wrap:anywhere}
+.plate .objectFile summary{cursor:pointer;font:600 .82rem/1.5 system-ui,sans-serif}
+.plate .objectFile p{font:inherit;margin:.65rem 0}
+.plate .objectFile a{text-decoration:underline;text-underline-offset:3px}

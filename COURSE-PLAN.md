@@ -39,7 +39,11 @@ Create a short methods library. Start with description, comparative form, iconog
 
 **Ready to review when** a reader can follow weeks 1–4 without outside instructions, compare two supported explanations and revise one answer against a worked critique.
 
-### 3 · Object records and source audit — next
+### 3 · Object records and source audit — in progress
+
+Weeks 5–8 now add workshop practice, a scale study for the first portfolio, civic patronage and a test of historical causation. Each includes three guided details and three tutorial positions with separate responses. The first eight weeks have object records, as do the two competition reliefs and the later Abraham panel in week 11.
+
+Next, develop weeks 9–12 and check their remaining records, then continue the audit through the second term.
 
 Prioritise the works assigned to the 24 weeks, then the rest of the curated gallery. Give each physical object a stable identity. Link details, alternate images, copies, casts and restorations to it. Preserve existing artwork URLs and notebook keys.
 

@@ -88,7 +88,7 @@ function board(){
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
  <section><div class="courseIntro"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
- <p>This first syllabus concentrates on Italy and the Low Countries. Weeks 1–4 include full lessons and interactive tutorials. Weeks 5–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
+ <p>This first syllabus concentrates on Italy and the Low Countries. Weeks 1–8 include full lessons and interactive tutorials. Weeks 9–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
@@ -101,7 +101,7 @@ function board(){
  ${titles.map((title,t)=>`<div class="courseTerm"><small>Term ${t+1} &nbsp; / &nbsp; Weeks ${1+12*t}–${12+12*t}</small><h2>${title}</h2>
  ${syllabus.slice(t*12,t*12+12).map((w,i)=>{
  let n=12*t+i+1
- return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=4?'Full lesson':'Study guide'} →</small></a>`
+ return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=foundations.cases.length?'Full lesson':'Study guide'} →</small></a>`
  }).join('')}</div>`).join('')}
  </section></div>`
 }
@@ -140,15 +140,17 @@ function week(n){
  <h1>${w.title}</h1><p class="lead">${w.question}</p>
  <div class="courseText"><small>By the end of this week</small><p>${w.aim}</p></div>
  ${n===1?first():`<div class="coursePair">${w.pair.map(k=>figure(k)).join('')}</div>`}
- ${n>=2&&n<=4?lesson(n):''}
+ ${n>=2&&n<=foundations.cases.length?lesson(n):''}
  <div class="courseText"><small>Object study · 25 minutes</small><h2>Compare the works</h2><p>${w.lab}</p>
  <a class="more" href="#compare/${w.pair.join('/')}">Open both works with shared zoom →</a>
+ 
+ ${n===11?'<p><a href="#8_5">See the later Abraham panel →</a> Find two episodes sharing its square field. Explain why it would make poor evidence for the jury’s decision.</p>':''}
  <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
  <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
  ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
  ${n===1?`<p>Read “An elbow at the window” and “The collector receives a visitor” in particular. The two painters have made very different uses of a sleeve. What is each able to tell you about the space beyond the frame? Give one reason to distrust the answer you have just given.</p>`:''}
  ${input('notes','Study notes · details, sources and objections')}
- ${n<=4?challenge(n,d):''}
+ ${n<=foundations.cases.length?challenge(n,d):''}
  ${methods(n)}
  <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
  ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
