@@ -1,0 +1,47 @@
+{
+ "artist": "Q5681",
+ "works": [
+  {
+   "id": "Q3842392",
+   "title": "Virgin and Child",
+   "year": "1460",
+   "kind": "painting",
+   "museum": "Metropolitan Museum of Art",
+   "qualified": false,
+   "file": "Mantegna, madonna butler.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/62/Mantegna%2C_madonna_butler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Mantegna,_madonna_butler.jpg",
+   "by": "Andrea Mantegna",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3946841",
+   "title": "Saint Bernardino of Siena Between Two Angels",
+   "year": "1469",
+   "kind": "painting",
+   "museum": "Pinacoteca di Brera",
+   "qualified": false,
+   "file": "Mantegna, san bernardino tra angeli.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mantegna%2C_san_bernardino_tra_angeli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Mantegna,_san_bernardino_tra_angeli.jpg",
+   "by": "Andrea Mantegna",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q106659794",
+   "title": "Statua di Sant'Eufemia (Irsina)",
+   "year": "",
+   "kind": "sculpture",
+   "museum": "",
+   "qualified": false,
+   "file": "MantegnaIrsina.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/61/MantegnaIrsina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:MantegnaIrsina.jpg",
+   "by": "Nyx NK",
+   "lic": "CC BY-SA 4.0",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ]
+}

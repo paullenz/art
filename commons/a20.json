@@ -1,0 +1,33 @@
+{
+ "artist": "Q215251",
+ "works": [
+  {
+   "id": "Q27982016",
+   "title": "Genevieve",
+   "year": "1476",
+   "kind": "painting",
+   "museum": "Kunsthistorisches Museum",
+   "qualified": false,
+   "file": "Genevieve by huge van der goes.png",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Genevieve_by_huge_van_der_goes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Genevieve_by_huge_van_der_goes.png",
+   "by": "Hugo van der Goes",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q64873904",
+   "title": "Virgin and Child",
+   "year": "1479",
+   "kind": "painting",
+   "museum": "Städel Museum",
+   "qualified": false,
+   "file": "Hugo van der Goes - Mary with child.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hugo_van_der_Goes_-_Mary_with_child.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Hugo_van_der_Goes_-_Mary_with_child.jpg",
+   "by": "Hugo van der Goes",
+   "lic": "Public domain",
+   "license": ""
+  }
+ ]
+}

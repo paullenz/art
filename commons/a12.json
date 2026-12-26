@@ -1,0 +1,47 @@
+{
+ "artist": "Q102272",
+ "works": [
+  {
+   "id": "Q7232279",
+   "title": "Portrait of Isabella of Portugal",
+   "year": "1428",
+   "kind": "painting",
+   "museum": "",
+   "qualified": false,
+   "file": "Portrait of Isabella of Portugal van Eyck.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Portrait_of_Isabella_of_Portugal_van_Eyck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Isabella_of_Portugal_van_Eyck.jpg",
+   "by": "Jan van Eyck",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q107438399",
+   "title": "Virgin at the fountain",
+   "year": "1450",
+   "kind": "painting",
+   "museum": "Gemäldegalerie",
+   "qualified": false,
+   "file": "Jan van Eyck, (Nachfolger) - Die Madonna am Springbrunnen, obj02556013.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jan_van_Eyck%2C_%28Nachfolger%29_-_Die_Madonna_am_Springbrunnen%2C_obj02556013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck,_(Nachfolger)_-_Die_Madonna_am_Springbrunnen,_obj02556013.jpg",
+   "by": "Follower of Jan van Eyck",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q107438433",
+   "title": "Portrait of a woman",
+   "year": "1550",
+   "kind": "painting",
+   "museum": "Gemäldegalerie",
+   "qualified": false,
+   "file": "Van Eyck (Nachfolger) - Bonne d'Artois, Herzogin von Burgund, Inventar-Nr. 528C.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Van_Eyck_%28Nachfolger%29_-_Bonne_d%27Artois%2C_Herzogin_von_Burgund%2C_Inventar-Nr._528C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Van_Eyck_(Nachfolger)_-_Bonne_d%27Artois,_Herzogin_von_Burgund,_Inventar-Nr._528C.jpg",
+   "by": "Jan van Eyck",
+   "lic": "CC BY-SA 4.0",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ]
+}

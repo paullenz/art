@@ -1,0 +1,61 @@
+{
+ "artist": "Q5811",
+ "works": [
+  {
+   "id": "Q3999092",
+   "title": "Carnesecchi Triptych",
+   "year": "1423",
+   "kind": "painting",
+   "museum": "Museo diocesano di Santo Stefano al Ponte",
+   "qualified": false,
+   "file": "Masolino, trittico carnesecchi, opera trafugata nel 1923.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Masolino%2C_trittico_carnesecchi%2C_opera_trafugata_nel_1923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Masolino,_trittico_carnesecchi,_opera_trafugata_nel_1923.jpg",
+   "by": "Masolino da Panicale",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3842642",
+   "title": "Madonna Casini",
+   "year": "1426",
+   "kind": "painting",
+   "museum": "Uffizi Gallery",
+   "qualified": false,
+   "file": "Masaccio, Madonna-del-Solletico.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Masaccio%2C_Madonna-del-Solletico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Masaccio,_Madonna-del-Solletico.jpg",
+   "by": "Masaccio",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3948660",
+   "title": "Saint Augustine",
+   "year": "1426",
+   "kind": "painting",
+   "museum": "Gemäldegalerie",
+   "qualified": false,
+   "file": "Masaccio (1401 - 1428) - St. August - 58D-2 - Gemäldegalerie.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Masaccio_%281401_-_1428%29_-_St._August_-_58D-2_-_Gem%C3%A4ldegalerie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Masaccio_(1401_-_1428)_-_St._August_-_58D-2_-_Gem%C3%A4ldegalerie.jpg",
+   "by": "Masaccio",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3947289",
+   "title": "Saint Jerome",
+   "year": "1426",
+   "kind": "painting",
+   "museum": "Gemäldegalerie",
+   "qualified": false,
+   "file": "Masaccio (1401 - 1428) - St. Jerome - 58D-1 - Gemäldegalerie.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/09/Masaccio_%281401_-_1428%29_-_St._Jerome_-_58D-1_-_Gem%C3%A4ldegalerie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Masaccio_(1401_-_1428)_-_St._Jerome_-_58D-1_-_Gem%C3%A4ldegalerie.jpg",
+   "by": "Masaccio",
+   "lic": "Public domain",
+   "license": ""
+  }
+ ]
+}

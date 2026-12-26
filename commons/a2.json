@@ -1,0 +1,89 @@
+{
+ "artist": "Q7814",
+ "works": [
+  {
+   "id": "Q3185885",
+   "title": "Joseph in the well",
+   "year": "1291",
+   "kind": "painting",
+   "museum": "Basilica of San Francesco d'Assisi",
+   "qualified": false,
+   "file": "Maestro di isacco, giuseppe venduto dai fratelli 2.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/31/Maestro_di_isacco%2C_giuseppe_venduto_dai_fratelli_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Maestro_di_isacco,_giuseppe_venduto_dai_fratelli_2.jpg",
+   "by": "Giotto",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q952482",
+   "title": "Resurrection",
+   "year": "1291",
+   "kind": "fresco",
+   "museum": "Basilica of San Francesco d'Assisi",
+   "qualified": false,
+   "file": "Giotto (attr.), resurrezione.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Giotto_%28attr.%29%2C_resurrezione.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Giotto_(attr.),_resurrezione.jpg",
+   "by": "Giotto",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3454669",
+   "title": "Christ blessing",
+   "year": "1301",
+   "kind": "painting",
+   "museum": "",
+   "qualified": false,
+   "file": "Giotto, redentore, cimasa della croce di rimini.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Giotto%2C_redentore%2C_cimasa_della_croce_di_rimini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Giotto,_redentore,_cimasa_della_croce_di_rimini.jpg",
+   "by": "Giotto",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3966502",
+   "title": "Hope",
+   "year": "1306",
+   "kind": "fresco",
+   "museum": "Scrovegni Chapel",
+   "qualified": false,
+   "file": "Giotto - Scrovegni - -46- - Hope.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Giotto_-_Scrovegni_-_-46-_-_Hope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-46-_-_Hope.jpg",
+   "by": "Giotto",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3947484",
+   "title": "Saint Lawrence",
+   "year": "1320",
+   "kind": "painting",
+   "museum": "Abbots palace - Museum Jacquemart-André",
+   "qualified": false,
+   "file": "Giotto-st-lawrence-1320s-abbaye-royale-de-chaalis-musc3a9e-jacquemart-andrc3a9-paris.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/Giotto-st-lawrence-1320s-abbaye-royale-de-chaalis-musc3a9e-jacquemart-andrc3a9-paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Giotto-st-lawrence-1320s-abbaye-royale-de-chaalis-musc3a9e-jacquemart-andrc3a9-paris.jpg",
+   "by": "Giotto",
+   "lic": "Public domain",
+   "license": ""
+  },
+  {
+   "id": "Q3947257",
+   "title": "St. John the Evangelist",
+   "year": "1320",
+   "kind": "painting",
+   "museum": "Abbots palace - Museum Jacquemart-André",
+   "qualified": true,
+   "file": "Giotto - Saint Jean L'Evangéliste - Chaalis.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Giotto_-_Saint_Jean_L%27Evang%C3%A9liste_-_Chaalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Saint_Jean_L%27Evang%C3%A9liste_-_Chaalis.jpg",
+   "by": "Giotto",
+   "lic": "Public domain",
+   "license": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "artist": "Q15790",
+ "works": [
+  {
+   "id": "Q16574861",
+   "title": "Madonna with child",
+   "year": "1283",
+   "kind": "painting",
+   "museum": "Museum of Santa Verdiana",
+   "qualified": false,
+   "file": "Cimabue madonna castefliorentino.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cimabue_madonna_castefliorentino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "source": "https://commons.wikimedia.org/wiki/File:Cimabue_madonna_castefliorentino.jpg",
+   "by": "Cimabue",
+   "lic": "Public domain",
+   "license": ""
+  }
+ ]
+}
