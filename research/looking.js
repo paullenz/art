@@ -473,11 +473,11 @@ const lookingGuides={
  ]]
 }
 function guidedLooking(id){
- const [key,steps]=lookingGuides[id], w=W[key],[width,height]=artworkSize[key]
+ const [key,steps]=lookingGuides[id], w=W[key],[width,height]=W[key].size||artworkSize[key]
  return `<div class="guided" data-guide="${id}" role="group" aria-label="Guided looking">
  <small>Guided looking · ${w.title}</small>
  <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${w.title}" style="aspect-ratio:${Math.max(.82,width/height)}">
- <image width="${width}" height="${height}" href="${key}.webp"/>
+ <image width="${width}" height="${height}" href="${w.path||key+'.webp'}"/>
  <g fill="none"><path stroke="#28170d" stroke-width="4" vector-effect="non-scaling-stroke"/><path stroke="#ffed9d" stroke-width="2" vector-effect="non-scaling-stroke"/></g></svg>
  <div class="study-controls"><button data-move="-1" aria-label="Previous detail">←</button><b></b><button data-move="1" aria-label="Next detail">→</button><button data-mode="zoom" aria-pressed="false">Enlarge</button><button data-mode="hide" aria-pressed="false">Hide marks</button></div>
  <div aria-live="polite" class="study-caption"></div>
@@ -485,7 +485,7 @@ function guidedLooking(id){
 }
 function initLooking(root){
  if(!root)return
- const [key,steps]=lookingGuides[root.dataset.guide],[width,height]=artworkSize[key]
+ const [key,steps]=lookingGuides[root.dataset.guide],[width,height]=W[key].size||artworkSize[key]
  let i=0,zoom=false,hide=false
  const svg=root.querySelector('svg')
  function draw(){

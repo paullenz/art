@@ -20,7 +20,7 @@ function archiveShell(id,standalone=false){
  const a=entry(id)
  return `<div class="archive" id="archive"><small>Wikimedia Commons · Study collection</small>
  <h2>${a&&!standalone?'More works associated with '+a.title:'Browse the wider collection'}</h2>
- <p class="hint">Selected from Wikidata records with images on Commons. Dates are approximate. The catalogue includes studies, details and related versions. Attributions can change. Check the linked records before citing a work.</p>
+ <p class="hint">Selected from Wikidata records with images on Commons. Catalogue dates are approximate and may refer to a building or a later copy. The catalogue includes studies, details and related versions. Attributions can change. Check the linked records before citing a work.</p>
  <div class="row">
  <input type="search" aria-label="Search the wider collection" placeholder="Search titles, museums or artists">
  <select aria-label="Filter by type"><option value="">All types</option></select>
