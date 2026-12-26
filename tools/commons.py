@@ -58,6 +58,7 @@ def catalogue(i,a):
         batch=read('https://commons.wikimedia.org/w/api.php',dict(action='query',prop='imageinfo',iiprop='url|extmetadata|size',iiextmetadatafilter='Artist|Credit|LicenseShortName|LicenseUrl|Attribution|Restrictions',iiurlwidth=500,titles='|'.join('File:'+x for x in chunk),format='json',formatversion=2))
         for p in batch['query']['pages']:
             name=p['title'][5:]
+            if j==0 and len(results)<2: print(name[:80],name in files,str(p.get('imageinfo',[]))[:900],flush=True)
             if name not in files or not p.get('imageinfo'):continue
             info=p['imageinfo'][0]
             meta=info.get('extmetadata',{})
@@ -73,7 +74,8 @@ def catalogue(i,a):
     target=out/(a['id']+'.json')
     if results and (not target.exists() or len(results)>=len(json.loads(target.read_text())['works'])):
         target.write_text(json.dumps(dict(artist=qid,works=results),ensure_ascii=False,indent=1)+'\n')
-for i,a in enumerate(A):
+for i in [6,1]:
+    a=A[i]
     try:catalogue(i,a)
     except Exception as err: print('Could not process',a['title'],str(err)[:180],flush=True)
     time.sleep(1)
