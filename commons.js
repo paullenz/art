@@ -20,7 +20,7 @@ function archiveShell(id,standalone=false){
  const a=entry(id)
  return `<div class="archive" id="archive"><small>Wikimedia Commons · Study collection</small>
  <h2>${a&&!standalone?'More works associated with '+a.title:'Browse the wider collection'}</h2>
- <p class="hint">Selected from Wikidata records with images on Commons. Catalogue dates are approximate and may refer to a building or a later copy. The catalogue includes studies, details and related versions. Attributions can change. Check the linked records before citing a work.</p>
+ <p class="hint">Drawn from Wikidata, Wikimedia Commons artist galleries and the English Wikipedia list of works by Titian. Titles and dates follow catalogue descriptions. Association with an artist does not guarantee authorship. Catalogue dates are approximate and may refer to a building or a later copy. The catalogue includes studies, details and related versions. Attributions can change. Check the linked records before citing a work.</p>
  <div class="row">
  <input type="search" aria-label="Search the wider collection" placeholder="Search titles, museums or artists">
  <select aria-label="Filter by type"><option value="">All types</option></select>
@@ -94,7 +94,7 @@ function archiveCard(w,list,index){
  card.innerHTML=`<button class="art-open" aria-label="Enlarge ${title}"><img loading="lazy" decoding="async" alt="${title}"></button>
  <small>${link(w.aid,w.artist)}${w.qualified?' · Qualified attribution':''}</small>
  <h3>${title}</h3><p class="hint">${detail}</p>
- <div class="credit">${sourceLink(w.source,'Original on Commons')} · ${sourceLink('https://www.wikidata.org/wiki/'+w.id,'Object record')}</div>
+ <div class="credit">${sourceLink(w.source,'Original on Commons')}${w.id?' · '+sourceLink('https://www.wikidata.org/wiki/'+w.id,'Object record'):''}</div>
  <details><summary>Image credit · ${htmlText(w.lic)}</summary>${htmlText(w.by)} · ${sourceLink(w.license,w.lic)}</details>`
  const pic=card.querySelector('img')
  pic.onerror=()=>{card.querySelector('.art-open').outerHTML=`<div class="art-fallback">${sourceLink(w.source,'View image at Commons')}</div>`}

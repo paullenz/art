@@ -1,0 +1,1326 @@
+// Venice and the Veneto. Keep existing notebook and comparison IDs stable.
+A.push(...[
+ {
+  "id": "a29",
+  "title": "Giorgione",
+  "life": "c. 1473–1510",
+  "city": "Castelfranco Veneto",
+  "year": 1508,
+  "kind": "Artist",
+  "link": "https://www.nationalgallery.org.uk/artists/giorgione",
+  "wiki": "Giorgione",
+  "im": "29_3",
+  "keys": [
+   "29_3",
+   "29_7",
+   "29_1",
+   "29_4",
+   "29_11"
+  ],
+  "ev": [
+   [
+    "1506",
+    "Laura bears a dated inscription on the reverse"
+   ],
+   [
+    "1508",
+    "Works on the Fondaco dei Tedeschi"
+   ],
+   [
+    "1510",
+    "Dies during an outbreak of plague"
+   ],
+   [
+    "1530",
+    "Michiel records The Tempest in Venice"
+   ]
+  ],
+  "p": "A few weeks after Giorgione died, one of the most formidable collectors in Italy tried to buy a nocturnal scene by him. Her agent found two. Neither owner would sell.",
+  "q": "Begin with the two conspicuously broken columns in The Tempest. How much of a ruin would you have to see before you felt entitled to invent a disaster?",
+  "r": "Now look at the thin bridge. Someone who lived here could walk from one side of the picture to the other. Can you find the route?"
+ },
+ {
+  "id": "a30",
+  "title": "Titian",
+  "life": "c. 1488/90–1576",
+  "city": "Venice",
+  "year": 1518,
+  "kind": "Artist",
+  "link": "https://www.nationalgallery.org.uk/artists/titian",
+  "wiki": "Titian",
+  "im": "30_9",
+  "keys": [
+   "30_9",
+   "30_7",
+   "30_4",
+   "30_20",
+   "30_16"
+  ],
+  "ev": [
+   [
+    "1508",
+    "Works alongside Giorgione at the Fondaco"
+   ],
+   [
+    "1518",
+    "Assumption unveiled at the Frari"
+   ],
+   [
+    "1525",
+    "Marries Cecilia"
+   ],
+   [
+    "1530",
+    "Cecilia dies"
+   ],
+   [
+    "1548",
+    "Paints Charles V in Augsburg"
+   ],
+   [
+    "1576",
+    "Dies in Venice"
+   ]
+  ],
+  "p": "A boy sent down from the mountains to learn a trade in Venice lived long enough to paint an emperor, his son and the pope who crowned the emperor.",
+  "q": "Try following the blue from Ariadne’s skirt into the sky. At what point does a rich piece of cloth begin to look like an opening through the picture?",
+  "r": "Then follow the red cloth behind the airborne god. Work out where he will land. How much room has the painter left for the encounter?"
+ },
+ {
+  "id": "a31",
+  "title": "Sebastiano del Piombo",
+  "life": "c. 1485–1547",
+  "city": "Venice and Rome",
+  "year": 1519,
+  "kind": "Artist",
+  "link": "https://www.nationalgallery.org.uk/artists/sebastiano-del-piombo",
+  "wiki": "Sebastiano_del_Piombo",
+  "im": "31_10",
+  "keys": [
+   "31_10",
+   "31_1",
+   "31_27",
+   "31_28"
+  ],
+  "ev": [
+   [
+    "1511",
+    "Moves to Rome to work for Agostino Chigi"
+   ],
+   [
+    "1517",
+    "Begins The Raising of Lazarus"
+   ],
+   [
+    "1527",
+    "Sack of Rome interrupts his career"
+   ],
+   [
+    "1531",
+    "Secures office at the papal seal"
+   ],
+   [
+    "1547",
+    "Dies in Rome"
+   ]
+  ],
+  "p": "One of the most famous collaborations in Italian painting survives in the shape of a man trying to get his leg out of a bandage.",
+  "q": "Find the man unwrapping Lazarus. Which of the two seems to be doing the heavier work? Now find the first person who appears to have noticed the smell.",
+  "r": "Stand back and follow Christ’s pointing arm. How many heads and hands intervene before you reach the person he is addressing?"
+ },
+ {
+  "id": "a32",
+  "title": "Lorenzo Lotto",
+  "life": "c. 1480–1556/57",
+  "city": "Venice, Bergamo and the Marches",
+  "year": 1527,
+  "kind": "Artist",
+  "link": "https://www.nationalgallery.org.uk/artists/lorenzo-lotto",
+  "wiki": "Lorenzo_Lotto",
+  "im": "32_7",
+  "keys": [
+   "32_7",
+   "32_3",
+   "32_10",
+   "32_5"
+  ],
+  "ev": [
+   [
+    "1503",
+    "Documented in Treviso"
+   ],
+   [
+    "1509",
+    "Paid for work at the Vatican"
+   ],
+   [
+    "1513",
+    "Wins the Martinengo commission in Bergamo"
+   ],
+   [
+    "1527",
+    "Paints Andrea Odoni"
+   ],
+   [
+    "1538",
+    "Begins his surviving account book"
+   ],
+   [
+    "1554",
+    "Joins the Holy House at Loreto as an oblate"
+   ]
+  ],
+  "p": "Andrea Odoni has quite a collection of sculpture. Given the choice of what to do with his hands while having his portrait painted, he has elected to hold two more things.",
+  "q": "Look at the hand against the fur. Give your eye time to adjust to the darkness. Can you make out the small cross?",
+  "r": "Now follow the other arm. Is Odoni asking for your opinion, inviting your admiration or proposing an exchange? Try the gesture yourself."
+ },
+ {
+  "id": "a33",
+  "title": "Tintoretto",
+  "life": "1518/19–1594",
+  "city": "Venice",
+  "year": 1548,
+  "kind": "Artist",
+  "link": "https://www.scuolagrandesanrocco.org/en/tintoretto/",
+  "wiki": "Tintoretto",
+  "im": "33_3",
+  "keys": [
+   "33_3",
+   "33_5",
+   "33_4",
+   "33_13",
+   "33_2"
+  ],
+  "ev": [
+   [
+    "1539",
+    "Independent painter in Venice"
+   ],
+   [
+    "1548",
+    "Miracle of the Slave for the Scuola Grande di San Marco"
+   ],
+   [
+    "1564",
+    "Offers Saint Roch in Glory to San Rocco"
+   ],
+   [
+    "1565",
+    "Paints the Crucifixion there"
+   ],
+   [
+    "1594",
+    "Dies in Venice"
+   ]
+  ],
+  "p": "A man lies naked on the ground. The instruments intended to maim him have broken. Directly above him another man is hurtling towards the pavement head first.",
+  "q": "Start at the very back of the crowd and find a place where you could see what is happening. Who has already taken it?",
+  "r": "Look for the executioner showing the damaged implement to his superior. Whose testimony would you trust if the saint above the crowd were invisible?"
+ },
+ {
+  "id": "a34",
+  "title": "Paolo Veronese",
+  "life": "1528–1588",
+  "city": "Verona and Venice",
+  "year": 1573,
+  "kind": "Artist",
+  "link": "https://www.nationalgallery.org.uk/artists/paolo-veronese",
+  "wiki": "Paolo_Veronese",
+  "im": "34_8",
+  "keys": [
+   "34_8",
+   "34_7",
+   "34_2",
+   "34_4"
+  ],
+  "ev": [
+   [
+    "1553",
+    "Works on the Doge’s Palace"
+   ],
+   [
+    "1550s",
+    "Begins his long association with San Sebastiano"
+   ],
+   [
+    "1563",
+    "Completes The Wedding at Cana"
+   ],
+   [
+    "1566",
+    "Marries Elena Badile"
+   ],
+   [
+    "1573",
+    "Questioned by the Venetian Holy Office"
+   ],
+   [
+    "1588",
+    "Dies in Venice"
+   ]
+  ],
+  "p": "On a July day in 1573 a painter had to explain why, at the Last Supper, one of the servants appeared to be suffering from a nosebleed.",
+  "q": "Try looking at the banquet through the middle arch alone. Then let your eyes travel down the two staircases. How far does the jurisdiction of a sacred story extend?",
+  "r": "In The Wedding at Cana try to identify the bridal couple without consulting a key. What made you settle on those two?"
+ }
+]);
+T.push(...[
+ {
+  "id": "t25",
+  "title": "Venice and the art of colour",
+  "kind": "Movement",
+  "year": 1557,
+  "im": "30_4",
+  "link": "https://www.nationalgallery.org.uk/media/16259/vol-34-essay-1-2013.pdf#page=22",
+  "p": "How much thinking can a painter do with a loaded brush? In 1557 a Venetian writer took up the cause of colour in a dispute over who could claim to have perfected Italian painting.",
+  "q": "Begin with the sleeve. Decide how many different blues you can distinguish before you try giving any of them a name.",
+  "r": "Compare an altarpiece on wooden panels, a façade painted on plaster and a banquet on canvas. What determined the choice of surface?"
+ },
+ {
+  "id": "t26",
+  "title": "Who paid for Venice’s pictures?",
+  "kind": "History",
+  "year": 1576,
+  "im": "30_16",
+  "link": "https://smarthistory.org/titian-and-jacopo-palma-il-giovane-pieta/",
+  "p": "At the end of his life Titian wanted something from the friars of the Frari. What could a painter offer in exchange for a grave?",
+  "q": "Follow five kinds of patron from a private house to a meeting room, a monastery, a royal collection and a burial chapel.",
+  "r": "Look low down on the right for the two very small men kneeling before a picture."
+ }
+]);
+Object.assign(W,{
+ "29_3": {
+  "id": "29_3",
+  "title": "The Tempest",
+  "a": 29,
+  "year": 1508,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Giorgione%2C_The_tempest.jpg",
+  "path": "plates/29_3.jpg",
+  "size": [
+   1280,
+   1431
+  ]
+ },
+ "29_7": {
+  "id": "29_7",
+  "title": "Castelfranco Madonna",
+  "a": 29,
+  "year": 1505,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Giorgione_-_Pala_di_Castelfranco.jpg",
+  "path": "plates/29_7.jpg",
+  "size": [
+   1089,
+   1500
+  ]
+ },
+ "29_1": {
+  "id": "29_1",
+  "title": "Laura",
+  "a": 29,
+  "year": 1506,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Giorgione_-_Young_Woman_%28%E2%80%9CLaura%E2%80%9D%29_-_Google_Art_Project.jpg",
+  "path": "plates/29_1.jpg",
+  "size": [
+   1237,
+   1500
+  ]
+ },
+ "29_4": {
+  "id": "29_4",
+  "title": "The Three Philosophers",
+  "a": 29,
+  "year": 1509,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Giorgione_029b.jpg",
+  "path": "plates/29_4.jpg",
+  "size": [
+   1280,
+   1091
+  ]
+ },
+ "29_11": {
+  "id": "29_11",
+  "title": "Old Woman",
+  "a": 29,
+  "year": 1508,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Col_tempo_by_Giorgione.jpg",
+  "path": "plates/29_11.jpg",
+  "size": [
+   1280,
+   1479
+  ]
+ },
+ "30_9": {
+  "id": "30_9",
+  "title": "Bacchus and Ariadne",
+  "a": 30,
+  "year": 1522,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Titian_Bacchus_and_Ariadne.jpg",
+  "path": "plates/30_9.jpg",
+  "size": [
+   1280,
+   1158
+  ]
+ },
+ "30_7": {
+  "id": "30_7",
+  "title": "Assumption of the Virgin",
+  "a": 30,
+  "year": 1518,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Tizian_041.jpg",
+  "path": "plates/30_7.jpg",
+  "size": [
+   815,
+   1500
+  ]
+ },
+ "30_4": {
+  "id": "30_4",
+  "title": "A Man with a Quilted Sleeve",
+  "a": 30,
+  "year": 1510,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Titian_-_Portrait_of_a_man_with_a_quilted_sleeve.jpg",
+  "path": "plates/30_4.jpg",
+  "size": [
+   1235,
+   1500
+  ]
+ },
+ "30_20": {
+  "id": "30_20",
+  "title": "Diana and Actaeon",
+  "a": 30,
+  "year": 1559,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Titian_-_Diana_and_Actaeon_-_Google_Art_Project.jpg",
+  "path": "plates/30_20.jpg",
+  "size": [
+   1280,
+   1173
+  ]
+ },
+ "30_16": {
+  "id": "30_16",
+  "title": "Pietà • completed by Palma Giovane",
+  "a": 30,
+  "year": 1576,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Accademia_-_Piet%C3%A0_by_Titian.jpg",
+  "path": "plates/30_16.jpg",
+  "size": [
+   1280,
+   1295
+  ]
+ },
+ "31_10": {
+  "id": "31_10",
+  "title": "The Raising of Lazarus",
+  "a": 31,
+  "year": 1519,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Sebastiano_del_Piombo%2C_The_Raising_of_Lazarus.jpg",
+  "path": "plates/31_10.jpg",
+  "size": [
+   1130,
+   1500
+  ]
+ },
+ "31_1": {
+  "id": "31_1",
+  "title": "The Judgement of Solomon",
+  "a": 31,
+  "year": 1509,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Sebastiano_del_Piombo_-_The_Judgment_of_Solomon_-_WGA21124.jpg",
+  "path": "plates/31_1.jpg",
+  "size": [
+   1280,
+   817
+  ]
+ },
+ "31_27": {
+  "id": "31_27",
+  "title": "Clement VII on slate",
+  "a": 31,
+  "year": 1531,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Del_Piombo_Clement.jpg",
+  "path": "plates/31_27.jpg",
+  "size": [
+   975,
+   1500
+  ]
+ },
+ "31_28": {
+  "id": "31_28",
+  "title": "Christ Carrying the Cross",
+  "a": 31,
+  "year": 1514,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Piombo_cristo_cruz_prado.jpg",
+  "path": "plates/31_28.jpg",
+  "size": [
+   1248,
+   1500
+  ]
+ },
+ "32_7": {
+  "id": "32_7",
+  "title": "Andrea Odoni",
+  "a": 32,
+  "year": 1527,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Lorenzo_Lotto_-_Andrea_Odoni_%281488-1545%29_-_Google_Art_Project.jpg",
+  "path": "plates/32_7.jpg",
+  "size": [
+   1280,
+   1144
+  ]
+ },
+ "32_3": {
+  "id": "32_3",
+  "title": "Adoration of the Child",
+  "a": 32,
+  "year": 1508,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Lotto_Adoration_of_the_Child.jpg",
+  "path": "plates/32_3.jpg",
+  "size": [
+   1079,
+   1500
+  ]
+ },
+ "32_10": {
+  "id": "32_10",
+  "title": "Brother Gregorio Belo of Vicenza",
+  "a": 32,
+  "year": 1547,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Lorenzo_Lotto_043.jpg",
+  "path": "plates/32_10.jpg",
+  "size": [
+   1207,
+   1500
+  ]
+ },
+ "32_5": {
+  "id": "32_5",
+  "title": "Portrait of a Young Man",
+  "a": 32,
+  "year": 1526,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Lorenzo_Lotto_051.jpg",
+  "path": "plates/32_5.jpg",
+  "size": [
+   1268,
+   1500
+  ]
+ },
+ "33_3": {
+  "id": "33_3",
+  "title": "Miracle of the Slave",
+  "a": 33,
+  "year": 1548,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Tintoretto_-_Miracle_of_the_Slave.jpg",
+  "path": "plates/33_3.jpg",
+  "size": [
+   1280,
+   998
+  ]
+ },
+ "33_5": {
+  "id": "33_5",
+  "title": "Saint Roch in Glory",
+  "a": 33,
+  "year": 1564,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Jacopo_Tintoretto_-_The_Apotheosis_of_St_Roch_-_WGA22492.jpg",
+  "path": "plates/33_5.jpg",
+  "size": [
+   999,
+   820
+  ]
+ },
+ "33_4": {
+  "id": "33_4",
+  "title": "Saint Mark’s Body Brought to Venice",
+  "a": 33,
+  "year": 1564,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Jacopo_Tintoretto_-_St_Mark%27s_Body_Brought_to_Venice.jpg",
+  "path": "plates/33_4.jpg",
+  "size": [
+   1206,
+   1500
+  ]
+ },
+ "33_13": {
+  "id": "33_13",
+  "title": "The Last Supper",
+  "a": 33,
+  "year": 1594,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg",
+  "path": "plates/33_13.jpg",
+  "size": [
+   1280,
+   814
+  ]
+ },
+ "33_2": {
+  "id": "33_2",
+  "title": "Self-Portrait as a Young Man",
+  "a": 33,
+  "year": 1548,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Tintoretto_-_Self-Portrait_as_a_Young_Man.jpg",
+  "path": "plates/33_2.jpg",
+  "size": [
+   1174,
+   1500
+  ]
+ },
+ "34_8": {
+  "id": "34_8",
+  "title": "Feast in the House of Levi",
+  "a": 34,
+  "year": 1573,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_%28edited_2%29.jpg",
+  "path": "plates/34_8.jpg",
+  "size": [
+   1500,
+   629
+  ]
+ },
+ "34_7": {
+  "id": "34_7",
+  "title": "The Wedding at Cana",
+  "a": 34,
+  "year": 1563,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Paolo_Veronese_008.jpg",
+  "path": "plates/34_7.jpg",
+  "size": [
+   1280,
+   870
+  ]
+ },
+ "34_2": {
+  "id": "34_2",
+  "title": "The Family of Darius before Alexander",
+  "a": 34,
+  "year": 1567,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Paolo_Veronese_-_The_Family_of_Darius_before_Alexander_-_Google_Art_Project.jpg",
+  "path": "plates/34_2.jpg",
+  "size": [
+   1500,
+   728
+  ]
+ },
+ "34_4": {
+  "id": "34_4",
+  "title": "The Conversion of Mary Magdalene",
+  "a": 34,
+  "year": 1548,
+  "credit": "Public-domain artwork • Wikimedia Commons",
+  "file": "Paolo_Veronese%2C_The_Conversion_of_Mary_Magdalene.jpg",
+  "path": "plates/34_4.jpg",
+  "size": [
+   1500,
+   1079
+  ]
+ }
+});
+Object.assign(library.sources,{
+ "night": [
+  "Treccani · Giorgio da Castelfranco and the surviving documents",
+  "https://www.treccani.it/enciclopedia/giorgio-da-castelfranco-detto-giorgione_%28Dizionario-Biografico%29/"
+ ],
+ "xray": [
+  "The Tempest · X-radiograph",
+  "https://commons.wikimedia.org/wiki/File%3AX-radiograph_of_The_Tempest_by_Giorgione.jpg"
+ ],
+ "storm": [
+  "Gallerie dell’Accademia · La tempesta",
+  "https://www.gallerieaccademia.it/opera/la-tempesta/"
+ ],
+ "cadore": [
+  "Fondazione Centro Studi Tiziano e Cadore · Life and family",
+  "https://www.tizianovecellio.it/tiziano/?lang=en"
+ ],
+ "bac": [
+  "National Gallery · Bacchus and Ariadne",
+  "https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne"
+ ],
+ "pieta": [
+  "Smarthistory · Titian and Palma Giovane",
+  "https://smarthistory.org/titian-and-jacopo-palma-il-giovane-pieta/"
+ ],
+ "diana": [
+  "Smarthistory · Diana and Actaeon",
+  "https://smarthistory.org/titian-diana-and-actaeon/"
+ ],
+ "frari": [
+  "Smarthistory · The Frari altarpiece",
+  "https://smarthistory.org/titian-assumption-of-the-virgin/"
+ ],
+ "seal": [
+  "Museo Thyssen-Bornemisza · Sebastiano in Rome",
+  "https://www.museothyssen.org/en/collection/artists/sebastiano-piombo"
+ ],
+ "lazarus": [
+  "National Gallery · The Raising of Lazarus",
+  "https://www.nationalgallery.org.uk/paintings/sebastiano-del-piombo-incorporating-designs-by-michelangelo-the-raising-of-lazarus"
+ ],
+ "partner": [
+  "National Gallery · Michelangelo and Sebastiano",
+  "https://www.nationalgallery.org.uk/exhibitions/past/the-credit-suisse-exhibition-michelangelo-sebastiano/michelangelo-sebastiano-in-focus?viewPage=4"
+ ],
+ "odo": [
+  "Royal Collection · Andrea Odoni",
+  "https://www.rct.uk/collection/stories/highlight-paintings-at-buckingham-palace/andrea-odoni"
+ ],
+ "lotto": [
+  "Museo Thyssen-Bornemisza · Lotto and his letters",
+  "https://www.museothyssen.org/en/collection/artists/lotto-lorenzo"
+ ],
+ "accounts": [
+  "Museo del Prado · Lorenzo Lotto portraits",
+  "https://www.fbbva.es/wp-content/uploads/2018/06/Press_release_exhibition_Prado_Museum_Lorenzo_Lotto.pdf#page=7"
+ ],
+ "robe": [
+  "Scuola Grande di San Rocco · Life of Tintoretto",
+  "https://www.scuolagrandesanrocco.org/en/tintoretto/"
+ ],
+ "mark": [
+  "National Gallery of Art · Legends of Saint Mark",
+  "https://www.nga.gov/stories/videos/tintoretto-legends-st-mark-scuola-grande-di-san-marco"
+ ],
+ "roc": [
+  "Scuola Grande di San Rocco · The competition",
+  "https://www.scuolagrandesanrocco.org/en/tintoretto/sala-dellalbergo/"
+ ],
+ "chrono": [
+  "Palazzo Ducale · Tintoretto family chronology",
+  "https://archivio-palazzoducale.visitmuve.it/wp-content/uploads/2018/02/Cronologia-Tintoretto.pdf#page=2"
+ ],
+ "lev": [
+  "Smarthistory · The painting and the 1573 hearing",
+  "https://smarthistory.org/paolo-veronese-feast-in-the-house-of-levi"
+ ],
+ "family": [
+  "Università di Verona · The Caliari workshop",
+  "https://iris.univr.it/handle/11562/412140"
+ ],
+ "tech": [
+  "National Gallery Technical Bulletin · Titian before 1540",
+  "https://www.nationalgallery.org.uk/media/16259/vol-34-essay-1-2013.pdf#page=22"
+ ],
+ "darius": [
+  "National Gallery · The Family of Darius",
+  "https://www.nationalgallery.org.uk/paintings/paolo-veronese-the-family-of-darius-before-alexander"
+ ],
+ "ng29": [
+  "National Gallery · Giorgione",
+  "https://www.nationalgallery.org.uk/artists/giorgione"
+ ],
+ "ng30": [
+  "National Gallery · Titian",
+  "https://www.nationalgallery.org.uk/artists/titian"
+ ],
+ "ng31": [
+  "National Gallery · Sebastiano del Piombo",
+  "https://www.nationalgallery.org.uk/artists/sebastiano-del-piombo"
+ ],
+ "ng32": [
+  "National Gallery · Lorenzo Lotto",
+  "https://www.nationalgallery.org.uk/artists/lorenzo-lotto"
+ ],
+ "ng33": [
+  "National Gallery · Tintoretto",
+  "https://www.scuolagrandesanrocco.org/en/tintoretto/"
+ ],
+ "ng34": [
+  "National Gallery · Paolo Veronese",
+  "https://www.nationalgallery.org.uk/artists/paolo-veronese"
+ ]
+});
+Object.assign(library.chapters,{
+ "a29": {
+  "shop": "Giovanni Bellini’s shop is the traditional setting for his education, although the evidence is thin. Titian shared the Fondaco project. Sebastiano del Piombo absorbed much of the handling of light we associate with Giorgione.",
+  "refs": [
+   "ng29",
+   "night",
+   "storm",
+   "xray"
+  ],
+  "lines": [
+   "#The picture no one would sell",
+   "In October 1510 Isabella d’Este wrote from Mantua to her Venetian agent, Taddeo Albano. She had heard of the death of a painter from Castelfranco. Somewhere among his effects, she understood, there should be a particularly beautiful picture of a night scene. Would Albano please see about getting it for her? She was prepared to have it valued by people who knew what they were talking about.",
+   "An inventory of the contents of a dead man’s room would have made a convenient beginning for a modern biography of Giorgione. What we have instead is the result of a small, unsuccessful shopping expedition. When Albano replied, he knew of two pictures answering to the description. One belonged to Taddeo Contarini, the other to Vittorio Beccaro. Each owner had had his picture made to his own liking. Neither was prepared to part with it.",
+   "That last detail is worth keeping in mind when trying to decipher The Tempest. Two men in the same small city had been able to go to the same painter for a nocturnal picture and come away with something sufficiently personal to make the offer of money from the Marchioness of Mantua quite uninteresting.",
+   "^night",
+   "#A town behind a throne",
+   "Giorgio came from Castelfranco, a walled town on the Venetian mainland. Even his year of birth is uncertain. Stories about his parentage, his musical accomplishments and his love life have flourished in the space left by the records. The name by which we know him is an augmentative, something like Big George. There is considerably more to go on if we begin with the family of a client.",
+   "!29_7",
+   "Tuzio Costanzo was a soldier whose career had taken him from the eastern Mediterranean into Venetian service. His son Matteo died young. In the family chapel in Castelfranco the memorial to Matteo and Giorgione’s altarpiece belonged to the same small space. You can still see the family arms on the front of the great block beneath the Virgin.",
+   "Look at the distance between the two saints. A visitor could walk between them, cross the tiled floor and come up against that block. Now try to find a way of getting from there to the Virgin. Giorgione has raised her to an extraordinary height. Even the red screen which cuts off the view of the country comes nowhere near the top of her throne.",
+   "The effect becomes stranger when you follow her eyes. The tilt of her head invites you to look down again, towards the level at which the family had buried its son. Whether or not you accept a precise identification of the armoured saint, you can recover something of the work the picture did in that room.",
+   "#A name and a branch of laurel",
+   "!29_1",
+   "An inscription on the back of the portrait called Laura supplies a date in June 1506, names Giorgio of Castelfranco and describes him in relation to Vincenzo Catena. The word usually translated as colleague has had to carry a considerable weight of speculation about workshop arrangements. It is at least contemporary evidence that someone thought the association worth recording.",
+   "On the front a woman draws open a fur-lined garment. Behind her head individual laurel leaves catch the light. In Italian the word for laurel, lauro, makes a tempting pun. There is a further temptation to bring in Petrarch, whose poems about Laura circulated in beautifully printed Venetian editions. Neither association gives us a surname or an address.",
+   "Try covering the leaves. A very precise piece of information survives. You can tell which surface of the fur would be warm against the skin. Now cover the hand. It becomes decidedly harder to decide whether the woman is in the act of uncovering herself or drawing the garment round her.",
+   "#A public painter in a trading city",
+   "In 1508 a dispute over the valuation of his frescoes puts Giorgione on the exterior of the Fondaco dei Tedeschi, the headquarters of German merchants near the Rialto. Titian worked on the building too. Imagine the contrast in the audiences for the two jobs. Someone had to take Laura off the wall and turn her round to read the inscription. A boatload of strangers could see the façade.",
+   "Very little of that enormous public undertaking survives. The discrepancy matters. An artist whose reputation now rests on a handful of small, exceptionally private pictures was trusted with one of the most conspicuous surfaces in the commercial centre of Venice.",
+   "#The man at the left has changed",
+   "%",
+   "In 1530 Marcantonio Michiel saw The Tempest in the house of Gabriele Vendramin. He recorded a little landscape, a storm and two figures whom he understood as a soldier and a woman he described with the period term for a Romani woman. Those are one visitor’s identifications, twenty years after the painter’s death. Notice the order of his interests. He could perfectly well begin with the weather.",
+   "An X-radiograph revealed an earlier figure in the lower left, a seated woman near the water. A theory which depends on the man having been indispensable from the first brushstroke now has something rather awkward to explain. Equally, if a painter goes to the trouble of removing a figure, the replacement presumably matters to him.",
+   "^xray",
+   "Here is one small experiment. Decide which of the two people you would warn first if you could hear thunder. Then ask which is looking out in a direction that would allow them to see you. For a moment you have a place in the geography of this very elusive picture.",
+   "#A second hand at work",
+   "!29_4",
+   "Michiel also saw The Three Philosophers in the collection of Contarini, one of the two possessors of those elusive night scenes. He credited Giorgione with beginning it and Sebastiano with finishing it. Consider how much more difficult the business of identifying the style of a single master becomes when the owner of a picture was quite content to have two.",
+   "Compare the brightest patch of sky here with the fork of lightning. In each case a long interval of open country separates people close enough for us to touch from a distant world whose scale we have to work out for ourselves.",
+   "~29_3/29_4"
+  ]
+ },
+ "a30": {
+  "shop": "Early accounts take Titian through the shops of the mosaicist Sebastiano Zuccato and the Bellini family. His brother Francesco and his son Orazio both worked as painters. A family business could keep a composition in circulation for decades.",
+  "refs": [
+   "ng30",
+   "cadore",
+   "frari",
+   "bac",
+   "diana",
+   "pieta"
+  ],
+  "lines": [
+   "#Sending two boys to Venice",
+   "To reach the place where Titian was born from Venice you travel inland, up the valley of the Piave, until the mountains have closed in on either side. Timber made the journey downstream. The city needed extraordinary quantities of it, from the piles driven into the bed of the lagoon to the roof timbers of churches. Pieve di Cadore belonged to a world with strong commercial and political ties to the capital.",
+   "The Vecellio family had held positions of local responsibility for generations. Gregorio, Titian’s father, had a military career. The family sent two boys, Francesco and Tiziano, to Venice. Both became painters. The younger man’s celebrity has made it surprisingly easy to forget that a household deciding what to do with its sons could regard the trade as a reasonable prospect twice over.",
+   "Accounts of Tiziano’s education begin with Sebastiano Zuccato, a specialist in mosaic. In a mosaic workshop the colour of a cheek has to be decided piece by piece. A pink cube, a brown one and a little piece of gold can look absurdly separate at arm’s length. A good deal depends on the distance between the finished face and its eventual spectator.",
+   "^ng30",
+   "#An elbow at the window",
+   "The brothers Gentile and Giovanni Bellini figure in accounts of his subsequent training. Then, in the first decade of the new century, his work comes so close to Giorgione’s that the attribution of some of the most celebrated pictures of the period has swung between the two men.",
+   "!30_4",
+   "Here is a piece of apparently extravagant expenditure on a sleeve. Follow the seam through the shot blue fabric. The ridges catch a succession of lights, each slightly different. Lower down, the swelling elbow seems about to cross the stone parapet. Cover the sleeve and the man withdraws into the dark. Put it back and he has come close enough to inconvenience you.",
+   "Compare Laura. Both painters have given us someone turning towards us, with a piece of clothing caught up in the action. In one case a hand opens a garment. In the other almost the whole arm has been given over to an exhibition of what a painter can do with blue.",
+   "~29_1/30_4",
+   "#What an apostle could see",
+   "!30_7",
+   "In 1518 the great Assumption was unveiled above the high altar of Santa Maria Gloriosa dei Frari. From well down the nave the lower part of the painting reads as an agitation of limbs. Up close you discover how many quite different experiences of a single event are being reported. One man reaches. Another throws his head back. The backs of the apostles are peculiarly useful to anyone arriving late in church. They tell you where to look.",
+   "Try to follow the red through the painting without paying attention to the people wearing it. It takes you from the crowd to the Virgin and on towards the figure bending down to receive her. A colour which had been made to describe the particular stuff of a man’s sleeve can organise an event across nearly seven metres of panel.",
+   "#A duke waiting for his pictures",
+   "Alfonso d’Este was assembling a room of mythological pictures in Ferrara. Giovanni Bellini had delivered his Feast of the Gods. Other projects were interrupted by the deaths of the painters to whom the duke had applied. The extraordinary opportunity which opened up for Titian included the chance to alter the landscape in the older man’s painting as the room took shape.",
+   "!30_9",
+   "On the far left of Bacchus and Ariadne there is a ship small enough to disappear under a fingertip. It carries Theseus away. At the top of the canvas a ring of stars anticipates what will happen to Ariadne’s crown. In between, a young man has just abandoned his vehicle in mid-career. The picture gives you the end of one love affair, the beginning of another and a prospective view of eternity. Only the smallest fraction of a second is available for the central action.",
+   "^bac",
+   "#Cecilia, Pomponio, Orazio and Lavinia",
+   "In 1525 Titian married Cecilia, a woman from his own home district. They already had two boys, Pomponio and Orazio. Their daughter Lavinia was born around 1530, the year Cecilia died. Titian’s sister Orsa helped to run the household. Behind the steadily expanding list of patrons lay a domestic problem that would have been immediately recognisable to many of them. Who was going to bring up the children?",
+   "The careers of the two sons diverged. Pomponio went into the Church. Orazio became a close professional associate of his father. He could travel with him, help execute commissions and represent the interests of the shop. When an important customer wanted another version of a successful painting, the possession of the design, the availability of skilled help and the master’s willingness to intervene all had a value.",
+   "^cadore",
+   "#A king looking through a curtain",
+   "!30_20",
+   "For Philip II of Spain, Titian produced a group of paintings he called poesie, visual poems largely drawn from Ovid. In Diana and Actaeon, a hunter has blundered into a place where he is forbidden to look. His hand catches a curtain. Our view of the women bathing is rather better than his. In a room reserved for a king the question of who enjoyed the privilege of looking acquired a particular edge.",
+   "Actaeon will be turned into a stag and torn apart by his own dogs. Look for the skull high up on the right. The hunter has spent his life learning how to read traces left by animals. He has a matter of seconds in which to discover that this one concerns him.",
+   "#The little painting in the corner",
+   "!30_16",
+   "In old age Titian wanted a burial place in the Frari. The Pietà was bound up with negotiations over the site. In the bottom right corner, down where a donor might have left a small offering in a church, is a picture of two men praying to the Virgin and the dead Christ. They are usually identified as Titian and Orazio.",
+   "Both men died in 1576 as plague swept through Venice. Palma Giovane finished the painting and put the fact on record in an inscription. Look again at the little picture within the picture. The two men had made a living supplying other people with sacred images. Here they appear as customers.",
+   "^pieta"
+  ]
+ },
+ "a31": {
+  "shop": "His Venetian formation is clear, the identity of his master less so. Giorgione offers a close visual parallel. Drawings and correspondence establish Michelangelo’s involvement in his Roman career on much firmer ground.",
+  "refs": [
+   "ng31",
+   "seal",
+   "partner",
+   "lazarus"
+  ],
+  "lines": [
+   "#What became of the musician",
+   "The name on the gallery label records a job Sebastiano Luciani acquired when he was well into middle age. Piombo means lead. The office which entitled him to it came with an income, an association with the papal household and ample scope for his biographer Giorgio Vasari to complain about what financial security did to a painter’s appetite for work.",
+   "Vasari also tells us that the young Venetian was an accomplished player of the lute. We have little comparable information about his parents. Music offers one plausible explanation of how a young man could enter the houses of people able to commission a portrait. The story still leaves us with the question of who taught him to paint.",
+   "!31_1",
+   "In the unfinished Judgement of Solomon, try to find the point at which the architecture would cease to be useful to a judge. The steps elevate the king very satisfactorily. They also put a considerable distance between him and the women whose dispute over the living child he must settle. A painter raised among the enthroned Madonnas of Venice has a ready-made arrangement for the exercise of authority. Here its consequences are distinctly uncomfortable.",
+   "#A banker recruits in Venice",
+   "In 1511 Agostino Chigi brought Sebastiano to Rome. The Sienese banker had business interests extending deep into the commercial life of the papacy. At his villa beside the Tiber, now the Villa Farnesina, the painter encountered a magnificent practical difficulty. How would his work look beside Raphael’s?",
+   "Sebastiano’s enormous Polyphemus sits beside the exquisite Galatea painted by Raphael. In the ancient story the monstrous shepherd sings of his love for the sea nymph. Walk your eyes from one wall painting to the next and the lover’s inability to enter the world of the beloved becomes almost painfully literal. A change of painter does some of the work of the story.",
+   "^seal",
+   "#What came through the post",
+   "The friendship between Sebastiano and Michelangelo left an unusually rich paper trail. Drawings could be sent, discussed, adapted and worked up on a scale quite different from that of the sheet. Letters could carry useful intelligence about what a competitor was doing. Both forms of assistance mattered when Cardinal Giulio de’ Medici commissioned two enormous pictures for his cathedral at Narbonne.",
+   "Raphael undertook the Transfiguration. Sebastiano had the raising of Lazarus. In the Gospel of John the dead man’s sister Martha points out a very practical objection to opening the tomb. Her brother has been dead for four days. By now there will be a smell.",
+   "!31_10",
+   "Find the women behind the group on the right. A hand goes up towards a nose. Now move down to Lazarus. The knee comes forward, the torso twists away and a helper has to get the cloth clear of a limb that has suddenly begun to resist him. Michelangelo’s drawings help us follow the invention of that extraordinary figure. The spectator who recoils from the air around it makes the same miracle credible by a quite different means.",
+   "^lazarus",
+   "#The journey to France",
+   "The two paintings were seen together in Rome in 1520, around the time of Raphael’s death. Sebastiano’s travelled to Narbonne. The Transfiguration stayed in Rome. The competition so familiar from accounts of the Renaissance was consequently an experience denied to the congregation for whom the two pictures had been ordered.",
+   "Follow the Lazarus a little further and you arrive at the beginnings of a British institution. In 1824 the purchase of John Julius Angerstein’s collection formed the nucleus of the National Gallery in London. The number attached to Sebastiano’s painting is NG1.",
+   "#A face on stone",
+   "!31_27",
+   "Giulio de’ Medici became Clement VII. His reign included the Sack of Rome in 1527, when the pope took refuge in Castel Sant’Angelo. In 1531 he gave Sebastiano responsibility for the lead seals attached to papal documents. The former client had become his employer.",
+   "In this portrait the pope’s beard and the shadows around his eyes emerge from an exceptionally dark surface. The support is slate. Consider the difference between laying a light stroke over a dark stone and preserving the brightness of a white ground beneath a translucent film. A large part of the labour of making a face visible has changed direction.",
+   "!31_28",
+   "Compare the weight carried by Christ with the weight of the head in the papal portrait. Sebastiano could make the distance between a shoulder and the edge of a picture seem desperately inadequate. That gift survived the acquisition of a salary."
+  ]
+ },
+ "a32": {
+  "shop": "His early pictures show the importance of Giovanni Bellini. No secure apprenticeship contract settles the question. In Bergamo a particularly revealing partnership brought Lotto’s designs into the hands of the woodworker Giovan Francesco Capoferri.",
+  "refs": [
+   "ng32",
+   "lotto",
+   "odo",
+   "accounts"
+  ],
+  "lines": [
+   "#The collector receives a visitor",
+   "What is the proper way to take possession of an antiquity offered to you by a stranger? Reach out with both hands and you might find you have accepted a gift. Stand back and you risk giving offence. Lorenzo Lotto has placed Andrea Odoni’s visitor in a position of exquisite social uncertainty.",
+   "!32_7",
+   "Odoni was a merchant, the son of a family of Lombard origin established in Venice. His collection was famous enough for the indefatigable Marcantonio Michiel to make notes on it. In 1527, when the portrait was painted, Lotto had recently returned from years of working in Bergamo. One way of introducing himself to potential clients was to paint a man whose house they visited.",
+   "The small figure is generally identified as Diana of Ephesus, associated with the fertility of nature. In the other hand is a Christian cross. An argument about the relative claims of antiquity and faith is certainly available here. Before accepting it, notice an oddity. The object Odoni offers for inspection is considerably easier to identify than the one pressed against his chest. Public and private conviction have been given different degrees of visibility.",
+   "^odo",
+   "#The advantage of leaving home",
+   "Lotto was born in Venice around 1480. His father’s name, Tommaso, comes down to us more readily than any reliable account of life in the family home. The identity of his teacher has proved equally elusive. Look at the firm, beautifully lit edges in his early work and the attraction of Giovanni Bellini as a candidate is obvious. An able young painter could also learn a great deal by going into a church.",
+   "By 1503 Lotto was working in Treviso. Among the most interesting people he met there was Bishop Bernardo de’ Rossi, whose portrait he painted in 1505. A painted cover associated with it shows an allegory of virtue and vice. Imagine having to move an argument about good conduct out of the way before you could inspect the face of a powerful man.",
+   "!32_3",
+   "Recanati, across the Apennines on the Adriatic side of central Italy, offered the young painter a quite different scale of employment in the form of a great polyptych. Rome followed. There are payments for his work in the Vatican in 1509, a tantalising trace of a career which might have taken place in the rooms now so completely associated with Raphael.",
+   "#Who made the picture in the wood?",
+   "In 1513 Lotto secured the commission for the Martinengo altarpiece in Bergamo. The city was under Venetian rule for much of this period, but its patrons, family networks and religious foundations offered opportunities quite distinct from those of the capital. He remained for roughly thirteen years. An itinerant career could contain very long stretches of local intimacy.",
+   "One partnership outlasted his residence. For the choir of Santa Maria Maggiore he supplied designs to be translated into inlaid wood by Giovan Francesco Capoferri. The correspondence with the officials responsible for the enterprise lets us follow the anxieties of a designer attempting to control the fate of his work from a distance.",
+   "Try translating the fur in Odoni’s portrait into wood. You could select a veneer whose grain runs in the direction of the hair. You might fit a narrow strip of lighter timber against it. At what point does a change of tone require another piece of wood? The person answering that question is making decisions about the picture at almost every cut.",
+   "^lotto",
+   "#A fist and a book",
+   "!32_10",
+   "Brother Gregorio Belo has closed one hand into a fist and brought it to his chest. The other supports an open book. Behind him the Crucifixion is taking place on a scale that would allow the entire episode to fit inside the friar’s head.",
+   "Look at the place where his finger meets the page. A reader interrupted in the middle of a passage will often keep a finger there. Try doing it while striking your breast with the other hand. The rather startling conjunction of two familiar gestures allows Lotto to show the distance between reading about an event and experiencing it as a personal reproach.",
+   "~32_7/32_10",
+   "#A lottery in Ancona",
+   "The surviving book of expenses which Lotto began in 1538 has made him unusually accessible to historians. The pages preserve the uncomfortable interval between delivering a picture and being paid for it. They also reveal a world in which a painting might settle a debt or reward a service, and in which a sitter’s occupation and the painter’s immediate domestic needs could have a bearing on the transaction.",
+   "In 1550 he tried to dispose of work through a lottery in Ancona. The results were disappointing. Four years later he entered the service of the Holy House at Loreto as an oblate, committing himself and his possessions to the institution in return for a place in its community and provision for his remaining years. He continued to paint.",
+   "It is easy to turn those last years into a sad verdict on the career. Consider what a different measure of success the correspondence from Bergamo supplies. A group of people hundreds of miles away had gone to extraordinary trouble to keep obtaining the workings of this particular man’s imagination.",
+   "^accounts"
+  ]
+ },
+ "a33": {
+  "shop": "Titian’s influence is easier to demonstrate than his alleged dismissal of the young Tintoretto. Jacopo’s own workshop trained several of his children, among them Marietta and Domenico. Their participation complicates the attribution of the family’s pictures.",
+  "refs": [
+   "robe",
+   "mark",
+   "roc",
+   "chrono"
+  ],
+  "lines": [
+   "#The dyer’s son",
+   "In a deposition of 1544 a young Venetian painter gave his father’s name and occupation. Giovanni Battista was a dyer, a tintore. The diminutive stuck to his son so firmly that very few visitors to Venice now ask where they might see a painting by Jacopo Robusti.",
+   "A dyer had customers with quite definite opinions about colour. A cut length of expensive cloth had to agree with a sample. A merchant needed to know how a colour would stand up to light and wear. The boy’s opportunities for watching the trade make a seductive beginning for a life of Tintoretto. We should probably resist the temptation to derive the whole of Venetian painting from a vat in his father’s workshop.",
+   "!33_2",
+   "The most famous story about his education gives him a few days in Titian’s studio before the older man, alarmed by the speed of his progress, sent him home. The story grew in the telling. By about twenty he was trading independently. His mature pictures show a sustained interest in the human machinery of Michelangelo’s sculpture as well as in the colour of the painter supposed to have thrown him out.",
+   "^robe",
+   "#A public execution goes wrong",
+   "In 1548 the Scuola Grande di San Marco received a picture of a slave about to be punished for having gone to venerate Saint Mark against his master’s orders. The punishment was to deprive him of his sight and the use of his limbs. The saint intervened. Tintoretto chose the moment at which the men responsible for carrying out the sentence have to explain why their tools have failed.",
+   "!33_3",
+   "Look at the remarkable distribution of information. A spectator at the back can see very little of the man on the pavement. The executioner can inspect the broken tool from a few inches away. The official on the right has a good view of the executioner. We alone enjoy an uninterrupted view of the enormous saint arriving from above.",
+   "Try rotating the picture half a turn. The saint becomes much easier to understand as a solid man in space. Turn it back again. The effort of mentally reconstructing his body is a small physical shock, delivered just as you are beginning to make sense of the crowd.",
+   "^mark",
+   "#A board meeting with an unexpected exhibit",
+   "The great scuole were lay confraternities. They organised charitable assistance, worship, processions and funerals. They also had elected officials, committee rooms and procedures for spending money. In May 1564 the officers of the Scuola Grande di San Rocco decided to pay for the decoration of the ceiling of their meeting room, beginning with its central oval.",
+   "The competitors, including Paolo Veronese, were asked for drawings within a month. Tintoretto contrived to have a finished painting put up in the allotted space. When challenged he offered it as a gift to Saint Roch.",
+   "!33_5",
+   "Consider the position of a committee member who preferred one of the other entries. He would now have to make a case for taking down a gift to the patron saint and paying somebody else to fill the hole. The Scuola’s own account preserves a flavour of the indignation. A relationship which began in this distinctly unpromising way lasted more than twenty years.",
+   "^roc",
+   "#The household at the Madonna dell’Orto",
+   "Jacopo and his wife Faustina de’ Vescovi brought up a large family. The house near the Madonna dell’Orto was within walking distance of several of the places for which the shop supplied pictures. With a commission the size of a wall, even the business of getting the painting to its destination required forethought.",
+   "Marietta, Jacopo’s daughter from an earlier relationship, became known as a portrait painter and musician. Accounts of invitations from foreign courts give some idea of her reputation. They tell us rather less about what she wanted. Her father’s determination to keep her in Venice looks different according to which member of the household one takes as the subject of the biography.",
+   "Domenico worked with his father and carried on the enterprise. When a signed name functioned as a promise of quality from a household, the modern wish to isolate every brushstroke by an individual child of that household can be very difficult to satisfy. Marietta’s surviving reputation greatly exceeds the number of pictures confidently given to her.",
+   "^chrono",
+   "#The escape route",
+   "!33_4",
+   "In the removal of Saint Mark’s body the crowd has scattered under a terrible sky. Look at the streaks of pale colour racing along the paving. The lines which tell us how large the square is also mark the route along which people are trying to get out of it.",
+   "~33_3/33_4",
+   "!33_13",
+   "Near the end of his life Tintoretto painted a Last Supper for San Giorgio Maggiore. The table hurtles away from us. The servants have business of their own and the air above the diners is thick with extraordinary insubstantial visitors. Start with the hanging lamp. Follow the smoke until you feel confident you have found the edge of an angel. The son of a dyer has left us a particularly difficult exercise in deciding where one colour stops and another begins."
+  ]
+ },
+ "a34": {
+  "shop": "Antonio Badile was first his teacher and later his father-in-law. Paolo’s brother Benedetto and sons Carlo and Gabriele helped sustain a workshop capable of decorating entire buildings.",
+  "refs": [
+   "ng34",
+   "darius",
+   "lev",
+   "family"
+  ],
+  "lines": [
+   "#A stonecutter’s son",
+   "Paolo was born in Verona in 1528. His father Gabriele worked stone. His mother Caterina was a natural daughter of a member of the local nobility. In adult life Paolo took up the family name Caliari, although to his customers in Venice he was the man from Verona. The different names attached to his pictures preserve three quite distinct claims to a place in the world, through a trade, a family and a city.",
+   "Antonio Badile taught him. A period with Giovanni Battista Caroto has also been suggested. Verona provided a young painter with some unusually good opportunities to study the public uses of architecture. An ancient amphitheatre stood in the middle of town. The new gates designed by Michele Sanmicheli demonstrated what a living architect could do with the language of Roman masonry.",
+   "!34_4",
+   "Look at the early Conversion of Mary Magdalene. A young woman sinks down in the middle of a remarkably well-dressed company. The amount of cloth that has to go somewhere when she bends her knees is prodigious. Follow the folds across the ground. We can measure the disruption to the occasion in square yards of silk.",
+   "^ng34",
+   "#Getting a ceiling to work",
+   "By the early 1550s the young painter was employed on the decoration of the Doge’s Palace in Venice. A ceiling presents a curious problem of manners. A magnificently dressed official, seen from the position of someone almost directly beneath him, is in some danger of looking ridiculous. To present him with dignity you have to decide what to do about the soles of his feet.",
+   "At San Sebastiano, where Paolo worked over many years, the painted architecture gives people ledges to stand on and balustrades to lean across. Figures can enter the church high above our heads without looking as though they are about to fall on the congregation. The commission eventually provided the painter with a place of burial.",
+   "#The kitchen at Cana",
+   "!34_7",
+   "The Benedictines of San Giorgio Maggiore ordered The Wedding at Cana for their refectory. The monks sat down to eat in a room designed by Andrea Palladio. At the end of it an opening apparently gave on to another dining establishment with a very much larger staff.",
+   "Look above the head of Christ. At the level of the balustrade there is a quite extraordinary amount of work going on. Men lean over, lift and cut. Below them the guests have assembled in gorgeous clothes and the musicians are performing. In the Gospel the servants who drew the water know where the wine has come from. The official in charge of the feast, who is supposed to be an expert on the subject, has no idea.",
+   "That distribution of knowledge is a good reason to spend time with the young men at the edges of Veronese’s banquets. The most important event in the room may already have passed through their hands.",
+   "#An understandable mistake",
+   "!34_2",
+   "After the battle of Issus the mother of the defeated Persian king Darius had to address the man who held her family captive. She made her submission to the wrong person. Hephaestion, Alexander’s friend, looked to her the likelier candidate for a king. Alexander graciously allowed that his friend was another self.",
+   "Before looking up the answer, decide which of the two men you would approach. The painting gives you unusually good reasons to hesitate. One commands a magnificent expanse of red. The gestures of the other carry considerable authority. The little girls in matching dresses are watching the adults negotiate an error on which their own future may depend.",
+   "^darius",
+   "#What the tribunal wanted to know",
+   "On 18 July 1573 Paolo was questioned about a Last Supper painted for the Dominican refectory of Santi Giovanni e Paolo. A fire had destroyed the previous painting by Titian. The new canvas stretched across nearly thirteen metres. Large enough, as the officials had noticed, to accommodate armed Germans, a fool with a parrot and a servant whose nose was bleeding.",
+   "%",
+   "One early exchange concerned the suggestion that the dog might be replaced with Mary Magdalene. Paolo explained his difficulty in terms of the composition. A dog occupies a low horizontal patch of pavement. A kneeling woman has a head which must go somewhere, a face capable of attracting attention and an important relationship to the man seated immediately above her. Try making the substitution.",
+   "The examiners were particularly interested in the licence a painter might claim to introduce incidental figures. Paolo invoked the liberties taken by poets and madmen. He could also be painstakingly literal about his trade. When there was space to spare he filled it with inventions. A patron who paid for a vast canvas expected to receive a great deal of painting.",
+   "The order required changes at his expense within three months. The picture survives as the Feast in the House of Levi, with a reference to Luke’s account of a meal attended by a large company of tax collectors and others. Just how much physical alteration followed the hearing remains uncertain. The new identification was a remarkably economical solution to the problem of the guest list.",
+   "^lev",
+   "#The heirs of Paolo",
+   "In 1566 Paolo had married Elena, daughter of his old teacher Badile. His brother Benedetto worked alongside him. Two of Paolo and Elena’s sons, Carlo and Gabriele, continued the business with their uncle after Paolo died in 1588. Pictures could be issued under the collective designation of the heirs of Paolo.",
+   "The great banquets invite us to look for likenesses of famous individual painters among the musicians. There is another way to find a workshop in these pictures. Look for the places where a column passes behind a sleeve, or where the architecture has to stop precisely at the edge of a head. Several people had to agree about what was going to happen there.",
+   "^family"
+  ]
+ },
+ "t25": {
+  "shop": "",
+  "refs": [
+   "tech",
+   "xray",
+   "frari",
+   "lazarus"
+  ],
+  "lines": [
+   "#A painter changes his mind",
+   "A comfortable division of labour once organised a good deal of the history of Italian painting. Florence supplied disegno, Venice supplied colorito. The Florentines could claim the intellectual business of conceiving a figure and fixing its proportions in a drawing. The Venetians could bring the figure to life in colour. It sounds like a generous award of prizes to both cities until you ask which activity a sixteenth-century writer was likely to rank higher.",
+   "Giorgio Vasari was an accomplished practitioner of disegno and a tireless advocate for the part played by Tuscany in the revival of the arts. His Venetian contemporary Lodovico Dolce made the claims of colour central to his dialogue on painting, published in 1557. Both had living artists to champion. A useful way of reading the argument is to imagine the two men trying to secure the same job for different friends.",
+   "!29_3",
+   "Take the man with the staff in The Tempest. Beneath him is an earlier idea for a seated woman. A painter who makes a fundamental decision about the number and disposition of bodies while working in paint is doing something that falls well within the intellectual ambitions of disegno. He has simply chosen to do it on the surface the buyer will take home.",
+   "^xray",
+   "#What oil made possible",
+   "For a practical demonstration, choose a patch of the blue sleeve in Titian’s early portrait. Try describing its colour accurately enough for someone else to mix it. The brightest ridges are almost white, a shadow folds back into a deep blue-green and in between there are little discontinuities where one application of paint rides over another. Your instructions are going to have to specify an order of operations.",
+   "!30_4",
+   "An opaque pale stroke can scatter light back towards you. A thin coloured layer laid over a dry light passage allows some of that light to travel through the colour on the way in and again on the way out. Drag a relatively dry brush lightly over a textured surface and it catches the projecting points, leaving the previous layer visible in the hollows. Each procedure produces an effect which a thoroughly mixed pot of paint would struggle to supply.",
+   "Oil offered time to blend adjacent passages while wet and opportunities to return after drying. The price was time spent waiting between certain operations. A busy shop with several pictures under way had an advantage. While one sky dried, somebody could get on with a sleeve.",
+   "The National Gallery’s technical studies of early Titian give us a way of testing these suggestions. Cross-sections record the order in which materials accumulated at a tiny sample point. Infrared images sometimes recover drawing underneath. An X-ray can disclose a wholesale change in the arrangement of a figure. Each answers a different question. None supplies a film of the sitting.",
+   "^tech",
+   "#A city of wooden panels, plaster and canvas",
+   "It is tempting to account for the Venetian taste for canvas in one word, damp. Two inconvenient commissions deserve a place in the discussion. The merchants at the Fondaco dei Tedeschi paid for frescoes on an exterior wall beside the Grand Canal. Titian painted the enormous Assumption for the Frari on wood. Venetian patrons had considerable experience of the alternatives.",
+   "!30_7",
+   "Now consider the room for which Veronese painted the Feast in the House of Levi. How would you obtain a panel thirteen metres wide? How would you get it through the door? A textile support could be assembled from widths of cloth, transported and attached to a framework at its destination. The seams, the grain of the weave and the tension of the stretched fabric introduced problems of their own.",
+   "The Venetian word telero is especially useful here. It evokes the great expanses of painted cloth installed in the meeting houses of confraternities and in government buildings. A series of such pictures could turn the walls of a room into a history of the people who owned it. Successive committees might commission the episodes years apart.",
+   "#A mainland experiment",
+   "Go back to Giovanni Bellini and then look at the Castelfranco Madonna. An altarpiece could provide a continuation of the architecture in which the worshipper was standing. The painted floor might lead to the foot of a throne, its columns finding their counterparts in the carved frame.",
+   "!29_7",
+   "Giorgione keeps the floor and lets a great tract of open country into the upper part of the picture. Try to work out where the weather changes. The foreground saints have the stillness and clarity of objects at hand. The fields behind the Virgin have the silvery indistinctness of a view across miles of air. The interval is mostly a matter of differences in colour and contrast. There is very little pavement available for measuring it.",
+   "Lorenzo Lotto travelled in the opposite direction, taking his Venetian training to Treviso, Bergamo and the Marches. Sebastiano del Piombo carried his to Rome. The label Venetian school follows the painters on their travels, sometimes obscuring just how much they learnt from the people who employed them elsewhere.",
+   "#A test in Rome",
+   "~31_10/33_3",
+   "Put The Raising of Lazarus beside the Miracle of the Slave. In each a largely naked man lies low in the picture with an audience gathered to see what will become of him. The men are remarkably complicated assemblies of limbs. For one, drawings by Michelangelo survive. For the other, an admirer of Michelangelo has worked out how to make a figure above our heads seem to plunge straight at us.",
+   "First trace the main directions with a finger. Then half close your eyes until you lose the outlines and can see only broad intervals of dark and light. Which procedure makes it easier to find the vulnerable body? Which makes it easier to follow the chain of command? Try giving separate prizes for design and colour now."
+  ]
+ },
+ "t26": {
+  "shop": "",
+  "refs": [
+   "storm",
+   "roc",
+   "lev",
+   "diana",
+   "pieta"
+  ],
+  "lines": [
+   "#The man who owned the storm",
+   "Make a list of the people who could see The Tempest on a wet Tuesday in 1530. We know the name of one visitor, Marcantonio Michiel, and of the owner, Gabriele Vendramin. We can reasonably add members of the household and the people whose job it was to look after the room. After that the exercise becomes difficult.",
+   "!29_3",
+   "Now try the same exercise for the Assumption in the Frari. A foreign merchant who had never heard of Titian might walk in off the street. A friar might see it every day for half a century. During Mass the activity at the altar would periodically draw the eye away from the painting to a point immediately beneath it. The experience of standing in front of a picture for the express purpose of looking at it, so familiar in a gallery, was only one of the possibilities.",
+   "~29_3/30_7",
+   "The two audiences put very different demands on a painter. Vendramin could stand beside a guest and tell him something about his landscape. Titian could hardly depend on the presence of a well-informed Franciscan at the elbow of every person entering the church. Look from the little flash in the storm clouds to the tremendous sweep of arms in the altarpiece. Each has been placed where its particular audience has a chance of finding it.",
+   "#The people sitting round the table",
+   "The word scuola can cause an English reader some trouble. In the case of the Scuola Grande di San Rocco, imagine a religious association with funds to administer, sick people to help, dead members to bury and a substantial building to maintain. Its elected officers needed a place in which to transact business. The Sala dell’Albergo was such a room.",
+   "!33_5",
+   "A painting on the ceiling of a committee room has a peculiarly intimate relation to the people who bought it. Every time the members look up they are reminded of the figure under whose protection they conduct their affairs. In this case they might also remember the occasion on which a rival of some of the most successful painters in Venice got his canvas installed before the competition was decided.",
+   "The documents of 1564 make an excellent exercise in reading institutional history. Draw up two accounts of the transaction, one from the point of view of an officer responsible for the proper conduct of the competition and the other from that of a member anxious to secure the best possible decoration at the lowest possible cost. Both can be written from the same evidence.",
+   "^roc",
+   "#Two dining rooms",
+   "!34_7",
+   "In a Benedictine refectory on an island facing the political heart of Venice, the wedding party at Cana took its places beyond the monks’ own tables. A decade later a Dominican community acquired another banquet from the same painter. Its members had lost their earlier Last Supper in a fire. The replacement eventually became the most celebrated disputed restaurant booking in art history.",
+   "~34_7/34_8",
+   "Start at the bottom of each canvas and look for the way in. At Cana you meet the musicians, the animals, the people handling the wine. In the House of Levi two flights of stairs bring you up from opposite sides. A visitor admitted by one route might have an entirely different account of the company from a visitor admitted by the other.",
+   "The hearing of 1573 exposes a disagreement about the boundaries of the commission. The friars had a wall to fill. The painter had a story to tell and an immense area left over once he had seated the principal characters. The Holy Office had an interest in what a viewer might take away from the sight of armed men close to Christ. All three parties had some claim to decide what belonged in the picture.",
+   "^lev",
+   "#The absent owner",
+   "!30_20",
+   "The Spanish king who received Diana and Actaeon could indicate his wishes, send money or keep the painter waiting for it. He could hardly drop into Titian’s studio on his way home. The distance between Venice and the court gave letters an unusual importance. A painter could use a letter to explain how two works belonged together or to remind a recipient of an outstanding obligation.",
+   "Consider a further consequence of transport. A picture dispatched across Europe might be seen by other painters before it left Venice. Once delivered, it might enter rooms accessible to a very small number of people. A second version, a workshop repetition or a print could acquire an audience far larger than that of the expensive object which had prompted its existence.",
+   "^diana",
+   "#A final change of places",
+   "In 1576 Titian died. At the end of a career spent negotiating with dukes, religious communities and kings he had been trying to arrange a transaction on his own behalf. He wanted to be buried in the Frari, the church in which the Assumption had first been seen almost sixty years earlier.",
+   "!30_16",
+   "Compare the two altarpieces. One takes the eye up through a crowd into an opening of extraordinary brightness. In the other, figures have gathered in the failing light at the foot of a heavy architectural enclosure. At the lower right two very small men kneel in a painted votive offering. One of them is generally taken to be the artist.",
+   "~30_7/30_16",
+   "If you began by listing the people who might see a painting, end by listing those who had to agree before it could be hung. A man might be rich, knighted by an emperor and in possession of a workshop capable of supplying half the courts of Europe. He still had to reach an agreement with a community of friars about a few feet of space in a church.",
+   "^pieta"
+  ]
+ }
+});
+Object.assign(library.subjects,{
+ "t25": [
+  18,
+  27,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "t26": [
+  29,
+  30,
+  33,
+  34
+ ]
+});
+Object.assign(lookingGuides,{
+ "a29": [
+  "29_3",
+  [
+   [
+    650,
+    190,
+    180,
+    250,
+    "One instant",
+    "Find the lightning. How much of the town below looks as though it has been lit by the flash?"
+   ],
+   [
+    395,
+    590,
+    530,
+    166,
+    "A crossing",
+    "Follow the bridge from bank to bank. Can you see anyone making use of it?"
+   ],
+   [
+    15,
+    690,
+    250,
+    680,
+    "An earlier thought",
+    "Look down at the feet of the man with the staff. An earlier figure occupied this part of the bank."
+   ],
+   [
+    775,
+    738,
+    425,
+    380,
+    "A returned look",
+    "Follow the woman’s eyes. Which of the two adults seems aware of your presence?"
+   ]
+  ]
+ ],
+ "a34": [
+  "34_8",
+  [
+   [
+    560,
+    360,
+    375,
+    197,
+    "The meal",
+    "Hold the middle arch in view. How many people here are attending to Christ?"
+   ],
+   [
+    798,
+    530,
+    90,
+    98,
+    "The dog",
+    "Find the dog on the pavement. What would happen to the space above it if a kneeling woman took its place?"
+   ],
+   [
+    950,
+    372,
+    154,
+    250,
+    "The guards",
+    "Look at the armed men. Does the column put them inside the dining room or outside it?"
+   ],
+   [
+    55,
+    405,
+    400,
+    221,
+    "A second entrance",
+    "Walk up these stairs in imagination. How much of the central table can you see from the bottom?"
+   ]
+  ]
+ ]
+});
+library.ties.push(...[
+ {
+  "ids": [
+   "a18",
+   "a29"
+  ],
+  "group": 4,
+  "type": "An elevated throne",
+  "text": "Look at the ground beneath the saints and the height of the Virgin in the Castelfranco altarpiece. Bellini supplies a powerful precedent, though the apprenticeship remains uncertain."
+ },
+ {
+  "ids": [
+   "a29",
+   "a30"
+  ],
+  "group": 1,
+  "type": "The German merchants’ warehouse",
+  "text": "Both worked on the Fondaco dei Tedeschi. Compare their use of a turning sitter and a conspicuously expensive garment.",
+  "pics": [
+   "29_1",
+   "30_4"
+  ]
+ },
+ {
+  "ids": [
+   "a29",
+   "a31"
+  ],
+  "group": 1,
+  "type": "An early collector’s testimony",
+  "text": "Michiel recorded The Three Philosophers as begun by Giorgione and finished by Sebastiano. His report gives no neat boundary between the hands.",
+  "pics": [
+   "29_4",
+   "31_1"
+  ]
+ },
+ {
+  "ids": [
+   "a18",
+   "a30"
+  ],
+  "group": 2,
+  "type": "A room for Alfonso d’Este",
+  "text": "Titian returned to Bellini’s Feast of the Gods and altered the landscape for the duke’s room at Ferrara."
+ },
+ {
+  "ids": [
+   "a27",
+   "a31"
+  ],
+  "group": 1,
+  "type": "Drawings for Lazarus",
+  "text": "Michelangelo contributed designs for figures. Sebastiano set the newly animated body in a crowd whose reactions range from wonder to disgust."
+ },
+ {
+  "ids": [
+   "a28",
+   "a31"
+  ],
+  "group": 2,
+  "type": "A cardinal orders two altarpieces",
+  "text": "Giulio de’ Medici ordered the Transfiguration and The Raising of Lazarus for Narbonne. Only one went to France."
+ },
+ {
+  "ids": [
+   "a18",
+   "a32"
+  ],
+  "group": 4,
+  "type": "Learning from public pictures",
+  "text": "Lotto’s early work recalls Giovanni Bellini. The resemblance alone cannot identify his teacher."
+ },
+ {
+  "ids": [
+   "a30",
+   "a32"
+  ],
+  "group": 4,
+  "type": "The sitter’s hands",
+  "text": "One man commands space with an elbow. The other extends a small object towards his visitor.",
+  "pics": [
+   "30_4",
+   "32_7"
+  ]
+ },
+ {
+  "ids": [
+   "a30",
+   "a33"
+  ],
+  "group": 4,
+  "type": "A very short apprenticeship?",
+  "text": "The tale of an abrupt dismissal from Titian’s workshop is uncertain. The debt to his great public pictures is easier to see.",
+  "pics": [
+   "30_7",
+   "33_3"
+  ]
+ },
+ {
+  "ids": [
+   "a33",
+   "a34"
+  ],
+  "group": 2,
+  "type": "Competing for San Rocco",
+  "text": "Both were invited to submit drawings for the same oval. Tintoretto delivered an entire painting."
+ },
+ {
+  "ids": [
+   "a30",
+   "a34"
+  ],
+  "group": 2,
+  "type": "A replacement supper",
+  "text": "A fire destroyed Titian’s Last Supper at Santi Giovanni e Paolo. The Dominicans turned to Veronese for the replacement."
+ },
+ {
+  "ids": [
+   "a33",
+   "a34"
+  ],
+  "group": 4,
+  "type": "Where should the table go?",
+  "text": "A diagonal carries us into the depths of San Giorgio Maggiore. At Levi’s house the table runs across our path.",
+  "pics": [
+   "33_13",
+   "34_8"
+  ]
+ },
+ {
+  "ids": [
+   "a31",
+   "a33"
+  ],
+  "group": 4,
+  "type": "A crowd witnesses a miracle",
+  "text": "Find the recumbent figure first. Then look for the person best placed to explain what has happened.",
+  "pics": [
+   "31_10",
+   "33_3"
+  ]
+ },
+ {
+  "ids": [
+   "a22",
+   "a34"
+  ],
+  "group": 4,
+  "type": "The ends of a table",
+  "text": "Compare the distances between the central diners and the ends of the room in two paintings made for monastic meals."
+ }
+]);
