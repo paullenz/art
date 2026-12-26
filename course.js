@@ -23,7 +23,7 @@ function saveCourse(){
 function exportCourse(){
  const body=syllabus.map((w,i)=>{
  const d=state(i+1)
- return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
+ return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...assessmentTools.extras(d), ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
  }).join('\n\n———\n\n')
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
@@ -95,7 +95,7 @@ function board(){
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
  <section><div class="courseIntro"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
- <p>This first syllabus concentrates on Italy and the Low Countries. Weeks 1–20 include full lessons and interactive tutorials. Weeks 21–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
+ <p>This first syllabus concentrates on Italy and the Low Countries. All 24 weeks include full lessons and interactive tutorials. Use the shared project notebook from week 8 onwards and take the timed paper in week 23. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
@@ -161,6 +161,8 @@ function week(n){
  ${methods(n)}
  <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
  ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
+ ${[8,12,16,21,24].includes(n)?'<details class="courseBox" id="projectPlan"></details>':''}
+ ${n===23?assessmentTools.examPanel:''}
  ${input('draft','Your response')}
  ${marking.panel(n,due)}
  <details class="courseBox"><summary>Review your answer</summary><ol>
@@ -184,6 +186,8 @@ function week(n){
  }
  wireLesson(n,d)
  marking.wire(n,w,d,due,saveCourse)
+ assessmentTools.project(n,state,saveCourse)
+ if(n===23)assessmentTools.paper(d,saveCourse)
  $('#weekDone').onchange=e=>{d.done=e.target.checked;saveCourse()}
  saveCourse()
 }
@@ -196,7 +200,7 @@ return {
  },
  back(page,l,r){
  const n=progress.last,w=syllabus[n-1]
- if(w&&(w.readings.includes(page)||w.pair.includes(page)||(n===2&&page==="1_6")||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
+ if(w&&(w.readings.includes(page)||w.pair.includes(page)||(n===2&&page==="1_6")||(n===22&&(page==='29_12'||(page==='compare'&&l==='29_3'&&r==='29_12')))||(n===23&&state(23).exam?.end&&page===state(23).exam.id)||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
  }
 }
 })()

@@ -39,7 +39,7 @@ const marking=(()=>{
  response=(response||'').trim()
  const title=`[Looking] Week ${String(n).padStart(2,'0')} · ${type}`+(prior?` · revision of #${prior}`:'')
  const issue=repo+'/issues/new?title='+encodeURIComponent(title)
- const body=['The History of Looking · submission v1',`Week ${n} · ${w.title}`,`Type · ${type}`,prior?'Revision of #'+prior:'First attempt',`Question · ${w.question}`,`Brief · ${brief}`,`Works · ${w.pair.map(k=>W[k].title).join(' / ')}`,`Lesson · https://paullenz.github.io/art/#course/${n}`,'## Response',response.split(/\r?\n/).map(s=>'    '+s).join('\n')].join('\n\n')
+ const body=['The History of Looking · submission v1',`Week ${n} · ${w.title}`,`Type · ${type}`,prior?'Revision of #'+prior:'First attempt',n===23&&type==='portfolio'?'Question · How does the work direct the spectator’s attention?':`Question · ${w.question}`,`Brief · ${brief}`,n===23&&type==='portfolio'?'Work · See timed response below':`Works · ${w.pair.map(k=>W[k].title).join(' / ')}`,`Lesson · https://paullenz.github.io/art/#course/${n}`,'## Response',response.split(/\r?\n/).map(s=>'    '+s).join('\n')].join('\n\n')
  const problem=!response?(type==='tutorial'?'Choose a claim and write your defence first.':type==='portfolio'?'Paste your portfolio essay above.':'Write your response above first.'):prior&&!/^[1-9][0-9]{0,8}$/.test(prior)?'Use only the earlier issue number.':body.length>64000?'Too long for this form. Download your notes and share the essay directly in ChatGPT.':''
  preview.value=problem?'':body
  copy.disabled=!!problem

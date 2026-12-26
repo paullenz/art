@@ -25,7 +25,7 @@ The live syllabus is maintained in [syllabus.js](syllabus.js). Keep week numbers
 
 ### 1 · Course structure and opening lesson — implemented
 
-The syllabus connects 24 enquiries to paired works, reading paths, writing and portfolio deadlines. The opening lesson starts with two portraits before revealing catalogue information. Students can keep their first response, compare it with their later account, record progress and export a plain-text portfolio. Weeks 5–24 are study guides built around existing content. They still need dedicated teaching material.
+The syllabus connects 24 enquiries to paired works, reading paths, writing and portfolio deadlines. The opening lesson starts with two portraits before revealing catalogue information. Students can keep their first response, compare it with their later account, record progress and export a plain-text portfolio. All 24 weeks have dedicated teaching material and interactive tutorials. The six portfolio briefs include a self-timed paper and an independent project with a shared research notebook.
 
 ### 2 · How art history is written — opening unit implemented
 
@@ -43,7 +43,7 @@ Create a short methods library. Start with description, comparative form, iconog
 
 Weeks 5–8 now add workshop practice, a scale study for the first portfolio, civic patronage and a test of historical causation. Each includes three guided details and three tutorial positions with separate responses. The first eight weeks have object records, as do the two competition reliefs and the later Abraham panel in week 11.
 
-Weeks 9–12 complete the first term with court employment, chapel patronage, rival accounts of the competition and an essay on the spectator. Object records cover all 12 assigned pairs. Weeks 13–16 introduce technical imaging, interpretation, devotional responses and the movement of images. Week 16 puts a cropped detail back into its full panel and offers two routes through the assessed commentary. The object audit now covers the first 16 weekly pairs. Weeks 17–20 introduce patronal instructions, mythological readings, a disputed study in Venice and a two-way tour of the Sistine vault. Object records cover the first twenty weekly pairs. Next, complete weeks 21–24 and their remaining records.
+Weeks 9–12 complete the first term with court employment, chapel patronage, rival accounts of the competition and an essay on the spectator. Object records cover all 12 assigned pairs. Weeks 13–16 introduce technical imaging, interpretation, devotional responses and the movement of images. Week 16 puts a cropped detail back into its full panel and offers two routes through the assessed commentary. The object audit now covers the first 16 weekly pairs. Weeks 17–20 introduce patronal instructions, mythological readings, a disputed study in Venice and a two-way tour of the Sistine vault. Object records cover the first twenty weekly pairs. Weeks 21–24 add an article and lecture for historiography, an earlier composition for technical comparison, a 90-minute examination and a research notebook shared across five weeks. All 24 assigned pairs now have records. The wider collection still needs auditing. Next, develop the Oxford field guide pilot.
 
 Prioritise the works assigned to the 24 weeks, then the rest of the curated gallery. Give each physical object a stable identity. Link details, alternate images, copies, casts and restorations to it. Preserve existing artwork URLs and notebook keys.
 

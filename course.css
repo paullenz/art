@@ -92,3 +92,15 @@
 .vaultStudy p{min-height:5em}
 .course .plate figcaption a{display:inline-block;max-width:100%;min-height:1.5em}
 .courseText .plate img{display:block;max-width:100%;height:auto;margin:auto}
+
+#paper{padding:clamp(12px,2vw,24px);border:1px solid #bdaf94}
+#paper .row{flex-wrap:wrap;gap:12px;margin:16px 0}
+#paper button{background:#263c31;color:white;font:500 15px system-ui;border:0;padding:12px 16px;cursor:pointer;min-height:44px}
+#paper button:disabled{opacity:.48;cursor:default}
+.paperImage{background:#25261f;overflow:auto;max-height:65vh}
+.paperImage img{width:100%;max-width:none;max-height:65vh;object-fit:contain;display:block}
+.paperClock{position:sticky;top:0;z-index:1;background:#263c31;color:white;font:600 16px/1.45 system-ui;font-variant-numeric:tabular-nums;padding:12px}
+#paper textarea{min-height:285px;width:100%}
+#paper .words{margin:0 0 14px}
+#paper .paperStatus{overflow-wrap:anywhere}
+#projectPlan textarea{min-height:125px;width:100%}
