@@ -9,7 +9,7 @@ The first edition covers Western European art from 1250 to 1500. It began with 2
 | 1 | Who decided what got made? | [Siena](https://paullenz.github.io/art/#t6), [plague](https://paullenz.github.io/art/#t7), [the Baptistery](https://paullenz.github.io/art/#t9), [Florentine households](https://paullenz.github.io/art/#t19). Compare civic accounts, bequests, competitions and inventories. | Four expanded essays, about 11,900 words in research/history.js |
 | 2 | What could a workshop make? | Gold and tempera, fresco, relief and casting, oil, printmaking. Use conservation records and technical photographs to reconstruct the order of work. Start with Cennini, the National Gallery Technical Bulletin and the Getty’s conservation publications. | [Five illustrated essays](https://paullenz.github.io/art/#t1) in research/techniques.js |
 | 3 | How does a picture control time and space? | Perspective, continuous narrative, foreshortening, sfumato. Build one repeatable looking exercise per page. Test it on Masaccio, Memling, Mantegna and Leonardo. | [Four essays with interactive guides](https://paullenz.github.io/art/#t11) in research/looking.js |
-| 4 | What happens when interpretations disagree? | The Last Supper and Garden of Earthly Delights. Pair conservation history with competing readings. Distinguish the surviving object from reconstructions of its original state. | Next |
+| 4 | What happens when interpretations disagree? | The Last Supper and Garden of Earthly Delights. Pair conservation history with competing readings. Distinguish the surviving object from reconstructions of its original state. | [Leonardo](https://paullenz.github.io/art/#t21) and [Bosch](https://paullenz.github.io/art/#t22) with 12 guided details in research/debates.js |
 
 ## Artist profiles and image sources
 
@@ -39,4 +39,4 @@ Review geographic coverage, women’s participation, anonymous makers and surviv
 5. Keep each batch in a separate file. Check artwork references, related artists, source links, search and phone and desktop layouts. Publish together and verify the live pages.
 6. For a usage estimate record both remaining percentages in Settings → Usage before and after a batch, noting any intervening reset or other usage. Compare like-sized batches. These figures are estimates, especially when the meter rounds.
 
-No automatic schedule is assumed. The next batch explores competing readings of The Last Supper and The Garden of Earthly Delights.
+No automatic schedule is assumed. The first cycle is complete. The next batch extends the course to Florence, Milan and Rome through 1527.
