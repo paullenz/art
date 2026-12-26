@@ -43,7 +43,7 @@ Create a short methods library. Start with description, comparative form, iconog
 
 Weeks 5–8 now add workshop practice, a scale study for the first portfolio, civic patronage and a test of historical causation. Each includes three guided details and three tutorial positions with separate responses. The first eight weeks have object records, as do the two competition reliefs and the later Abraham panel in week 11.
 
-Weeks 9–12 complete the first term with court employment, chapel patronage, rival accounts of the competition and an essay on the spectator. Object records cover all 12 assigned pairs. Weeks 13–16 introduce technical imaging, interpretation, devotional responses and the movement of images. Week 16 puts a cropped detail back into its full panel and offers two routes through the assessed commentary. The object audit now covers the first 16 weekly pairs. Weeks 17–20 introduce patronal instructions, mythological readings, a disputed study in Venice and a two-way tour of the Sistine vault. Object records cover the first twenty weekly pairs. Weeks 21–24 add an article and lecture for historiography, an earlier composition for technical comparison, a 90-minute examination and a research notebook shared across five weeks. All 24 assigned pairs now have records. The wider collection still needs auditing. Next, develop the Oxford field guide pilot.
+Weeks 9–12 complete the first term with court employment, chapel patronage, rival accounts of the competition and an essay on the spectator. Object records cover all 12 assigned pairs. Weeks 13–16 introduce technical imaging, interpretation, devotional responses and the movement of images. Week 16 puts a cropped detail back into its full panel and offers two routes through the assessed commentary. The object audit now covers the first 16 weekly pairs. Weeks 17–20 introduce patronal instructions, mythological readings, a disputed study in Venice and a two-way tour of the Sistine vault. Object records cover the first twenty weekly pairs. Weeks 21–24 add an article and lecture for historiography, an earlier composition for technical comparison, a 90-minute examination and a research notebook shared across five weeks. All 24 assigned pairs now have records. The wider collection still needs auditing. The first two field guides are described below.
 
 Prioritise the works assigned to the 24 weeks, then the rest of the curated gallery. Give each physical object a stable identity. Link details, alternate images, copies, casts and restorations to it. Preserve existing artwork URLs and notebook keys.
 
@@ -53,7 +53,9 @@ For each core claim link the relevant source at the point of use, including an a
 
 **Ready to review when** every weekly pair opens correctly, disputed names remain qualified, details do not masquerade as independent objects, and readers can retrace the evidence behind a sample argument in each lesson.
 
-### 4 · Oxford and London field guides — planned for a later release
+### 4 · Oxford and London field guides — first two museums live
+
+[Field guides](https://paullenz.github.io/art/#visits) cover the Ashmolean and the National Gallery. Both have a 20-minute visit, a 75-minute route, a two-hour extension, linked studies, alternatives, printing and downloadable notes. Check the room and exhibition links before revisiting the display data. Next, expand Oxford to Christ Church and build a London sculpture and materials guide around the V&A.
 
 Start after the object records support reliable links. Develop an Oxford pilot, then London. Candidate research stops include the Ashmolean and Christ Church Picture Gallery in Oxford, then the National Gallery, V&A, British Museum, Wallace Collection and Courtauld Gallery in London. Confirm holdings, access and current opening arrangements before listing stops. These are prospective venues.
 

@@ -1,0 +1,100 @@
+.hero .fieldEntry{display:block;width:fit-content;font:16px system-ui;color:#f3dfae;padding:5px 0}
+.field{max-width:1280px;margin:0 auto;overflow-wrap:anywhere}
+.field h1{font-size:clamp(42px,6vw,84px);margin:.35em 0}
+.field h2{font-size:clamp(28px,3.4vw,47px);margin:.35em 0}
+.field h3{font-size:1.25em;margin:1.1em 0 .4em}
+.field p,.field li{max-width:72ch}
+.field h3+p{margin-top:.25rem}
+.field a,.fieldBack a,.visitThumb{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.fieldNav,.fieldLinks,.fieldTools,.field .row{display:flex;gap:12px 22px;flex-wrap:wrap;align-items:center}
+.fieldNav,.fieldLinks,.fieldTools,.visitThumb,.fieldNotes label,.fieldBack{font:15px/1.5 system-ui}
+.fieldNav{justify-content:space-between;margin-bottom:36px}
+.fieldLinks{margin:1em 0}
+.fieldInfo,.pause{background:#eee9dc;padding:clamp(16px,3vw,34px)}
+.fieldInfo p{margin:.8em 0}
+.field .routeOptions{display:flex;align-items:stretch;gap:5px;margin:30px 0 0}
+.field .routeOptions a{flex:1;background:#e1dac8;padding:12px 8px;font:bold clamp(15px,2vw,21px) Georgia,serif;color:#30352f;text-decoration:none;text-align:center}
+.field .routeOptions a[aria-current],.field .routeOptions a:hover{background:#263c31;color:white}
+.routeOptions span{display:block;font:13px/1.4 system-ui;margin-top:4px}
+.fieldTools{margin:22px 0}
+.fieldTools button{border:1px solid #535e50;min-height:44px}
+.fieldTools button:first-child{background:#263c31;color:white}
+.field details summary{cursor:pointer;color:var(--red);font:600 15px/1.5 system-ui}
+.cityGrid,.fieldPair,.visitList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,46px)}
+.cityGrid{margin:40px 0 60px}
+.field .cityGrid a{color:inherit;text-decoration:none}
+.cityGrid img{display:block;width:100%;aspect-ratio:1.85;object-fit:cover;object-position:center 36%;margin-bottom:20px}
+.cityGrid h2{color:var(--red)}
+.visitList{gap:10px 24px;margin:24px 0}
+.visitList .visitThumb{display:flex;align-items:center;gap:16px;padding:12px 0;text-decoration:none;border-top:1px solid var(--line)}
+.visitThumb img{width:86px;height:93px;object-fit:cover}
+.visitThumb b{display:block;font:21px/1.15 Georgia,serif;color:#292821;margin:.35em 0}
+.visitThumb small{letter-spacing:.05em;font-size:11px}
+.visitStop{border-top:1px solid #ac9d80;padding:38px 0;margin-top:28px}
+.fieldPair{align-items:start;margin:24px 0}
+.fieldImage figure{margin:0}
+.fieldImage img{height:auto;max-height:62vh}
+.fieldPair h3:first-child{margin-top:0}
+.fieldPair li{padding-left:5px;margin:0 0 .9rem}
+.fieldPair ol{margin:10px 0 0;padding-left:1.4em}
+.planB{padding:10px 18px;border-left:3px solid #9c5f35}
+.fieldNotes{background:#f0ecdf;padding:18px;margin-top:1rem}
+.fieldNotes label{display:block;min-width:0}
+.fieldNotes textarea,.fieldNotes input,.fieldNotes select{display:block;background:#fffef9;margin:6px 0 14px;font-size:16px}
+.fieldNotes textarea{width:100%;font:18px/1.5 Georgia,serif;resize:vertical}
+.fieldNotes p{margin:0}
+.field .firstNotes p,.printAnswer{white-space:pre-wrap}
+.printAnswer,.printURL{display:none}
+@media(max-width:790px){
+ .cityGrid,.fieldPair,.visitList{grid-template-columns:minmax(0,1fr)}
+ .field p,.field li{line-height:1.52}
+ .fieldImage img{max-height:50vh}
+ .visitThumb img{width:64px;height:80px}
+ .visitThumb b{font-size:18px}
+ .field .routeOptions{width:100%}
+ .fieldTools{gap:8px}
+ .fieldTools button{font-size:14px;padding:10px}
+}
+@media print{
+ @page{margin:14mm}
+ body:has(.field){background:white;font-size:11pt;color:black}
+ body:has(.field) :is(header,footer,.fieldTools,.fieldNav,.routeOptions,.visitMore,.firstNotes,.fieldStatus,.field .objectFile,.fieldNotes textarea){display:none!important}
+ .field{margin:0;padding:0;max-width:none}
+ .field h1{font-size:27pt}.field h2{font-size:19pt}
+ .field .fieldPair{display:block}
+ .field .fieldImage{float:right;width:39%;margin:0 0 8px 18px}
+ .field .fieldImage img{max-height:60mm}
+ .field .fieldImage figcaption,.field .credit{font-size:8pt}
+ .field .visitStop{break-before:page;padding:0;border:0}
+ .field .printURL,.field .printAnswer{display:block;font-size:9pt;overflow-wrap:anywhere}
+ .field .printAnswer{border-bottom:1px dotted #555;min-height:11mm;margin-bottom:3mm}
+ .field .fieldNotes{clear:both;background:white;padding:0}
+ .field .fieldNotes label{break-inside:avoid;font-size:10pt}
+ .field .fieldNotes input,.field .fieldNotes select{padding:2px;margin:2px 0;font-size:10pt}
+ .field .fieldLinks,.field .fieldNotes,.field .fieldPair,.field .pause,.field .fieldInfo{margin:6px 0}
+ .field .fieldLinks{gap:5px 10px;font-size:9pt}
+ .field p,.field li{max-width:none;margin:5px 0;line-height:1.32}
+ .field h3{margin:9px 0 4px}
+ .field .planB{clear:both;padding:4px 8px}
+ .field a{color:black;text-decoration:none}
+}
+.field a,.fieldBack a,.courseBox a[href^="#visits"]{display:inline-block;max-width:100%;overflow-wrap:anywhere}.visitList .visitThumb{display:flex}
+@media print{
+ @page{margin:11mm}
+ .field .visitStop :is(p,li),.field .pause p,.field>p{font-size:10.5pt;line-height:1.2;margin:3px 0}
+ .field h2,.field .visitStop h2{margin:4px 0;font-size:16pt}
+ .field .visitStop h3{font-size:12pt;margin:6px 0 2px}
+ .field .visitStop ol{margin:3px 0}
+ .field .pause{padding:4px 8px}
+ .field .printAnswer{min-height:10mm;margin-bottom:1mm}
+ .field .fieldNotes label,.field .fieldLinks{line-height:1.2}
+ .field .fieldImage img{max-height:50mm}
+ .field .practical{display:none}
+ .field .paperInfo{display:block}
+}
+@media screen{.paperInfo{display:none}}
+@media print{
+ .field div.pause{break-before:page}
+ .field div.pause~p:first-of-type{break-inside:avoid}
+ .field:has(div.pause)::after{content:"Written comparison";display:block;font-weight:bold;margin-top:8mm;line-height:10mm;height:150mm;background:repeating-linear-gradient(transparent 0 9.8mm,#ccc 9.8mm 10mm);print-color-adjust:exact}
+}

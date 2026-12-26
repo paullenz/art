@@ -1,0 +1,214 @@
+const visits=(()=>{
+ const ox='https://www.ashmolean.org/',ng='https://www.nationalgallery.org.uk/'
+ const early=ox+'early-italian-art-gallery',renaissance=ox+'node/158711',exhibition=ng+'exhibitions/van-eyck-the-portraits'
+ const add=(id,a,year,title,file,size,credit='Public-domain painting · Wikimedia Commons')=>{
+  W[id]={id,a,year,title,file,size,credit,path:'plates/'+id+'.jpg'}
+  A[a].keys.push(id)
+ }
+ const peel='Photograph by Mike Peel (www.mikepeel.net), resized|by-sa/4.0'
+ add('15_7',15,1468,'The Hunt in the Forest','Paolo_Uccello_-_The_Hunt_in_the_Forest_-_WGA23239.jpg',[1581,600])
+ add('11_14',11,1453,'The Virgin and Child with Angels and a Dominican Saint · with studio','At_Ashmolean_Museum_2026_181.jpg',[1340,1497],peel)
+ add('18_11',18,1485,'Saint Jerome reading in a Landscape','At_Ashmolean_Museum_2026_165.jpg',[1284,1500],peel)
+ Object.assign(objectFiles,{
+ '15_7':['c. 1465–70','Tempera and oil with traces of gold on panel · 73.3 × 177 cm','Ashmolean Museum, Oxford · WA1850.31','The proportions suggest a spalliera, a furnishing viewed at about shoulder height. Its first owner and the precise room remain unknown.',['Ashmolean · The Hunt in the Forest',ox+'hunt-forest']],
+ '11_14':['c. 1450–55','Tempera and gilding on panel · triptych','Ashmolean Museum, Oxford · WA1850.5','Fra Angelico and studio. Peter and Paul occupy the wings. Notice how the central group changes scale within its own architectural frame.',['Ashmolean · Early Italian Art',early]],
+ '18_11':['c. 1480–90 · gallery dating','Tempera and possibly oil on panel','Ashmolean Museum, Oxford · WA1899.CDEF.P1','Bellini places the reader at the threshold of a rocky shelter. The Ashmolean describes the panel as recently reframed. Compare the edge of the opening with the physical frame.',['Ashmolean · Italian Renaissance',renaissance]],
+ '15_2':['c. 1470','Oil on canvas · 55.6 × 74.2 cm','National Gallery, London · NG6294','The princess has already secured the dragon on a lead while the mounted saint strikes. Test how two episodes can coexist in a single space.',['National Gallery · Saint George and the Dragon',ng+'paintings/paolo-uccello-saint-george-and-the-dragon']],
+ '15_4':['c. 1438–40','Panel · 182 × 320 cm','National Gallery, London · NG583','The London painting is one of three panels. Check the loan information before travelling.',['National Gallery · The Battle of San Romano',ng+'paintings/paolo-uccello-the-battle-of-san-romano']]
+ })
+ const places={
+ oxford:{city:'Oxford',name:'Ashmolean Museum',address:'Beaumont Street, Oxford OX1 2PH',image:'15_7',list:['11_14','18_11','15_7'],focus:'15_7',
+ title:'How far into a picture can you get?',
+ intro:'A folding shrine, a man reading at the mouth of a cave and a hunt disappearing into the night. In two neighbouring galleries, find out how much a painter can change the distance between you and a piece of wood.',
+ start:'Take the lift or stairs to Level 2. Begin in Early Italian Art, Gallery 42, then go to Italian Renaissance, Gallery 43. For the short visit go straight to 43.',
+ practical:'General admission is free. Individuals can walk in. Advance booking is recommended at busy times. Normally 10am–5pm, last entry 4.45pm. Check holiday closures before leaving.',
+ access:'Level access and lifts serve the galleries. Pick up a folding stool if available. Choose a position clear of circulation routes. Use dry drawing materials. Respect no-photo signs and loan restrictions. No flash, selfie sticks or tripods.',
+ links:[['Opening, booking and closures',ox+'plan-your-visit'],['Floor plan and visitor rules (PDF)',ox+'sitefiles/ashmolean-museum-floor-plan-oct-2026'],['Access and seating',ox+'access'],['Photography and FAQs',ox+'faqs'],['Gallery 42',early],['Gallery 43',renaissance]],
+ break:'After Gallery 42, take five minutes away from the pictures. Sketch the triptych as three empty shapes. Carry the sketch into 43 and see whether Bellini needs three panels to make three spaces.',
+ long:'In Gallery 43 find Botticelli’s Virgin and Child Enthroned if the loan is hanging. Compare the amount of space it takes to enthrone two people with the space Fra Angelico gives an entire company. If it is away, use another enthroned Virgin in 42. Return to the Hunt and draw only the intervals between the four most conspicuous tree trunks. Can those intervals do the work of hinges?',
+ finish:'Which painting made the strongest claim on your position in the gallery? Defend your answer with a measurement, even if the only unit you had was the width of your hand at arm’s length.'},
+ london:{city:'London',name:'National Gallery',address:'Trafalgar Square, London WC2N 5DN',image:'30_4',list:['15_2','17_14','30_4'],focus:'30_4',
+ title:'What comes across the frame?',
+ intro:'Follow a lance, a spear and a sleeve. Two pictures made for very different encounters share a room. A third asks what happens when the person inside the picture appears to notice you.',
+ start:'Enter via the Sainsbury Wing. Start on Level 2 in Room 62, then use the current floor plan to reach Room 15. Allow time for diversions. The short visit starts in Room 15.',
+ practical:'The permanent collection is free. Book free fast-track entry or walk up. Normally 10am–7pm, Fridays until 9pm. Closed 24–26 December and 1 January. Allow extra time for entry.',
+ access:'For step-free entry use the Getty Entrance. Lifts and folding stools are available. Ask staff for help finding one. Use pencil on paper no larger than A3, clear of doorways. Take personal photos only where allowed. Follow signs and separate exhibition rules.',
+ links:[['Admission, hours and photography',ng+'visiting/plan-your-visit'],['Level 2 map and closures',ng+'visiting/floorplans'],['Access and seating',ng+'visiting/access/'],['Sketching rules',ng+'visiting/sketching-in-the-gallery'],['Room 62',ng+'visiting/floorplans/level-2/room-62'],['Room 15',ng+'visiting/floorplans/level-2/room-15']],
+ break:'Before leaving Room 62, find a seat or use a stool. Draw the two long weapons from memory or from your written descriptions. One conducts force towards a target. What, precisely, is the other doing?',
+ long:'In Room 15, choose another portrait with a turning sitter. Start with the lower edge. Can you tell what the person is leaning on? Look back at Titian’s parapet. Write a label explaining how the second painter has made it easier or harder for a stranger to approach. Use another nearby portrait if the hang changes.',
+ finish:'Which action in the three paintings would end soonest if time resumed? Use one detail to explain how the painter has made you conscious of the next second.'}
+ }
+ const stops={
+ '11_14':{room:'42',work:'A little building in gold',weeks:[3,5,6,9,15],essay:'a11',pair:'1_6',url:early,
+ predict:'Which will you notice first across a room, the seated figures or the gold around them?',
+ look:['Stand far enough away to see the outer tips of both wings at once. Find the two men who have almost a whole panel each. Count the figures sharing the middle. Would the person with most space get your vote for most important?','Move a little to one side, or turn your head from a seat. Find one patch of gold that changes brightness and one painted fold that holds its tone. The gallery light becomes part of your evidence.','Locate the hinges without touching the frame. Trace the edges that would meet if the wings closed. Who would disappear first? Separate an inference about possible use from proof of how often this object travelled.'],
+ compare:'Put Duccio’s 4.5-metre panel beside this triptych on the screen. Name the first false impression the equal-sized photographs create. Reconstruct one viewer’s distance for each.',
+ other:'In 42 use Fra Angelico’s Crucifixion, WA2024.83. Follow a gold boundary past a painted body. Without hinges, what else marks the limit of the sacred space?',
+ revise:'What did the photograph flatten about the relation between gilding, frame and figures?'},
+ '18_11':{room:'43',work:'How quiet is the desert?',weeks:[3,12,15,22],essay:'a18',pair:'18_2',url:renaissance,
+ predict:'Will the reader seem cut off from other people, or within easy reach of them?',
+ look:['Start with the book. Follow the bright page to the edge of the rock. Find the narrowest interval through which you can see buildings or a road. How far would Jerome have to turn to see what you see?','Now attend to the foreground below his feet. Compare the light there with the light on the distant town. Locate the first patch of ground you could plausibly walk across.','Step sideways or shift your seated view. The gilded frame catches real light. The opening in the rock keeps its painted shadow. Describe the effect of one enclosure sitting inside the other.'],
+ compare:'The other Bellini shows a different Jerome. Find the animal in that picture. What work does the open book do in Oxford that the animal does there? Keep the two objects distinct.',
+ other:'Stay in 43. Use the gap between two foreground trees in Uccello’s Hunt as your window. Which part of the foreground blocks the easiest imagined path to the distance?',
+ revise:'Replace the word “solitary” with a sentence specifying exactly what the saint can and cannot see.'},
+ '15_7':{room:'43',work:'The horse that refuses to vanish',weeks:[7,10,12,17,18,20,24],essay:'t11',pair:'15_2',url:ox+'hunt-forest',
+ predict:'The panel is 177 cm wide and 73.3 cm high. Mark its width against your outstretched arms. From the centre, will you be able to attend to both ends at once?',
+ look:['Begin several paces back, if space permits. Pick the point where you expect the hunters to disappear. Use one spear, one fallen branch and the diminishing dogs to test whether all three really take you there.','Look at the large horses nearest the edges. Follow a rump, a turning neck and a flash of red. Which keeps pulling you back to the surface? Explain how Uccello gets a spectator to linger over a hunt that is racing away.','From one side, or seated with the panel off centre, try the same three lines again. Find the smallest highlight in the foliage you can reliably see. The museum records traces of gold. Which glints could equally well be yellow paint or reflected gallery light?'],
+ compare:'In London, Uccello’s lance has a brutally precise destination. Compare it with the spears here. Can a weapon be more useful for measuring a space than for telling a story?',
+ other:'In 43 use Bellini’s Saint Jerome. Follow a bank or path from near to far and find the point where it disappears. If the room is closed, use the long painted furniture panels in 42 or the image here.',
+ revise:'Write two sentences for week 17. Which feature supports a domestic setting? Which part of your imagined room remains conjecture?'},
+ '15_2':{room:'62',work:'Two endings for one dragon',weeks:[11,12,18,19],essay:'a15',pair:'15_7',url:ng+'paintings/paolo-uccello-saint-george-and-the-dragon',
+ predict:'Which will you spot first, the knight’s lance or the princess’s lead?',
+ look:['Look at the cave before the combat. Match its outline to the curve of the dragon. Does the animal seem to have emerged from the rock, or to be on its way back inside?','Trace the line from the princess’s hand to the dragon. Then follow the lance from the opposite side. Which of the two people appears to have the animal under control?','At a greater distance notice which line disappears first. Can the story change simply because the finer stroke is no longer legible? Try the same test seated by looking at the reduced image.'],
+ compare:'In the Oxford Hunt, a multitude of shafts helps make space. Here two competing lines make time difficult. Write one account of what has just happened that explains both.',
+ other:'Stay in 62 with Venus and Mars. Compare the long shaft carried by the little satyrs with the line of the shell aimed at the sleeper. Which action is nearest completion?',
+ revise:'Explain how the two episodes can coexist without assuming the artist made a mistake.'},
+ '17_14':{room:'62',work:'A joke nearly six feet wide',weeks:[5,10,17,18],essay:'a17',pair:'15_7',url:ng+'paintings/sandro-botticelli-venus-and-mars',
+ predict:'Will you be able to see the insects and read the expression of Venus without moving your head?',
+ look:['Start at the sleeper’s ear. Locate the shell and the insects. Estimate which device you could recognise from the far side of the room. Who gets the quieter joke?','From a position opposite Venus, follow her gaze across the panel. Repeat from the middle. Does either station make the two adults feel like a couple?','Compare the glints on the helmet with those on the dress. How does the picture persuade you that metal is harder than cloth? Choose one passage where the distinction almost fails.'],
+ compare:'The Hunt is only a few centimetres wider. The two works share a problem of furnishing a long surface. Which painter makes the spectator travel furthest with the eye?',
+ other:'Use another horizontal painting in 62. Find a crucial action close to one end and test whether it remains legible from the other.',
+ revise:'Name one thing the scale supports about a possible domestic setting and one thing it cannot prove about a wedding.'},
+ '30_4':{room:'15',work:'How near is a stranger?',weeks:[1,13,22,24],essay:'a30',pair:'32_7',url:ng+'paintings/titian-portrait-of-gerolamo-barbarigo',
+ predict:'Retrieve your first impression from week 1. Estimate how much of the sitter’s apparent nearness depends on the sleeve.',
+ look:['Start far enough back to lose the little ridges in the fabric. What still comes towards you? Trace the dark outer silhouette before attending to the expression.','Move closer if there is space. Find the point where a fold crosses the top of the ledge. Trace the ledge across the canvas. Where could your hand rest without occupying the same place as his elbow?','Hold your position as you switch attention between the white linen and the lower sleeve. Choose a colour word before rereading the technical study in week 22. Paint analysis and a gallery impression answer different questions.'],
+ compare:'Return to Lotto’s Andrea Odoni online. Compare a hand bearing an object with an elbow offering nothing. Which sitter gives you a clearer role in the encounter?',
+ other:'In Room 15 choose another portrait with a turning head. Follow the lower edge of the frame towards the face. Name the device that replaces the parapet.',
+ revise:'Quote your first sentence from week 1. Keep one verb and replace one adjective with a measured relationship.'},
+ '12_1':{room:'C',work:'The smallest people in the room',weeks:[1,9,13,14],essay:'a12',pair:'12_10',url:ng+'paintings/jan-van-eyck-the-arnolfini-portrait',
+ predict:'At what distance do you expect the mirror to become a second scene?',
+ look:['Begin with the whole panel. Locate the window, the joined hands and the tiny disc. Which commands the most space in the painted room and which in your account of it?','Without obstructing other visitors, establish when you can distinguish bodies in the reflection. If the room is crowded, record what remains visible from your actual position.','Read the writing only after making your count. How much does the name above the glass influence your willingness to identify a face inside it?'],
+ compare:'Compare the enlarged mirror with the whole work. Mark the point at which magnification gives you a confidence the painting itself could not sustain.',
+ other:'For a free alternative, return to Room 62 and look for the wasps beside Mars. What happens to a proposed identity when its smallest clue becomes invisible?',
+ revise:'Distinguish what you saw in the room from what you supplied from the enlargement.'}
+ }
+ const key='history-of-looking.visits.v1'
+ let notes={}
+ try{notes=JSON.parse(localStorage.getItem(key))||{}}catch{}
+ const date=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/London'})
+ const city=id=>places.oxford.list.includes(id)?'oxford':'london'
+ const label=id=>id==='30_4'?'Portrait of Gerolamo (?) Barbarigo':W[id].title
+ const routeTo=id=>'visits/'+city(id)+'/'+id
+ const room=id=>id==='12_1'?'Gallery C · Level 0 · ticketed at last check':(city(id)==='oxford'?'Gallery ':'Room ')+stops[id].room+' · Level 2'
+ const routeNames={short:'20 min',core:'75 min',long:'2 hours'}
+ const heading=id=>artist(W[id]).title+' · '+label(id)
+ const when=()=>date()>'2027-01-25'?'Room information is over a month old. Check each museum link before travelling.':'Locations can change. Check the museum links on the day.'
+ const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
+ const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
+ function exportNotes(){
+  return Object.keys(stops).filter(id=>notes[id]&&Object.values(notes[id]).some(Boolean)).map(id=>{
+   const d=notes[id]
+   return [places[city(id)].name,heading(id),d.date,d.mode,...Object.entries(fieldNames).map(([k,name])=>d[k]?name+'\n'+d[k]:'')].filter(Boolean).join('\n\n')
+  }).join('\n\n———\n\n')
+ }
+ const save=()=>{
+  let msg='Saved in this browser · included in Download course notes.'
+  try{localStorage.setItem(key,JSON.stringify(notes))}catch{msg='Browser storage unavailable. Download your visit notes before leaving.'}
+  main.querySelectorAll('.fieldStatus').forEach(el=>el.textContent=msg)
+ }
+ function preview(id){
+  return `<a class="visitThumb" href="#${routeTo(id)}">${img(id)}<span><small>${places[city(id)].city} · ${room(id)}</small><b>${heading(id)}</b>${stops[id].work} →</span></a>`
+ }
+ function index(){
+  main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
+  <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
+  <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
+  <h2>Two cities, one question</h2><p>How does a straight line direct a chase? Begin at ${link(routeTo('15_7'),'the Hunt in Oxford')}, then meet ${link(routeTo('15_2'),'the dragon in London')}. At home, ${link('compare/15_7/15_2','compare both paintings at once')}. Describe one line that seems to enter the picture and another that appears to lie on its surface.</p>
+  <div class="visitList">${Object.keys(stops).map(preview).join('')}</div>
+  <p>Checked 26 December 2026. ${when()} The guides are optional. You can use every stop online and record the limits of a reproduction. Notes stay on this device unless you download them.</p>
+  ${controls(false)}<p>${link('course','← Back to the course')}</p></section>`
+ }
+ function controls(print=true){
+  return `<div class="fieldTools"><button data-download>Download visit notes</button>${print?'<button data-print>Print this route</button>':''}<span role="status" class="fieldStatus hint"></span></div>`
+ }
+ function ticket(){
+  return date()>'2027-04-11'?'The advertised exhibition period has ended. Check the new location and admission before visiting.':'The gallery lists this painting in Van Eyck: The Portraits, through 11 April 2027. Allow a separate visit or extra time and check ticket availability.'
+ }
+ function routePage(k,mode){
+  const v=places[k],single=Object.keys(stops).includes(mode)&&city(mode)===k
+  if(!single&&!Object.hasOwn(routeNames,mode))mode='core'
+  const ids=single?[mode]:mode==='short'?[v.focus]:v.list
+  const oxford=k==='oxford',one=ids.length===1
+  const holiday=date()==='2026-12-26'||date()==='2027-01-01'
+  main.innerHTML=`<section class="field">
+  <div class="fieldNav">${link('visits','← Both cities')}${link('course','Course overview')}</div>
+  <small>${v.city} · ${v.address}</small><h1>${v.name}</h1>
+  <p class="lead">${v.title}</p>
+  <nav class="routeOptions" aria-label="Choose a route">${Object.entries(routeNames).map(([id,duration])=>`<a href="#visits/${k}/${id}" ${mode===id?'aria-current="page"':''}>${duration}<span>${{short:'One picture',core:'Three stops',long:'Extended study'}[id]}</span></a>`).join('')}</nav>
+  <div class="fieldInfo"><small>${one?'One work · 20 minutes':routeNames[mode]+' · three stops'} · Checked 26 December 2026</small>
+  ${holiday?'<p><b>Closed today for the holiday. Use the digital route below.</b></p>':''}
+  <p>${one?room(ids[0])+' · '+heading(ids[0])+'. Allow 3 minutes to settle, 12 to look and 5 to revise your prediction.':v.start+' Allow 15 minutes per picture, 20 for navigation and a break, and 10 to write.'}</p>
+  ${mode==='long'?'<p>Add 25 minutes for a fourth encounter and 20 for a second look and a written comparison.</p>':''}
+  <p>${ids[0]==='12_1'?ticket()+' '+outside(exhibition,'Exhibition and tickets'):'Free collection route. '+(oxford?'Both galleries are on Level 2.':'The ticketed Van Eyck exhibition is separate.')} ${when()}</p>
+  <details class="practical"><summary>Getting in, seating and sketching</summary><p>${v.practical}</p><p>${v.access}</p></details><div class="paperInfo"><p>${v.practical}</p><p>${v.access}</p></div>
+  <div class="fieldLinks">${v.links.map(([name,url])=>outside(url,name)).join('')}</div></div>
+  ${controls()}
+  ${ids.map((id,i)=>stopPage(id,i,one)+(!one&&i===(oxford?0:1)?`<aside class="pause"><small>Pause · five minutes</small><p>${v.break}</p></aside>`:'')).join('')}
+  ${mode==='long'?`<div class="pause"><h2>Take a second look</h2><p>${v.long}</p></div>`:''}
+  <h2>After the visit</h2><p>${one?stops[ids[0]].revise:v.finish} Put the answer under “Revised claim” and keep the first version. Return to ${link('course/24','the project notebook')} to use it in your research.</p>
+  ${controls()}
+  <div class="visitMore"><h2>Choose a single picture</h2><div class="visitList">${[...v.list,...(oxford?[]:['12_1'])].map(preview).join('')}</div>
+  ${oxford?'':`<p><b>Optional Van Eyck visit.</b> ${ticket()} ${outside(exhibition,'Exhibition and tickets')}</p><p>${date()>'2027-03-01'?'Check whether the Battle of San Romano has returned to display.':'The National Gallery lists The Battle of San Romano on loan to Florence for an exhibition through 1 March 2027. Use Saint George instead.'} ${outside(ng+'paintings/paolo-uccello-the-battle-of-san-romano','Check NG583')}</p>`}
+  <p>${link('visits/'+(oxford?'london':'oxford'),'Explore '+(oxford?'London':'Oxford')+' →')}</p></div></section>`
+ }
+ function stopPage(id,i,one){
+  const st=stops[id],w=W[id],rec=objectFiles[id]
+  const place=id==='12_1'?ticket():city(id)==='oxford'?'Listed by the museum as a gallery highlight.':'Room listed in the National Gallery catalogue.'
+  return `<article class="visitStop" data-stop="${id}">
+  <small>${one?'Single study':'Stop '+(i+1)+' · 15 minutes'} · ${room(id)}</small><h2>${st.work}</h2>
+  <p><b>${heading(id)}</b> · ${rec[0]}<br>${rec[1]} · ${rec[2]}</p>
+  <p class="hint">${place} ${outside(st.url,'Museum record')} <span class="printURL">${st.url}</span></p>
+  <div class="fieldPair"><div class="fieldImage">${figure(id)}</div><div><h3>Before you look</h3><p>${st.predict}</p>
+  <h3>In front of the work</h3><ol>${st.look.map(x=>'<li>'+x+'</li>').join('')}</ol></div></div>
+  <p class="planB"><b>If it’s missing</b> · ${st.other} At home, enlarge the image above and identify one question the screen leaves open.</p>
+  <h3>Across the course</h3><p>${st.compare}</p>
+  <div class="fieldLinks">${link('compare/'+id+'/'+st.pair,'Compare with '+W[st.pair].title+' →')}${link(st.essay,entry(st.essay).title)}${st.weeks.map(n=>link('course/'+n,'Week '+n)).join('')}</div>
+  <h3>Field notes</h3><p>${st.revise}</p>
+  ${id==='30_4'?'<details class="firstNotes"><summary>Read my first impressions from week 1</summary><p></p></details>':''}
+  <div class="fieldNotes"><div class="row"><label>Visit date<input type="date" data-field="date"></label><label>Evidence<select data-field="mode"><option value="">Choose a source</option><option>Original</option><option>Substitute</option><option>Reproduction</option><option>Not available</option></select></label></div>
+  ${fields(id)}<p class="fieldStatus hint" role="status">Saved locally as you type. Download a copy before changing devices.</p></div></article>`
+ }
+ function render(k,mode){
+  if(Object.hasOwn(places,k))routePage(k,mode)
+  else index()
+  main.querySelectorAll('[data-stop]').forEach(box=>{
+   const id=box.dataset.stop
+   const first=box.querySelector('.firstNotes p')
+   if(first)first.textContent=course.firstNotes()||'No first impressions saved in this browser yet.'
+   box.querySelectorAll('[data-field]').forEach(el=>{
+    const field=el.dataset.field
+    el.value=notes[id]?.[field]||''
+    function mirror(){
+     if(el.tagName!=='TEXTAREA')return
+     const print=document.createElement('div')
+     print.className='printAnswer'
+     print.textContent=el.value
+     el.nextElementSibling?.remove()
+     el.after(print)
+    }
+    mirror()
+    el.oninput=()=>{
+     const d=notes[id]??={}
+     d[field]=el.value
+     mirror();save()
+    }
+   })
+  })
+  main.querySelectorAll('[data-print]').forEach(btn=>btn.onclick=()=>window.print())
+  main.querySelectorAll('[data-download]').forEach(btn=>btn.onclick=()=>{
+   const body=exportNotes()
+   if(!body){btn.parentElement.querySelector('.fieldStatus').textContent='No visit notes saved in this browser yet.';return}
+   const a=document.createElement('a')
+   a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
+   a.download='History-of-Looking-visits.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+  })
+ }
+ function lesson(n){
+  const ids=Object.keys(stops).filter(id=>stops[id].weeks.includes(n))
+  return ids.length?`<details class="courseBox"><summary>Optional gallery visits · ${ids.length} ${ids.length===1?'work':'works'}</summary><div class="visitList">${ids.map(preview).join('')}</div>${link('visits','All Oxford and London routes →')}</details>`:''
+ }
+ function work(id){
+  return stops[id]?`<p class="fieldBack">${link(routeTo(id),'Study this work in '+places[city(id)].city+' · '+room(id)+' →')}</p>`:''
+ }
+ return {render,lesson,work,exportNotes}
+})()
