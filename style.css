@@ -30,3 +30,13 @@ footer{flex-wrap:wrap}
 @media(max-width:760px){.passage,.threads{display:block}.passage{padding-top:24px}.reading{margin-bottom:35px}.reading .row input{width:100%}}
 @media(min-width:961px) and (max-width:1160px){nav{gap:12px;font-size:13px}}
 @media(max-width:560px){nav{display:grid;grid-template-columns:repeat(4,auto);row-gap:9px}nav a{width:fit-content}}
+
+
+.essay-list{background:#eee9dd;margin:18px 0 32px;padding:18px 5%;color:var(--red)}
+.essay-list summary{cursor:pointer;font:16px/1.55 Georgia,serif}
+.essay-list ol{columns:2;column-gap:52px;margin:14px 0 0;padding-left:24px}
+.essay-list li{break-inside:avoid}
+.essay-list button{background:none;text-align:left;border:0;padding:6px 0;font:17px/1.35 Georgia,serif}
+.passage h2{scroll-margin-top:24px}
+.reading-link{font:16px/1.6 Georgia,serif;color:var(--red);margin:12px 0}
+@media(max-width:760px){.essay-list ol{columns:1}}

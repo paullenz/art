@@ -81,17 +81,28 @@ function essayLinks(o){
  const jump=(cls,title)=>`<button onclick="document.querySelector('.${cls}').scrollIntoView()">${title} ↓</button>`
  return `<div class="row">${jump('reading','Read the essay')}${o.keys?jump('workshop','Training &amp; connections'):''}${jump('bibliog','Sources')}${link('connections','All connections →')}</div>`
 }
+function readPart(i){
+ const h=document.getElementById('part-'+i)
+ if(h){h.focus({preventScroll:true});h.scrollIntoView({block:'start'})}
+}
 function chapters(o){
- let e=essays[o.id], seen=new Set(), figures=[],html='',parts=[]
+ let e=essays[o.id], headings=e.lines.filter(s=>s.startsWith('#')), seen=new Set(), figures=[],html='',parts=[]
  function flush(){if(html){parts.push(`<div class="passage"><div>${html}</div><aside>${figures.join('')}</aside></div>`);html='';figures=[]}}
  for(let line of e.lines){
-  if(line.startsWith('#')){flush();html='<h2>'+line.slice(1)+'</h2>'}
+  if(line.startsWith('#')){flush();html='<h2 tabindex="-1" id="part-'+parts.length+'">'+line.slice(1)+'</h2>'}
   else if(line.startsWith('!'))figures.push(figure(line.slice(1)))
-  else html+='<p>'+annotate(line,o.id,seen)+'</p>'
+  else if(line.startsWith('^')){
+   let [title,url]=library.sources[line.slice(1)]
+   html+='<div class="reading-link">'+outside(url,title)+'</div>'
+  }else if(line.startsWith('~')){
+   let [l,r]=line.slice(1).split('/')
+   html+='<div class="reading-link">'+link('compare/'+l+'/'+r,'Compare '+W[l].title+' with '+W[r].title+' →')+'</div>'
+  }else html+='<p>'+annotate(line,o.id,seen)+'</p>'
  }
  flush()
  let ties=tiesFor(o.id)
- return `<div class="reading">${parts.join('')}${e.shop?`<div class="workshop"><small>Training, colleagues &amp; successors</small><p>${annotate(e.shop,o.id)}</p></div>`:''}
+ let contents=headings.length>=5?`<details class="essay-list" open><summary>In this essay · ${headings.length} sections</summary><ol>${headings.map((h,i)=>`<li><button onclick="readPart(${i})">${h.slice(1)}</button></li>`).join('')}</ol></details>`:'' 
+ return `<div class="reading">${contents}${parts.join('')}${e.shop?`<div class="workshop"><small>Training, colleagues &amp; successors</small><p>${annotate(e.shop,o.id)}</p></div>`:''}
  ${ties.length?`<h2>People &amp; patronage</h2><div class="threads">${ties.map(c=>thread(c,o.id)).join('')}</div>`:''}
  <a class="more" href="#connections">Browse all artist connections →</a>
  ${references(o)}</div><h2>${o.keys?'Movements and history to explore':'Artists to explore'}</h2>${grid(relatedTo(o))}`
