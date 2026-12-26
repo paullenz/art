@@ -85,6 +85,11 @@ function readPart(i){
  const h=document.getElementById('part-'+i)
  if(h){h.focus({preventScroll:true});h.scrollIntoView({block:'start'})}
 }
+function workshopRoute(id){
+ const route=library.techniques||[], i=route.indexOf(id)
+ if(i<0)return ''
+ return `<div role="navigation" aria-label="Workshop essays"><small>In the workshop · Essay ${i+1} of ${route.length}</small><div class="row">${i?link(route[i-1],'← '+entry(route[i-1]).title):''}${i+1<route.length?link(route[i+1],'Next · '+entry(route[i+1]).title+' →'):link('ideas','Explore all ideas →')}</div></div>`
+}
 function chapters(o){
  let e=essays[o.id], headings=e.lines.filter(s=>s.startsWith('#')), seen=new Set(), figures=[],html='',parts=[]
  function flush(){if(html){parts.push(`<div class="passage"><div>${html}</div><aside>${figures.join('')}</aside></div>`);html='';figures=[]}}
@@ -105,7 +110,7 @@ function chapters(o){
  return `<div class="reading">${contents}${parts.join('')}${e.shop?`<div class="workshop"><small>Training, colleagues &amp; successors</small><p>${annotate(e.shop,o.id)}</p></div>`:''}
  ${ties.length?`<h2>People &amp; patronage</h2><div class="threads">${ties.map(c=>thread(c,o.id)).join('')}</div>`:''}
  <a class="more" href="#connections">Browse all artist connections →</a>
- ${references(o)}</div><h2>${o.keys?'Movements and history to explore':'Artists to explore'}</h2>${grid(relatedTo(o))}`
+ ${workshopRoute(o.id)}${references(o)}</div><h2>${o.keys?'Movements and history to explore':'Artists to explore'}</h2>${grid(relatedTo(o))}`
 }
 for(let o of topics){
  let e=essays[o.id];if(!e)continue
@@ -136,7 +141,7 @@ function similar(s,t){if(s.length<5||Math.abs(s.length-t.length)>1)return false
 let query='',category='Everything',region='All regions'
 function catalogue(page){
  let title={artists:'Artists',ideas:'Movements, techniques & history',gallery:'The gallery',search:'Search the collection'}[page]
- main.innerHTML=`<section><small>1250 — 1500 &nbsp; / &nbsp; Index</small><h1>${title}</h1><div class="row"><a class="more" href="#commons">Browse the Commons catalogue →</a><a class="more" href="#connections">Explore artist connections →</a></div><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe'],region)}</select><span id="count"></span></div><div id="results"></div></section>`
+ main.innerHTML=`<section><small>1250 — 1500 &nbsp; / &nbsp; Index</small><h1>${title}</h1>${page==='ideas'?'<div class="row"><a class="more" href="#t1">In the workshop · Read five illustrated essays →</a></div>':''}<div class="row"><a class="more" href="#commons">Browse the Commons catalogue →</a><a class="more" href="#connections">Explore artist connections →</a></div><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe'],region)}</select><span id="count"></span></div><div id="results"></div></section>`
  $('#query').value=query;find();if(page==='search')$('#query').focus()
 }
 function find(){
