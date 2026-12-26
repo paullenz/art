@@ -68,3 +68,11 @@
 .courseBox details a{display:inline-block;margin-bottom:14px}
 .courseText .plate{margin-block:26px}
 .courseText .guided{max-width:590px}
+.handin>summary{background:var(--red);padding:13px 16px;color:#fff;font:16px system-ui;border-radius:3px}
+.handin label{display:block;font:15px/1.6 system-ui;margin-top:18px}
+.handin select,.handin input,.handin textarea{display:block;margin:6px 0;width:100%;font-size:16px}
+.handin textarea{height:230px;line-height:1.5}
+.handin #portfolio{height:320px}
+.handin button:disabled{opacity:.55;cursor:default}
+.handin #markPreview{font:16px/1.45 monospace;background:#f2eee4}
+.handin #priorNumber{height:52px}

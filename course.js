@@ -23,7 +23,7 @@ function saveCourse(){
 function exportCourse(){
  const body=syllabus.map((w,i)=>{
  const d=state(i+1)
- return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response'}[k])+'\n'+d[k])].join('\n\n')
+ return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
  }).join('\n\n———\n\n')
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
@@ -91,10 +91,11 @@ function board(){
  <p>This first syllabus concentrates on Italy and the Low Countries. Weeks 1–4 include full lessons and interactive tutorials. Weeks 5–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
- <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study with no automatic marking or academic credit.</p>
+ <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
  ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
  <h3>Reviewing your work</h3><p>Allocate 30 marks to precise visual evidence, 25 to the strength of the argument, 20 to critical use of appropriate sources, 15 to engaging a serious alternative and 10 to clarity and attribution. In the timed paper use the 20 source marks for identifying what would need checking and why.</p>
  <p>For each judgement, quote the sentence that earned it. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p></details>
+ ${marking.records()}
  ${methods(0)}
  ${actions}
  ${titles.map((title,t)=>`<div class="courseTerm"><small>Term ${t+1} &nbsp; / &nbsp; Weeks ${1+12*t}–${12+12*t}</small><h2>${title}</h2>
@@ -152,6 +153,7 @@ function week(n){
  <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
  ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
  ${input('draft','Your response')}
+ ${marking.panel(n,due)}
  <details class="courseBox"><summary>Review your answer</summary><ol>
  <li>Underline the sentence a reader could most reasonably dispute.</li>
  <li>Can a reader find the exact detail that led to it? Name its location.</li>
@@ -172,6 +174,7 @@ function week(n){
  count()
  }
  wireLesson(n,d)
+ marking.wire(n,w,d,due,saveCourse)
  $('#weekDone').onchange=e=>{d.done=e.target.checked;saveCourse()}
  saveCourse()
 }
