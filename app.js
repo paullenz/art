@@ -35,7 +35,7 @@ function notebook(id){
  return `<details><summary>Study notes &amp; bookmarks</summary><div class="row">${buttons}</div><textarea aria-label="Private note" placeholder="What did you notice?" oninput="save('${id}','note',this.value)"></textarea><div id="status" class="hint">Saved automatically in this browser on this device.</div></details>`
 }
 const essays=library.chapters, connections=library.ties
-const subjects={t0:[0,1,3,6],t2:[0,1,2],t3:[1,3,4,5],t5:[0,1,2,4,5],t8:[3,6,11,15],t10:[7,8,9,10,11,14,15,16,17,22],t13:[12,13,19,20,21],t18:[18,16,15]}
+const subjects={t0:[0,1,3,6],t2:[0,1,2],t3:[1,3,4,5],t5:[0,1,2,4,5],t8:[3,6,11,15],t10:[7,8,9,10,11,14,15,16,17,22],t13:[12,13,19,20,21],t18:[18,16,15],...library.subjects}
 const aliases={Cimabue:0,Duccio:1,Giotto:2,'Simone Martini':3,'Ambrogio Lorenzetti':4,'Pietro Lorenzetti':5,Sluter:6,Brunelleschi:7,Ghiberti:8,Donatello:9,Masaccio:10,'Fra Angelico':11,Angelico:11,'Jan van Eyck':12,'Rogier van der Weyden':13,Rogier:13,'Piero della Francesca':14,'Paolo Uccello':15,Uccello:15,Mantegna:16,Botticelli:17,'Giovanni Bellini':18,Memling:19,'Hugo van der Goes':20,Bosch:21,Leonardo:22}
 A.forEach((a,i)=>aliases[a.title]=i)
 const people=library.people
@@ -94,7 +94,7 @@ function chapters(o){
  return `<div class="reading">${parts.join('')}${e.shop?`<div class="workshop"><small>Training, colleagues &amp; successors</small><p>${annotate(e.shop,o.id)}</p></div>`:''}
  ${ties.length?`<h2>People &amp; patronage</h2><div class="threads">${ties.map(c=>thread(c,o.id)).join('')}</div>`:''}
  <a class="more" href="#connections">Browse all artist connections →</a>
- ${references(o)}</div><h2>${o.keys?'Movements to explore':'Artists to explore'}</h2>${grid(relatedTo(o))}`
+ ${references(o)}</div><h2>${o.keys?'Movements and history to explore':'Artists to explore'}</h2>${grid(relatedTo(o))}`
 }
 for(let o of topics){
  let e=essays[o.id];if(!e)continue

@@ -1,0 +1,36 @@
+# The History of Looking • Research plan
+
+The first edition covers Western European art from 1250 to 1500. It began with 23 artists, eight movement essays and 15 shorter introductions. Follow an object from the people who paid for it to the people who used it. Let the evidence determine how confidently we connect two artists.
+
+## First cycle • Complete the existing course
+
+| Batch | Question | Pages and evidence | Progress |
+| --- | --- | --- | --- |
+| 1 | Who decided what got made? | [Siena](https://paullenz.github.io/art/#t6), [plague](https://paullenz.github.io/art/#t7), [the Baptistery](https://paullenz.github.io/art/#t9), [Florentine households](https://paullenz.github.io/art/#t19). Compare civic accounts, bequests, competitions and inventories. | Four essays written in research/history.js |
+| 2 | What could a workshop make? | Gold and tempera, fresco, relief and casting, oil, printmaking. Use conservation records and technical photographs to reconstruct the order of work. Start with Cennini, the National Gallery Technical Bulletin and the Getty’s conservation publications. | Next |
+| 3 | How does a picture control time and space? | Perspective, continuous narrative, foreshortening, sfumato. Build one repeatable looking exercise per page. Test it on Masaccio, Memling, Mantegna and Leonardo. | Planned |
+| 4 | What happens when interpretations disagree? | The Last Supper and Garden of Earthly Delights. Pair conservation history with competing readings. Distinguish the surviving object from reconstructions of its original state. | Planned |
+
+## Second cycle • Extend the timeline
+
+Dates overlap because artists, objects and ideas travelled. Each row is a proposed research batch. Check the earlier entries before adding a new profile.
+
+| Batch | Focus | Artists to investigate | Starting point |
+| --- | --- | --- | --- |
+| 5 | Florence, Milan and Rome, c. 1480–1527 | Verrocchio, Perugino, Ghirlandaio, Bramante, Michelangelo, Raphael, with Leonardo carried forward | Compare workshop training with the contracts and rival commissions of Julius II. Start with the Vatican Museums, the Uffizi and the National Gallery. |
+| 6 | Venice and the Veneto, c. 1490–1576 | Giorgione, Titian, Sebastiano del Piombo, Lotto, Tintoretto, Veronese | Follow a contested attribution, a confraternity commission and a court portrait. Use the Accademia, Prado and Kunsthistorisches Museum. |
+| 7 | Northern Europe, c. 1470–1569 | Schongauer, Dürer, Grünewald, Cranach, Holbein, Bruegel | Trace one print across borders and one altarpiece through religious change. Start with the British Museum, Musée Unterlinden and Basel. |
+| 8 | Courts, cities and workshops, c. 1520–1600 | Pontormo, Rosso, Parmigianino, Bronzino, Sofonisba Anguissola, Lavinia Fontana, El Greco | Investigate access to training, the trade in portraits and migration between courts. Consult the Prado, Uffizi and Bologna collections. |
+
+Review geographic coverage, women’s participation, anonymous makers and surviving media before planning the seventeenth century.
+
+## How to run a batch
+
+1. Pick one row. Read the matching entries and related artists only. List the unanswered questions and the objects already on the site.
+2. Start with museum object records and primary documents. Use scholarship to test contested claims. Keep a working distinction between documented contact, possible influence and a modern comparison. Link sources on each page.
+3. Draft a short invitation, a substantial illustrated essay and a question the reader can answer by looking. Check whether another page already tells the same story.
+4. For new objects check rights, credit, collection, date range, attribution and image dimensions. Keep existing IDs so study notes survive. Extend timeline controls and date labels before admitting objects beyond 1500.
+5. Keep each batch in a separate file. Check artwork references, related artists, source links, search and phone and desktop layouts. Publish together and verify the live pages.
+6. For a usage estimate record both remaining percentages in Settings → Usage before and after a batch, noting any intervening reset or other usage. Compare like-sized batches. These figures are estimates, especially when the meter rounds.
+
+No automatic schedule is assumed. The next batch starts with the five material and workshop topics.
