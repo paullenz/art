@@ -43,7 +43,7 @@ Create a short methods library. Start with description, comparative form, iconog
 
 Weeks 5–8 now add workshop practice, a scale study for the first portfolio, civic patronage and a test of historical causation. Each includes three guided details and three tutorial positions with separate responses. The first eight weeks have object records, as do the two competition reliefs and the later Abraham panel in week 11.
 
-Weeks 9–12 complete the first term with court employment, chapel patronage, rival accounts of the competition and an essay on the spectator. Object records cover all 12 assigned pairs. Next, develop weeks 13–16 and continue the audit through the second term.
+Weeks 9–12 complete the first term with court employment, chapel patronage, rival accounts of the competition and an essay on the spectator. Object records cover all 12 assigned pairs. Weeks 13–16 introduce technical imaging, interpretation, devotional responses and the movement of images. Week 16 puts a cropped detail back into its full panel and offers two routes through the assessed commentary. The object audit now covers the first 16 weekly pairs. Next, develop weeks 17–20.
 
 Prioritise the works assigned to the 24 weeks, then the rest of the curated gallery. Give each physical object a stable identity. Link details, alternate images, copies, casts and restorations to it. Preserve existing artwork URLs and notebook keys.
 
