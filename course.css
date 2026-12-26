@@ -81,3 +81,14 @@
 .plate .objectFile summary{cursor:pointer;font:600 .82rem/1.5 system-ui,sans-serif}
 .plate .objectFile p{font:inherit;margin:.65rem 0}
 .plate .objectFile a{text-decoration:underline;text-underline-offset:3px}
+
+.vaultStudy{background:#f4efe5;padding:clamp(12px,3vw,26px);margin:1.3rem 0}
+.vaultStudy svg{display:block;width:100%;height:auto;background:#222a25}
+.vaultStudy .upright{max-width:420px;margin:auto;aspect-ratio:1.8}
+.vaultStudy .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:14px 0}
+.vaultStudy button{font:500 15px system-ui;padding:10px 12px;min-height:44px;border:1px solid #665e50;background:transparent;color:#242a24;cursor:pointer}
+.vaultStudy button[aria-pressed=true],.vaultStudy button:hover:enabled{color:#fff9e9;background:#263c31}
+.vaultStudy button:disabled{opacity:.48;cursor:default}
+.vaultStudy p{min-height:5em}
+.course .plate figcaption a{display:inline-block;max-width:100%;min-height:1.5em}
+.courseText .plate img{display:block;max-width:100%;height:auto;margin:auto}

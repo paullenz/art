@@ -40,6 +40,7 @@ function lesson(n){
  const [title,prompt,...lines]=foundations.lessons[n-2]
  return `<div class="courseText"><small>Looking laboratory · 30 minutes</small><h2>${title}</h2>${input('initial',prompt)}
  ${lines.map(l=>{
+ if(l==='&')return vaultStudy()
  if(l==='%')return guidedLooking('course'+n)
  const text=l.slice(1)
  if(l[0]==='#')return `<h3>${text}</h3>`
@@ -69,6 +70,7 @@ function challenge(n,d){
 function wireLesson(n,d){
  const guide=main.querySelector('.guided')
  if(guide)initLooking(guide)
+ if(n===20)wireVault(main.querySelector('.vaultStudy'))
  for(const el of main.querySelectorAll('input[name="claim"]')){
  el.onchange=()=>{
  d.choice=+el.value
@@ -93,7 +95,7 @@ function board(){
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
  <section><div class="courseIntro"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
- <p>This first syllabus concentrates on Italy and the Low Countries. Weeks 1–16 include full lessons and interactive tutorials. Weeks 17–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
+ <p>This first syllabus concentrates on Italy and the Low Countries. Weeks 1–20 include full lessons and interactive tutorials. Weeks 21–24 are study guides using the existing essays. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
@@ -194,7 +196,7 @@ return {
  },
  back(page,l,r){
  const n=progress.last,w=syllabus[n-1]
- if(w&&(w.readings.includes(page)||w.pair.includes(page)||(n===2&&page==="1_6")||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
+ if(w&&(w.readings.includes(page)||w.pair.includes(page)||(n===2&&page==="1_6")||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
  }
 }
 })()
