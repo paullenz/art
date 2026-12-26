@@ -40,3 +40,22 @@ footer{flex-wrap:wrap}
 .passage h2{scroll-margin-top:24px}
 .reading-link{font:16px/1.6 Georgia,serif;color:var(--red);margin:12px 0}
 @media(max-width:760px){.essay-list ol{columns:1}}
+.archive{border-top:1px solid var(--line);margin-top:55px;padding-top:30px;scroll-margin-top:16px}
+.archive h2{margin:10px 0}
+.archive .hint{max-width:760px}
+.archive .row input{min-width:min(270px,100%)}
+.archive-card{overflow-wrap:anywhere;min-width:0}
+.art-open,.art-fallback{display:grid;place-items:center;width:100%;height:clamp(174px,23vw,310px);border:none;padding:0;margin-bottom:16px;background:#ede7da;overflow:hidden}
+.art-open{cursor:zoom-in}
+.art-open img{width:100%;height:clamp(174px,23vw,310px);object-fit:contain;display:block}
+.archive-card h3{font:22px/1.18 Georgia,serif;margin:6px 0}
+.archive-card .hint{margin:6px 0 12px}
+.archive-card details,.archive-card .credit,.archive-count{font:13px/1.6 system-ui;margin:6px 0;padding:0}
+.archive-card summary{cursor:pointer}
+.archive-card a,.archive a.more{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:580px){.archive-card h3{font-size:18px}.archive-card .credit,.archive-card details{font-size:12px}.archive select{max-width:45%}}
+.collection-view #viewer{height:calc(100% - 150px)}
+.viewer-credit{padding:8px 16px;max-width:100%;overflow:auto;height:85px;text-align:center;font:14px/1.55 system-ui;color:#f9f6ee;overflow-wrap:anywhere}
+.viewer-credit a,.viewer-error a{color:#f0d498;text-decoration:underline}
+.viewer-error{padding:2rem;text-align:center}
+@media(max-width:540px){.collection-view #controls{gap:6px}.collection-view #controls button{padding:9px 12px}}

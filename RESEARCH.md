@@ -6,10 +6,16 @@ The first edition covers Western European art from 1250 to 1500. It began with 2
 
 | Batch | Question | Pages and evidence | Progress |
 | --- | --- | --- | --- |
-| 1 | Who decided what got made? | [Siena](https://paullenz.github.io/art/#t6), [plague](https://paullenz.github.io/art/#t7), [the Baptistery](https://paullenz.github.io/art/#t9), [Florentine households](https://paullenz.github.io/art/#t19). Compare civic accounts, bequests, competitions and inventories. | Four essays written in research/history.js |
+| 1 | Who decided what got made? | [Siena](https://paullenz.github.io/art/#t6), [plague](https://paullenz.github.io/art/#t7), [the Baptistery](https://paullenz.github.io/art/#t9), [Florentine households](https://paullenz.github.io/art/#t19). Compare civic accounts, bequests, competitions and inventories. | Four expanded essays, about 11,900 words in research/history.js |
 | 2 | What could a workshop make? | Gold and tempera, fresco, relief and casting, oil, printmaking. Use conservation records and technical photographs to reconstruct the order of work. Start with Cennini, the National Gallery Technical Bulletin and the Getty’s conservation publications. | Next |
 | 3 | How does a picture control time and space? | Perspective, continuous narrative, foreshortening, sfumato. Build one repeatable looking exercise per page. Test it on Masaccio, Memling, Mantegna and Leonardo. | Planned |
 | 4 | What happens when interpretations disagree? | The Last Supper and Garden of Earthly Delights. Pair conservation history with competing readings. Distinguish the surviving object from reconstructions of its original state. | Planned |
+
+## Artist profiles and image sources
+
+All 23 profiles now have biographical chapters, dated events and links to comparative studies in research/lives.js. The [wider catalogue](https://paullenz.github.io/art/#commons) follows these artists across their careers, including works beyond 1500. Its first import has 2,674 distinct Commons files. A single object may appear in multiple views or in a study of a detail.
+
+The Commons workflow runs on demand or when its code changes. Review the per-artist counts after each run. It looks for creator or architect statements and an image on Wikidata, then retrieves the credit and licence from Commons. Check the individual museum and image records before drawing conclusions about authorship. The original selected works and study notes have separate identifiers.
 
 ## Second cycle • Extend the timeline
 

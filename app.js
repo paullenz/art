@@ -79,7 +79,7 @@ function filterTies(){
 function essayLinks(o){
  if(!essays[o.id])return ''
  const jump=(cls,title)=>`<button onclick="document.querySelector('.${cls}').scrollIntoView()">${title} ↓</button>`
- return `<div class="row">${jump('reading','Read the essay')}${o.keys?jump('workshop','Training &amp; connections'):''}${jump('bibliog','Sources')}${link('connections','All connections →')}</div>`
+ return `<div class="row">${jump('reading','Read the essay')}${o.keys?jump('archive','More artworks'):''}${o.keys?jump('workshop','Training &amp; connections'):''}${jump('bibliog','Sources')}${link('connections','All connections →')}</div>`
 }
 function readPart(i){
  const h=document.getElementById('part-'+i)
@@ -123,8 +123,9 @@ function detail(o){
  <div class="row"><a class="more" href="#compare/${id}/${second||others[0].im}">Compare ↗</a>${o!==owner?link(owner.id,'Read about '+owner.title):''}</div>
  <div class="links hint">Further reading &nbsp; <a href="${a.link}" target="_blank" rel="noopener">Smarthistory ↗</a> · <a href="https://en.wikipedia.org/wiki/${owner.wiki}" target="_blank" rel="noopener">Artist reference ↗</a></div><hr>${notebook(o.id)}</article></div>
  ${essays[o.id]?chapters(o):'<h2>Connections</h2>'+grid([...related,...others].slice(0,4))}
- ${o.keys?`<h2>Selected works</h2><div class="row"><select aria-label="Gallery order" onchange="sortGallery('${o.id}',this.value)">${options(['Curated order','By date','By title'])}</select><a href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(o.title)}" target="_blank" rel="noopener">Explore more on Commons ↗</a></div><div id="selected">${grid(o.keys.map(k=>W[k]))}</div>`:''}
+ ${o.keys?`<h2>Selected works</h2><div class="row"><select aria-label="Gallery order" onchange="sortGallery('${o.id}',this.value)">${options(['Curated order','By date','By title'])}</select><a href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(o.title)}" target="_blank" rel="noopener">Explore more on Commons ↗</a></div><div id="selected">${grid(o.keys.map(k=>W[k]))}</div>${archiveShell(o.id)}`:''}
  <div class="row">${n>0?link(topics[n-1].id,'← '+topics[n-1].title):''} ${link('home','Timeline')} ${n>=0&&topics[n+1]?link(topics[n+1].id,topics[n+1].title+' →'):''}</div></section>`
+ if(o.keys)loadArchive(o)
  $('textarea').value=store[o.id]?.note||''
 }
 function sortGallery(id,sort){let list=entry(id).keys.map(k=>W[k]);if(sort==='By date')list.sort(byDate);if(sort==='By title')list.sort((a,b)=>a.title.localeCompare(b.title));$('#selected').innerHTML=grid(list)}
@@ -135,7 +136,7 @@ function similar(s,t){if(s.length<5||Math.abs(s.length-t.length)>1)return false
 let query='',category='Everything',region='All regions'
 function catalogue(page){
  let title={artists:'Artists',ideas:'Movements, techniques & history',gallery:'The gallery',search:'Search the collection'}[page]
- main.innerHTML=`<section><small>1250 — 1500 &nbsp; / &nbsp; Index</small><h1>${title}</h1><a class="more" href="#connections">Explore artist connections →</a><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe'],region)}</select><span id="count"></span></div><div id="results"></div></section>`
+ main.innerHTML=`<section><small>1250 — 1500 &nbsp; / &nbsp; Index</small><h1>${title}</h1><div class="row"><a class="more" href="#commons">Browse the Commons catalogue →</a><a class="more" href="#connections">Explore artist connections →</a></div><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe'],region)}</select><span id="count"></span></div><div id="results"></div></section>`
  $('#query').value=query;find();if(page==='search')$('#query').focus()
 }
 function find(){
@@ -176,15 +177,16 @@ function render(){
  if(route)positions[route]=scrollY
  let [page,l,r]=location.hash.slice(1).split('/');page=page||'home';route=page;records=[]
  if(entry(page))detail(entry(page))
+ else if(page==='commons')archivePage(l)
  else if(page==='connections')connectionsPage()
  else if(page==='study')study()
  else if(page==='compare')compare(l,r)
  else if(['gallery','artists','search','ideas'].includes(page)){
  if(!entry(window.previous)){query='';region='All regions'}
  category=({gallery:'Gallery',artists:'Artist',ideas:'Ideas',search:'Everything'})[page];catalogue(page)}
- else if(page==='about')main.innerHTML=`<section class="links"><h1>About this edition</h1><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>A selective history of Western European art, concentrated on Italy and the Low Countries. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. Some works straddle 1500.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>Open any image’s page for the Commons file record and licence. The gallery is a selection. Reproductions are resized and converted to WebP. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · Smarthistory ↗</a></li>`).join('')}</ul></section>`
+ else if(page==='about')main.innerHTML=`<section class="links"><h1>About this edition</h1><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>A selective history of Western European art, concentrated on Italy and the Low Countries. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. Some works straddle 1500.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>Open any image’s page for the Commons file record and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata creator and image statements and links to Wikimedia Commons. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The following applies to the selected gallery. Reproductions are resized and converted to WebP. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · Smarthistory ↗</a></li>`).join('')}</ul></section>`
  else home()
- document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+page))
+ document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+(page==='commons'?'gallery':page)))
  document.title=(entry(page)?.title||'Western European art')+' · The History of Looking'
  scrollTo(0,entry(window.previous)&&!entry(page)?positions[page]||0:0);window.previous=page;scrollYear()
 }

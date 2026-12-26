@@ -981,3 +981,307 @@ for(const [id,life] of Object.entries(lives)){
  })
 }
 })()
+;[
+ [
+  [
+   "1272",
+   "Witnesses a legal act in Rome, already described as a painter"
+  ],
+  [
+   "1301",
+   "Shares a Pisan commission with Giovanni di Apparecchiato"
+  ],
+  [
+   "1302",
+   "Last surviving payments for work at Pisa"
+  ]
+ ],
+ [
+  [
+   "1278",
+   "Paid for a Sienese financial register cover"
+  ],
+  [
+   "1319",
+   "Taviana documented as his widow, seven children survive"
+  ]
+ ],
+ [
+  [
+   "1320s",
+   "Begins work for Robert of Anjou in Naples late in the decade"
+  ],
+  [
+   "1337",
+   "Dies in Florence, leaving the bell tower unfinished"
+  ]
+ ],
+ [
+  [
+   "1317",
+   "Associated with the court of Robert of Anjou"
+  ],
+  [
+   "1324",
+   "Marries Giovanna, Lippo Memmi’s sister"
+  ]
+ ],
+ [
+  [
+   "1327",
+   "Enters the Florentine guild of doctors and apothecaries"
+  ],
+  [
+   "1335",
+   "Works with his brother Pietro at Santa Maria della Scala"
+  ],
+  [
+   "1348",
+   "Writes his will in the vernacular"
+  ]
+ ],
+ [
+  [
+   "1335",
+   "Signs the hospital façade cycle with Ambrogio"
+  ],
+  [
+   "1348",
+   "Disappears from the record around the time of the plague"
+  ]
+ ],
+ [
+  [
+   "c.1379",
+   "Possible entry in the Brussels stoneworkers’ register"
+  ],
+  [
+   "1404",
+   "Death of his patron Philip the Bold"
+  ],
+  [
+   "1406",
+   "His nephew Claus de Werve takes over the workshop"
+  ]
+ ],
+ [
+  [
+   "1377",
+   "Born into the Florentine household of a notary"
+  ],
+  [
+   "1446",
+   "Dies in Florence"
+  ],
+  [
+   "1447",
+   "His adopted son Buggiano begins his memorial"
+  ]
+ ],
+ [
+  [
+   "1403",
+   "Contracts for the first doors with Bartolo di Michele"
+  ],
+  [
+   "1444",
+   "His parentage is challenged over eligibility for civic office"
+  ],
+  [
+   "1455",
+   "Dies in Florence, his sons trained in the family business"
+  ]
+ ],
+ [
+  [
+   "1427",
+   "Lists his elderly mother Orsa in his tax declaration"
+  ],
+  [
+   "1466",
+   "Dies in Florence, leaving work on the San Lorenzo pulpits"
+  ]
+ ],
+ [
+  [
+   "1401",
+   "Born at Castel San Giovanni"
+  ],
+  [
+   "1406",
+   "His brother, the future painter Scheggia, is born"
+  ]
+ ],
+ [
+  [
+   "1417",
+   "Joins a lay confraternity in Florence as a practising painter"
+  ],
+  [
+   "1447",
+   "Works with Benozzo Gozzoli at Orvieto"
+  ],
+  [
+   "1455",
+   "Dies in Rome"
+  ]
+ ],
+ [
+  [
+   "1426",
+   "His brother Hubert dies in Ghent"
+  ],
+  [
+   "1434",
+   "Philip the Good stands godfather by proxy to his first child"
+  ],
+  [
+   "1439",
+   "Paints his wife Margareta"
+  ],
+  [
+   "1441",
+   "Dies in Bruges"
+  ]
+ ],
+ [
+  [
+   "1426",
+   "Marries Elisabeth Goffaert"
+  ],
+  [
+   "1427",
+   "Enters the records of Robert Campin’s shop"
+  ],
+  [
+   "1437",
+   "Birth of his son Pieter, later a painter"
+  ]
+ ],
+ [
+  [
+   "1432",
+   "Early professional dealings with Antonio d’Anghiari"
+  ],
+  [
+   "1445",
+   "The Misericordia confraternity commissions an altarpiece at home"
+  ]
+ ],
+ [
+  [
+   "1450s",
+   "Marries Tommasa Malifici"
+  ],
+  [
+   "1456",
+   "Birth of Antonia, later recorded as a painter"
+  ],
+  [
+   "1468",
+   "Returns from Urbino"
+  ],
+  [
+   "1475",
+   "Dies in Florence"
+  ]
+ ],
+ [
+  [
+   "1440s",
+   "Receives his early training with Squarcione in Padua"
+  ],
+  [
+   "1506",
+   "Dies in Mantua, leaving his sons to settle his affairs"
+  ]
+ ],
+ [
+  [
+   "1458",
+   "Listed as a schoolboy in his father’s tax return"
+  ],
+  [
+   "1470s",
+   "Takes his former teacher’s son Filippino into his workshop"
+  ],
+  [
+   "1510",
+   "Dies in Florence"
+  ]
+ ],
+ [
+  [
+   "1453",
+   "Marriage of Nicolosia Bellini to Andrea Mantegna"
+  ],
+  [
+   "1506",
+   "Dürer describes meeting the older painter in Venice"
+  ],
+  [
+   "1507",
+   "Gentile Bellini dies, leaving a major picture unfinished"
+  ]
+ ],
+ [
+  [
+   "c.1450",
+   "Probable loss of his parents at Seligenstadt"
+  ],
+  [
+   "1487",
+   "Tanne dies, leaving three children under age"
+  ],
+  [
+   "1494",
+   "Dies in Bruges"
+  ]
+ ],
+ [
+  [
+   "1468",
+   "Works on celebrations for the Burgundian ducal wedding"
+  ],
+  [
+   "1474",
+   "Begins a succession of terms of guild office"
+  ]
+ ],
+ [
+  [
+   "c.1480",
+   "Marries Aleid van de Meervenne"
+  ],
+  [
+   "1488",
+   "Admitted to the inner circle of the brotherhood around this time"
+  ]
+ ],
+ [
+  [
+   "1452",
+   "Grandfather Antonio records his birth"
+  ],
+  [
+   "1457",
+   "Listed in his grandfather’s household"
+  ],
+  [
+   "1490",
+   "The boy later called Salaì enters his household"
+  ],
+  [
+   "1504",
+   "Death of his father Ser Piero"
+  ],
+  [
+   "1519",
+   "Dies at Amboise, leaving his papers to Francesco Melzi"
+  ]
+ ]
+].forEach((events,i)=>{
+ const year=e=>parseInt(e[0].replace(/^c\./,''))
+ A[i].ev.push(...events)
+ A[i].ev.sort((a,b)=>year(a)-year(b))
+})
