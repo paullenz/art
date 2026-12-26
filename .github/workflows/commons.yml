@@ -1,0 +1,25 @@
+name: Catalogue Commons artworks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/commons.yml', 'tools/commons.py']
+permissions:
+  contents: write
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect illustrated works and file credits
+        run: python3 tools/commons.py
+      - name: Save the catalogues
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- commons/*.json
+          if ! git diff --staged --quiet; then
+            git commit -m 'Refresh Wikimedia Commons artwork records and licences'
+            git push origin HEAD:main
+          fi
