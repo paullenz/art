@@ -93,6 +93,10 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 
 [Oxford first-year papers and object-based essay](https://www.hoa.ox.ac.uk/first-year-prelims) · [Harvard HAA 10 and looking laboratories](https://haa.fas.harvard.edu/class/haa-10-introduction-history-art) · [Warwick, The Renaissance: North and South](https://courses.warwick.ac.uk/modules/2025/HA2F1-30). These inform the design. The syllabus and assessment scheme are original to this project.
 
+## Weekly reading and catalogue coverage
+
+For each new teaching week, audit the catalogue and add sourced artist profiles for missing principal artists as part of that package. Include object records, rights-checked works where available and links to related pages. Assign one artist, one movement and one history page with a focused weekly question and return links. Create or extend relevant readings where needed. Check links, navigation and mobile layout before publishing.
+
 ## Publication ledger
 
 - V01 · Oxford and London guides live and tested at b535a7c.
@@ -106,4 +110,5 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 - Y1-D08 · Year One final examination · complete · [Year One final](https://paullenz.github.io/art/#course/final) · a013a05 verified live. Chromium 320/390/1280 px, all timer phases, return after expiry, locking, untimed repeat, export and 24 lessons passed. Standalone mark, existing portfolio unchanged.
 - Y2-T04-W01 · complete · [The stranger at the table](https://paullenz.github.io/art/#course/y2w01) · d0a92e8 verified live. Chromium 320/390/1280 px, images, linked zoom, tutorial, saved work, export and Year One regressions passed.
 - Y2-T04-W02 · complete · [Whose face is it?](https://paullenz.github.io/art/#course/y2w02) · ff22308 verified live. Chromium 320/390/1280 px, images, linked zoom, tutorial, saved work, export and Year One regressions passed.
-- Y2-T04-W03 · Mughal court painting and the journeys of European images · in progress · claim ff22308-d9341.
+- Y2-T04-W03 · complete · [Who gets the book?](https://paullenz.github.io/art/#course/y2w03) · e4713aa verified live. Chromium 320/390/1280 px, images, linked zoom, tutorial, saved work, export and Year One regressions passed. Set reading and return links checked for 27 weeks. Added Caravaggio, Artemisia Gentileschi and Bichitr (38 profiles), two movements and three history readings.
+- Y2-T04-W04 · Rubens, Antwerp altarpieces and the politics of the workshop · next.
