@@ -1,7 +1,8 @@
 // Intrinsic dimensions keep the full artwork space reserved during decoding.
 const artworkSize={"2_6": [880, 858], "16_5": [736, 960], "14_1": [849, 960], "11_9": [250, 189], "10_5": [747, 960], "11_13": [960, 803], "12_10": [960, 546], "9_1": [639, 960], "10_3": [960, 443], "2_5": [632, 960], "4_11": [960, 590], "14_9": [838, 880], "2_7": [880, 828], "12_0": [698, 960], "0_1": [536, 960], "8_5": [619, 960], "6_11": [636, 960], "16_1": [524, 960], "6_16": [640, 960], "7_4": [797, 880], "13_5": [701, 960], "12_3": [751, 960], "17_14": [960, 384], "17_12": [1080, 709], "15_1": [595, 960], "1_2": [664, 880], "5_9": [940, 960], "5_4": [960, 685], "22_6": [960, 664], "19_8": [741, 960], "16_2": [960, 743], "7_1": [880, 495], "16_7": [960, 656], "0_9": [637, 960], "19_4": [960, 594], "22_10": [605, 960], "20_5": [880, 875], "17_18": [960, 905], "8_4": [960, 611], "6_14": [880, 629], "9_8": [615, 960], "8_7": [960, 926], "4_4": [960, 743], "22_100": [960, 480], "1_6": [673, 960], "1_9": [880, 857], "18_10": [960, 573], "21_5": [395, 960], "12_1": [702, 960], "20_2": [795, 960], "20_4": [960, 398], "3_1": [960, 833], "18_8": [880, 773], "15_2": [880, 674], "7_6": [960, 540], "12_4": [364, 960], "3_7": [880, 677], "1_3": [960, 536], "14_4": [669, 960], "12_2": [880, 649], "13_4": [960, 397], "19_7": [734, 960], "15_4": [960, 543], "18_3": [753, 960], "13_1": [960, 757], "20_1": [960, 585], "6_15": [960, 641], "17_5": [960, 785], "17_13": [960, 603], "11_2": [852, 880], "5_8": [960, 929], "4_1": [709, 960], "13_6": [960, 839], "11_8": [741, 880], "21_1": [960, 686], "19_1": [880, 586], "6_13": [960, 720], "3_6": [626, 880], "18_2": [635, 960], "4_2": [513, 960], "0_4": [837, 960], "22_4": [880, 870], "5_2": [880, 804], "6_12": [773, 960], "1_1": [880, 826], "14_7": [657, 960], "6_10": [611, 960], "1_10": [880, 841], "16_8": [880, 754], "11_1": [960, 697], "21_4": [960, 557], "3_2": [880, 717], "22_7": [906, 960], "22_13": [639, 880], "10_7": [475, 960], "15_6": [960, 530], "21_3": [960, 547], "10_1": [960, 673], "4_5": [808, 880], "4_10": [960, 463], "2_10": [603, 960]}
 const $=s=>document.querySelector(s), main=$('main'), works=Object.values(W), artist=w=>A[w.a],img=(id,alt=W[id].title)=>W[id].external?sourceCard(id):`<img loading="lazy" src="${W[id].path||id+'.webp'}" alt="${alt}">`,byDate=(a,b)=>a.year-b.year
-const topics=[...T,...A].sort(byDate),all=[...topics,...works]
+const publishedArtists=A.filter(Boolean)
+const topics=[...T,...publishedArtists].sort(byDate),all=[...topics,...works]
 const lastYear=Math.max(1773,...all.map(o=>Number(o.year)||0))
 $('#rangeEnd').textContent=lastYear
 const entry=id=>all.find(o=>o.id===id), link=(id,label)=>`<a href="#${id}">${label||entry(id).title}</a>`,label=o=>o.kind||artist(o).title
@@ -180,7 +181,7 @@ function compare(left,right){
 }
 let last=-1
 function quiz(){
- let next;do{next=Math.floor(Math.random()*A.length)}while(next===last||W[A[next].im].external);last=next
+ let next;do{next=Math.floor(Math.random()*A.length)}while(next===last||!A[next]||W[A[next].im].external);last=next
  let a=A[next],choices=[a,...A.filter(x=>x!==a).sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5)
  $('#quiz').innerHTML=`<img class="question" src="${W[a.im].path||a.im+'.webp'}" alt="Unidentified work for the attribution exercise"><div class="row">${choices.map(x=>`<button onclick="answer('${x.id}')">${x.title}</button>`).join('')}</div><div id="answer"></div>`
 }

@@ -9,7 +9,8 @@ function artistPage(i,name,life,city,region,wiki,events,works,refs,opening,lines
  return key
  })
  const [p,q,r]=opening
- A.push({id,title:name,life,city,region,wiki,ev:events,keys,im:keys[0],link:refs[0][1],year:W[keys[0]].year,kind:'Artist',p,q,r,noArchive:true})
+ // Unpublished batches leave gaps. Keep later URLs and saved notes attached to their original IDs.
+ A[i]={id,title:name,life,city,region,wiki,ev:events,keys,im:keys[0],link:refs[0][1],year:W[keys[0]].year,kind:'Artist',p,q,r,noArchive:true}
  library.chapters[id]={lines,refs:refs.map((ref,j)=>{const k='cat'+i+'_'+j;library.sources[k]=ref;return k})}
  for(const t of topics)library.subjects[t].push(i)
  const [type,text,pic]=relation

@@ -32,8 +32,8 @@ function archiveShell(id,standalone=false){
  <p class="hint">Records without a verified reuse category remain searchable, but open at the source rather than displaying an image here. Recognized licence labels are not a substitute for an individual rights audit.</p><div class="grid entries"></div><div class="archive-end"></div></div>`
 }
 function archivePage(id){
- const a=A.find(x=>x.id===id)
- main.innerHTML=`<section><small>Gallery / Catalogue</small><h1>${a?a.title:'Art on Commons'}</h1><div class="row"><select aria-label="Choose an artist" onchange="location.hash=this.value"><option value="commons">All artists</option>${[...A].sort((x,y)=>x.title.localeCompare(y.title)).map(x=>`<option value="commons/${x.id}" ${a===x?'selected':''}>${x.title}</option>`).join('')}</select>${a?link(a.id,'Read the biography →'):''}${link('gallery','Selected works →')}</div>${archiveShell(a?.id,true)}</section>`
+ const a=publishedArtists.find(x=>x.id===id)
+ main.innerHTML=`<section><small>Gallery / Catalogue</small><h1>${a?a.title:'Art on Commons'}</h1><div class="row"><select aria-label="Choose an artist" onchange="location.hash=this.value"><option value="commons">All artists</option>${[...publishedArtists].sort((x,y)=>x.title.localeCompare(y.title)).map(x=>`<option value="commons/${x.id}" ${a===x?'selected':''}>${x.title}</option>`).join('')}</select>${a?link(a.id,'Read the biography →'):''}${link('gallery','Selected works →')}</div>${archiveShell(a?.id,true)}</section>`
  loadArchive(a)
 }
 function viewLarge(list,start){
@@ -114,7 +114,7 @@ async function loadArchive(a){
  const status=root.querySelector('.archive-count'),grid=root.querySelector('.entries'),end=root.querySelector('.archive-end')
  const [query,kind,order]=root.querySelectorAll('input,select')
  let rows=[],shown=0,results=[],misses=0
- const artists=a?[a]:A
+ const artists=a?[a]:publishedArtists
  const batch=await Promise.allSettled(artists.map(archiveFor))
  if(!root.isConnected)return
  batch.forEach(r=>{if(r.status==='fulfilled')rows.push(...r.value);else misses++})
