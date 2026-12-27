@@ -40,3 +40,7 @@ Six unchanged Met Open Access primaryImageSmall reproductions, checked individua
 ## Würzburg sculpture
 
 Met 470315 and 471993, public-domain flag confirmed, unmodified primaryImageSmall files. Cleveland Museum of Art 1959.42 and 1959.43, CC0 recorded on each collection page, unmodified web images. The standing bishop retains the workshop attribution.
+
+## Holbein family
+
+Städel HM 6–9 and HM 19 use the museum’s public-domain collection images, including the museum’s own highlighting of the outer wings. Five Commons files (Berlin sons, Basel boys, Hermitage portrait and Folger Utopia) each returned Public domain in imageinfo. Source files and museum records are linked separately where available. The Folger sheet is distinct from the Portuguese copy. Original JPEGs and supplied thumbnails kept unchanged.

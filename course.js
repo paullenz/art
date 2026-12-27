@@ -24,6 +24,8 @@ const extensions={
  24:['a65','For an independent attribution study, distinguish the workshop, patron and individual painter in Cranach’s Saint Maurice and the Luther portraits. Compare the archive’s evidence for the Uffizi portrait of the elder painter.']
 }
  const anchors={
+  2:['a140','Write the elder Holbein’s label without mentioning either son. What does his Frankfurt commission tell you about the cost of treating a painter as a predecessor?'],
+  18:['a141','Try hanging the Basel boys in both orders. What supports a claim that the panels belong together, and what evidence would let you name either sitter?'],
   14:['a139','Which object lets you name Saint Stephen? Compare the evidence for the unnamed seated bishop before deciding how much the Arnolfini mirror can prove.'],
   7:['a138','Compare the gate in Siena with the synagogue doorway in Regensburg. What would you miss about the power of each council if the image were your only evidence?'],
   9:['a137','Follow the White King to the dining table. What evidence would show that an imperial image intended to circulate actually reached its audience?'],
