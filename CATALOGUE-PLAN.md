@@ -21,7 +21,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C07 · complete · d3a5533 verified live. Both Pisani, Cavallini, Gaddi and the Limbourg brothers. 84 profiles and 249 image records, including two views of one pulpit.
 - Y2-T05-W02 · complete · 0099a8f verified live. Van Dyck and Rembrandt, the 1639 auction and print publishing. Next C13 and C09 before Y2-T05-W03. Explore still life, ceramics and trade.
 - C13 · complete · 82e4115 verified live. Leyster, Hals, Van Oosterwijck, Ruysch and Kalf. 89 profiles, 258 image records.
-- C17 · in progress, see shared claim. Then Y2-T05-W03.
+- C17 · complete · 7511132 verified live. Peeters, Beert, Claesz and Heda. 93 profiles and 265 image records.
+- Y2-T05-W03 · in progress, see shared claim. Next C18, C19, Y2-T05-W04.
 
 ## Coverage review
 
