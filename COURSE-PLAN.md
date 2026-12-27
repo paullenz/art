@@ -135,4 +135,4 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C20 · complete · [Dutch landscapes](https://paullenz.github.io/art/#a101) · c077b7b verified live. Chromium 320/390/1280 px, images, regional search, notes passed.
 - C21 · complete · [London workshops](https://paullenz.github.io/art/#a107) · 4cb6ece verified live. Chromium 320/390/1280 px, Britain filter, images, notes passed.
 - Y2-T05-W05 · complete · [Where could the painter have stood?](https://paullenz.github.io/art/#course/y2w13) · 53290b5 verified live. Chromium 320/390/1280 px, zoom, tutorial, reading returns, fieldwork, persistence and export passed.
-- Next · C22, C23, Y2-T05-W06. Western Europe only. No active claim. Check deployment before claiming C22.
+- C22 · in progress · claim 9f280f06-742aee5d. Women and the Paris Salon. Then C23 and Y2-T05-W06.

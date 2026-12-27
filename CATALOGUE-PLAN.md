@@ -29,6 +29,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C20 · complete · c077b7b verified live. Van Goyen, Salomon van Ruysdael, Jacob van Ruisdael, Cuyp, Hobbema and Berckheyde. 107 profiles, 296 images.
 - C21 · complete · 4cb6ece verified live. Beale, Laroon the Elder, Hogarth and Darly. 111 profiles, 306 images.
 - Y2-T05-W05 · complete · 53290b5 verified live. Van Goyen, tonal landscapes and Haarlem linen, t50 and t51. Next C22 and C23 before Y2-T05-W06.
+- C22 · in progress, see shared claim. Then C23 and Y2-T05-W06.
 
 ## Coverage review
 
