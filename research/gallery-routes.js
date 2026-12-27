@@ -279,3 +279,68 @@ Write two labels for the seated man. In the first describe his position as preci
 function routeIndex(){
  return Object.entries(studyRoutes).map(([label,group])=>'<details class="links italyList"><summary>'+label+' · '+Object.keys(group).length+' guided studies</summary><ol>'+Object.keys(group).map(id=>'<li>'+link(id,W[id].title+' · '+group[id].heading)+'</li>').join('')+'</ol></details>').join('')
 }
+
+// Each key names the study that proposes the pairing. Reversed pairs can share a prompt.
+const studyQuestions={
+ '1_3':'Locate Joseph in the Nativity and Gabriel in the Annunciation. Which figure has to cross more thresholds before reaching Mary? Count one threshold that is made by a person.',
+ '1_9':'Follow Gabriel’s leading foot. Where could it come down next in each picture? How much warning does Mary have of his arrival?',
+ '1_10':'Find a place in each panel where two successive actions could be mistaken for simultaneous events. What tells you to read them in order?',
+ '1_1':'Compare what the travellers can carry with what a fisherman must leave behind. What single detail makes each departure costly?',
+ '1_6':'Count the angels nearest the floor, then the heads beneath the seat. How do the two painters turn the weight of the throne into a question about who matters?',
+ '0_1':'Who can see through the structure underneath Mary? Draw a path from the bottom edge to the child in each picture and mark the first obstruction.',
+ '2_10':'Find the least visible attendant in each assembly. Which surviving part of a body convinces you there is another person behind the throne?',
+ '3_1':'What has to happen to a message when it reaches the centre of each panel? Follow the words where you can, then follow the architecture.',
+ '5_9':'Who has already learnt that a child has been born? Identify the person in each scene for whom that news has to travel furthest.',
+ '4_5':'Continue the floor towards the spectator. How far can you extend its lines before you have to invent part of the building?',
+ '2_5':'Trace a straight line from the head of each cross to its foot. Where does the body depart furthest from that line? What does the cloth behind it let you measure?',
+ '0_4':'Which evidence for the witnesses survives at the ends of each cross? Distinguish an absence in the wood from a loss of paint.',
+ '2_6':'Find the two faces closest to meeting in each scene. Who could withdraw, and which hand would have to release its grip first?',
+ '2_7':'Choose a person seen from behind in each crowd. What action are you obliged to reconstruct on the far side of that back?',
+ '3_6':'Compare the boy’s folded arms with Gabriel’s. What does the person opposite contribute to your judgement of obedience or defiance?',
+ '3_2':'A join divides one Annunciation and a written greeting crosses the other. What would happen to the conversation if you increased the distance between the speakers?',
+ '0_9':'Follow the edge of each seat towards the nearest angel. Does the angel appear to carry the throne, steady it or present it to you?',
+ '1_2':'Compare the hand touching the veil with the hand stopping a child from rolling. In which picture would the greater change follow if the fingers relaxed?',
+ '4_2':'How much of each child is supported by a hand and how much by a lap? Use a fold of fabric to make the case.',
+ '4_4':'Find the shortest unobstructed route to Mary. What happens to the visitor’s claim to a place at the front when a virtue has already taken it?',
+ '3_7':'Compare the strips of shade under the canopy and under the shop fronts. Which kinds of public business could be carried on beneath each?',
+ '4_10':'Join the two photographs at the gate. Which travellers appear twice, and what do you lose if the wall becomes the end of the story?',
+ '4_11':'Compare the scale of the threat in the sky with the threat in the street. How much of the difference in size is down to the photographer?',
+ '4_1':'Where does a traveller have room to turn back? Describe how a shield and a city gate can each restrict a route.',
+ '5_2':'Follow an imaginary servant carrying a dish in one scene and a message in the other. Where is it easier to see the destination than to reach it?',
+ '5_4':'Match three points of contact with the dead body. Which hands could be taken away once the body has reached the ground?',
+ '5_8':'Find a division which keeps two saints apart and one which allows a room to continue behind it. How much work is done by the frame?',
+ '6_10':'Use the projecting pages to identify the reader in profile. Which feature of his face becomes decisive only when you stand in front of him?',
+ '6_16':'Locate the book in the wider view before looking at Jeremiah’s eyes. From which angle is it easiest to recognise an act of reading?',
+ '6_11':'Match each angel to a supporting column. How does the photograph of the upper part persuade us that both angels belong exclusively to David?',
+ '6_15':'Restore the king’s scroll to the close view. Does the axis of the carved group run through his crown or the space beside him?',
+ '6_12':'Look past the edge of Daniel’s cap towards Isaiah. Is it possible to decide whether their eyes meet from either position?',
+ '6_13':'Compare the shadow under Daniel’s brim with that under Jeremiah’s brow. How far can you use either photograph to estimate a prophet’s age?',
+ '6_14':'Match the blue diagonal across the angel to a fold in the wider view. Which signal of mourning survives when the eye itself disappears?',
+ '7_4':'Which arm could still be stopped by a voice? Compare the remaining gap between messenger and father before looking at the knife.',
+ '8_8':'Compare the gaps around each ram. How soon can a spectator see the solution, and how soon could Abraham see it?',
+ '8_7':'What occupies the lowest point of the quatrefoil in each relief? How does the workshop keep the principal action clear of that awkward corner?',
+ '8_4':'Find the furthest episode in each landscape. Does a shallow mark in the distance mean an event happened earlier, later or somewhere else?',
+ '8_5':'Locate the sacrifice within the square, then within the quatrefoil. How much space has Ghiberti given up to make room for an earlier promise?',
+ '7_1':'Count the divisions you can see from outside. Which are reliable evidence about the spaces a person can walk through inside?',
+ '7_6':'Compare a blue roundel with a white rib. Which feature could be removed without changing the way the structure stands up? What information would disappear?',
+ '9_8':'Match the openings inside the projecting elbows. What happens below the hands once a mass of marble drapery gives way to an exposed bronze leg?',
+ '9_1':'How much of Goliath would you recognise if you saw only the lowest quarter of each statue? Compare the space taken by his head with David’s feet.',
+ '10_1':'Compare what a book can tell us about a bishop in each painting. When could a painted letter become evidence about a painter?',
+ '10_3':'Find the position of a spectator from the painted building in each fresco. Now test that position against the shadows on a human body.',
+ '10_7':'Which doorway could you plausibly walk through? Use a foot, a threshold and a receding architectural edge to test the apparent depth.',
+ '10_5':'Separate the repetition of a body within a story from its repetition in a modern illustration. Where would you draw a boundary around one event?',
+ '11_1':'Try the position of the arms of each Virgin. Which gesture could be sustained by someone standing in prayer, and which needs a seat?',
+ '11_8':'What does an arch do to the space around a raised arm or a wing? Identify where the frame comes closest to touching the action.',
+ '11_2':'Compare the places occupied by the nearest kneeling figures. How does a spectator get past them to reach the centre?',
+ '11_14':'Which saints could turn to face a spectator if the panels moved? Where does the fixed altarpiece have to paint that turn into a body?',
+ '11_13':'Locate the point at which the body is furthest from the upright timber. How much space has been left for the next person to take the weight?',
+ '11_9':'Compare access to Lawrence with access to the throne. Who can actually reach a hand at the centre of each group?'
+}
+function studyPrompt(left,right){
+ if(guidedWorks[left]?.pair===right)return studyQuestions[left]
+ if(guidedWorks[right]?.pair===left)return studyQuestions[right]
+}
+for(const [id,study] of Object.entries(guidedWorks)){
+ const record=objectFiles[id].slice(0,4)
+ W[id].extra=[W[id].extra,study.label,study.heading,...study.paragraphs,...record,studyQuestions[id]].join(' ')
+}
