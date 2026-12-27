@@ -62,7 +62,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-B07 · complete · a4981e7 verified live. Words including opening and exercises: Van Orley 1157, Massys 1205, Van Aelst workshop 1184, Campin 1253. No exact prose paragraph repeats across 75. Chromium 320/390/1280 citations, comparisons, notes, course draft and export passed. Both live files matched and all four routes verified at 390.
 - Manual biography runs target ten profiles, within three verified packages at most. Keep research depth and verification gates. Automation paused.
 - P1600-B08 · complete · c4dfb8f verified live. Italian commissions +4,591 words. Sebastiano 1351, Tintoretto 1430, Lotto 1401, Veronese 1481, Giorgione 1550, Titian 1605, Martini 1710, Ambrogio 1755, Pietro 1749, Uccello 1717. Chromium 320/390/1280 citations, comparisons, notes, course draft and export passed. Both files matched live and all ten routes checked at 390. Florence clock record verified via web reader (direct automated fetch 403).
-- Next · P1600-B09 deepen northern biographies and workshops through 1600. Rogier, Memling, Campin, Schongauer, Burgkmair, Baldung, Holbein the Elder, Altdorfer, Sluter, Massys. P1600-02d5 deferred. No active claim. Automated development remains paused.
+- Active claim P1600-B09-63efa10c8a · Northern workshops and patrons. Ten profiles. Manual run, automation paused.
 
 ## Pre-1600 consolidation coverage matrix
 
