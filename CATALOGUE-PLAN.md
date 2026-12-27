@@ -46,7 +46,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-01 · complete · 5dbe72a and 8ba304c verified live. Dürer and Bruegel, a42–43, t58–59. Mobile/desktop checked, six reading return links repaired.
 
 - P1600-02a · complete · 69ae195 verified live. Holbein a44, 3,003 chapter prose words, six new Met OA works (seven curated records overall), updated events and connections.
-- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. Next P1600-E01 manual expansion of t58/t59 (shared claim); subsequently P1600-02c Grünewald only on Paul's instruction.
+- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. P1600-E01 manual expansion of t58/t59 to 3,623/3,874 prose words respectively (shared claim, awaiting live verification); subsequently P1600-02c Grünewald only on Paul's instruction.
 
 ## Pre-1600 consolidation coverage matrix
 
