@@ -1,5 +1,10 @@
 const course=(()=>{
 const extensions={
+ 2:["a81","Set the date of Cavallini’s mosaics beside the story of a Florentine invention of weight. What can Rome change about that story without a documented meeting?"],
+ 3:["a83","Compare a page turned in prayer with a panel approached on foot. Which movements could each maker anticipate?"],
+ 5:["a82","Compare the gold light of a sacred ground with the angel above the shepherds. What evidence makes illumination seem to arrive from a particular direction?"],
+ 6:["a79","Compare a seated figure with Nicola’s reclining Virgin. Where does the support take the weight, and how much of that effect could survive a change of medium?"],
+ 7:["a80","Follow the Pisani from the Siena contract to Pistoia. Which parts of civic authorship can a list of paid workers establish?"],
  9:["a51","Price the journey of the Magi in time as well as materials. Where does Gentile invite a close inspection that would interrupt a procession?"],
  12:["a52","Trace the triangle enclosing three generations. Can you assign its geometry to either Masolino or Masaccio on the evidence of the painted surface?"],
  17:["a56","Compare an emperor embedded in Signorelli’s ornament with a mythological figure in an independent painting. Which is easier to overlook?"],
