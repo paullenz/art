@@ -46,7 +46,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-01 · complete · 5dbe72a and 8ba304c verified live. Dürer and Bruegel, a42–43, t58–59. Mobile/desktop checked, six reading return links repaired.
 
 - P1600-02a · complete · 69ae195 verified live. Holbein a44, 3,003 chapter prose words, six new Met OA works (seven curated records overall), updated events and connections.
-- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. P1600-E01 complete · c8864d5 verified live · t58/t59 3,623/3,874 chapter prose words, new independent movement/history depth, six existing Year One reading pathways preserved. No active claim. Automated development paused; next P1600-02c Grünewald only on Paul's instruction.
+- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. P1600-E01 complete · c8864d5 verified live · t58/t59 3,623/3,874 chapter prose words, new independent movement/history depth, six existing Year One reading pathways preserved. Active claim P1600-02c (manual, 2026-12-27) · Grünewald biography, Isenheim ensemble, collection records. Automated development remains paused.
 
 ## Pre-1600 consolidation coverage matrix
 
