@@ -31,7 +31,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - Y2-T05-W05 · complete · 53290b5 verified live. Van Goyen, tonal landscapes and Haarlem linen, t50 and t51. Next C22 and C23 before Y2-T05-W06.
 - C22 · complete · c29f2b5 verified live. Labille-Guiard, Vallayer-Coster, Benoist and Mayer. 115 profiles and 315 images.
 - C23 · complete · 02bb3f8 verified live. Atkins, Talbot, Henneman and Cameron. 119 profiles, 326 images.
-- Y2-T05-W06 · in progress, see shared claim. Next C24 and C25.
+- Y2-T05-W06 · complete · 8d8ce77 verified live. De Hooch, Talbot, British collecting and the photographic book, t52 and t53. Next C24 and C25 before Y2-T05-W07.
 
 ## Coverage review
 
