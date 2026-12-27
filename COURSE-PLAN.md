@@ -133,4 +133,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C19 · complete · [Dutch interiors](https://paullenz.github.io/art/#a97) · a18e0d7 verified live. Chromium 320/390/1280 px, regional search, images, notes passed.
 - Y2-T05-W04 · complete · [Who else can read the letter?](https://paullenz.github.io/art/#course/y2w12) · 79c415c verified live. Chromium 320/390/1280 px, zoom, tutorial, reading returns, fieldwork, saved work and export passed.
 - C20 · complete · [Dutch landscapes](https://paullenz.github.io/art/#a101) · c077b7b verified live. Chromium 320/390/1280 px, images, regional search, notes passed.
-- C21 · in progress · claim c077b7bb-4e1306f4. London workshops, portraiture and print. Then Y2-T05-W05.
+- C21 · complete · [London workshops](https://paullenz.github.io/art/#a107) · 4cb6ece verified live. Chromium 320/390/1280 px, Britain filter, images, notes passed.
+- Y2-T05-W05 · in progress · claim 4cb6ece9-c0089541. Landmarks and invented prospects.

@@ -27,7 +27,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C19 · complete · a18e0d7 verified live. De Hooch, Vermeer, Ter Borch and Metsu. 101 profiles, 284 image records.
 - Y2-T05-W04 · complete · 79c415c verified live. Dutch interiors, picture trade, t48 and t49. Next C20 and C21 before Y2-T05-W05.
 - C20 · complete · c077b7b verified live. Van Goyen, Salomon van Ruysdael, Jacob van Ruisdael, Cuyp, Hobbema and Berckheyde. 107 profiles, 296 images.
-- C21 · in progress, see shared claim. Then Y2-T05-W05.
+- C21 · complete · 4cb6ece verified live. Beale, Laroon the Elder, Hogarth and Darly. 111 profiles, 306 images.
+- Y2-T05-W05 · in progress, see shared claim. Next C22 and C23.
 
 ## Coverage review
 
@@ -50,6 +51,7 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C21 · British printmakers and painters · William Hogarth, Marcellus Laroon the Elder, Mary Beale and engraver Mary Darly. Prioritise London workshops and the sale of series.
 - C22 · France, women and the exhibition public · Adélaïde Labille-Guiard, Anne Vallayer-Coster, Marie-Guillemine Benoist and Constance Mayer. Audit Salon catalogues and collaborative attributions.
 - C23 · British photography and the book · Anna Atkins, Julia Margaret Cameron, William Henry Fox Talbot and the Reading Establishment. Trace copy-specific plates, assistants and publication.
+- C24 · Postwar and contemporary sculpture in Britain · Barbara Hepworth, Elisabeth Frink, Rachel Whiteread and Veronica Ryan. Separate casts, editions and installations. Link authorised views for protected works.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 
