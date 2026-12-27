@@ -104,4 +104,4 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 - Y1-D06 · Technical art history · complete · [What counts as the original?](https://paullenz.github.io/art/#course/technical) · 1cff031 verified live. Chromium 320/390/1280 px, evidence cards, tutorial, saved drafts, export, comparison and museum links passed.
 - Y1-D07 · Paired unseen papers · complete · [Two pictures, one argument](https://paullenz.github.io/art/#course/unseen) · 7ead775 verified live. Chromium 320/390/1280 px, timed and untimed modes, expiry, reload, locking, revision and export passed.
 - Y1-D08 · Year One final examination · complete · [Year One final](https://paullenz.github.io/art/#course/final) · a013a05 verified live. Chromium 320/390/1280 px, all timer phases, return after expiry, locking, untimed repeat, export and 24 lessons passed. Standalone mark, existing portfolio unchanged.
-- Y2-T04-W01 · Year Two opening week · Baroque and Counter-Reformation · next. Preserve the Year One routes, stored work and assessment weights.
+- Y2-T04-W01 · Caravaggio and the Counter-Reformation · in progress · claim 79bd2e7-d9341.
