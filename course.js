@@ -26,7 +26,7 @@ function exportCourse(){
  return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...assessmentTools.extras(d), ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
  }).join('\n\n———\n\n')
  const visitsText=visits.exportNotes()
- const body=lessons+giottoSeminar.notes(progress.giotto)+perspectiveSeminar.notes(progress.perspective)+seminars.notes(progress)+(visitsText?'\n\nGallery visits\n\n'+visitsText:'')
+ const body=lessons+giottoSeminar.notes(progress.giotto)+perspectiveSeminar.notes(progress.perspective)+seminars.notes(progress)+papers.notes(progress)+(visitsText?'\n\nGallery visits\n\n'+visitsText:'')
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
  a.download='History-of-Looking-portfolio.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
@@ -107,6 +107,7 @@ function board(){
  <p class="fieldBack"><a href="#course/giotto">Year One debate · Giotto and the banker →</a></p>
  <p class="fieldBack"><a href="#course/perspective">Year One debate · Brunelleschi and the mirror →</a></p>
  ${seminars.links()}
+ ${papers.links()}
  <p class="fieldBack">${link('visits','Oxford &amp; London gallery guides →')} · Take the course into the galleries with a 20, 75 or 120 minute visit.</p>
  ${marking.records()}
  ${methods(0)}
@@ -165,6 +166,7 @@ function week(n){
  ${[2,10].includes(n)?'<p><a href="#course/giotto">Research seminar · What did the banker buy? →</a></p>':''}
  ${[11,12].includes(n)?'<p><a href="#course/perspective">Research seminar · The hole in the evidence →</a></p>':''}
  ${seminars.links(n)}
+ ${papers.links(n)}
  ${visits.lesson(n)}
  ${input('notes','Study notes · details, sources and objections')}
  ${n<=foundations.cases.length?challenge(n,d):''}
@@ -208,6 +210,7 @@ return {
  if(id==="giotto")giottoSeminar.render(progress.giotto??={},saveCourse,input,actions)
  else if(id==="perspective")perspectiveSeminar.render(progress.perspective??={},saveCourse,input,actions)
  else if(seminars.list.has(id))seminars.render(id,progress[id]??={},saveCourse,input,actions)
+ else if(papers.list.has(id))papers.render(id,progress[id]??={},saveCourse,actions)
  else if(Number.isInteger(n)&&n>0&&n<=syllabus.length)week(n)
  else board()
  $('#courseDownload').onclick=exportCourse
