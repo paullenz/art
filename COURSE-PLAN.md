@@ -138,4 +138,4 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C22 · complete · [Women at the Salon](https://paullenz.github.io/art/#a111) · c29f2b5 verified live. Chromium 138 at 320/390/1280 px, timeline, navigation, France filter, images and notes passed.
 - C23 · complete · [British photography](https://paullenz.github.io/art/#a115) · 02bb3f8 verified live. Chromium 138 at 320/390/1280 px, timeline, images, notes, Britain filter and routes passed.
 - Y2-T05-W06 · complete · [What did a Dutch broom cost?](https://paullenz.github.io/art/#course/y2w14) · 8d8ce77 verified live. Chromium 138 at 320/390/1280 px, reading returns, zoom, tutorial, fieldwork, persistence and export passed.
-- Next · C24, C25, Y2-T05-W07. Western Europe only. No active claim. Check deployment before claiming C24.
+- C24 · in progress · claim 5439da2c-e4a1713b. Sculpture in Britain. Then C25 and Y2-T05-W07.
