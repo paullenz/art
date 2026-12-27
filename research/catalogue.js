@@ -1,3 +1,4 @@
+let registerArtist
 // Catalogue additions are independent of the syllabus. Keep numeric IDs stable.
 ;(()=>{
 function artistPage(i,name,life,city,region,wiki,events,works,refs,opening,lines,topics,relation){
@@ -74,4 +75,5 @@ artistPage(45,'Fra Filippo Lippi','c. 1406–1469','Florence, Prato and Spoleto'
  'Cover the landscape. The faces now form an exceptionally tight group. Uncover it and the distance to the hills makes the nearness of the angel almost startling. This is an effect one can explain without a name for any model.',
  '!45_1','#Teaching a contour','Botticelli studied with Lippi. Put one of Botticelli’s faces beside Mary’s profile. Describe the line from forehead to nose without using the word delicate. Does the transition require a change in the pressure of a contour, a passage of shadow or both?',
  'In London compare the National Gallery’s Annunciation. Which architectural boundary keeps a messenger apart from Mary? In the Uffizi picture the angel has already crossed into our space.'],['t10','t19'],['Learning to draw an edge','Compare the boundary between hair and air. What could Botticelli learn from Lippi and still make distinctive?','17_12'])
+registerArtist=artistPage
 })()

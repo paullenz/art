@@ -1,4 +1,21 @@
 const course=(()=>{
+const extensions={
+ 4:['a47','Trace the door in the Mérode Triptych. How could architecture admit a donor to an event painted before the wings existed?'],
+ 10:['a45','Compare Lippi’s intimate Madonna with the public scale of family patronage. Which details tell you who paid, and which merely invite intimacy?'],
+ 11:['a43','Try Dürer’s engraving as a counterexample to a competition panel. What does a repeated impression allow a judge to inspect that a unique relief makes difficult?'],
+ 13:['a47','Read the workshop attribution on the Mérode Triptych. Which claims about the donors depend on technical evidence for a sequence of additions?'],
+ 14:['a48','Take the halo away from the goldsmith. Which interpretation collapses? Return to the Arnolfini mirror and name a detail whose alteration would have an equally large effect.'],
+ 15:['a49','How might repeated appearances of the Holy Family affect a spectator differently from a single close view? Compare both panels before deciding.'],
+ 16:['a48','Compare the citizenship record of Petrus Christus with a travelling picture. What can each establish about movement between places?'],
+ 18:['a45','Read the Uffizi’s reservation about Lucrezia Buti. What would a name for a model add to your account of a sacred or mythological figure?'],
+ 19:['a50','Massys translated a grotesque head into a social exchange. What does this alternative use of facial expression expose about your reading of Leonardo’s company at supper?'],
+ 21:['a42','Follow the signed drawing into the engraving Big Fish Eat Little Fish. If Bosch’s name could sell an image he never drew, what is a Bosch-like monster evidence for?'],
+ 22:['a44','Compare the two viewing positions required by Holbein with your experience of Venetian surfaces. What does moving cost you in each case?']
+}
+function further(n){
+ const item=extensions[n]
+ return item?'<aside class="courseBox catalogueVisit"><h3>From the catalogue · optional</h3>'+link(item[0])+'<p>'+item[1]+'</p></aside>':''
+}
 const key='history-of-looking.course.v1'
 const titles=['Looking, belief and the city','Objects in motion, arguments in paint']
 const assessment=[
@@ -159,7 +176,7 @@ function week(n){
  <a class="more" href="#compare/${w.pair.join('/')}">Open both works with shared zoom →</a>
  
  ${n===11?'<p><a href="#8_5">See the later Abraham panel →</a> Find two episodes sharing its square field. Explain why it would make poor evidence for the jury’s decision.</p>':''}
- ${setReading(n,n-1)}
+ ${setReading(n,n-1)}${further(n)}
  <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
  <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
  ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
@@ -218,7 +235,7 @@ return {
  $('#courseDownload').onclick=exportCourse
  },
  back(page,l,r){
- if(currentReading?.ids.includes(page)){
+ if(currentReading&&(currentReading.ids.includes(page)||extensions[currentReading.route]?.[0]===page)){
  const route=currentReading.route
  main.insertAdjacentHTML('afterbegin','<div class="courseReturn">'+link('course/'+route,'← Return to '+(yearTwo.weeks.get(route)?.title||'week '+route))+'</div>')
  return
