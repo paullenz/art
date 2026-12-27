@@ -56,7 +56,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - Biography backlog · 19 profiles under 500 words through 1600. Prioritise the remaining short biographies, including the women’s workshops. Count artist-specific prose separately from shared essays. Check near-duplicates editorially.
 - P1600-B02 · complete · 35b220f verified live. [Lucas](https://paullenz.github.io/art/#a67) 254 → 2,013, [Antonello](https://paullenz.github.io/art/#a63) 258 → 2,000, [Benozzo](https://paullenz.github.io/art/#a54) 262 → 2,117 including openings and exercises. No repeated prose paragraphs across 75 profiles. Chromium 320/390/1280 navigation, notes, draft and export passed. Live files matched and all three routes checked at 390.
 - P1600-B03 · complete · 37a658a verified live. Words including opening and exercises: Gaddi 263 → 1,530, Nelli 265 → 1,524, Hemessen 269 → 1,627, Jacopo Bellini 269 → 1,597, Filippino Lippi 270 → 2,023. 19 added references. No exact paragraph repeats across 75. Chromium 320/390/1280 citation links, comparisons, notes, course draft and export passed. Both live files matched and all five routes verified at 390.
-- Next · P1600-B04 Signorelli, Cavallini, Domenico Veneziano, Lavinia Fontana and Giovanni Pisano. P1600-02d5 deferred. No active claim. Automated development remains paused.
+- Active claim P1600-B04-39cdf9f7d265 · Signorelli, Cavallini, Domenico Veneziano, Lavinia Fontana and Giovanni Pisano. Manual batch. Automation paused.
 
 ## Pre-1600 consolidation coverage matrix
 
