@@ -141,4 +141,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C24 · complete · [Sculpture in Britain](https://paullenz.github.io/art/#a119) · d2eeaff verified live. Chromium 138 at 320/390/1280 px, source views, compare, timeline, region and notes passed.
 - C25 · complete · [Haarlem and Leiden](https://paullenz.github.io/art/#a123) · b344859 verified live. Chromium 138 at 320/390/1280 px, images, navigation, notes and Week Five saved work passed.
 - Y2-T05-W07 · complete · [Who paid to look first?](https://paullenz.github.io/art/#course/y2w15) · f3e85f6 verified live. Chromium 138 at 320/390/1280 px, readings, fee exercise, tutorial, fieldwork, zoom, saved work and export passed.
-- C26 · in progress · claim 1c67d977-87775d1d. Brussels tapestry workshops. Then C27 and Y2-T05-W08.
+- C26 · complete · [Brussels tapestries](https://paullenz.github.io/art/#a127) · edd112c verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
+- C27 · in progress · claim edd112c2-df1faa86. Venetian views and print markets. Then Y2-T05-W08.
