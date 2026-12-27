@@ -100,4 +100,5 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 - Y1-D02 · Perspective · complete · [The hole in the evidence](https://paullenz.github.io/art/#course/perspective) · 92861dd verified live. Chromium 320, 390 and 1280 px, keyboard, geometry, persistence, joint notes export, comparison and gallery links passed.
 - Y1-D03 · Van Eyck · complete · [Who called it a wedding?](https://paullenz.github.io/art/#course/eyck) · e203963 verified live. Chromium 320/390/1280 px, evidence cards, tutorial, saved drafts, export, comparison and museum links passed.
 - Y1-D04 · Botticelli · complete · [A lesson for whom?](https://paullenz.github.io/art/#course/botticelli) · 0637e98 verified live. Chromium 320/390/1280 px, evidence cards, tutorial, saved drafts, export, comparison and museum links passed.
-- Y1-D05 · Leonardo · in progress · claim D05-0637e98-37d2.
+- Y1-D05 · Leonardo · complete · [Who painted the rocks?](https://paullenz.github.io/art/#course/leonardo) · 70fc43d verified live. Chromium 320/390/1280 px, evidence cards, tutorial, saved drafts, export, comparison and museum links passed.
+- Y1-D06 · Technical art history · next.
