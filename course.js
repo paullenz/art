@@ -1,5 +1,9 @@
 const course=(()=>{
 const extensions={
+ 9:["a51","Price the journey of the Magi in time as well as materials. Where does Gentile invite a close inspection that would interrupt a procession?"],
+ 12:["a52","Trace the triangle enclosing three generations. Can you assign its geometry to either Masolino or Masaccio on the evidence of the painted surface?"],
+ 17:["a56","Compare an emperor embedded in Signorelli’s ornament with a mythological figure in an independent painting. Which is easier to overlook?"],
+ 20:["a55","Compare the palace interior with papal Rome. Whose work is visible at the margins and what can a household document add?"],
  4:['a47','Trace the door in the Mérode Triptych. How could architecture admit a donor to an event painted before the wings existed?'],
  10:['a45','Compare Lippi’s intimate Madonna with the public scale of family patronage. Which details tell you who paid, and which merely invite intimacy?'],
  11:['a43','Try Dürer’s engraving as a counterexample to a competition panel. What does a repeated impression allow a judge to inspect that a unique relief makes difficult?'],
