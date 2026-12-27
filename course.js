@@ -24,6 +24,8 @@ const extensions={
  24:['a65','For an independent attribution study, distinguish the workshop, patron and individual painter in Cranach’s Saint Maurice and the Luther portraits. Compare the archive’s evidence for the Uffizi portrait of the elder painter.']
 }
  const anchors={
+  7:['a138','Compare the gate in Siena with the synagogue doorway in Regensburg. What would you miss about the power of each council if the image were your only evidence?'],
+  9:['a137','Follow the White King to the dining table. What evidence would show that an imperial image intended to circulate actually reached its audience?'],
   15:['a135','Trace the path from Joseph’s hand to the angels in the palm. How does Schongauer put a sequence of events into a single view of the Holy Family?'],
   19:['a136','Cover the angels above Sebastian’s head. Can the hands below still tell you what is happening? Try the same experiment with one group at Leonardo’s supper.'],
   11:['t58','Trace the difference between Dürer’s print business and the competition for a unique relief. How does a circulating design change who can judge an artist?'],

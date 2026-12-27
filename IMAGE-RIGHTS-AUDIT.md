@@ -31,3 +31,8 @@ References: [Google robots meta specification](https://developers.google.com/sea
 ## Upper Rhine additions
 
 Six Met Open Access images, unchanged primaryImageSmall files. Public-domain flag checked per object. Schongauer 336142, 336159 and 336167. Baldung 336235 (grey second state), 416644 and 336237. Each work links to its own collection record. The first state is a separate textual reference only.
+
+
+## Augsburg and Regensburg
+
+Six unchanged Met Open Access primaryImageSmall reproductions, checked individually for the public-domain flag and linked to collection records. Burgkmair 336203, 336204 and 431206. Altdorfer 336256, 428955 and 430256. The modern sculpture batch remains in research/sculpture.js but is no longer loaded. It contained eight source-only records.
