@@ -21,8 +21,6 @@ const extensions={
  21:['a42','Follow the signed drawing into the engraving Big Fish Eat Little Fish. If Bosch’s name could sell an image he never drew, what is a Bosch-like monster evidence for?'],
  22:['a44','Compare the two viewing positions required by Holbein with your experience of Venetian surfaces. What does moving cost you in each case?']
 }
-function further(n){
- const item=extensions[n]
  const anchors={
   11:['t58','Trace the difference between Dürer’s print business and the competition for a unique relief. How does a circulating design change who can judge an artist?'],
   13:['t58','Set the early Netherlandish panel beside a Renaissance print. Identify what can travel through a portable impression and what depends on the original object.'],
@@ -31,6 +29,8 @@ function further(n){
   23:['t59','Compare the regulation of sacred images across different cities and confessions. What evidence would establish a contemporary judgement of a specific picture?'],
   24:['t58','Construct a counterexample to a simple Italy-to-north model of the Renaissance. Use a named object and documented route of exchange.']
  }
+function further(n){
+ const item=extensions[n]
  const context=anchors[n]
  return item||context?'<aside class="courseBox catalogueVisit"><h3>From the catalogue · optional</h3>'+(item?link(item[0])+'<p>'+item[1]+'</p>':'')+(context?link(context[0])+'<p>'+context[1]+'</p>':'')+'</aside>':''
 }
@@ -253,7 +253,7 @@ return {
  $('#courseDownload').onclick=exportCourse
  },
  back(page,l,r){
- if(currentReading&&(currentReading.ids.includes(page)||extensions[currentReading.route]?.[0]===page)){
+ if(currentReading&&(currentReading.ids.includes(page)||extensions[currentReading.route]?.[0]===page||anchors[currentReading.route]?.[0]===page)){
  const route=currentReading.route
  main.insertAdjacentHTML('afterbegin','<div class="courseReturn">'+link('course/'+route,'← Return to '+(yearTwo.weeks.get(route)?.title||'week '+route))+'</div>')
  return
