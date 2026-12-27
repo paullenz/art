@@ -97,6 +97,29 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 
 The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and alternate two verified catalogue batches with one teaching week. Use the same claim protocol for both. Revisit earlier teaching where the expanded catalogue improves it while preserving existing notes and assessed work. Include object records, rights-checked works where available and links to related pages. Assign one artist, one movement and one history page with a focused weekly question and return links. Create or extend relevant readings where needed. Check links, navigation and mobile layout before publishing.
 
+## Pre-1600 consolidation programme (agreed 27 December 2026)
+
+**Current scope:** Western European art and its directly relevant historical contexts, from 1250 through 1600 inclusive. Freeze chronological extension of Year Two and later material, without deleting or hiding anything already published. Catalogue first, then movements, history and teaching revisions; do not advance beyond 1600 until Paul approves the review. Later-era queue items remain deferred, not cancelled. Artists whose lives cross 1600 may be treated where their formative work belongs to the pre-1600 period; distinguish later reception from the core account. No new stand-alone non-Western-European modules.
+
+### Quality gates and independently useful deliverables
+
+1. Audit existing artists by period, region, medium, biography length, evidence, selected works and Commons coverage. Target 2,000–4,000 words for major artists, 1,000–2,000 for substantial secondary profiles and 500–1,000 for documentary-limited makers. Do not pad uncertain early lives. Cover family, education, workshop, chronology, patrons, colleagues, social circumstances, technique, influence, disputes and reception where evidence permits. Cite primary records, catalogue identifiers and scholarship at point of use. Preserve valid existing studies; separate documents from inferences. Add multiple verified object records and rights-cleared images where practicable; source-link rather than assert unavailable rights.
+2. Broaden the catalogue independently of the syllabus, especially overlooked schools and media: late medieval workshops, architecture, German print and sculpture, French and British court and devotional production, Portuguese and Spanish traditions, Flemish tapestry, Mannerism, Venice after 1500, women and collaborative production. Use a gap matrix and continue updating it, not simply this illustrative name list.
+3. Develop coherent established and new movement anchor essays to 3,000–5,000 words where justified: Gothic, Sienese, Italo-Byzantine, Proto-Renaissance, International Gothic, Italian and Northern Renaissance, Mannerism, Venetian and regional traditions. Add historical narratives and thematic histories on the Church and pilgrimage, cities and guilds, plague and trade, humanism and printing, Reformation and iconoclasm, the Habsburg and other courts, patronage, artistic labour, women’s access, architecture, material technologies and collecting. Do not substitute narrowly object-led notes for these anchors.
+4. Revisit the 24 Year One weeks after relevant reference additions. Preserve existing assessed questions and local notebook IDs; provide essential, extended and scholarly reading, clear workload and primary/secondary distinctions. Add or improve optional assignments, case studies, unfamiliar artwork exercises, methods and exemplars where evidence warrants it. Do not rewrite the saved marking scheme or learner data. Test links and reading returns, mobile/desktop, and note preservation. Verify all new image rights and object identities individually.
+5. Before returning to later courses, issue an actual coverage report for 1250–1600 with word distribution, regional/media gaps, object/image coverage, source and assessment quality, and remaining uncertainties. Review with Paul; do not advance automatically across the date boundary.
+
+### Initial package queue (pre-1600 only)
+
+- P1600-01: Dürer and Bruegel the Elder; Northern Renaissance and print/religious-history anchor readings; Year One supplementary links. Expand further when artwork records and archives are curated.
+- P1600-02: Holbein, Cranach, Grünewald and the missing German workshop network; add Schongauer, Burgkmair, Baldung Grien, Altdorfer and Riemenschneider to independent gap queue; audit imagery and documentation.
+- P1600-03: Mannerism and the late Renaissance, including Pontormo, Bronzino, Parmigianino, Rosso, Cellini; deepen Titian, Tintoretto, Veronese and Giorgione. Track architecture and sculpture.
+- P1600-04: Western European regional gaps: France, Britain, Spain and Portugal before 1600, including securely documented workshops and architecture. Prioritise El Greco, Alonso Berruguete, Jean and François Clouet, Jean Fouquet, Nicolas Hilliard, foreign makers active at courts, and comparative regional context.
+- P1600-05: Early medieval-to-Renaissance gaps and deepening shorter biographies; expand workshop and women-maker histories, including Mayken Verhulst, Sofonisba Anguissola, Lavinia Fontana, Plautilla Nelli and Catharina van Hemessen.
+- P1600-06 onward: systematic batches of remaining artists, curated works, Commons study archives, movement and history anchors, and audited reading integration. Maintain a coverage matrix; split into substantive testable packages. Avoid race-to-quantity.
+
+The shared expected-head claim and verification protocol still applies, now within this queue. Do not claim C28, C29 or Y2-T06-W01 until the pre-1600 review has been agreed. The separate marking automation remains untouched.
+
 ## Publication ledger
 
 - V01 · Oxford and London guides live and tested at b535a7c.
@@ -144,4 +167,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C26 · complete · [Brussels tapestries](https://paullenz.github.io/art/#a127) · edd112c verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
 - C27 · complete · [Venetian views](https://paullenz.github.io/art/#a131) · 039abec verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
 - Y2-T05-W08 · complete · [Who owns the view?](https://paullenz.github.io/art/#course/y2w16) · 34f7fcf verified live. Chromium 138 at 320/390/1280 px, zoom, tutorial, reading and visit returns, persistence and export passed.
-- Next · C28, C29, Y2-T06-W01. Western Europe only. No active claim. Check deployment before claiming C28.
+- P1600-01 · content authored and static JS/data/reference checks passed; Dürer, Bruegel, two new context anchors, optional Year One readings. Await deployment and browser verification; do not claim P1600-02 until verified. No change to saved work or assessment weights.
+- Next · verify P1600-01 deployment, then P1600-02. Later queue deferred. No active claim.

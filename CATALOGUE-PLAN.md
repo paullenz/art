@@ -2,6 +2,10 @@
 
 Independent of the teaching sequence. Review the artist index, names with external references only, workshop and family links, geography and media. A person mentioned in a text may be a patron, a writer or a disputed attribution. Check the role before adding a profile.
 
+## Current editorial priority · 1250–1600
+
+Paul approved a consolidation of Western European coverage through 1600 before further chronology. Read the new pre-1600 programme and queue in COURSE-PLAN.md; it supersedes the former two-batches/one-new-week cycle until explicitly reviewed. Preserve existing later material and stable keys. All new independent catalogue research and reading revisions should strengthen the pre-1600 corpus and fill the regional and medium coverage gaps, regardless of current syllabus choices. Deepen existing major profiles and add verified works and accessible source links before treating a batch as complete. Retain old C-package IDs as historical or deferred; use P1600 package IDs in the shared ledger.
+
 ## Editorial order
 
 Western Europe only for all new research, makers, comparisons and teaching. Retain existing material. Include imported goods only as direct context for Western European works. This scope supersedes earlier queue suggestions.
@@ -38,6 +42,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C26 · complete · edd112c verified live. Van Aelst, the Pannemakers, Van Orley and Mortlake, a127–130, nine Met Open Access images.
 - C27 · complete · 039abec verified live. Canaletto, Bellotto, Marieschi and Brustolon, a131–134, eight Met OA and one Commons public domain image.
 - Y2-T05-W08 · complete · 34f7fcf verified live. Berckheyde and Canaletto, t56 and t57, National Gallery NG938 exercise. Next C28 and C29 before Y2-T06-W01.
+
+- P1600-01 · content authored and data checks passed, pending live and browser verification. Expanded existing a42 and a43; added movement t58 and history t59, four artist connections and Year One extension links. No new catalogue images claimed. Next: P1600-02 after verification.
 
 ## Coverage review
 

@@ -23,7 +23,16 @@ const extensions={
 }
 function further(n){
  const item=extensions[n]
- return item?'<aside class="courseBox catalogueVisit"><h3>From the catalogue · optional</h3>'+link(item[0])+'<p>'+item[1]+'</p></aside>':''
+ const anchors={
+  11:['t58','Trace the difference between Dürer’s print business and the competition for a unique relief. How does a circulating design change who can judge an artist?'],
+  13:['t58','Set the early Netherlandish panel beside a Renaissance print. Identify what can travel through a portable impression and what depends on the original object.'],
+  21:['t59','Read the section on Antwerp publishing. Separate the written evidence for who invented a design from the historical hypothesis about who would buy it.'],
+  22:['t58','Compare northern engraving, Venetian painting and a portrait commissioned in England. Which differences are technical, which depend on the audience?'],
+  23:['t59','Compare the regulation of sacred images across different cities and confessions. What evidence would establish a contemporary judgement of a specific picture?'],
+  24:['t58','Construct a counterexample to a simple Italy-to-north model of the Renaissance. Use a named object and documented route of exchange.']
+ }
+ const context=anchors[n]
+ return item||context?'<aside class="courseBox catalogueVisit"><h3>From the catalogue · optional</h3>'+(item?link(item[0])+'<p>'+item[1]+'</p>':'')+(context?link(context[0])+'<p>'+context[1]+'</p>':'')+'</aside>':''
 }
 const key='history-of-looking.course.v1'
 const titles=['Looking, belief and the city','Objects in motion, arguments in paint']
