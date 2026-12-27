@@ -1,3 +1,4 @@
+let registerWeek
 // Stable IDs keep notebooks, comparisons and links independent of chronology.
 ;(()=>{
 const [supper,saint,leaf]=[1,2,3].map(n=>yearTwo.weeks.get('y2w0'+n).pair[0])
@@ -118,6 +119,30 @@ page('t30','Embassies, trade and painted gifts',1615,'History','37_1',['roeWalte
  'A diplomatic gift and an image circulating through several owners might arrive at the same destination by different routes. The National Portrait Gallery’s copy shows why resemblance cannot decide between them. When multiple objects repeat a design, a close match may tell us more about the stability of the model than the history of its transport.'
 ])
 library.sources.eyckCourt=['Metropolitan Museum of Art · Jan van Eyck','https://www.metmuseum.org/essays/jan-van-eyck-ca-1390-1441']
+registerWeek=(w,b)=>{
+ const route='y2w'+String(w.n).padStart(2,'0')
+ yearTwo.weeks.set(route,w)
+ const a=A.length,id='a'+a,keys=[]
+ Object.assign(library.sources,b.sources)
+ w.pair.forEach((o,i)=>{
+ if(o.other)return
+ const key=a+'_'+(i+1)
+ plate(a,i+1,o,o.year,o.size,o.note)
+ if(o.by)W[key].credit=o.by
+ keys.push(key)
+ })
+ page(id,b.name,w.pair[0].year,'Artist',keys[0],b.refs,b.bio,b.lines,{life:b.life,city:b.city,ev:b.ev,keys,wiki:b.wiki,noArchive:true,region:b.region})
+ const ids=[id]
+ for(const t of b.topics){
+ if(typeof t==='string'){ids.push(t);library.subjects[t]=[...new Set([...(library.subjects[t]||[]),a])];continue}
+ const key='t'+T.length
+ ids.push(key)
+ page(key,t.title,t.year,t.kind,t.im||keys[0],t.refs,t.bio,t.lines)
+ library.subjects[key]=[a,...t.related]
+ }
+ weekReading.push({ids,question:b.prompt})
+ library.ties.push({ids:[id,'a'+W[b.compare].a],group:4,type:b.tie,text:b.connection,pics:[keys[0],b.compare]})
+}
 library.sources.brugesTrade=['Metropolitan Museum of Art · Petrus Christus','https://www.metmuseum.org/essays/petrus-christus-active-by-1444-died-147576']
 page('t31','Bruges between court and counting house',1431,'History','12_1',['eyckCourt','brugesTrade'],[
  'By 1431 Jan van Eyck had settled in Bruges. He had already worked for John of Bavaria and was in the service of Philip the Good, Duke of Burgundy. Put two pins on your mental map, one for a painter’s workshop and another for the whereabouts of his employer. A court might move while the workshop stayed put.',
