@@ -45,6 +45,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 
 - P1600-01 · deployed at 5dbe72a; data and desktop live checks passed; mobile check pending. Expanded existing a42 and a43; added movement t58 and history t59, four artist connections and Year One extension links. No new catalogue images claimed. Next: finish mobile check, then P1600-02.
 
+- P1600-01 · mobile repair in progress, shared course claim p1600-01-ee4b66ed91.
+
 ## Coverage review
 
 The first 42 profiles include strong Italian Renaissance coverage and six northern artists through Bosch, but leave major gaps in sixteenth-century northern painting and printmaking. The opening gap list is a starting point. Extend it by region, period, medium and the availability of reliable object records. Entries are research priorities, not claims that every name marks a securely identified body of work.
