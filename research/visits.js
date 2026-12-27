@@ -75,6 +75,14 @@ const visits=(()=>{
  compare:'Return to Lotto’s Andrea Odoni online. Compare a hand bearing an object with an elbow offering nothing. Which sitter gives you a clearer role in the encounter?',
  other:'In Room 15 choose another portrait with a turning head. Follow the lower edge of the frame towards the face. Name the device that replaces the parapet.',
  revise:'Quote your first sentence from week 1. Keep one verb and replace one adjective with a measured relationship.'},
+ '16_2':{room:'63',work:'How long can three men sleep?',weeks:[11,15,19,22],essay:'a16',pair:'19_4',url:ng+'paintings/andrea-mantegna-the-agony-in-the-garden',
+ predict:'The picture is only eighty centimetres wide. From the opposite side of the room, which danger will you register first, the weapons in the sky or the people coming along the road?',
+ look:['Four minutes from a distance. Find the strongest change of height in the ground. Without moving closer, follow the edge of the ledge until you lose it. Estimate how many strides separate the nearest soldier from the nearest sleeper.',
+ 'Four minutes closer in. Choose one animal or bird. Use its position to locate the nearest change in the path. A companion should be able to find the turn from your directions alone. Online, return to the whole panel after each enlargement.',
+ 'Four minutes at the edge. Give the landscape beyond the kneeling figure a time of day. Name one colour or cast shadow which would force you to revise the time. If people block your view, start with the sky and come back to the feet.'],
+ compare:'In Memling’s Passion, trace the route to the arrest using buildings. Then try giving directions in Mantegna without once mentioning a person. Which painter makes the length of the walk matter more?',
+ other:'Look for Giovanni Bellini’s Agony in the Garden, NG726. Find the single cup in place of a collection of instruments. Compare the colour of the cloud with the colour of Christ’s clothing. The museum links below also work away from the gallery.',
+ revise:'Change your estimate of the time left for the sleepers. Name the detail which made the greatest difference.'},
  '12_1':{room:'C',work:'The smallest people in the room',weeks:[1,9,13,14],essay:'a12',pair:'12_10',url:ng+'paintings/jan-van-eyck-the-arnolfini-portrait',
  predict:'At what distance do you expect the mirror to become a second scene?',
  look:['Begin with the whole panel. Locate the window, the joined hands and the tiny disc. Which commands the most space in the painted room and which in your account of it?','Without obstructing other visitors, establish when you can distinguish bodies in the reflection. If the room is crowded, record what remains visible from your actual position.','Read the writing only after making your count. How much does the name above the glass influence your willingness to identify a face inside it?'],
@@ -113,6 +121,9 @@ const visits=(()=>{
   main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
+  <div class="courseBox"><h2>Two gardens in London</h2>
+  <p>Allow 20 minutes for ${link(routeTo('16_2'),'Mantegna’s approaching soldiers')} or 35 for both versions of the Agony in the Garden. The National Gallery lists Mantegna and his brother-in-law Giovanni Bellini in ${outside(ng+'visiting/floorplans/level-2/room-63','Room 63')}. Check the display before travelling. Both pictures can also be studied online.</p>
+  <p>For a separate Oxford visit, take the question of light to ${link(routeTo('18_11'),'Jerome’s book at the Ashmolean')}. Save the two observations on their own pages and download them together.</p></div>
   <h2>Two cities, one question</h2><p>How does a straight line direct a chase? Begin at ${link(routeTo('15_7'),'the Hunt in Oxford')}, then meet ${link(routeTo('15_2'),'the dragon in London')}. At home, ${link('compare/15_7/15_2','compare both paintings at once')}. Describe one line that seems to enter the picture and another that appears to lie on its surface.</p>
   <div class="visitList">${Object.keys(stops).map(preview).join('')}</div>
   <div class="courseBox" id="regattaVisit"><h2>Race day on the Grand Canal</h2>
@@ -179,9 +190,9 @@ const visits=(()=>{
   main.innerHTML=`<section class="field">
   <div class="fieldNav">${link('visits','← Both cities')}${link('course','Course overview')}</div>
   <small>${v.city} · ${v.address}</small><h1>${v.name}</h1>
-  <p class="lead">${v.title}</p>
+  <p class="lead">${one?stops[ids[0]].work:v.title}</p>
   <nav class="routeOptions" aria-label="Choose a route">${Object.entries(routeNames).map(([id,duration])=>`<a href="#visits/${k}/${id}" ${mode===id?'aria-current="page"':''}>${duration}<span>${{short:'One picture',core:'Three stops',long:'Extended study'}[id]}</span></a>`).join('')}</nav>
-  <div class="fieldInfo"><small>${one?'One work · 20 minutes':routeNames[mode]+' · three stops'} · Checked 26 December 2026</small>
+  <div class="fieldInfo"><small>${one?'One work · 20 minutes':routeNames[mode]+' · three stops'} · Checked ${ids[0]==='16_2'?'27':'26'} December 2026</small>
   ${holiday?'<p><b>Closed today for the holiday. Use the digital route below.</b></p>':''}
   <p>${one?room(ids[0])+' · '+heading(ids[0])+'. Allow 3 minutes to settle, 12 to look and 5 to revise your prediction.':v.start+' Allow 15 minutes per picture, 20 for navigation and a break, and 10 to write.'}</p>
   ${mode==='long'?'<p>Add 25 minutes for a fourth encounter and 20 for a second look and a written comparison.</p>':''}
@@ -193,9 +204,25 @@ const visits=(()=>{
   ${mode==='long'?`<div class="pause"><h2>Take a second look</h2><p>${v.long}</p></div>`:''}
   <h2>After the visit</h2><p>${one?stops[ids[0]].revise:v.finish} Put the answer under “Revised claim” and keep the first version. Return to ${link('course/24','the project notebook')} to use it in your research.</p>
   ${controls()}
-  <div class="visitMore"><h2>Choose a single picture</h2><div class="visitList">${[...v.list,...(oxford?[]:['12_1'])].map(preview).join('')}</div>
+  <div class="visitMore"><h2>Choose a single picture</h2><div class="visitList">${[...v.list,...(oxford?[]:['16_2','12_1'])].map(preview).join('')}</div>
   ${oxford?'':`<p><b>Optional Van Eyck visit.</b> ${ticket()} ${outside(exhibition,'Exhibition and tickets')}</p><p>${date()>'2027-03-01'?'Check whether the Battle of San Romano has returned to display.':'The National Gallery lists The Battle of San Romano on loan to Florence for an exhibition through 1 March 2027. Use Saint George instead.'} ${outside(ng+'paintings/paolo-uccello-the-battle-of-san-romano','Check NG583')}</p>`}
   <p>${link('visits/'+(oxford?'london':'oxford'),'Explore '+(oxford?'London':'Oxford')+' →')}</p></div></section>`
+ }
+ function secondLook(id){
+  if(id==='16_2')return `<div class="courseBox"><h3>Fifteen more minutes · change the painter</h3>
+   <p>${outside(ng+'paintings/giovanni-bellini-the-agony-in-the-garden','Giovanni Bellini · NG726')} and ${outside(ng+'visiting/floorplans/level-2/room-63','the room list')} · checked 27 December 2026.</p>
+   <p>Give Bellini five minutes before looking back at Mantegna. Find the smallest point of light on the horizon that makes a change to the colour of a sleeping figure. Trace the route of the approaching party. Where do you need the bridge?</p>
+   <p>Spend five minutes with the two skies. Compare the space taken up by a single cup and by the instruments in Mantegna. If you cannot turn from one painting to the other, write down a colour and the shape of an edge before moving.</p>
+   <p>Use your last five minutes to write one sentence for each painter beginning “Before the soldiers arrive …”. Keep one point of comparison constant. In the notes below, distinguish what you could see in the room from what you checked online.</p>
+   <div class="fieldLinks">${link('a18','Giovanni Bellini')}${link('18_8','Francis and the direction of light')}</div></div>`
+  if(id==='18_11')return `<div class="courseBox"><h3>Five more minutes · where the frame ends</h3>
+   <p>Keep the same viewing distance. With a piece of paper held close to your own eye, mask the gilding along one side. Leave a margin so that you can still see the edge of the paint. Which is easier to locate now, the lip of the rock or the beginning of the road?</p>
+   <p>Compare the whole photograph here with the detail on the museum page. Record one decision a photographer has made for you. At home, try the same test on the edge of the shelter in New York.</p>
+   <div class="fieldLinks">${link('compare/18_11/18_8','Compare Jerome and Francis')}${link('visits/london/16_2','Try the two London gardens')}</div></div>`
+  if(id==='12_1')return `<div class="courseBox"><h3>Five more minutes · a change of mind</h3>
+   <p>Sketch the angle of the woman’s glance with one line. Add a second line showing the earlier direction reported in the ${outside(ng+'paintings/jan-van-eyck-the-arnolfini-portrait','National Gallery account of the underdrawing')}. Name which of your lines you could draw from the painting alone.</p>
+   <div class="fieldLinks">${link('compare/12_10/48_1','Two mirrors and a doorway')}${link('t31','Bruges and its customers')}</div></div>`
+  return ''
  }
  function stopPage(id,i,one){
   const st=stops[id],w=W[id],rec=objectFiles[id]
@@ -209,6 +236,7 @@ const visits=(()=>{
   <p class="planB"><b>If it’s missing</b> · ${st.other} At home, enlarge the image above and identify one question the screen leaves open.</p>
   <h3>Across the course</h3><p>${st.compare}</p>
   <div class="fieldLinks">${link('compare/'+id+'/'+st.pair,'Compare with '+W[st.pair].title+' →')}${link(st.essay,entry(st.essay).title)}${st.weeks.map(n=>link('course/'+n,'Week '+n)).join('')}</div>
+  ${one?secondLook(id):''}
   <h3>Field notes</h3><p>${st.revise}</p>
   ${id==='30_4'?'<details class="firstNotes"><summary>Read my first impressions from week 1</summary><p></p></details>':''}
   <div class="fieldNotes"><div class="row"><label>Visit date<input type="date" data-field="date"></label><label>Evidence<select data-field="mode"><option value="">Choose a source</option><option>Original</option><option>Substitute</option><option>Reproduction</option><option>Not available</option></select></label></div>
