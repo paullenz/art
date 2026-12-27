@@ -10,7 +10,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 
 - C01 · complete · 6cac6e9 verified live · 46 profiles before the addition of Zurbarán.
 - C02 · complete · 153e922 verified live · Campin, Christus, David, Massys. Eight works and eleven optional Year One comparisons.
-- C03 · Italian workshop connections · in progress, see shared claim.
+- C03 · complete · c796c31 verified live · six Italian profiles, eight works and 57 artists overall.
+- C08 · New Spain · in progress, see shared claim. Required before Y2-T04-W08. Resume C04 and C05 after the week.
 
 ## Coverage review
 
@@ -23,6 +24,10 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C05 · Northern courts and markets · Lucas Cranach the Elder, Matthias Grünewald, Lucas van Leyden, Catharina van Hemessen, Pieter Brueghel the Younger and Jan Brueghel the Elder.
 - C06 · International courts and workshops · Sofonisba Anguissola, Lavinia Fontana, Plautilla Nelli, Orazio Gentileschi, Anthony van Dyck, Abu’l Hasan and Ustad Mansur.
 - C07 · Earlier foundations · Nicola and Giovanni Pisano, Pietro Cavallini, Taddeo Gaddi, the Limbourg brothers and the attribution of collaborative work.
+
+- C08 · Painting in New Spain · Villalpando, Juan Correa and their contemporaries. Study local commissions, mixed media and patterns of circulation.
+- C09 · Prints, book arts and ceramics · investigate maker names and workshop marks in Edo Japan, Korea and Ming and Qing China.
+- C10 · The Andes · research Cusco workshops, signed works and disputed attributions, textiles and colonial patronage.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 
