@@ -129,14 +129,12 @@ const library={
    "lines": [
     "#What a duke wanted from silence",
     "Philip the Bold founded the Charterhouse of Champmol outside Dijon in 1383. The Carthusians lived much of their lives in individual cells. The duke wanted the prayers of this exceptionally austere order for himself and his family in perpetuity. Providing them with a place to pray became one of the most lavish exercises in artistic patronage in northern Europe.",
-    "At the church entrance Philip and Margaret of Flanders kneel on either side of the Virgin and Child. Their patron saints introduce them. Stand where an arriving visitor would have stood and consider how the arrangement works. The duke has placed himself permanently in a position of submission. He has also made it almost impossible to enter the church without noticing who paid for it.",
+    "A visitor who came to pray for the founder had to walk past the founder already at prayer. The duke’s permanent submission at the doorway made it almost impossible to enter the church without noticing who had paid for it.",
     "#A collaboration in colour",
-    "!6_16",
     "Jeremiah once had spectacles. Metalwork, gilding, paint and carving cooperated to establish the age and occupation of a man in stone. Sluter’s nephew Claus de Werve worked alongside him. Jean Malouel, the duke’s painter, was involved in the colour. The surviving accounts put individual trades back into an object we tend to file under a single sculptor’s surname.",
     "Look at the scrolls. One face of a sheet turns towards us, another curls away. The prophets’ texts were understood to anticipate Christ’s Passion. The weight of the lost cross above them was borne by the very men whose words were held to support its meaning.",
     "#A funeral that never ends",
-    "For Philip’s tomb a procession of little alabaster mourners moves through a miniature arcade. Some are nearly swallowed by their hoods. Others turn to companions or attend to the business of the service. A fold of stone can suggest that a hand has been lifted to a face even when the face is invisible.",
-    "Jean de Marville began the monument, Sluter took charge and de Werve saw it through after both uncle and patron had died. Philip’s son John the Fearless inherited a project as well as a duchy. The practical continuity of a family workshop allowed a dead man’s funeral to go on walking round his tomb for centuries."
+    "For Philip’s tomb a procession of little alabaster mourners moves through a miniature arcade. Some are nearly swallowed by their hoods. Others turn to companions or attend to the business of the service. A fold of stone can suggest that a hand has been lifted to a face even when the face is invisible."
    ],
    "refs": [
     "56.0",
@@ -277,11 +275,7 @@ const library={
   },
   "a13": {
    "lines": [
-    "#An apprentice approaching thirty",
-    "The records of Tournai put Rogelet de le Pasture in Robert Campin’s workshop in 1427. Five years later he became a master. If the usual birth date is approximately right, he was remarkably mature for a beginner. An entry in a guild register tells us when a formal relationship began. It need not tell us the date on which somebody first picked up a brush.",
-    "Jacques Daret was another member of Campin’s circle. Paintings securely connected to Daret are particularly valuable because the group of pictures usually associated with Campin was assembled around a painter once known by the convenient name of the Master of Flémalle. Establishing the identity of a teacher by studying the work of his presumed pupils can become a dangerously circular business.",
-    "#The city that changed his name",
-    "In Dutch-speaking Brussels, the French surname de le Pasture became van der Weyden. Both refer to pasture. As official painter Rogier produced a great series of exemplary judgements for the town hall. Trajan and Herkinbald demonstrated what justice might demand even when it came into conflict with the interests of the judge. Destroyed in the bombardment of 1695, the compositions have left echoes in tapestry. The work that civic visitors especially wanted to see has largely vanished from our idea of him.",
+    "#A hospital weighs its patients",
     "!13_4",
     "The Last Judgement at Beaune gives a different kind of institutional audience a wonderfully alarming measuring instrument. The archangel Michael holds a balance. The human figures being weighed are tiny, bare and deprived of every external distinction of rank. Imagine the force of that image in a hospital founded by one of the richest administrators in Europe.",
     "#Pictures that taught painters",
@@ -407,9 +401,7 @@ const library={
   "a19": {
    "lines": [
     "#A German painter in a city of foreigners",
-    "The citizenship records of Bruges supply the first firm foothold in Memling’s career. Much of what happened before 1465 has been reconstructed from the paintings. He knew compositions associated with Rogier exceptionally well. The death of Rogier in Brussels in 1464 followed by Memling’s arrival in Bruges makes an irresistible sequence. A year between two dates is still a very slender foundation for a biography.",
     "Bruges offered an immigrant painter a remarkable clientele. Agents of foreign companies needed credit, trusted intermediaries and ways of remaining present in places from which they were absent. Their portraits could travel. So could the images of the saints they particularly honoured.",
-    "!19_7",
     "#What has gone missing between husband and wife?",
     "Place Tommaso Portinari at the left of Maria Baroncelli. Their hands are joined in prayer. Neither looks at the other. The two panels probably once closed over a central devotional image. The richly dressed young woman with the extraordinary translucent veil is therefore both the subject of a portrait and a participant in an act of worship.",
     "Now turn to the great altarpiece the couple commissioned from Hugo van der Goes. Children have entered the family picture. Patron saints tower over them. What in the smaller works could be an intensely private exercise becomes a permanent public statement about the family in Florence.",
