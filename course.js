@@ -153,6 +153,14 @@ const galleryTasks={
    "11_2"
   ],
   "Choose a setting for a new Annunciation. What can a passing reader, a visitor at a high altar and an owner of a folding image do differently?"
+ ],
+ "13": [
+  [
+   "12_3",
+   "13_6",
+   "12_4"
+  ],
+  "Imagine three jobs arriving in a workshop. For each, separate what could be prepared away from the final support from what has to be fitted to it. Which answer can you check against physical evidence?"
  ]
 }
 function galleryTask(n){
