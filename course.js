@@ -220,6 +220,15 @@ const galleryTasks={
    "21_5"
   ],
   "Write two descriptions of an ordinary animal or object that changes scale. Give the physical evidence first. Then try a moral reading and state what you had to supply from outside the picture. Test it on a second work."
+ ],
+ "19": [
+  [
+   "22_6",
+   "22_4",
+   "22_13",
+   "22_100"
+  ],
+  "Build a short account of a movement from a single sheet, a panel and a wall. Distinguish a change found under the surface from two poses drawn together or a gesture that simply looks momentary. Which would survive in a copy?"
  ]
 }
 function galleryTask(n){
