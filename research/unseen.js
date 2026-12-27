@@ -19,9 +19,10 @@ const papers=(()=>{
  ]})
  const links=n=>[...list].filter(([,s])=>!n||s.weeks.includes(n)).map(([id,s])=>`<p class="fieldBack"><a href="#course/${id}">${s.short} · ${s.minutes} minutes →</a></p>`).join('')
  const label=id=>artist(W[id]).title+' · '+W[id].title
+ const plain=q=>{let number=0;return q.replace(/<li>/g,()=>'\n'+(++number)+'. ').replace(/<\/(?:p|ol|small|div)>/g,'\n').replace(/<[^>]+>/g,'').replace(/\n\s*\n/g,'\n').trim()}
  function report(s,e){
  const f=s.forms[e.form]
- return [s.title+' · Paper '+(e.form+1),e.timed?'Timed · '+s.minutes+' minutes allowed':'Untimed practice',e.end?'Finished after '+Math.ceil((e.end-e.start)/60000)+' min':'In progress',e.end?f.images.map((id,i)=>'AB'[i]+' · '+label(id)).join('\n'):'Captions withheld',...f.sections.map(([name,q],i)=>name+'\n'+q+'\n\n'+(e.answers[i]||'Unanswered')),s.rubric,e.note&&'After the reveal · unassessed\n'+e.note].filter(Boolean).join('\n\n')
+ return [s.title+' · Paper '+(e.form+1),e.timed?'Timed · '+s.minutes+' minutes allowed':'Untimed practice',e.end?'Finished after '+Math.ceil((e.end-e.start)/60000)+' min':'In progress',e.end?f.images.map((id,i)=>'AB'[i]+' · '+label(id)).join('\n'):'Captions withheld',...f.sections.map(([name,q],i)=>name+'\n'+plain(q)+'\n\n'+(e.answers[i]||'Unanswered')),s.rubric,e.note&&'After the reveal · unassessed\n'+e.note].filter(Boolean).join('\n\n')
  }
  const notes=progress=>[...list].flatMap(([id,s])=>(progress[id]?.attempts||[]).map((e,i)=>'\n\nAttempt '+(i+1)+' · '+report(s,e))).join('')
  function render(id,d,save,actions){
