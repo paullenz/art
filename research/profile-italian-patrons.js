@@ -1,0 +1,229 @@
+;(()=>{
+function extend(i,refs,text){
+ const ch=library.chapters['a'+i]
+ Object.assign(library.sources,refs)
+ ch.refs=[...new Set([...ch.refs,...Object.keys(refs)])]
+ ch.lines=[...ch.lines,...text.trim().split('\n').filter(Boolean)]
+}
+extend(14,{
+  "italy10_i14": [
+    "National Gallery · Saint Michael, NG769",
+    "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-saint-michael"
+  ],
+  "italy10_m14": [
+    "Museo Poldi Pezzoli · Augustinian Polyptych, technical findings, p. 19",
+    "https://museopoldipezzoli.it/wp-content/uploads/2024/03/MPP-Piero-CS-FIN2-HR-LRpdf.pdf#page=19"
+  ]
+},`#Fifteen years on the books
+In 1454 Piero signed another substantial agreement in his home town. The Augustinians of Sansepolcro wanted a painted altarpiece. Their neighbours in the confraternity of the Misericordia had already been waiting nine years for theirs. There was an obvious advantage in employing a man whose work was sought well beyond the walls of the town. There was also the problem of getting him home.
+The Augustinian work appears to have been finished by 1469. Those fifteen years tell us a great deal about the experience of being Piero’s customer and very little about the number of days he spent painting a particular saint. The National Gallery suggests pressure of other business. A church willing to wait for a celebrated local painter might also have had quite definite ideas about whom it wanted to see when the work was installed.
+^italy10_i14
+One candidate had an unusually strong claim. The patron was called Angelo di Giovanni. He might take a particular interest in an archangel. Michael also had a following in the town quite independent of Angelo’s preferences. The journey to the sanctuary at Monte Sant’Angelo in the far south of Italy was a favourite pilgrimage among the inhabitants of Sansepolcro. A single figure could give a private name a public resonance.
+#The corner of a missing picture
+In London, look down past the fangs of the severed head and the blood escaping from its mouth. At the bottom right, where there is very little space left for incident, a step and a piece of expensive fabric intrude. We have reached the edge of Michael’s panel before reaching the end of Piero’s invention. The things coming towards us from the right belong to the lost centre of the altarpiece.
+^italy10_i14
+What stood there? The National Gallery cites descriptions that would put a Madonna and Child immediately beside Michael. At the Milan reunion of the surviving panels in 2024, investigators proposed a Coronation of the Virgin. In their reconstruction the ermine lining of the crimson brocade, the porphyry steps and the breadth available between the saints give a kneeling queen room to receive a crown from her grown son. Minute remnants of angel wings survive where the separation of the pictures had made an isolated feather difficult to explain.
+^italy10_m14
+There are two sorts of intimacy with the lost painting here. An earlier observer might have seen more of it than we can. A conservator can examine a fragment of pigment more closely than a visitor standing below the altar could ever have done. The Coronation makes a persuasive use of the available width. Neither porphyry nor ermine alone determines the age of Christ. A responsible reconstruction should still let us see exactly where the surviving fabric ends and the proposed figure begins.
+^italy10_m14`)
+extend(16,{
+  "italy10_m16": [
+    "National Gallery · The Triumphs of Caesar, including the letter of 26 August 1486",
+    "https://www.nationalgallery.org.uk/paintings/andrea-mantegna-the-triumphs-of-caesar"
+  ],
+  "italy10_i16": [
+    "Royal Collection · The Trumpeters, RCIN 403958",
+    "https://www.rct.uk/collection/403958/the-triumphs-of-caesar-1-the-trumpeters"
+  ]
+},`#A duke comes to see work in progress
+On 26 August 1486 a letter about the visit of Ercole d’Este to Mantua recorded a stop on the Duke of Ferrara’s itinerary. He had been taken to see Mantegna’s Triumphs of Caesar. In the life of a court artist there must have been many occasions when an important guest wanted to see something before it was ready. Few can have been quite as revealing as this one. The cycle probably occupied Mantegna intermittently until shortly before his death in 1506.
+What could Ercole have seen? The letter leaves us without a count of finished pictures. Even the identity of the original commissioner is less secure than one might expect. The Royal Collection favours Francesco II Gonzaga, who had succeeded as marquis in 1484. The letter gives us a firmer foothold in the social life of the paintings. Whatever stage the work had reached, the Gonzaga already had something worth showing a neighbouring ruler.
+^italy10_m16
+^italy10_i16
+There is an advantage to a court in showing a visitor an unfinished undertaking. A completed painting testifies to money once spent. A whole procession gradually taking shape under the eye of a resident artist gives a visitor some idea of the resources a household can continue to command. For Andrea it meant that the spectacle of his own industry could form part of the entertainment.
+#How to keep Caesar waiting
+The nine canvases describe a single march. Trumpeters can announce the presence of someone far beyond the limits of the first picture. Standards reward the spectator for looking up. Captives give a reason to look down again. By the time Caesar himself arrives in his chariot a good deal of the work of establishing his importance has been done by people who occupy considerably more canvas than he does.
+The Royal Collection suggests several writers whom Mantegna could have consulted, among them Plutarch, Appian and Suetonius. A text could supply an order of march and an inventory of things carried in triumph. Drawings after Roman monuments offered other kinds of information. A relief crowded with overlapping bodies can show a painter how to leave someone just enough visible forehead and cheek to make a further rank of people felt.
+^italy10_i16
+The London catalogues disagree over the precision of the historical reference. The National Gallery connects the celebration with Caesar’s campaigns in Gaul. The Royal Collection doubts that the procession can be assigned to any one campaign. The difference matters for the kind of scholar we imagine at work in Mantua. Reconstructing one occasion demands choices among competing reports of the same event. Inventing a convincing Roman triumph gives a painter licence to combine the most effective moments from several.
+^italy10_m16
+^italy10_i16`)
+extend(0,{
+  "italy10_l0": [
+    "Louvre · Maestà, collection record",
+    "https://collections.louvre.fr/en/ark%3A/53355/cl010064463"
+  ],
+  "italy10_j0": [
+    "Louvre · A New Look at Cimabue, conservation findings",
+    "https://presse.louvre.fr/wp-content/uploads/2025/02/1822cad1bd4b850e41f7bf699cf0d7a6.pdf#page=2"
+  ],
+  "italy10_i0": [
+    "Louvre · The paintings at San Francesco, Pisa",
+    "https://www.louvre.fr/en/what-s-on/exhibitions/a-new-look-at-cimabue"
+  ]
+},`#The painter at the choir screen
+For a substantial part of his working life we can follow Cenni more easily by asking where a picture had to fit than by trying to plot his journeys. The Louvre associates its great Virgin and Child with the screen dividing the nave from the choir at San Francesco in Pisa. At more than four metres high and nearly three metres wide, the panel would have been an architectural fact for anyone coming into the church. Its lower edge alone offered almost three metres of space in which to address a spectator.
+^italy10_i0
+Start there. In the middle of the lower frame a damaged roundel has lost enough of its painted surface to defeat identification. On one side are Clare and Francis. On the other are Elizabeth of Hungary and Anthony of Padua. Long before anyone needed to know the name of the Florentine who had painted the great Virgin, a visitor familiar with those four faces could recognise the religious family to which the image belonged.
+^italy10_l0
+The original frame carries twenty-six painted medallions. The apostles occupy the uprights. At the summit Christ the Redeemer presides over the sloping ranks of archangels. The little portraits demand a way of looking quite different from the one that takes in the great mass of the throne. A visitor coming close enough to recognise a saint at the bottom has moved into a poor position for inspecting the face at the very top. Size has given the painter several audiences even among people standing in the same part of the church.
+#What the workshop had to know about cloth
+Conservation at the Louvre recovered a red border carrying marks that imitate Arabic writing and brought the textile behind the throne back into clearer view. The richness of the blues owes much to lapis lazuli. These are unusually informative remnants of the decisions that had to precede the painting of a face. Somebody had to obtain the pigment, judge how widely it could be distributed and decide which effects associated with costly woven goods were worth translating into paint.
+^italy10_j0
+The border poses a particular challenge. To imitate the disciplined movement of a script one need not be able to read it. To identify an actual length of cloth in the painter’s possession would require much more than a resemblance between painted ornament and a class of imported goods. The surest evidence here concerns what the painter expected a Pisan audience to value.
+The Louvre places Giotto’s Saint Francis Receiving the Stigmata on the same screen a few years later. The two painters so often made to compete for a place in a story about progress had work to do for the same community in the same stretch of architecture. That is a much more concrete relationship than the celebrated story of a first encounter between a master and a gifted boy.
+^italy10_i0`)
+extend(10,{
+  "italy10_j10": [
+    "Neville Rowley · Birth tray, Gemäldegalerie Berlin",
+    "https://search.smb.museum/object/obj-863076?involved=Masaccio"
+  ]
+},`#A commission that might be turned over
+The small round painting in Berlin puts the two sons of the notary within touching distance of one another. On the front, attributed to Masaccio, a household is receiving callers after a birth. On the reverse a little boy plays with a dog. The second painting has been attributed to Giovanni, whom we know as Scheggia. The thickness of the support separates a fairly confident judgement about one brother from a much more speculative judgement about the other.
+The object belongs to a class of presents called deschi da parto, trays given to families on the birth of a child. Neville Rowley, writing for the Berlin gallery, suggests from its fine condition that this example may have been treasured too much ever to carry anything. If so, the owner would have had the particular pleasure of looking at the picture of a man bringing a birth tray on the very surface that a gift might otherwise have concealed.
+^italy10_j10
+#The men waiting outside
+The new mother is in the room to the right. The women coming to visit have an architectural route to her bedside through a colonnade. At the left a horn carries a little banner with the Florentine lily. The men who might have made the most noise on arrival are still outside the intimate gathering. It takes less time to identify the occasion than to establish who has permission to go where.
+Why give a domestic event the setting of a cloister? Rowley draws attention to the extraordinary opportunity the repeated columns offered a young painter interested in perspective. There is another advantage to the setting. A line of columns lets us see somebody approaching the room at the very moment when a wall would ordinarily hide them. At the end of the arcade the scrap of a leg and a cloak barely escape concealment. The painter has found a way to admit us farther into the house than some of the invited guests.
+^italy10_j10
+The claim for Scheggia on the reverse rests partly on a perceived drop in quality. That judgement deserves resistance. One face had to carry a complex account of the ceremony by which the household presented itself to its neighbours. The other had to make a child and a dog interesting enough to reward someone for turning the object over. A change of register was practically written into the commission.
+Giovanni’s subsequent success with objects for domestic use makes him an attractive candidate. It also makes for a dangerous shortcut. Assign all the simpler domestic pictures to the brother with the longer career in that business and we lose the chance to discover how much of it the young Masaccio might have undertaken for himself.
+^italy10_j10`)
+extend(8,{
+  "italy10_m8": [
+    "Opera del Duomo · Assumption of the Virgin, rose window",
+    "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/ingresso-storico/9064/lorenzo-ghiberti-assunzione-della-vergine-1405"
+  ],
+  "italy10_i8": [
+    "Opera del Duomo · Ghiberti’s cathedral commissions",
+    "https://duomo.firenze.it/en/opera-magazine/post/12032/lorenzo-ghiberti-and-the-opera-del-duomo-of-florence-beauty-technique-and-thought"
+  ]
+},`#The man on the other side of the glass
+In 1404, while the Baptistery commission was still in its early years, Lorenzo supplied the design for the great circular window inside the façade of Florence Cathedral. The following year a glassmaker called Nicolò di Pietro Tedesco translated it into glass. The window is more than six metres across. To understand what the cathedral authorities had entrusted to a young man in his twenties, imagine drawing the outline of an angel large enough to remain legible across the nave and then watching another craftsman decide where the glass must be divided.
+^italy10_m8
+On one side the angels carry a scroll. On the other they have a small portable organ. High above them Christ comes down towards the ascending Virgin. The two opposed movements make the top of the circle a meeting place. Here the problem of composition is very different from fitting a story into one of the compartments of a door. The eye must pass through a field of light bright enough to obliterate a weak silhouette.
+^italy10_m8
+The cathedral came back to Ghiberti for the smaller round windows to either side, with Lawrence and Stephen enthroned, and eventually for dozens of other designs. His ability to supply a working drawing was a substantial part of the service he offered Florence. An account of his life based on the objects that passed through his own foundry would leave a visitor to the cathedral quite unprepared for how much of the light came through his work.
+^italy10_i8
+#What was left after Saint Stephen
+Another connection between jobs was more tangible. According to the cathedral works, bronze left from the casting of Saint Stephen for the wool guild at Orsanmichele went into the shrine of Saint Zenobius. Ghiberti won the competition for the reliquary in 1432. The same material that had been available for the ample folds of a standing figure could now be put to work describing a miracle in a shallow space.
+The front gives the long field to the restoration of a young woman to life. Two further miracles occupy the short ends. Walk round to the back and the story gives way to six angels carrying a garland around words composed by Leonardo Bruni, chancellor of Florence. The man responsible for the city’s official correspondence and the man who had supplied its cathedral with designs for glass met here in the service of a dead bishop.
+^italy10_i8
+A sentence has a physical length when it has to be cast in bronze. The spacing of the letters, the size of the garland and the reach of the angels’ arms all depend on one another. Somewhere between Bruni’s desk and the foundry the inscription had to become a drawing. That passage from one trade to another was familiar territory for Ghiberti.
+^italy10_i8`)
+extend(7,{
+  "italy10_i7": [
+    "Museo degli Innocenti · The building campaigns",
+    "https://www.museodeglinnocenti.it/en/museo/percorsi-espositivi/architettura/"
+  ],
+  "italy10_p10k": [
+    "Museo degli Innocenti · The foundation and first admission",
+    "https://www.museodeglinnocenti.it/en/museo/storia/"
+  ]
+},`#Twenty-six years to admit a child
+In 1419 Florence’s silk guild entrusted Brunelleschi with a building for abandoned children. Money left by the merchant Francesco Datini of Prato helped make the foundation possible. The first child arrived on 5 February 1445. She was given the names Agata and Smeralda. The distance between the decision to build and the arrival of that one little girl was long enough for a baby born at the foundation to have children of her own.
+^italy10_p10k
+The long interval can disappear in a photograph of the façade. Columns, arches and the pale surfaces between them look so thoroughly thought out in relation to one another that it is easy to assume the institution opened its doors as soon as its architect had finished drawing it. The hospital’s own account of the building separates the work into campaigns. Brunelleschi directed construction from 1419 to 1427. His responsibilities included a church and a dormitory for the children as well as the famous covered walk.
+^italy10_i7
+There is a particularly instructive distinction in the history of the men’s courtyard. The museum credits Filippo with its design. Construction belongs to the period of Francesco della Luna, who took charge in 1436. A gallery above the loggia and the women’s courtyard also belong to that later campaign. A person could follow a route devised by one architect through a space for which another had accepted responsibility on site.
+#The building behind the arches
+The most consequential journey through the hospital was a short one. A child had to pass from the person who brought her to somebody able to feed her. The institution employed wet nurses within the building. Among them were poor women who had themselves been received into its care. The neat division we might make between the people for whom the building was erected and the people who ran it immediately begins to break down.
+^italy10_p10k
+Imagine the different kinds of supervision involved. From a public square a citizen could follow the progress of a whole row of stone arches. To establish whether the children were warm, fed and attended to required admission to the rooms behind them. The silk guild needed a building that could give a conspicuous account of its expenditure and accommodate work whose very nature required some privacy.
+Even the approach from the square has a history. The museum dates the entrance stair to the building campaigns between 1445 and 1500. When we admire the measured ascent towards the portico we are responding to decisions made over a much longer period than Brunelleschi’s direct supervision. The architect’s achievement includes the remarkable ease with which other people could make later decisions look as if he had taken them himself.
+^italy10_i7`)
+extend(18,{
+  "italy10_l18": [
+    "National Gallery of Art · The Feast of the Gods, provenance note 1",
+    "https://www.nga.gov/artworks/1138-feast-gods?opensection=history"
+  ],
+  "italy10_j18": [
+    "National Gallery of Art · Layers of Power in The Feast of the Gods",
+    "https://www.nga.gov/stories/articles/layers-power-feast-gods"
+  ]
+},`#Who ordered the party?
+In 1514 Alfonso d’Este made the final payment to Giovanni Bellini for The Feast of the Gods. The picture belonged to the celebrated group of paintings in the Duke of Ferrara’s private rooms. A small qualification in the Washington catalogue opens up another possibility for the beginning of the story. The person who first approached Bellini may have been Alfonso’s sister Isabella.
+That possibility changes the questions we can reasonably ask of the old painter. If the commission began with Isabella, how much could he have known when he started about the pictures that would eventually hang beside his? Even if Alfonso always intended the canvas for himself, an artist making one of the first contributions to a room runs a peculiar risk. The success of every subsequent acquisition can make the first picture look a little out of place.
+^italy10_l18
+The company Bellini has assembled could scarcely be more at ease. Glasses and jugs catch small, sharp lights across the foreground. Washington suggests that the vessels may recall the prized work of Venetian glassmakers. A visitor admitted to Alfonso’s study might have recognised things he had handled at the duke’s own table. The ancient gods appear to have access to excellent contemporary suppliers.
+^italy10_j18
+#The sound that ends a painting
+At the right Priapus is lifting the dress of the sleeping Lotis. At the left is the animal whose braying, in Ovid’s account, will wake her and frustrate the assault. The distance between the two makes a considerable demand on the beholder. To see what is about to happen to the woman one has to take an interest in a donkey in another part of the party. A reader who knows the ending can already hear the interruption. A guest unfamiliar with the story may have time to enjoy a good many more glasses and jugs before noticing the danger.
+^italy10_j18
+After Bellini died in 1516 two other painters had an opportunity to change the setting. The attribution of the delicate foliage at upper right to Dosso Dossi depends in part on comparison with trees elsewhere in his work. The bird high among the branches may also be his. The great mass of rocky country that now rises behind the company belongs to the history of alteration in which Titian also participated.
+^italy10_j18
+It is a curious reversal of the position Giovanni had occupied when he inherited an unfinished canvas from his brother. At Ferrara others had the freedom to open up the distance behind figures for which he had already been paid. The duke possessed the surface on which these reputations met. The painter who had done most to establish the action could exercise no control over the view behind the guests.
+^italy10_l18
+^italy10_j18`)
+extend(9,{
+  "italy10_k9": [
+    "Opera del Duomo · Donatello’s cantoria",
+    "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-delle-cantorie/8630/donatello-cantoria"
+  ],
+  "italy10_i9": [
+    "Opera del Duomo · The two singing galleries",
+    "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-delle-cantorie"
+  ]
+},`#The other side of the crossing
+In the early 1430s the people responsible for Florence Cathedral could at last begin to plan what worship would sound like beneath the great dome. They needed places for singers and organs. Two galleries were to face into the crossing from high on the piers near the altar. Luca della Robbia and Donatello each had the chance to give visible form to an activity whose practitioners would spend much of the service above the congregation’s heads.
+^italy10_i9
+Donatello’s assignment was on the south-east side, over the sacristy used by the canons. In the course of the 1430s he brought together coloured and white marble, glass paste and bronze. It is worth considering what a departure this was from the conditions of work on a figure intended for a niche in a street. A passer-by at Orsanmichele could cross the road, come back and examine a sandal. Only a privileged few would ever get near the feet of the children on the cathedral gallery.
+^italy10_k9
+#Making the beat visible
+The children hold hands and dance behind pairs of columns. Follow a forearm until the stone shaft cuts it off. The fingers that complete the gesture may be difficult to find, yet the next body is already responding to the pull. By allowing an obstruction to recur at regular intervals Donatello has given the spectator a means of judging how quickly these irregular little people are moving.
+The mosaic does something else. A continuous pale background would make each dancing body easy to pick out. A surface broken up into reflective pieces gives the spaces between bodies an independence of their own. When one bright patch attracts the eye a leg can seem momentarily to disappear. What a photograph records as a scatter of highlights would have varied with the illumination of the cathedral and the position of the observer.
+^italy10_k9
+Across the crossing Luca supplied words as well as bodies. The text of Psalm 150 runs beneath the musicians, calling on a succession of instruments to praise God. Reading a list and watching the dancers afford two ways of anticipating a sound. With Luca we can wait for the next instrument to have its turn. With Donatello we can feel a recurrent accent even when the organ is silent.
+^italy10_i9
+Two older faces occupy the supports below Donatello’s gallery. The cathedral catalogue entertains an association with ancient models as well as a possible identification as prophets. Even the division of labour is open to question, with Michelozzo suggested as a participant in the bronze work. The old partnership has a way of reappearing just where a modern catalogue would find a single name most convenient. Here a decision about authorship has to be made separately for a pair of heads and for the great sweep of dancing marble above them.
+^italy10_k9`)
+extend(23,{
+  "italy10_i23": [
+    "National Gallery of Art · Giuliano de’ Medici, 1937.1.127",
+    "https://www.nga.gov/artworks/134-giuliano-de-medici"
+  ],
+  "italy10_j23": [
+    "National Gallery of Art · Technical research on Verrocchio’s Medici tombs",
+    "https://www.nga.gov/press/verrocchios-first-comprehensive-exhibition-explores-his-innovation-renaissance-art-and-culture"
+  ]
+},`#Three generations at San Lorenzo and a young man in armour
+By the time Giuliano de’ Medici was old enough to take a conspicuous part in a Florentine tournament, Andrea had already been occupied for years with the commemoration of his family. The National Gallery of Art dates the tomb of Cosimo to 1467 or earlier and the double monument to Giovanni and Piero to about 1470–73. Both were for San Lorenzo. The family had repeatedly trusted the same workshop to decide what sort of presence its dead should have in a church.
+^italy10_j23
+The terracotta bust in Washington offered a quite different problem. Giuliano was Lorenzo’s younger brother. At a joust in 1475 he could present himself to Florence as a young man with a future of his own. The museum suggests a connection between the portrait and that occasion. Its broader dating of about 1475–78 leaves room for other circumstances. An image of a man in armour can prolong the memory of a particular day or give him the appearance he would like to have on every day of the year.
+^italy10_i23
+#Two mouths in the same portrait
+The mouth on the breastplate is open wide enough to show the teeth and tongue. Wings sweep up beside the head and the hair moves in waves. Above this noisy little face Giuliano keeps his lips together. The contrast is particularly effective from directly in front. The shoulders offer the armour squarely to the spectator while the chin lifts and the head turns away. The ornament addresses us with an energy the young man can apparently afford to withhold.
+^italy10_i23
+Clay makes a curious equaliser. A curl at the temple, an ear on the breastplate and an edge that ought to be hard enough to turn a blade can all be built out of the same yielding stuff. What separates flesh from armour now is largely the difference between the transitions Andrea allows his fingers or tools to make. A cheek passes almost imperceptibly into the region beneath the eye. An ornament on the shoulder comes to an emphatic point.
+The finished bust once had colour. Washington also allows for the possibility of a metal helmet and further adornment. A real piece of metal above the forehead would change the balance of the whole. The head that seems to turn so easily would acquire weight, and the simulated metal below it would have to bear comparison with the real thing.
+^italy10_i23
+On 26 April 1478 Giuliano was murdered during Mass in Florence Cathedral. It is almost impossible to put that knowledge aside when looking at the exposed young face above the elaborate protection. Yet the possibility that the portrait celebrated his coming of age deserves to be kept alive. The man who commemorated the family’s dead had also found a way of showing how much it expected of the living.
+^italy10_i23`)
+extend(11,{
+  "italy10_k11": [
+    "Opificio delle Pietre Dure · Il Tabernacolo dei Linaioli restaurato",
+    "https://opificiodellepietredure.cultura.gov.it/pubblicazioni/il-tabernacolo-dei-linaioli-del-beato-angelico-restaurato/"
+  ],
+  "italy10_j11": [
+    "Museo di San Marco · Tabernacolo dei Linaioli",
+    "https://museitoscana.cultura.gov.it/gallerie/tabernacolo-dei-linaioli/"
+  ],
+  "italy10_l11": [
+    "Museo di San Marco · Compianto and the payment in wheat",
+    "https://museitoscana.cultura.gov.it/news/firenze-museo-di-san-marco-apre-al-pubblico-la-nuova-sala-del-beato-angelico-interamente-riallestita-grazie-al-contributo-dei-friends-of-florence/"
+  ]
+},`#A friar at the guild headquarters
+On 11 August 1433 the Florentine linen merchants entrusted the painted part of a great tabernacle to Fra Giovanni. He was coming to a job for which some of the most important decisions had already been taken. In the previous year the guild had gone to Lorenzo Ghiberti for the design of the marble surround. The destination was the guild’s own headquarters. The men who would see the work in the ordinary conduct of business had every reason to take a close interest in the representation of valuable materials.
+^italy10_k11
+The names attached to the making of the structure include Jacopo di Bartolommeo da Settignano, Simone di Nanni da Fiesole and a woodworker called Jacopo di Piero, known as Il Papero. One advantage of knowing about the carpenter is that it becomes harder to think of the frame as the last thing somebody ordered when the painter had finished. Two substantial shutters had to move within a structure combining wood and carved stone. The places where they would turn and meet had consequences for the friar before he began to paint.
+^italy10_k11
+#What happens at the edge of the gold
+The central panel rises almost three metres. A deep, splayed border gives the musical angels an extraordinary place to perform. They stand at the transition between the solid architecture of the guild room and the space occupied by the Virgin and Child. Seen at an angle, the near and far sides of that border offer very different amounts of painted surface to the eye.
+The conservation study singles out Angelico’s handling of gold leaf. With so much metal in play, the illumination of the surrounding room becomes part of the image. A passage of painted yellow can hold its place in a pattern while an adjacent gilded surface grows brilliantly conspicuous or almost dark. A visitor who moves to inspect one musician may find another suddenly claiming attention across the opening.
+^italy10_k11
+The guild register places the painting between 1433 and 1435. The marble itself was painted and gilded. Working out where the contribution of the sculptors ended and that of the painter began therefore requires more than a decision about where we can see colour. Fra Giovanni’s ability to give substantial bodies to the four saints had to survive comparison with the real depth of the stonework around them.
+^italy10_j11
+#Payment in wheat
+The accounts of another Florentine undertaking offer a glimpse of the practical value of a friar’s earnings. For the Lamentation painted for Santa Maria della Croce al Tempio, dated between 1436 and 1441, part of the payment took the form of sixty staia of wheat. The measure belongs as properly in a biography of Angelico as the dimensions of the tabernacle. An artist living in a religious community could earn something that his brothers would quite literally consume. We know the quantity more securely than we know how the convent distributed it.
+^italy10_l11`)
+})()

@@ -4,7 +4,7 @@ const library={
    "lines": [
     "#A man in a Roman document",
     "In June 1272 a Florentine painter witnessed a legal transaction in Rome. The occasion had nothing to do with painting. That is much of its value. Here, quite independent of the stories subsequently told about him, is a professional called Cimabue, already sufficiently established to be in consequential company a long way from home. Try to trace the career backwards from that day and the trail almost immediately goes cold.",
-    "Go forwards and there is another difficulty. His one particularly secure surviving piece of work, the figure of John in the mosaic of the apse of Pisa Cathedral, comes at the very end of his career. Between these points historians have assembled an artistic personality by comparing the way heads are constructed, the distribution of lights across a nose and the peculiar habits of the hand that draws a fold. A date under a picture in this part of a museum often represents the conclusion of a long argument.",
+    "Between that Roman appearance and the late Pisan records, historians have assembled an artistic personality by comparing the way heads are constructed, the distribution of lights across a nose and the peculiar habits of the hand that draws a fold. A date under a picture in this part of a museum often represents the conclusion of a long argument.",
     "#A cross seen from the floor",
     "The painted crucifix for the Franciscans at Santa Croce was made to address someone standing well below it. The outline of the support remains rigid. Against it the body describes a long, yielding curve, the abdomen pushing out on one side while the head falls away on the other. The older crucifixes of Giunta Pisano had already made the suffering body central to the image. Cimabue could make a change in degree feel like a change in kind.",
     "In November 1966 the Arno flooded the church. Water entered the wooden support and paint came away in enormous patches. The cross now tells two histories at once. Look at the broad passages where the flesh has gone and at the fine web of strokes where it survives. Conservators had to decide how far a viewer should be helped across the gaps.",
@@ -208,11 +208,9 @@ const library={
   },
   "a10": {
    "lines": [
-    "#Two painters called Tommaso",
-    "Masolino and Masaccio have acquired nicknames that make them sound like a double act. Both were called Tommaso. The former was nearly a generation older. It is tempting to turn that difference into a neat master and pupil relationship and then to have the pupil overthrow the master. What survives gives us much better evidence for colleagues dividing up work.",
+    "#Dividing the work on Saint Anne",
     "In the Saint Anne now in the Uffizi, the great solid child and the Virgin are generally assigned to Masaccio. Masolino is usually given Anne and most of the attendant angels. Look at the hand poised over the child’s head. Assigning the gesture to one artist and the head beneath it to another still leaves the most interesting question. How did they plan a picture that would work at the join?",
     "#On either side of the entrance",
-    "!10_5",
     "At the Brancacci Chapel the two painters had to sustain a cycle about Saint Peter across corners, levels and a window. On the entrance piers Masolino’s Adam and Eve stand poised before the catastrophe. Opposite, Masaccio’s pair have been driven into bright light. Adam hides his face. Eve leaves hers exposed and covers her body. The difference between shame and anguish becomes something one can demonstrate with two pairs of hands.",
     "Felice Brancacci belonged to a family with rights in the chapel. Changes in Florentine politics, the departure of the original painters and a long interruption complicate the story of what we see today. Filippino Lippi eventually completed missing stretches in the 1480s. Try to find where a later generation had to imitate the scale of its grandparents’ figures.",
     "#A notary keeps the accounts",
@@ -230,17 +228,13 @@ const library={
   },
   "a11": {
    "lines": [
-    "#A painter with two names and several audiences",
-    "Guido di Pietro is recorded as a painter before we encounter him as Fra Giovanni. Taking vows changed the terms on which he worked. It gave him a community of patrons, colleagues and viewers, along with an obligation to that community. The friar who became famous for painting quiet rooms also ran ambitious projects requiring assistants, travel and negotiations with powerful men.",
+    "#Cosimo’s audiences",
     "At San Marco the patron was Cosimo de’ Medici, who financed the rebuilding of the convent by Michelozzo. A visitor might encounter the Medici patron saints Cosmas and Damian in the high altarpiece. A friar going upstairs encountered Gabriel. A man alone in a cell might have only one scene to look at for years. The programme is calibrated to those different kinds of attention.",
-    "#How to enter an event centuries too late",
-    "!11_8",
-    "The Transfiguration turns a white garment into an almost continuous field of light. Look near the edges for figures who could never have been present at the biblical event. The appearance of later holy witnesses in the cells gave a Dominican a model for placing himself mentally in the scene. What looks like an elementary mistake in chronology is the point of the exercise.",
+    "#Who painted the cells?",
     "The paintings vary in complexity and execution. A large team was involved. One risk of assigning every especially moving passage to the master is that we quietly define the master as whoever moved us, and then use the result to prove his superiority.",
     "#An artist changes employers",
     "!11_9",
-    "At the Vatican, Nicholas V’s chapel offered a different set of possibilities. The lives of Stephen and Lawrence unfold against imposing buildings. Lawrence handles the Church’s wealth in full public view as he distributes assistance to the poor. Look at the crutches, outstretched palms and differences in the heights of the recipients. The architecture dignifies an institution whose purpose is being demonstrated by the movement of coins.",
-    "Benozzo Gozzoli worked with Angelico on the papal projects and at Orvieto, where the team began decorating the cathedral chapel later completed by Luca Signorelli. Back in Florence, Benozzo would fill a Medici family chapel with horses, brocade and portraits. It is hard to imagine a more useful apprenticeship for someone who had to make private devotion and public magnificence occupy the same small space."
+    "At the Vatican, Nicholas V’s chapel offered a different set of possibilities. The lives of Stephen and Lawrence unfold against imposing buildings. Lawrence handles the Church’s wealth in full public view as he distributes assistance to the poor. Look at the crutches, outstretched palms and differences in the heights of the recipients. The architecture dignifies an institution whose purpose is being demonstrated by the movement of coins."
    ],
    "refs": [
     "55.1",
@@ -291,16 +285,12 @@ const library={
   },
   "a14": {
    "lines": [
-    "#An assistant in a lost church interior",
-    "In 1439 a payment in Florence connects Piero with Domenico Veneziano at Sant’Egidio, the church of the hospital of Santa Maria Nuova. Their paintings there are lost. We are left with a documented working relationship and a tantalising absence where we should most like to see an exchange of ideas about light.",
-    "For another hospital, in his home town, the confraternity of the Misericordia ordered an altarpiece in 1445. The Virgin opens her cloak to shelter a whole congregation in miniature. An old arrangement of large protector and small dependants becomes an architectural problem. Imagine drawing the plan of the semicircle under the cloak. Piero has built a small apse out of fabric.",
     "#How do you paint the history of a piece of wood?",
     "At San Francesco in Arezzo the Bacci family chapel already had a painter, Bicci di Lorenzo. After his death in 1452 Piero took over. The Legend of the True Cross follows the wood of the Crucifixion across immense stretches of time, beginning with the death of Adam. The hero of the story is frequently a length of timber.",
     "A chronological tour requires the visitor to keep turning round. Scenes of ceremony face one another, as do great battles. On one wall the Queen of Sheba kneels in reverence before a beam and then meets Solomon. On another, an angel descends towards the tent of the sleeping Constantine. Light strikes the sentry’s armour. For an instant a miracle is credible because of what it does to a piece of metal.",
     "!14_4",
     "#What a ruler chose to show",
-    "Federico da Montefeltro generally offered painters his left profile. A tournament injury had cost him his right eye. In the Brera altarpiece the kneeling warrior is still in armour. Above the silent company an egg hangs from a shell. Its significance is disputed, but its optical function is there for anyone to test. Follow the vertical downwards and watch the geometry gather the people into a single group.",
-    "Piero eventually set down geometrical procedures in a treatise on perspective for painters. Among the problems he tackled was the construction of a head seen at different angles. A numbered diagram could transmit to a stranger something that once required standing beside a master."
+    "Federico da Montefeltro generally offered painters his left profile. A tournament injury had cost him his right eye. In the Brera altarpiece the kneeling warrior is still in armour. Above the silent company an egg hangs from a shell. Its significance is disputed, but its optical function is there for anyone to test. Follow the vertical downwards and watch the geometry gather the people into a single group."
    ],
    "refs": [
     "34.0",
@@ -333,12 +323,9 @@ const library={
   },
   "a16": {
    "lines": [
-    "#Leaving a father",
-    "Francesco Squarcione took young men into a Paduan workshop celebrated for access to models from antiquity. With Mantegna the relationship extended to adoption. It ended in a legal separation. The dispute over labour and reward is a useful warning about the affectionate language of artistic families. A master who provided board, training and access to clients could also profit handsomely from a prodigiously able teenager.",
-    "One of Andrea’s first major opportunities was the Ovetari Chapel in the Eremitani at Padua, shared with other painters including Nicolò Pizzolo. A bomb in 1944 shattered much of the cycle. Pre-war photographs and the painstaking identification of fragments have become essential to studying the low viewpoints from which the young painter made Roman soldiers tower above the spectator.",
-    "#A second family",
+    "#The distance to an arrest",
     "!16_2",
-    "His marriage to Nicolosia, daughter of Jacopo Bellini, opened a particularly fertile exchange with her brother Giovanni. Both men painted Christ praying while his companions sleep. Both set the arresting party at a distance from which it will take them time to arrive. In Andrea’s version the rock has been cut into steps like a stage. Find the tiny creatures going about their business while the most consequential arrest in Christian history is under way.",
+    "Andrea and his brother-in-law Giovanni Bellini both men painted Christ praying while his companions sleep. Both set the arresting party at a distance from which it will take them time to arrive. In Andrea’s version the rock has been cut into steps like a stage. Find the tiny creatures going about their business while the most consequential arrest in Christian history is under way.",
     "#What the Gonzaga got for their money",
     "Ludovico Gonzaga spent years trying to secure the painter’s services. In Mantua the Camera degli Sposi made the routines of court life monumental. A letter is delivered. A dog lies under a chair. A member of the family turns up in a landscape. The painted curtains seem to have been pulled back on people sufficiently secure in their importance to carry on talking while we stand there.",
     "Subsequent generations wanted different things. The enormous Triumphs of Caesar made a Roman procession available to the court. Isabella d’Este wanted a concentrated world of classical invention in her private study. In the Parnassus, gods and dancing Muses share a rocky stage. Isabella’s correspondence with other painters reveals just how much negotiation could lie behind a room apparently governed by a single mind."
@@ -378,10 +365,7 @@ const library={
   },
   "a18": {
    "lines": [
-    "#A family with an archive of ideas",
-    "Three extraordinary albums associated with Jacopo Bellini preserve page after page of invention. A building occupies most of a sheet. Tiny people enact a sacred story in the space left over. Horses turn, bridges cross rivers and great flights of steps lead to distant doors. Growing up in a workshop like this meant having access to solutions to problems a client had yet to propose.",
-    "Jacopo’s sons Gentile and Giovanni could share that inheritance. The exact chronology of Giovanni’s early life remains uncertain. The marriage of Nicolosia Bellini to Andrea Mantegna in 1453 gives us a particularly valuable fixed point in the family’s history.",
-    "!16_2",
+    "#Two versions of an approaching arrest",
     "Here is Andrea’s Agony in the Garden. Open Giovanni’s treatment in the National Gallery link below and put the sleeping disciples side by side. Then look beyond them. Giovanni gives the approaching soldiers a road bathed in the uncertain light of dawn. The distance separating them from Christ can be measured in the few minutes it will take the sun to come up. An optical change has become narrative time.",
     "#What a republic expected",
     "When Gentile went to Constantinople in 1479, Giovanni took on work in the Doge’s Palace. The Venetian state needed painters to make its account of its own past convincing on a very large scale. Fire subsequently destroyed much of that work. Small Madonnas survived in private hands in considerable numbers. The elementary accident of distributed ownership has made this painter of state history much easier to know as a painter of mothers and children.",
