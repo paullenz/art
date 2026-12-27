@@ -26,7 +26,7 @@ function exportCourse(){
  return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...assessmentTools.extras(d), ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
  }).join('\n\n———\n\n')
  const visitsText=visits.exportNotes()
- const body=lessons+giottoSeminar.notes(progress.giotto)+perspectiveSeminar.notes(progress.perspective)+seminars.notes(progress)+papers.notes(progress)+(visitsText?'\n\nGallery visits\n\n'+visitsText:'')
+ const body=lessons+giottoSeminar.notes(progress.giotto)+perspectiveSeminar.notes(progress.perspective)+seminars.notes(progress)+papers.notes(progress)+yearTwo.notes(progress)+(visitsText?'\n\nGallery visits\n\n'+visitsText:'')
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
  a.download='History-of-Looking-portfolio.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
@@ -91,11 +91,11 @@ function board(){
  const next=syllabus.findIndex((_,i)=>!state(i+1).done)+1
  const resume=progress.last&&!state(progress.last).done?progress.last:next
  main.innerHTML=`<div class="course">
- <div class="courseCover"><div><small>Independent study &nbsp; / &nbsp; 1250–1576</small>
+ <div class="courseCover"><div><small>Year One &nbsp; / &nbsp; 1250–1576</small>
  <h1>The making of<br>European art</h1><p>What can you reasonably claim about a painting after ten minutes in front of it? Begin with two strangers in Venice.</p>
  <div class="row">${button(resume||1,!next?'Revisit week 1':progress.last||done?'Continue week '+resume:'Begin week 1')}<span>${done} of 24 complete</span></div>
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
- <section><div class="courseIntro"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
+ <section>${yearTwo.board(progress)}<div class="courseIntro" style="margin-top:42px"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
  <p>This first syllabus concentrates on Italy and the Low Countries. All 24 weeks include full lessons and interactive tutorials. Use the shared project notebook from week 8 onwards and take the timed paper in week 23. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
@@ -210,6 +210,7 @@ return {
  if(id==="giotto")giottoSeminar.render(progress.giotto??={},saveCourse,input,actions)
  else if(id==="perspective")perspectiveSeminar.render(progress.perspective??={},saveCourse,input,actions)
  else if(seminars.list.has(id))seminars.render(id,progress[id]??={},saveCourse,input,actions)
+ else if(yearTwo.weeks.has(id))yearTwo.render(id,progress[id]??={},saveCourse,input,actions)
  else if(papers.list.has(id))papers.render(id,progress[id]??={},saveCourse,actions)
  else if(Number.isInteger(n)&&n>0&&n<=syllabus.length)week(n)
  else board()
