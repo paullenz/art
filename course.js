@@ -19,7 +19,8 @@ const extensions={
  18:['a45','Read the Uffizi’s reservation about Lucrezia Buti. What would a name for a model add to your account of a sacred or mythological figure?'],
  19:['a50','Massys translated a grotesque head into a social exchange. What does this alternative use of facial expression expose about your reading of Leonardo’s company at supper?'],
  21:['a42','Follow the signed drawing into the engraving Big Fish Eat Little Fish. If Bosch’s name could sell an image he never drew, what is a Bosch-like monster evidence for?'],
- 22:['a44','Compare the two viewing positions required by Holbein with your experience of Venetian surfaces. What does moving cost you in each case?']
+ 22:['a44','Compare the two viewing positions required by Holbein with your experience of Venetian surfaces. What does moving cost you in each case?'],
+ 24:['a65','For an independent attribution study, distinguish the workshop, patron and individual painter in Cranach’s Saint Maurice and the Luther portraits. Compare the archive’s evidence for the Uffizi portrait of the elder painter.']
 }
  const anchors={
   11:['t58','Trace the difference between Dürer’s print business and the competition for a unique relief. How does a circulating design change who can judge an artist?'],
