@@ -117,5 +117,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - Y2-T04-W07 · complete · [Can you put a saint on a ship?](https://paullenz.github.io/art/#course/y2w07) · 66664ac verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
 - C01 · complete · independent catalogue verified at 6cac6e9. See CATALOGUE-PLAN.md.
 - C02 · complete · [Early Netherlandish workshops](https://paullenz.github.io/art/#a47) · 153e922 verified live. 51 profiles. Eight works and eleven Year One extensions tested at 320/390/1280 px, return links, notes, IDs, search and 31 lessons passed.
-- C03 · Italian workshop connections · next. Second catalogue batch before the next teaching week.
+- C03 · Italian workshop connections · in progress · claim 489391db-f207ac.
 - Y2-T04-W08 · deferred before development for catalogue expansion. Reassess New Spain and Villalpando from catalogue evidence after C03.

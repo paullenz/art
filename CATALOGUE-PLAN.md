@@ -10,7 +10,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 
 - C01 · complete · 6cac6e9 verified live · 46 profiles before the addition of Zurbarán.
 - C02 · complete · 153e922 verified live · Campin, Christus, David, Massys. Eight works and eleven optional Year One comparisons.
-- C03 · Italian workshop connections · next, then review the teaching queue.
+- C03 · Italian workshop connections · in progress, see shared claim.
 
 ## Coverage review
 
