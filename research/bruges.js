@@ -95,4 +95,82 @@ In the Gdańsk technical account the museum pairs details with infrared views. C
 In the Seven Sacraments in Antwerp some faces entered the picture on their own small metal supports. Now consider the risk in generalising from the finish of two heads. A continuous skin of paint might conceal a revision made on the wood or the edge of a likeness first worked up somewhere else. A regional style can be a useful description of what satisfied a group of viewers. It makes a poor set of instructions for reconstructing the business of satisfying them.
 ~19_1/13_6
 ^q3sa`)
+ Object.assign(library.sources,{
+  "q3mar": [
+    "Musea Brugge · Margareta and the frame",
+    "https://www.museabrugge.be/en/collection/work/id/0000_GRO0162_I"
+  ],
+  "q3memB": [
+    "Musea Brugge · The reliquary of Saint Ursula",
+    "https://www.museabrugge.be/en/collection/work/id/o_sj0176_i"
+  ],
+  "q3memx": [
+    "Musea Brugge · Jan Floreins and the Adoration of the Magi",
+    "https://closertomemling.be/en/adoration"
+  ],
+  "q3prdx": [
+    "J. R. J. van Asperen de Boer · Technical study of the Descent, Boletín del Museo del Prado (PDF)",
+    "https://boletin.museodelprado.es/index.php/bmp/en/article/download/1215/1215/1215#page=2"
+  ],
+  "q3rlx": [
+    "Musée du Louvre · La Vierge du chancelier Rolin, history and both faces",
+    "https://collections.louvre.fr/en/ark:/53355/cl010061856"
+  ],
+  "q3rogx": [
+    "Alte Pinakothek · Columba Altarpiece, centre and history",
+    "https://www.sammlung.pinakothek.de/de/artwork/jWLpO7nxKY"
+  ],
+  "q3roll": [
+    "Musée du Louvre · A new look at Van Eyck, 2024",
+    "https://presse.louvre.fr/a-new-look-at-van-eyck/?lang=en"
+  ],
+  "q3sa": [
+    "KMSKA · Seven Sacraments, workshop and conservation",
+    "https://kmska.be/en/masterpiece/the-seven-sacraments"
+  ],
+  "q3urb": [
+    "Musea Brugge · Shrine of Saint Ursula, photographs and 3D model",
+    "https://closertomemling.be/en/st-ursula-shrine"
+  ]
+})
+ extend("a12",`#A commission with a back to it
+Jan could be employed by a prince and still have to solve a problem familiar to a maker of quite modest domestic objects. What would the customer see on turning the thing round? The answer in the case of Nicolas Rolin is a surface streaked with green, yellow and black, a piece of marble conjured out of an oak board. Compare it with the reverse of Margareta’s small portrait in Bruges. Expensive stone was one of the things a painter could supply without hiring a stonecutter.
+^q3rlx
+^q3mar
+In the Louvre photograph, begin at the seam where the foot of the chancellor’s blue desk covering meets the patterned pavement. Work upwards past the open book to his hands. They have parted company with the page. Continue across the interval between the hands and the infant. The space that separates them contains enough visible country for a long journey. Two people have reached the garden wall ahead of us and stopped to take in the view.
+The Louvre cataloguers can distinguish mills and vines in the countryside, a castle on an island and a considerable difference in the density of building on the two banks of the river. They cannot give the city a secure name. One of the uses of an artist with experience of travel on ducal business might have been his ability to make many places cohere in a single view. No itinerary survives for this particular act of invention.
+!12_3
+#An anonymous visitor remembers
+There is a small trap in the history of the commission. The panel was in the church of Notre-Dame-du-Châtel in Autun. How far back can we take that statement? The first description cited by the Louvre was written in 1748 by someone recalling a visit in 1705. Try the subtraction twice, once to establish how long the visitor had had to remember the church and again to establish the distance between the visit and Jan’s working lifetime.
+A later church setting offers an answer to the question of who could have seen Rolin in prayer. The labour spent on the reverse keeps another question alive. Could the painted back once have been presented to somebody who handled or approached the object from another side? A finished back would be useful in more than one arrangement. A portable possession could subsequently have an extremely long life in a church.
+Even the appearance of depth has a history. For the Louvre’s 2024 exhibition conservators removed layers of discoloured varnish. When two writers disagree about how readily the eye travels out into the distance, check which state of the picture each had the opportunity to see. Sometimes we can date a difference of opinion more closely than we can date the painting.
+^q3rlx
+^q3roll`)
+ extend("a13",`#The man who had to move his eyes
+A little way in from the right of the Descent from the Cross a balding man peers over a richly dressed shoulder. Find the pot of ointment and follow the hands up to the owner’s head. One of the most useful pieces of evidence for Rogier’s way of composing a picture lies across this man’s nose.
+!13_1
+In the technical study published by the Prado, J. R. J. van Asperen de Boer describes a preliminary position for the eyes down at the level occupied by the nose in the paint. Only the lids were indicated. Look at figures 7 and 8 in the paper. Use the neighbouring dark cap as a fixed point while comparing the stages. If you lower the man’s gaze and head again, how much of the face can you still see clear of the figure in front?
+^q3prdx
+Moving a head by the distance between eyes and nose sounds like a local adjustment. It affects a remarkable number of people in this company. A little extra height gives a man behind the bearers a clear view of Christ. It also opens up the question of how far back he can be standing in a box so shallow that the people in front are practically on the moulding. Try following his body down to the feet that would establish his position. Another man’s expensive clothes have intervened.
+Here we get a little closer to the business of running a workshop. A useful pattern for a mourner could settle the fall of an eyelid or the tension at a mouth. It would leave open the exact height at which that mouth could appear between two heads already occupying the board. Infrared examination recovers a stage in the negotiation. It would take a different sort of evidence to tell us who held the brush on each occasion.
+#The owner of a chapel and the man in a picture
+At the left of the central panel of the Columba Altarpiece a kneeling man has almost disappeared behind Joseph. In Munich’s image find the strip of dark clothing beyond the red mantle. The visitor whose identity we would most like to know has been given less space than the sleeve of a king.
+The painting was in the Lady Chapel of Saint Columba in Cologne. Johann Rinck had the chapel built between 1458 and 1464. The Alte Pinakothek dates the painting about 1455 and doubts that Rinck is the man represented. A round date for a painting has some give in it. Even so, a chapel, the man who paid for building work and a painted worshipper make three distinct starting points for an enquiry into how a Brussels painter found business in Cologne.
+^q3rogx
+A more certain relationship joins the buildings in the picture. The temple visible from outside on the centre panel becomes an interior in the Presentation on the right. Someone planning the set could take the visitor round a corner without asking them to move. Compare this with the decision in Antwerp to carry a single church across three panels. A workshop selling large altarpieces could offer very different experiences of a building to people standing still in front of one.
+!13_6
+^q3sa`)
+ extend("a19",`#Two men called Jan
+In 1479 a brother of Saint John’s Hospital in Bruges took care to leave both his usual name and an alternative name on the frame of his triptych. Jan Floreins, also called Van der Rijst, had caused the work to be made. There was room at the end to name the other Jan, the painter we call Hans Memling. The two men emerge from the inscription with unusually clear responsibilities. How much of the design was settled between them remains a much livelier question.
+^q3memx
+Look at the hospital’s detail of the Adoration. At the extreme left a man dressed in black has set an open book on a low brick wall. A king in a splendid light collar has got in ahead of him. The two faces are near enough to make the difference in their attention legible. The king has his business with the child. The reader can contemplate the whole encounter. Memling has solved the problem of including a hospital brother in an audience of kings by giving him a little of the spectator’s privilege.
+Turn the wings in your mind. Joseph holds a candle at the birth on one side and carries birds to the temple on the other. Close them and the Baptist with his lamb appears opposite Veronica with the cloth bearing Christ’s face. For a man whose own name and the name of his house both recalled John, the closed picture had a particular intimacy. What had the two Jans agreed should be visible on an ordinary day?
+^q3memx
+#A building that could be carried
+A decade later the same institution had a very different use for a painter. On Ursula’s feast, 21 October, a little gilded building could be brought out for people to see. It housed relics attributed to several saints. On its long sides the story of Ursula and her companions unfolded in stages. The painter had to reckon with a possibility foreign to most altarpieces. On a procession the building itself might pass the spectator.
+^q3memB
+Open the three-dimensional model supplied by Musea Brugge. Settle on one long side and turn the shrine slowly until the far end begins to come into view. At what angle do you lose the ability to follow a story through a succession of compartments? What remains identifiable for longest, a sail, a face, a gilded upright or a patch of red?
+The roof has its own audience. Music-making angels occupy small roundels there. Larger ones accommodate a coronation and a company of virgins. Small figures stand at the corners. To see the full programme from a single position would take a spectator with considerable powers of levitation. The model lets a reader enjoy precisely those powers. Bring the viewpoint back down to the height of somebody standing beside a moving crowd.
+^q3urb
+Memling’s career in the hospital can look extraordinarily consistent if we compile a list of religious subjects ordered by members of one community. A named brother at a low wall and a company of people awaiting the passage of a shrine give a better idea of his range. In one job he made room for a particular spectator inside the scene. In another he had to make provision for people who might see only a few seconds of his work.`)
 })()
