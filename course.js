@@ -203,6 +203,14 @@ const galleryTasks={
    "18_10"
   ],
   "Choose a patch of light that crosses from a body to its setting, or seems to. Describe it using edges and changes in colour. What does a comparison with the other panels allow you to say about technique, and what would require technical examination?"
+ ],
+ "14": [
+  [
+   "12_1",
+   "12_10",
+   "12_3"
+  ],
+  "Put a witness in the doorway, then remove the artist’s inscription. Which claims about the occasion still hold? Contrast the effect of restoring Margareta’s inscription and give one limit to the comparison."
  ]
 }
 function galleryTask(n){
