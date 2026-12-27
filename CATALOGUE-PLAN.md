@@ -30,7 +30,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C21 · complete · 4cb6ece verified live. Beale, Laroon the Elder, Hogarth and Darly. 111 profiles, 306 images.
 - Y2-T05-W05 · complete · 53290b5 verified live. Van Goyen, tonal landscapes and Haarlem linen, t50 and t51. Next C22 and C23 before Y2-T05-W06.
 - C22 · complete · c29f2b5 verified live. Labille-Guiard, Vallayer-Coster, Benoist and Mayer. 115 profiles and 315 images.
-- C23 · in progress, see shared claim. Then Y2-T05-W06.
+- C23 · complete · 02bb3f8 verified live. Atkins, Talbot, Henneman and Cameron. 119 profiles, 326 images.
+- Y2-T05-W06 · in progress, see shared claim. Next C24 and C25.
 
 ## Coverage review
 
@@ -55,6 +56,7 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C23 · British photography and the book · Anna Atkins, Julia Margaret Cameron, William Henry Fox Talbot and the Reading Establishment. Trace copy-specific plates, assistants and publication.
 - C24 · Postwar and contemporary sculpture in Britain · Barbara Hepworth, Elisabeth Frink, Rachel Whiteread and Veronica Ryan. Separate casts, editions and installations. Link authorised views for protected works.
 - C25 · Haarlem and Leiden, pictures for sale · Pieter de Molijn, Esaias van de Velde, Jan Steen and Gerrit Dou. Revisit the evidence for pricing and workshop training in Term Five.
+- C26 · Flemish tapestry design and production · Brussels workshops of Pieter van Aelst and the Pannemakers, and the designs of Bernard van Orley. Distinguish designer, weaver, merchant and later sets.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 

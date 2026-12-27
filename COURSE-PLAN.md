@@ -136,4 +136,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C21 · complete · [London workshops](https://paullenz.github.io/art/#a107) · 4cb6ece verified live. Chromium 320/390/1280 px, Britain filter, images, notes passed.
 - Y2-T05-W05 · complete · [Where could the painter have stood?](https://paullenz.github.io/art/#course/y2w13) · 53290b5 verified live. Chromium 320/390/1280 px, zoom, tutorial, reading returns, fieldwork, persistence and export passed.
 - C22 · complete · [Women at the Salon](https://paullenz.github.io/art/#a111) · c29f2b5 verified live. Chromium 138 at 320/390/1280 px, timeline, navigation, France filter, images and notes passed.
-- C23 · in progress · claim c29f2b53-ac6bcaac. British photography and the book. Then Y2-T05-W06.
+- C23 · complete · [British photography](https://paullenz.github.io/art/#a115) · 02bb3f8 verified live. Chromium 138 at 320/390/1280 px, timeline, images, notes, Britain filter and routes passed.
+- Y2-T05-W06 · in progress · claim 02bb3f86-6548a48e. Dutch pictures and the British market for ordinary subjects.
