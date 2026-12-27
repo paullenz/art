@@ -6,6 +6,7 @@ function sourceLink(url,title){
  return outside(htmlText(url),htmlText(title))
 }
 function archiveFor(a){
+ if(a.noArchive)return Promise.resolve([])
  if(!catalogueCache.has(a.id)){
   const task=fetch('commons/'+a.id+'.json').then(r=>{
    if(!r.ok)throw Error('Catalogue unavailable')

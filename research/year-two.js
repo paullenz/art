@@ -18,13 +18,14 @@ const yearTwo=(()=>{
  function render(id,d,save,input,actions){
  const w=weeks.get(id),ids=[...weeks.keys()],i=ids.indexOf(id)
  const nav=`<div class="courseNav">${link('course','← Course overview')}${i?link('course/'+ids[i-1],'← Previous week'):''}${i+1<ids.length?link('course/'+ids[i+1],'Next week →'):''}</div>`
- main.innerHTML=`<section class="course week">${nav}<small>Year Two · Term 4 · Week ${w.n} · 90 minutes plus writing</small>
+ main.innerHTML=`<section class="course week">${nav}<small>Year Two · Term 4 · Week ${w.n} · 120 minutes plus writing</small>
  <h1>${w.title}</h1><div class="courseText"><p class="lead">${w.lead}</p><p>${w.aim}</p><p>${w.opening}</p></div>
  <div class="coursePair">${w.pair.map((o,j)=>`<figure style="min-width:0;margin:0;overflow-wrap:anywhere"><div class="paperImage"><img src="${o.src}" alt="${o.alt}" loading="eager"></div><figcaption><b>${o.name}</b><br>${o.meta}<br>${outside(o.url,'Collection or study')} · ${outside('https://commons.wikimedia.org/wiki/File:'+o.file,'Image source')}<br><span class="hint">${o.credit}</span></figcaption><label class="courseNote">Zoom ${'AB'[j]} <input style="max-width:100%" type="range" min="1" max="4" step=".25" value="1"></label></figure>`).join('')}</div>
  <div class="courseText"><button type="button" id="syncPair" aria-pressed="false">Link zoom</button>
  <p class="hint">Enlarge either picture and scroll within it. Link the controls to compare details at the same magnification. Screen sizes do not represent the original scale.</p>
  <h2>First encounter · 15 minutes</h2>${w.look}${input('first',w.predict)}
  <h2>Lecture · 30 minutes</h2>${w.lecture}
+ ${setReading(id,23+w.n)}
  <h2>Reading seminar · 25 minutes</h2>${w.read}
  ${input('source',w.test)}
  <details class="courseBox"><summary>After writing · compare your inference</summary>${w.check}</details>
