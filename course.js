@@ -169,6 +169,22 @@ const galleryTasks={
    "15_6"
   ],
   "Furnish a Florentine room for someone who enjoys horses. Use the width of each painting to plan where a guest would stand. Which two panels can you actually place in the same household?"
+ ],
+ "15": [
+  [
+   "20_2",
+   "13_4",
+   "19_1"
+  ],
+  "Move from one deathbed to two visions of judgement. Find an act of care in each, then ask what the painted helper could do for a person actually lying in a hospital bed."
+ ],
+ "16": [
+  [
+   "19_4",
+   "20_4",
+   "20_5"
+  ],
+  "Track Maria Baroncelli from Turin’s Jerusalem to the Florentine altarpiece. Which features locate her in a family, which in a sacred story? Use the enlarged flowers to test what a distant viewer could recognise."
  ]
 }
 function galleryTask(n){
