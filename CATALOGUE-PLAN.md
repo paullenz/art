@@ -23,6 +23,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C13 · complete · 82e4115 verified live. Leyster, Hals, Van Oosterwijck, Ruysch and Kalf. 89 profiles, 258 image records.
 - C17 · complete · 7511132 verified live. Peeters, Beert, Claesz and Heda. 93 profiles and 265 image records.
 - Y2-T05-W03 · complete · 9334047 verified live. Peeters and Heda, ownership in the Low Countries. Next C18 and C19 before Y2-T05-W04.
+- C18 · in progress, see shared claim. Then C19 and Y2-T05-W04.
 
 ## Coverage review
 

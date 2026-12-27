@@ -129,4 +129,4 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C13 · complete · [Dutch Republic](https://paullenz.github.io/art/#a84) · 82e4115 verified live. Chromium 320/390/1280 px, region and notes passed.
 - C17 · complete · [Antwerp and Haarlem](https://paullenz.github.io/art/#a89) · 7511132 verified live. Chromium 320/390/1280 px, regional discovery, image loading and saved notes passed.
 - Y2-T05-W03 · complete · [Whose name is on the knife?](https://paullenz.github.io/art/#course/y2w11) · 9334047 verified live. Chromium 320/390/1280 px, 35 weeks, object links, zoom, tutorial, reading returns, visits, notes and export passed.
-- Next · C18, C19, Y2-T05-W04. Western Europe only. No active claim. Check deployment before claiming C18.
+- C18 · French painting · in progress · claim d1111411-32e8edee. Then C19 and Y2-T05-W04.
