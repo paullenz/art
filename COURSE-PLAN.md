@@ -126,4 +126,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C06 · complete · [Court households and workshops](https://paullenz.github.io/art/#a72) · 579a3d2 verified live. Seven artists and eleven works. Chromium 320/390/1280 px, notes and navigation passed.
 - C07 · complete · [Earlier foundations](https://paullenz.github.io/art/#a79) · d3a5533 verified live. Chromium 320/390/1280 px, notes, five optional Year One reading returns passed.
 - Y2-T05-W02 · complete · [What was a painter’s name worth?](https://paullenz.github.io/art/#course/y2w10) · 0099a8f verified live. Chromium 320/390/1280 px, 34 weeks, zoom, tutorial, readings, objects, fieldwork, notes and export passed.
-- C13 · Dutch Republic · in progress · claim 993d7b12-4f7e6aa3. Then C17 and Y2-T05-W03. Keep all new catalogue and teaching work within Western Europe.
+- C13 · complete · [Dutch Republic](https://paullenz.github.io/art/#a84) · 82e4115 verified live. Chromium 320/390/1280 px, region and notes passed.
+- C17 · Antwerp and Haarlem · in progress · claim 82e41157-11a9ed99. Then Y2-T05-W03.
