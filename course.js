@@ -211,6 +211,15 @@ const galleryTasks={
    "12_3"
   ],
   "Put a witness in the doorway, then remove the artist’s inscription. Which claims about the occasion still hold? Contrast the effect of restoring Margareta’s inscription and give one limit to the comparison."
+ ],
+ "21": [
+  [
+   "21_1",
+   "21_4",
+   "21_3",
+   "21_5"
+  ],
+  "Write two descriptions of an ordinary animal or object that changes scale. Give the physical evidence first. Then try a moral reading and state what you had to supply from outside the picture. Test it on a second work."
  ]
 }
 function galleryTask(n){
