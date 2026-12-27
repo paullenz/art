@@ -45,7 +45,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 
 - P1600-01 · complete · 5dbe72a and 8ba304c verified live. Dürer and Bruegel, a42–43, t58–59. Mobile/desktop checked, six reading return links repaired.
 
-- P1600-01 · mobile repair in progress, shared course claim p1600-01-ee4b66ed91.
+- P1600-02a · in progress, shared course claim p1600-02a-f3837f4968. Holbein the Younger.
 
 ## Coverage review
 
