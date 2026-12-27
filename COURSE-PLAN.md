@@ -114,4 +114,5 @@ For each new teaching week, audit the catalogue and add sourced artist profiles 
 - Y2-T04-W04 · complete · [Whose hands raised the cross?](https://paullenz.github.io/art/#course/y2w04) · ad4552f verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
 - Y2-T04-W05 · complete · [What can the witnesses see?](https://paullenz.github.io/art/#course/y2w05) · d1c44e1 verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
 - Y2-T04-W06 · complete · [Who gets to hold the brush?](https://paullenz.github.io/art/#course/y2w06) · 750b44e verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
-- Y2-T04-W07 · Zurbarán, devotion and the Atlantic trade in paintings · in progress · claim 99402948-d98ac.
+- Y2-T04-W07 · complete · [Can you put a saint on a ship?](https://paullenz.github.io/art/#course/y2w07) · 66664ac verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
+- Y2-T04-W08 · Cristóbal de Villalpando and sacred painting in New Spain · in progress · claim 66664ac-d98ac.
