@@ -11,7 +11,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C01 · complete · 6cac6e9 verified live · 46 profiles before the addition of Zurbarán.
 - C02 · complete · 153e922 verified live · Campin, Christus, David, Massys. Eight works and eleven optional Year One comparisons.
 - C03 · complete · c796c31 verified live · six Italian profiles, eight works and 57 artists overall.
-- C08 · New Spain · in progress, see shared claim. Required before Y2-T04-W08. Resume C04 and C05 after the week.
+- C08 · complete · 605b9d4 verified live · Villalpando, Correa, Miguel González and Enríquez. 61 artists, 209 curated records. Y2-T04-W08 draws on this collection. Resume C04 and C05 after the week.
 
 ## Coverage review
 

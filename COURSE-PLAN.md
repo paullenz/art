@@ -118,5 +118,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C01 · complete · independent catalogue verified at 6cac6e9. See CATALOGUE-PLAN.md.
 - C02 · complete · [Early Netherlandish workshops](https://paullenz.github.io/art/#a47) · 153e922 verified live. 51 profiles. Eight works and eleven Year One extensions tested at 320/390/1280 px, return links, notes, IDs, search and 31 lessons passed.
 - C03 · complete · [Italian workshop connections](https://paullenz.github.io/art/#a51) · c796c31 verified live. Six profiles, eight works and four reading extensions. Chromium 320/390/1280 px, routes, IDs, notes and export passed.
-- C08 · New Spain · in progress · claim c796c31-91d4c. Catalogue prerequisite for W08. No Mexican artists yet represented.
-- Y2-T04-W08 · queued after C08 · sacred images and their audiences in New Spain.
+- C08 · complete · [New Spain](https://paullenz.github.io/art/#a57) · 605b9d4 verified live. Four artists and seven works. Chromium 320/390/1280 px, region, timeline, notes and 31 lessons passed.
+- Y2-T04-W08 · Sacred images and their audiences in New Spain · in progress · claim 605b9d4-b0d27.
