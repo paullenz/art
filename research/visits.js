@@ -115,6 +115,14 @@ const visits=(()=>{
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
   <h2>Two cities, one question</h2><p>How does a straight line direct a chase? Begin at ${link(routeTo('15_7'),'the Hunt in Oxford')}, then meet ${link(routeTo('15_2'),'the dragon in London')}. At home, ${link('compare/15_7/15_2','compare both paintings at once')}. Describe one line that seems to enter the picture and another that appears to lie on its surface.</p>
   <div class="visitList">${Object.keys(stops).map(preview).join('')}</div>
+  <div class="courseBox" id="newSpainVisit"><h2>New Spain · two comparisons from Britain</h2>
+  <p>Allow twenty minutes for either exercise. The works in Mexico and New York are digital comparisons. Confirm display with the museum before travelling.</p>
+  <h3>Oxford · What moves when you move?</h3>
+  <p>Check the ${outside('https://jameelcentre.ashmolean.org/collection/921/object/12110','Ashmolean’s Japanese coffer, EA1985.53')}, about 1600. Begin with a corner where the decoration turns. Pick a single pale fragment. If the case and other visitors permit, move one step sideways. Compare what changes in that fragment and in the adjacent gold fitting. Exclude reflections moving across the case glass.</p>
+  <p>Open ${link('59_1','the Adoration attributed to González')}. Follow a border through a right angle. Does the comparison support a claim about design, material or the path of a specific object? If the coffer is unavailable, use its online record and ${link(routeTo('11_14'),'the Ashmolean triptych')} to test the difference between a fixed highlight and a gilded surface.</p>
+  <h3>London · Draw the direction of a cure</h3>
+  <p>Check ${outside('https://www.nationalgallery.org.uk/paintings/peter-paul-rubens-the-brazen-serpent','Rubens, The Brazen Serpent, NG59')}. From a distance locate the woman in black. Trace the line from her eyes to the object above. Compare the angle of a second head before approaching. In ${link('57_1','Villalpando’s Puebla canvas')} draw the shortest route from a victim to the remedy. Which painter gives a viewer an easier task?</p>
+  <p>If NG59 is away, use its online photograph and compare ${link(routeTo('15_2'),'Uccello’s dragon')} for a second way of leading the eye to a dangerous creature. Record the most serious limit of the comparison in ${link('course/y2w08','the Week 8 field notebook')}.</p></div>
   <p>Checked 26 December 2026. ${when()} The guides are optional. You can use every stop online and record the limits of a reproduction. Notes stay on this device unless you download them.</p>
   ${controls(false)}<p>${link('course','← Back to the course')}</p></section>`
  }
