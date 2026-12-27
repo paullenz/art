@@ -30,3 +30,17 @@ The record key is a gallery ID or archive file stem and zero-based works index a
 Query [Commons imageinfo](https://www.mediawiki.org/wiki/API:Imageinfo) by filename with redirects and extmetadata. Compare LicenseShortName, LicenseUrl, Artist, Attribution and Restrictions with the rendered credit. Check the specific file page for ambiguity and follow [Commons reuse guidance](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia). A CC0 dedication is recorded separately from a public-domain label.
 
 The remaining 61 gallery sources were checked at object level. All 53 [Met API](https://metmuseum.github.io/) records returned isPublicDomain true and a primary image under the [Met Open Access policy](https://www.metmuseum.org/hubs/open-access). Both Cleveland API records returned CC0 in share_license_status. Four Städel pages identified picture copyright as public domain. Both Bavarian collection pages linked CC BY-SA 4.0. The gallery table gives each object URL. Recheck on source changes and before reusing files outside this edition.
+
+## Follow-up · 27 December 2026 · Q02b–h
+
+Checked the five qualified bylines again against their individual Commons descriptions and the credits exposed by the site. The pages still identify the names as inferred from copyright claims. No upgrade to a confirmed attribution is justified. Keep the stated qualification in every reuse.
+
+| Record | Credited name, still presumed | Source label |
+|---|---|---|
+| [8_4 · Baptistery replica](https://commons.wikimedia.org/wiki/File:AdamEveGhiberti.jpg) | Thermos | CC BY-SA 2.5 |
+| [79_2 · Pisa pulpit](https://commons.wikimedia.org/wiki/File:Pisa.Baptistery.pulpit01.jpg) | JoJan | Public domain dedication |
+| [a9/104 · Prato pulpit](https://commons.wikimedia.org/wiki/File:Pulpito_di_Donatello_e_Michelozzo_-_Duomo_di_Prato.jpg) | RicciSpeziari~commonswiki | CC BY-SA 3.0 |
+| [a27/153 · Library](https://commons.wikimedia.org/wiki/File:Medicibib.jpg) | Richardfabi~commonswiki | Public domain dedication |
+| [a27/158 · Taddei Tondo](https://commons.wikimedia.org/wiki/File:Taddei_Tondo.JPG) | Ham II | CC BY-SA 2.5 |
+
+The possible-copy filter flags evidence about the depicted object. It leaves permission to display the photograph unchanged. It finds 23 explicit “copy after” filename matches and one further panel linked by the Courtauld accession series P.1947.Lf.41. These are leads for attribution work, not a complete census of copies. No additional image files were introduced. The Italian heritage notices and the source-only queue remain open.
