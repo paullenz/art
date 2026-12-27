@@ -25,7 +25,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - Y2-T05-W03 · complete · 9334047 verified live. Peeters and Heda, ownership in the Low Countries. Next C18 and C19 before Y2-T05-W04.
 - C18 · complete · afe2614 verified live. Champaigne, Le Nain brothers, Moillon and Vouet. 97 profiles, 273 images.
 - C19 · complete · a18e0d7 verified live. De Hooch, Vermeer, Ter Borch and Metsu. 101 profiles, 284 image records.
-- Y2-T05-W04 · in progress, see shared claim. Next C20, C21 and Y2-T05-W05.
+- Y2-T05-W04 · complete · 79c415c verified live. Dutch interiors, picture trade, t48 and t49. Next C20 and C21 before Y2-T05-W05.
 
 ## Coverage review
 
