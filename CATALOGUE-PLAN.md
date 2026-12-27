@@ -4,6 +4,8 @@ Independent of the teaching sequence. Review the artist index, names with extern
 
 ## Editorial order
 
+Western Europe only for all new research, makers, comparisons and teaching. Retain existing material. Include imported goods only as direct context for Western European works. This scope supersedes earlier queue suggestions.
+
 The catalogue determines the choice of artists and objects for teaching. Research artists independently of the weekly syllabus. Default cycle: two catalogue batches followed by one week. Follow the shared claim in COURSE-PLAN.md and preserve the place in this cycle across runs. Revisit published comparisons, readings and essays after each expansion where the evidence warrants it. Preserve notes, questions with saved answers, marks, assessment weights and routes.
 
 ## Catalogue ledger
@@ -18,7 +20,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C06 · complete · 579a3d2 verified live. Anguissola, Fontana, Nelli, Orazio, Van Dyck, Abu’l Hasan, Mansur and another Rembrandt. 79 artists, 240 works.
 - C07 · complete · d3a5533 verified live. Both Pisani, Cavallini, Gaddi and the Limbourg brothers. 84 profiles and 249 image records, including two views of one pulpit.
 - Y2-T05-W02 · complete · 0099a8f verified live. Van Dyck and Rembrandt, the 1639 auction and print publishing. Next C13 and C09 before Y2-T05-W03. Explore still life, ceramics and trade.
-- C13 · in progress, see shared claim. Then C09 and Y2-T05-W03.
+- C13 · in progress, see shared claim. Then C17 and Y2-T05-W03.
 
 ## Coverage review
 
@@ -33,14 +35,10 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C07 · Earlier foundations · Nicola and Giovanni Pisano, Pietro Cavallini, Taddeo Gaddi, the Limbourg brothers and the attribution of collaborative work.
 
 - C08 · Painting in New Spain · Villalpando, Juan Correa and their contemporaries. Study local commissions, mixed media and patterns of circulation.
-- C09 · Prints, book arts and ceramics · investigate maker names and workshop marks in Edo Japan, Korea and Ming and Qing China.
-- C10 · The Andes · research Cusco workshops, signed works and disputed attributions, textiles and colonial patronage.
-- C11 · Art in Benin and Ife · investigate guilds of brass casters, ivory carvers, royal patronage, provenance and present custody.
-- C12 · Contemporary print workshops · investigate Rorke’s Drift and Johannesburg, artist printers, women’s textile practice and the terms of editioning.
 - C13 · Dutch Republic · build beyond printmaking with Judith Leyster, Frans Hals, Maria van Oosterwijck, Rachel Ruysch, Willem Kalf and the Haarlem guild. Move necessary makers forward before a related lesson.
-- C14 · Pacific textiles and contemporary practice · research named Māori weavers, including Diggeress Te Kanawa, and the work of regional weaving collectives. Check cultural permissions separately from photographic rights.
-- C15 · The Deccan and Iran · investigate Farrukh Beg, the elusive identities behind Bijapur painting, Riza Abbasi and Safavid album makers. Separate mounting, painting, calligraphy and library seals.
-- C16 · Book production across regions · investigate Armenian illuminator Toros Roslin, Ethiopian devotional manuscripts, Christine de Pizan’s workshops and anonymous scribes. Catalogue known hands separately from named owners.
+- C17 · Table painting in Antwerp and Haarlem · Clara Peeters, Osias Beert, Pieter Claesz and Willem Claesz Heda. Examine signatures, surfaces and tableware.
+- C18 · French portraiture · Philippe de Champaigne, the Le Nain brothers, Louise Moillon and Simon Vouet.
+- C19 · Dutch interiors · Pieter de Hooch, Johannes Vermeer, Gerard ter Borch and Gabriël Metsu.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 
@@ -48,8 +46,8 @@ Check for new entries before each batch. Preserve numeric IDs. Load scripts in p
 
 Maintain two parallel research lists. One fills gaps in periods already represented. The other builds collections beyond the current teaching frontier. Select from both over time. Before choosing a new teaching topic, compare candidates across the catalogue and identify the primary works and disagreement that make the choice worthwhile.
 
-- Expand earlier art and architecture across ancient Mediterranean, African, Asian, American, Islamic, Byzantine and medieval traditions. Include documented workshops and named makers. Treat unknown makers and contested attributions explicitly.
-- Survey the seventeenth century across the Dutch Republic, Flanders, Spain, Portugal, Italy, France, Britain, the Americas, Ottoman, Safavid and Mughal courts, Africa, China, Korea and Japan. Include print, textile, ceramic, metalwork and architectural practice alongside painting.
-- Build eighteenth- and nineteenth-century coverage including academies, colonial and Indigenous production, abolition, photography, popular print, design and sculpture. Follow local institutions and maker networks as well as international movements.
-- Extend through twentieth-century and contemporary work globally, including film, installation, performance, conceptual, digital and community practices. Where reproduction is restricted, link to authorised collection views. Rights availability must not determine who merits study.
+- Expand earlier art and architecture in Western Europe. Include documented workshops and named makers. Treat unknown makers and contested attributions explicitly.
+- Survey the seventeenth century across the Dutch Republic, Flanders, Spain, Portugal, Italy, France, Britain and the German-speaking lands of Western Europe. Include print, textile, ceramic, metalwork and architectural practice alongside painting.
+- Build eighteenth- and nineteenth-century coverage including academies, abolition, photography, popular print, design and sculpture. Follow local institutions and maker networks as well as international movements.
+- Extend through twentieth-century and contemporary work in Western Europe, including film, installation, performance, conceptual, digital and community practices. Where reproduction is restricted, link to authorised collection views. Rights availability must not determine who merits study.
 - In every period look for women, underrepresented and displaced makers, collaborators, teachers, rivals and less prominent artists. Check names, aliases, dates, cultural contexts and variant attributions. Deepen sparse profiles and attach several rights-cleared works where possible.
