@@ -1,0 +1,32 @@
+# Image rights audit · Western Europe 1250–1600
+27 December 2026 · P1600-Q02R · Inventory at c75a417 with credit changes in this release
+
+[Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
+
+## Findings
+
+All 264 curated image records and 4,444 entries in the 35 accompanying Commons archives were checked against online rights metadata. The archive includes undated works, later copies and items outside the teaching period. Those were included for image safety only. The inventory excludes later galleries, unreferenced repository files and images held only by external reading sites.
+
+| Use | Public domain | CC0 | CC BY or BY-SA | Total |
+|---|---:|---:|---:|---:|
+| Local gallery reproductions | 157 | 66 | 41 | 264 |
+| Archive images eligible to display | 3,019 | 90 | 492 | 3,601 |
+| Archive links only | 775 | 8 | 52 | 835 |
+
+Eight further link-only records carry PDM-owner, bringing the link-only total to **843**. These rows describe source labels. No images have been unlocked on that basis. The 835 legacy placeholders need a check of the particular file, credit, subject and attribution before conversion. Start with the 52 attribution licences. A file labelled public domain can still be a photograph of a copy, an installation or a detail.
+
+No contradictory licence version or missing required name was identified by the comparison of the 533 displayed or eligible BY and BY-SA credits. The check used the requested attribution when supplied, otherwise the creator field, normalising case, punctuation and account prefixes. The two short-form gallery differences were Thermos (assumed) and Ricardo Tulio Gandelman (location omitted). The archive check also compared licence URLs and the file names in source, thumbnail and enlargement URLs. This is a metadata check. It cannot establish title to rights, prove every local file matches its source visually or establish that every condition has been met.
+
+## Specific cautions
+
+- **49 distinct Commons files** carry the [Italian cultural heritage notice](https://commons.wikimedia.org/wiki/Template:Italy-MiBAC-disclaimer/en). These account for 43 displayable and six link-only archive records. Three also appear in the gallery, [Christ and Saint Thomas](https://paullenz.github.io/art/#23_3), [David](https://paullenz.github.io/art/#27_1) and [Feast in the House of Levi](https://paullenz.github.io/art/#34_8). Each now links the warning. Confirm the holding institution’s terms before further distribution or commercial use. Absence of a flag does not establish exemption.
+- **Five presumed creators.** Three attribution licences rely on an assumed author, [Thermos](https://commons.wikimedia.org/?curid=871658), [RicciSpeziari](https://commons.wikimedia.org/?curid=4825021) and [Ham II](https://commons.wikimedia.org/?curid=1667455). The file pages themselves qualify those names. Two public-domain entries also carry inferred credits, gallery 79_2 and archive a27/153. Retain the qualifications. Prefer documented replacements where provenance matters.
+- **Changes and repeat uses.** The gallery register brings together source and credit links for thumbnails, comparisons and enlargements. The heading crops Botticelli’s Primavera (17_12) and the course cover crops Lotto’s Andrea Odoni (32_7). Both source images are marked public domain. For adaptations check the specific version and any [ShareAlike terms](https://creativecommons.org/licenses/by-sa/4.0/). Preserve photographer and editor credits separately from artist attribution.
+
+## How to read and repeat the check
+
+The record key is a gallery ID or archive file stem and zero-based works index at the audited revision. Use the Commons page ID or museum URL to track an image if rows move. Explicit request denotes a populated Attribution field. Blank notice or credit-check cells mean no corresponding flag was detected. The archive contains 4,429 distinct filenames. Of 203 gallery Commons sources, 47 overlap the archive, giving 4,585 distinct Commons files overall.
+
+Query [Commons imageinfo](https://www.mediawiki.org/wiki/API:Imageinfo) by filename with redirects and extmetadata. Compare LicenseShortName, LicenseUrl, Artist, Attribution and Restrictions with the rendered credit. Check the specific file page for ambiguity and follow [Commons reuse guidance](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia). A CC0 dedication is recorded separately from a public-domain label.
+
+The remaining 61 gallery sources were checked at object level. All 53 [Met API](https://metmuseum.github.io/) records returned isPublicDomain true and a primary image under the [Met Open Access policy](https://www.metmuseum.org/hubs/open-access). Both Cleveland API records returned CC0 in share_license_status. Four Städel pages identified picture copyright as public domain. Both Bavarian collection pages linked CC BY-SA 4.0. The gallery table gives each object URL. Recheck on source changes and before reusing files outside this edition.
