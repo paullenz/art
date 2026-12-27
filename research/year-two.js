@@ -2,9 +2,12 @@ const yearTwo=(()=>{
  const weeks=new Map()
  const fields={first:'First reading',source:'Source test',defence:'Tutorial defence',visit:'Gallery observation',essay:'Essay'}
  function board(progress){
+ const rows=from=>[...weeks].filter(([,w])=>w.n>=from&&w.n<from+8).map(([id,w])=>`<a class="weekRow" href="#course/${id}"><small>${w.n-from+1}</small><img src="${w.pair[0].src}" alt=""><div><h3>${w.title}</h3><span>${w.lead}</span></div><small>${progress[id]?.done?'Complete':'Open'}</small></a>`).join('')
  return `<div class="courseTerm" id="secondYear"><small>Year Two · Art, power and society · Term 4</small><h2>Baroque and the Counter-Reformation</h2>
  <p>Start with what a spectator can see. Then test your reading against a document, a rival interpretation and a change of setting. Each week has a separate notebook. Your Year One portfolio keeps its original weighting.</p>
- ${[...weeks].map(([id,w])=>`<a class="weekRow" href="#course/${id}"><small>${w.n}</small><img src="${w.pair[0].src}" alt=""><div><h3>${w.title}</h3><span>${w.lead}</span></div><small>${progress[id]?.done?'Complete':'Open'}</small></a>`).join('')}</div>`
+ ${rows(1)}</div>
+ <div class="courseTerm" id="termFive"><small>Year Two · Art, power and society · Term 5</small><h2>Dutch commerce and art</h2>
+ <p>Follow the sale of an image from the workbench to the collector’s room. What can a price explain about the way a picture looks?</p>${rows(9)}</div>`
  }
  function notes(progress){
  return [...weeks].map(([id,w])=>{
@@ -18,7 +21,7 @@ const yearTwo=(()=>{
  function render(id,d,save,input,actions){
  const w=weeks.get(id),ids=[...weeks.keys()],i=ids.indexOf(id)
  const nav=`<div class="courseNav">${link('course','← Course overview')}${i?link('course/'+ids[i-1],'← Previous week'):''}${i+1<ids.length?link('course/'+ids[i+1],'Next week →'):''}</div>`
- main.innerHTML=`<section class="course week">${nav}<small>Year Two · Term 4 · Week ${w.n} · 120 minutes plus writing</small>
+ main.innerHTML=`<section class="course week">${nav}<small>Year Two · Term ${4+Math.floor((w.n-1)/8)} · Week ${1+(w.n-1)%8} · 120 minutes plus writing</small>
  <h1>${w.title}</h1><div class="courseText"><p class="lead">${w.lead}</p><p>${w.aim}</p><p>${w.opening}</p></div>
  <div class="coursePair">${w.pair.map((o,j)=>`<figure style="min-width:0;margin:0;overflow-wrap:anywhere"><div class="paperImage"><img src="${o.src}" alt="${o.alt}" loading="eager"></div><figcaption><b>${o.name}</b> ${o.record?link(o.record,'Object record'):''}<br>${o.meta}<br>${outside(o.url,'Collection or study')} · ${outside(o.rights||'https://commons.wikimedia.org/wiki/File:'+o.file,'Image source')}<br><span class="hint">${o.credit}</span></figcaption><label class="courseNote">Zoom ${'AB'[j]} <input style="max-width:100%" type="range" min="1" max="4" step=".25" value="1"></label></figure>`).join('')}</div>
  <div class="courseText"><button type="button" id="syncPair" aria-pressed="false">Link zoom</button>
