@@ -52,7 +52,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-02d3 · 56d65f9 verified live. [Riemenschneider](https://paullenz.github.io/art/#a139), 1,605 chapter words, two Met and two Cleveland sculptures, optional Week 14 reading. Verified in Chromium at 320/390/1280px with rights links, return paths, notebook and export. Apple Safari untested.
 - Current edition · 136 visible profiles and 388 curated works through 1874. Keep C24 (research/sculpture.js, IDs 119–122, eight works) unpublished until requested. Retain stable IDs, original files and notes. Use publishedArtists.length for counts.
 - P1600-02d4 · 9edebbb verified live · [Hans Holbein the Elder](https://paullenz.github.io/art/#a140) and [Ambrosius Holbein](https://paullenz.github.io/art/#a141), 1,260 and 1,436 chapter prose words. Seven public-domain reproductions, family links and optional Year One Weeks 2 and 18. Chromium 320/390/1280px, credits, return paths, search, comparison, notebook and export. Safari untested. 138 visible profiles and 395 curated works through 1874.
-- No active claim. Automated development stays paused. Next P1600-02d5 the Cranach sons and workshop.
+- Active claim P1600-B01 · manual · a0c153736f for shared studies and Lippi before the next workshop package. Automated development stays paused. Next P1600-02d5 the Cranach sons and workshop.
 
 ## Pre-1600 consolidation coverage matrix
 
