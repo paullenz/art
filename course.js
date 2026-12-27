@@ -145,6 +145,14 @@ const galleryTasks={
    "10_3"
   ],
   "Follow the shadow and the silhouette. Which of these depend on where a spectator stands, and which on where the light falls?"
+ ],
+ "9": [
+  [
+   "11_14",
+   "11_1",
+   "11_2"
+  ],
+  "Choose a setting for a new Annunciation. What can a passing reader, a visitor at a high altar and an owner of a folding image do differently?"
  ]
 }
 function galleryTask(n){

@@ -245,9 +245,10 @@ const lives={
   "Imagine learning to organise a group of people in the space left by the curve of an initial. The edge of the letter can do service as the wall of a room. A patch of strong colour has to attract attention without making the words beside it disappear. The reader has the option of bringing the page very close indeed. The quality of a minute stroke round an eye is worth worrying about.",
   "Lorenzo Monaco, a Camaldolese monk whose work ranged from books to immense altarpieces, offered a particularly important example in Florence. Older accounts often put Guido directly in his shop. We know the work was there to be learnt from. The name of the person who first showed Guido how to control a loaded brush remains less certain than the name of the illuminator who took him along to join the confraternity.",
   "^fra",
-  "#What a novice saw before breakfast",
+  "#Who came along the corridor?",
   "!11_1",
-  "At San Marco in Florence a man reaching the head of the stairs encounters the Annunciation. It makes a considerable difference whether you meet this picture once, on a visit made expressly to see it, or pass it on your way to somewhere else every day for years. The inscription asks for a response from the person going past. The courtyard, columns and bench give the brief act of greeting an extraordinarily familiar setting.",
+  "Visitors who reach the head of the stairs at San Marco in Florence today encounter the Annunciation. Be careful about putting a fifteenth-century novice at your elbow. The museum’s researchers question whether this staircase was in place when Fra Giovanni painted the wall. A friar entering the corridor from a cell would have had an oblique first view of the colonnade. It makes a considerable difference whether you meet this picture once, on a visit made expressly to see it, or pass it on your way to somewhere else every day for years. The inscription asks for a response from the person going past. The courtyard, columns and bench give the brief act of greeting an extraordinarily familiar setting.",
+  "^sanMarcoStairs",
   "Now follow the corridor to the cells. The small population of a cell fresco often includes a Dominican who has managed to be present at an event long before the order existed. A new member of the house had in effect been provided with an experienced companion to show him where to stand, what to attend to and what to do with his hands.",
   "!11_8",
   "The Transfiguration offers a particularly clear instance. Imagine removing the Dominican witness and asking a novice to put himself among the apostles. He would have to imagine an exceptional degree of terror and surprise. Give him somebody in the habit he has just put on himself and the first step becomes rather easier. He knows what that weight of cloth feels like on his shoulders.",
@@ -669,6 +670,7 @@ const studies={
  ]
 }
 Object.assign(library.sources,{
+ sanMarcoStairs:["Museo di San Marco · access to the Annunciation, Italian PDF","https://museodisanmarco.blog/wp-content/uploads/2017/12/assaggio-salve-mater.pdf#page=13"],
  "cen": [
   "Treccani · The Pisan commissions",
   "https://www.treccani.it/enciclopedia/giovanni-cimabue_%28Enciclopedia-Italiana%29/"
