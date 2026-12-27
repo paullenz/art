@@ -132,4 +132,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C18 · complete · [Painting in Paris](https://paullenz.github.io/art/#a93) · afe2614 verified live. Chromium 320/390/1280 px, regional search, images and notes passed.
 - C19 · complete · [Dutch interiors](https://paullenz.github.io/art/#a97) · a18e0d7 verified live. Chromium 320/390/1280 px, regional search, images, notes passed.
 - Y2-T05-W04 · complete · [Who else can read the letter?](https://paullenz.github.io/art/#course/y2w12) · 79c415c verified live. Chromium 320/390/1280 px, zoom, tutorial, reading returns, fieldwork, saved work and export passed.
-- C20 · in progress · claim b3aa1427-874a2b68. Dutch landscapes and city views. Then C21 and Y2-T05-W05.
+- C20 · complete · [Dutch landscapes](https://paullenz.github.io/art/#a101) · c077b7b verified live. Chromium 320/390/1280 px, images, regional search, notes passed.
+- C21 · in progress · claim c077b7bb-4e1306f4. London workshops, portraiture and print. Then Y2-T05-W05.
