@@ -12,7 +12,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C02 · complete · 153e922 verified live · Campin, Christus, David, Massys. Eight works and eleven optional Year One comparisons.
 - C03 · complete · c796c31 verified live · six Italian profiles, eight works and 57 artists overall.
 - C08 · complete · 605b9d4 verified live · Villalpando, Correa, Miguel González and Enríquez. 61 artists, 209 curated records. Y2-T04-W08 draws on this collection. Week verified at 2a70cad.
-- C04 · Venice and its networks · next. Then C05 before Dutch commerce and art. Preserve the eight Term 4 routes and all 61 existing artist IDs.
+- C04 · Venice and its networks · in progress, see shared claim. Then C05 before Dutch commerce and art. Preserve the eight Term 4 routes and all 61 existing artist IDs.
 
 ## Coverage review
 
