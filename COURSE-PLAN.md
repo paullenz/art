@@ -98,4 +98,5 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 - V01 · Oxford and London guides live and tested at b535a7c.
 - Y1-D01 · Giotto · complete · [What did the banker buy?](https://paullenz.github.io/art/#course/giotto) · 3fb3c08 verified live. Chromium 320, 390 and 1280 px, tutorial choices, persistence, export, comparison, zoom and museum routes passed.
 - Y1-D02 · Perspective · complete · [The hole in the evidence](https://paullenz.github.io/art/#course/perspective) · 92861dd verified live. Chromium 320, 390 and 1280 px, keyboard, geometry, persistence, joint notes export, comparison and gallery links passed.
-- Y1-D03 · Van Eyck · in progress · claim D03-fb3e5cb-3a90. Next D04 Botticelli, then D05 Leonardo.
+- Y1-D03 · Van Eyck · complete · [Who called it a wedding?](https://paullenz.github.io/art/#course/eyck) · e203963 verified live. Chromium 320/390/1280 px, evidence cards, tutorial, saved drafts, export, comparison and museum links passed.
+- Y1-D04 · Botticelli · in progress · claim D04-e203963-37d2.
