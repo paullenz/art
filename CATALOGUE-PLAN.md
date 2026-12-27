@@ -35,6 +35,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C24 · complete · d2eeaff verified live. Hepworth, Frink, Whiteread and Ryan. 123 profiles and 334 records including eight external views.
 - C25 · complete · b344859 verified live. Molijn, Van de Velde, Steen and Dou. 127 profiles, 342 records, eight external views. Week Five extended.
 - Y2-T05-W07 · complete · f3e85f6 verified live. Dou, Steen and the Leiden market, t54 and t55. Next C26 and C27 before Y2-T05-W08.
+- C26 · in progress, see shared claim. Then C27 and Y2-T05-W08.
 
 ## Coverage review
 
