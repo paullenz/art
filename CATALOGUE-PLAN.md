@@ -45,7 +45,22 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 
 - P1600-01 · complete · 5dbe72a and 8ba304c verified live. Dürer and Bruegel, a42–43, t58–59. Mobile/desktop checked, six reading return links repaired.
 
-- P1600-02a · in progress, shared course claim p1600-02a-f3837f4968. Holbein the Younger.
+- P1600-02a · complete · 69ae195 verified live. Holbein a44, 3,003 chapter prose words, six new Met OA works (seven curated records overall), updated events and connections.
+- P1600-02b · in progress, shared course claim p1600-02b-988c7006a1.
+
+## Pre-1600 consolidation coverage matrix
+
+Prose word counts from chapter paragraphs (excludes headings, opening synopsis, titles, citations and object records). Curated counts are records, not claims of separate physical objects; Commons archive status checked from local catalogue flags.
+
+| Region / period | Maker and media | Prose words | Curated records | Commons archive | Remaining priorities |
+| --- | --- | ---: | ---: | --- | --- |
+| Low Countries, 1550s–60s | Bruegel (a42), painting and print design | 2769 | 2 | No | Curate landscapes, drawings, impressions and publication records |
+| German lands, 1490s–1520s | Dürer (a43), print and painting | 2304 | 1 | No | Curate painting, woodcuts and engravings, distinguish editions |
+| Upper Rhine and England, 1515–1543 | Holbein (a44), painting, drawing, print design | 3003 | 7 | No | Add drawing archive and documented family portrait, specialist catalogue of royal copies; authorised links supplied meanwhile |
+| Saxony, 1500–1553 | Cranach (a65), painting and print | 183 | 3 | No | P1600-02b biography, workshop and more curated works |
+| Upper Rhine, early 1500s | Grünewald (a66), painting | 175 | 1 | No | P1600-02c biography, altarpiece reconstruction, related works |
+
+German network gaps for P1600-02d and successors: Schongauer, Burgkmair, Hans Baldung Grien, Altdorfer, Riemenschneider, Hans Holbein the Elder, Ambrosius Holbein, Hans and Lucas Cranach the Younger, Hans Lützelburger (block-cutting), Jörg Breu (audit existing IDs first). Extend other regions and media in P1600-03–06, retaining a dated record of coverage.
 
 ## Coverage review
 

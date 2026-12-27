@@ -168,4 +168,5 @@ The shared expected-head claim and verification protocol still applies, now with
 - C27 · complete · [Venetian views](https://paullenz.github.io/art/#a131) · 039abec verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
 - Y2-T05-W08 · complete · [Who owns the view?](https://paullenz.github.io/art/#course/y2w16) · 34f7fcf verified live. Chromium 138 at 320/390/1280 px, zoom, tutorial, reading and visit returns, persistence and export passed.
 - P1600-01 · complete · 5dbe72a and 8ba304c verified live. Chromium 138 at 320/390/768/1280px; fixed optional reading return links, tested six revised Year One routes, Year Two week 16, images and note persistence.
-- P1600-02a · in progress · claim p1600-02a-f3837f4968. Holbein the Younger: major biography, new object records, network and reading. Then P1600-02b Cranach, P1600-02c Grünewald and P1600-02d German gaps.
+- P1600-02a · complete · [Holbein](https://paullenz.github.io/art/#a44) · 69ae195 verified live. 3,003 chapter prose words, seven curated records, six new Met OA images. Chromium 138 320/390/1280px, image, object, compare, reading return, navigation, notes and export passed.
+- P1600-02b · in progress · claim p1600-02b-988c7006a1. Cranach the Elder, workshop, court, confessional commissions and printing. Then P1600-02c Grünewald and P1600-02d German network.
