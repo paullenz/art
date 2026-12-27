@@ -26,6 +26,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C18 · complete · afe2614 verified live. Champaigne, Le Nain brothers, Moillon and Vouet. 97 profiles, 273 images.
 - C19 · complete · a18e0d7 verified live. De Hooch, Vermeer, Ter Borch and Metsu. 101 profiles, 284 image records.
 - Y2-T05-W04 · complete · 79c415c verified live. Dutch interiors, picture trade, t48 and t49. Next C20 and C21 before Y2-T05-W05.
+- C20 · in progress, see shared claim. Then C21 and Y2-T05-W05.
 
 ## Coverage review
 
