@@ -105,4 +105,5 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 - Y1-D07 · Paired unseen papers · complete · [Two pictures, one argument](https://paullenz.github.io/art/#course/unseen) · 7ead775 verified live. Chromium 320/390/1280 px, timed and untimed modes, expiry, reload, locking, revision and export passed.
 - Y1-D08 · Year One final examination · complete · [Year One final](https://paullenz.github.io/art/#course/final) · a013a05 verified live. Chromium 320/390/1280 px, all timer phases, return after expiry, locking, untimed repeat, export and 24 lessons passed. Standalone mark, existing portfolio unchanged.
 - Y2-T04-W01 · complete · [The stranger at the table](https://paullenz.github.io/art/#course/y2w01) · d0a92e8 verified live. Chromium 320/390/1280 px, images, linked zoom, tutorial, saved work, export and Year One regressions passed.
-- Y2-T04-W02 · Artemisia Gentileschi and the authority of a self-portrait · in progress · claim d0a92e8-d9341.
+- Y2-T04-W02 · complete · [Whose face is it?](https://paullenz.github.io/art/#course/y2w02) · ff22308 verified live. Chromium 320/390/1280 px, images, linked zoom, tutorial, saved work, export and Year One regressions passed.
+- Y2-T04-W03 · Mughal court painting and the journeys of European images · in progress · claim ff22308-d9341.
