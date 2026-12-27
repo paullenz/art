@@ -1,0 +1,293 @@
+;(()=>{
+function extend(i,refs,text){
+ const ch=library.chapters['a'+i]
+ Object.assign(library.sources,refs)
+ ch.refs=[...new Set([...ch.refs,...Object.keys(refs)])]
+ ch.lines=[...text.trim().split('\n').filter(Boolean),...ch.lines]
+}
+extend(72,{
+  "sofBoston": [
+    "Museum of Fine Arts, Boston · Self-Portrait, 60.155",
+    "https://collections.mfa.org/objects/33656"
+  ],
+  "sofLife": [
+    "Treccani · Sofonisba Anguissola (Italian)",
+    "https://www.treccani.it/enciclopedia/sofonisba-anguissola/"
+  ],
+  "sofFamily": [
+    "Nivaagaard Collection · Amilcare, Minerva and Asdrubale",
+    "https://artsandculture.google.com/asset/portrait-group-with-the-artist-s-father-amilcare-anguissola-and-her-siblings-minerva-and-astrubale-0011/JAGpQtsl01t0Hw?hl=es"
+  ],
+  "sofView": [
+    "Alternate image · Boston miniature, Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File%3ASofonisba_Anguissola_-_Self-Portrait_-_c._1556.jpg"
+  ]
+},`#A daughter writes her father’s name
+On a piece of parchment little more than eight centimetres high, Sofonisba Anguissola found room for two accounts of who was responsible for her success. Round the edge of a medallion she announced in Latin that she had painted her likeness with her own hand, using a mirror in Cremona. In the middle, according to the Museum of Fine Arts in Boston, she intertwined the letters of her father’s name, Amilcare.
+^sofBoston
+^sofView
+Try signing a drawing of yourself twice, once with your own name plainly legible and once with the name of somebody who made it possible for you to learn to draw. Give the second person the larger space. It takes a little ingenuity to stop that person becoming the subject. Sofonisba’s solution requires a viewer to spend time deciphering the large device. The more carefully one works at recovering Amilcare’s name, the more impressive his daughter’s skill becomes.
+The museum dates the miniature to about 1556. Lay out a rectangle of 8.3 by 6.4 centimetres on a sheet of paper before enlarging the image. There is room enough in that space for a face you could recognise at the distance of an outstretched hand. To read all the lettering you would probably bring it closer. The picture makes a considerable claim on the bodily attention of someone to whom it might be handed.
+^sofBoston
+#What a young woman could claim
+The Latin word virgo describes the painter as a maiden. The last two letters are obscured, leaving vir, a man. Boston proposes a deliberate play on words, extending the association to virtue and virtuosity. There are several levels of confidence available here. We can inspect the overlap for ourselves. We can check what the surviving letters spell. Recovering the joke as the painter intended a particular recipient to enjoy it is harder.
+^sofBoston
+The possibility is worth taking seriously because of the extraordinary precision with which the inscription locates the act of painting. It specifies a hand, a means of seeing and a city. A reader need never have been admitted to the Anguissola house to picture the conditions of work there. Amilcare could help a likeness circulate, but the mirror in the sentence establishes that the sitter had access to a model on terms of her own.
+#From one Bernardino to another
+The Cremonese education that produced this little object is associated with two painters called Bernardino. Campi came first, followed by Gatti. The similarity of their names has an unfortunate effect in a short biography. An important change of professional company can disappear in the space between two surnames.
+^sofLife
+Think what a second teacher could discover by asking an accomplished pupil to make a likeness. Much of the work of the first teacher might already be visible in the way she began, the distance she kept from her model or where she chose to break the outline of a cheek. The miniature gives us no reliable means of assigning any of those habits to one Bernardino. It does show the pupil choosing to explain her procedure to people outside either workshop.
+Sofonisba and Elena had the unusual advantage of entering Campi’s orbit together. The household also supplied sitters who could be observed over long periods. The obvious convenience of a sister as a model can obscure a much greater advantage. You might know exactly how her face changed when she had just beaten somebody at a game.
+^cat72_1
+#The person missing from the chess table
+In The Chess Game of 1555 three sisters, usually identified as Lucia, Europa and Minerva, appear with their governess. The girl at the left, generally taken to be Lucia, looks out of the picture. Smarthistory reads this as the moment of victory. Before accepting that reading, look for the person to whom it would give her most satisfaction to announce the result.
+^cat72_1
+A glance directed out of a portrait often gets described as an invitation to the viewer. Here that flattering interpretation comes up against a more intimate possibility. On the other side of the board, just beyond the limits of the canvas, is another sister, busy painting. The first person to whom the player could appeal for recognition of a triumph is the person who will determine how long the triumph lasts.
+There is a way to test how much the game itself contributes. Cover all the pieces while leaving the faces and raised hand visible. A small drama of amusement and protest remains intelligible. Cover the faces instead and try to reconstruct the last two moves from the positions on the board. The difficulty of the second task tells us where the painter has invested her considerable powers of discrimination. A family that knew the players could probably add a good deal to the explanation.
+The carpet under the board gives the players a second field of intricate marks. To follow the game one must distinguish a piece that can be moved from a square that stays put. To enjoy the textile one follows the return of a motif across the surface. Sofonisba gives a collector time to pursue both occupations while the people at the table are caught in an exchange that would be over in seconds.
+^cat72_1
+#A family interrupted
+The Nivaagaard Collection dates its unfinished group of Amilcare, Minerva and the young Asdrubale to about 1559. A white dog has secured a place in the family. The museum connects the interruption of work with Sofonisba’s departure for Spain. Keep the two observations separate for a moment. An unfinished passage is a physical condition of a painting. A summons that left the artist little time to pack is an explanation of that condition.
+^sofFamily
+Minerva gives us a link back to the chess table. The change in company is instructive. In the earlier group the differences among sisters provide the subject with its energy. Here a daughter appears alongside her father and brother. Compare the distribution of authority in the Boston miniature. The father whose name had to be disentangled from a cipher can now occupy a substantial part of the picture. In both cases a daughter decides the terms on which he is seen.
+#What counts as a royal likeness?
+The move to Spain changed the problem of representing a family. A likeness of a king could be required inside a portrait of his wife. A young princess could appear beside her sister in a picture whose owners had an interest in recognising both children at a distance. Intimacy remained useful to a painter, but the consequences of getting a face wrong now extended well beyond the sitter’s relations.
+The portrait of the two infantas with a parrot is a useful comparison with the chess players. Smarthistory gives the attribution to Alonso Sánchez Coello with Anguissola as an alternative. Begin with the conspicuous animal. In a group of children it offers several sitters a plausible common interest. It also gives the viewer an excuse to compare how each child responds to the same thing. A device well suited to Sofonisba’s earlier interests could equally well recommend itself to another portraitist working for the same family.
+^cat72_2
+It would be particularly unfair to her to treat every convincing observation of childhood as proof of a woman’s hand. A more demanding attribution would ask which decisions recur in secure paintings, which were required by the circumstances of the commission and which might have been introduced in a subsequent version. Technical examination can sometimes recover an alteration beneath the surface. Even then, we have to explain why a revision points to one person rather than to a request from the household.
+#Three distances from a face
+Essential · View the Boston self-portrait at its actual size. Decide in what order the face, the lettering and the cipher become intelligible as you move nearer.
+^sofBoston
+Extended · Follow Minerva from the chess table into the group with Amilcare. Which of your claims about her depend entirely on who else has been admitted to the portrait?
+^sofFamily
+Scholarly · Take one disputed royal portrait in the Spanish household reading. Write the strongest attribution you can without using the perceived temperament of a sitter as evidence of the painter’s sex. Name a finding that could overturn your conclusion.
+^cat72_2`)
+extend(49,{
+  "davMet": [
+    "The Met · Gerard David, documents and workshop patterns",
+    "https://www.metmuseum.org/essays/gerard-david-born-about-1455-died-1523"
+  ],
+  "davJustice": [
+    "Musea Brugge · Judgement of Cambyses, 1498",
+    "https://www.museabrugge.be/en/collection/work/id/0000_gro0040_i-0041_i"
+  ],
+  "davCanon": [
+    "National Gallery · Canon Bernardijn Salviati and Three Saints",
+    "https://www.nationalgallery.org.uk/paintings/gerard-david-canon-bernardijn-salviati-and-three-saints"
+  ],
+  "davWood": [
+    "Mauritshuis · Wooded Landscape, 843 B",
+    "https://www.mauritshuis.nl/en/our-collection/artworks/843-b-wooded-landscape"
+  ]
+},`#How to give a painter back his name
+Imagine having to put together a retrospective of Gerard David on the condition that every picture must bear his signature. According to the Metropolitan Museum’s account, the walls would be empty. Yet we can walk into the Groeningemuseum in Bruges and look at a major civic commission of 1498 with considerable confidence that we know who painted it. How did the name find its way back to the pictures?
+The English scholar James Weale spent part of the nineteenth century working through the archives of Bruges. The vital piece of luck for a historian of David is that some of the paintings mentioned in documents survived. The Justice of Cambyses in Bruges and the Virgin among Virgins of 1509 in Rouen offer two points eleven years apart from which an investigation can begin.
+^davMet
+A pair of landmarks is a mixed blessing. A painter can alter his practice considerably in eleven years. Equally, a large commission for a town hall and an assembly of holy women might have looked very different had he painted them in the same month. Before dating a third picture by its distance from these two, we need to know what sort of occasion it was intended to serve.
+#A newcomer in a city of newcomers
+David’s arrival in Bruges belongs to a long history of recruitment. Jan van Eyck came from Maaseik, Petrus Christus from Baerle and Hans Memling from Seligenstadt. Follow the route from the coast through the Zwin and the advantages of the city become easier to understand. Merchants with business in Italy, Spain and England could encounter one another in a place also frequented by the Burgundian court.
+^davMet
+A painter could find customers here who wanted quite different things from the same view. A resident might value the likeness of a building he passed every morning. A merchant preparing to leave could take away a panel in which the remembered character of the town survived in the treatment of a roof or a stretch of water. A civic employer had a more pressing use for a recognisable place. It could implicate the people looking at a story in what happened there.
+#A picture for the men who passed judgement
+In the two panels of 1498 a corrupt judge called Sisamnes is punished on the orders of Cambyses. The Bruges museum points out how much of the setting would have been familiar to the aldermen who saw the pictures in their town hall. Look first for the circular reliefs beside the judge’s seat and the garlands. They offer a way of assigning the event to a distant past. Now look at the clothes of the men who have turned up to watch.
+^davJustice
+The change of period has a precise effect on the distribution of responsibility. It is relatively easy to look at an antique ruler and deplore his cruelty. It becomes harder to stand outside the story when a man wearing something very like your own clothes has taken a good place from which to see the punishment. Which of the two men would a member of the city government have found more uncomfortable to recognise, the corrupt official or the apparently respectable witness?
+The museum recalls the hostile description of Cambyses in Herodotus. That complicates the use of these paintings as advice to magistrates. A frightening example of what may happen to a dishonest judge can be politically useful even when the person administering the punishment is a disquieting model of justice. Try writing a single instruction for the aldermen that makes sense of both the crime and the conduct of the ruler.
+^davJustice
+#An introduction through a canon
+Bernardijn Salviati had a Florentine father, Borromeo, probably the manager of the Bruges branch of the family firm, and a Flemish mother, Christine van Rossem. He trained in law and became a canon of Saint Donatian’s. The National Gallery suggests that his acquaintance with another patron may have helped David secure a further commission. Here is one possible mechanism by which the international commerce of Bruges translated into business for a painter. Someone a customer trusted could make an introduction.
+^davCanon
+In London the canon kneels among three saints. Donatian identifies the church, Bernardino of Siena supplies a name saint and Martin of Tours brings with him a tiny episode from his own life. The beggar with whom Martin shared his cloak can be found on the road behind him. It is possible to spend a long time working out what these figures tell us about the kneeling man before asking what he is looking at.
+The panel once had an arched top. Its probable companion, now in Berlin, is a Crucifixion. On the damaged reverse of the London panel the Gallery tentatively recognises the risen Christ appearing at a window. Think through the movements of somebody opening the two leaves. Such a person might encounter the Resurrection first and only then uncover the death that preceded it. A hinge could give a Christian story an order quite different from that of a biography.
+^davCanon
+Salviati left a diptych showing himself and the Virgin to a widow named Martine. The Gallery wonders whether she helps explain the otherwise puzzling choice of Saint Martin. Take care with the two objects. The bequest describes a Virgin. The proposed companion to the surviving panel is a Crucifixion. A person mentioned in a will can help us think about a patron’s circle without making the surviving picture the very thing he left her.
+^davCanon
+#A workshop dispute worth following
+In 1519–20 David and his assistant Ambrosius Benson were involved in litigation over the ownership of patterns for paintings and illuminations. The dispute tells us something about the value of a drawing after the immediate work of making a picture was over. For someone setting up independently, access to a stock of tested designs could save months of labour. For the master a departing assistant might be taking away part of the means of earning next year’s income.
+^davMet
+The mention of illumination matters. The Met relates a Nativity in a book of hours presented to Isabella of Castile in 1496 to a reversed version of an early panel. A design could cross the boundary between a wooden support and a page. The museum also records a payment by David’s wife after his death in 1523 to the book traders’ confraternity for funeral expenses including a cloth and a Mass. Neither the suit nor the payment identifies the hand responsible for a particular miniature. Together they make the traffic between the trades considerably easier to understand.
+^davMet
+#What the congregation saw on a closed day
+The Mauritshuis owns two woodland views from the outsides of an altarpiece. No human figure supplies a reason to stop at one tree rather than the next. Open the wings in imagination and a Nativity with donors and saints appears. Close them again. A congregation could spend time in front of a forest without once being given the opportunity to see the people inside.
+^davWood
+This is a useful extreme against which to judge the two pictures below. The presence of a tiny figure can be enough to turn a wood into a route. Its absence can make a modern viewer think they have found an independent landscape. In this instance the history of the support tells us exactly how dependent the apparently self-sufficient forest was.
+#Reading a working life
+Essential · Find the beggar behind Saint Martin. What has the painter gained by giving him a different scale from Salviati?
+^davCanon
+Extended · Set the closed wings beside the Flight below. Which features still direct the eye when there is nobody to follow?
+^davWood
+Scholarly · Use the Met essay to separate evidence for the ownership of designs, the practice of illumination and the attribution of a particular page. Which of those claims could a court settle without looking at a single brushstroke?
+^davMet`)
+extend(51,{
+  "fabLife": [
+    "Treccani · Gentile da Fabriano, career (Italian)",
+    "https://www.treccani.it/enciclopedia/gentile-da-fabriano/"
+  ],
+  "fabRoyal": [
+    "Royal Collection · The Quaratesi Madonna, RCIN 407614",
+    "https://www.rct.uk/collection/stories/italian-altarpieces-in-the-royal-collection-1300-1500/the-madonna-and-child-with-angels-the-quaratesi-madonna"
+  ],
+  "fabSaints": [
+    "Uffizi · Quaratesi saints and bequest (Italian)",
+    "https://www.uffizi.it/opere/santi-polittico-quaratesi"
+  ],
+  "fabTomb": [
+    "National Gallery of Art · The tomb of Saint Nicholas, 1939.1.268",
+    "https://www.nga.gov/artworks/411-crippled-and-sick-cured-tomb-saint-nicholas"
+  ]
+},`#Two months of May
+In May 1423 Gentile da Fabriano put his name on a great procession arriving at the feet of a child. In May 1425, according to an early transcription of a second inscription, he signed an altarpiece in which the child holds a daisy. The first picture is still famous as a single object. To study the second you need the catalogues of several collections and a willingness to move pieces of paper about on a table.
+^cat51_1
+^fabTomb
+^fabRoyal
+It is tempting to give the painter of the Adoration a particular gift for organising crowds and the painter of the Madonna a taste for private tenderness. Before making the distinction, find the little panel of people pushing their way under a tomb now in Washington. It belonged beneath the child with the flower. Gentile could change the size and temper of a crowd quite dramatically within the space of one altar.
+^fabTomb
+#An education with no fixed address
+Born around 1370 in Fabriano, Gentile is often introduced through the sophisticated art of Lombardy. The Treccani account brings together painting and manuscript illumination, naming Michelino da Besozzo and Giovanni di Benedetto da Como, and points to a knowledge of contemporary French work. These are clues to a visual education. They do not give us the address of an apprentice’s bench.
+^fabLife
+Consider what a painter of large panels might learn from a page. A branching stem can lead the reader along the outer edge of a text without interrupting the lines of writing. A landscape can occupy the space above a crowd because the painter has made the ground rise steeply. A patch of reflective metal can single out something smaller than a fingernail. Each device has a use in a work three metres high, provided the artist can anticipate where someone looking up from below will pause.
+Gentile’s employers also wanted work on a scale determined by buildings. In Venice around 1408–09 he painted in the great council chamber of the Doge’s Palace. In Brescia between 1414 and 1419 his work included the decoration of a chapel in the Broletto for Pandolfo Malatesta. Put the two rooms side by side in imagination. What could be read by somebody standing within a few paces of a chapel wall might disappear entirely for somebody seated across a chamber full of councillors.
+^fabLife
+The Venetian painting is lost. Treccani nevertheless gives it a consequential place in the education of artists including Jacopo Bellini and Pisanello. Here the history of influence runs against the interests of a modern visitor. The work easiest for us to enlarge and inspect in Florence may have been much less accessible to a young Venetian painter than the work we cannot see at all.
+#A banker’s chapel
+By 1422 Gentile appears in the Florentine guild of physicians and apothecaries. Palla Strozzi commissioned the Adoration for his family chapel in the sacristy of Santa Trinita. The dimensions given by the Uffizi, 300 by 282 centimetres, are worth keeping in view. A page of a book can bring the beginning and end of a journey within a handspan. Here an adult standing with arms stretched wide could hardly expect to touch both edges.
+^fabLife
+^cat51_1
+Follow the little party on the skyline from its first sighting of the star to the visit to Herod and the journey home. The rocks give these events a continuous piece of country. The three arches overhead supply the pauses. Try covering the arches with a straight strip of paper. The hills still hold together, but it becomes more difficult to determine how often we have been asked to recognise the same travellers.
+Move outwards to the painted flowers at the sides. The painter has put living things on the very structure that tells us where the represented country ends. Then look down to the smaller scenes of Christ’s childhood. Blue skies take over from the great field of precious metal. The change in the appearance of the world coincides with a change in the height at which we are invited to inspect it.
+^cat51_1
+Even this unusually complete object has a substitute in it. The Presentation at the Temple at the right of the lower strip is a modern copy. The original is in the Louvre. The copy is useful evidence for the rhythm of the three episodes beneath the main scene. A judgement about the touch of Gentile’s brush made from that part of the Florentine display would be another matter.
+^cat51_1
+#What Bernardo Quaratesi bought
+Bernardo di Castello Quaratesi held patronage rights over the high altar of San Niccolò Oltrarno from 1421. He died in 1423, leaving provision for the altarpiece in his will. The dates give a different account of relations between artist and employer from the one implied by an imaginary conversation in the painter’s shop. The finished ensemble of 1425 had to satisfy people carrying out a dead man’s intentions.
+^fabSaints
+Place the Royal Collection’s Madonna in the middle of your reconstruction. Six angels look round the hanging behind her. Add Mary Magdalene and Nicholas, John the Baptist and George from the Uffizi. The church’s own saint has a bishop’s staff and three golden balls. Below him there was room to turn the compressed information carried by a saint’s attributes into episodes from a life.
+^fabRoyal
+^fabSaints
+The Royal Collection describes a particularly ingenious way of suggesting cloth woven with metal thread. Gentile spread a transparent red layer over silver leaf. He then drew through the red with a stylus, exposing the silver in a pattern of stems and leaves that connected the gold motifs. Some of what looks like a line drawn on the surface was made by taking colour away.
+The silver has tarnished. The gold remains much easier to see. If the gold motifs appear unusually independent of one another today, we need to reckon with the loss of the bright connecting lines before describing Gentile’s sense of pattern. The surface has edited the design in favour of the metal that changed least.
+^fabRoyal
+#Who can reach a saint?
+In the Washington panel the tomb of Nicholas rests on columns. Two people reach towards its underside. One person supports another below it. A man approaches with a wound exposed on his shin. Farther across, a man carries a crutch on his shoulder. An implement that would ordinarily take a person’s weight has itself become something light enough to carry away.
+^fabTomb
+That reversal gives us a way of reading the action without a written label for each cure. The spaces between the columns are just as important. Raise the tomb on supports and a person can get beneath it. Make the intervals narrow and the effort of getting close becomes visible in bent backs and hands extended past other bodies. A piece of furniture has become a means of organising hope.
+Return to the kings at Santa Trinita. In both scenes Gentile has to get a large number of people within reach of something precious. The kings have an order of precedence and considerable equipment to shed. At the tomb a person who cannot stand without assistance may have the strongest claim to come first. Two years apart, the painter devised two remarkably different rules for approaching a sacred body.
+#The last walls
+Work in Siena and Orvieto preceded Gentile’s final Roman undertaking in 1427, frescoes of the life of John the Baptist at the Lateran. Those scenes too are lost. The two surviving Florentine commissions let us see how finely he could calibrate access to a sacred event. Whether he solved the problem in the same way across the walls of a Roman basilica remains open.
+^fabLife
+#Reading a dispersed altarpiece
+Essential · Put the flower in the child’s hand beside the flowers on the Strozzi frame. Which can a figure inside the painting see?
+^fabRoyal
+Extended · Trace the silver pattern in the Royal Collection detail. Mark the points where the present colour of the metal makes the original design hardest to recover.
+^fabRoyal
+Scholarly · Reconstruct the Quaratesi altar from the three collection records. Give separate reasons for the position of each survivor and for its attribution. Which conclusion depends most heavily on testimony recorded before the ensemble was dispersed?
+^fabTomb`)
+extend(79,{
+  "nicWundram": [
+    "M. Wundram · Nicola Pisano, Enciclopedia dell’Arte Medievale (Italian)",
+    "https://www.treccani.it/enciclopedia/nicola-pisano_%28Enciclopedia-dell%27-Arte-Medievale%29/"
+  ],
+  "nicWater": [
+    "Comune di Perugia · Fontana Maggiore",
+    "https://www.comune.perugia.it/luogo/fontana-maggiore/"
+  ]
+},`#Four visits home
+The men responsible for Siena Cathedral wanted Nicola Pisano to live in their city from 1 March 1266. They also knew that he had obligations elsewhere. He could return to Pisa four times a year, for a fortnight on each occasion. Here is a remarkably intimate measure of the value of a sculptor’s presence. Two cities had enough work for the same man to make it worth agreeing in advance how often he could leave.
+^nicWundram
+Think about what could happen in a fortnight in a yard full of stone. Somebody could discover a flaw where a projecting arm had been intended. An assistant could take a carved figure to the stage at which a decision about the depth of an eye socket could be put off no longer. A block ordered to fit an opening might arrive after the dimensions of the opening had changed. These are hypothetical examples. The provision for travel is real. What exactly needed Nicola’s attention at Pisa remains a subject of inference.
+#The name on the marble
+The sculptor calls himself Nicola Pisanus on the Baptistery pulpit. A will made by the sculptor Guidobono Bigarelli at Lucca in 1258 also associates him with Pisa. Yet documents for the Siena undertaking describe him as coming from Apulia. One of the forms of his name even gives us a Pietro in the preceding generation. Which place should go beside his name in a catalogue?
+^nicWundram
+A man can come from southern Italy and speak as a Pisan by the time he signs a major public work. The harder problem concerns what happened between those two points. The court of Frederick II offers a possible environment for an education steeped in ancient art. M. Wundram points to the difficulty of finding direct correspondences with surviving Apulian sculpture and to the dispersal of the emperor’s collections. A persuasive account of what would have interested a young sculptor can still leave us without the name of a single teacher.
+A journey north through Campania and Rome would have supplied further opportunities to study ancient work. Pisa itself possessed an extraordinary collection of Roman carvings. The abundance of possible encounters is an obstacle to reconstructing a journey from resemblances alone. A sculptor who could learn from an object a few streets away need never have made the particular stop on the road that a modern observer would like to propose.
+^nicWundram
+#A piece of architecture inside another
+The inscription on the Baptistery pulpit gives 1260. Wundram explains the difference between Pisan reckoning and the date of 1259 sometimes given in modern accounts. Much more consequential for anyone entering the building is the decision to bring the pulpit away from a wall. Where a rectangular structure could use the fabric of the church to complete one side, Nicola gave the speaker a small, freestanding, six-sided building.
+^nicWundram
+Five great narrative reliefs occupy the parapet. Imagine dividing each field horizontally into two registers, as a sculptor interested in fitting in more episodes might do. The first casualty would be the size of a human figure. The second would be the interval through which the head of somebody standing can rise above somebody seated. Nicola spends a great deal of his available height on these differences between bodies.
+The effect changes as you walk. An emphatic contour seen head on can dissolve into a series of projections as you come round an angle. A figure down at the level of the arches can then take over the task of holding your attention until the next large scene becomes legible. The apparent abundance of subsidiary sculpture makes particular sense for a platform that can be approached from several directions.
+^cat79_0
+#Phaedra belongs in a different panel
+A reclining mother makes an appealing starting point for a search among Roman sarcophagi. It is worth being unusually precise about the famous comparison with Phaedra on the sarcophagus of Hippolytus. In Wundram’s account the comparison concerns the enthroned Virgin receiving the Magi. Carrying the name Phaedra straight across to the reclining Mary in the Nativity below would lose the point of the proposed borrowing.
+^nicWundram
+A figure seated in a crowded reception has to command space without the advantage of standing up. The substantial body and the arrangement of cloth across the lap give the seated woman a breadth that a procession approaching her must acknowledge. Try describing the relation between the mass of the recipient and the much smaller forms of the gifts before naming either the ancient or the Christian subject.
+A second classical encounter takes place down by the arches. The lion skin and the creature at the shoulder suggest Hercules. In this company the figure can stand for Fortitude. Unlike a borrowed arrangement of knees and drapery, the point of this borrowing depends on somebody recognising at least part of the earlier story. The strength of an ancient hero makes a Christian virtue visible.
+^cat79_0
+#Eight, six and four
+The Siena agreement gives us a rare view of how the work of a family was valued alongside that of other trained carvers. In Wundram’s reading Giovanni was to receive four soldi a day. This was two thirds of the rate for Arnolfo and Lapo and half his father’s allowance. The corresponding daily rates were therefore six soldi for each of the other assistants and eight for Nicola.
+^nicWundram
+What could account for the difference? Wundram takes the lower rate as a reason to think Giovanni may still have been a minor. We should also consider differences in experience, responsibility and bargaining position. A wage tells us what the contracting parties agreed to pay for a day. It cannot tell us that a head carved by Nicola was twice as good as one carved by his son. It does tell us that being the master’s son did not put Giovanni at the top of the group of assistants.
+The pulpit was complete by November 1268. In 1506 it was taken apart. The cathedral gives 1543 for the completion of its installation in the present position. A photograph taken today is therefore evidence of a second major feat of construction as well as of the original enterprise. The cathedral’s conservation account adds a further surprise. Beneath dirt and candle smoke, traces of colour and gilding survived. A study of the carving made entirely in terms of pale marble and dark recesses leaves out some of the original means of drawing attention to a detail.
+^cat79_1
+#Water for Perugia
+Towards the end of Nicola’s life the names of father and son came together on a very different public undertaking. Perugia’s Fontana Maggiore celebrated the completion of an aqueduct. The municipality credits Friar Bevignate with the design and Boninsegna of Venice with the hydraulic work. Fifty reliefs and twenty-four statues share two polygonal basins. The lower one carries, among other things, agricultural occupations, the months and the liberal arts.
+^nicWater
+A carver can give February a recognisable occupation. Somebody else has to bring water to the square in February. For the people who depended upon that supply the reliefs described activities made possible by the very work the fountain celebrated. To understand the achievement of the Pisani here we have to make room for a colleague whose most convincing demonstration of professional competence was a continuous flow of water.
+Nicola was still active in 1278. A document of March 1284 refers to Giovanni as the son of the late master Nicola. The interval is as close as the documentary account allows us to come to his death. The son whose youth has been inferred from a daily wage supplies the evidence for the end of his father’s career.
+^nicWundram
+#Reading stone and contracts
+Essential · Follow one figure around the edge of a Pisa relief. At what angle does its outline cease to explain its action?
+^cat79_0
+Extended · Reconstruct a working year under the Siena agreement. Which decisions could be made in advance of a fortnight’s absence and which might cost an employer time?
+^nicWundram
+Scholarly · Give the Perugia fountain three catalogue credits, each beginning with a different participant. What would have to change in the description of the object to justify each choice?
+^nicWater`)
+extend(48,{
+  "petGrim": [
+    "National Gallery · Edward Grimston, NG loan catalogue",
+    "https://www.nationalgallery.org.uk/paintings/petrus-christus-edward-grimston"
+  ],
+  "petThyssen": [
+    "Museo Thyssen · Petrus Christus, civic commissions",
+    "https://www.museothyssen.org/en/collection/artists/christus-petrus"
+  ],
+  "petTree": [
+    "Museo Thyssen · The Virgin of the Dry Tree",
+    "https://www.museothyssen.org/en/collection/artists/christus-petrus/virgin-dry-tree"
+  ],
+  "petLam": [
+    "The Met · The Lamentation, 91.26.12",
+    "https://www.metmuseum.org/art/collection/search/435898"
+  ]
+},`#Two men with the same head
+In 1446 Petrus Christus painted an English diplomat and a member of a religious order. One wears an impressive quantity of gold. The other has a fly for company. The National Gallery reports a discovery considerably stranger than either accessory. At an early stage the Carthusian’s head was the same size as Edward Grimston’s, with the features in corresponding positions. Two extraordinarily individual likenesses appear to have begun with a model in common.
+^petGrim
+Try the comparison with two pieces of tracing paper. Mark the inner corners of the eyes, the bottom of the nose and the division between the lips. Leave the contour of the cheek until last. A painter who could reuse the first few positions would still have a surprising amount of freedom to make the faces diverge. An enlarged image on a screen introduces a difficulty of its own. Unless both reproductions have been brought to the same physical scale, a match in the size of the heads is very easy to manufacture.
+#A visitor with business elsewhere
+Grimston served Henry VI of England. He travelled to Calais and Brussels in 1446 and probably visited Bruges. The little linked letters S that pass over his hand belong to a Lancastrian livery collar. The coats of arms on the wall identify a family and the collar identifies a service. Imagine seeing the panel in the house of a descendant who had never met the man. The gold would still say whose business had taken him across the Channel.
+^petGrim
+There is a further record of the encounter on the back. A heart covers a damaged area. Part of the inscription looks different from the rest. The words give the maker and the year, in a form closely paralleled on the front of the Carthusian portrait. The Gallery thinks somebody may have copied the words from Grimston’s original frame, possibly in more than one operation. A piece of furniture that no longer exists could thus be responsible for the unusually precise date we give a face.
+^petGrim
+Look at the room. Light enters high up through a small round window. Beams throw shadows on the rear wall. These are remarkably generous provisions for a man who has so little actual room to move. The nose turns a little further into profile than the rest of his face, and the head is large in relation to the torso. The carefully measured interior makes it easy to accept some quite calculated departures from natural proportions in its occupant.
+#How many times could he sit?
+The London catalogue finds no sign of preparatory drawing in Grimston’s head and proposes that the painter may have taken a likeness on paper to use after the diplomat had gone. The Carthusian has a much more elaborate underdrawing. A local sitter might have been available to come back. That is an economical explanation for the contrast and one that gives a visitor’s diary a place in the history of technique.
+^petGrim
+There are reasons to hesitate. The absence of a detectable line tells us little about the contents of a sheet that might once have lain beside the panel. The condition of the English portrait also affects the comparison. Conceivably the finish required of the two commissions differed from the start. The strongest case for the travelling sitter hypothesis would be an itinerary tight enough to exclude a series of appointments. Even then the lost study would remain a hypothesis.
+The light in the Carthusian’s room is itself unusually complicated. The Met distinguishes a strong light from the right and a gentler illumination towards the back left. Follow the second light. It gives the unoccupied corner enough presence to make the sitter seem to have come forward from it. In a very small portrait Christus has made room for an earlier position of the body.
+^cat48_0
+#A husband and wife in a confraternity
+The Bruges records become particularly informative about the painter’s associations in the late 1450s and early 1460s. Both Christus and his wife belonged to the confraternity of Our Lady of the Dry Tree. The institution had a chapel in the Franciscan church of the Minorites. A document mentions it as early as 1396, a useful check on a much later story crediting its foundation to Philip the Good after a miraculous victory.
+^petTree
+The Madrid panel associated with this devotion asks us to imagine a tree that has lost almost everything by which we recognise a living tree. Around Mary and the child the bare branches curve inwards. From them hang fifteen gold letters A. The museum relates the letters to the opening of the Ave Maria and the number to the mysteries of the rosary. The child carries a globe surmounted by a cross.
+One way of looking at this object is to try to count the letters without going round the same branch twice. The eye has to pick a starting point and keep returning to the intervals between the forks. A reader who knows the prayer has available a second way to measure the journey. The association with repeated prayer is especially persuasive because of what the picture gives the eye to do.
+^petTree
+The catalogue also relates the dry tree to the Tree of Knowledge, withered at the Fall and restored to life through the conception of Christ. Its interlacing twigs anticipate a crown of thorns. An extraordinary economy results. A single piece of vegetation can reach backwards to the beginning of human disobedience and forwards to the Passion while the child is still small enough to be held.
+Who ordered it? The painter’s membership makes him an obvious person to approach for an image of this kind. It also gives him a reason to want one for his own household. The Thyssen catalogue leaves both possibilities open. An archive that placed just one more member of the confraternity in the picture’s early history could materially alter our understanding of the transaction.
+^petTree
+#A job on the scale of a street
+In 1462–63 the city engaged Christus and Pieter Nachtegale to supervise two large decorations for the entry of Philip the Good into Bruges. The smallness of so many surviving works can make this commission a surprise. A man who could make a viewer lean forward to distinguish a gold letter also had to judge what would be visible in the time it took a procession to pass.
+^petThyssen
+The verb supervise matters. Somebody had to decide how the work should be distributed, how much detail was worth paying for and how late an alteration could safely be made before the arrival of a duke. The civic entry gives a glimpse of the painter’s authority over the work of others that a signed portrait, however accomplished, would be unlikely to supply.
+#How to move a painting by twenty years
+The little Lamentation in New York has been placed in the 1440s, 1450s and 1460s. The Met explains that differences from other treatments of the theme, including the much larger Brussels painting, made a sequence difficult to establish by eye. Infrared examination of the work beneath the paint supported a date around 1450. That is a judgement about the relation of the drawing to other works. The instrument itself has no means of supplying a calendar year.
+^cat48_0
+Look at the two men taking the weight of the shroud. Their contemporary dress brings the labour of lifting the body close to a viewer in Bruges. Nearby the collapsing Mary makes the effect of the death visible in another body. A small painting intended for private contemplation can ask the eye to move repeatedly between these two kinds of response, the urgent need to do something and the temporary impossibility of doing anything at all.
+^petLam
+#Reading a portrait in London
+Essential · Find the S shapes and the family arms in Grimston. What could an English viewer identify without ever having seen the sitter?
+^petGrim
+Extended · Compare the letters in the Dry Tree with the signature in the goldsmith’s shop below. Where would it matter most if the viewer could recognise a letter but could not read a sentence?
+^petTree
+Scholarly · Prepare two accounts of the making of the portraits of 1446. Allow repeated sittings in one and a single appointment in the other. Which surviving feature would be hardest to explain under each arrangement?
+^petGrim`)
+})()
