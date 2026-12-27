@@ -122,4 +122,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - Y2-T04-W08 · complete · [Can looking save a life?](https://paullenz.github.io/art/#course/y2w08) · 2a70cad verified live. Term 4 complete. Chromium 320/390/1280 px, image credits, reading returns, zoom, tutorial, notes, export, 32 weeks and fieldwork passed.
 - C04 · complete · [Venice](https://paullenz.github.io/art/#a61) · 68459a8 verified live. Four artists, seven works. Chromium 320/390/1280 px, notes and navigation passed.
 - C05 · complete · [Northern courts and markets](https://paullenz.github.io/art/#a65) · 99b0f24 verified live. Chromium 320/390/1280 px, discovery and notes passed.
-- Y2-T05-W01 · Dutch commerce and art · in progress · claim 99b0f246-e6f79bd5. Compare impressions of The Three Crosses. Preserve the eight Term 4 routes.
+- Y2-T05-W01 · complete · [Would you buy the same print twice?](https://paullenz.github.io/art/#course/y2w09) · 73dbc22 verified live. Chromium 320/390/1280 px, 33 weeks, board, zoom, tutorial, reading returns, notes, export and visits passed.
+- Next · C06, C07, Y2-T05-W02. No active claim. Check deployment before claiming C06.
