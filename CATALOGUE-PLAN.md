@@ -36,7 +36,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C25 · complete · b344859 verified live. Molijn, Van de Velde, Steen and Dou. 127 profiles, 342 records, eight external views. Week Five extended.
 - Y2-T05-W07 · complete · f3e85f6 verified live. Dou, Steen and the Leiden market, t54 and t55. Next C26 and C27 before Y2-T05-W08.
 - C26 · complete · edd112c verified live. Van Aelst, the Pannemakers, Van Orley and Mortlake, a127–130, nine Met Open Access images.
-- C27 · in progress, see shared claim. Then Y2-T05-W08.
+- C27 · complete · 039abec verified live. Canaletto, Bellotto, Marieschi and Brustolon, a131–134, eight Met OA and one Commons public domain image.
+- Y2-T05-W08 · in progress, see shared claim. Then C28 and C29.
 
 ## Coverage review
 
@@ -65,6 +66,7 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C27 · Eighteenth-century Venetian views and print markets · Canaletto, Bernardo Bellotto, Michele Marieschi and the publishing work of Giambattista Brustolon. Check versions against impressions.
 - C28 · Women and British design reform · May Morris, Phoebe Anna Traquair, Mary Watts and the women of the Compton Potters’ Arts Guild. Trace embroidery, ceramics and the work of executing designs.
 - C29 · French fêtes galantes · audit Watteau, Lancret, Pater and the reproductive prints of Anne-Claude-Philippe de Caylus. Test how titles travel between media.
+- C30 · Contemporary British printmaking · audit Lubaina Himid, Paula Rego’s London collaborations with printers and the studio of the Curwen Press. Record permissions separately for each impression.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 
