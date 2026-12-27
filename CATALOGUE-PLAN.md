@@ -57,7 +57,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-B02 · complete · 35b220f verified live. [Lucas](https://paullenz.github.io/art/#a67) 254 → 2,013, [Antonello](https://paullenz.github.io/art/#a63) 258 → 2,000, [Benozzo](https://paullenz.github.io/art/#a54) 262 → 2,117 including openings and exercises. No repeated prose paragraphs across 75 profiles. Chromium 320/390/1280 navigation, notes, draft and export passed. Live files matched and all three routes checked at 390.
 - P1600-B03 · complete · 37a658a verified live. Words including opening and exercises: Gaddi 263 → 1,530, Nelli 265 → 1,524, Hemessen 269 → 1,627, Jacopo Bellini 269 → 1,597, Filippino Lippi 270 → 2,023. 19 added references. No exact paragraph repeats across 75. Chromium 320/390/1280 citation links, comparisons, notes, course draft and export passed. Both live files matched and all five routes verified at 390.
 - P1600-B04 · complete · 7dcc420 verified live. Words including opening and exercises: Signorelli 271 → 1,611, Cavallini 277 → 1,406, Domenico Veneziano 280 → 1,474, Lavinia Fontana 280 → 1,553, Giovanni Pisano 281 → 1,648. 13 added references. No exact prose paragraph repeats across 75. Chromium 320/390/1280 citation links, comparisons, notes, course draft and export passed. Both live files matched and all five routes verified at 390.
-- Next · P1600-B05 Limbourg brothers, Carpaccio, Masolino, Pieter and Willem de Pannemaker, Gentile Bellini. P1600-02d5 deferred. No active claim. Automated development remains paused.
+- Active claim P1600-B05-6fa9235185a0 · Limbourg brothers, Carpaccio, Masolino, the Pannemakers and Gentile Bellini. Manual batch. Automation paused.
 
 ## Pre-1600 consolidation coverage matrix
 
