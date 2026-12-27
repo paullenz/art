@@ -51,7 +51,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-02d2 · 5f73da8 delivered via c35d0cc and verified live. [Burgkmair](https://paullenz.github.io/art/#a137) and [Altdorfer](https://paullenz.github.io/art/#a138), 1,201 and 1,293 chapter words, six Met prints and optional Year One readings in Weeks 9 and 7.
 - P1600-02d3 · 56d65f9 verified live. [Riemenschneider](https://paullenz.github.io/art/#a139), 1,605 chapter words, two Met and two Cleveland sculptures, optional Week 14 reading. Verified in Chromium at 320/390/1280px with rights links, return paths, notebook and export. Apple Safari untested.
 - Current edition · 136 visible profiles and 388 curated works through 1874. Keep C24 (research/sculpture.js, IDs 119–122, eight works) unpublished until requested. Retain stable IDs, original files and notes. Use publishedArtists.length for counts.
-- Active claim P1600-02d4 · manual · Holbein family. Automated development stays paused. Next P1600-02d4 Hans Holbein the Elder and Ambrosius Holbein.
+- P1600-02d4 · 9edebbb verified live · [Hans Holbein the Elder](https://paullenz.github.io/art/#a140) and [Ambrosius Holbein](https://paullenz.github.io/art/#a141), 1,260 and 1,436 chapter prose words. Seven public-domain reproductions, family links and optional Year One Weeks 2 and 18. Chromium 320/390/1280px, credits, return paths, search, comparison, notebook and export. Safari untested. 138 visible profiles and 395 curated works through 1874.
+- No active claim. Automated development stays paused. Next P1600-02d5 the Cranach sons and workshop.
 
 ## Pre-1600 consolidation coverage matrix
 
@@ -65,12 +66,14 @@ Prose word counts from chapter paragraphs (excludes headings, opening synopsis, 
 | Saxony, 1500–1553 | Cranach (a65), painting and print | 3030 | 9 | No | P1600-02b complete; curate Law and Grace versions and attributions, expand archive and independent family profiles |
 | Augsburg, 1500s | Hans Burgkmair the Elder (a137), woodcuts | 1201 | 3 | No | Add painted cycle and a study of Jost de Negker. |
 | Regensburg, 1500s | Albrecht Altdorfer (a138), etching and woodcut | 1293 | 3 | No | Add painted landscapes and the second synagogue view. |
+| Augsburg and Frankfurt | Hans Holbein the Elder (a140), drawing and panel painting | 1260 | 3 | No | Add other altar openings and portrait studies. |
+| Augsburg and Basel | Ambrosius Holbein (a141), portraits and woodcut | 1436 | 4 | No | Add Stein am Rhein and printer collaborations. |
 | Franconia, c. 1500 | Tilman Riemenschneider (a139), sculpture | 1605 | 4 | No | Add in situ altars and stone monuments. |
 | Upper Rhine, 1400s | Martin Schongauer (a135), engraving and painting | 1195 | 3 | No | Add Colmar panel and Breisach murals. |
 | Upper Rhine, 1500s | Hans Baldung Grien (a136), woodcut and painting | 1247 | 3 | No | Add Freiburg altar and drawings for glass. |
 | Upper Rhine, early 1500s | Grünewald (a66), painting | 3550 | 9 | No | Three Isenheim configurations, Heller wings, related works. Expand drawing archive, Karlsruhe works, and Niclaus of Haguenau profile. |
 
-German network gaps for P1600-02d and successors: Hans Holbein the Elder, Ambrosius Holbein, Hans and Lucas Cranach the Younger, Hans Lützelburger (block-cutting), Jörg Breu (audit existing IDs first). Extend other regions and media in P1600-03–06, retaining a dated record of coverage.
+German network gaps for P1600-02d and successors: Hans Cranach and Lucas Cranach the Younger, Hans Lützelburger (block-cutting), Jörg Breu (audit existing IDs first). Extend other regions and media in P1600-03–06, retaining a dated record of coverage.
 
 ## Coverage review
 
