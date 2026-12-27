@@ -9,8 +9,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 ## Catalogue ledger
 
 - C01 · complete · 6cac6e9 verified live · 46 profiles before the addition of Zurbarán.
-- C02 · early Netherlandish workshops · in progress, see shared claim.
-- C03 · Italian workshop connections · queued before the next teaching week.
+- C02 · complete · 153e922 verified live · Campin, Christus, David, Massys. Eight works and eleven optional Year One comparisons.
+- C03 · Italian workshop connections · next, then review the teaching queue.
 
 ## Coverage review
 
@@ -24,7 +24,7 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C06 · International courts and workshops · Sofonisba Anguissola, Lavinia Fontana, Plautilla Nelli, Orazio Gentileschi, Anthony van Dyck, Abu’l Hasan and Ustad Mansur.
 - C07 · Earlier foundations · Nicola and Giovanni Pisano, Pietro Cavallini, Taddeo Gaddi, the Limbourg brothers and the attribution of collaborative work.
 
-Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
+Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 
 ## Broader coverage
 
