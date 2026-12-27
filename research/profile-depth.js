@@ -497,4 +497,262 @@ Extended · Trace a route through the distant figures in the second London panel
 ^filHermits
 Scholarly · Compare the testament, the signed reverse and the Strozzi commission. Write a short history of Filippino’s relations with employers using only what those three witnesses support. Then mark the first point where a visual argument becomes indispensable.
 ^filStrozzi`)
+extend(56,{
+  "sigLadder": [
+    "National Gallery · Man on a Ladder and the Matelica commission",
+    "https://www.nationalgallery.org.uk/paintings/luca-signorelli-man-on-a-ladder"
+  ],
+  "sigOrvieto": [
+    "Orvieto Cathedral · San Brizio contracts and panoramic viewer (Italian)",
+    "https://duomodiorvieto.it/duomo-di-orvieto/la-cappella-di-san-brizio"
+  ]
+},`#The man who came down the ladder
+The most interesting thing about the elderly man coming down a ladder in the National Gallery may be that the customer had every reason to expect a painting without him. Giovannantonio di Luca di Paolo wanted something like the Lamentation Luca Signorelli had already made for Santa Margherita in Cortona. The new work was to stand on the high altar of Sant’Agostino in Matelica. So far as the London curators can establish from the surviving pieces, the painter obliged him in almost every particular. Then he put in this man.
+^sigLadder
+The man has a pair of pincers to get down to the ground. He has already done the work for which he needed them, pulling the nails out of the cross. Now they are in the way of his grip. Follow the weight of his body towards the next rung. A broad, elderly man is having to fit himself to an alarmingly narrow piece of equipment. An instant earlier he could have dropped the tool. In another instant he could fall.
+An account of Signorelli’s skill at painting the body usually begins with the spectacular naked figures at Orvieto. This clothed man makes an equally strong case. To paint him convincingly required a very particular piece of practical imagination. What would it be like to have both hands occupied at the moment when you most need them free?
+^sigLadder
+#Learning a trade in central Italy
+Cortona gave Signorelli a place to which he could keep returning and a stock of finished work that could secure business elsewhere. His artistic education is harder to locate. The National Gallery favours Perugia for much of his training. Giorgio Vasari names Piero della Francesca as his teacher. A town and a master answer different questions. The second proposition would require us to know when the two men could have worked together and in what capacity.
+^cat56_0
+His career can be followed from the 1470s until 1523. By the 1490s he had a flourishing workshop and had attracted the interest of employers across central Italy. Think of what the Matelica commission implies about the economics of that success. A large altarpiece could hardly be carried from church to church as a sample. A satisfied patron could do something even more useful for a painter by allowing a finished work to remain on public view.
+There was a risk in such an arrangement. A new client could prescribe a resemblance to a work still available for comparison. The workshop had to retain enough information to recover its own earlier decisions. A drawing could carry a pose. A set of measurements could preserve the proportions of the principal groups. The surviving fragment tells us the painter had some latitude. It leaves open how he kept his designs available for reuse.
+^sigLadder
+#An employer with a fifty-year memory
+On 14 June 1447 the cathedral authorities in Orvieto contracted with Fra Angelico to paint a Last Judgement. Before leaving for Rome he completed Christ as judge and a group of prophets on the vault. When Signorelli agreed to continue the work on 5 April 1499, more than half a century had elapsed. The people who had made the first bargain could scarcely have expected to need the second.
+The dates of the agreements reveal how the job grew. Signorelli finished the vault. On 27 April 1500 a further contract gave him responsibility for the whole chapel. The cathedral dates his work there through 1504. There is a difference between being trusted to bring somebody else’s design to completion overhead and being allowed to determine what people would see all around them.
+^sigOrvieto
+Enter the cathedral’s panoramic view. Start by finding the enthroned judge. Then lower your eyes to the preaching of Antichrist. A visitor who knows what is coming can inspect a crowd listening to a speaker whose authority they have to judge without that advantage. An image of judgement has become a problem of judging somebody while there is still time to make a mistake.
+Notice how much work the spectator’s neck has to do. A reproduction can print the judge and the listeners next to one another. In the chapel the effort of consulting the authority overhead interrupts the inspection of the crowd. One particularly effective way of studying Signorelli’s achievement is to keep Fra Angelico’s contribution in view for as long as possible and note exactly when one loses sight of it.
+^sigOrvieto
+#Two ways of losing a painting
+The London ladder appears to be the whole subject of a remarkably eccentric little picture until one notices part of a haloed head near the edge. The National Gallery tentatively identifies John the Evangelist. The Lamentation was probably divided for sale around the turn of the nineteenth century. What looks so modern about the concentration on a workman owes a good deal to the commercial possibilities of a saw.
+^sigLadder
+Signorelli’s contribution to the Sistine Chapel decoration is lost. In one case we have a celebrated address without the passage of paint we would like to inspect. In the other a man who occupied a fraction of an altarpiece has an entire museum entry to himself. If we ranked the painter’s interests by the amount of attention each surviving figure now receives, the history of collecting would quietly do much of the ranking for us.
+^cat56_0
+#What Gabriella received
+On 10 April 1507 the notary Noferi Laparelli drew up an act in Santa Margherita in Cortona. Signorelli was giving possessions to Gabriella, his surviving daughter. Among them were green cloth from Orvieto, a dark garment and a coverlet that had belonged to her mother. The same church that provided another customer with a model for an altarpiece provided the setting for a family transaction.
+^cat56_2
+Two pictures travelled through the document together. One showed the Virgin at full length with a figure on either side. The author of the Metropolitan Museum Journal study considers a possible survivor at Lucignano and explains the difficulties. It belongs to the world of altarpieces and its known history offers no convincing path back to Gabriella. A description that sounds admirably specific can still leave us with no satisfactory identification.
+The case for the smaller picture, the Madonna below, is much stronger. The company it kept in the deed gives us a rare opportunity to think about the material experience of receiving it. Hold in mind the green cloth and the used coverlet when you look at the extraordinary painted hanging behind the child. In Gabriella’s household there were other ways to judge the splendour of a piece of fabric besides the number of hours it took a painter to imitate it.
+^cat56_2
+Her mother had died the previous year. Distributing her belongings provides one possible occasion for the gift. The suggestion of a birth supplies another. Neither explanation has to account equally well for every item in the transaction. A single legal act could settle an old obligation and mark a new event. It is worth remembering how little of the emotional history of even a familiar family would survive in a list of things transferred on one day.
+#An apprentice we can watch at a distance
+Raphael’s studies after the Martyrdom of Saint Sebastian in Città di Castello offer a useful way back to the problem of Signorelli’s own education. Here we have a specific work and a younger painter’s graphic response. He could extract a useful turn of the body from a public picture without taking over its subject or joining the older man’s household. Teaching could take place in the absence of the teacher.
+^cat56_0
+#Reading the documents against the pictures
+Essential · Open Man on a Ladder. Describe the task twice, once with the pincers visible and once with them hidden. Which detail gives you the strongest reason to place the action after the removal of Christ?
+^sigLadder
+Extended · In the Orvieto panorama choose a position from which to compare the work of the two painters. Explain which parts of the commission a visitor would find hardest to distinguish without the cathedral’s chronology.
+^sigOrvieto
+Scholarly · Read the discussion of the two gifts alongside the reproduction of the notarial act in figure 2. Prepare a catalogue entry for the unidentified painting. Which facts about its owner could survive the disappearance of every candidate for the object?
+^cat56_2`)
+extend(81,{
+  "cavTomei": [
+    "A. Tomei · Cavallini, Enciclopedia dell’Arte Medievale (Italian)",
+    "https://www.treccani.it/enciclopedia/pietro-cavallini_%28Enciclopedia-dell%27-Arte-Medievale%29/"
+  ],
+  "cavRome": [
+    "Roma Capitale · Santa Cecilia in Trastevere (Italian)",
+    "https://www.turismoroma.it/it/node/702"
+  ]
+},`#The painter and the man who never wore a hat
+A man called Giovanni Cavallini left a note in a manuscript recording two things about his father. Pietro de’ Cerroni lived to a hundred and never covered his head however cold it got. One could hardly ask for a more memorable detail with which to open a life of a medieval Roman painter. There is a difficulty. We have to establish whose father we are talking about.
+^cavTomei
+In the documentary history assembled by A. Tomei, a witness to a sale on 2 October 1273 appears as a Pietro of the Cerroni family called Cavallinus. A will of January 1279 instructs the heirs of Matteo Orso to pay a Pietro Cavallino two equal sums, one for a loan and another for a brooch. A man able to lend money to a member of the Orsini family was presumably already an adult of some means. If he was our painter, we have evidence of his standing in Rome before we have a secure date for a surviving painting.
+The word doing the most work here is “if”. A witness, a lender, the father of a writer and the artist might all be the same person. Every attractive detail we borrow from one of these lives adds a condition to our reconstruction of the others. The bare head in winter is an excellent reason to remember the problem.
+^cavTomei
+#Where the occupation is written down
+The Angevin chancery in Naples gives us a much firmer starting point. On 10 June 1308 a record of thirty ounces of gold calls the recipient a master, supplies the name Pietro Cavallini, says he came from Rome and identifies him as a painter. Charles II also granted a house and a pension. A December record confirms the benefits and there is further evidence of payment to a group of artists that includes Pietro.
+^cavTomei
+A house is a suggestive form of payment. A panel can travel from one city to another with its maker still at home. A court that helps lodge a painter has a means of keeping his skills within reach. A resident artist can inspect a wall, consult colleagues and come back to a building as its fabric changes. The document gives us an unusually good view of what a court was willing to spend to secure such access. It would take another kind of record to distribute the surviving paintings of Naples among the people on the payroll.
+#Six histories and a seventh picture
+Back in Rome, Santa Maria in Trastevere offers an answer to a question the financial records leave open. What could a painter offer a patron who wanted a place in a church already rich in images? Below the earlier apse decoration six mosaics follow Mary from birth to death. A further panel introduces Bertoldo Stefaneschi to the Virgin and Child through Peter and Paul.
+^cat81_0
+^cavTomei
+The arrangement gives Bertoldo an extraordinary place in the company of Mary. He cannot join the attendants at her birth or accompany her to the Temple as a historical witness. He can appear before her with the assistance of two saints whose authority in Rome a congregation would immediately understand. A seventh image changes the tense of the whole sequence. The woman whose life has just been recounted can receive a petitioner now.
+Try following the history through the people allowed to touch an infant. At Mary’s birth much of the activity belongs to the women attending the household. In the Presentation the question of who is to hold Christ gives an encounter between generations a point of intense concentration. A viewer who cannot read the accompanying words can still follow an argument about care and authority through the distance between two pairs of hands.
+^cat81_0
+#What happened to 1291?
+The date in the municipal guide is a convenient way to find the cycle on a timeline. Tomei traces it to an attempt by Giovanni Battista de Rossi to make sense of the remains of an inscription. An earlier reader had arrived at 1351. Tomei doubts that the damaged evidence can guarantee 1291 and is equally sceptical of attempts to move the work into the early fourteenth century.
+^cavTomei
+That margin of uncertainty matters most when a historian tries to establish who taught whom. A decade makes relatively little difference to the history of the building. It makes an enormous difference to a claim that a young painter visiting Rome had already seen a particular experiment in giving a figure weight. A close resemblance between two figures cannot by itself establish which one was available to be seen first.
+#The image behind the arriving worshipper
+At Santa Cecilia the Last Judgement occupies the inside of the entrance wall. Walk into a basilica looking towards the altar and the picture is behind you. Turn to leave and it confronts you. At Santa Maria the patron’s introduction to Mary takes place in the direction of the apse. These positions offer quite different ways of making a congregation conscious of its own eventual appearance before a heavenly court.
+^cavRome
+The fresco came to light again in 1900. Its publication by Federico Hermanin in 1902 changed the terms in which historians could discuss painting in Rome. Here were monumental bodies modelled by extraordinarily fine changes of colour. A history that treated the city principally as a meeting place between an inherited Byzantine tradition and the visiting Cimabue had to account for a local painter capable of this degree of invention.
+^cavTomei
+There is a useful date in the church, on Arnolfo di Cambio’s canopy over the altar. It is signed and dated 1293. Hermanin used it to help place the frescoes. A later interpretation saw the installation of the canopy as the conclusion of a wider campaign. On that reading some of the painting might already have been there when the canopy went up. The best date in the room belongs to a sculpture.
+^cavTomei
+#An absent nave
+Lorenzo Ghiberti associated Cavallini with the paintings down the nave of Saint Paul Outside the Walls. Old Testament stories faced episodes from the Acts of the Apostles. Fire destroyed the cycle in July 1823. The loss is particularly serious because so much of what survives elsewhere asks us to think about relationships between pictures. A long walk between two sequences would have given us a very different measure of Cavallini’s powers from a photograph of one apostle.
+^cavTomei
+#Testing the chronology
+Essential · Use the two scenes below to describe a transfer of responsibility through hands alone. Where does the edge of a building help to make the action legible?
+Extended · Compare the locations of the donor mosaic and the Last Judgement. Draw the route of someone entering each church and leaving by the same door.
+^cavRome
+Scholarly · Read the opening documentary paragraphs of Tomei’s Italian entry. Make two chronologies, one accepting the identification of the witness in 1273 and one beginning with the securely named painter in 1308. Which claims about his priority over Giotto survive both?
+^cavTomei`)
+extend(53,{
+  "domWohl": [
+    "Hellmut Wohl · Domenico di Bartolomeo da Venezia, Dizionario Biografico (Italian)",
+    "https://www.treccani.it/enciclopedia/domenico-di-bartolomeo-da-venezia_%28Dizionario-Biografico%29/"
+  ],
+  "domFitz": [
+    "Fitzwilliam Museum · The Annunciation and the predella",
+    "https://fitzmuseum.cam.ac.uk/explore-our-collection/highlights/1106"
+  ]
+},`#The job he failed to get
+In April 1438 a painter in Perugia wrote to Piero de’ Medici asking for the commission to paint the altarpiece of San Marco in Florence. He signed himself Domenicho da Vinesia. The job went to Fra Angelico. Within a year the unsuccessful applicant was being paid to decorate the choir of Sant’Egidio in Florence, and by September a second painter appears in the accounts as his assistant. His name was Piero della Francesca.
+^domWohl
+If Domenico had got the first job, a short biography might allow us to believe we understood exactly how a Venetian became a leading painter in Florence. He wrote to the right man and obtained a conspicuous piece of work. As things stand, we have evidence of his ability to address a powerful Florentine and of his employment in the city. The link between the two deserves a little space on the page.
+Even the date of the letter rewards checking. The Uffizi gives 1 April. Hellmut Wohl’s entry in the Italian biographical dictionary prints 10 April. Both agree on the recipient, the month and the year. For a history of an artist looking for work, April will do. For an edition of the letter one would want to go back to the manuscript.
+^cat53_1
+^domWohl
+#How Venetian was the Venetian?
+Neither birthplace nor birth date is securely documented in Wohl’s account. There is good evidence that Domenico found it useful to tell people where he came from. Twice in surviving Florentine works he put a version of that information on the steps of a throne. In London it is on the remnant of an outdoor fresco. In Florence it is on the panel for Santa Lucia de’ Magnoli. A person approaching either Madonna from below could meet the painter’s name on the way up.
+^cat53_2
+^cat53_1
+The historical question about his education is harder. A proposed apprenticeship with Gentile da Fabriano in Florence helps explain how a painter who claimed Venice could be so well informed about the experiments of Florentine colleagues. Further stages of that reconstruction take him to Rome and bring him into contact with Pisanello. Wohl is careful about the hypothetical status of this itinerary. Try putting a pin on a map only when you have a dated record of Domenico’s presence. Much of the journey disappears.
+^domWohl
+#The other Piero
+The September 1439 payment at Sant’Egidio offers something unusual in the history of influence. We can place two painters in an unequal working relationship without first having to decide whether their pictures look alike. Piero della Francesca was being paid as an assistant. The delight of that discovery is matched by the frustration of having so little of the work to look at.
+Payments recur in 1441 and 1442 and again in 1445. The project remained incomplete. A fragment of preparatory drawing and a strip of ground with feet came to light in 1938. What we should most like to know about the collaboration might once have been visible a few feet higher on the wall. Did the assistant take responsibility for an entire figure, lay out a building or learn by carrying out a design already settled by Domenico?
+^domWohl
+Vasari supplied an unforgettable explanation for the interruption of Domenico’s work. Andrea del Castagno murdered him. Gaetano Milanesi disposed of the story by checking the order in which the two men died. Andrea died in 1457. Domenico’s burial was recorded in May 1461. An unfinished commission had acquired a wonderfully satisfying ending at the expense of four years of its alleged victim’s life.
+^domWohl
+#A garden with a lock on it
+For the high altar of Santa Lucia de’ Magnoli, around 1445, Domenico set Francis, John the Baptist, Zenobius and Lucy in a portico with the Virgin and Child. The main panel had lost its five small narrative paintings by the time it entered the Uffizi in 1862. To recover the effect of approaching the altar, leave the saints for a moment and open the Annunciation in Cambridge.
+^cat53_1
+^domFitz
+The Fitzwilliam Museum’s reconstruction puts this conversation between Gabriel and Mary beneath the principal group. Follow the architecture into depth. The painter has worked out how to draw the eye through a succession of intervals towards a door that is firmly bolted. The more convincing the avenue of approach becomes, the more effective the little obstacle at the end of it.
+The museum reads the closed garden as an allusion to Mary’s virginity. Look back from the door to her crossed arms. A shape made by the body now seems to answer a condition of the architecture. The angel can reach her with words across an interval that the eye has already been encouraged to measure. A historian interested only in finding a vanishing point would arrive at exactly the right place and miss much of the reason for going there.
+^domFitz
+There is a rather different pleasure in the crowns of three orange trees visible above the enclosure in the main panel. The Uffizi connects them with spiritual fruitfulness and points to Medici documents concerning the movement of this sort of tree into Florence. A cultivated tree could speak of the expense and labour of obtaining something desirable as well as of the theological properties of a garden. The presence of the trees gives us no warrant to promote the Medici to patrons of this particular altar.
+^cat53_1
+#What happened to the light?
+At one stage the panel looked sufficiently dry and dull to invite comparison with wall painting. This is a dangerous observation in a career that includes substantial work in fresco. Apparently we have a painter carrying the habits of one medium into another. The conservation history offers a much more immediate explanation.
+The Uffizi reports a severe cleaning followed by an application of glue around the time the painting entered the collection. The loss of brilliance affected precisely the relationships for which the painter is now celebrated. A contrast between a pale surface and an intense patch of colour can collapse when the latter loses its saturation. Alter enough of those relationships and the apparent quality of the daylight changes across the whole portico.
+^cat53_1
+#Twenty payments for two chests
+Between September 1447 and July 1448 Marco Parenti paid Domenico twenty times for a pair of painted chests. The chests have disappeared. So has a banner documented in Arezzo in 1450. A painter who survives for us chiefly on an altar and in the fragments of a street shrine also worked on things people could pack, move and carry in procession.
+In 1454 the terms for Benedetto Bonfigli’s chapel in Perugia named Domenico alongside Fra Angelico and Filippo Lippi as judges of the completed work. In 1457 Domenico and Lippi received payment for assessing Pesellino’s Trinity for a confraternity in Pistoia. A man whose earliest surviving letter asks to be chosen had acquired the authority to put a value on another painter’s work.
+^domWohl
+#Three kinds of evidence
+Essential · Find the bolt in the Cambridge Annunciation. Explain how you got there without using the word perspective.
+^domFitz
+Extended · Compare the two signatures on the steps. How much of the London throne can you reconstruct from the fragment without borrowing evidence from Florence?
+^cat53_2
+Scholarly · Reconstruct a working year from the Parenti payments and a second from the Sant’Egidio accounts. Where might a long gap between payments mislead us about the amount of work actually done?
+^domWohl`)
+extend(73,{
+  "lavFamily": [
+    "Pinacoteca Nazionale di Bologna · La famiglia Gozzadini (Italian)",
+    "https://pinacotecabologna.cultura.gov.it/opere-darte/la-famiglia-gozzadini-998"
+  ],
+  "lavDublin": [
+    "National Gallery of Ireland · Five things to know about Lavinia Fontana",
+    "https://www.nationalgallery.ie/ga/node/4106"
+  ],
+  "lavMusic": [
+    "Katy Hessel, National Gallery of Art · Fontana and Lucia Bonasoni Garzoni",
+    "https://www.nga.gov/stories/articles/lavinia-fontana-and-lucia-bonasoni-garzoni-talented-16th-century-women"
+  ]
+},`#A family sitting that could never have taken place
+In 1584 Lavinia Fontana painted five members of the Gozzadini family gathered around a table. The man who occupies the place of honour had been dead for about twenty years. The daughter in white who reaches towards him was dead too. The daughter in red was very much alive. She had ordered the picture.
+Turn the canvas round and the people become easier to sort out. Inscriptions on the back give names, relationships and ages. On the front we are left to work out what a hand resting close to another person might mean. In the account given by the Pinacoteca Nazionale in Bologna, Ginevra’s touch connects two people who share the condition of being dead. A gesture familiar from any affectionate family becomes an indication of who can no longer be touched.
+^lavFamily
+Laudomia, the woman in red, needed a painter who could do rather more than record a good likeness. Fontana had to make the arrangement look sufficiently natural for a viewer to accept that these particular people belonged together. She also had to make the differences between them legible to someone who knew what had happened to the family. Her education in the management of a family business gave her an unusually intimate vantage point on the problem of succession.
+#Learning to take over
+Born in Bologna in 1552, Lavinia grew up within reach of the materials, working methods and customers of Prospero Fontana. The National Gallery of Ireland connects a decisive change in her education with her father’s ill health. In her early twenties she began to train with the prospect of taking over the enterprise. It is quite possible to spend a childhood among paintings and reach adulthood before anybody decides that the household is going to depend on your ability to deliver one.
+^lavDublin
+A commercial education of this kind leaves little trace in a portrait unless we know where to look. Consider the decisions that have to be made before the Gozzadini picture can begin. Who has the authority to approve a likeness of the dead father? Which clothes should he wear? How much space should be allotted to each husband? A painter who waits until five faces are finished before asking the patron these questions risks having to start again.
+The working arrangement Lavinia made with Gian Paolo Zappi after their marriage is particularly interesting in this light. Zappi had training as a painter. Katy Hessel’s account for the National Gallery of Art describes his help in securing customers and painting background detail. This division of labour would put a husband in two positions often barely visible in a signed portrait, the person who helps secure an introduction and the assistant who takes responsibility for part of the surface.
+^lavMusic
+It would be tempting to work backwards from that information and assign every curtain or table in a Fontana portrait to Gian Paolo. The evidence concerns the possibilities available to a household. Identifying an individual passage would require a much closer account of how a particular painting was made. The distinction matters especially in a family portrait where the object on a table can carry as much of the argument as a face.
+#Who inherits?
+Return to Ulisse Gozzadini. His senatorial gown makes his position in the public life of Bologna visible in a domestic setting. Behind his daughters stand their husbands, Annibale and Camillo, themselves members of the extended family. Camillo has a sword and the cross of an order. Annibale has a letter. The museum offers two readings of the paper, a sign of literary interests or, more probably, a reference to his part in managing the sisters’ property.
+^lavFamily
+Try the second reading. Authority now seems to be distributed among three men. One embodies the family’s civic standing, another has the means of handling its affairs and a third displays an honour recognisable outside the household. Yet the person who paid to bring all three into their proper relationship is the seated woman in red. She could determine which history of her family would still be available to people who had never met her father.
+The Bologna catalogue describes Laudomia as Ulisse’s natural daughter and reads the painting as an assertion of her standing as rightful heir. The force of the argument lies in the apparent ease of the gathering. No dispute has to be acted out. The little dog at the centre of the table makes fidelity seem a quality common to everyone present. Even Ginevra, who could no longer assent to any arrangement, appears to be playing her part.
+^lavFamily
+A picture can make an inheritance appear reasonable to a visitor. It cannot tell us the legal terms on which property passed. To test how far the painting agreed with the provisions actually made for the sisters, a historian would need the family’s wills and settlements. One of the uses of the inscriptions on the back is that they tell us whose papers to seek.
+#An instrument turned over
+In a portrait of about 1590 Lucia Bonasoni Garzoni keeps a finger between the pages of a book. Behind her lies an upturned lute with sheets of music underneath. There is enough information in the painted score for the Washington account to identify parts for lute and soprano. The instrument alone might have told us little more than that a cultivated household owned one. The music suggests the sound a particular combination of performers could have made.
+^lavMusic
+Compare the way Lucia occupies the interval between activities with the way Lavinia presents herself at the spinet below. The reader can resume where she left off because her hand has preserved the place. The player can turn back to the keys. Both women appear to have decided that someone entering the room deserves attention for a moment. It is an extraordinarily courteous way of representing the sitter’s command of her own time.
+There is a second little dog to find here, this time a silver jewel attached with a red ribbon. Something alive at the centre of the Gozzadini table has dwindled to an ornament small enough to escape a hurried inspection. The association with marital fidelity remains available. So does another pleasure for a customer choosing a portrait painter. The jewel gives Fontana an opportunity to demonstrate how little paint it takes to make metal shine against cloth.
+^lavMusic
+#A godmother in the studio’s history
+Lucia was godmother to the last of Fontana’s eleven children. The relationship gives us a rare opportunity to place a portrait sitter among the people who took part in the family’s life. The date assigned to the portrait is approximate. We cannot assume the decision to sit arose from the same occasion as the decision to stand godmother. The importance of the connection lies in the number of ways two women in Bologna could have dealings with one another.
+^lavMusic
+Compare Prospero’s investment in his daughter’s training with Laudomia’s investment in a painted account of her descent. In one household the practical means of earning a living could be passed on through years of instruction. In the other a daughter used some of her purchasing power to make a claim about what she had inherited. The two histories meet in the signature and date on the family portrait.
+^lavFamily
+#Reading the portraits from both sides
+Essential · Cover the museum description and try to work out which Gozzadini commissioned the picture. Record the first clue that leads you to the wrong person.
+^lavFamily
+Extended · Compare Lucia’s score with the apparatus of painting in the self-portrait. Which details would another practitioner recognise more readily than a visitor?
+^lavMusic
+Scholarly · Write a proposed caption for the letter in Annibale’s hand under each of the museum’s interpretations. How much of the argument about Laudomia survives if we give the letter no financial significance?
+^lavFamily`)
+extend(80,{
+  "pisCareer": [
+    "Treccani · Giovanni Pisano (Italian)",
+    "https://www.treccani.it/enciclopedia/giovanni-pisano/"
+  ],
+  "pisSirach": [
+    "Siena Cathedral · Gesù di Sirah, OA-4745 (Italian)",
+    "https://archivi.operaduomo.siena.it/opere/scheda/?id=363"
+  ],
+  "pisPistoia": [
+    "Visit Pistoia · Sant’Andrea and the pulpit (Italian)",
+    "https://www.visitpistoia.eu/scopri/chiese/chiesa-di-santandrea/"
+  ],
+  "pisGenoa": [
+    "Museo di Sant’Agostino, Genoa · Margaret of Brabant, PB 2100 (Italian)",
+    "https://catalogo.museidigenova.it/oggetti/198058-margherita-di-brabante-regina-dei-romani-sollevata-al-cielo-da-due-angeli"
+  ]
+},`#A figure who looks away from his own words
+At Siena Cathedral a bearded man holds a scroll out to his right and turns his head to his left. His cloak is fastened at the chest. Begin with the clasp. From this small fixed point the movement divides, one way towards what the figure wants to show us, the other towards something that has attracted his attention. To take in both you have to do a little of what he does yourself.
+The man is Jesus ben Sirach, the author associated with the biblical book Ecclesiasticus. Giovanni Pisano made him larger than life to stand beside King David on the left of the central portal. The man now outside is a copy. The cathedral’s record of the original gives us a particularly good way into Giovanni’s double career as sculptor and architect. How far apart should two statues stand if we want to believe that one might have heard the other speak?
+^pisSirach
+#A son enters the payroll
+On 29 September 1265 the cathedral authorities at Siena contracted with Nicola Pisano for a marble pulpit. The work took three years. Among the men working with Nicola the cathedral names his son Giovanni and two other assistants, Arnolfo di Cambio and Lapo. The boy who learned from his father also had a chance to watch other trained men solve the same problems at close quarters.
+^cat80_0
+Giovanni’s age at the time is less certain than the date of the bargain. Treccani gives a conventional birth around 1248. On that reckoning he was about seventeen when the contract was made. Some historians have wanted to recognise his work already in Nicola’s earlier pulpit for the Baptistery at Pisa. To make that proposal plausible the same account explains that one might have to put his birth back towards 1240.
+^pisCareer
+Watch what happens if we use the earlier birth date to prove that Giovanni was old enough to help at Pisa. An argument based on the supposed appearance of his hand has returned disguised as independent evidence about his age. This is a good reason to begin the history of the working relationship at Siena even when the more attractive story begins earlier.
+What sort of education does a pulpit provide? A carver given one corner has to know how much stone the person working round the angle intends to leave. A head emerging in high relief can take away the light from a face immediately beside it. A projection which looks alarmingly large at bench level may just clear the moulding below when seen from the floor. Each decision involves a colleague, a building and a future spectator.
+#Two names on a fountain
+In Perugia the father and son worked together again on the great fountain completed in 1278. This time Giovanni’s name appears on the monument. A contract kept by an employer and an inscription available to passers-by have different audiences. A person crossing the square had the opportunity to associate a second Pisano with an undertaking carried out for the city.
+^pisCareer
+Try walking round a fountain in imagination and then round a pulpit. In each case a succession of sculpted faces disappears round a corner before you can take in the whole. At a fountain the person coming from the opposite side of the square has as good a claim as you to have seen the beginning. In church an altar, a congregation and the direction from which a preacher addresses it may give certain positions a distinct advantage. The experience of a sculptor trained on one sort of structure would be particularly useful in thinking about how to distribute attention around the other.
+#The former assistant returns as master builder
+Giovanni acquired citizenship at Siena and served as master builder of the cathedral in the late 1280s and 1290s. The cathedral attributes the design of the lower façade with its three portals and accompanying sculpture to him. We have come a long way from the question of who carved an individual head on his father’s pulpit. A designer could decide which figures should be neighbours before anybody began to cut a face.
+^pisCareer
+^pisSirach
+The façade was dedicated to Mary. Prophets, kings and other figures from the Hebrew scriptures carry texts understood by their Christian interpreters to anticipate the Incarnation. Sirach acquires a prophetic role here through that act of reading. The scroll helps the building make a claim about the meaning of an older book. The turn of the head allows an observer unable to decipher a distant text to recognise that a conversation is taking place.
+There is an instructive exchange of advantages between the museum visitor and the pedestrian outside. The former can inspect the clasp and the work of the chisel on the original. The latter can still see how the gesture reaches across a real architectural interval, thanks to the replacement made in the 1960s. A photograph giving the clearest possible account of the carving could be the least useful evidence for what the figure is looking at.
+^pisSirach
+Giovanni left Siena abruptly in 1297 with the work unfinished. The cathedral archive suggests disagreements with the administration. The departure is easier to establish than the subject of any quarrel. Resist the temptation to make every uneasy turn of a sculpted body an illustration of an artist’s difficult temperament.
+^pisSirach
+#White marble on porphyry
+At Sant’Andrea in Pistoia the white marble reliefs stand above columns of porphyry. The local guide dates the pulpit to 1298–1301. Two painted wooden crucifixes in the church are also attributed to Giovanni. Keep the word attributed in place. The opportunity to compare a body cut out of wood with one emerging from a block of stone remains valuable even if we cannot guarantee the identity of the carver.
+^pisPistoia
+Stand well back from the Nativity below. Which parts of the supporting structure still read as individuals and which have become a pattern of intervals? Now come close enough to see a single turn of a wrist. The story above has become harder to follow just as the figures taking its weight have become more insistent. A pulpit has to address people who occupy both positions, sometimes within seconds of each other.
+During these years Giovanni also held responsibilities at Pisa Cathedral. Treccani places him there as master builder at least from 1299 to 1308 and dates the cathedral pulpit to 1302–10. Keep three commissions separate in your notes. Nicola’s Baptistery pulpit and Giovanni’s cathedral pulpit share a city. The pulpit in the photograph belongs to a different church in a different city. A comparison labelled simply “Pisa” can bring the wrong generation into the argument.
+^pisCareer
+#The weight of a soul
+Margaret of Brabant died in Genoa in December 1311. Her husband, Emperor Henry VII, commissioned a tomb for the apse of San Francesco di Castelletto. Payments to Giovanni are recorded in 1313. A group now in the Museo di Sant’Agostino shows two angels lifting the queen towards heaven. Both angels have lost their heads. Margaret can still look upwards.
+^pisGenoa
+The museum identifies the subject as the elevation of the soul. What the sculptor had to give us in white Apuan marble was a body substantial enough to require help in rising. Look at the points where the angels take her weight. Then look at the direction of her eyes. For a moment an effort made by three bodies seems to have become a movement willed by one person.
+The fragment has a peculiar poignancy because one upward gaze survives where three faces once articulated the group. It is tempting to credit Giovanni with the entire effect of that isolation. The loss of the other heads and the removal of the group from a larger tomb have done some of the work. To imagine an original setting is also to imagine surrendering something we may find exceptionally moving now.
+^pisGenoa
+#Following the direction of a glance
+Essential · Use the Siena catalogue image to draw three arrows, one for the head, one for the scroll and one for your own approach to the portal. Which can you establish from the isolated statue?
+^pisSirach
+Extended · Compare the supports below the Pistoia relief with the angels in Genoa. When does carrying a weight become the subject of the sculpture?
+^pisGenoa
+Scholarly · Reconstruct Giovanni’s early career twice, first accepting and then suspending the attribution at the Pisa Baptistery. Identify every date in your account that changes because of a judgement about style.
+^pisCareer`)
 })()
