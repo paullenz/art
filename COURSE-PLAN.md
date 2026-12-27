@@ -143,4 +143,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - Y2-T05-W07 · complete · [Who paid to look first?](https://paullenz.github.io/art/#course/y2w15) · f3e85f6 verified live. Chromium 138 at 320/390/1280 px, readings, fee exercise, tutorial, fieldwork, zoom, saved work and export passed.
 - C26 · complete · [Brussels tapestries](https://paullenz.github.io/art/#a127) · edd112c verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
 - C27 · complete · [Venetian views](https://paullenz.github.io/art/#a131) · 039abec verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
-- Y2-T05-W08 · in progress · claim 039abecd-df182a8c. Dutch commerce capstone. Then C28 and C29.
+- Y2-T05-W08 · complete · [Who owns the view?](https://paullenz.github.io/art/#course/y2w16) · 34f7fcf verified live. Chromium 138 at 320/390/1280 px, zoom, tutorial, reading and visit returns, persistence and export passed.
+- Next · C28, C29, Y2-T06-W01. Western Europe only. No active claim. Check deployment before claiming C28.

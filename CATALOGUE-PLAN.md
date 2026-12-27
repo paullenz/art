@@ -37,7 +37,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - Y2-T05-W07 · complete · f3e85f6 verified live. Dou, Steen and the Leiden market, t54 and t55. Next C26 and C27 before Y2-T05-W08.
 - C26 · complete · edd112c verified live. Van Aelst, the Pannemakers, Van Orley and Mortlake, a127–130, nine Met Open Access images.
 - C27 · complete · 039abec verified live. Canaletto, Bellotto, Marieschi and Brustolon, a131–134, eight Met OA and one Commons public domain image.
-- Y2-T05-W08 · in progress, see shared claim. Then C28 and C29.
+- Y2-T05-W08 · complete · 34f7fcf verified live. Berckheyde and Canaletto, t56 and t57, National Gallery NG938 exercise. Next C28 and C29 before Y2-T06-W01.
 
 ## Coverage review
 
