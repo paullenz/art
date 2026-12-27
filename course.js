@@ -119,6 +119,23 @@ const galleryTasks={
    "6_16"
   ],
   "Find the front of the lost cross. What evidence would persuade you to move one place around the pier?"
+ ],
+ "10": [
+  [
+   "7_1",
+   "7_6"
+  ],
+  "Distinguish what the guild paid for from the details a later generation added."
+ ],
+ "11": [
+  [
+   "7_4",
+   "8_8",
+   "8_7",
+   "8_4",
+   "8_5"
+  ],
+  "Compare the trial pieces with the finished doors. Identify a comparison the judges could never have made."
  ]
 }
 function galleryTask(n){
