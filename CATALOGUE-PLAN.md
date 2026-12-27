@@ -13,7 +13,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C03 · complete · c796c31 verified live · six Italian profiles, eight works and 57 artists overall.
 - C08 · complete · 605b9d4 verified live · Villalpando, Correa, Miguel González and Enríquez. 61 artists, 209 curated records. Y2-T04-W08 draws on this collection. Week verified at 2a70cad.
 - C04 · complete · 68459a8 verified live. Jacopo and Gentile Bellini, Antonello and Carpaccio. 65 artists, 216 works.
-- C05 · Northern courts and markets · in progress, see shared claim. Include Dutch printmaking ahead of Term 5.
+- C05 · complete · 99b0f24 verified live. Cranach, Grünewald, Lucas, Van Hemessen, both Brueghel brothers and Rembrandt. 72 artists, 229 records.
+- Y2-T05-W01 · in progress, see shared claim. Next cycle C06 and C07 before Y2-T05-W02.
 
 ## Coverage review
 
