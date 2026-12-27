@@ -36,3 +36,7 @@ Six Met Open Access images, unchanged primaryImageSmall files. Public-domain fla
 ## Augsburg and Regensburg
 
 Six unchanged Met Open Access primaryImageSmall reproductions, checked individually for the public-domain flag and linked to collection records. Burgkmair 336203, 336204 and 431206. Altdorfer 336256, 428955 and 430256. The modern sculpture batch remains in research/sculpture.js but is no longer loaded. It contained eight source-only records.
+
+## Würzburg sculpture
+
+Met 470315 and 471993, public-domain flag confirmed, unmodified primaryImageSmall files. Cleveland Museum of Art 1959.42 and 1959.43, CC0 recorded on each collection page, unmodified web images. The standing bishop retains the workshop attribution.
