@@ -17,7 +17,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - Y2-T05-W01 · complete · 73dbc22 verified live. Rembrandt, Dutch Baroque printmaking and copper plate ownership. Next C06 then C07 before Y2-T05-W02.
 - C06 · complete · 579a3d2 verified live. Anguissola, Fontana, Nelli, Orazio, Van Dyck, Abu’l Hasan, Mansur and another Rembrandt. 79 artists, 240 works.
 - C07 · complete · d3a5533 verified live. Both Pisani, Cavallini, Gaddi and the Limbourg brothers. 84 profiles and 249 image records, including two views of one pulpit.
-- Y2-T05-W02 · in progress, see shared claim. Use 71_4 and 76_1. Next C13 and C09 before Y2-T05-W03.
+- Y2-T05-W02 · complete · 0099a8f verified live. Van Dyck and Rembrandt, the 1639 auction and print publishing. Next C13 and C09 before Y2-T05-W03. Explore still life, ceramics and trade.
 
 ## Coverage review
 

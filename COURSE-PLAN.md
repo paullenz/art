@@ -125,4 +125,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - Y2-T05-W01 · complete · [Would you buy the same print twice?](https://paullenz.github.io/art/#course/y2w09) · 73dbc22 verified live. Chromium 320/390/1280 px, 33 weeks, board, zoom, tutorial, reading returns, notes, export and visits passed.
 - C06 · complete · [Court households and workshops](https://paullenz.github.io/art/#a72) · 579a3d2 verified live. Seven artists and eleven works. Chromium 320/390/1280 px, notes and navigation passed.
 - C07 · complete · [Earlier foundations](https://paullenz.github.io/art/#a79) · d3a5533 verified live. Chromium 320/390/1280 px, notes, five optional Year One reading returns passed.
-- Y2-T05-W02 · Dutch commerce and art · in progress · claim d3a55330-b1f5169e. Rembrandt and Van Dyck on printed artistic reputation.
+- Y2-T05-W02 · complete · [What was a painter’s name worth?](https://paullenz.github.io/art/#course/y2w10) · 0099a8f verified live. Chromium 320/390/1280 px, 34 weeks, zoom, tutorial, readings, objects, fieldwork, notes and export passed.
+- Next · C13, C09, Y2-T05-W03. No active claim. Check deployment before claiming C13.
