@@ -161,6 +161,14 @@ const galleryTasks={
    "12_4"
   ],
   "Imagine three jobs arriving in a workshop. For each, separate what could be prepared away from the final support from what has to be fitted to it. Which answer can you check against physical evidence?"
+ ],
+ "17": [
+  [
+   "15_7",
+   "15_4",
+   "15_6"
+  ],
+  "Furnish a Florentine room for someone who enjoys horses. Use the width of each painting to plan where a guest would stand. Which two panels can you actually place in the same household?"
  ]
 }
 function galleryTask(n){
