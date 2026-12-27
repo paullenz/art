@@ -43,7 +43,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C27 · complete · 039abec verified live. Canaletto, Bellotto, Marieschi and Brustolon, a131–134, eight Met OA and one Commons public domain image.
 - Y2-T05-W08 · complete · 34f7fcf verified live. Berckheyde and Canaletto, t56 and t57, National Gallery NG938 exercise. Next C28 and C29 before Y2-T06-W01.
 
-- P1600-01 · deployed at 5dbe72a; data and desktop live checks passed; mobile check pending. Expanded existing a42 and a43; added movement t58 and history t59, four artist connections and Year One extension links. No new catalogue images claimed. Next: finish mobile check, then P1600-02.
+- P1600-01 · complete · 5dbe72a and 8ba304c verified live. Dürer and Bruegel, a42–43, t58–59. Mobile/desktop checked, six reading return links repaired.
 
 - P1600-01 · mobile repair in progress, shared course claim p1600-01-ee4b66ed91.
 
