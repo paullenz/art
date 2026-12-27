@@ -60,7 +60,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-B05 · complete · a0f4646 verified live. Words including opening and exercises: Limbourgs 282 → 1,583, Carpaccio 288 → 1,493, Masolino 295 → 1,512, Pannemakers 309 → 1,599, Gentile Bellini 310 → 1,629. 21 added references. No exact prose paragraph repeats across 75. Chromium 320/390/1280 citations, comparisons, notes, course draft and export passed. Both live files matched and all five routes verified at 390.
 - P1600-B06 · complete · 2f44fe8 verified live. Words including opening and exercises: Anguissola 311 → 1,645, David 312 → 1,584, Gentile da Fabriano 313 → 1,644, Nicola Pisano 328 → 1,653, Christus 351 → 1,695. 17 references plus alternate Boston image link. No exact prose paragraph repeats across 75. Chromium 320/390/1280 citations, comparisons, notes, course draft and export passed. Both live files matched and all five routes verified at 390.
 - P1600-B07 · complete · a4981e7 verified live. Words including opening and exercises: Van Orley 1157, Massys 1205, Van Aelst workshop 1184, Campin 1253. No exact prose paragraph repeats across 75. Chromium 320/390/1280 citations, comparisons, notes, course draft and export passed. Both live files matched and all four routes verified at 390.
-- Next · P1600-B08 Sebastiano del Piombo, Tintoretto and Lorenzo Lotto (pre-1600 work only). P1600-02d5 deferred. No active claim. Automated development remains paused.
+- Manual biography runs target ten profiles, within three verified packages at most. Keep research depth and verification gates. Automation paused.
+- Active claim P1600-B08-bfc63de281 · Italian commissions. Sebastiano, Tintoretto, Lotto, Veronese, Giorgione, Titian, Martini, both Lorenzetti and Uccello.
 
 ## Pre-1600 consolidation coverage matrix
 
