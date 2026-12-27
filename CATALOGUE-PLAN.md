@@ -24,7 +24,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C17 · complete · 7511132 verified live. Peeters, Beert, Claesz and Heda. 93 profiles and 265 image records.
 - Y2-T05-W03 · complete · 9334047 verified live. Peeters and Heda, ownership in the Low Countries. Next C18 and C19 before Y2-T05-W04.
 - C18 · complete · afe2614 verified live. Champaigne, Le Nain brothers, Moillon and Vouet. 97 profiles, 273 images.
-- C19 · in progress, see shared claim. Then Y2-T05-W04.
+- C19 · complete · a18e0d7 verified live. De Hooch, Vermeer, Ter Borch and Metsu. 101 profiles, 284 image records.
+- Y2-T05-W04 · in progress, see shared claim. Next C20, C21 and Y2-T05-W05.
 
 ## Coverage review
 
@@ -45,6 +46,7 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C19 · Dutch interiors · Pieter de Hooch, Johannes Vermeer, Gerard ter Borch and Gabriël Metsu.
 - C20 · Dutch landscapes and city views · Jan van Goyen, Salomon and Jacob van Ruisdael, Aelbert Cuyp, Meindert Hobbema and Gerrit Berckheyde. Distinguish named sights from composed views.
 - C21 · British printmakers and painters · William Hogarth, Marcellus Laroon the Elder, Mary Beale and engraver Mary Darly. Prioritise London workshops and the sale of series.
+- C22 · France, women and the exhibition public · Adélaïde Labille-Guiard, Anne Vallayer-Coster, Marie-Guillemine Benoist and Constance Mayer. Audit Salon catalogues and collaborative attributions.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 

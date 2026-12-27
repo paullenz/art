@@ -130,4 +130,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C17 · complete · [Antwerp and Haarlem](https://paullenz.github.io/art/#a89) · 7511132 verified live. Chromium 320/390/1280 px, regional discovery, image loading and saved notes passed.
 - Y2-T05-W03 · complete · [Whose name is on the knife?](https://paullenz.github.io/art/#course/y2w11) · 9334047 verified live. Chromium 320/390/1280 px, 35 weeks, object links, zoom, tutorial, reading returns, visits, notes and export passed.
 - C18 · complete · [Painting in Paris](https://paullenz.github.io/art/#a93) · afe2614 verified live. Chromium 320/390/1280 px, regional search, images and notes passed.
-- C19 · Dutch interiors · in progress · claim afe2614d-00d53142. Then Y2-T05-W04.
+- C19 · complete · [Dutch interiors](https://paullenz.github.io/art/#a97) · a18e0d7 verified live. Chromium 320/390/1280 px, regional search, images, notes passed.
+- Y2-T05-W04 · in progress · claim a18e0d71-75f06cc6. Letters, privacy and the Dutch interior.
