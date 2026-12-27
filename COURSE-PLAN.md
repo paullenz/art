@@ -95,7 +95,7 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 
 ## Weekly reading and catalogue coverage
 
-For each new teaching week, audit the catalogue and add sourced artist profiles for missing principal artists as part of that package. Include object records, rights-checked works where available and links to related pages. Assign one artist, one movement and one history page with a focused weekly question and return links. Create or extend relevant readings where needed. Check links, navigation and mobile layout before publishing.
+The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and alternate two verified catalogue batches with one teaching week. Use the same claim protocol for both. Revisit earlier teaching where the expanded catalogue improves it while preserving existing notes and assessed work. Include object records, rights-checked works where available and links to related pages. Assign one artist, one movement and one history page with a focused weekly question and return links. Create or extend relevant readings where needed. Check links, navigation and mobile layout before publishing.
 
 ## Publication ledger
 
@@ -115,4 +115,7 @@ For each new teaching week, audit the catalogue and add sourced artist profiles 
 - Y2-T04-W05 · complete · [What can the witnesses see?](https://paullenz.github.io/art/#course/y2w05) · d1c44e1 verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
 - Y2-T04-W06 · complete · [Who gets to hold the brush?](https://paullenz.github.io/art/#course/y2w06) · 750b44e verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
 - Y2-T04-W07 · complete · [Can you put a saint on a ship?](https://paullenz.github.io/art/#course/y2w07) · 66664ac verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
-- Y2-T04-W08 · Cristóbal de Villalpando and sacred painting in New Spain · in progress · claim 66664ac-d98ac.
+- C01 · complete · independent catalogue verified at 6cac6e9. See CATALOGUE-PLAN.md.
+- C02 · Early Netherlandish workshops · in progress · claim 32f15bea-c02-49a6.
+- C03 · Italian workshop connections · queued.
+- Y2-T04-W08 · deferred before development for catalogue expansion. Reassess New Spain and Villalpando from catalogue evidence after C03.

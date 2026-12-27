@@ -2,9 +2,19 @@
 
 Independent of the teaching sequence. Review the artist index, names with external references only, workshop and family links, geography and media. A person mentioned in a text may be a patron, a writer or a disputed attribution. Check the role before adding a profile.
 
+## Editorial order
+
+The catalogue determines the choice of artists and objects for teaching. Research artists independently of the weekly syllabus. Default cycle: two catalogue batches followed by one week. Follow the shared claim in COURSE-PLAN.md and preserve the place in this cycle across runs. Revisit published comparisons, readings and essays after each expansion where the evidence warrants it. Preserve notes, questions with saved answers, marks, assessment weights and routes.
+
+## Catalogue ledger
+
+- C01 · complete · 6cac6e9 verified live · 46 profiles before the addition of Zurbarán.
+- C02 · early Netherlandish workshops · in progress, see shared claim.
+- C03 · Italian workshop connections · queued before the next teaching week.
+
 ## Coverage review
 
-The first 42 profiles include strong Italian Renaissance coverage and six northern artists through Bosch, but leave major gaps in sixteenth-century northern painting and printmaking. The list below is selective. Entries are research priorities, not claims that every name marks a securely identified body of work.
+The first 42 profiles include strong Italian Renaissance coverage and six northern artists through Bosch, but leave major gaps in sixteenth-century northern painting and printmaking. The opening gap list is a starting point. Extend it by region, period, medium and the availability of reliable object records. Entries are research priorities, not claims that every name marks a securely identified body of work.
 
 - C01 · Bruegel the Elder, Dürer, Holbein the Younger and Fra Filippo Lippi · four profiles and five works. Connect Bosch to Antwerp printmaking, distinguish Bruegel generations, extend European print and portrait coverage and restore Botticelli’s teacher.
 - C02 · Early Netherlandish workshops · Robert Campin and the Master of Flémalle problem, Petrus Christus, Gerard David, Quentin Massys.
@@ -15,3 +25,13 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C07 · Earlier foundations · Nicola and Giovanni Pisano, Pietro Cavallini, Taddeo Gaddi, the Limbourg brothers and the attribution of collaborative work.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
+
+## Broader coverage
+
+Maintain two parallel research lists. One fills gaps in periods already represented. The other builds collections beyond the current teaching frontier. Select from both over time. Before choosing a new teaching topic, compare candidates across the catalogue and identify the primary works and disagreement that make the choice worthwhile.
+
+- Expand earlier art and architecture across ancient Mediterranean, African, Asian, American, Islamic, Byzantine and medieval traditions. Include documented workshops and named makers. Treat unknown makers and contested attributions explicitly.
+- Survey the seventeenth century across the Dutch Republic, Flanders, Spain, Portugal, Italy, France, Britain, the Americas, Ottoman, Safavid and Mughal courts, Africa, China, Korea and Japan. Include print, textile, ceramic, metalwork and architectural practice alongside painting.
+- Build eighteenth- and nineteenth-century coverage including academies, colonial and Indigenous production, abolition, photography, popular print, design and sculpture. Follow local institutions and maker networks as well as international movements.
+- Extend through twentieth-century and contemporary work globally, including film, installation, performance, conceptual, digital and community practices. Where reproduction is restricted, link to authorised collection views. Rights availability must not determine who merits study.
+- In every period look for women, underrepresented and displaced makers, collaborators, teachers, rivals and less prominent artists. Check names, aliases, dates, cultural contexts and variant attributions. Deepen sparse profiles and attach several rights-cleared works where possible.
