@@ -9,13 +9,31 @@ function sourceLink(url,title){
  if(!/^https?:\/\//.test(url))return htmlText(title)
  return outside(htmlText(url),htmlText(title))
 }
+// Interpret problem dates separately from the unchanged source records.
+const archiveRevisions={
+ Q860569:{year:'1490',dateLabel:'Founded 1135 · c. 1490 commission for the chapter house and great cloister with Amadeo. The great cloister was demolished. This view shows the complex.',qualified:true,dateSources:[['Politecnico di Milano · building phases','https://re.public.polimi.it/retrieve/e7181bc3-c5ea-4d51-bda6-5af77c508549/2022_Architettura%20di%20Egizio%20Nichelli.pdf#page=47'],['Chiaravalle Abbey · surviving buildings','https://abbaziadichiaravalle.it/abbazia/']]},
+ Q1814304:{year:'1500',dateLabel:'Early 16th century · design disputed between Bramante, Antonio da Sangallo the Younger and Baldassarre Peruzzi',qualified:true,dateSources:[['Roma Capitale · building and attribution','https://turismoroma.it/it/luoghi/chiesa-di-san-giovanni-oleo']]},
+ Q1450935:{year:'1515',dateLabel:'1514–17 · room campaign under Raphael with workshop participation. The coronation took place in 800.',qualified:true,dateSources:[['Vatican Museums · the event','https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/incoronazione-di-carlo-magno.html'],['Vatican Museums · workshop and dates','https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-dell-incendio-di-borgo/stanza-dell-incendio-di-borgo.html']]}
+}
+function archiveEntry(w,a){
+ const row={...w,...archiveRevisions[w.id],artist:a.title,aid:a.id}
+ const modern=/P\.1947\.Lf\.41\b/i.test(w.file)
+ if(modern||/\bcopy after\b/i.test(w.file)){
+   row.qualified=true
+   row.copyNotice=modern?'Courtauld P.1947.Lf.41 · modern copy series after Botticelli':'Commons filename identifies a copy after '+a.title+' · verify the maker at source'
+ }
+ return row
+}
+function archiveQualification(w){
+ return w.copyNotice?' · '+htmlText(w.copyNotice):w.qualified?' · Qualified attribution':''
+}
 function archiveFor(a){
  if(a.noArchive)return Promise.resolve([])
  if(!catalogueCache.has(a.id)){
   const task=fetch('commons/'+a.id+'.json'+(a.id==='a2'?'?v=q01':'')).then(r=>{
    if(!r.ok)throw Error('Catalogue unavailable')
    return r.json()
-  }).then(data=>data.works.map(w=>({...w,artist:a.title,aid:a.id})))
+  }).then(data=>data.works.map(w=>archiveEntry(w,a)))
   catalogueCache.set(a.id,task)
   task.catch(()=>catalogueCache.delete(a.id))
  }
@@ -29,7 +47,7 @@ function archiveShell(id,standalone=false){
  <div class="row">
  <input type="search" aria-label="Search the wider collection" placeholder="Search titles, museums or artists">
  <select aria-label="Filter by type"><option value="">All types</option></select>
- <select aria-label="Filter by catalogue status"><option value="">All records</option><option value="period">Dated 1250–1600</option><option value="outside">Outside 1250–1600</option><option value="undated">Undated</option><option value="qualified">Qualified attribution</option><option value="source">Source only</option></select>
+ <select aria-label="Filter by catalogue status"><option value="">All records</option><option value="period">Dated 1250–1600</option><option value="outside">Outside 1250–1600</option><option value="undated">Undated</option><option value="copy">Possible copies</option><option value="qualified">Qualified attribution</option><option value="source">Source only</option></select>
  <select aria-label="Order the catalogue"><option value="date">By date</option><option value="title">By title</option><option value="museum">By collection</option></select>
  </div>
  <div class="row"><span role="status" class="archive-count">Loading catalogue…</span>
@@ -74,7 +92,7 @@ function viewLarge(list,start){
   pic.src=w.large||w.thumb
   scale=1
   viewer.scrollTo(0,0)
-  caption.innerHTML=`<b>${index+1} / ${list.length}</b> · ${htmlText(w.artist)} · ${sourceLink(w.source,w.title)}${' · '+htmlText(archiveDate(w))}${w.qualified?' · Qualified attribution':''}<br>${htmlText(w.by)} · ${sourceLink(w.license||w.source,w.lic)}${heritageNotice(heritageFiles.has(w.file))}`
+  caption.innerHTML=`<b>${index+1} / ${list.length}</b> · ${htmlText(w.artist)} · ${sourceLink(w.source,w.title)}${' · '+htmlText(archiveDate(w))}${archiveQualification(w)}<br>${htmlText(w.by)} · ${sourceLink(w.license||w.source,w.lic)}${heritageNotice(heritageFiles.has(w.file))}`
  }
  function key(e){
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
@@ -106,6 +124,7 @@ function archivePeriod(w){
  return +w.year>=1250 && +w.year<=1600?'period':'outside'
 }
 function archiveMatches(w,key){
+ if(key==='copy')return !!w.copyNotice
  if(key==='qualified')return w.qualified
  if(key==='source')return !archiveImageAllowed(w)
  return !key||archivePeriod(w)===key
@@ -122,7 +141,7 @@ function archiveCard(w,list,index){
  const detail=[archiveDate(w),w.kind,w.museum].filter(Boolean).map(htmlText).join(' · ')
  const permitted=archiveImageAllowed(w)
  card.innerHTML=`${permitted?`<button class="art-open" aria-label="Enlarge ${title}"><img loading="lazy" decoding="async" alt="${title}"></button>`:`<div class="art-fallback"><p>Image rights require review.</p>${sourceLink(w.source,'View at source ↗')}</div>`}
- <small>${link(w.aid,w.artist)}${w.qualified?' · Qualified attribution':''}</small>
+ <small>${link(w.aid,w.artist)}${archiveQualification(w)}</small>
  <h3>${title}</h3><p class="hint">${detail}</p>
  <div class="credit">${sourceLink(w.source,'Original on Commons')}${heritageNotice(heritageFiles.has(w.file))}${w.id?' · '+sourceLink('https://www.wikidata.org/wiki/'+w.id,'Object record'):''}</div>
  ${w.dateSources?'<p class="hint">'+w.dateSources.map(([title,url])=>sourceLink(url,title)).join(' · ')+'</p>':''}
@@ -170,7 +189,7 @@ async function loadArchive(a){
  }
  function filterRecords(){
   const words=norm(query.value.trim()).split(/\s+/)
-  results=rows.filter(w=>archiveMatches(w,statusFilter.value)&&(!kind.value||kind.value===w.kind)&&words.every(s=>norm([w.artist,w.title,w.museum,w.year,w.kind,w.file].join(' ')).includes(s)))
+  results=rows.filter(w=>archiveMatches(w,statusFilter.value)&&(!kind.value||kind.value===w.kind)&&words.every(s=>norm([w.artist,w.title,w.museum,w.year,w.dateLabel,w.copyNotice,w.kind,w.file].join(' ')).includes(s)))
   const value=w=>order.value==='date'?(w.year||'9999'):(w[order.value]||'￿')
   results.sort((a,b)=>value(a).localeCompare(value(b))||a.title.localeCompare(b.title))
   shown=0;grid.replaceChildren();more()
