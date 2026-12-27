@@ -128,4 +128,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - Y2-T05-W02 · complete · [What was a painter’s name worth?](https://paullenz.github.io/art/#course/y2w10) · 0099a8f verified live. Chromium 320/390/1280 px, 34 weeks, zoom, tutorial, readings, objects, fieldwork, notes and export passed.
 - C13 · complete · [Dutch Republic](https://paullenz.github.io/art/#a84) · 82e4115 verified live. Chromium 320/390/1280 px, region and notes passed.
 - C17 · complete · [Antwerp and Haarlem](https://paullenz.github.io/art/#a89) · 7511132 verified live. Chromium 320/390/1280 px, regional discovery, image loading and saved notes passed.
-- Y2-T05-W03 · in progress · claim 75111326-7bd4059e. Peeters and Heda, signatures at the table.
+- Y2-T05-W03 · complete · [Whose name is on the knife?](https://paullenz.github.io/art/#course/y2w11) · 9334047 verified live. Chromium 320/390/1280 px, 35 weeks, object links, zoom, tutorial, reading returns, visits, notes and export passed.
+- Next · C18, C19, Y2-T05-W04. Western Europe only. No active claim. Check deployment before claiming C18.
