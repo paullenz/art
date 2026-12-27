@@ -64,6 +64,60 @@ function saveCourse(){
  try{localStorage.setItem(key,JSON.stringify(progress));if(msg)msg.textContent='Saved in this browser.'}
  catch{if(msg)msg.textContent='Browser storage unavailable or full. Download your notes before leaving.'}
 }
+const galleryTasks={
+ "2": [
+  [
+   "2_6",
+   "2_7"
+  ],
+  "Compare the two encounters in profile. Which details would a witness inside the crowd struggle to see?"
+ ],
+ "3": [
+  [
+   "0_4",
+   "2_5",
+   "5_4"
+  ],
+  "Use the pre-flood photograph, the shortened cross and the painted removal of a body to distinguish three reasons why something might be missing."
+ ],
+ "5": [
+  [
+   "0_9",
+   "1_2"
+  ],
+  "Estimate what will still be visible two metres away. How do the frame and the surface change your answer?"
+ ],
+ "6": [
+  [
+   "4_2",
+   "4_4"
+  ],
+  "Follow Ambrogio from a single lap to a crowded throne. Who can approach the child in each picture?"
+ ],
+ "7": [
+  [
+   "3_7",
+   "4_10",
+   "4_11",
+   "4_1"
+  ],
+  "Walk from the council chamber to the room of the Nine. Compare a sign of protection with a sign of coercion. Could the same object serve both purposes?"
+ ],
+ "8": [
+  [
+   "3_6",
+   "3_2",
+   "5_8"
+  ],
+  "Rank the evidence for a date. Separate a signature on a frame, a reconstruction of missing wings and a dated commission."
+ ]
+}
+function galleryTask(n){
+ const task=galleryTasks[n]
+ if(!task)return ''
+ const [ids,question]=task
+ return '<details class="courseBox"><summary>Gallery seminar · '+guidedWorks[ids[0]].label+'</summary><p>'+question+'</p><ol>'+ids.map(id=>'<li>'+link(id,W[id].title+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>'
+}
 function exportCourse(){
  const lessons=syllabus.map((w,i)=>{
  const d=state(i+1)
@@ -203,7 +257,7 @@ function week(n){
  <a class="more" href="#compare/${w.pair.join('/')}">Open both works with shared zoom →</a>
  
  ${n===11?'<p><a href="#8_5">See the later Abraham panel →</a> Find two episodes sharing its square field. Explain why it would make poor evidence for the jury’s decision.</p>':''}
- ${setReading(n,n-1)}${further(n)}
+ ${galleryTask(n)}${setReading(n,n-1)}${further(n)}
  <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
  <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
  ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
@@ -268,7 +322,7 @@ return {
  return
  }
  const n=progress.last,w=syllabus[n-1]
- if(w&&(w.readings.includes(page)||w.pair.includes(page)||(n===2&&page==="1_6")||(n===22&&(page==='29_12'||(page==='compare'&&l==='29_3'&&r==='29_12')))||(n===23&&state(23).exam?.end&&page===state(23).exam.id)||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
+ if(w&&(w.readings.includes(page)||w.pair.includes(page)||galleryTasks[n]?.[0].includes(page)||(n===2&&page==="1_6")||(n===22&&(page==='29_12'||(page==='compare'&&l==='29_3'&&r==='29_12')))||(n===23&&state(23).exam?.end&&page===state(23).exam.id)||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
  }
 }
 })()

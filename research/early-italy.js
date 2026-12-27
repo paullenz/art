@@ -91,11 +91,11 @@ Return to Duccio’s London Annunciation. Both painters put an upright between s
  objectFiles['4_5'][1]='Tempera on panel · 130 × 152 cm'
 })()
 
-function italianReading(id,study){
- const order=Object.keys(earlyItaly), pos=order.indexOf(id)
+function guidedReading(id,study){
+ const order=Object.keys(study.group), pos=order.indexOf(id)
  const cite=p=>p.replace(/\[(\d+)\]/g,(_,n)=>'<a class="more" target="_blank" rel="noopener" href="'+study.refs[n-1][1]+'" title="'+study.refs[n-1][0]+'">['+n+']</a>')
  const nav=(i,label)=>order[i]?link(order[i],label+' · '+W[order[i]].title):''
- return '<div class="italianReading"><small>Early Italy · '+(pos+1)+' of '+order.length+'</small><h2>'+study.heading+'</h2>'+
+ return '<div class="italianReading"><small>'+study.label+' · '+(pos+1)+' of '+order.length+'</small><h2>'+study.heading+'</h2>'+
  study.paragraphs.map(p=>'<p>'+cite(p)+'</p>').join('')+
  '<details class="links"><summary>Sources and further reading</summary><ol>'+study.refs.map(([label,url])=>'<li>'+outside(url,label)+'</li>').join('')+'</ol></details>'+
  '<p class="links">'+[nav(pos-1,'← Previous'),nav(pos+1,'Next →')].filter(Boolean).join('<br>')+'</p></div>'
