@@ -110,6 +110,15 @@ const galleryTasks={
    "5_8"
   ],
   "Rank the evidence for a date. Separate a signature on a frame, a reconstruction of missing wings and a dated commission."
+ ],
+ "4": [
+  [
+   "6_10",
+   "6_11",
+   "6_15",
+   "6_16"
+  ],
+  "Find the front of the lost cross. What evidence would persuade you to move one place around the pier?"
  ]
 }
 function galleryTask(n){
