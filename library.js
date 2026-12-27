@@ -49,8 +49,7 @@ const library={
     "In the arrest of Christ, isolate the heads along the skyline. Almost all are seen in fragments. We supply bodies for them and so invent a much larger crowd than the painter has actually had to accommodate. Farther down, Peter slices off an ear while the central pair remain almost motionless. One square of plaster can contain several speeds of action.",
     "Giotto makes an equally subtle calculation in the fictive marble dado below the stories. Virtues and Vices masquerade as stone figures along the two walls. At the end of the walk, the Last Judgement gives their opposition a destination. It is possible to read the chapel horizontally as a history, across the nave as a set of correspondences, or bodily as a route towards a decision.",
     "#The itinerant employer",
-    "For the Bardi chapel at Santa Croce, the story was the life of Francis. The renunciation of worldly goods must have carried a particular charge in a chapel belonging to a banking family. In another chapel the Peruzzi celebrated the two Saint Johns. Damage to the more fragile dry painting in the Peruzzi cycle makes comparison between the two commissions exceptionally treacherous.",
-    "Robert of Anjou brought Giotto to Naples. Florence subsequently placed him in charge of cathedral works. A painter with obligations on that scale needed people who could carry a design through without constant supervision. Taddeo Gaddi carried Giotto’s practice into another generation. Cennino Cennini, who learned from Taddeo’s son Agnolo, would later make this chain of instruction part of the authority of his own handbook."
+    "For the Bardi chapel at Santa Croce, the story was the life of Francis. The renunciation of worldly goods must have carried a particular charge in a chapel belonging to a banking family. In another chapel the Peruzzi celebrated the two Saint Johns. Damage to the more fragile dry painting in the Peruzzi cycle makes comparison between the two commissions exceptionally treacherous."
    ],
    "refs": [
     "2.0",
@@ -248,12 +247,9 @@ const library={
   "a12": {
    "lines": [
     "#What a duke bought with a salary",
-    "Before entering Burgundian service Jan worked for John of Bavaria at The Hague. In 1425 Philip the Good took him into his household. The difference between paying for an altarpiece and retaining a painter became particularly clear when the duke sent an embassy to negotiate his marriage to Isabella of Portugal. Jan went with it. The bride’s appearance was information Philip wanted from a source he trusted.",
     "In 1435 the duke intervened when his financial officers proved reluctant to pay Jan at the rate he had authorised. Philip’s argument was essentially about the difficulty of replacing him. For all the romance of the artist at court, a well-timed letter to the accounts department was still necessary.",
     "#The people who paid for Ghent",
-    "!12_2",
     "The great altarpiece was made for the chapel of Joos Vijd and Elisabeth Borluut in the church then dedicated to Saint John, now Saint Bavo’s Cathedral. Close the wings. Husband and wife kneel outside two painted stone saints. Their flesh has colour. The saints, to whom worshippers might have attributed a much greater degree of spiritual life, appear to be made of inert grey matter. Open the doors and the distinction between the living and the represented has to be thought through all over again.",
-    "An inscription credits Hubert with beginning the work and Jan with finishing it. Hubert died in 1426. Scholars have spent generations trying to draw a line through the object at the point where one brother’s labour ends. Examination beneath the surface has made the process of revision increasingly visible. A change of plan, however, need not mean a change of painter.",
     "#A chancellor at prayer",
     "Nicolas Rolin, Philip’s chancellor, kneels in another painting now in the Louvre. Across a stretch of expensive pavement the Virgin presents the child to him. Through the openings behind them a river runs through a city so extensive that the temptation is to abandon the principal figures and go sightseeing.",
     "Rolin and his wife Guigone de Salins subsequently founded a hospital at Beaune. Rogier van der Weyden painted its Last Judgement. Follow the money from one picture to the other. A privileged individual has secured a private audience with Christ in one. In the other, the patients in a charitable institution confront the prospect of an audience every human being must eventually attend."
@@ -341,10 +337,8 @@ const library={
   },
   "a17": {
    "lines": [
-    "#The pupil who taught his teacher’s son",
-    "Fra Filippo Lippi gave the young Botticelli access to a particular kind of Florentine beauty. Look for the high forehead, the fine veil and the bending of a neck that allows a mother to contemplate her child without disturbing the clarity of her profile. When Filippo died, his son Filippino was still a boy. In 1472 the younger Lippi is recorded in Botticelli’s circle. A set of habits passed from father to son by way of a former pupil.",
+    "#Fortitude among the Virtues",
     "In 1470 an unusually public opportunity had come Botticelli’s way. The brothers Pollaiuolo were responsible for a series of Virtues for the commercial tribunal. Botticelli got to paint Fortitude. Imagine having your work permanently hung next to six opportunities for a client to decide he preferred somebody else.",
-    "!17_5",
     "#Buying a place among the kings",
     "Gaspare di Zanobi del Lama, a businessman with a chapel in Santa Maria Novella, commissioned an Adoration crowded with distinguished Florentines. The old man kneeling nearest the child is generally identified as Cosimo de’ Medici, already dead when the picture was painted. Other identifications are less secure. Near the edge, a man in a striking ochre cloak looks directly at us. Tradition recognises the painter himself.",
     "The important transaction here is remarkably easy to miss. A client outside the Medici family paid to associate himself with its prestige. The presence of a Medici face is a poor guide to whose money changed hands.",
@@ -404,16 +398,11 @@ const library={
   },
   "a20": {
    "lines": [
-    "#The work that vanished after the wedding",
-    "One of the largest employers of artistic labour in the Burgundian Netherlands was the temporary celebration. For the wedding of Charles the Bold and Margaret of York in Bruges in 1468, Hugo was among the artists employed on decorations. Imagine trying to reconstruct a modern theatre designer’s career from a handful of surviving portraits. The balance of what we possess can be just as misleading here.",
+    "#Two ways of reaching Italy",
     "In Ghent, Joos van Wassenhove stood surety for Hugo when he entered the guild. Joos later worked in Italy, where he is generally identified with the painter called Justus of Ghent at Urbino. One colleague crossed the Alps in person. Hugo’s most consequential journey to Italy was made by three large pieces of painted furniture.",
     "#Two scales of attention",
     "On the near side of the Nativity, flowers stand in a glass and a decorated ceramic vessel. Behind them a sheaf of wheat lies on the ground. In front of this picture the priest would handle bread during Mass. You do not need a dictionary of flower symbolism to see how effectively a bundle of grain can join the activity in the church to the body of the child.",
-    "Behind the angels, the shepherds have arrived at different stages of comprehension. One still seems to be finding a place from which to see. In Florence, look at the shepherds in Ghirlandaio’s 1485 Adoration in the Sassetti Chapel. The interval between the arrival of the Portinari panels and this response is remarkably short. The suggestion of influence rests on a visible resemblance, a route of access and a workable date.",
-    "!20_2",
-    "#The testimony of a fellow brother",
-    "At the Red Cloister, Gaspar Ofhuys remembered a celebrated colleague permitted certain privileges and visited by important people. He also described the alarming return journey on which Hugo became convinced of his damnation. Music was tried as a means of calming him. The chronicler had his own views about pride, privilege and the proper ordering of religious life.",
-    "In the Death of the Virgin every apostle seems to have a different understanding of what is happening. Resist the temptation to turn those expressions into symptoms from the painter’s medical history. A great part of Hugo’s craft was his ability to give other people convincingly different minds."
+    "Behind the angels, the shepherds have arrived at different stages of comprehension. One still seems to be finding a place from which to see. In Florence, look at the shepherds in Ghirlandaio’s 1485 Adoration in the Sassetti Chapel. The interval between the arrival of the Portinari panels and this response is remarkably short. The suggestion of influence rests on a visible resemblance, a route of access and a workable date."
    ],
    "refs": [
     "20.0",
@@ -425,16 +414,10 @@ const library={
   },
   "a21": {
    "lines": [
-    "#The most respectable man in the room",
-    "Bosch’s grandfather, father and uncles belonged to a family of painters. His father Anthonius provides a plausible setting for his training. The town records are rather better at locating property and family transactions than at telling us who taught a boy to paint an owl. His marriage to Aleid van de Meervenne brought him into a prosperous household.",
-    "The Brotherhood of Our Lady maintained a richly furnished chapel in the church of Saint John. Bosch became one of its sworn members. The records place him among clergy and prominent townsmen, attending meals and taking part in the decisions of an organisation that employed artists. Anyone seeking a secret sect to explain his imagery must reckon with the unusually good evidence for his participation in public religious life.",
     "#The outside of the world",
     "Close the Garden. A fragile sphere floats in darkness. The earth is still in the process of being made. The near absence of colour on the exterior is familiar from other folding pictures. What is extraordinary is the scale of the change when the panels open. From a position somewhere outside creation we have plunged straight into its most crowded recesses.",
-    "!21_1",
-    "In the drawing of an owl’s nest, follow the pen around the broken tree. Some marks describe the way wood splits along the grain. A few inches away, similar marks turn into feathers. Bosch’s monsters often depend on precisely this capacity to find the point at which one recognisable texture can become another.",
     "#Which patron?",
     "Philip the Handsome ordered a Last Judgement from Bosch in 1504. That gives us an exceptionally valuable piece of evidence for his standing at court. It does not securely identify a particular surviving triptych. For the Garden we have a different sort of evidence. Antonio de Beatis described the astonishing things he had seen in the Nassau palace in Brussels in 1517. Knowing where a picture hung a year after its maker died is a considerable advance on knowing nothing. It still leaves open who first asked for it.",
-    "!21_4",
     "The Temptation of Saint Anthony offers a useful control. Here there is a central religious problem with a long textual history. Find Anthony among the competing attractions. The effort it takes to keep looking at the saint while everything else solicits attention is a small practical experience of his predicament."
    ],
    "refs": [
