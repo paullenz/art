@@ -194,6 +194,15 @@ const galleryTasks={
    "17_13"
   ],
   "Prepare four museum labels of one sentence each. Attach a person’s name to an inscription, a documented location, a proposed likeness or a visual pun only where the evidence permits. Which name would you omit from a short label?"
+ ],
+ "22": [
+  [
+   "18_11",
+   "18_8",
+   "18_3",
+   "18_10"
+  ],
+  "Choose a patch of light that crosses from a body to its setting, or seems to. Describe it using edges and changes in colour. What does a comparison with the other panels allow you to say about technique, and what would require technical examination?"
  ]
 }
 function galleryTask(n){
