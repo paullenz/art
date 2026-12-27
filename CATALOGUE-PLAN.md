@@ -46,7 +46,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-01 · complete · 5dbe72a and 8ba304c verified live. Dürer and Bruegel, a42–43, t58–59. Mobile/desktop checked, six reading return links repaired.
 
 - P1600-02a · complete · 69ae195 verified live. Holbein a44, 3,003 chapter prose words, six new Met OA works (seven curated records overall), updated events and connections.
-- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. P1600-E01 complete · c8864d5 verified live · t58/t59 3,623/3,874 chapter prose words, new independent movement/history depth, six existing Year One reading pathways preserved. P1600-02c complete · 81f97fe verified live · Grünewald expanded to 3,550 chapter prose words, nine curated records (eight added), 380 total. Gallery plan and [rights audit](IMAGE-RIGHTS-AUDIT.md) added; 843 unverified archive images source-link-only, two curated photo credits corrected. Active claim P1600-02d1 · manual · Upper Rhine printmaking, Schongauer and Baldung (27 December 2026). Automated development stays paused. Next P1600-02d German network.
+- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. P1600-E01 complete · c8864d5 verified live · t58/t59 3,623/3,874 chapter prose words, new independent movement/history depth, six existing Year One reading pathways preserved. P1600-02c complete · 81f97fe verified live · Grünewald expanded to 3,550 chapter prose words, nine curated records (eight added), 380 total. Gallery plan and [rights audit](IMAGE-RIGHTS-AUDIT.md) added; 843 unverified archive images source-link-only, two curated photo credits corrected. 
+- P1600-02d1 · 12749a2 verified live · [Schongauer](https://paullenz.github.io/art/#a135) and [Baldung](https://paullenz.github.io/art/#a136), 1,195 and 1,247 chapter prose words. Six Met Open Access prints, 137 artists and 386 curated records. Year One optional reading and return paths for Weeks 15 and 19. Chromium 320/390/1280px. Safari untested. No active claim. Automated development stays paused. Next P1600-02d2 Burgkmair and Altdorfer.
 
 ## Pre-1600 consolidation coverage matrix
 
@@ -58,9 +59,11 @@ Prose word counts from chapter paragraphs (excludes headings, opening synopsis, 
 | German lands, 1490s–1520s | Dürer (a43), print and painting | 2304 | 1 | No | Curate painting, woodcuts and engravings, distinguish editions |
 | Upper Rhine and England, 1515–1543 | Holbein (a44), painting, drawing, print design | 3003 | 7 | No | Add drawing archive and documented family portrait, specialist catalogue of royal copies; authorised links supplied meanwhile |
 | Saxony, 1500–1553 | Cranach (a65), painting and print | 3030 | 9 | No | P1600-02b complete; curate Law and Grace versions and attributions, expand archive and independent family profiles |
+| Upper Rhine, 1400s | Martin Schongauer (a135), engraving and painting | 1195 | 3 | No | Add Colmar panel and Breisach murals. |
+| Upper Rhine, 1500s | Hans Baldung Grien (a136), woodcut and painting | 1247 | 3 | No | Add Freiburg altar and drawings for glass. |
 | Upper Rhine, early 1500s | Grünewald (a66), painting | 3550 | 9 | No | Three Isenheim configurations, Heller wings, related works. Expand drawing archive, Karlsruhe works, and Niclaus of Haguenau profile. |
 
-German network gaps for P1600-02d and successors: Schongauer, Burgkmair, Hans Baldung Grien, Altdorfer, Riemenschneider, Hans Holbein the Elder, Ambrosius Holbein, Hans and Lucas Cranach the Younger, Hans Lützelburger (block-cutting), Jörg Breu (audit existing IDs first). Extend other regions and media in P1600-03–06, retaining a dated record of coverage.
+German network gaps for P1600-02d and successors: Burgkmair, Altdorfer, Riemenschneider, Hans Holbein the Elder, Ambrosius Holbein, Hans and Lucas Cranach the Younger, Hans Lützelburger (block-cutting), Jörg Breu (audit existing IDs first). Extend other regions and media in P1600-03–06, retaining a dated record of coverage.
 
 ## Coverage review
 
