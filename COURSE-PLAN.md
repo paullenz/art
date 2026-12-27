@@ -113,4 +113,5 @@ For each new teaching week, audit the catalogue and add sourced artist profiles 
 - Y2-T04-W03 · complete · [Who gets the book?](https://paullenz.github.io/art/#course/y2w03) · e4713aa verified live. Chromium 320/390/1280 px, images, linked zoom, tutorial, saved work, export and Year One regressions passed. Set reading and return links checked for 27 weeks. Added Caravaggio, Artemisia Gentileschi and Bichitr (38 profiles), two movements and three history readings.
 - Y2-T04-W04 · complete · [Whose hands raised the cross?](https://paullenz.github.io/art/#course/y2w04) · ad4552f verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
 - Y2-T04-W05 · complete · [What can the witnesses see?](https://paullenz.github.io/art/#course/y2w05) · d1c44e1 verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
-- Y2-T04-W06 · Velázquez, the court and the labour of portraiture · in progress · claim d1c44e1-72b19.
+- Y2-T04-W06 · complete · [Who gets to hold the brush?](https://paullenz.github.io/art/#course/y2w06) · 750b44e verified live. Chromium 320/390/1280 px, zoom, tutorial, saved work, export and readings passed.
+- Y2-T04-W07 · Zurbarán, devotion and the Atlantic trade in paintings · next.
