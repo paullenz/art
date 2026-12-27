@@ -123,4 +123,4 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C04 · complete · [Venice](https://paullenz.github.io/art/#a61) · 68459a8 verified live. Four artists, seven works. Chromium 320/390/1280 px, notes and navigation passed.
 - C05 · complete · [Northern courts and markets](https://paullenz.github.io/art/#a65) · 99b0f24 verified live. Chromium 320/390/1280 px, discovery and notes passed.
 - Y2-T05-W01 · complete · [Would you buy the same print twice?](https://paullenz.github.io/art/#course/y2w09) · 73dbc22 verified live. Chromium 320/390/1280 px, 33 weeks, board, zoom, tutorial, reading returns, notes, export and visits passed.
-- Next · C06, C07, Y2-T05-W02. No active claim. Check deployment before claiming C06.
+- C06 · International courts and workshops · in progress · claim 9972d209-03b9786a. Then C07 and Y2-T05-W02.

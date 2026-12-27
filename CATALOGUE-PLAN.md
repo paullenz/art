@@ -15,6 +15,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C04 · complete · 68459a8 verified live. Jacopo and Gentile Bellini, Antonello and Carpaccio. 65 artists, 216 works.
 - C05 · complete · 99b0f24 verified live. Cranach, Grünewald, Lucas, Van Hemessen, both Brueghel brothers and Rembrandt. 72 artists, 229 records.
 - Y2-T05-W01 · complete · 73dbc22 verified live. Rembrandt, Dutch Baroque printmaking and copper plate ownership. Next C06 then C07 before Y2-T05-W02.
+- C06 · in progress, see shared claim. Then C07 and Y2-T05-W02.
 
 ## Coverage review
 
