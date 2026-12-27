@@ -20,6 +20,7 @@ const extensions={
  19:['a50','Massys translated a grotesque head into a social exchange. What does this alternative use of facial expression expose about your reading of Leonardo’s company at supper?'],
  21:['a42','Follow the signed drawing into the engraving Big Fish Eat Little Fish. If Bosch’s name could sell an image he never drew, what is a Bosch-like monster evidence for?'],
  22:['a44','Compare the two viewing positions required by Holbein with your experience of Venetian surfaces. What does moving cost you in each case?'],
+ 23:['a66','Compare all three configurations of the Isenheim Altarpiece. What changes in its liturgical function, and what does the modern reconstruction allow you to infer about the experience of a sixteenth-century spectator?'],
  24:['a65','For an independent attribution study, distinguish the workshop, patron and individual painter in Cranach’s Saint Maurice and the Luther portraits. Compare the archive’s evidence for the Uffizi portrait of the elder painter.']
 }
  const anchors={

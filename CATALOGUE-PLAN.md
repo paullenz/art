@@ -46,7 +46,7 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - P1600-01 · complete · 5dbe72a and 8ba304c verified live. Dürer and Bruegel, a42–43, t58–59. Mobile/desktop checked, six reading return links repaired.
 
 - P1600-02a · complete · 69ae195 verified live. Holbein a44, 3,003 chapter prose words, six new Met OA works (seven curated records overall), updated events and connections.
-- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. P1600-E01 complete · c8864d5 verified live · t58/t59 3,623/3,874 chapter prose words, new independent movement/history depth, six existing Year One reading pathways preserved. Active claim P1600-02c (manual, 2026-12-27) · Grünewald biography, Isenheim ensemble, collection records. Automated development remains paused.
+- P1600-02b · complete · 6963510 verified live. Cranach a65, 3,030 chapter prose words, nine curated records (six new Met OA), source links and Week 24 optional reading. P1600-E01 complete · c8864d5 verified live · t58/t59 3,623/3,874 chapter prose words, new independent movement/history depth, six existing Year One reading pathways preserved. Active claim P1600-02c (manual, 2026-12-27) · Grünewald expanded to 3,550 chapter prose words and nine curated records (eight new), 380 total. Images and metadata reviewed; [rights audit](IMAGE-RIGHTS-AUDIT.md). Awaiting live verification. Automated development remains paused.
 
 ## Pre-1600 consolidation coverage matrix
 
@@ -58,7 +58,7 @@ Prose word counts from chapter paragraphs (excludes headings, opening synopsis, 
 | German lands, 1490s–1520s | Dürer (a43), print and painting | 2304 | 1 | No | Curate painting, woodcuts and engravings, distinguish editions |
 | Upper Rhine and England, 1515–1543 | Holbein (a44), painting, drawing, print design | 3003 | 7 | No | Add drawing archive and documented family portrait, specialist catalogue of royal copies; authorised links supplied meanwhile |
 | Saxony, 1500–1553 | Cranach (a65), painting and print | 3030 | 9 | No | P1600-02b complete; curate Law and Grace versions and attributions, expand archive and independent family profiles |
-| Upper Rhine, early 1500s | Grünewald (a66), painting | 175 | 1 | No | P1600-02c biography, altarpiece reconstruction, related works |
+| Upper Rhine, early 1500s | Grünewald (a66), painting | 3550 | 9 | No | Three Isenheim configurations, Heller wings, related works. Expand drawing archive, Karlsruhe works, and Niclaus of Haguenau profile. |
 
 German network gaps for P1600-02d and successors: Schongauer, Burgkmair, Hans Baldung Grien, Altdorfer, Riemenschneider, Hans Holbein the Elder, Ambrosius Holbein, Hans and Lucas Cranach the Younger, Hans Lützelburger (block-cutting), Jörg Breu (audit existing IDs first). Extend other regions and media in P1600-03–06, retaining a dated record of coverage.
 

@@ -1,0 +1,3036 @@
+{
+  "date": "2026-12-27",
+  "scope": "source licence metadata, not exhaustive image-pixel or legal audit",
+  "commons": [
+    {
+      "id": "0_1",
+      "file": "File:Cimabue - Maestà di Santa Trinita - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Cimabue",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "0_4",
+      "file": "File:Cimabue 025.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Cimabue",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "0_9",
+      "file": "File:La Vierge et l'Enfant en majesté entourés de six anges - Cimabue - Musée du Louvre Peintures INV 254 ; MR 159.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Cimabue",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "1_6",
+      "file": "File:Duccio - Rucellai Madonna.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gleb Simonov",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "1_1",
+      "file": "File:Duccio di Buoninsegna 036.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Duccio di Buoninsegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "1_2",
+      "file": "File:Duccio Di Buoninsegna - Madonna col Bambino.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Duccio di Buoninsegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "1_3",
+      "file": "File:Duccio di Buoninsegna, The Nativity with the Prophets Isaiah and Ezekiel, 1308-1311, NGA 10.jpg",
+      "license": "CC0",
+      "creatorCredit": "Duccio di Buoninsegna",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "1_9",
+      "file": "File:Duccio di Buoninsegna - Annunciation - WGA06752.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Duccio di Buoninsegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "1_10",
+      "file": "File:Duccio di Buoninsegna - Flight into Egypt - WGA06766.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Duccio di Buoninsegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "2_7",
+      "file": "File:Compianto sul Cristo morto.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gennadii Saus i Segura",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "2_6",
+      "file": "File:Giotto - Scrovegni - -31- - Kiss of Judas.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giotto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "2_10",
+      "file": "File:Giotto, 1267 Around-1337 - Maestà - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giotto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "2_5",
+      "file": "File:Giotto. the-crucifix-1310-17. 430х303 cm. Rimini, Tempio Malatestiano.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giotto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "3_1",
+      "file": "File:Simone Martini — Annunciation with St. Margaret and St. Ansanus.jpg",
+      "license": "CC0",
+      "creatorCredit": "Gleb Simonov",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "3_7",
+      "file": "File:Simone Martini - Maestà - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Simone Martini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "3_6",
+      "file": "File:Simone Martini - Christ Discovered in the Temple - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Simone Martini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "3_2",
+      "file": "File:Simone Martini 068+069.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Simone Martini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "4_10",
+      "file": "File:Ambrogio Lorenzetti - Effects of Good Government in the city - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Ambrogio Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "4_11",
+      "file": "File:Ambrogio Lorenzetti - Effects of Good Government in the countryside - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Ambrogio Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "4_1",
+      "file": "File:Ambrogio Lorenzetti 020.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Ambrogio Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "4_5",
+      "file": "File:Ambrogio Lorenzetti Annunciation.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gleb Simonov",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "4_2",
+      "file": "File:Lorenzetti Amb. madonna-and-child-1319г.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Ambrogio Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "4_4",
+      "file": "File:Ambrogio lorenzetti, maestà di massa marittima.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Ambrogio Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "5_9",
+      "file": "File:Pietro Lorenzetti - The Birth of Mary - WGA13553.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pietro Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "5_2",
+      "file": "File:Assisi-frescoes-last-supper-3931 Lorenzetti Pietro.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Lorenzetti Pietro",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "5_4",
+      "file": "File:Pietro Lorenzetti - Deposition of Christ from the Cross - WGA13523.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pietro Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "5_8",
+      "file": "File:Tarlati-polyptych-Pietro Lorenzetti Pieve di santa Maria Arezzo.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pietro Lorenzetti",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "6_10",
+      "file": "File:Dijon - Puits de Moïse - 01.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Benjamin Smith",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "6_14",
+      "file": "File:Dijon - Puits de Moïse - 11-edit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Benjamin Smith , edited by  MenkinAlRire",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "6_11",
+      "file": "File:Dijon (Côte-d'Or) - Puits de Moïse - David.jpg",
+      "license": "CC BY-SA 2.0",
+      "creatorCredit": "Morio60",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "6_12",
+      "file": "File:Claus Sluter (1350-1406) Mozesput Champmol Daniël en Jesaja 23-10-2016 15-15-46.JPG",
+      "license": "Public domain",
+      "creatorCredit": "Claus Sluter",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "6_13",
+      "file": "File:Dijon - Puits de Moïse - 05-edit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "User:Benjamin Smith",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "6_15",
+      "file": "File:Dijon - Puits de Moïse - 04-edit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Benjamin Smith , edited by  MenkinAlRire",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "6_16",
+      "file": "File:Dijon (21) Puits de Moïse de la chartreuse de Champmol - Jérémie - 08-edit.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "User:GO69",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "7_1",
+      "file": "File:Cattedrale di Santa Maria del Fiore from Palazzo Vecchio (24622357503).jpg",
+      "license": "CC BY 2.0",
+      "creatorCredit": "bvi4092",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "7_6",
+      "file": "File:Florence, Piazza SS Annunziata with Ospedale degli Innocenti (1419-39) and part of SS Annunziata (1601).jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Armin Kleiner",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "7_4",
+      "file": "File:Filippo Brunelleschi, The Sacrifice of Isaac, 1401-2, Bargello, Florence.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Armin Kleiner",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "8_4",
+      "file": "File:AdamEveGhiberti.jpg",
+      "license": "CC BY-SA 2.5",
+      "creatorCredit": "No machine-readable author provided.  Thermos  assumed (based on copyright claims).",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "8_5",
+      "file": "File:Abraham (Gates of Paradise) 01.JPG",
+      "license": "CC BY 2.5",
+      "creatorCredit": "I,  Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "8_7",
+      "file": "File:15 Flagellazione.jpg",
+      "license": "CC BY 2.5",
+      "creatorCredit": "I,  Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "9_1",
+      "file": "File:Florence - David by Donatello.jpg",
+      "license": "CC BY-SA 2.0",
+      "creatorCredit": "Patrick A. Rodgers",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "9_8",
+      "file": "File:Donatello, David, 1408-9, 1416, Florence, Bargello.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Armin Kleiner",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "10_7",
+      "file": "File:Masaccio trinity.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Masaccio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "10_3",
+      "file": "File:The Tribute Money by Masaccio.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Masaccio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "10_5",
+      "file": "File:Masaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Masaccio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "10_1",
+      "file": "File:San Giovenale Masaccio.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Masaccio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "11_1",
+      "file": "File:Fra Angelico - Annunciation.jpg",
+      "license": "Public domain",
+      "creatorCredit": "",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "11_2",
+      "file": "File:Fra Angelico — San Marco Altarpiece.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gsimonov",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "11_8",
+      "file": "File:Fra Angelico 042 adjusted.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Fra Angelico",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "11_9",
+      "file": "File:Angelico, niccolina 12.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Fra Angelico",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "11_13",
+      "file": "File:Fra Angelico 073.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Fra Angelico",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "12_1",
+      "file": "File:Van Eyck - Arnolfini Portrait.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jan van Eyck",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "12_10",
+      "file": "File:Arnolfini Portrait 2.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jan van Eyck",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "12_2",
+      "file": "File:Ghent Altarpiece Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jan van Eyck    /  Presumably   Hubert van Eyck",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "12_0",
+      "file": "File:Jan van Eyck - Portrait of a Man (Self Portrait?) 1433.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jan van Eyck",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "12_3",
+      "file": "File:Jan van Eyck - Portrait of Margaret van Eyck (1439).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jan van Eyck",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "12_4",
+      "file": "File:Annunciation - Jan van Eyck - 1434 - NG Wash DC.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jan van Eyck",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "13_1",
+      "file": "File:Weyden Deposition.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Rogier van der Weyden",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "13_5",
+      "file": "File:Rogier van der Weyden - Portrait of a Lady - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Rogier van der Weyden",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "13_4",
+      "file": "File:Rogier van der Weyden - Beaune Altarpiece (1443).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Rogier van der Weyden",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "13_6",
+      "file": "File:Seven Sacraments Rogier.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Rogier van der Weyden",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "14_7",
+      "file": "File:Piero della Francesca - Baptism of Christ - WGA17595.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Piero della Francesca",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "14_1",
+      "file": "File:Resurrection.JPG",
+      "license": "Public domain",
+      "creatorCredit": "Piero della Francesca",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "14_4",
+      "file": "File:Piero della Francesca 046.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Piero della Francesca",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "14_9",
+      "file": "File:Madonna del parto piero della Francesca.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Piero della Francesca",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "15_4",
+      "file": "File:San Romano Battle (Paolo Uccello, London) 01.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Paolo Uccello",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "15_2",
+      "file": "File:Paolo Uccello Heiliger Georg und der Drachen 1 470.jpg",
+      "license": "Public domain",
+      "creatorCredit": "",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "15_1",
+      "file": "File:Paolo Uccello 044.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Paolo Uccello",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "15_6",
+      "file": "File:Paolo Uccello — The Decisive Attack of Micheletto Attendolo at San Romano.jpg",
+      "license": "CC0",
+      "creatorCredit": "Gsimonov",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "16_8",
+      "file": "File:Andrea Mantegna - The Lamentation over the Dead Christ - WGA13981.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Andrea Mantegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "16_5",
+      "file": "File:Sposi.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Andrea Mantegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "16_2",
+      "file": "File:Mantegna, Andrea - Agony in the Garden - National Gallery, London.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Andrea Mantegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "16_1",
+      "file": "File:Andrea Mantegna 014.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Andrea Mantegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "16_7",
+      "file": "File:Bacco - Mantegna, Andrea - Baccanale col tino -1470 ca.-.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Andrea Mantegna",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "17_13",
+      "file": "File:Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sandro Botticelli",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "17_12",
+      "file": "File:Botticelli-primavera.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sandro Botticelli",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "17_14",
+      "file": "File:Venus and Mars National Gallery.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sandro Botticelli",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "17_18",
+      "file": "File:Botticelli, annunciazione di cestello 02.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sandro Botticelli",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "17_5",
+      "file": "File:Zanobi-Altar.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sandro Botticelli",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "18_8",
+      "file": "File:Giovanni Bellini St Francis in Ecstasy.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giovanni Bellini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "18_10",
+      "file": "File:Giovanni Bellini — Holy Allegory.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gleb Simonov",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "18_2",
+      "file": "File:Giovanni Bellini - San Girolamo nel deserto.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giovanni Bellini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "18_3",
+      "file": "File:Giovanni Bellini - Christ Blessing - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giovanni Bellini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "19_1",
+      "file": "File:Das Jüngste Gericht (Memling).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hans Memling",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "19_4",
+      "file": "File:Hans Memling Passione.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hans Memling",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "19_7",
+      "file": "File:Hans Memling - Portrait of Tommaso di Folco Portinari (ca. 1470).jpg",
+      "license": "CC0",
+      "creatorCredit": "Hans Memling",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "19_8",
+      "file": "File:Hans Memmling - Maria Portinari (ca. 1470).jpg",
+      "license": "CC0",
+      "creatorCredit": "Hans Memling",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "20_4",
+      "file": "File:Hugo van der Goes - Portinari Triptych (c. 1477).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hugo van der Goes",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "20_5",
+      "file": "File:Hugo van der Goes - Triptyque Portinari - détail 1.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hugo van der Goes",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "20_2",
+      "file": "File:Hugo van der Goes - Death of the Virgin (c. 1475-1482).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hugo van der Goes",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "20_1",
+      "file": "File:Hugo van der Goes (Gand, 1440 circa – Auderghem, 1482) Altare Monforte - Adorazione dei Magi (1470 circa) - Tecnica olio su tavola Dimensioni 147×242 cm - Gemäldegalerie, Berlin.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hugo van der Goes",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "21_3",
+      "file": "File:The Garden of Earthly Delights by Bosch High Resolution.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hieronymus Bosch",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "21_5",
+      "file": "File:Hieronymus Bosch - The Garden of Earthly Delights - Hell.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hieronymus Bosch",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "21_1",
+      "file": "File:The Owl's Nest Bosch.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hieronymus Bosch",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "21_4",
+      "file": "File:Hieronymus Bosch - Triptych of Temptation of St Anthony - WGA2585.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hieronymus Bosch",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_10",
+      "file": "File:Leonardo Da Vinci - Vergine delle Rocce (Louvre).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_100",
+      "file": "File:The Last Supper - Leonardo Da Vinci - High Resolution 32x16.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_4",
+      "file": "File:Adoration of the Magi (Leonardo).jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Justin Benttinen",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_7",
+      "file": "File:Leonardo da Vinci - Ginevra de' Benci - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_13",
+      "file": "File:Da Vinci Vitruve Luc Viatour (cropped).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_6",
+      "file": "File:Paisagem do Arno - Leonardo da Vinci.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "23_1",
+      "file": "File:Verrocchio and Leonardo, Baptism of Christ, c1470-75, Uffizi.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Andrea del Verrocchio    /    Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "23_2",
+      "file": "File:David, Andrea del Verrocchio, ca. 1466-69, Bargello Florenz-01.jpg",
+      "license": "CC BY-SA 3.0",
+      "creatorCredit": "Rufus46",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "23_3",
+      "file": "File:Incredulità di san Tommaso di Andrea di Cione detto il Verrocchio,1.JPG",
+      "license": "CC BY-SA 3.0",
+      "creatorCredit": "Mongolo1984",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": "ita-mibac"
+    },
+    {
+      "id": "23_4",
+      "file": "File:Bartolomeo Colleoni by Andrea del Verrocchio.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Didier Descouens",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "24_1",
+      "file": "File:Entrega de las llaves a San Pedro (Perugino).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pietro Perugino",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "24_2",
+      "file": "File:Pietro Perugino cat66.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pietro Perugino",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "24_3",
+      "file": "File:Perugino Cambio Frescoes 721.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Luistxo",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "24_4",
+      "file": "File:Le Combat de l'Amour et de la Chasteté - Le Pérugin - Musée du Louvre Peintures INV 722 ; MR 401.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pietro Perugino",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "24_5",
+      "file": "File:Pietro Perugino cat19.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pietro Perugino",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "25_1",
+      "file": "File:Domenico Ghirlandaio - Birth of Mary - WGA8830.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Domenico Ghirlandaio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "25_2",
+      "file": "File:Domenico Ghirlandaio, 1489-1490 - Portrait of Giovanna Tornabuoni - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Domenico Ghirlandaio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "25_3",
+      "file": "File:Domenico ghirlandaio, cenacolo di ognissanti 01.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Domenico Ghirlandaio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "25_4",
+      "file": "File:Domenico Ghirlandaio - Adoration of the Shepherds (detail) - WGA08821.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Domenico Ghirlandaio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "25_5",
+      "file": "File:Ghirlandaio, Domenico - An Old Man and His Grandson - Louvre - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Domenico Ghirlandaio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "25_6",
+      "file": "File:Francesco Sassetti (1421–1490) and His Son Teodoro MET DT1369.jpg",
+      "license": "CC0",
+      "creatorCredit": "Domenico Ghirlandaio",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "26_1",
+      "file": "File:Tempietto di San Pietro in Montorio.jpg",
+      "license": "CC BY 4.0",
+      "creatorCredit": "Labicanense",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "26_2",
+      "file": "File:Milan Santa Maria presso San Satiro 016 4771.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Ludvig14",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "26_3",
+      "file": "File:Bramante-cristo-alla-colonna.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Donato Bramante",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "26_4",
+      "file": "File:Santa maria della pace, chiostro del bramante 01.JPG",
+      "license": "CC BY-SA 3.0",
+      "creatorCredit": "Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "26_5",
+      "file": "File:Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Alvesgaspar",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "27_1",
+      "file": "File:Michelangelo's David - right view 2.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Commonists",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": "ita-mibac"
+    },
+    {
+      "id": "27_2",
+      "file": "File:Michelangelo's Pieta 5450 cropncleaned edit.jpg",
+      "license": "CC BY 2.5",
+      "creatorCredit": "Stanislav Traykov",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "27_3",
+      "file": "File:CAPPELLA SISTINA Ceiling.jpg",
+      "license": "CC BY-SA 3.0",
+      "creatorCredit": "Michelangelo",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "27_4",
+      "file": "File:The Creation of Adam perspective fix.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Michelangelo",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "27_5",
+      "file": "File:Perzsa.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Michelangelo",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "27_6",
+      "file": "File:Michelangelo's Moses (Rome).jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Livioandronico2013",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "28_1",
+      "file": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Raphael",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "28_2",
+      "file": "File:Raffaello - Spozalizio - Web Gallery of Art.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Raphael",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "28_3",
+      "file": "File:Pope Julius II.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Raphael",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "28_4",
+      "file": "File:The Miraculous Draught of Fishes (Acts of the Apostles tapestries - Vatican series).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pieter van Aelst",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "28_5",
+      "file": "File:Portrait of Pope Leo X and his cousins, cardinals Giulio de' Medici and Luigi de' Rossi (by Raphael).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Raphael",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "28_6",
+      "file": "File:Raphael - The Sistine Madonna - Google Arts & Culture.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Raphael",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "29_3",
+      "file": "File:Giorgione, The tempest.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giorgione",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "29_7",
+      "file": "File:Giorgione - Pala di Castelfranco.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giorgione",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "29_1",
+      "file": "File:Giorgione - Young Woman (“Laura”) - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giorgione",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "29_4",
+      "file": "File:Giorgione 029b.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giorgione",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "29_11",
+      "file": "File:Col tempo by Giorgione.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Didier Descouens",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "30_9",
+      "file": "File:Titian Bacchus and Ariadne.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Titian",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "30_7",
+      "file": "File:Tizian 041.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Titian",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "30_4",
+      "file": "File:Titian - Portrait of a man with a quilted sleeve.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Titian",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "30_20",
+      "file": "File:Titian - Diana and Actaeon - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Titian",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "30_16",
+      "file": "File:Accademia - Pietà by Titian.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Didier Descouens",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "31_10",
+      "file": "File:Sebastiano del Piombo, The Raising of Lazarus.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sebastiano del Piombo",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "31_1",
+      "file": "File:Sebastiano del Piombo - The Judgment of Solomon - WGA21124.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sebastiano del Piombo",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "31_27",
+      "file": "File:Del Piombo Clement.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sebastiano del Piombo",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "31_28",
+      "file": "File:Piombo cristo cruz prado.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sebastiano del Piombo",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "32_7",
+      "file": "File:Lorenzo Lotto - Andrea Odoni (1488-1545) - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Lorenzo Lotto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "32_3",
+      "file": "File:Lotto Adoration of the Child.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Lorenzo Lotto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "32_10",
+      "file": "File:Lorenzo Lotto 043.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Lorenzo Lotto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "32_5",
+      "file": "File:Lorenzo Lotto 051.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Lorenzo Lotto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "33_3",
+      "file": "File:Tintoretto - Miracle of the Slave.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gleb Simonov",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "33_5",
+      "file": "File:Jacopo Tintoretto - The Apotheosis of St Roch - WGA22492.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jacopo Tintoretto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "33_4",
+      "file": "File:Jacopo Tintoretto - St Mark's Body Brought to Venice.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gleb Simonov",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "33_13",
+      "file": "File:Jacopo Tintoretto - The Last Supper - WGA22649.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jacopo Tintoretto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "33_2",
+      "file": "File:Tintoretto - Self-Portrait as a Young Man.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Jacopo Tintoretto",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "34_8",
+      "file": "File:The Feast in the House of Levi by Paolo Veronese (edited 2).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Paolo Veronese",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": "ita-mibac"
+    },
+    {
+      "id": "34_7",
+      "file": "File:Paolo Veronese 008.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Unknown photographer Unknown photographer",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "34_2",
+      "file": "File:Paolo Veronese - The Family of Darius before Alexander - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Paolo Veronese",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "34_4",
+      "file": "File:Paolo Veronese, The Conversion of Mary Magdalene.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Paolo Veronese",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "8_8",
+      "file": "File:Lorenzo Ghiberti, The Sacrifice of Isaac,1401-2, Florence, Bargello.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Armin Kleiner",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "25_7",
+      "file": "File:Cappella Sassetti Adoration of the Shepherds.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Domenico Ghirlandaio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_101",
+      "file": "File:Stiudium do Ostatniej Wieczerzy.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "29_12",
+      "file": "File:X-radiograph of The Tempest by Giorgione.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Giorgione",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "15_7",
+      "file": "File:Paolo Uccello - The Hunt in the Forest - WGA23239.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Paolo Uccello",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "11_14",
+      "file": "File:At Ashmolean Museum 2026 181.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "18_11",
+      "file": "File:At Ashmolean Museum 2026 165.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Photograph by  Mike Peel  ( www.mikepeel.net ).",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "22_102",
+      "file": "File:Leonardo da Vinci Virgin of the Rocks National Gallery London-g.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Leonardo da Vinci",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "35_1",
+      "file": "File:Caravaggio - Supper at Emmaus.jpg",
+      "license": "CC BY 4.0",
+      "creatorCredit": "Derbrauni",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "36_1",
+      "file": "File:Self-Portrait as Saint Catherine of Alexandria (Gentileschi).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Artemisia Gentileschi",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "36_2",
+      "file": "File:Self-portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Artemisia Gentileschi",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "37_1",
+      "file": "File:Bichitr - Jahangir preferring a sufi sheikh to kings.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Bichitr",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "38_1",
+      "file": "File:Peter Paul Rubens - Raising of the Cross (Central panel).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Peter Paul Rubens",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "38_2",
+      "file": "File:Peter Paul Rubens - Descent from the Cross (Antwerp Cathedral).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Peter Paul Rubens",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "39_1",
+      "file": "File:Cornaro chapel in Santa Maria della Vittoria in Rome HDR.jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Livioandronico2013",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "39_2",
+      "file": "File:Gianlorenzo bernini, cappella cornaro, 1644-52, palchetti 01.jpg",
+      "license": "CC BY 3.0",
+      "creatorCredit": "Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "40_1",
+      "file": "File:Las Meninas (1656), by Velazquez.jpg",
+      "license": "Public domain",
+      "creatorCredit": "",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "40_2",
+      "file": "File:Retrato de Juan Pareja, by Diego Velázquez.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Diego Velázquez",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "41_1",
+      "file": "File:Pareja-vocacion mateo.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Juan de Pareja",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "42_2",
+      "file": "File:Adoration of the Kings London National Gallery Presse.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pieter Bruegel the Elder",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "43_1",
+      "file": "File:Adam and Eve MET DP815431.jpg",
+      "license": "CC0",
+      "creatorCredit": "Albrecht Dürer",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "44_1",
+      "file": "File:Holbein Ambassadors.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Hans Holbein the Younger",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "45_1",
+      "file": "File:Fra Filippo Lippi - Madonna and Child with two Angels - Uffizi.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Filippo Lippi",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "46_1",
+      "file": "File:Saint Margaret of Antioch by Francisco de Zurbarán.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Francisco de Zurbarán",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "46_2",
+      "file": "File:Francisco de Zurbarán - Santa Casilda.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Francisco de Zurbarán",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "47_1",
+      "file": "File:Robert campin, uomo e donna, 1435 ca. 02.jpg",
+      "license": "CC BY 3.0",
+      "creatorCredit": "Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "50_1",
+      "file": "File:Quinten Massys - An Old Woman ('The Ugly Duchess') - Google Art Project.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Quinten Massijs",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "50_2",
+      "file": "File:The Moneylender and his Wife by Quinten Massijs.jpg",
+      "license": "CC BY 2.0",
+      "creatorCredit": "Ricardo Tulio Gandelman  from Rio de Janeiro, Brazil",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "51_1",
+      "file": "File:Gentile da Fabriano Adoration.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gentile da Fabriano",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "52_1",
+      "file": "File:Masaccio. The Madonna and Child with st. Anna. ca. 1424. Uffizi, Florence.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Masolino da Panicale    /    Masaccio",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "53_1",
+      "file": "File:Domenico Veneziano - The Madonna and Child with Saints - WGA06428.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Domenico Veneziano",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "57_1",
+      "file": "File:Moses and the Brazen Serpent and the Transfiguration of Jesus (Cristóbal de Villalpando).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Cristóbal de Villalpando",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "57_2",
+      "file": "File:Vista de la Plaza Mayor de la Ciudad de México - Cristobal de Villalpando.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Cristóbal de Villalpando",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "58_1",
+      "file": "File:La cuarta aparición de la Virgen de Guadalupe - 1667 - Juan Correa - Colección Banamex.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Juan Correa",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "59_2",
+      "file": "File:Recibimiento de Moctezuma (enconchado) - Serie de la Conquista de México - 1698 - Miguel y Juan González.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Miguel y Juan González",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "61_1",
+      "file": "File:Jacopo bellini, madonna dell'umiltà adorata da un principe della Casa d'Este, 1440 ca. 01.JPG",
+      "license": "CC BY 3.0",
+      "creatorCredit": "Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "62_1",
+      "file": "File:Gentile Bellini (c.1429-1507) (attributed to) - The Sultan Mehmet II - LOAN-NATIONAL GALLERY.425-2009 - Victoria and Albert Museum.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gentile Bellini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "62_2",
+      "file": "File:Gentile bellini, processione in piazza san marco 01.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gentile Bellini",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "66_1",
+      "file": "File:Matthias Grünewald, The Small Crucifixion, c. 1511-1520, NGA 46118.jpg",
+      "license": "CC0",
+      "creatorCredit": "Matthias Grünewald",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "68_1",
+      "file": "File:Hemessen-Selbstbildnis.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Catarina van Hemessen",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "69_1",
+      "file": "File:Census in Bethlehem by Pieter Brueghel the Younger (Bruxelles).jpg",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Yair Haklai",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "72_1",
+      "file": "File:King Philip II of Spain, by Sofonisba Anguissola (Museo del Prado, Madrid).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Sofonisba Anguissola",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "73_1",
+      "file": "File:Lavinia Fontana - Self-Portrait at the Spinet - WGA07985.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Lavinia Fontana",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "74_1",
+      "file": "File:Plautilla Nelli - The Last Supper larger version.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Plautilla Nelli",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "75_1",
+      "file": "File:Orazio Gentileschi - Mosè salvato dalle acque (National Gallery, London).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Orazio Gentileschi",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "77_2",
+      "file": "File:13 Abu'l Hasan. The St. Petersburg Album. Allegorical representation of Emperor Jahangir and Shah 'Abbas са.1618 Freer and Sackler Gallery, Washington DC.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Mohammad Sadiq    /    Abu al-Hasan",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "79_1",
+      "file": "File:Baptisterio púlpito 06.JPG",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Miguel Hermoso Cuesta",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "79_2",
+      "file": "File:Pisa.Baptistery.pulpit01.jpg",
+      "license": "Public domain",
+      "creatorCredit": "No machine-readable author provided.  JoJan  assumed (based on copyright claims).",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "80_1",
+      "file": "File:Giovanni pisano, pulpito di sant'andrea, 1298-1301, lato 01 natività.jpg",
+      "license": "CC BY 3.0",
+      "creatorCredit": "Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "81_1",
+      "file": "File:Pietro cavallini, storie della vergine commissionate da bernardo stefaneschi, 1291, natività di maria.jpg",
+      "license": "CC BY 3.0",
+      "creatorCredit": "Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "81_2",
+      "file": "File:Pietro cavallini, storie della vergine commissionate da bernardo stefaneschi, 1291, presentazione di gesù al tempio.jpg",
+      "license": "CC BY 3.0",
+      "creatorCredit": "Sailko",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "82_1",
+      "file": "File:Taddeo Gaddi Shepherds.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Taddeo Gaddi",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "82_2",
+      "file": "File:Árbol Vida Santa Croce 01.JPG",
+      "license": "CC BY-SA 4.0",
+      "creatorCredit": "Miguel Hermoso Cuesta",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionRequired": "true",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "83_2",
+      "file": "File:Les Très Riches Heures du duc de Berry Janvier.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Limbourg brothers",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "84_1",
+      "file": "File:Judith Leyster, Self-Portrait, c. 1630, NGA 37003.jpg",
+      "license": "CC0",
+      "creatorCredit": "Judith Leyster",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "84_2",
+      "file": "File:Judith Leyster The Proposition.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Judith Leyster",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "86_1",
+      "file": "File:Still Life with Flowers in a Decorative Vase, Oosterwijck.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Maria van Oosterwijck",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "87_1",
+      "file": "File:Rachel Ruysch - Vase with Flowers - 1700 - Mauritshuis 151.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Rachel Ruysch",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "88_1",
+      "file": "File:Willem kalf stillleben 1653.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Willem Kalf",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "89_1",
+      "file": "File:Clara Peeters - Still Life with Cheeses, Almonds and Pretzels - 1203 - Mauritshuis.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Clara Peeters",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "90_1",
+      "file": "File:Osias Beert the Elder, Dishes with Oysters, Fruit, and Wine, c. 1620-1625, NGA 91389.jpg",
+      "license": "CC0",
+      "creatorCredit": "Osias Beert",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "91_1",
+      "file": "File:Pieter Claesz. - Stilleven met kalkoenpastei (1627).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pieter Claesz",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "92_2",
+      "file": "File:Stilleven met vergulde bokaal Rijksmuseum SK-A-4830.jpeg",
+      "license": "Public domain",
+      "creatorCredit": "Willem Claesz. Heda",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "93_1",
+      "file": "File:Kardinaal de Richelieu.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Philippe de Champaigne   and workshop",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "94_2",
+      "file": "File:Le Nain Brothers - Peasant Family - WGA12580.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Le Nain Brothers",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "95_1",
+      "file": "File:Nature morte aux pêches et aux prunes, par Louise Moillon.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Louise Moillon",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "95_2",
+      "file": "File:Louise Moillon - basket of peaches - LACMA - without frame.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Louise Moillon",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "97_1",
+      "file": "File:Pieter de Hooch - The Courtyard of a House in Delft.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Pieter de Hooch",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "98_1",
+      "file": "File:Brieflezende vrouw Rijksmuseum SK-C-251.jpeg",
+      "license": "Public domain",
+      "creatorCredit": "Johannes Vermeer",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "99_2",
+      "file": "File:Gerard ter Borch (II) - Paternal Admonition - WGA22113.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gerard ter Borch",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "100_1",
+      "file": "File:Woman Reading a Letter by Gabriël Metsu.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gabriel Metsu",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "100_2",
+      "file": "File:Man Writing a Letter by Gabriël Metsu.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Gabriel Metsu",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "106_1",
+      "file": "File:Gezicht op de Gouden Bocht in de Herengracht vanuit het oosten Rijksmuseum SK-A-682.jpeg",
+      "license": "Public domain",
+      "creatorCredit": "Gerrit Adriaensz. Berckheyde",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "107_1",
+      "file": "File:Self Portrait with Husband and Son by Mary Beale.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Mary Beale",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "107_2",
+      "file": "File:Portrait of the artist's son Bartholomew by Mary Beale, Philip Mould Gallery.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Mary Beale",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "108_1",
+      "file": "File:Ha Ha Ha Poor Iack.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Marcellus Laroon",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "108_2",
+      "file": "File:A Nonconformist Minister.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Marcellus Laroon",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "110_1",
+      "file": "File:Mary Darly - The Whale Bone - B1977.14.11382 - Yale Center for British Art.jpg",
+      "license": "CC0",
+      "creatorCredit": "Mary Darly",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "112_1",
+      "file": "File:Instruments de musique - Anne Vallayer-Coster - Musée du Louvre Peintures INV 8260.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Anne Vallayer-Coster",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "113_1",
+      "file": "File:Portrait de Madeleine - Marie-Guillemine Benoist Musée du Louvre Peintures INV 2508.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Marie-Guillemine Benoist",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "114_1",
+      "file": "File:The Dream of Happiness' (1819) by Constance Mayer.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Constance Mayer",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "114_2",
+      "file": "File:Constance Mayer Portrait en pied d'un père et de sa fille.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Constance Mayer",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "115_1",
+      "file": "File:Anna Atkins Cystoseira granulata.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Anna Atkins",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "124_1",
+      "file": "File:Esaias van de Velde Winter Landscape.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Esaias van de Velde",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "133_2",
+      "file": "File:Venice, a view of the Grand Canal with the Rialto bridge and the Palazzo dei Camerlenghi (by Michele Marieschi).jpg",
+      "license": "Public domain",
+      "creatorCredit": "Michele Marieschi",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "66_5",
+      "file": "File:Isenheim Altarpiece — FIRST OPENING.jpg",
+      "license": "CC0",
+      "creatorCredit": "Gsimonov",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "66_6",
+      "file": "File:Isenheim Altarpiece — SECOND OPENING.jpg",
+      "license": "CC0",
+      "creatorCredit": "Gsimonov",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "66_7",
+      "file": "File:Isenheim Altarpiece — THIRD OPENING.jpg",
+      "license": "CC0",
+      "creatorCredit": "Gsimonov",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    },
+    {
+      "id": "66_8",
+      "file": "File:Stuppacher Madonna - Grünewald.jpg",
+      "license": "Public domain",
+      "creatorCredit": "Matthias Grünewald",
+      "licenseURL": "",
+      "attributionRequired": "false",
+      "restrictionMetadata": ""
+    }
+  ],
+  "met": [
+    {
+      "id": "42_1",
+      "object": "435809",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "47_2",
+      "object": "470304",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "48_1",
+      "object": "459052",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "48_2",
+      "object": "435896",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "49_1",
+      "object": "436101",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "49_2",
+      "object": "436103",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "51_2",
+      "object": "436452",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "54_1",
+      "object": "436563",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "54_2",
+      "object": "436565",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "55_1",
+      "object": "436892",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "56_1",
+      "object": "437674",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "59_1",
+      "object": "888078",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "60_1",
+      "object": "635401",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "60_2",
+      "object": "635384",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "63_1",
+      "object": "435581",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "63_2",
+      "object": "435580",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "64_1",
+      "object": "435851",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "64_2",
+      "object": "338399",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "65_1",
+      "object": "358260",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "65_2",
+      "object": "436047",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "65_3",
+      "object": "436037",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "67_1",
+      "object": "364745",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "67_2",
+      "object": "336252",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "70_1",
+      "object": "435810",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "70_2",
+      "object": "337489",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "71_1",
+      "object": "354631",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "71_2",
+      "object": "359757",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "71_3",
+      "object": "360048",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "71_4",
+      "object": "368058",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "76_1",
+      "object": "337062",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "76_2",
+      "object": "436255",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "77_1",
+      "object": "454623",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "78_1",
+      "object": "451263",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "78_2",
+      "object": "451260",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "83_1",
+      "object": "470306",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "85_1",
+      "object": "436626",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "85_2",
+      "object": "436616",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "88_2",
+      "object": "436805",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "88_3",
+      "object": "436806",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "89_2",
+      "object": "827660",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "91_2",
+      "object": "435904",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "92_1",
+      "object": "438376",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "93_2",
+      "object": "435886",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "94_1",
+      "object": "438779",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "96_1",
+      "object": "747607",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "96_2",
+      "object": "890822",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "97_2",
+      "object": "436675",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "97_3",
+      "object": "459086",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "98_2",
+      "object": "437881",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "99_1",
+      "object": "435714",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "100_3",
+      "object": "437073",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "100_4",
+      "object": "437070",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "101_1",
+      "object": "436558",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "101_2",
+      "object": "436557",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "102_1",
+      "object": "437586",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "102_2",
+      "object": "438380",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "103_1",
+      "object": "437545",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "103_2",
+      "object": "437549",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "104_1",
+      "object": "436063",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "104_2",
+      "object": "436064",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "105_1",
+      "object": "436652",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "105_2",
+      "object": "436653",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "106_2",
+      "object": "334773",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "109_1",
+      "object": "399846",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "109_2",
+      "object": "399845",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "109_3",
+      "object": "399847",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "110_2",
+      "object": "395529",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "110_3",
+      "object": "395532",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "111_1",
+      "object": "436840",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "111_2",
+      "object": "335183",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "111_3",
+      "object": "439405",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "112_2",
+      "object": "437864",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "113_2",
+      "object": "435650",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "115_2",
+      "object": "286656",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "116_1",
+      "object": "283068",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "116_2",
+      "object": "265916",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "116_3",
+      "object": "289173",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "116_4",
+      "object": "267022",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "117_1",
+      "object": "283065",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "117_2",
+      "object": "289171",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "118_1",
+      "object": "282065",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "118_2",
+      "object": "267426",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "118_3",
+      "object": "282150",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "123_1",
+      "object": "437102",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "123_2",
+      "object": "857608",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "124_2",
+      "object": "341678",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "125_1",
+      "object": "437747",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "125_2",
+      "object": "437748",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "126_1",
+      "object": "436210",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "126_2",
+      "object": "436209",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "127_1",
+      "object": "192746",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "127_2",
+      "object": "226697",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "128_1",
+      "object": "459205",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "128_2",
+      "object": "230643",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "129_1",
+      "object": "223048",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "129_2",
+      "object": "223047",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "129_3",
+      "object": "428753",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "130_1",
+      "object": "228717",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "130_2",
+      "object": "226098",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "131_1",
+      "object": "438100",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "131_2",
+      "object": "438102",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "132_1",
+      "object": "459598",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "132_2",
+      "object": "459596",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "133_1",
+      "object": "400200",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "134_1",
+      "object": "335218",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "134_2",
+      "object": "814998",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "134_3",
+      "object": "814992",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "44_2",
+      "object": "436657",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "44_3",
+      "object": "459080",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "44_4",
+      "object": "436658",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "44_5",
+      "object": "436659",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "44_6",
+      "object": "365207",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "44_7",
+      "object": "336310",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "65_4",
+      "object": "434112",
+      "isPublicDomain": true,
+      "evidence": "recent prior cached OA object JSON (current API returned 403)"
+    },
+    {
+      "id": "65_5",
+      "object": "622987",
+      "isPublicDomain": true,
+      "evidence": "recent prior cached OA object JSON (current API returned 403)"
+    },
+    {
+      "id": "65_6",
+      "object": "436039",
+      "isPublicDomain": true,
+      "evidence": "recent prior cached OA object JSON (current API returned 403)"
+    },
+    {
+      "id": "65_7",
+      "object": "439081",
+      "isPublicDomain": true,
+      "evidence": "recent prior cached OA object JSON (current API returned 403)"
+    },
+    {
+      "id": "65_8",
+      "object": "434162",
+      "isPublicDomain": true,
+      "evidence": "current object API response"
+    },
+    {
+      "id": "65_9",
+      "object": "625019",
+      "isPublicDomain": true,
+      "evidence": "recent prior cached OA object JSON (current API returned 403)"
+    }
+  ],
+  "direct": [
+    {
+      "id": "119_1",
+      "source": "https://hepworthwakefield.org/our-art-artists/collections/highlights/winged_figure/",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "119_2",
+      "source": "https://www.barbarahepworth.org.uk/sculptures/1961/single-form-memorial/",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "120_1",
+      "source": "https://ysp.org.uk/art-outdoors/first-man",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "120_2",
+      "source": "https://ysp.org.uk/art-outdoors/elisabeth-frink-riace-ii-iii-and-iv",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "121_1",
+      "source": "https://www.nga.gov/artworks/131285-ghost",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "121_2",
+      "source": "https://www.artangel.org.uk/project/house/",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "122_1",
+      "source": "https://news.hackney.gov.uk/news/hackney-makes-black-history-with-first-uk-public-artwork-honouring-windrush-generation",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "122_2",
+      "source": "https://contemporary.burlington.org.uk/reviews/reviews/veronica-ryan-along-a-spectrum/pdf#page=9",
+      "credit": "View at source · no image reproduced"
+    },
+    {
+      "id": "66_2",
+      "source": "https://www.sammlung.pinakothek.de/en/artwork/A9xlyorLWv",
+      "credit": "Bayerische Staatsgemäldesammlungen – Alte Pinakothek München (image resized)|by-sa/4.0"
+    },
+    {
+      "id": "66_3",
+      "source": "https://sammlung.staedelmuseum.de/en/work/saint-lawrence",
+      "credit": "Städel Museum, Frankfurt am Main · loan from Historisches Museum · Public Domain (image resized)"
+    },
+    {
+      "id": "66_4",
+      "source": "https://sammlung.staedelmuseum.de/en/work/saint-cyriacus",
+      "credit": "Städel Museum, Frankfurt am Main · loan from Historisches Museum · Public Domain (image resized)"
+    },
+    {
+      "id": "66_9",
+      "source": "https://www.sammlung.pinakothek.de/en/artwork/y7GE1yeGPV",
+      "credit": "Bayerische Staatsgemäldesammlungen – Alte Pinakothek München (image resized)|by-sa/4.0"
+    }
+  ],
+  "archive": {
+    "files": 35,
+    "records": 4444,
+    "sourceLinksPresent": 4444,
+    "creditPresent": 4444,
+    "labelPresent": 4444,
+    "checkFileDetails": 835,
+    "PDMOwnerUnverified": 8,
+    "sourceLinkOnly": 843,
+    "recognizedMetadata": 3601
+  }
+}

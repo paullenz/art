@@ -29,7 +29,7 @@ function archiveShell(id,standalone=false){
  </div>
  <div class="row"><span role="status" class="archive-count">Loading catalogue…</span>
  ${a&&!standalone?link('commons/'+a.id,'Open the catalogue →'):''}</div>
- <div class="grid entries"></div><div class="archive-end"></div></div>`
+ <p class="hint">Records without a verified reuse category remain searchable, but open at the source rather than displaying an image here. Recognized licence labels are not a substitute for an individual rights audit.</p><div class="grid entries"></div><div class="archive-end"></div></div>`
 }
 function archivePage(id){
  const a=A.find(x=>x.id===id)
@@ -69,7 +69,7 @@ function viewLarge(list,start){
   pic.src=w.large||w.thumb
   scale=1
   viewer.scrollTo(0,0)
-  caption.innerHTML=`<b>${index+1} / ${list.length}</b> · ${htmlText(w.artist)} · ${sourceLink(w.source,w.title)}${w.year?' · c. '+htmlText(w.year):''}${w.qualified?' · Qualified attribution':''}<br>${htmlText(w.by)} · ${sourceLink(w.license,w.lic)}`
+  caption.innerHTML=`<b>${index+1} / ${list.length}</b> · ${htmlText(w.artist)} · ${sourceLink(w.source,w.title)}${w.year?' · c. '+htmlText(w.year):''}${w.qualified?' · Qualified attribution':''}<br>${htmlText(w.by)} · ${sourceLink(w.license||w.source,w.lic)}`
  }
  function key(e){
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
@@ -87,20 +87,26 @@ function viewLarge(list,start){
  draw(0)
  dialog.showModal()
 }
+// Show images only with a recorded, recognized reuse status; unverified items remain discoverable at source.
+function archiveImageAllowed(w){
+ return w.lic==='Public domain' || w.lic==='CC0' || (/^CC BY(?:-SA)? [234]\.\d(?: [a-z]{2})?$/.test(w.lic||'') && /^https?:\/\/creativecommons\.org\/licenses\/(?:by|by-sa)\//.test(w.license||'') && !!w.by)
+}
 function archiveCard(w,list,index){
  const card=document.createElement('article')
  card.className='archive-card'
  const title=htmlText(w.title)
  const detail=[w.year?'c. '+w.year:'Undated',w.kind,w.museum].filter(Boolean).map(htmlText).join(' · ')
- card.innerHTML=`<button class="art-open" aria-label="Enlarge ${title}"><img loading="lazy" decoding="async" alt="${title}"></button>
+ const permitted=archiveImageAllowed(w)
+ card.innerHTML=`${permitted?`<button class="art-open" aria-label="Enlarge ${title}"><img loading="lazy" decoding="async" alt="${title}"></button>`:`<div class="art-fallback"><p>Image rights require review.</p>${sourceLink(w.source,'View at source ↗')}</div>`}
  <small>${link(w.aid,w.artist)}${w.qualified?' · Qualified attribution':''}</small>
  <h3>${title}</h3><p class="hint">${detail}</p>
  <div class="credit">${sourceLink(w.source,'Original on Commons')}${w.id?' · '+sourceLink('https://www.wikidata.org/wiki/'+w.id,'Object record'):''}</div>
- <details><summary>Image credit · ${htmlText(w.lic)}</summary>${htmlText(w.by)} · ${sourceLink(w.license,w.lic)}</details>`
+ <details><summary>Image credit · ${htmlText(w.lic)}</summary>${htmlText(w.by)} · ${sourceLink(w.license||w.source,w.lic)}</details>`
+ if(!permitted)return card
  const pic=card.querySelector('img')
  pic.onerror=()=>{card.querySelector('.art-open').outerHTML=`<div class="art-fallback">${sourceLink(w.source,'View image at Commons')}</div>`}
  pic.src=w.thumb
- card.querySelector('button').onclick=()=>viewLarge(list,index)
+ card.querySelector('button').onclick=()=>{const allowed=list.filter(archiveImageAllowed);viewLarge(allowed,allowed.indexOf(w))}
  return card
 }
 async function loadArchive(a){
