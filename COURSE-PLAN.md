@@ -120,4 +120,5 @@ The independent artist catalogue drives teaching. Follow CATALOGUE-PLAN.md and a
 - C03 · complete · [Italian workshop connections](https://paullenz.github.io/art/#a51) · c796c31 verified live. Six profiles, eight works and four reading extensions. Chromium 320/390/1280 px, routes, IDs, notes and export passed.
 - C08 · complete · [New Spain](https://paullenz.github.io/art/#a57) · 605b9d4 verified live. Four artists and seven works. Chromium 320/390/1280 px, region, timeline, notes and 31 lessons passed.
 - Y2-T04-W08 · complete · [Can looking save a life?](https://paullenz.github.io/art/#course/y2w08) · 2a70cad verified live. Term 4 complete. Chromium 320/390/1280 px, image credits, reading returns, zoom, tutorial, notes, export, 32 weeks and fieldwork passed.
-- C04 · Venice and its networks · in progress · claim 030fbe19-f84b1c. Then C05 before Y2-T05-W01 (Dutch commerce and art). Extend the board for Term 5 without renumbering saved weeks.
+- C04 · complete · [Venice](https://paullenz.github.io/art/#a61) · 68459a8 verified live. Four artists, seven works. Chromium 320/390/1280 px, notes and navigation passed.
+- C05 · Northern courts and markets · in progress · claim 68459a89-641b6474. Then Y2-T05-W01, preserving all earlier week IDs.

@@ -12,7 +12,8 @@ The catalogue determines the choice of artists and objects for teaching. Researc
 - C02 · complete · 153e922 verified live · Campin, Christus, David, Massys. Eight works and eleven optional Year One comparisons.
 - C03 · complete · c796c31 verified live · six Italian profiles, eight works and 57 artists overall.
 - C08 · complete · 605b9d4 verified live · Villalpando, Correa, Miguel González and Enríquez. 61 artists, 209 curated records. Y2-T04-W08 draws on this collection. Week verified at 2a70cad.
-- C04 · Venice and its networks · in progress, see shared claim. Then C05 before Dutch commerce and art. Preserve the eight Term 4 routes and all 61 existing artist IDs.
+- C04 · complete · 68459a8 verified live. Jacopo and Gentile Bellini, Antonello and Carpaccio. 65 artists, 216 works.
+- C05 · Northern courts and markets · in progress, see shared claim. Include Dutch printmaking ahead of Term 5.
 
 ## Coverage review
 
@@ -29,6 +30,8 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 - C08 · Painting in New Spain · Villalpando, Juan Correa and their contemporaries. Study local commissions, mixed media and patterns of circulation.
 - C09 · Prints, book arts and ceramics · investigate maker names and workshop marks in Edo Japan, Korea and Ming and Qing China.
 - C10 · The Andes · research Cusco workshops, signed works and disputed attributions, textiles and colonial patronage.
+- C11 · Art in Benin and Ife · investigate guilds of brass casters, ivory carvers, royal patronage, provenance and present custody.
+- C12 · Contemporary print workshops · investigate Rorke’s Drift and Johannesburg, artist printers, women’s textile practice and the terms of editioning.
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 
