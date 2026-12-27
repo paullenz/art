@@ -167,5 +167,5 @@ The shared expected-head claim and verification protocol still applies, now with
 - C26 · complete · [Brussels tapestries](https://paullenz.github.io/art/#a127) · edd112c verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
 - C27 · complete · [Venetian views](https://paullenz.github.io/art/#a131) · 039abec verified live. Chromium 138 at 320/390/1280 px, images, navigation, region search and notes passed.
 - Y2-T05-W08 · complete · [Who owns the view?](https://paullenz.github.io/art/#course/y2w16) · 34f7fcf verified live. Chromium 138 at 320/390/1280 px, zoom, tutorial, reading and visit returns, persistence and export passed.
-- P1600-01 · content authored and static JS/data/reference checks passed; Dürer, Bruegel, two new context anchors, optional Year One readings. Await deployment and browser verification; do not claim P1600-02 until verified. No change to saved work or assessment weights.
-- Next · verify P1600-01 deployment, then P1600-02. Later queue deferred. No active claim.
+- P1600-01 · authored, deployed and verified live at 5dbe72a. Static JS/data/reference checks passed; desktop Chrome (1363px) rendered a42/a43/t58/t59 and six revised Year One routes, Year Two week 16 regression; no overflow on checked routes. Mobile browser check pending because local Chromium binary was unavailable; verify at next run before claim. No layout, notebook keys or assessment weights changed.
+- Next · finish P1600-01 mobile check, then P1600-02. Later queue deferred. No active claim.
