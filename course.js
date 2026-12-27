@@ -24,6 +24,8 @@ const extensions={
  24:['a65','For an independent attribution study, distinguish the workshop, patron and individual painter in Cranach’s Saint Maurice and the Luther portraits. Compare the archive’s evidence for the Uffizi portrait of the elder painter.']
 }
  const anchors={
+  15:['a135','Trace the path from Joseph’s hand to the angels in the palm. How does Schongauer put a sequence of events into a single view of the Holy Family?'],
+  19:['a136','Cover the angels above Sebastian’s head. Can the hands below still tell you what is happening? Try the same experiment with one group at Leonardo’s supper.'],
   11:['t58','Trace the difference between Dürer’s print business and the competition for a unique relief. How does a circulating design change who can judge an artist?'],
   13:['t58','Set the early Netherlandish panel beside a Renaissance print. Identify what can travel through a portable impression and what depends on the original object.'],
   21:['t59','Read the section on Antwerp publishing. Separate the written evidence for who invented a design from the historical hypothesis about who would buy it.'],

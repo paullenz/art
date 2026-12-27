@@ -26,3 +26,8 @@ The published project is hosted publicly at https://paullenz.github.io/art/. Add
 No host-level robots.txt was found at https://paullenz.github.io/robots.txt and no existing paullenz/paullenz.github.io repository was accessible (404). An art/robots.txt is not the host robots file. A host-level rule such as Disallow: /art/ would ask compliant crawlers not to crawl the path, but might prevent them seeing noindex, and can leave a bare URL indexed if linked elsewhere. If desired, set up or use the account-level Pages root only with separate approval, preserve other projects' paths, and decide sequencing of indexing exclusion versus crawler disallow. For guaranteed non-public access, move to access-controlled hosting; public Pages is not a private study platform. No change to other repositories or Pages projects was made.
 
 References: [Google robots meta specification](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag), [Google on noindex and crawling](https://developers.google.com/search/docs/crawling-indexing/block-indexing), [Google robots.txt guide](https://developers.google.com/search/docs/crawling-indexing/robots/intro), [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+
+## Upper Rhine additions
+
+Six Met Open Access images, unchanged primaryImageSmall files. Public-domain flag checked per object. Schongauer 336142, 336159 and 336167. Baldung 336235 (grey second state), 416644 and 336237. Each work links to its own collection record. The first state is a separate textual reference only.
