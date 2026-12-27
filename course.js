@@ -136,6 +136,15 @@ const galleryTasks={
    "8_5"
   ],
   "Compare the trial pieces with the finished doors. Identify a comparison the judges could never have made."
+ ],
+ "12": [
+  [
+   "9_8",
+   "9_1",
+   "10_7",
+   "10_3"
+  ],
+  "Follow the shadow and the silhouette. Which of these depend on where a spectator stands, and which on where the light falls?"
  ]
 }
 function galleryTask(n){
