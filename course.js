@@ -185,6 +185,15 @@ const galleryTasks={
    "20_5"
   ],
   "Track Maria Baroncelli from Turin’s Jerusalem to the Florentine altarpiece. Which features locate her in a family, which in a sacred story? Use the enlarged flowers to test what a distant viewer could recognise."
+ ],
+ "18": [
+  [
+   "17_5",
+   "17_14",
+   "17_12",
+   "17_13"
+  ],
+  "Prepare four museum labels of one sentence each. Attach a person’s name to an inscription, a documented location, a proposed likeness or a visual pun only where the evidence permits. Which name would you omit from a short label?"
  ]
 }
 function galleryTask(n){
