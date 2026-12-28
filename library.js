@@ -491,10 +491,18 @@ const library={
     "#Why repeat an image?",
     "Imagine commissioning a portrait of somebody nobody now alive had ever met. How would you know whether the painter had got the face right? For a Christian seeking an image of Mary, resemblance to a picture already believed to possess an ancient pedigree could supply the best available evidence. Some exceptionally revered images were credited to Saint Luke. A chain of copies could carry the authority of a witness.",
     "In the Byzantine disputes over images, defenders distinguished the honour shown to an image from worship owed to God. Honour could pass to the person represented. The Incarnation supplied a powerful argument. If Christ had really taken visible human flesh, there was a case for depicting him in visible human form. The settlement celebrated in Constantinople in 843 did not end the practical questions about which images to make and how to approach them.",
+   "^24.1",
     "#A sea full of pictures",
     "Venetian ships, the ports of southern Italy and monastic networks connected Latin-speaking and Greek-speaking communities. The sack of Constantinople by the Fourth Crusade in 1204 moved precious objects west through organised plunder. Other objects moved as gifts or ordinary purchases. Greek painters also worked for western clients. To describe all these exchanges as an influence arriving in Italy is to conceal some very different transactions.",
     "!0_9",
     "In the type called Hodegetria, the Virgin indicates the child who is the way to salvation. In images of tenderness often grouped under the name Eleousa, the two faces draw close. These are useful families of gestures. A painter was free to combine characteristics. Keep track of which hand bears weight, which points, and which returns a touch.",
+   "#Twenty-six places on a frame",
+   "In the painting from San Francesco in Pisa the child stretches an arm across his mother’s blue mantle. His raised fingers reach almost to the far edge of her body. Her own hand travels the other way, down across the blue towards his knee. The gesture is difficult to name. Would you call it pointing if you had never heard the name of the type? Part of the pleasure of looking at a familiar formula is discovering how near a gesture of presentation can come to an ordinary act of support.",
+   "^r2frame0",
+   "Follow the two sloping edges of the panel up to the small roundel at the peak. Christ has got there before us. The Louvre identifies him as the Redeemer. The infant who takes up so much room on his mother’s lap has another place in the picture, high above her head. The second Christ is easy to lose altogether on a small screen. The actual object is 4.27 metres high. A spectator on the floor could scarcely have looked both versions in the eye on equal terms.",
+   "The frame survives with twenty-six painted medallions. Four archangels accompany the Redeemer along the slopes. Apostles descend the sides. On the bottom rail, to the left of the worn centre, come Clare and Francis. The building in Pisa belonged to the Franciscans. Two people with a special claim on the attention of that community have been given places very close to the lower edge. To someone approaching the panel those minute figures might have been easier to examine than the large faces of the angels at the top.",
+   "^r2frame0",
+   "The museum leaves the middle figure on that lower rail unidentified. It would be easy to fill the gap by asking who ought to stand between the saints. But the loss gives us a useful test of our habits as readers. We have just relied on a list of names supplied by a catalogue to pick out two people. How many of the twenty-six could we identify without it? How different might the answer be for someone who heard the names of those saints celebrated in this church every year?",
     "#A picture with a job to do",
     "A panel carried through the streets must remain legible while moving. A little picture held close can afford an almost invisible exchange between a finger and a veil. In a dark church narrow strokes of gold can make a robe seem to emit its own light. Judge these solutions only by their success at reproducing afternoon daylight and you will miss much of the intelligence in them.",
     "Compare Cimabue’s great enthroned Virgin with Duccio’s small Madonna and Child. The increase in physical intimacy is striking. So is the difference in the distance from which each was meant to be seen. Before turning that contrast into a story about two periods, allow for the fact that two kinds of object were being asked to do different things.",
@@ -502,15 +510,26 @@ const library={
     "Francis of Assisi died in 1226 and was canonised in 1228. In 1235 Bonaventura Berlinghieri signed and dated a panel of him for the church of San Francesco in Pescia. Some of the people who stood in front of it could perfectly well have encountered Francis on the road. What was a painter to do with a saint for whom the memories were still so fresh?",
     "Berlinghieri gave him a great expanse of gold, a frontal stance, a book and a prominently displayed hand. At the edges, in six little scenes, Francis acquires a landscape, companions, an audience of birds and people in need of a cure. The picture offers two very different answers to the question of how you know who somebody is. At the centre you recognise him instantly. At the sides you find out what he did.",
     "Look again at the hand. The wound in it makes the likeness to Christ physically specific. Follow that clue to the little scene in which Francis receives the stigmata. What first appeared to be a fixed attribute turns out to have a history. Your eye can make the journey between the event and its lasting consequence as often as you please. This way of arranging a saint’s life around a commanding central presence had a long history in the eastern Mediterranean. It proved extraordinarily adaptable to the needs of a new Italian religious order.",
+   "^t2study0",
     "#The dangerous business of furnishing a throne",
     "!0_1",
     "In Cimabue’s Santa Trinita Maestà, cover the bottom fifth of the painting. The Virgin sits high among the angels. Uncover the base and a problem appears. There are four men under the floor.",
     "These Old Testament figures have scrolls, opinions and an extraordinary piece of architecture to accommodate them. The outer two look up towards the child. The arches allow people who lived long before the birth of Christ to witness the fulfilment of the promises associated with their writings. The throne works rather like a commentary printed immediately beneath a text.",
+   "^t2study1",
+   "The Uffizi identifies the four, from left to right, as Jeremiah, Abraham, David and Isaiah. Two have to share the middle arch. Abraham looks across towards the crowned David, whose eyes turn the other way. The men at the ends throw their heads back so far that their beards run sideways. The curve above each head makes the direction of the gaze matter. What would it do to the argument of the picture if all four sat in a straight row, each in a bay of the same size?",
+   "There is a catch in comparing this arrangement with the saints at the edges of the Pisa painting. Santa Trinita has lost its monumental frame. The Uffizi records its replacement in the nineteenth century. We can say with confidence that Cimabue found room inside the throne for the witnesses from scripture. We cannot count the people around the two Virgins today and conclude that he had simply moved the business of the frame indoors.",
+   "^r2frame2",
     "!2_10",
     "Giotto’s Ognissanti Madonna offers a useful second test. Find the openings at the sides of the throne and look for faces through them. Imagine the carpenter who had to build each of these two structures. Then imagine the theologian who had to explain who was entitled to stand closest to the Virgin. A painter had to be able to satisfy both sorts of curiosity. The emphasis on Giotto’s achievement in giving bodies weight can make it easy to miss how much thought his predecessor had already given to the spaces between them.",
+   "^r2frame1",
+   "Giotto introduces a different difficulty. Gold discs meant to distinguish the holy have become serious impediments to seeing them. Behind the nearer angels a face must take its chance between the curved edge of a halo and the straight edge of a post. The kneeling angels have more room. They can even bring fragile vases of flowers to the foot of the throne. The mouths of the two vases catch the light at almost exactly the same height. We can see both vessels whole, a privilege denied to several members of the heavenly court.",
+   "Ognissanti means All Saints. The Uffizi suggests that the partly concealed company evokes the dedication of the church itself. The suggestion has a lovely consequence. Each face we cannot quite see makes it easier to imagine more people standing behind it, just where a finite list of names would defeat the point of the dedication.",
+   "Where did a Florentine spectator stand in relation to this crowd? Two possible settings proposed by the museum are a side altar and the partition that separated the choir of the Humiliati from the space used by the laity. In the second setting an actual barrier would have stood below the painted openings. It is a compelling way to imagine the picture. The effect is also a good reason to be wary of it. Our pleasure in finding a correspondence between a church and a painted building cannot settle the original position of the panel.",
+   "^r2frame1",
     "#Evidence left by a flame",
     "!1_2",
     "A tiny painted ledge runs across the bottom of Duccio’s Madonna and Child in New York. Below it is another strip of wood, the lower edge of the original frame. This one carries marks left by burning candles. They are among the most eloquent surviving comments on a painting by an early Italian viewer.",
+   "^t2study2",
     "Place yourself close enough to tend the wick. At that distance the child’s fingers moving the veil from his mother’s face become a considerable event. The painted ledge keeps the pair just beyond reach. The actual frame records how close somebody came. A museum can give us steadier illumination and a magnifying lens, yet lose precisely the alternation between glinting gold and gathering shadow that a person attending to a candle would have known.",
     "The evidence has its limits. Scorch marks cannot name the owner, recover a prayer or tell us how often the panel changed hands. They do establish a history of use independent of anything we may feel about the tenderness of the image. It is worth keeping those two kinds of evidence separate, especially when a work seems unusually easy to understand."
    ],
@@ -521,7 +540,7 @@ const library={
     "25.1",
     "t2study0",
     "t2study1",
-    "t2study2"
+    "t2study2", "r2frame0", "r2frame1", "r2frame2"
    ]
   },
   "t3": {
@@ -1756,6 +1775,7 @@ const library={
    "Smarthistory – Sainte-Chapelle, Paris",
    "https://smarthistory.org/sainte-chapelle-paris/"
   ],
+  "r2frame0":["Louvre · Cimabue, the Pisa Maestà and its original frame","https://collections.louvre.fr/en/ark%3A/53355/cl010064463"],"r2frame1":["Uffizi · Giotto, Ognissanti Maestà, site and offerings","https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-and-saints-ognissanti-maesta"],"r2frame2":["Uffizi · Santa Trinita, prophets and the lost frame","https://www.uffizi.it/en/online-exhibitions/between-human-and-divine-cimabue-and-the-santa-trinita-maesta"],
   "t2study0": [
    "Smarthistory – Bonaventura Berlinghieri, Saint Francis Altarpiece",
    "https://smarthistory.org/bonaventura-berlinghieri-saint-francis-altarpiece/"
