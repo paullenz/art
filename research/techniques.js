@@ -68,7 +68,7 @@ Object.assign(library.chapters, {
       "#The gap between Adam and Eve",
       "!10_5",
       "Adam has got both hands over his face. Eve, who has other uses for her hands, has left hers appallingly exposed. It is quite possible to spend a long time in front of Masaccio’s Expulsion in the Brancacci Chapel in Florence without paying any attention to the strip of blue between their bodies.",
-      "Look at it now. Follow the changes in the blue around Adam. In the close view linked below, the speakers trace a difference in the plaster associated with the two figures. At the level of the story Adam and Eve are expelled together. At the level of manufacture one of them could stand there complete while the other was still waiting for a fresh patch of wall.",
+      "The discussion linked below traces a change in the plaster around Adam. At the level of the story the couple are expelled together. At the level of manufacture their bodies could be painted in separate sessions. A working join can sit at the boundary of a sleeve or of a body against the sky. A change in the blue visible in a photograph can also be caused by an older intervention or deterioration. Assigning a particular line to the plastering sequence requires close examination.",
       "That interval is our way into the working life of a fresco painter. What did the people on the scaffold have to know about Eve before they started work on Adam? How much of the scene could they still change once one figure was in place? And what sort of mistake would make it worth knocking off a perfectly sound piece of plaster?",
       "^techw11",
       "#The drawing the painter is about to bury",
@@ -106,7 +106,10 @@ Object.assign(library.chapters, {
       "#When the finishing touches go first",
       "!2_6",
       "A detail added a secco, on dry plaster, depends on the bond between its own paint film and the surface below. Moisture, salts, old cleaning campaigns and the failure of a binder can affect it differently from the work beneath. A robe now dominated by a flat preparatory colour may once have carried a second, far more complicated surface.",
-      "This can alter the history we write. Imagine two adjacent scenes, one rich in tiny highlights, one broad and severe. An attribution based on that difference might discover two temperaments. A condition survey might discover a leak above one scene.",
+      "An inspection above the floor of the Brancacci Chapel in 2020 found several local problems, including separation within the plaster and losses of surface paint. Research reported by the Italian National Institute of Optics compared measurements on the chapel walls with laboratory models made with known cavities and defects. Optical interferometry measures slight movement of the surface under controlled stimulation. Microwave reflectometry gives another indication of differences below the surface. The combination helps conservators distinguish an area that needs attention from a line that merely looks suspicious in a photograph.",
+      "^r7CNR",
+      "This changes what a visitor can infer about the working painter. A lifted edge may matter urgently to conservators and tell us relatively little about a hand or a day’s work. A join in sound plaster can preserve the order in which the patches were prepared without posing the same conservation problem. The two maps answer different questions, and both are needed before interpreting a patch of colour as evidence of authorship.",
+      "^r7Brancacci",
       "In the Kiss of Judas make a list of the things that would still tell the story if every final accent vanished. Begin with the shape of the yellow cloak enclosing Christ. Then list the small things on which the precise emotional temperature depends. How far could you shift the direction of an eye before the confrontation changed?",
       "#The expensive freedom to stop",
       "!22_100",
@@ -122,7 +125,9 @@ Object.assign(library.chapters, {
       "techx31",
       "techx50",
       "techf12",
-      "techs40"
+      "techs40",
+      "r7CNR",
+      "r7Brancacci"
     ]
   },
   "t12": {
@@ -326,6 +331,9 @@ Object.assign(library.chapters, {
   }
 })
 Object.assign(library.sources, {
+ "r7CNR": ["Rocco and colleagues · Detecting detachments in the Brancacci Chapel, CNR open summary", "https://www.ino.cnr.it/?p=a12604&page_id=3403"],
+ "r7Brancacci": ["Comune di Firenze · Inspection and conservation in the Brancacci Chapel", "https://cultura.comune.fi.it/riscossioneonline/pagina/musei-civici-fiorentini-cappella-brancacci-santa-maria-del-carmine/visita-il-restauro-dal"],
+
   "techw00": [
     "The Met · Italian panel painting",
     "https://www.metmuseum.org/essays/italian-painting-of-the-later-middle-ages"
