@@ -30,6 +30,8 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
+### ACTIVE CLAIM · manual-190154-b37a · UTC start 2026-12-28T19:01:54Z · Q15 women makers · base aaff8ef
+
 ### R6g-03 and R6d-04 verified · R6a–g closed · 28 December 2026
 
 R5 remains verified (3b859aa). R6 acceptance checks passed on main and Pages through eaca4de. No outstanding review defect identified. This entry supersedes earlier holds and intermediate counts. Released manual-183904-eaf4, started 2026-12-28T18:39:04Z from 3f98ad4. The 18:45 UK dispatch at 18:48:28 overlapped this run. No second claim.
