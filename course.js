@@ -38,6 +38,20 @@ const extensions={
   23:['t59','Compare the regulation of sacred images across different cities and confessions. What evidence would establish a contemporary judgement of a specific picture?'],
   24:['t58','Construct a counterexample to a simple Italy-to-north model of the Renaissance. Use a named object and documented route of exchange.']
  }
+function accessNote(n){
+ const text={
+  3:'If the Rimini pages are unavailable, turn to page 11 of the Coletti PDF under Giotto’s cross. Look for “corporeità”. Coletti compares the weight of Christ’s body in three crosses. Which part of that comparison can you test with the photographs here?',
+  4:'If the film will not play, use the Chartreuse account for the site and the photographs of the prophets for changes of viewpoint. Keep apart what you can see in successive stills and what you imagine happens between them.',
+  7:'The Museo Civico entries distinguish the city from the countryside. If the commentary is unavailable, trace a single journey across that division and identify the point where a traveller’s protection might change.',
+  9:'For a second view of the well without the film, use the Chartreuse link under the sculpture. Check the height of the figures relative to a visitor before comparing them with the scale of Margareta’s portrait.',
+  11:'If the discussion of the trial panels is inaccessible, use the Opera del Duomo entry for the commission. Work out the positions of the two knives from the photographs. The later door cannot tell us how the judges reached their decision.',
+  12:'The Art Bulletin link may show only a citation. For the altar and skeleton use Santa Maria Novella’s account. For the bronze use the V&A text. Distinguish an interpretation you can check there from one you know only by its title.',
+  15:'If the Prado PDF is unavailable, Kemperdick’s CODART entry identifies the guild and explains the painted shrine. The American Friends of the Prado trace the panel’s journey. Neither source reproduces the infrared evidence. Cite the technical study as reported in the course if you have not examined its figures.',
+  21:'The film is optional. For the historiography essay use Gibson’s article and Falkenburg’s lecture. Record a page number for one and a timestamp for the other. Whose experience of the painting is each scholar trying to recover? If you can consult only a review, identify the reviewer and keep the limits of the extract clear.',
+  23:'If the films are unavailable, compare the account of the hearing linked under Veronese with the Web Gallery of Art view of San Giorgio. Mark where you change from reporting a witness’s words to describing a space.'
+ }[n]
+ return text?'<details class="courseBox"><summary>If a reading is unavailable</summary><p>'+text+'</p></details>':''
+}
 function further(n){
  const item=extensions[n]
  const context=anchors[n]
@@ -425,7 +439,7 @@ function week(n){
  <a class="more" href="#compare/${w.pair.join('/')}">Open both works with shared zoom →</a>
  
  ${n===11?'<p><a href="#8_5">See the later Abraham panel →</a> Find two episodes sharing its square field. Explain why it would make poor evidence for the jury’s decision.</p>':''}
- ${galleryTask(n)}${setReading(n,n-1)}${further(n)}
+ ${galleryTask(n)}${setReading(n,n-1)}${further(n)}${accessNote(n)}
  <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
  <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
  ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
