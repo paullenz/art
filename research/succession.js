@@ -241,4 +241,20 @@ In South Kensington there is a third route back to Ghiberti. The museum bought a
 A founder needs the molten bronze to reach the ends of a complicated system of passages while it can still run. In electrotyping the surface on which metal is to collect has to conduct electricity. The metal builds up gradually from a solution. Watch the museum demonstration with the fork in the tree in mind. Where would a bubble trapped against the mould leave its mark? Would it make a lump or a hollow on the finished leaf?
 ^q7elec
 We can now give the three trees different jobs. Look in Florence at the entrance to judge how much of the foliage can be made out from the pavement. Go to the museum original to study how gilding survives on the surface. Ask the London tree what detail could be transmitted by a process that allowed the maker to dispense with pouring bronze altogether. It would be an extraordinary piece of luck if a single photograph answered all three questions equally well.`)
+ Object.assign(library.sources,{
+ q7arches:['Art Institute of Chicago · Jacob and Esau, photograph of the original relief','https://archive.artic.edu/ghiberti/selected_01.html'],
+ q7loggia:['Art Institute of Chicago · Narrative and perspective in the Jacob and Esau panel','https://archive.artic.edu/ghiberti/themes.html'],
+ q7blessing:['Smarthistory · Harris and Zucker, Jacob’s deception and the blessing, from 7:04','https://smarthistory.org/lorenzo-ghiberti-gates-of-paradise-east-doors-of-the-florence-baptistery/']
+ })
+ extend('t11',`#A blind man in a room built for sight
+Open the photograph of Ghiberti’s Jacob and Esau panel. It is worth having the largest view you can get before doing anything with a ruler. At the bottom right a man leans forward from his seat to touch a young man who has come very close to him. Almost the whole of the floor in front of them is vacant. What would happen if the visitor stood up and took two steps backwards?
+^q7arches
+The old man is Isaac. He cannot see well enough to distinguish his sons and is being persuaded to give Jacob the blessing he means for Esau. There is a particular cruelty to the distance from which we can follow the deception. I can make out a dog a good deal further away from me than Jacob is from his father. Isaac has to rely on what he can feel.
+^q7blessing
+Follow the little dog towards the rear of the building. Above its back the pavement seems to slide quite rapidly underneath the receding arches. Put a piece of paper over the top half of the picture, leaving the dog and as much floor as possible. How far can you get into the building now? Restore just the first row of arches and try again.
+The Art Institute places the vanishing point within the central arch of the loggia. To test the claim, choose edges which you would expect to run parallel on a real floor. A diagonal that crosses a square from corner to corner has no business meeting a receding side of that square at the horizon. Follow two sides first. Check them against the short stretches of moulding that run back into the building. You may find it considerably easier to agree on an arch than to agree on a point.
+^q7loggia
+There is a practical reason for stopping at that degree of accuracy. In a drawing the mark representing the front of an arch and the mark representing the arch behind it lie on one sheet. Here one piece of metal actually stands in front of another. Take a step sideways in front of the door and the nearer edge will move against the further one. You can test this at your desk with two upright books, one a little behind the other. A line that seemed to continue from one cover to the next breaks at once.
+A photographer has chosen one of those positions for us. A Florentine walking towards the Baptistery could have had dozens in succession. Try to describe what stays legible throughout that approach. The distinction between the near group and the distant ones is remarkably robust. The precise coincidence of two tiny edges is fragile. And the event that matters most in this extraordinarily well ordered field of vision occurs just within the reach of a hand.
+^q7arches`)
 })()

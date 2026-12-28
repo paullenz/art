@@ -104,6 +104,22 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ beans:{venue:'Florence · cathedral square or online',title:'Three salaries and a hole in the sky',time:25,week:10,body:()=>`
+ <p>Choose a public position from which the lantern is visible, or use ${link('7_1','the distant view of the cathedral')}. No climb is required. Keep a space at the bottom of your page for three names.</p>
+ <h2>Five minutes on the ground</h2>
+ <p>Draw the line where a red slope gives way to the white structure above it. Make two drawings of a possible opening seen from above, one twice as wide as the other. Can you eliminate either from here? Which measurement would you ask a mason to bring down?</p>
+ <h2>Ten minutes at the guild</h2>
+ <p>Look at the three names set apart in the ${outside('https://duomo.mpiwg-berlin.mpg.de/ENG/HTML/S011/C064/T001/TBLOCK00.HTM','resolution of April 1420')}. Copy the names, then consult ${link('a7','Brunelleschi’s chapter')} for the terms. Draw a line across the page for the day the new payments begin. Put Battista’s old and new payments on the appropriate sides of it. Keep daily wages separate from monthly allowances.</p>
+ <h2>Ten minutes with a model</h2>
+ <p>Visit the ${outside('https://duomo.mpiwg-berlin.mpg.de/ENG/HTML/S021/C316/T007/TBLOCK00.HTM','record of the lantern opening in 1432')}. Find the same names in the sentence containing <i>modellum</i>. Write a decision the three could now communicate to a mason. Compare the result with your original two drawings. In a last sentence explain why sharing a decision in August does not settle who had to supply another model in October.</p>`},
+ leaves:{venue:'V&A South Kensington, London',title:'The tree in the Weston Cast Court',time:30,week:11,body:()=>`
+ <p>Start with the ${outside('https://www.vam.ac.uk/collections/cast-collection','V&A Cast Courts')}. Look for the Gates of Paradise in the Weston Cast Court, Room 46b. Confirm access before travel. Remotely use ${outside('https://archive.artic.edu/ghiberti/selected_02.html','the full view of the Florence doors')} for the position of the panel and mark your notes as a photograph study.</p>
+ <h2>Ten minutes to find the scale</h2>
+ <p>Locate Adam and Eve at the top left. Without zooming or moving closer, make a list of the living things you can distinguish. Draw a line at the point where recognition becomes guesswork. Repeat for one of the lowest panels. If you are using a screen, try holding it higher than your eyes and tilting it back. Note which difference between your two experiments a photograph cannot reproduce.</p>
+ <h2>Ten minutes for the leaves</h2>
+ <p>Open the ${outside('https://archive.artic.edu/ghiberti/selected_00.html','photograph of the museum original')} and ${link('8_4','the photograph of the Florence replacement')}. Find the same fork in a tree in both. Describe a difference that might be caused by lighting. At the V&A move sideways to see if a comparable change occurs in the London metal.</p>
+ <h2>Ten minutes to correct a label</h2>
+ <p>Start with the deliberately inadequate label “Lorenzo Ghiberti, 1452, bronze”. Rewrite it for the London object after consulting the ${outside('https://pssauk.org/public-sculpture-of-britain/biography/franchi-g-son/','record of Franchi’s firm')} and ${link('t12','the comparison of the three surfaces')}. Include the name of a maker, a dated event and the means by which the design travelled. Underline the word you would have to change first if the label went back to Florence.</p>`},
  rosebud:{venue:'National Gallery, London',title:'How far away is the other hand?',time:30,week:14,body:()=>`
  <p>Check ${outside('https://www.nationalgallery.org.uk/paintings/quinten-massys-an-old-woman-the-ugly-duchess','NG5769, Quinten Massys, An Old Woman')} before setting out. Room 54 was listed at the time of checking. You will also need ${outside('https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/an-old-woman-the-ugly-duchess','figures 1 and 2 of Emma Capron’s catalogue entry')}. The man was a visitor to London for two exhibitions. Work from the photographs if either panel is away.</p>
  <h2>Eight minutes without a name</h2>
@@ -202,9 +218,10 @@ const visits=(()=>{
   main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
-  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("rosebud")}${studyLink("perugia")}${studyLink("redeemer")}</div>
+  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("rosebud")}${studyLink("leaves")}${studyLink("perugia")}${studyLink("redeemer")}</div>
   <div class="courseBox"><h2>German sculpture at the Cloisters</h2>${studyLink("mitres")}</div>
   <div class="courseBox"><h2>Burgundy across collections</h2>${studyLink("procession")}</div>
+  <div class="courseBox"><h2>Florentine building records</h2>${studyLink("beans")}</div>
   <div class="courseBox"><h2>Two gardens in London</h2>
   <p>Allow 20 minutes for ${link(routeTo('16_2'),'Mantegna’s approaching soldiers')} or 35 for both versions of the Agony in the Garden. The National Gallery lists Mantegna and his brother-in-law Giovanni Bellini in ${outside(ng+'visiting/floorplans/level-2/room-63','Room 63')}. Check the display before travelling. Both pictures can also be studied online.</p>
   <p>For a separate Oxford visit, take the question of light to ${link(routeTo('18_11'),'Jerome’s book at the Ashmolean')}. Save the two observations on their own pages and download them together.</p></div>
