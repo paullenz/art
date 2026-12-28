@@ -148,3 +148,6 @@ Q09f · Baldung 136_4, https://www.metmuseum.org/art/collection/search/416796 ·
 ### P1600-Q10e · Two former attributions
 
 Commons identifies both flat reproductions as public domain and cites Marilee Cody. [150_1](https://commons.wikimedia.org/?curid=5067559), 740 × 735, flower and chain, [RCIN 420944](https://www.rct.uk/collection/420944/elizabeth-i-1533-1603). [150_2](https://commons.wikimedia.org/?curid=5067550), 493 × 488, folded hands, gold sleeves and white edging match the inventory description for [RCIN 420987](https://www.rct.uk/collection/420987/elizabeth-i-1533-1603), despite location missing on Commons. Both unchanged. Follow Royal Collection Trust’s British School over the filenames. No claim that either is by Teerlinc. No use of the Trust’s own website photography.
+
+### P1600-Q11a · Nicholas Hilliard
+151_1–3 · Met Open Access, public domain records and isPublicDomain true, CC0. Inspected the three museum web-large files including mounts. DP102154 (507 × 624), DP327707 (498 × 624), DP327706 (529 × 624). Individual collection, fund and accession credits in the viewer and gallery.tsv, linked to [32.100.311](https://www.metmuseum.org/art/collection/search/436651), [35.89.2](https://www.metmuseum.org/art/collection/search/436650) and [35.89.4](https://www.metmuseum.org/art/collection/search/436649). No V&A reproduction.
