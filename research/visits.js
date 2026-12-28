@@ -104,6 +104,43 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ pennant:{venue:'STAM, Ghent · two collection photographs',title:'Which side of the street?',time:25,week:9,body:()=>`
+ <p>Take a piece of paper you can see through against a window. Fold it lengthwise, draw a tapering outline and give the broad end a pole. You are going to try out two jobs a city painter might have been given.</p>
+ <h2>A signal from a distance · ten minutes</h2>
+ <p>Look at ${link('145_1','the first face of the standard')} for five seconds. Close it. Give yourself just six pencil strokes to get the figure and the animal onto the paper. Pinch the pole between finger and thumb and carry your drawing past a light. Which of your six strokes disappears first when the paper turns?</p>
+ <h2>A message at close quarters · ten minutes</h2>
+ <p>Now add the city’s initial. Move to the opposite pavement by turning your sheet over. Copy the corresponding detail from ${link('145_2','the other photograph')} onto this side. Hold the paper up again. Find a place where following the marks already on the cloth would make the painter’s second job harder.</p>
+ <h2>At the museum desk · five minutes</h2>
+ <p>Ask for the object by subject. Then write a second request using ${link('a145','the proposed painter’s name')}. Give a reason why the first request could still work if the second failed. Leave a note explaining what the transmitted light in your model cannot establish about the original textile.</p>`},
+ shutters:{venue:'Berlin and Madrid · online',title:'An exhibition for a closed day',time:30,week:13,body:()=>`
+ <p>Set out two postcard-sized rectangles of paper. These stand for the two pictures you have managed to borrow for a display on Jacques Daret. Leave space for two you could not borrow. No photograph of the original ensemble is available.</p>
+ <h2>Ten minutes with each loan</h2>
+ <p>On one card draw the slope of the ground under the feet of ${link('144_1','Mary and Elizabeth')}. Mark the abbot’s position with a cross. On the other trace the lowest edge of the shelter in ${link('144_2','the Nativity')} and put a cross where you think a visitor might stand without obstructing a midwife. Include a scale in centimetres from the object files.</p>
+ <h2>Five minutes for the installer</h2>
+ <p>Set the two cards one above the other. Then set them side by side. In which arrangement is it easier to make a continuous walk from one scene to the next? Put a small pencil dot where the two drawings fail to join. Save both arrangements.</p>
+ <h2>Five minutes for the label</h2>
+ <p>Read ${link('a144','the account of the commission')}. Give the visitor one reason for showing these works together that would hold even if your preferred arrangement were proved wrong. Finish by explaining why an exhibition about a working day in the chapel might have to turn every card face down.</p>`},
+ measurechild:{venue:'The Met, New York · collection online',title:'Two paintings at the same scale',time:20,week:14,body:()=>`
+ <p>Find a ruler and two scraps of paper. Make a mark ten centimetres from the edge of the first piece and another twenty centimetres along the second. The ratio between these distances is close to the ratio between the widths of the painted images at the museum.</p>
+ <h2>Before looking up the measurements</h2>
+ <p>Open ${link('49_2','the small Virgin and Child')}. Adjust the image to the shorter measure if your device allows. Otherwise use a strip as wide as the picture and fold it into quarters. Record the width of the child’s face as a fraction of the whole. Repeat for ${link('49_1','the Rest on the Flight')} using the longer measure or a fresh strip. Keep the dark margin outside your calculation.</p>
+ <h2>A disagreement worth keeping</h2>
+ <p>Compare your answer with the estimate from the <em>height</em> of the heads in ${link('a49','Gerard David’s chapter')}. If you reach different conclusions, locate one discrepancy that might result from the angle of the head. What would be the best two points to measure between if you could examine both pictures at the same table?</p>`},
+ treesofkin:{venue:'Städel Museum, Frankfurt · online',title:'Who gets a place on the tree?',time:30,week:23,body:()=>`
+ <p>This visit considers an antisemitic caricature. Begin with the organisation that ordered the paintings. You can complete the exercise using the exterior alone.</p>
+ <h2>Read from the bottom · fifteen minutes</h2>
+ <p>Set ${link('140_2','the two painted trees')} side by side on screen. Start with one seated man on each. Pick out a gesture and a piece of furniture. Now work up through the branches, stopping as soon as you meet a figure whose position you can explain from his dress alone. Give one other reason he might have been placed here. Record how much of the lettering you could actually read.</p>
+ <h2>Change the speaker · fifteen minutes</h2>
+ <p>Write a welcome for a novice who is to join the community, using the ancestry claimed on the shutters. Then write the first question a Frankfurt neighbour might ask about that ancestry. Test both against the history of the city in ${link('a140','Holbein’s chapter')}.</p>
+ <p>If studying the interior, open ${link('140_4','the Resurrection')} and use the museum commentary to identify an addition to the biblical narrative. In your label make the painter or the commissioners the subject of the verb describing the exclusion. Cite a detail. State where you lack the evidence to decide which party chose it.</p>`},
+ vapour:{venue:'The Met, New York · online print room',title:'A change of weather in the print room',time:25,week:24,body:()=>`
+ <p>Imagine that the lender has room for only one impression in a case devoted to the history of light. You may ask for a second if you can demonstrate something that vanishes from the exhibition when the first is shown alone.</p>
+ <h2>Prepare the case · ten minutes</h2>
+ <p>Start with ${link('136_4','the earlier Witches')}. Choose one of the small shapes just above the pot. Enlarge it until you can describe how the boundary is made. Write instructions for finding it from the nearest hand. Try your directions on ${link('136_1','the grey impression')}. A difference in the margins of the two sheets may throw you off if you begin from a corner.</p>
+ <h2>Prepare the loan request · ten minutes</h2>
+ <p>In ${link('compare/136_4/136_1','parallel view')} locate an area apparently untouched by either ink. Use its neighbours to explain why the same paper can look almost dull on one side and brilliantly illuminated on the other. Check whether you have assumed the photographs were taken under identical conditions.</p>
+ <h2>The curator objects · five minutes</h2>
+ <p>The case could hold two different designs. What would ${link('136_2','Saint Sebastian')} add? Decide which two sheets to request. Record the third accession number and the single most serious loss involved in leaving it out.</p>`},
  letters:{venue:'Santa Maria in Trastevere, Rome · in church or online',title:'Read the middle line first',time:25,week:5,body:()=>`
  <p>Use the two photographs if the church is in use, access is limited or the lower band of the apse is hard to see. Find the lower row of stories before you try to identify a figure. The best starting point is a line of red.</p>
  <h2>Five minutes to separate the bands</h2>
@@ -259,6 +296,7 @@ const visits=(()=>{
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
   <div class="courseBox"><h2>From the workshop to the gallery</h2>${studyLink("letters")}${studyLink("elbow")}${studyLink("cutedge")}${studyLink("model")}${studyLink("proof")}</div>
+  <div class="courseBox"><h2>From Ghent to the Upper Rhine</h2>${studyLink("pennant")}${studyLink("shutters")}${studyLink("measurechild")}${studyLink("treesofkin")}${studyLink("vapour")}</div>
   <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("rosebud")}${studyLink("leaves")}${studyLink("perugia")}${studyLink("redeemer")}</div>
   <div class="courseBox"><h2>German sculpture at the Cloisters</h2>${studyLink("mitres")}</div>
   <div class="courseBox"><h2>Burgundy across collections</h2>${studyLink("procession")}</div>

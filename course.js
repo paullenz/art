@@ -251,12 +251,13 @@ const galleryTasks={
   "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project. For a second visit to the project, reconstruct the chapel in 1519 from the Sibyl’s painted seat to the woven scenes of papal succession. Which images could leave the room?"
  ]
 }
-const comparisonWeeks={5:['81_1','81_2'],12:['9_8','27_1'],15:['20_2','20_1'],9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
+const comparisonWeeks={21:["21_6","21_7"],5:['81_1','81_2'],12:['9_8','27_1'],15:['20_2','20_1'],9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
 function galleryTask(n){
  const task=galleryTasks[n]
  if(!task)return ''
  const [ids,question]=task
  const option={
+  21:[comparisonWeeks[n],'Two journeys across a hinge', 'Locate the join between the closed shutters. List what the traveller would lose if one half opened before the other. Now choose a person following the wagon and name one consequence of the journey visible to you alone. Explain what an argument about temptation would lose if the outside were missing.'],
   5:[comparisonWeeks[n],'Who can read the gold?', 'Draw three equal areas of the ground. In each, outline a hand or vessel that interrupts the gold. Which gesture depends most on that empty space? Explain one limit imposed by the photographs.'],
   12:[comparisonWeeks[n],'A victory before or after the fight?', 'Cover the heads of both Davids and draw the line of weight through each body. Use a detail below the waist to place the action in time, then test your choice against the face.'],
   15:[comparisonWeeks[n],'The view from the floor', 'Mark where you could kneel closest to the bed and to the infant. Describe how a seated or kneeling figure makes room for you or cuts off your approach. Separate the effect of a painted obstacle from that of a trimmed edge.'],
