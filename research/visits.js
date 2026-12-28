@@ -104,6 +104,36 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ tribunal:{venue:'Prado, Madrid · two panels from Ávila',title:'Separate the hearing from the sentence',time:20,week:23,body:()=>`
+ <p>The second picture includes an execution. For an alternative use only ${link('159_1','the trial of the books')} and make a diagram of the hands that could touch a book. Give yourself five minutes before consulting the account of the miracle.</p>
+ <h2>Eight minutes for two witnesses</h2>
+ <p>Choose a person beside the fire and a spectator behind. Mark the parts of the test each can see. If you use ${link('159_2','the tribunal')} instead, choose a spectator above the rail and one below. Draw a line to the person who appears to have the power to stop proceedings. What interrupts it?</p>
+ <h2>Seven minutes with the label</h2>
+ <p>Read ${link('a159','the account of the friary walls')}. Write a label of fifty words explaining how the order wanted to be remembered. Remove any sentence that claims to know what a prisoner believed. Save the detail that forced the largest change.</p>`},
+ thorn:{venue:'Museo Nacional de Escultura, Valladolid · San Francisco',title:'At the edge of the burial chapel',time:25,week:15,body:()=>`
+ <p>Allow five minutes for ${link('160_1','the whole group')}. Stand far enough back to take in both ends without moving your head, or reduce the image accordingly. Pick the first gesture that seems directed at you. Give its position as a fraction of the width.</p>
+ <h2>Ten minutes at the left end</h2>
+ <p>Open ${link('160_2','the closer view')}. Draw only the spaces between the fingers. Read the museum’s account and use a different colour to mark where its identification would require a small object. How much of the drawing changed? If the view is obstructed in the gallery, record the obstruction.</p>
+ <h2>Ten minutes to change chapels</h2>
+ <p>At ${link('160_3','Saint Anthony')} find an equally small point of contact that bears weight. Write one instruction for lighting each sculpture. Identify a shadow you would keep and one that might give a visitor the wrong idea about the original setting.</p>`},
+ seal:{venue:'Museu de Lamego and Museu de Setúbal · online',title:'An inventory of interruptions',time:20,week:14,body:()=>`
+ <p>Spend four minutes on ${link('161_2','the room at Lamego')}. Inventory everything you can see that was already there before the angel came. Put a question mark next to anything that could have arrived with him.</p>
+ <h2>Eight minutes in another household</h2>
+ <p>Repeat the exercise in ${link('162_1','the room at Setúbal')}. Match the two books by their distance from a hand. On which page would it be easiest to resume reading? Mark one edge that could be a page, a shelf or a fold depending on the reproduction.</p>
+ <h2>Eight minutes to authenticate a message</h2>
+ <p>Follow the museum reference in ${link('a161','the Lamego commission')} to the bishop’s seal. Compare its purpose with the seals described on Gabriel’s parchment. Record a similarity and a reason the bishop’s letter cannot prove what the artist intended.</p>`},
+ carver:{venue:'Lisbon and Setúbal · online altarpiece room',title:'Send a question to the carpenter',time:25,week:13,body:()=>`
+ <p>Use five minutes to draw the outer dimensions of ${link('163_1','two friars')} and ${link('163_2','the burial')} at one tenth scale. Keep the bottom edges level. Mark the point at which the heads of the standing friars would fall in the other picture.</p>
+ <h2>Ten minutes for a disputed arrangement</h2>
+ <p>Read ${link('a163','the account of Olivier de Gand')}. Place the two rectangles on opposite sides of a central strip reserved for sculpture. Move one up a row. What would a surviving length of moulding have to preserve to show which layout was possible?</p>
+ <h2>Ten minutes for a second community</h2>
+ <p>Set ${link('162_2','the three women')} beside the friars. Choose a reason to put them at the same height and a reason to hesitate. Write a request for a measurement from Setúbal that a carpenter could answer without knowing the names of the saints.</p>`},
+ passage:{venue:'Museu Nacional Grão Vasco, Viseu · online',title:'Test an old installation photograph',time:20,week:21,body:()=>`
+ <p>Give yourself three minutes to decide where the seat ends in ${link('161_3','the detail of Peter')}. Sketch its missing foot. Then open the full image in the museum source. Use a broken line to correct your prediction.</p>
+ <h2>Ten minutes beneath the floor</h2>
+ <p>Count the figures along the bottom and note one attribute for each pair. Consult the curator’s list. Imagine an earlier photograph showed a different row of men in precisely that space. Write two explanations before reading the display history.</p>
+ <h2>Seven minutes to decide what travels</h2>
+ <p>Compare ${link('161_1','the Magi from the chancel')}. What trace would you look for on the edge of a panel to determine whether a carpenter had fitted it into a fresh opening? Save a caption that distinguishes the date of the painting from the date of a photograph.</p>`},
  niche:{venue:'New York and Valladolid · online sculpture study',title:'Build a corner for a missing saint',time:25,week:12,body:()=>`
  <p>Prop two books upright at right angles. Cut a paper strip ten centimetres tall for ${link('156_1','the unidentified figure at the Met')}. At roughly one tenth scale mark the turn of the head and the reach of the arm. Leave the first five minutes for moving the books apart and together until the hand just clears the corner.</p>
  <h2>Three approaches in ten minutes</h2>
@@ -399,6 +429,7 @@ const visits=(()=>{
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
   <div class="courseBox"><h2>From the workshop to the gallery</h2>${studyLink("letters")}${studyLink("elbow")}${studyLink("cutedge")}${studyLink("model")}${studyLink("proof")}</div>
+  <div class="courseBox"><h2>From Ávila to Viseu</h2>${studyLink("tribunal")}${studyLink("thorn")}${studyLink("seal")}${studyLink("carver")}${studyLink("passage")}</div>
   <div class="courseBox"><h2>Lisbon, Valladolid and Toledo</h2>${studyLink("niche")}${studyLink("paving")}${studyLink("contract")}${studyLink("assembly")}${studyLink("chapel")}</div>
   <div class="courseBox"><h2>From a royal sitting to the workshop</h2>${studyLink("jewels")}${studyLink("patternroom")}${studyLink("bathhouse")}${studyLink("janet")}${studyLink("velvet")}</div>
   <div class="courseBox"><h2>From the open book to the Tudor portrait</h2>${studyLink("openings")}${studyLink("sureties")}${studyLink("glasscase")}${studyLink("layers")}${studyLink("ivorybox")}</div>
