@@ -169,7 +169,6 @@ Finally, turn the two royal portraits over in imagination. The boy has the ace o
  const salt=['Polly Saltmarsh · Portrait of an Unknown Lady, British Art Studies 17, figures 1, 3, 4 and conclusion','https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady']
  const yc='Yale Center for British Art, Paul Mellon Collection · B1974.2.59 · via British Art Studies 17 · Public domain'
  const yloc='Yale Center for British Art · B1974.2.59'
- const yref=i=>'https://britishartstudies.ac.uk/issues/17/iiif/psaltmarsh-fig'+i+'/psaltmarsh-fig'+i+'/static-inline-figure-image.jpg'
  registerArtist(149,'Susanna Horenbout','c. 1503–by 1554','Ghent, Antwerp and the English court','Northern Europe','Susanna_Horenbout',
  [['1521','Dürer records buying her work in Antwerp.'],['1532–33','Named with John Parker in royal gift records.'],['1539','Marries John Gilman and travels to join Anne of Cleves.'],['1544','Receives black satin from Princess Mary.']],
  [['Portrait of an Unknown Lady · proposed connection only',1534,'Possibly 1533–34 · date and sitter disputed','Watercolour on vellum · 7 × 6.4 cm',yloc,'yal1',[626,617],null,'Figure 1 in Saltmarsh. Captioned Lucas Horenbout there. The author proposes Susanna as a possibility in her conclusion. No secure autograph work is claimed.',salt[1],yc+' · fig. 1'],

@@ -251,12 +251,14 @@ const galleryTasks={
   "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project. For a second visit to the project, reconstruct the chapel in 1519 from the Sibyl’s painted seat to the woven scenes of papal succession. Which images could leave the room?"
  ]
 }
-const comparisonWeeks={21:["21_6","21_7"],5:['81_1','81_2'],12:['9_8','27_1'],15:['20_2','20_1'],9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
+const comparisonWeeks={22:["148_1","149_1","150_2"],11:["146_1","147_2"],21:["21_6","21_7"],5:['81_1','81_2'],12:['9_8','27_1'],15:['20_2','20_1'],9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
 function galleryTask(n){
  const task=galleryTasks[n]
  if(!task)return ''
  const [ids,question]=task
  const option={
+  22:[comparisonWeeks[n],'What can a court account buy?', 'Choose a salary, a gift and a payment for a journey from the linked lives. For each, write down the recipient and the activity. Which would let you put an artist’s name on a specific miniature? Give two independent reasons to qualify a label.'],
+  11:[comparisonWeeks[n],'Who controls the first line?', 'Compare a written claim of authorship with the end of a Gospel reading. Make a thumbnail drawing of each in which you exchange the places of the two texts. Explain how the change affects which part of the page you read first.'],
   21:[comparisonWeeks[n],'Two journeys across a hinge', 'Locate the join between the closed shutters. List what the traveller would lose if one half opened before the other. Now choose a person following the wagon and name one consequence of the journey visible to you alone. Explain what an argument about temptation would lose if the outside were missing.'],
   5:[comparisonWeeks[n],'Who can read the gold?', 'Draw three equal areas of the ground. In each, outline a hand or vessel that interrupts the gold. Which gesture depends most on that empty space? Explain one limit imposed by the photographs.'],
   12:[comparisonWeeks[n],'A victory before or after the fight?', 'Cover the heads of both Davids and draw the line of weight through each body. Use a detail below the waist to place the action in time, then test your choice against the face.'],
@@ -271,7 +273,7 @@ function galleryTask(n){
   20:[comparisonWeeks[n],'Who witnessed the exchange?', 'Follow the transfer of a key or ring. Draw the people who could actually see it. In Florence a wedding guest could dine in front of a painted pope. Explain the difference between being seen at a ceremony and being there.'],
   19:[comparisonWeeks[n],'A camera at the church door', 'Put one sentence about Bramante in each of two columns, visible from here and requiring a second view. Use the city guides to correct one sentence. Apply the same distinction to the photographed refectory in Milan.']
  }[n]
- const alternative=option?'<details class="courseBox"><summary>Optional comparison · 15 minutes · '+option[1]+'</summary><p>'+option[2]+'</p><ol>'+option[0].map(id=>'<li>'+link(id,artist(W[id]).title+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>':''
+ const alternative=option?'<details class="courseBox"><summary>Optional comparison · 15 minutes · '+option[1]+'</summary><p>'+option[2]+'</p><ol>'+option[0].map(id=>'<li>'+link(id,label(W[id])+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>':''
  return alternative+'<details class="courseBox"><summary>Gallery seminar · '+guidedWorks[ids[0]].label+'</summary><p>'+question+'</p><ol>'+ids.map(id=>'<li>'+link(id,W[id].title+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>'
 }
 function exportCourse(){

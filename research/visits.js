@@ -104,6 +104,42 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ openings:{venue:'British Library, London · online reconstruction',title:'What could the reader see at once?',time:25,week:3,body:()=>`
+ <p>Cut or fold two rectangles thirteen centimetres tall and nine and a half wide. Stand them together like the pages of a book. These are approximately the dimensions given for the Sforza Hours. The library catalogue supplies a sequence even where its digitised images are unavailable.</p>
+ <h2>Five minutes to get the sides right</h2>
+ <p>Label the left page 12v and the right 13r. Mark a rectangle sixty-five millimetres high and fifty wide on each to suggest the ordinary writing area. Open ${link('147_2','the last side of the Gospel extracts')}. On the left page sketch the curve under the boys’ feet. How much room have they left for the text?</p>
+ <h2>Ten minutes to make a transition</h2>
+ <p>On the right write a heading for the Hours of the Cross. Leave the rest blank. Read from the top of the left page to the heading on the right. Now try starting at the red figure pulling on the rope. Which route puts the greatest distance between two consecutive pieces of writing?</p>
+ <h2>Ten minutes to audit the model</h2>
+ <p>Check the first volume in the catalogue linked under the painting. Mark in pencil everything the record fixes. Ring the places where you invented a layout. Take one ring back to ${link('a147','the account of the missing leaves')} and explain what a new photograph could settle.</p>`},
+ sureties:{venue:'Ghent and Bruges · online study room',title:'Whose credit is good in Ghent?',time:20,week:13,body:()=>`
+ <p>Begin with ${link('a20','Hugo van der Goes')} and the section on standing surety. Allow five minutes to make two lists of people willing to take a financial or professional risk for a painter. Keep the dates beside the names.</p>
+ <h2>Ten minutes with a difficult comparison</h2>
+ <p>Set ${link('compare/20_4/146_2','the Portinari Altarpiece next to the Resurrection')}. Try to locate three people in each who have further to walk. Copy the spaces between them as short horizontal strokes. Measure the distance between your marks. Is the sense of a group stronger when the gaps are equal or when one member seems to be getting ahead?</p>
+ <h2>Five minutes for the counterargument</h2>
+ <p>Open ${link('a146','the life of Simon Bening')}. Give the strongest reason a model might have reached him from Hugo’s circle. Now delete the names. Does anything in your drawings require that particular route of transmission? Record a second way to arrive at the same solution.</p>`},
+ glasscase:{venue:'The Met, New York and Fitzwilliam Museum, Cambridge · online',title:'Give the viewer a lens',time:25,week:15,body:()=>`
+ <p>Begin with ${link('146_1','Simon Bening’s self-portrait')}. On a piece of paper draw the outer dimensions from the record. Mark the two circles of the spectacles inside it before attempting the face. Give yourself five minutes. Note which rim was easier to place.</p>
+ <h2>Ten minutes in Cambridge</h2>
+ <p>Follow the Fitzwilliam link in ${link('a146','Four leaves and two')}. The Annunciation has a pond in its border. Find an area of grass with no apparent change of colour. Then look at the museum’s magnified view of the grass. Record a colour you had missed and estimate how far it would be visible at the scale of your drawing.</p>
+ <h2>Ten minutes in New York</h2>
+ <p>Find the distant door in ${link('49_2','the Virgin and Child')}. Choose one detail beside it that you would like to see under the same magnification. Write a request for a photograph precise enough for a conservator to know where to point the camera. Explain why the result might still leave the landscape painter anonymous.</p>`},
+ layers:{venue:'Yale Center for British Art, New Haven · technical images online',title:'Three views, one young woman',time:30,week:22,body:()=>`
+ <p>Set aside ten minutes for each view. Use only the images for the first pass. In the field notes give three separate answers to the question “Where does the face end?”</p>
+ <h2>Start behind the picture</h2>
+ <p>Open ${link('149_2','the reverse')}. Keep the room light steady. Find the shadow of the sitter and draw an arrow indicating the direction she faces. Put a mark at the darkest part of the outer edge. Before turning over, predict which side of the picture will have suffered most.</p>
+ <h2>Turn to the colour photograph</h2>
+ <p>Look at ${link('149_1','the blue beside the hood')}. Write down the direction of your new arrow. Decide where a patch of brown is most likely to be a loss. Give one reason to hesitate before describing a feature of the portrait as a mistake in painting.</p>
+ <h2>Take the light away</h2>
+ <p>Use ${link('compare/149_3/149_1','the infrared comparison')}. Follow the lower lip down to the necklace. Which contour can you see independently? Read Saltmarsh’s account and put her finding on a new line. End with one change you would make to the display label and one name you would keep off it.</p>`},
+ ivorybox:{venue:'Royal Collection · online inventory exercise',title:'The wrong picture in the right box',time:25,week:24,body:()=>`
+ <p>Imagine that a collection has been moved and the labels on two cases have come loose. Your task is to identify the pictures. It would be helpful to know who painted them. It should also be possible to finish the job without that information.</p>
+ <h2>Ten minutes to describe</h2>
+ <p>Compare ${link('compare/150_1/150_2','the two Elizabeths')}. Allow exactly twelve words per picture. Exclude colours until you have named one feature of the dress that would work in a monochrome reproduction. Cover one portrait and try to recognise the other from the wrong description.</p>
+ <h2>Ten minutes with an earlier inventory</h2>
+ <p>Open ${link('150_2','the record of the folded hands')}. Follow the museum link to the account of the ivory box. Which detail of your description would have been most useful to Charles I’s surveyor? Which detail in his record has been lost to a viewer of a cropped photograph?</p>
+ <h2>Five minutes to return a name</h2>
+ <p>Read ${link('a150','Levina Teerlinc’s gift history')}. Add one sentence about a picture of Elizabeth known through a written record. Explain why you have resisted pasting the label for it onto either case.</p>`},
  pennant:{venue:'STAM, Ghent · two collection photographs',title:'Which side of the street?',time:25,week:9,body:()=>`
  <p>Take a piece of paper you can see through against a window. Fold it lengthwise, draw a tapering outline and give the broad end a pole. You are going to try out two jobs a city painter might have been given.</p>
  <h2>A signal from a distance · ten minutes</h2>
@@ -296,6 +332,7 @@ const visits=(()=>{
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
   <div class="courseBox"><h2>From the workshop to the gallery</h2>${studyLink("letters")}${studyLink("elbow")}${studyLink("cutedge")}${studyLink("model")}${studyLink("proof")}</div>
+  <div class="courseBox"><h2>From the open book to the Tudor portrait</h2>${studyLink("openings")}${studyLink("sureties")}${studyLink("glasscase")}${studyLink("layers")}${studyLink("ivorybox")}</div>
   <div class="courseBox"><h2>From Ghent to the Upper Rhine</h2>${studyLink("pennant")}${studyLink("shutters")}${studyLink("measurechild")}${studyLink("treesofkin")}${studyLink("vapour")}</div>
   <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("rosebud")}${studyLink("leaves")}${studyLink("perugia")}${studyLink("redeemer")}</div>
   <div class="courseBox"><h2>German sculpture at the Cloisters</h2>${studyLink("mitres")}</div>
