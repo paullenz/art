@@ -1249,6 +1249,7 @@ Object.assign(library.chapters, {
  },
  "a26": {
   "refs": [
+   "r7Trinity",
    "renm6_1",
    "renx3_2",
    "renz3_0",
@@ -1279,10 +1280,12 @@ Object.assign(library.chapters, {
    "!26_2",
    "Enter Santa Maria presso San Satiro in Milan by way of the city’s guide below. The photograph alongside shows the approach to the church and its later façade. Save your judgement of Bramante for the view down the nave.",
    "^renz3_0",
-   "The arms of the church create a reasonable expectation of what should happen beyond the crossing. A deep space ought to open behind the altar. A barrel vault divided into coffers appears to carry the eye towards its far wall. The city guide gives the apparent depth as about 9.7 metres. The actual space available was under a metre.",
-   "The solution combines modelling and paint. Actual projections catch light, while the shrinking coffers imply a depth the building cannot supply. Walking sideways weakens the agreement between those coffers and the real crossing. In this church the object at the centre of the illusion was already important to its worshippers. The votive image of the Madonna and Child could have a visually ample setting even with a street behind the apse. The city’s two measurements, 97 centimetres and about 9.7 metres, describe physical depth and apparent depth respectively.",
+   "The arms of the church create a reasonable expectation of what should happen beyond the crossing. A deep space ought to open behind the altar. A barrel vault divided into coffers appears to carry the eye towards its far wall. Milan’s guide puts the apparent depth at about 9.7 metres. Bramante had 97 centimetres. A visitor who took those figures literally would expect to be able to walk ten times as far as the building allows.",
+   "The solution combines modelling and paint. Actual projections catch light, while the shrinking coffers imply a depth the building cannot supply. Walking sideways weakens the agreement between those coffers and the real crossing. In this church the object at the centre of the illusion was already important to its worshippers. The votive image of the Madonna and Child could have a visually ample setting even with a street behind the apse.",
+   "Put a finger over Christ in Masaccio’s Trinity. The curve of the arch, the capitals and the rows of coffers still give you a chapel with a ceiling high enough to stand under. Do the same to the figure in Bramante’s Christ at the Column. A strip of landscape survives at the left and a length of upright behind the head. You could make the room twice as high without having to alter either. At San Satiro an architect made a shallow space seem deep by giving it a ceiling. On the painted panel he can leave you uncertain how far the ceiling is above the prisoner. The shoulders supply almost the only measure of the space.",
+   "^r7Trinity",
+   "^renf0_0",
    "~10_7/26_3",
-   "Masaccio’s Trinity provides a comparison for a painted room imagined behind a wall. The paired view below moves from that fresco to Bramante’s panel of Christ. The photograph of San Satiro above shows the later exterior. The city guide supplies the view inside, where the illusion can be judged.",
    "#A room assembled from a shoulder",
    "!26_3",
    "Try to draw the plan of the room in Bramante’s Christ at the Column in the Brera. There is an opening onto a distant view. A support runs out of the picture. A body comes so far forward that there is scarcely room to accommodate the arms. How many walls could you put down with confidence?",
