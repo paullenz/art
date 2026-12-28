@@ -5,7 +5,7 @@ const publishedArtists=A.filter(Boolean)
 const topics=[...T,...publishedArtists].sort(byDate),all=[...topics,...works]
 const lastYear=Math.max(1773,...all.map(o=>Number(o.year)||0))
 $('#rangeEnd').textContent=lastYear
-const entry=id=>all.find(o=>o.id===id), link=(id,label)=>`<a href="#${id}">${label||entry(id).title}</a>`,label=o=>o.kind||artist(o).title
+const entry=id=>all.find(o=>o.id===id), link=(id,label)=>`<a href="#${id}">${label||entry(id).title}</a>`,label=o=>o.kind||o.attribution||artist(o).title
 const options=(list,val)=>list.map(x=>`<option ${x==val?'selected':''}>${x}</option>`).join('')
 function grid(list){return '<div class="grid">'+list.map(o=>`<a class="tile" href="#${o.id}">${img(o.im||o.id)}<small>${o.year} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
 function sourceCard(id){
@@ -32,10 +32,10 @@ function imageRegister(){
 function figure(id){
  if(W[id].external){
  const w=W[id]
- return `<figure class="plate"><a class="viewWork" href="${w.rights}" target="_blank" rel="noopener">${sourceCard(id)}View ${w.title} at source ↗</a><figcaption>${link(id,'Object record · '+w.title)}<br>${link('a'+w.a,artist(w).title)}</figcaption><aside class="credit">Images remain with the credited source. Open the view in a new tab to compare.</aside>${recordFor(id)}</figure>`
+ return `<figure class="plate"><a class="viewWork" href="${w.rights}" target="_blank" rel="noopener">${sourceCard(id)}View ${w.title} at source ↗</a><figcaption>${link(id,'Object record · '+w.title)}<br>${link('a'+w.a,label(w))}</figcaption><aside class="credit">Images remain with the credited source. Open the view in a new tab to compare.</aside>${recordFor(id)}</figure>`
  }
  let [width,height]=W[id].size||artworkSize[id], w=W[id]
- return `<figure class="plate"><div>${img(id).replace('loading="lazy"',`width="${width}" height="${height}" loading="eager"`).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${link(id,w.title+' ↗')} · ${objectFiles[id]?.[0]||"c. "+w.year}<br>${link('a'+w.a,artist(w).title)}</figcaption><aside class="credit">${reproductionCredit(id)}</aside>${recordFor(id)}</figure>`
+ return `<figure class="plate"><div>${img(id).replace('loading="lazy"',`width="${width}" height="${height}" loading="eager"`).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${link(id,w.title+' ↗')} · ${objectFiles[id]?.[0]||"c. "+w.year}<br>${link('a'+w.a,label(w))}</figcaption><aside class="credit">${reproductionCredit(id)}</aside>${recordFor(id)}</figure>`
 }
 let scale=1
 function show(id){$('#viewer').innerHTML=img(id);scale=1;$('dialog').showModal();$('#viewer').scrollTo(0,0)}
@@ -49,7 +49,7 @@ function home(){
 }
 function events(){
  let list=filter==='Work'?works.slice().sort(byDate):topics.filter(o=>filter==='All entries'||o.kind===filter)
- $('.events').innerHTML=list.map(o=>`<div class="event" data-y="${o.year}"><div class="year">${o.year}</div><a href="#${o.id}">${img(o.im||o.id)}</a><div><small>${label(o)}${o.city?' &nbsp; / &nbsp; '+o.city:''}</small><h2>${link(o.id)}</h2><p>${o.p||'From the collection of works by '+artist(o).title+'.'}</p><a class="more" href="#${o.id}">Explore ${o.keys?'artist':(o.kind||'work').toLowerCase()} →</a></div></div>`).join('')
+ $('.events').innerHTML=list.map(o=>`<div class="event" data-y="${o.year}"><div class="year">${o.year}</div><a href="#${o.id}">${img(o.im||o.id)}</a><div><small>${label(o)}${o.city?' &nbsp; / &nbsp; '+o.city:''}</small><h2>${link(o.id)}</h2><p>${o.p||o.attribution||'From the collection of works by '+artist(o).title+'.'}</p><a class="more" href="#${o.id}">Explore ${o.keys?'artist':(o.kind||'work').toLowerCase()} →</a></div></div>`).join('')
  records=[...document.querySelectorAll('.event')];scrollYear()
 }
 function jump(y){let e=records.find(x=>+x.dataset.y>=y)||records.at(-1);e.scrollIntoView();scrollYear()}
@@ -195,11 +195,11 @@ function find(){
 }
 function compare(left,right){
  let ids=[W[left]?left:'0_1',W[right]?right:'2_10']
- main.innerHTML=`<section><small>Looking exercise</small><h1>Compare two works</h1><div class="row"><button onclick="compare('0_1','2_10')">Two thrones</button><button onclick="compare('7_4','8_8')">The competition reliefs</button><button onclick="compare('3_1','11_1')">Two Annunciations</button><button onclick="compare('10_7','12_1')">Two interiors</button><button onclick="compare('9_8','9_1')">Two Davids</button><label ${ids.every(id=>W[id].external)?'hidden':''}>Zoom <input aria-label="Zoom both works"  type="range" min="1" max="4" step=".1" value="1" oninput="document.querySelectorAll('.pair img').forEach(i=>{i.style.width=this.value*100+'%';i.style.height=this.value*54+'vh'});document.querySelectorAll('.pair figure div').forEach(d=>d.style.maxHeight='54vh')"></label></div><div class="pair">${ids.map((id,i)=>`<div><select aria-label="Choose work ${i+1}" onchange="location.hash='compare/'+[...document.querySelectorAll('.pair select')].map(s=>s.value).join('/')">${works.map(w=>`<option value="${w.id}" ${w.id===id?'selected':''}>${artist(w).title} — ${w.title}</option>`).join('')}</select>${figure(id)}</div>`).join('')}</div><h3>Look again</h3><p class="lead">${studyPrompt(...ids)||(({'7_4':'8_8','0_1':'2_10','3_1':'11_1','10_7':'12_1','9_8':'9_1'})[ids[0]]===ids[1]&&({'7_4':'Follow the blade towards Isaac. Where is the angel at this instant? Which version leaves more time for the intervention?', '0_1':'Look at the feet of the angels. Which could you imagine walking round the back of the throne?', '3_1':'Follow the line between Gabriel and Mary. How does each painter fill the interval?', '10_7':'Where would you stand in each room? Look at the ceiling in one and the mirror in the other.', '9_8':'Where does each boy carry his weight? What changes when the outline of the leg becomes visible?'})[ids[0]])||'Where did you look first in each work? Trace the lines that brought your eye there and compare the direction of the light.'}</p></section>`
+ main.innerHTML=`<section><small>Looking exercise</small><h1>Compare two works</h1><div class="row"><button onclick="compare('0_1','2_10')">Two thrones</button><button onclick="compare('7_4','8_8')">The competition reliefs</button><button onclick="compare('3_1','11_1')">Two Annunciations</button><button onclick="compare('10_7','12_1')">Two interiors</button><button onclick="compare('9_8','9_1')">Two Davids</button><label ${ids.every(id=>W[id].external)?'hidden':''}>Zoom <input aria-label="Zoom both works"  type="range" min="1" max="4" step=".1" value="1" oninput="document.querySelectorAll('.pair img').forEach(i=>{i.style.width=this.value*100+'%';i.style.height=this.value*54+'vh'});document.querySelectorAll('.pair figure div').forEach(d=>d.style.maxHeight='54vh')"></label></div><div class="pair">${ids.map((id,i)=>`<div><select aria-label="Choose work ${i+1}" onchange="location.hash='compare/'+[...document.querySelectorAll('.pair select')].map(s=>s.value).join('/')">${works.map(w=>`<option value="${w.id}" ${w.id===id?'selected':''}>${label(w)} — ${w.title}</option>`).join('')}</select>${figure(id)}</div>`).join('')}</div><h3>Look again</h3><p class="lead">${studyPrompt(...ids)||(({'7_4':'8_8','0_1':'2_10','3_1':'11_1','10_7':'12_1','9_8':'9_1'})[ids[0]]===ids[1]&&({'7_4':'Follow the blade towards Isaac. Where is the angel at this instant? Which version leaves more time for the intervention?', '0_1':'Look at the feet of the angels. Which could you imagine walking round the back of the throne?', '3_1':'Follow the line between Gabriel and Mary. How does each painter fill the interval?', '10_7':'Where would you stand in each room? Look at the ceiling in one and the mirror in the other.', '9_8':'Where does each boy carry his weight? What changes when the outline of the leg becomes visible?'})[ids[0]])||'Where did you look first in each work? Trace the lines that brought your eye there and compare the direction of the light.'}</p></section>`
 }
 let last=-1
 function quiz(){
- let next;do{next=Math.floor(Math.random()*A.length)}while(next===last||!A[next]||W[A[next].im].external);last=next
+ let next;do{next=Math.floor(Math.random()*A.length)}while(next===last||!A[next]||W[A[next].im].external||W[A[next].im].attribution);last=next
  let a=A[next],choices=[a,...A.filter(x=>x!==a).sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5)
  $('#quiz').innerHTML=`<img class="question" src="${W[a.im].path||a.im+'.webp'}" alt="Unidentified work for the attribution exercise"><div class="row">${choices.map(x=>`<button onclick="answer('${x.id}')">${x.title}</button>`).join('')}</div><div id="answer"></div>`
 }
