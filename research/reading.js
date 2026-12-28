@@ -83,17 +83,33 @@ page('t27','Baroque naturalism',1602,'Movement','35_1',['emmausNG','trevesNG','a
  '#The time of a gesture',
  'A hand poised against a spike and a basket balanced close to an edge make a similar demand. We supply the next movement. In one case a saint’s legendary suffering guides the anticipation. In the other the precarious fruit is incidental to the biblical event. An invention outside the text can be the very thing that makes us feel present at the scene.'
 ])
-page('t28','Who judged a religious picture?',1563,'History','36_1',['council25','emmausNG','trevesNG'],[
- 'In December 1563 the Council of Trent addressed the use of sacred images. Begin with the distinction between honour paid before an image and the person to whom that honour passes. Why would it matter where a spectator understood the power of a picture to reside?',
- 'The decree gives images an educational function. It also worries about error, inappropriate attractions and unfamiliar imagery. A painter can make a body more memorable by making it more attractive. An official judging the result might disagree about which purpose the beauty served.',
- 'Write three labels for Catherine’s wheel. Imagine a bishop concerned about correct teaching, a collector concerned with the artist’s hand and a worshipper seeking a saint’s help. Which words would all three recognise?'
+page('t28','Who judged a religious picture?',1563,'History','34_8',['council25','v26Kap','v26Lev'],[
+ 'At the right of a Venetian banquet a guard leans back against a balustrade. Someone looking at the same painting wanted to know what soldiers were doing at the Last Supper.',
+ 'A council could issue a decree, a prior carry a message and a tribunal impose a deadline. Which of them could make a painter put down his brush and begin again?',
+ 'Find the dog in front of Christ. Keep an eye on it as you read the evidence for what was supposed to change.'
 ],[
- '#Follow the chain of authority',
- 'Read the final part of the decree for the role of bishops. Identify the circumstances in which an unusual image would require approval. Now try to get from that sentence to the visible shape of a sleeve. Each intervening step requires evidence about a decision, a setting or a viewer.',
- 'A commission by a Roman collector such as Mattei establishes a specific relationship. It does not tell us whether he prescribed every detail. Our evidence for the circumstances of the London Saint Catherine is thinner. An unknown first destination is a reason to compare possible uses carefully.',
- '!36_1',
- '#A test for historical explanation',
- 'Propose a feature that would be expected if instruction were decisive, such as the conspicuous display of a saint’s attribute. Then consider whether a collector might want exactly the same thing for another reason. The pleasure of identifying a part played by a familiar painter could depend upon the instrument being just legible enough.'
+ '#What the council required',
+ 'At the end of 1563 the Council of Trent gave bishops an awkward task. A painted history could teach people who had never opened a book. A mistake in that history might be remembered quite as vividly as a correct account. A picture could encourage devotion to a saint. A worshipper might also come to believe that the wood and pigment possessed a power of their own. The decree insists that the honour shown before an image passes to the person represented. The trouble for a bishop watching a man kneel was that the gesture could look the same in either case.',
+ '^council25',
+ 'There is a change of pace towards the end of the decree. After the general discussion of what images are good for, it becomes possible to follow a decision from one desk to another. An unusual image requires the approval of the bishop before it can be installed. A difficult or disputed abuse may take the question out of his hands. In a grave case he must wait for the judgement of the metropolitan and the bishops assembled in provincial council. An innovation in church practice requires consultation with the pope.',
+ 'Try to get from that passage to the shape of a sleeve. To begin with we would need to know who considered the image unusual. A familiar story might contain a detail that alarmed one viewer and seemed perfectly ordinary to the next. We would then need to know whether anyone took that objection to a person in authority. A great deal of the history of religious painting disappears if we assume that somebody always did.',
+ '^council25',
+ '#A message carried by a prior',
+ '!34_8',
+ 'The stairs in Veronese’s banquet rise from the lower corners of the canvas. They provide a very good answer to a question about running a large dinner. How can the servants get back and forth without crossing in front of the host? They also allow the painter to station a little company at either end of the table. Cover the stairs and the meal becomes distinctly easier to supervise.',
+ '^v26Lev',
+ 'The Venetian Holy Office questioned Paolo Veronese on 18 July 1573. Open the appendix to Paul Kaplan’s article and begin with the first few exchanges. The painter has been asked whether he can imagine why he has been summoned. He answers by reporting what the prior of Santi Giovanni e Paolo told him. The prior had been to see the authorities. As the painter understood the message, Mary Magdalene was to take the place of a dog.',
+ 'Three voices have reached us through one answer. We have excellent evidence that Veronese spoke about the proposed substitution. We have his version of what the prior said. We are a further step away from what the prior actually heard. There is a way to test how much force the instruction carried. Turn to the last lines and look for the dog.',
+ '^v26Kap',
+ '#The words that were struck out',
+ 'The order at the end requires correction within three months, to the satisfaction of the tribunal, with the painter bearing the cost. It threatens penalties. It supplies no list of figures to be removed. Kaplan’s translation preserves a cancellation in the record. Words specifying that the picture should be fit to serve as a Last Supper have been struck through. Read the sentence once with those words and once without. In which version could a painter satisfy the judges by changing the biblical occasion?',
+ '^v26Kap',
+ 'A reference to the fifth chapter of Luke directs us to a meal in the house of Levi. The shift is more interesting than a change of title on a museum label. In Luke the company at dinner is itself the subject of an objection. Why should Christ eat with tax collectors and sinners? People whose presence threatened to discredit a Last Supper could make the difficulty of the meal at Levi immediately apparent. The dog still occupies the pavement.',
+ 'Kaplan reads a pointed reply to the judges in the choice of passage. It is possible to admire the neatness of that reply and still doubt how many people could have heard it. The exchange was private. A Dominican who knew the Gospel well could grasp the significance of the company without knowing anything about the terms of the order. The surviving picture gives us no poll of what the friars thought.',
+ '^v26Kap',
+ '#How far did Trent reach?',
+ 'The council’s concern with decorum helps us understand why an armed guard or a jester might become a matter of consequence. The record in Venice supplies something quite different, a means of making a particular painter answer questions about particular figures after his work had gone up. A hearing before the Holy Office is a poor example of a bishop giving advance approval. Even the point at which an authority enters the history of a picture matters.',
+ 'There are other reasons why people with power over a religious painting might examine it very closely. In the next document the men judging the work could affect the livelihood of an entire household without finding a single error of doctrine.'
 ])
 page('t29','Painting at Jahangir’s court',1617,'Movement','37_1',['albumF','siTime','mughalSM'],[
  'At a court the ability to tell people apart can be an instrument of government. A face establishes who is present. Placement and scale establish who can approach whom. In a painting these powers of discrimination can operate even when the people portrayed have never shared a room.',
