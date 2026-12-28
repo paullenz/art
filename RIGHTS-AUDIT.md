@@ -132,3 +132,7 @@ Q09f · Baldung 136_4, https://www.metmuseum.org/art/collection/search/416796 ·
 
 - [146_1](https://www.metmuseum.org/art/collection/search/459254) · public domain in collection and API. Web-large DT3622.jpg, 442 × 624, unaltered, [Met Open Access CC0](https://www.metmuseum.org/hubs/open-access). The Metropolitan Museum of Art, New York · Robert Lehman Collection, 1975 · 1975.1.2487.
 - [146_2](https://www.nga.gov/artworks/47220-resurrection) · record explicitly marks media public domain. [Full frame](https://api.nga.gov/iiif/4f6c61fb-f863-46ae-bfec-342aeae1ac84/full/!900,1100/0/default.jpg), 764 × 1100. National Gallery of Art, Washington · Rosenwald Collection · 1964.8.12. Both checked against the museum records and local images.
+
+### P1600-Q10b · Sforza Hours
+
+[British Library Add MS 34294](https://searcharchives.bl.uk/catalog/032-002025331), Gerard Horenbout and workshop. Both [147_1, f. 61r](https://commons.wikimedia.org/?curid=32356557) and [147_2, f. 12v](https://commons.wikimedia.org/?curid=32355733) name British Library Images Online. Unmodified Commons files 579 × 750 and 530 × 750, flat reproductions marked public domain there. Library digitisation unavailable at check. Compared both images with folio descriptions. Use the library’s campaign range and retain the qualification on workshop labour.
