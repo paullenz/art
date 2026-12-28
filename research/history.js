@@ -106,12 +106,15 @@ Object.assign(library.chapters, {
       "In Florence a painted Virgin and Child by Bernardo Daddi was installed at Orsanmichele in 1347. In the following year the city suffered an epidemic of extraordinary violence. A visitor today sees the Virgin surrounded by a magnificent marble tabernacle made by Andrea di Cione, called Orcagna. If you were asked to put a single date on the object in front of you, which would you choose?",
       "The distinction matters. Florentines had credited an image at this site with working miracles since the late thirteenth century. Daddi’s panel belonged to an established tradition of replacing and caring for a venerated image. Its solemnity, its gold and the central position of the child were already available to worshippers before the epidemic. The architectural setting that now dominates the interior came afterwards.",
       "#When a will becomes a building",
-      "The lay association devoted to the Virgin at Orsanmichele received a great many bequests during the crisis. The chronicler Matteo Villani put an astonishing monetary value on them. Historians have good reason to be wary of converting his estimate into a bank balance. A house left to a charity, a debt it was entitled to collect and a purse of coins were three very different resources on the morning after a funeral.",
+      "The lay association devoted to the Virgin at Orsanmichele received a great many bequests during the crisis. Matteo Villani was not merely impressed by the sum; he accused those administering the property of dishonesty. George Bent’s study situates the 1352 commission in this controversy and proposes that the new tabernacle may have answered public criticism of the confraternity. This is a suggested motive, not a fact supplied by a surviving statement of intent. The charge is also a chronicler’s allegation, not an audited account.",
+      "^r8OrsanBent",
       "A confraternity could outlive its members. It could collect rents over many years, pursue claims and employ people to administer what it had received. It could also undertake a project of the scale of Orcagna’s shrine, commissioned in 1352. The interval between the epidemic and the commission is part of the story. A sudden transfer of wealth could support years of skilled employment.",
-      "Stand at the back of the tabernacle if you have the opportunity. The relief of the death and assumption of the Virgin gives the person who has walked round the shrine another entire work to contemplate. The association had invested in an object around which people could move. The painting at its heart remained in place as the experience of visiting it changed profoundly.",
+      "The monument installed in 1359 makes the distinction between the worship of the holy image and the management of access to it unusually tangible. Sculpted angels draw back a curtain around the panel. Bent links them to the practice of unveiling the image for visitors, in which an actual fabric curtain could conceal the Virgin between viewings. The narrative reliefs around the base, including the Dormition and Assumption, can be studied even when the painting itself is hidden. The new monument changed how the old devotion could be made visible. Fabbri and Rutenburg argue that the shrine should be understood through continuities with earlier practices as well as the extraordinary circumstances of the 1350s. The plague and the persistence of pre-plague imagery are not mutually exclusive explanations.",
+      "^r8OrsanContext",
       "#Can you diagnose a catastrophe by looking at a face?",
       "!3_1",
-      "In 1951 the art historian Millard Meiss published Painting in Florence and Siena after the Black Death. He made an ambitious connection between the spiritual shock of the epidemic and a tendency towards greater remoteness and solemnity in religious painting. The argument has generated decades of productive disagreement. Try testing one of its difficulties for yourself.",
+      "In 1951 the art historian Millard Meiss connected the trauma of the epidemic with greater solemnity and abstraction in Florentine and Sienese religious images. Judith Steinhoff’s discussion of his method identifies Orcagna’s 1354–57 Strozzi Altarpiece as a particularly important witness for that argument. The hierarchical scale of Christ and the arrangement of saints were strikingly different from some of the human-scale narratives celebrated in earlier Florentine painting. But the altarpiece and a narrative scene are not interchangeable sorts of commission. The choice to commission a majestic image for the Strozzi Chapel needs to be understood within the chapel’s function, not just within a general chronology of styles. The scholarship linked below makes Meiss’s explanatory strategy itself a subject of study.",
+      "^t7-ref-3",
       "Simone Martini and Lippo Memmi’s Annunciation was painted in 1333. The angel’s words travel across a field of gold. The Virgin draws her cloak about her and shrinks away. Which evidence would you put in a column headed ceremonial distance, and which in one headed immediate human experience? You may find yourself entering the same gesture twice.",
       "!5_9",
       "Nine years later Pietro Lorenzetti placed the birth of the Virgin in a household where a visitor might be kept waiting in the next room. Both pictures were made for Siena Cathedral. A scholar fortunate enough to possess only one of them might form a very different estimate of the taste of pre-plague Siena.",
@@ -134,7 +137,7 @@ Object.assign(library.chapters, {
       "In Siena you can climb a wall of the cathedral that the city never finished building. From the top of the Facciatone the important thing to look at is the church already standing beside you. Its long body, striped in dark and light stone, was to become the cross-arm of an even greater building. Turn through a right angle and try to supply the nave that would have run across the space now open to the sky.",
       "On 23 August 1339 the proposal to enlarge the cathedral went through the general council with 212 votes in favour and 132 against. It is salutary to meet the 132. A ruined project often acquires a single personality in the telling. Siena was ambitious, Siena overreached itself, Siena was punished. A substantial body of Sienese opinion had reservations while the city was still in a position to proceed. We would need more evidence to tell us what each opponent feared.",
       "Even the sequence of decision and construction is awkward. A chronicler places the laying of a foundation stone for the new façade in 1330, years before that vote. The building site had a history before the formal resolution that makes such a convenient starting date for a textbook.",
-      "Giovanni d’Agostino, the master responsible for the works, died in 1348, probably in the epidemic. In 1357 the government of the Twelve ordered unsafe portions of the new building to be taken down. Between those dates lay the loss of labour, revenue and technical knowledge, the difficulties of the structure itself and a change of political regime. There are at least three perfectly respectable answers to the question of why a particular wall stops where it does.",
+      "The Opera del Duomo’s account distinguishes the responsibilities of Lando di Pietro as overseer paid in part by the civic authorities and Giovanni d’Agostino as the cathedral organisation’s own master-builder. The physical evidence of unsound construction matters as much as the loss of resources after 1348. In 1357 the government ordered the demolition of the portions judged unstable; the huge unfinished façade is among the parts that remain. Interruption and deliberate dismantling are different events. The wall visible today is evidence of an unrealised design and of the decision about how much of it could safely be left standing.",
       "A collapse in population changes the calculation even if every surviving mason doubles his efforts. The cost of completing an enormous church has to be divided among fewer people. So does the cost of keeping it in repair for the next hundred years. It is possible to admire the original design and think the people who stopped the work had a point.",
       "^p11",
       "#Two women arrive at Calvary",
@@ -145,7 +148,7 @@ Object.assign(library.chapters, {
       "^p10",
       "#A new arrival from Milan",
       "Another complication in any account of a city’s recovery is that the people working in it keep changing. Giovanni da Milano came from Lombardy and worked extensively in Florence. His career straddles the epidemic. An account that begins by making a list of Florentine families and follows only their children would miss much of what happened in Florentine painting.",
-      "In a small panel at the Metropolitan Museum the Virgin holds a child who welcomes a deceased couple into heaven. The surface has suffered. The museum draws particular attention to the survival of the Virgin’s head and right hand. Spend a moment on that recommendation. Almost everything we say about the delicacy of a painter’s touch can depend upon which small islands of an original surface have escaped damage.",
+      "At the Metropolitan Museum, Giovanni’s Madonna and Child with Donors (07.200) measures 68.9 × 144.1 cm. Its curved upper boundary and broad, shallow proportions distinguish it from a small rectangular domestic picture: the museum proposes that it was installed in the arch over a tomb. Compare the hands of the kneeling couple, brought together in prayer, with the blessing of the Child. The relative scale of the four figures puts two orders of being in a shared pictorial space. The surface has suffered; the curator directs particular attention to the surviving head and right hand of the Virgin. A specific proposed architectural location helps explain the pictorial arrangement without establishing how either individual died.",
       "This couple had a life before they became a pair of figures in a religious picture. Somebody cared enough about the continuation of their lives after death to have their reception pictured. We do not know from this alone what killed either of them. Put the date of the plague in the caption of every devotional image from the period and an astonishing number of people acquire an entirely speculative cause of death.",
       "^p6",
       "#Three pieces of evidence to take away",
@@ -170,7 +173,9 @@ Object.assign(library.chapters, {
       "^x1b"
     ],
     "refs": [
+      "r8OrsanBent",
       "t7-ref-0",
+      "r8OrsanContext",
       "t7-ref-1",
       "t7-ref-2",
       "t7-ref-3",
@@ -193,10 +198,12 @@ Object.assign(library.chapters, {
       "!7_4",
       "Look in the lower left of Brunelleschi’s relief. While Abraham prepares to cut his son’s throat, one of the servants has taken the opportunity to attend to his foot. His pose recalls an ancient bronze known as the Spinario, a boy extracting a thorn. It is a splendidly perverse place to put a quotation from antiquity. A visitor delighted to recognise the famous statue can be distracted from the impending murder quite as effectively as the servant is.",
       "Follow Abraham’s arm instead. The angel has arrived in time to seize it. Father, son and messenger are locked into a knot of physical effort. The most urgent action in the relief is happening in a space scarcely larger than the head of the donkey below.",
-      "Open the paired photographs in the first reading below. In Ghiberti’s version a long ridge of rock separates the servants from the business at the altar. Isaac has a beautifully articulated torso, exposed to the light. The angel can still intervene by issuing an order. Move between the two pictures and watch how the space between a hand and a wrist changes your estimate of the speed at which an angel can travel.",
+      "Open the paired photographs in the first reading below. Ghiberti puts the workers and animal on one side of a diagonal rocky bank, separating them from the altar, Abraham and the exposed torso of Isaac. The national cultural catalogue compares the torso with ancient sculptural types, including the Gaddi Torso now in the Uffizi, and tentatively associates the latter with Ghiberti’s own collection. That suggested ownership does not prove the object was available to him in 1401. In the relief the carefully turned and modelled body of the boy sets off the violent interruption of the sacrifice. The diagonal separates the two groups without breaking the continuity of the landscape.",
+      "^r8GhibBargello",
       "#What the back could tell a merchant",
-      "Ghiberti managed to cast much of his relief together. Brunelleschi assembled more of his composition from separately cast pieces. The difference mattered in a medium where a join had to be secured and finished and where the weight of metal represented money. Casting several elements at once carried risks of its own. A fault in a large casting could jeopardise a good deal of work.",
-      "Ghiberti’s more economical use of bronze is often offered as the explanation of his victory. It is a sensible consideration for a client. It would take rather different evidence to show how much weight each judge actually gave it. In his later account Ghiberti recalled unanimous approval. Antonio Manetti, writing a life of Brunelleschi much later in the century, described a proposal to share the work that his hero refused. Both stories allow their respective artists to emerge with their professional dignity intact.",
+      "The Italian heritage records for the two works distinguish the casting of Ghiberti’s relief substantially as one piece from Brunelleschi’s construction involving separate pieces attached to a base. The distinction is technical evidence, not a comparison of their finished visual effects alone. For example the projecting foot of the servant in Brunelleschi’s version creates an interval in front of the relief which is difficult to achieve without considerable work preparing the casting and finishing its surfaces. The elimination of joins may save finishing labour; equally a defective result can jeopardise more of a piece cast together. The complexity of the finished design cannot be assessed from the mass of the surviving bronze alone.",
+      "^r8BrunBargello",
+      "The accounts of the competition differ even over the number of participants. Ghiberti in his Commentaries identifies seven; Antonio Manetti’s biography of Brunelleschi describes a contest involving two and a proposal for them to share the work. The survival of these two reliefs does not in itself demonstrate that the other reported entrants did not make one. It is plausible that the Calimala merchants considered material and labour costs, but no surviving account cited here assigns numerical weights to the judges’ considerations. The contractual outcome and the explanations offered by supporters of the competitors belong in separate columns.",
       "#The first day of a twenty-year job",
       "The contract of 1403 involved Ghiberti and his stepfather Bartolo di Michele. The doors were completed in 1424. Among the young artists who found employment in Ghiberti’s workshop were Donatello and Paolo Uccello. A competition remembered for separating two rivals also brought a generation of artists into working proximity.",
       "!8_5",
@@ -247,6 +254,7 @@ Object.assign(library.chapters, {
       "The long conservation campaign provided an opportunity to see the difference between the colour many people remembered and the gold that survived beneath accumulated deposits. Some panels could be treated separately in baths. For areas still attached to the structure, conservators developed ways of cleaning with lasers. These were decisions about how to reach an original surface while preserving the extremely thin layer that made it precious.",
       "The originals are now in the cathedral museum. The doors in use outside are replacements. On the site the caption under the Adam and Eve image identifies a replica. For tracing the route out of Eden it will do very well. For an argument about the behaviour of Ghiberti’s own alloy, the marks of his tools or a patch of original gold, go to the conservation photographs. The answer to the question of whether a copy will do depends entirely on what you came to see.",
       "^b1flood",
+      "^b10",
       "#A jury of your own",
       "Go back to the two small reliefs in the Bargello. Give yourself three votes, one as a member of the guild, one as a fellow goldsmith and one as the parent of a child old enough to ask why a father is holding a knife to his son’s throat. You are allowed to vote for the same competitor three times. Try to give a different reason on each occasion.",
       "The guildsman has to live with his choice over the production of an enormous number of panels. A composition which seems thrilling in isolation might be exhausting if every incident were treated at the same pitch. The goldsmith may want to turn both pieces round, look for evidence of repairs and find out whether a feat of virtuosity on one panel is likely to be repeatable. The parent faces an immediate question of emphasis. What would you want the child to remember most clearly after the visit, the readiness of Abraham to obey or the certainty that somebody will stop him?",
@@ -256,7 +264,9 @@ Object.assign(library.chapters, {
       "^t9-ref-2"
     ],
     "refs": [
+      "r8GhibBargello",
       "t9-ref-0",
+      "r8BrunBargello",
       "t9-ref-1",
       "t9-ref-2",
       "t9-ref-3",
@@ -376,10 +386,12 @@ Object.assign(library.sources, {
     "The Allegory and Effects of Good and Bad Government",
     "https://smarthistory.org/ambrogio-lorenzetti-palazzo-pubblico-frescos-allegory-and-effects-of-good-and-bad-government/"
   ],
+  "r8OrsanBent": ["George Bent · Florence As It Was, Orcagna’s tabernacle and its use", "https://florenceasitwas.wlu.edu/art/orsanmichele-tabernacle"],
   "t7-ref-0": [
     "University of Vermont · The Madonna and its shrine",
     "https://libraryexhibits.uvm.edu/omeka/exhibits/show/plague/tuscany/tus-madonna"
   ],
+  "r8OrsanContext": ["Nancy Fabbri and Nina Rutenburg · The Tabernacle of Orsanmichele in Context, Art Bulletin 63 (1981), abstract", "https://www.tandfonline.com/doi/abs/10.1080/00043079.1981.10787902"],
   "t7-ref-1": [
     "Italian cultural heritage catalogue · Orsanmichele",
     "https://catalogo.beniculturali.it/CulturalInstituteOrSite/ICCD_CF_1178014154561"
@@ -392,10 +404,12 @@ Object.assign(library.sources, {
     "Cambridge University Press · Reconsidering Millard Meiss",
     "https://assets.cambridge.org/052184/6641/excerpt/0521846641_excerpt.pdf#page=8"
   ],
+  "r8GhibBargello": ["Italian national cultural catalogue · Ghiberti relief, 0900287017", "https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/0900287017"],
   "t9-ref-0": [
     "Compare the two competition reliefs",
     "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"
   ],
+  "r8BrunBargello": ["Italian national cultural catalogue · Brunelleschi relief, 0900287016", "https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/0900287016"],
   "t9-ref-1": [
     "Florence Cathedral Museum · The North Doors",
     "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8623/lorenzo-ghiberti-porta-nord-del-battistero-1403-1424"
