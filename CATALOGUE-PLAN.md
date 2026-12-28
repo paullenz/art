@@ -32,6 +32,12 @@ Resume Q15 only after both ledgers record verified R5 and R6 completion with no 
 
 ### ACTIVE CLAIM · manual-181119-eaf4 · UTC start 2026-12-28T18:11:19Z · R6d comparison · base 9451112
 
+### R6d-02 complete · 28 December 2026 · R6e next
+
+- 2a06134 · [Two Van Eycks](https://paullenz.github.io/art/#compare/12_0/12_1) and [portrait beside a banquet](https://paullenz.github.io/art/#compare/30_4/34_7). Fit both, shared and independent zoom, keyboard panning and a separate common scale with a labelled 170 cm silhouette. Fourteen inspected views have component-specific measurements and collection links in [the chart](records/compare.js). [Tests and method](records/README.md).
+- NG186 uses the painted surface, NG222 excludes the frame, the Portinari wings use individual panels. 326 other views have an explanation instead of estimated scale. Includes six source-only records, the unmeasured mirror detail 12_10, Washington 51 with uncertain image boundaries and the two reliefs including surrounds. Further calibration optional. No changes to any image, chapter or rights decision.
+- Local and live Chromium 320/390/1280 passed chart, source links, controls, exclusions, Week 14 return, notes after reload, export, overflow and noindex checks. Local photo decoding and substitution guard passed alongside schema, pilot and geometry tests. R5 and R6a–d verified. Next R6e using existing readings and questions only. R6f–g and Q15 remain deferred.
+
 ### R6d underway · 28 December 2026 · next work on relative scale
 
 - **Current decision** · R5 passed and verified at 3b859aa. R6a–c complete through a3393e0. R6d is open. Keep R6e–g and Q15 deferred. The existing edition remains limited to Western European repairs and connected learning, 1250–1600.

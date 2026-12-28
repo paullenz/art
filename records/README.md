@@ -28,3 +28,11 @@ The validator checks internal references, URL syntax, duplicate identifiers, dup
 5. The pure layout function reserves a box for a 170 cm reference figure. This is an illustrative height, with no assumption about period stature. Render a labelled silhouette, source links and an accessible explanation on screen. Preserve the existing fit and zoom, and keep independent detail exploration separate from scale mode. Do not stretch photographs to make them match.
 
 Run `node tools/test-relative-scale.cjs`. Synthetic small and large examples check ratios, shared baseline and bounds. The inspection in the test is a fixture and must never be imported as a live approval. No comparison controls have been changed in this step.
+
+## R6d · Live comparison
+
+[The chart](compare.js) uses the shared NG186 record and thirteen additional photograph checks. For each approved view the table lists the exact local path, pixel width and height, physical height and width in cm, measured component and collection URL. Pixels check the file and never determine an object's size. Review any replacement photograph again even if its dimensions are unchanged. Keep the chart approximate because small margins may remain around the depicted surface. The 170 cm figure provides a common ruler. The bottom alignment makes no claim about installation.
+
+For Washington 51 the support and painted surface differ. For the two competition reliefs the photographs include surrounds. The Arnolfini enlargement shows only part of NG186. Keep all four unscaled. Use the panel measurements for the two Portinari wings, including their fictive borders. Do not combine them into a reconstructed diptych.
+
+Run `python tools/test-scale-photos.py` with Playwright and Chromium installed. Set CHROMIUM to an executable path if needed. The test decodes all approved photographs locally, checks dimensions and source fields, detects changes to the approved set and simulates a replacement. Review photographs and citations manually before extending the test list. To disable the feature, revert 2a06134 as a unit after checking for later edits to the entry point.
