@@ -132,6 +132,7 @@ Extended · In Saint Jerome find the most distant object you can recognise. Retu
 Scholarly · Compare the two museums’ accounts of the London inscription. Write a catalogue date with a short justification. Name one further observation about the painted label that would change your confidence in your answer.
 ^antMadrid`)
 extend(54,{
+  "r8BenGate": ["BeGo · Ghiberti contract, wages and proposed bronze passages", "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-works/benozzo-in-the-international-scene/visit-of-the-queen-of-sheba-to-king-solomon-and-the-stories-of-saul-and-david/"],
   "benEarly": [
     "BeGo · Early training and documents, 1430–47",
     "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzos-biography/artistic-development/"
@@ -161,7 +162,8 @@ Even the name of his first master escapes us. Bicci di Lorenzo had a busy worksh
 The familiar name of Fra Angelico solves a different problem. At San Marco we have a large undertaking in which the museum identifies Benozzo as a collaborator. By 1447 we can follow him with Angelico to Rome and Orvieto as a principal assistant. An artist trusted to help execute an ambitious cycle may already have spent years learning his trade elsewhere. Calling him a pupil can obscure just what made him valuable to an older colleague.
 ^cat54_0
 #What a wage can tell us about a bronze door
-On 1 March 1444 Benozzo contracted to work with Lorenzo Ghiberti on the doors of the Florentine Baptistery now called the Gates of Paradise. The Castelfiorentino account records a substantial first year’s wage and increases over the following two years. Someone prepared to pay for skilled labour over a period of years evidently thought a young painter worth employing on a major project in another medium.
+The BeGo’s career account dates Benozzo’s agreement with Ghiberti to 1 March 1444. Its separate entry for the Gates gives 24 January 1444 and specifies an arrangement with Lorenzo and Vittorio lasting three years: sixty, seventy and eighty florins for the successive years. It calls him a qualified painter. The difference between the dates in the two accounts warrants a check of the original documents and dating conventions rather than a silent change to one of them. Either account places him in paid, skilled work in bronze by 1444, a strong reason not to describe the relationship solely as a painter’s apprenticeship.
+^r8BenGate
 ^benEarly
 How far can we get from a rate of pay to a particular patch of bronze? Passages in the stories of Saul and David and the meeting of Solomon and the Queen of Sheba have been associated with Benozzo through comparison with his paintings. Put those attributions in pencil. The contract establishes a relationship. It cannot guide a finger to the exact point on a crowded door where one artist took over from another.
 The meeting of a monarch and a visiting dignitary offers a useful problem to carry from the doors into Benozzo’s later work. Two people can conduct the whole exchange. Yet the more onlookers an artist admits, the easier it becomes to measure the significance of the occasion. In a relief the space available for these witnesses diminishes rapidly towards the back. Rank can be conveyed by a small privilege, an unobstructed view of what is happening at the front.
@@ -460,7 +462,7 @@ The National Gallery gives one Adoration of the Kings to the two painters togeth
 Florentines had an unusual qualification for judging this crowd. Every five years participants in the Epiphany procession dressed as the kings and their followers and made their way through the streets. A confraternity supported by the Medici organised the occasion. Think of the difference between watching horses file past in the street and finding them held up at a narrow entrance in a picture at home. The person at home enjoys the luxury of inspecting at leisure what a spectator in the street could only glimpse as it went by.
 ^filPair
 The Gallery recognises Botticelli especially in the faces turned towards us on the left, where broad cheeks narrow into distinctive chins. For Filippino it asks us to look nearer the centre at a kneeling man and a figure bending a little as he gathers up his sleeve. There the long runs of relatively plain cloth tell us how bodies are poised beneath them. Bend your own arm to pull a sleeve back. One hand has to work while the other allows itself to be dressed. The passing awkwardness of the action is a very effective means of distinguishing one member of a procession from his neighbours.
-The proposed division of labour is a judgement made in front of the picture. It can be tested. Cover the heads and try to place the boundary using the folds alone. Then cover the clothes. If the boundary moves, several explanations are possible. A painter could vary his manner to suit the part of the crowd he had been asked to paint. One artist could also be completing a figure laid out by another. The two names at the top of a catalogue entry can accommodate quite different histories of a working day.
+The Gallery proposes a division rather than an established hand-by-hand mapping. The mobile figure on the right occupies an interval between the main cluster and the animals. A sudden change of pose or a narrow-chinned face could reflect an individual choice but also the need to vary the spacing of the crowd. The fact that Filippino learned from Botticelli makes a shared repertoire expected. A tentative attribution is useful only if it remains distinct from the evidence of the two artists’ contact.
 ^filPair
 #A boat from a different story
 Away in the distance a boat floats on a winding river. The landscape closely resembles the setting of Jan van Eyck’s Saint Francis receiving the Stigmata. In the Florentine picture a place associated with a solitary saint has become the country through which a royal procession travels. To borrow a landscape an artist can discard almost everything that made the original story recognisable.
@@ -498,6 +500,9 @@ Extended · Trace a route through the distant figures in the second London panel
 Scholarly · Compare the testament, the signed reverse and the Strozzi commission. Write a short history of Filippino’s relations with employers using only what those three witnesses support. Then mark the first point where a visual argument becomes indispensable.
 ^filStrozzi`)
 extend(56,{
+  "r8SigLife": ["Dizionario Biografico · Signorelli’s contribution and collaboration in the Sistine Chapel", "https://www.treccani.it/enciclopedia/luca-signorelli_%28Dizionario-Biografico%29/"],
+  "r8SigEarly": ["University of Florence · Prospettiva 178 (2020), early Signorelli and Siena documents", "https://flore.unifi.it/handle/2158/1259396"],
+  "r8SigZeri": ["Fondazione Federico Zeri · Testament and Death of Moses, disputed collaboration, 1482–83", "https://catalogo.fondazionezeri.unibo.it/scheda/opera/19860/Dei%20Pietro%20Signorelli%20Luca%2C%20Testamento%20e%20morte%20di%20Mos%C3%A8"],
   "sigLadder": [
     "National Gallery · Man on a Ladder and the Matelica commission",
     "https://www.nationalgallery.org.uk/paintings/luca-signorelli-man-on-a-ladder"
@@ -513,7 +518,8 @@ The man has a pair of pincers to get down to the ground. He has already done the
 An account of Signorelli’s skill at painting the body usually begins with the spectacular naked figures at Orvieto. This clothed man makes an equally strong case. To paint him convincingly required a very particular piece of practical imagination. What would it be like to have both hands occupied at the moment when you most need them free?
 ^sigLadder
 #Learning a trade in central Italy
-Cortona gave Signorelli a place to which he could keep returning and a stock of finished work that could secure business elsewhere. His artistic education is harder to locate. The National Gallery favours Perugia for much of his training. Giorgio Vasari names Piero della Francesca as his teacher. A town and a master answer different questions. The second proposition would require us to know when the two men could have worked together and in what capacity.
+Signorelli came from Cortona. The National Gallery proposes a substantial part of his education in Perugia, while Vasari names Piero della Francesca as his teacher. A 2020 article in Prospettiva revisits the early works associated with Piero’s example and documents the painter working for the hospital of Santa Maria della Scala in Siena in 1475. The sculptor Urbano da Cortona helped mediate that commission. This gives us a professional relationship independent of the name of a possible teacher and a documented source of livelihood during his early career.
+^r8SigEarly
 ^cat56_0
 His career can be followed from the 1470s until 1523. By the 1490s he had a flourishing workshop and had attracted the interest of employers across central Italy. Think of what the Matelica commission implies about the economics of that success. A large altarpiece could hardly be carried from church to church as a sample. A satisfied patron could do something even more useful for a painter by allowing a finished work to remain on public view.
 There was a risk in such an arrangement. A new client could prescribe a resemblance to a work still available for comparison. The workshop had to retain enough information to recover its own earlier decisions. A drawing could carry a pose. A set of measurements could preserve the proportions of the principal groups. The surviving fragment tells us the painter had some latitude. It leaves open how he kept his designs available for reuse.
@@ -528,7 +534,9 @@ Notice how much work the spectator’s neck has to do. A reproduction can print 
 #Two ways of losing a painting
 The London ladder appears to be the whole subject of a remarkably eccentric little picture until one notices part of a haloed head near the edge. The National Gallery tentatively identifies John the Evangelist. The Lamentation was probably divided for sale around the turn of the nineteenth century. What looks so modern about the concentration on a workman owes a good deal to the commercial possibilities of a saw.
 ^sigLadder
-Signorelli’s contribution to the Sistine Chapel decoration is lost. In one case we have a celebrated address without the passage of paint we would like to inspect. In the other a man who occupied a fraction of an altarpiece has an entire museum entry to himself. If we ranked the painter’s interests by the amount of attention each surviving figure now receives, the history of collecting would quietly do much of the ranking for us.
+The National Gallery’s biography mentions a lost portion of Signorelli’s work in the Sistine Chapel, but this should not be extended to a claim that no part of the original fresco programme associated with him survives. The Zeri photographic catalogue lists both Signorelli and Bartolomeo della Gatta for the Testament and Death of Moses, 1482–83. The Dizionario Biografico proposes a more detailed division of the extant figures and also suggests that the two painters contributed to Perugino’s Delivery of the Keys. These attributions remain questions of scholarship. Compare them with the security of the later Orvieto contracts: the presence of particular hands on the earlier wall is a more difficult question than the name of the painter contracted to complete a chapel.
+^r8SigZeri
+^r8SigLife
 ^cat56_0
 #What Gabriella received
 On 10 April 1507 the notary Noferi Laparelli drew up an act in Santa Margherita in Cortona. Signorelli was giving possessions to Gabriella, his surviving daughter. Among them were green cloth from Orvieto, a dark garment and a coverlet that had belonged to her mother. The same church that provided another customer with a model for an altarpiece provided the setting for a family transaction.
@@ -594,6 +602,7 @@ Extended · Compare the locations of the donor mosaic and the Last Judgement. Dr
 Scholarly · Read the opening documentary paragraphs of Tomei’s Italian entry. Make two chronologies, one accepting the identification of the witness in 1273 and one beginning with the securely named painter in 1308. Which claims about his priority over Giotto survive both?
 ^cavTomei`)
 extend(53,{
+  "r8DomPerspective": ["Fitzwilliam Museum · The pinprick, perspective and the Annunciation", "https://schools.fitzmuseum.cam.ac.uk/modules/inspire-nature-viewpoints-and-perspectives/"],
   "domWohl": [
     "Hellmut Wohl · Domenico di Bartolomeo da Venezia, Dizionario Biografico (Italian)",
     "https://www.treccani.it/enciclopedia/domenico-di-bartolomeo-da-venezia_%28Dizionario-Biografico%29/"
@@ -626,6 +635,8 @@ For the high altar of Santa Lucia de’ Magnoli, around 1445, Domenico set Franc
 ^cat53_1
 ^domFitz
 The Fitzwilliam Museum’s reconstruction puts this conversation between Gabriel and Mary beneath the principal group. Follow the architecture into depth. The painter has worked out how to draw the eye through a succession of intervals towards a door that is firmly bolted. The more convincing the avenue of approach becomes, the more effective the little obstacle at the end of it.
+The Fitzwilliam’s teaching resource locates a tiny pinprick at the central point of the garden door. This gives physical evidence for the construction of the space as well as the theological interpretation of the bolted entrance. In the assembled altarpiece the pointing angels and saints in the small pictures could direct attention upwards towards the child in the main panel. The geometry of one isolated picture is only part of its original relationship to the whole.
+^r8DomPerspective
 The museum reads the closed garden as an allusion to Mary’s virginity. Look back from the door to her crossed arms. A shape made by the body now seems to answer a condition of the architecture. The angel can reach her with words across an interval that the eye has already been encouraged to measure. A historian interested only in finding a vanishing point would arrive at exactly the right place and miss much of the reason for going there.
 ^domFitz
 There is a rather different pleasure in the crowns of three orange trees visible above the enclosure in the main panel. The Uffizi connects them with spiritual fruitfulness and points to Medici documents concerning the movement of this sort of tree into Florence. A cultivated tree could speak of the expense and labour of obtaining something desirable as well as of the theological properties of a garden. The presence of the trees gives us no warrant to promote the Medici to patrons of this particular altar.
