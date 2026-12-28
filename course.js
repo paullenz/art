@@ -202,9 +202,11 @@ const galleryTasks={
    "18_11",
    "18_8",
    "18_3",
-   "18_10"
+   "18_10",
+   "29_12",
+   "22_102"
   ],
-  "Choose a patch of light that crosses from a body to its setting, or seems to. Describe it using edges and changes in colour. What does a comparison with the other panels allow you to say about technique, and what would require technical examination?"
+  "Choose a patch of light that crosses from a body to its setting, or seems to. Describe it using edges and changes in colour. What does a comparison with the other panels allow you to say about technique, and what would require technical examination? Compare two images of earlier decisions. Write a caption explaining why a map of zinc and a monochrome illustration give different grounds for confidence."
  ],
  "14": [
   [
@@ -229,9 +231,11 @@ const galleryTasks={
    "22_4",
    "22_13",
    "22_100",
-   "25_3"
+   "25_3",
+   "22_101",
+   "33_13"
   ],
-  "Build a short account of a movement from a single sheet, a panel and a wall. Distinguish a change found under the surface from two poses drawn together or a gesture that simply looks momentary. Which would survive in a copy? Return to the Florentine refectory. Draw the axis of each room through the table and decide whether a visitor could locate Christ from the ceiling alone."
+  "Build a short account of a movement from a single sheet, a panel and a wall. Distinguish a change found under the surface from two poses drawn together or a gesture that simply looks momentary. Which would survive in a copy? Return to the Florentine refectory. Draw the axis of each room through the table and decide whether a visitor could locate Christ from the ceiling alone. Finish with one feature of the Venice drawing you cannot assign to a stage in the Milan design, then reposition the observer in San Giorgio Maggiore."
  ],
  "20": [
   [

@@ -44,3 +44,7 @@ Checked the five qualified bylines again against their individual Commons descri
 | [a27/158 · Taddei Tondo](https://commons.wikimedia.org/wiki/File:Taddei_Tondo.JPG) | Ham II | CC BY-SA 2.5 |
 
 The possible-copy filter flags evidence about the depicted object. It leaves permission to display the photograph unchanged. It finds 23 explicit “copy after” filename matches and one further panel linked by the Courtauld accession series P.1947.Lf.41. These are leads for attribution work, not a complete census of copies. No additional image files were introduced. The Italian heritage notices and the source-only queue remain open.
+
+### Q04 · provenance query for 29_12 · 28 December 2026
+
+The [Commons record](https://commons.wikimedia.org/?curid=50945055) describes a self-scan and names Giorgione, without a publication or plate number. Jaynie Anderson’s [Giorgione bibliography](https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/f4540aa0-23f9-561f-88d3-4766baa0f0f9/content#page=15) notes that Morassi’s 1939 publication included both radiographs and a painted reconstruction. The exact source of the illustration remains untraced. The gallery now explicitly attributes the public-domain designation to Commons. Do not reuse this scan as a verified radiograph or extend its use. Check the original plates and authorship of any reconstruction before further reproduction. The inventory above counts source labels as before.
