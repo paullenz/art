@@ -232,6 +232,14 @@ const galleryTasks={
    "25_3"
   ],
   "Build a short account of a movement from a single sheet, a panel and a wall. Distinguish a change found under the surface from two poses drawn together or a gesture that simply looks momentary. Which would survive in a copy? Return to the Florentine refectory. Draw the axis of each room through the table and decide whether a visitor could locate Christ from the ceiling alone."
+ ],
+ "20": [
+  [
+   "26_3",
+   "26_4",
+   "26_5"
+  ],
+  "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project."
  ]
 }
 function galleryTask(n){
