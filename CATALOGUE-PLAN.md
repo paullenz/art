@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · 8f77ca13-ca98-8322-b358-af6788ccfce3 · UTC start 2026-12-28T23:41:37.596270Z · Q15f Agnes van den Bossche and the Horenbouts · base 139c724
+
 ## Q15f · Florentine households and high altars · 28 December 2026
 
 Run bdb205f6-f088-8322-8cb6-7a80e38c49aa · UTC start 2026-12-28T22:48:08.274796Z, 3m08s after the 22:45 UK slot. Previous scheduled run completed 21:52 UK. No active claim on b79050b. Claim a57302f, metadata corrected d2db36d. [First stage](https://github.com/paullenz/art/commit/a9155b980ddfa0e40df23e9a1fd00bd8d25c5c1f) and [activation](https://github.com/paullenz/art/commit/767d2cd2a587bb1d96bd0a6dbf12e161f7171318), then [second stage](https://github.com/paullenz/art/commit/3c9df00d05b12ba604aa84785e60b8c0125c10ed) and [activation](https://github.com/paullenz/art/commit/749a5a32d24310e307b6ac2580e63ce176772235). **Claim released.** R5 and R6 remain verified closed.
