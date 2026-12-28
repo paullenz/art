@@ -1481,6 +1481,10 @@ const library={
   }
  ],
  "sources": {
+  "r6Beads": ["Museo Nacional Thyssen-Bornemisza · The hidden necklace, infrared examination and the medal hypothesis", "https://www.museothyssen.org/en/conservation/restaurabits/hidden-necklace"],
+  "r6Combat": ["Perugino 2023 · Isabella’s programme and the Florentine contract of 19 January 1503", "https://www.perugino2023.org/perugino_bio/lotta-tra-amore-e-castita-parigi/"],
+  "r6Court": ["Louvre · Verrocchio and the Mercanzia commission, Leonardo exhibition booklet", "https://mini-site.louvre.fr/trimestriel/2019/l%C3%A9onard_de_vinciGB/files/assets/common/downloads/publication.pdf?uni=644e289fa9d8f45c544c67470056de02#page=9"],
+  "r6Orsan": ["Musei del Bargello · Orsanmichele, originals and exterior copies", "https://bargellomusei.it/musei/orsanmichele/"],
   "r6Wall": ["Museo del Cenacolo Vinciano · How the wall was prepared and how the paint deteriorated", "https://cenacolovinciano.org/en/museum/backstage/"],
   "r6Room": ["Museo del Cenacolo Vinciano · The Dominican refectory and Montorfano’s Crucifixion", "https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-ENG.pdf#page=2"],
   "r6Rocks": ["Keith, Roy, Morrison and Schade · The Virgin of the Rocks, contract, setting and chronology, National Gallery Technical Bulletin 32", "https://www.nationalgallery.org.uk/media/15698/keith_roy_morrison_schade2011.pdf#page=3"],

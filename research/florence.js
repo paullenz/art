@@ -40,10 +40,6 @@
     "National Gallery · Tobias and the Angel, NG781",
     "https://www.nationalgallery.org.uk/paintings/workshop-of-andrea-del-verrocchio-tobias-and-the-angel"
   ],
-  "q4va": [
-    "V&A · The Fontignano fresco and its reception",
-    "https://www.vam.ac.uk/articles/perugino-and-his-rediscovery-by-the-pre-raphaelites"
-  ],
   "q4vamg": [
     "V&A · Raphael Court",
     "https://www.vam.ac.uk/collections/raphael-cartoons"
@@ -74,12 +70,12 @@ A man who had organised work on the walls of the pope’s chapel spent the last 
 ^q4font
 The V&A dates the Nativity from this church to 1522–23. Here is a useful test of what Perugino gained from keeping a successful arrangement in circulation. Two posts stand on either side of the child. Behind them a fence draws a second, more distant line across the ground. Mary and Joseph can kneel in the open and still be understood as attending a baby under shelter. The view between the posts belongs almost entirely to the child. There is room beyond him for a very considerable tract of Umbria.
 The museum reproduces a print after the related Nativity in the Cambio. Use it as an intermediary, allowing for the decisions a printmaker makes in translating colour into lines. Begin with the interval between those supports. You can change the number of witnesses at either end of the arrangement without compromising the privacy of the piece in the middle. A successful design could be valuable precisely because it allowed the shop to decide some things very late.
-^q4va
+^renx1_2
 #A death in the middle of a commission
 Perugino died during an outbreak of plague. The V&A calls the Nativity unfinished. The catalogue produced for the fifth centenary of his death assigns completion on the right to pupils. It is worth keeping both statements in play. The death of the man who accepted a commission, the last day somebody went up the scaffold and the day a parish decided it could live with the result could all be different dates.
 ^q4fd
 There is a particular danger in trying to distribute the hands by the apparent weakness of a passage today. A coat of whitewash once concealed the work. In 1843, after restoration, it was detached. It reached the London museum in 1862. A thin or interrupted stretch of colour could belong to the history of its removal. Before letting it settle a question about the last weeks of Pietro’s life we would need someone who knows the surface well enough to distinguish a stopping point from a loss.
-^q4va
+^renx1_2
 Go back to the money changers’ room and turn from the famous men towards the wall of religious scenes. A visitor impressed by the differences in prestige between Perugia and Fontignano might expect the painter to have reserved his best invention for one audience. His decision to take the older solution back to work makes a good case for asking the opposite question. How much of the great commission was still useful when almost everything about the employer had changed?`)
  extend("a25",`#Davide’s model
 Domenico had a brother who could lose a competition more than a decade after Domenico himself had died. The dates in the Italian biographical dictionary make a small drama out of the organisation of a family business. In May 1491 the brothers were invited to compete for mosaic work in two compartments of the vault of the chapel of Saint Zenobius in Florence Cathedral. Davide made the model from Domenico’s drawing. The decision recorded in favour of Monte del Fora belongs to June 1505. Among the judges were Perugino and Lorenzo di Credi.
