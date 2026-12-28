@@ -104,6 +104,43 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ jewels:{venue:'The Met, New York · online object table',title:'How small is a court?',time:25,week:9,body:()=>`
+ <p>Before opening the images, draw three ovals on paper. Give them heights of 27, 40 and 47 millimetres and widths of 22, 33 and 39. Leave a thumb’s breadth between them. The measurements refer to the paintings. Keep the sheet on the table throughout the visit.</p>
+ <h2>Seven minutes to set the scale</h2>
+ <p>Match ${link('151_1','a woman in a jewelled surround')}, ${link('151_2','a woman with a pendant')} and ${link('151_3','a young man in black')} to the ovals using their object records. Mark the height of the eyes and the lowest visible point of the chin on each. Which sitter has effectively bought the most room for a face?</p>
+ <h2>Ten minutes to change the light</h2>
+ <p>Set ${link('compare/151_1/151_2','the women together')}. Is the brightest point on each head inside the painted oval? Find one shadow cast on the photographic background and one you think the painter supplied. Give a reason for your distinction. Use ${link('a151','Hilliard’s training')} to suggest a third possibility for a highlight.</p>
+ <h2>Eight minutes for an ambassador</h2>
+ <p>Read the episode involving Henry Unton in ${link('t58','The Northern Renaissance')}. With the paper in your palm, rehearse showing a portrait without relinquishing it. Write a two-sentence instruction for an envoy about the distance and angle of display. Finish with one difficulty that could only be resolved by handling the case.</p>`},
+ patternroom:{venue:'Yale Center for British Art and National Portrait Gallery · online comparison',title:'An afternoon left to finish Essex',time:30,week:13,body:()=>`
+ <p>Give yourself five minutes alone with ${link('152_1','the Yale Essex')}. On tracing paper or a blank sheet copy just the outline of the collar and the lowest ten hairs you can distinguish. Mark the point at which you have begun to guess. Save your first impression of why work stopped.</p>
+ <h2>Ten minutes in London</h2>
+ <p>Follow Catherine MacLeod’s article from the study to figures 4 and 5. The first gives the National Portrait Gallery version and the next brings the eyes close. Make two lists. What can you match point for point? Where does the range of colours differ? Rank the evidence of a curl, a catchlight and a collar for deciding whether these are independent sittings.</p>
+ <h2>Ten minutes with another customer</h2>
+ <p>Scroll to figure 6. Draw three boxes headed hair, dress and ground. Put a tick wherever the sequence you proposed for Essex would also work for the queen. Explain why preparing an image for an engraver might affect your judgement of the ground. Check your reasoning against ${link('a152','Oliver’s portrait practice')}.</p>
+ <h2>Five minutes for the outgoing loan label</h2>
+ <p>Choose between “unfinished miniature” and “possible studio pattern”. Make the strongest case you can for the discarded wording before writing a forty-word label. Include a detail visible without magnification.</p>`},
+ bathhouse:{venue:'National Gallery of Art, Washington · online close study',title:'A household in five verbs',time:20,week:14,body:()=>`
+ <p>Start with ${link('154_2','A Lady in Her Bath')}. Give each of the five people a separate verb. Try to find one that describes the woman in front without simply registering her position. Keep the list. It will become the key to a plan of the room.</p>
+ <h2>Eight minutes on the floor</h2>
+ <p>Draw a rectangle for the tub and an arc for the reach of the child’s arm. Put in the fireplace. Mark the shortest possible route for the woman carrying the vessel. Where have you silently supplied floorboards, a gap between bodies or a piece of furniture? Hatch the parts the painter never shows.</p>
+ <h2>Eight minutes at the table</h2>
+ <p>Choose a fruit and read the discussion of it in the French Paintings catalogue linked with the study. Write one interpretation that depends on the kind of fruit and another that would survive the substitution of a pear. In ${link('compare/154_2/154_1','the second signed painting')} try the same exchange with a page in the book.</p>
+ <p>Spend the last four minutes adding a sixth verb for the viewer. Explain which of your two interpretations gives that viewer the more interesting job.</p>`},
+ janet:{venue:'The Louvre and The Met · online portrait cabinet',title:'Can a book identify its owner?',time:25,week:18,body:()=>`
+ <p>Open ${link('compare/153_2/154_1','the librarian and the apothecary')} and hide the captions. Spend five minutes writing a description for someone who has to match the two paintings to an inventory. You may use objects and measurements. Leave personal names out.</p>
+ <h2>Read in two languages</h2>
+ <p>Follow the Met link on ${link('153_2','the smaller panel')} to the translation of the Greek sentence. At the Louvre, open the inscriptions for ${link('154_1','the larger one')}. Set aside ten minutes to underline the parts of either text that would still be true of a second sitter. Can you recover an age, a job or a personal relationship without consulting a modern title?</p>
+ <h2>Exchange the labels</h2>
+ <p>Give the two inventories to an imaginary cataloguer who knows only that a painter called Janet worked for the king. Use ${link('a153','the father’s drawings')} and ${link('a154','the son’s career')} to write a correction in the margin. Spend the remaining ten minutes identifying the single strongest reason for assigning each painting to its present author. Record one new piece of evidence that would make you change your mind.</p>`},
+ velvet:{venue:'Paris, Berlin and Antwerp · online reconstruction',title:'Where would you put the painter?',time:30,week:24,body:()=>`
+ <p>Use ${link('155_2','the enamel self-portrait')} to begin a reconstruction of a missing frame. At one tenth scale, draw two panels side by side, each roughly 85 millimetres wide and 94 high. Cut out a paper circle a little over seven millimetres across. This miniature of a miniature represents the copper alone.</p>
+ <h2>Ten minutes on the border</h2>
+ <p>From ${link('a155','Fouquet’s chapter')} open the Berlin photographs of the two panels. Mark the level of Chevalier’s eyes and the direction of the saint’s arm. Add the border described in the Louvre entry. Give it a provisional width in pencil. Try the disc above the interval between the panels, then beside the donor. What changes about the company the painter keeps?</p>
+ <h2>Ten minutes at the back of the church</h2>
+ <p>Prop the paper up at arm’s length. Decide how much of a Latin name a visitor could plausibly read. Compare ${link('155_1','the lettering round Charles VII')}. List the circumstances in which you could recognise the subject yet have no chance of recognising the maker.</p>
+ <h2>Ten minutes to dismantle the model</h2>
+ <p>Remove the disc. Write a catalogue entry for it as an independent portrait, then rewrite the first sentence for an exhibition of church furnishings. Identify one claim you would have to retract if a description of the exact position of the enamel came to light.</p>`},
  openings:{venue:'British Library, London · online reconstruction',title:'What could the reader see at once?',time:25,week:3,body:()=>`
  <p>Cut or fold two rectangles thirteen centimetres tall and nine and a half wide. Stand them together like the pages of a book. These are approximately the dimensions given for the Sforza Hours. The library catalogue supplies a sequence even where its digitised images are unavailable.</p>
  <h2>Five minutes to get the sides right</h2>
@@ -332,6 +369,7 @@ const visits=(()=>{
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
   <div class="courseBox"><h2>From the workshop to the gallery</h2>${studyLink("letters")}${studyLink("elbow")}${studyLink("cutedge")}${studyLink("model")}${studyLink("proof")}</div>
+  <div class="courseBox"><h2>From a royal sitting to the workshop</h2>${studyLink("jewels")}${studyLink("patternroom")}${studyLink("bathhouse")}${studyLink("janet")}${studyLink("velvet")}</div>
   <div class="courseBox"><h2>From the open book to the Tudor portrait</h2>${studyLink("openings")}${studyLink("sureties")}${studyLink("glasscase")}${studyLink("layers")}${studyLink("ivorybox")}</div>
   <div class="courseBox"><h2>From Ghent to the Upper Rhine</h2>${studyLink("pennant")}${studyLink("shutters")}${studyLink("measurechild")}${studyLink("treesofkin")}${studyLink("vapour")}</div>
   <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("rosebud")}${studyLink("leaves")}${studyLink("perugia")}${studyLink("redeemer")}</div>

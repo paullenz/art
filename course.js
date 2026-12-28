@@ -251,12 +251,14 @@ const galleryTasks={
   "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project. For a second visit to the project, reconstruct the chapel in 1519 from the Sibyl’s painted seat to the woven scenes of papal succession. Which images could leave the room?"
  ]
 }
-const comparisonWeeks={22:["148_1","149_1","150_2"],11:["146_1","147_2"],21:["21_6","21_7"],5:['81_1','81_2'],12:['9_8','27_1'],15:['20_2','20_1'],9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
+const comparisonWeeks={8:["155_1","155_2"],18:["153_2","154_1","154_2"],22:["148_1","149_1","150_2"],11:["146_1","147_2"],21:["21_6","21_7"],5:['81_1','81_2'],12:['9_8','27_1'],15:['20_2','20_1'],9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
 function galleryTask(n){
  const task=galleryTasks[n]
  if(!task)return ''
  const [ids,question]=task
  const option={
+  8:[comparisonWeeks[n],'How long does a frame live?', 'Try this later example against the evidence for a damaged fourteenth-century work. Make separate timelines for a portrait and its surround. When does a surviving name establish the identity of a maker? Give one reason why the lettering could be weaker evidence for the date of the whole object.'],
+  18:[comparisonWeeks[n],'Three names in search of evidence', 'Begin with the signed apothecary and mark one detail you could have recognised without an inscription. Rank the independent evidence for naming each of the other two sitters. Carry your weakest test back to Botticelli and explain where it fails.'],
   22:[comparisonWeeks[n],'What can a court account buy?', 'Choose a salary, a gift and a payment for a journey from the linked lives. For each, write down the recipient and the activity. Which would let you put an artist’s name on a specific miniature? Give two independent reasons to qualify a label.'],
   11:[comparisonWeeks[n],'Who controls the first line?', 'Compare a written claim of authorship with the end of a Gospel reading. Make a thumbnail drawing of each in which you exchange the places of the two texts. Explain how the change affects which part of the page you read first.'],
   21:[comparisonWeeks[n],'Two journeys across a hinge', 'Locate the join between the closed shutters. List what the traveller would lose if one half opened before the other. Now choose a person following the wagon and name one consequence of the journey visible to you alone. Explain what an argument about temptation would lose if the outside were missing.'],
