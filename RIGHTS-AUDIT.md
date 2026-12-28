@@ -62,3 +62,13 @@ Rechecked the two existing Met images in the same sequence, [1975.1.110](https:/
 ### P1600-Q06e · Pietro Lorenzetti
 
 [The Crucifixion, 5_10](https://paullenz.github.io/art/#5_10) · The Metropolitan Museum of Art, New York, Purchase, Lila Acheson Wallace Gift and Gwynne Andrews Fund, 2002, 2002.436. Checked the [object](https://www.metmuseum.org/art/collection/search/438605), API public domain flag, [Open Access terms](https://www.metmuseum.org/hubs/open-access) and the [image with moulding](https://images.metmuseum.org/CRDImages/ep/web-large/DP278472.jpg). Stored that JPEG unchanged at plates/438605.jpg, 472 × 624, with the museum source and CC0 1.0 link. Register now 266 local views, 158 public domain, 67 CC0 and 41 attribution licences. Uffizi detail views remain external links.
+
+### P1600-Q06i · Distinguishing three leads for 29_12
+
+The [1939 issue of Le Arti](https://bollettinodarte.cultura.gov.it/?p=6242) lists Antonio Morassi’s Esame radiografico della “Tempesta” di Giorgione, starting on page 567. Its legacy PDF link redirected to the journal home page during this check. The contents establish publication but do not identify the scanned plate.
+
+A second place to check is Morassi’s Giorgione (Milan, Hoepli, 1942), p. 34. [Rudolf Schier, Giorgione’s Tempesta, a Virgilian pastoral](https://www.academia.edu/8019986/Giorgiones_Tempesta_a_Virgilian_pastoral), in the note immediately before his figure 7, cites that page for a reconstruction. His figure 7 itself is a radiographic detail from another publication. Compare the entire composition, edges, clouds and bridge before assigning a source to our scan.
+
+The [Regione Veneto catalogue entry CRV-F_0031668](https://catalogo.cultura.gov.it/detail/Veneto/PhotographicHeritage/CRV-F_0031668) identifies a glass negative relating to the radiography in the Archivio Fototeca Antonio Morassi at Ca’ Foscari, inventory 010230009_L. Indexed metadata only. Its CC BY 4.0 statement applies to metadata and supplies no licence for our illustration. No match to the Commons scan established. Retain the warning and do not extend use.
+
+Checked the two existing Met Cloisters images [1970.137.1](https://www.metmuseum.org/art/collection/search/470315) and [1975.25](https://www.metmuseum.org/art/collection/search/471993) against the Met records and Open Access data. No licence change. The Munich group and Ainsworth’s comparison plates remain external references.
