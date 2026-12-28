@@ -154,3 +154,6 @@ Commons identifies both flat reproductions as public domain and cites Marilee Co
 
 ### P1600-Q11b · Isaac Oliver
 152_1 · [Catherine MacLeod, fig. 3](https://britishartstudies.ac.uk/issues/17/isaac-oliver-and-the-essex-circle#cmacleod-fig3) explicitly public domain, Yale Center for British Art, Paul Mellon Collection, B1974.2.75. Inspected the publisher’s 480 × 617 figure. The London comparison and Elizabeth are external. RCIN 420639 was checked visually against the Royal Collection account. Its partner page gives a copyright credit, so link only here. No reuse of the separate Elizabeth drawing on Commons.
+
+### P1600-Q11c · Jean and François Clouet
+153_1 and 154_1 · Commons PD-Art files [41464908](https://commons.wikimedia.org/?curid=41464908) and [15385316](https://commons.wikimedia.org/?curid=15385316), 500 px derivatives of flat paintings matched to Louvre INV 3256 and RF 1719. No borrowing of Louvre site photography. 153_2 · [Met 46.68](https://www.metmuseum.org/art/collection/search/435914) CC0 Open Access, public domain flag true, DP-25742-001. 154_2 · [NGA 1961.9.13](https://www.nga.gov/artworks/46112-lady-her-bath) public domain media, IIIF 57074db9-ec8f-4f04-aeb7-f9feba2fe245 at 900 × 1024. Viewed all four. Collection and fund credits in register and viewer.
