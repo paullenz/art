@@ -182,9 +182,11 @@ const galleryTasks={
   [
    "19_4",
    "20_4",
-   "20_5"
+   "20_5",
+   "25_4",
+   "25_7"
   ],
-  "Track Maria Baroncelli from Turin’s Jerusalem to the Florentine altarpiece. Which features locate her in a family, which in a sacred story? Use the enlarged flowers to test what a distant viewer could recognise."
+  "Track Maria Baroncelli from Turin’s Jerusalem to the Florentine altarpiece. Which features locate her in a family, which in a sacred story? Use the enlarged flowers to test what a distant viewer could recognise. Then check the shepherds against the complete Sassetti panel. Give one reason for thinking Ghirlandaio saw Hugo’s work and one detail the comparison cannot explain."
  ],
  "18": [
   [
@@ -226,9 +228,10 @@ const galleryTasks={
    "22_6",
    "22_4",
    "22_13",
-   "22_100"
+   "22_100",
+   "25_3"
   ],
-  "Build a short account of a movement from a single sheet, a panel and a wall. Distinguish a change found under the surface from two poses drawn together or a gesture that simply looks momentary. Which would survive in a copy?"
+  "Build a short account of a movement from a single sheet, a panel and a wall. Distinguish a change found under the surface from two poses drawn together or a gesture that simply looks momentary. Which would survive in a copy? Return to the Florentine refectory. Draw the axis of each room through the table and decide whether a visitor could locate Christ from the ceiling alone."
  ]
 }
 function galleryTask(n){
