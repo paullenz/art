@@ -30,6 +30,8 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
+### ACTIVE CLAIM · manual-173537-eaf4 · UTC start 2026-12-28T17:35:37Z · R2 Beaune and Tudor gifts · base aa2195a
+
 ### Repair progress · 28 December 2026 · Withhold doubtful reproductions · R2/R3/R4
 
 - **Standing instruction from Paul** · If in doubt about reuse, remove the image. Keep the record and link to the source. This supersedes older advice to display uncertain photographs with a warning. Apply the rule to the catalogue, archive, previews, comparisons and learning activities. Do not restore the files below without establishing reuse and attribution.
