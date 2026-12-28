@@ -1,6 +1,13 @@
 # The History of Looking
 
-## Active claim · manual-2200-daf79 · 28 December 2026 22:00 UTC · base 33daa88 · Q15f chapter verification and early Italian workshop evidence
+## Q15f · Chapter repair and Florentine commissions · 28 December 2026
+
+Manual run manual-2200-daf79, 22:00–22:08 UTC, base 33daa88, claim b613c24. [Rebuilt files and regression test](https://github.com/paullenz/art/commit/83a9b1356320824ed5b3e7ca0cd30f967f7479d5) and [public activation](https://github.com/paullenz/art/commit/455b07b77968739f2ccd12b73f420599cf8c1fca). **Claim released.**
+
+- Reproduced the live failure at all three widths. Twenty paragraph positions in a10 and a11 disagreed with their shared chapter file, blocking a8 through a14 despite HTTP 200. Restored missing Uffizi citations in the editorial source. Rebuilt core, chapters, reader and search together and matched all twelve changed public assets byte for byte before activation. Retained older files for cached pages.
+- Masaccio and Scheggia now compare the three dimensions of Lorenzo’s tray with the single Berlin measurement. Fra Angelico follows the identification of Giles, the hospital altar, the separated predella and its reunion. Net +236 words after replacing repetition. **392,441** early reading words (232,903 artists, 73,240 topics, 6,715 shared, 76,701 guided, 2,882 portrait). No change to images, rights, scale, inventory or later material.
+- All ten local test scripts passed. Include python tools/test-chapters.py in future builds. All 143 deferred chapters rendered locally at each width. Public Chromium at 320, 390 and 1280 px passed all seven affected routes without horizontal overflow. Live desktop search for “diameters allegiance”, noindex, bookmark and note reload, course export and assessment persistence passed in an isolated session. The image readiness guard correctly blocked starting without images and allowed practice with images. Physical Safari untested.
+- Next · continue Q15f with documented Valladolid workshop evidence. Check existing chapters and links first, retain uncertain images as source-only, stay within Western Europe 1250–1600 and run the full build from editorial sources.
 
 ## Active priority · Connected biographies and workshop evidence · 28 December 2026
 
