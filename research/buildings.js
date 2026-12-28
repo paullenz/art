@@ -438,7 +438,8 @@ In the forest at Hardwick the company of Diana offered a way of honouring a woma
 ^cat168_1
 Give the argument a difficulty. A forest full of animals has perfectly good reasons of its own to contain the goddess of the hunt. And the person whose initials appear above the windows outside is Elizabeth, Countess of Shrewsbury. The two women shared a first name. Which Elizabeth a guest was thinking about at any moment would be a good deal harder to establish than the identity of the owner.
 ^cat167_3
-The same catalogue traces figures beside the window recess to prints by Crispijn van de Passe after designs by Maarten de Vos. That is a different kind of argument. You could place an impression beside a photograph, reverse one image and compare the angles of elbows and knees. A very close agreement would tell us how a figure travelled to Derbyshire. It would leave open why a woman receiving guests in this particular room might have wanted it there.
+Move from the fireplace to the window. The National Trust relates two of the figures flanking the recess, Summer and Venus chastising Cupid, to engravings made by Crispijn van de Passe from Maarten de Vos’s designs. The view of the forest reproduced here stops short of giving us a satisfactory view into the recess. To test the comparison we would need photographs taken squarely in front of each relief.
+A useful photograph for identifying a borrowed pose might be a very poor one for understanding the room. Stand facing the window and the figures have to compete with daylight. Turn along the wall and the same light will pick out projections in the plaster. A match between two elbows might help to identify the sheet a workman consulted. It would still leave us to explain why the customer wanted those two figures to keep one another company across an opening onto the estate.
 ^cat168_1`)
  extend('t58',`#The building a visitor could take home
 ~166_1/167_1
