@@ -104,6 +104,22 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ board:{venue:'National Gallery, London',title:'A picture with a downstairs',time:25,week:6,body:()=>`
+ <p>Find ${outside('https://www.nationalgallery.org.uk/paintings/cimabue-the-virgin-and-child-with-two-angels','Cimabue, The Virgin and Child with Two Angels, NG6583')}. The Gallery listed Room 65 when checked. Confirm before travel. At home use its photograph and mark out 25.6 × 20.8 cm on paper. Keep the proportions of the original if the screen is too small.</p>
+ <h2>Five minutes to set a distance</h2>
+ <p>Start far enough away to take in the adjacent pictures too. Choose the first thing in this one which you can describe as an action. Move forward until you can say what the child is doing with his hands. Record the change in paces. A zoom slider will do at home. Which comes first into focus, the attention of the angels or the contact between two hands?</p>
+ <h2>Ten minutes on the bottom step</h2>
+ <p>Copy the steps below the throne, using your pencil to follow the short returns at the ends of the treads. Add a line for the ground under each angel. If you kept only those lines, could a friend tell which person sat highest? Now carry the sides of the picture down another handspan on your page. Decide whether the steps lead you out of the picture or stop you at its edge.</p>
+ <h2>Ten minutes for the join</h2>
+ <p>Open the ${outside('https://c2rmf.fr/actualite/la-derision-du-christ-de-cimabue-etude-de-loeuvre','French laboratory’s illustrations of the Mocking of Christ')}. Find the radiographs before reading ${link('a0','the account of the investigation')}. Mark a continuous feature of the wood across the two photographs. On the same drawing put a dotted line where the investigators suggest another scene could go. Write a key that would tell a visitor why the two lines deserve different degrees of confidence.</p>`},
+ mitres:{venue:'The Met Cloisters, New York',title:'An order for two cases',time:30,week:4,body:()=>`
+ <p>This is a study of German limewood sculpture. Both the ${outside('https://www.metmuseum.org/art/collection/search/470315','Seated Bishop')} and ${outside('https://www.metmuseum.org/art/collection/search/471993','Standing Bishop')} were listed in Gallery 20 when checked. Confirm the display or work remotely with the museum views and ${link('compare/139_1/139_2','the paired photographs')}. Bring a pencil and a sheet of squared paper.</p>
+ <h2>Ten minutes for the carpenter</h2>
+ <p>Sketch a plan of each base from a position slightly to one side, where the display permits. At home draw the smallest rectangle you think each figure could stand in. Put a cross at the point which decided your estimate of the depth. Commit to an order, shallower one first, then consult the dimensions and draw both rectangles again at one tenth of full size.</p>
+ <h2>Ten minutes for the person who lights the case</h2>
+ <p>Follow the bright edge of a fold down from the standing bishop’s elbow. Shift sideways and find where the brightness has gone. Compare a dark mark close to the seated figure’s eye. Which mark would you expect to travel if the light moved? If using photographs choose a second view of the seated figure. Record where the single view of the other one leaves you guessing.</p>
+ <h2>Ten minutes for the label writer</h2>
+ <p>Read the two catalogue attributions aloud, including the words before the artist’s name. Now read the account of the surface of ${link('139_2','the standing figure')}. Write a label of forty words for somebody convinced that the more expensive-looking figure must have been carved by the master. Identify the evidence for an alteration and one question about workshop practice it cannot settle. Compare your label with ${link('a139','the workshop history')}.</p>`},
  perugia:{venue:'National Gallery, London',title:'A lower shelf for a sermon',time:30,week:20,body:()=>`
  <p>Start with the Gallery’s records for ${outside(ng+'paintings/raphael-the-ansidei-madonna','The Ansidei Madonna, NG1171')}, ${outside(ng+'paintings/raphael-saint-john-the-baptist-preaching','Saint John the Baptist Preaching, NG6480')} and ${outside(ng+'paintings/raphael-the-procession-to-calvary','The Procession to Calvary, NG2919')}. All three were listed in Room 61 when checked. Confirm the display before travelling. If one has moved, keep it at its catalogue proportions on screen and record the change of scale.</p>
  <h2>Ten minutes in the wrong place</h2>
@@ -170,7 +186,8 @@ const visits=(()=>{
   main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
-  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("perugia")}${studyLink("redeemer")}</div>
+  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("perugia")}${studyLink("redeemer")}</div>
+  <div class="courseBox"><h2>German sculpture at the Cloisters</h2>${studyLink("mitres")}</div>
   <div class="courseBox"><h2>Two gardens in London</h2>
   <p>Allow 20 minutes for ${link(routeTo('16_2'),'Mantegna’s approaching soldiers')} or 35 for both versions of the Agony in the Garden. The National Gallery lists Mantegna and his brother-in-law Giovanni Bellini in ${outside(ng+'visiting/floorplans/level-2/room-63','Room 63')}. Check the display before travelling. Both pictures can also be studied online.</p>
   <p>For a separate Oxford visit, take the question of light to ${link(routeTo('18_11'),'Jerome’s book at the Ashmolean')}. Save the two observations on their own pages and download them together.</p></div>

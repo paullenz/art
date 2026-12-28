@@ -251,12 +251,16 @@ const galleryTasks={
   "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project. For a second visit to the project, reconstruct the chapel in 1519 from the Sibyl’s painted seat to the woven scenes of papal succession. Which images could leave the room?"
  ]
 }
-const comparisonWeeks={16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
+const comparisonWeeks={3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
 function galleryTask(n){
  const task=galleryTasks[n]
  if(!task)return ''
  const [ids,question]=task
  const option={
+  3:[comparisonWeeks[n],'A hand suddenly goes slack','Draw the arm of the Virgin at the foot of the cross and one of Christ’s arms in the Deposition. Mark the point where somebody else takes the weight. Write a caption for a reader unable to see either image. Give the physical action before naming the emotion.'],
+  4:[comparisonWeeks[n],'A shallow shrine','Use the same scale for two small plans. Which parts of each bishop could lie against a backboard? Explain one way a new finish might mislead you about the work of an apprentice.'],
+  7:[comparisonWeeks[n],'The cost of getting through','Read “Five days to bring in the grain” in the Siena chapter. Draw the route of one traveller to the gate. Mark a point where the city might intervene. Distinguish something visible on the road from something known only through a historian.'],
+  13:[comparisonWeeks[n],'Three thresholds in Bruges','Choose two of the three openings. Make a list of everything passing through each, including light. Which apparent opening turns out to be the most solid? Cite the museum evidence for one alteration that affects your answer.'],
   16:[comparisonWeeks[n],'Who gets to touch the body?', 'Choose one pair. List the supports a figure needs and the people entitled to handle it in the story. Test one inference about weight against an object record. End with a limit imposed by the photograph.'],
   20:[comparisonWeeks[n],'Who witnessed the exchange?', 'Follow the transfer of a key or ring. Draw the people who could actually see it. In Florence a wedding guest could dine in front of a painted pope. Explain the difference between being seen at a ceremony and being there.'],
   19:[comparisonWeeks[n],'A camera at the church door', 'Put one sentence about Bramante in each of two columns, visible from here and requiring a second view. Use the city guides to correct one sentence. Apply the same distinction to the photographed refectory in Milan.']
