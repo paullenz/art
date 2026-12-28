@@ -109,7 +109,7 @@ In the Seven Sacraments in Antwerp some faces entered the picture on their own s
     "https://closertomemling.be/en/adoration"
   ],
   "q3prdx": [
-    "J. R. J. van Asperen de Boer · Technical study of the Descent, Boletín del Museo del Prado (PDF)",
+    "J. R. J. van Asperen de Boer, R. Van Schoute, M. C. Garrido and J. M. Cabrera · Prado technical study, 1983 (Spanish PDF, access may vary)",
     "https://boletin.museodelprado.es/index.php/bmp/en/article/download/1215/1215/1215#page=2"
   ],
   "q3rlx": [
@@ -149,7 +149,7 @@ Even the appearance of depth has a history. For the Louvre’s 2024 exhibition c
  extend("a13",`#The man who had to move his eyes
 A little way in from the right of the Descent from the Cross a balding man peers over a richly dressed shoulder. Find the pot of ointment and follow the hands up to the owner’s head. One of the most useful pieces of evidence for Rogier’s way of composing a picture lies across this man’s nose.
 !13_1
-In the technical study published by the Prado, J. R. J. van Asperen de Boer describes a preliminary position for the eyes down at the level occupied by the nose in the paint. Only the lids were indicated. Look at figures 7 and 8 in the paper. Use the neighbouring dark cap as a fixed point while comparing the stages. If you lower the man’s gaze and head again, how much of the face can you still see clear of the figure in front?
+Infrared reflectography picks up a second pair of eyelids at the height of the man’s painted nose. The Prado research team interpret them as evidence of an earlier, lower position for his head. Their montage also shows a limit to the investigation. The infrared could not penetrate the gold around the head to recover any drawing there. Compare figures 7 and 8 if you have the paper to hand. On the colour image alone, use the neighbouring dark cap as a fixed point. If you lower the man’s gaze and head again, how much of the face can you still see clear of the figure in front?
 ^q3prdx
 Moving a head by the distance between eyes and nose sounds like a local adjustment. It affects a remarkable number of people in this company. A little extra height gives a man behind the bearers a clear view of Christ. It also opens up the question of how far back he can be standing in a box so shallow that the people in front are practically on the moulding. Try following his body down to the feet that would establish his position. Another man’s expensive clothes have intervened.
 Here we get a little closer to the business of running a workshop. A useful pattern for a mourner could settle the fall of an eyelid or the tension at a mouth. It would leave open the exact height at which that mouth could appear between two heads already occupying the board. Infrared examination recovers a stage in the negotiation. It would take a different sort of evidence to tell us who held the brush on each occasion.
