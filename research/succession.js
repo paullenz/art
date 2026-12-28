@@ -152,4 +152,18 @@ The verse concerns the obligation to use honest scales and weights. Read it firs
 ^q7balance
 Now consider the career of the picture as an article of trade. The Louvre tentatively identifies it with a work seen in Antwerp in 1676 in the possession of Diego Duarte, a dealer in jewels as well as pictures. Was it in his collection or in his stock? The catalogue leaves the question open. A man dealing in both sorts of precious object might have a particular interest in a picture in which trust in the judgement of another person is the most valuable commodity on the table.
 ^q7lou`)
+ library.sources.q7mayer=['Museum Mayer van den Bergh · Erasmus of Rotterdam, MMB.1761, entry 10','https://museummayervandenbergh.be/sites/mayervandenbergh/files/191290_MMvdB_madonnaontmoet_digitaalboekje_A5_EN_v2.pdf#page=12']
+ library.sources.q7lead=['National Gallery of Art, Washington · Erasmus, 1957.14.1264, material and inscriptions','https://www.nga.gov/artworks/45499-desiderius-erasmus-rotterdam-14671469-1536-scholar-theologian-and-satirist']
+ extend('a50',`#The sitter takes over production
+A customer who liked his portrait might come back to the painter for another version to send to a friend. Erasmus found a more satisfactory arrangement. When Quinten Massys made a medal of him in 1519 the scholar acquired the mould. According to the Museum Mayer van den Bergh, he could now have portraits cast as the need arose. Think what a change this made to the geography of the workshop. A new friendship hundreds of miles from Antwerp could bring another example of Massys’s work into existence without the artist ever hearing of the person for whom it was made.
+^q7mayer
+Look at the Washington example. Follow the slope of the nose up to the cap and then follow the swelling line of the cap round to the nape of the neck. There are just two places where the head comes very close to hitting the writing. The high fur collar takes up so much of the lower part of the circle that the man seems to be making his way out of it in the one direction left to him.
+^q7lead
+The words send the recipient away from the likeness to get to know Erasmus better through his writings. How many of the people to whom he sent a medal could already recognise him at sight? A writer known to his readers through the medium of print has good reason to choose a portrait which can travel in multiples. Even its little joke about the limitations of portraiture could travel intact.
+#A date supplied by a mould
+There is a beautifully legible date at the bottom of the Washington medal. The catalogue calls the object a late cast in lead. Both pieces of information can be true. A mould will carry a date as faithfully as it carries a nose. To find out when this particular metal was poured we should have to look elsewhere.
+^q7lead
+The Antwerp museum describes an even more interesting departure. The Roman god Terminus had occupied the reverse. In 1524 a friend of Erasmus had a new mould made which dispensed with him. The Antwerp example belongs to the version without the god. A person with the means to make another portrait could also edit what the portrait said about its owner.
+^q7mayer
+Try drawing up the cast list for one gift. There is a man who made the model, a man who owned the means of repeating it, a person who chose what should appear on the back and somebody with the skill to get the metal out of the mould. We know a great deal more about the face on the front than about the hands involved in presenting it to a new acquaintance.`)
 })()

@@ -104,6 +104,22 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ rosebud:{venue:'National Gallery, London',title:'How far away is the other hand?',time:30,week:14,body:()=>`
+ <p>Check ${outside('https://www.nationalgallery.org.uk/paintings/quinten-massys-an-old-woman-the-ugly-duchess','NG5769, Quinten Massys, An Old Woman')} before setting out. Room 54 was listed at the time of checking. You will also need ${outside('https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/an-old-woman-the-ugly-duchess','figures 1 and 2 of Emma Capron’s catalogue entry')}. The man was a visitor to London for two exhibitions. Work from the photographs if either panel is away.</p>
+ <h2>Eight minutes without a name</h2>
+ <p>Take a position from which you can see both corners of the ledge. Let the wall on either side of the frame stand for a missing picture. Where would you put a listener? Mark three heights on a strip of paper for the eyes, the flower and the highest knuckle of the hand on the ledge. At home keep the whole of the London picture in view.</p>
+ <h2>Twelve minutes to hang a pair</h2>
+ <p>Open figure 1. Match the heights of the two painted panels on screen. Transfer your three marks, then add the tip of the man’s raised hand. Draw an imaginary frame around each picture the width of two fingers. Does the distance you have added make an offer of the flower more or less plausible? Record one feature of his gesture which your proposed conversation fails to explain.</p>
+ <h2>Ten minutes in the workshop</h2>
+ <p>Exchange the man on oak for the man on paper in figure 2. Try to recover the scale of the head from the measurements in the catalogue. What did you gain by losing the hands? Read ${link('a50','the evidence of the two oak joins')} and draft a label in which the first sentence explains why these two panels belong together and the second explains what we cannot recover about the frames.</p>`},
+ procession:{venue:'Cleveland and Dijon · online',title:'A procession in two museums',time:25,week:9,body:()=>`
+ <p>Use the ${outside('https://musees.dijon.fr/artworks/tombeau-de-philippe-le-hardi/','Dijon tomb photograph')} and the three Cleveland sculptures in ${link('a142','Claus de Werve’s chapter')}. Keep the image of the tomb open in another tab. This exercise needs two collections and an ordinary ruler.</p>
+ <h2>Five minutes at a distance</h2>
+ <p>Find a run of three arches. Count how many vertical lines you can follow from the base up to the slab. Separate architectural supports from the folds of gowns. Where does the eye hesitate? Mark this stretch of the arcade on a rough plan.</p>
+ <h2>Ten minutes to set a pace</h2>
+ <p>Draw three rectangles, in millimetres, 13 by 41, 18 by 41 and 17 by 42. These approximate the figures at one tenth of their size. Put a dot in each for the place where the hands meet or disappear. Use the ${link('compare/142_2/142_3','man looking sideways and the man counting beads')} to check the heights. Slide the rectangles past the supports. Which gesture can you conceal most completely?</p>
+ <h2>Ten minutes to return a cast</h2>
+ <p>The ${outside('https://www.clevelandart.org/art/1958.66','record for the bearded mourner')} mentions his double in Dijon. Compare this with ${link('t8','the exchange of mourners')} in the history of International Gothic. Give a curator one reason to show a plaster copy in the arcade and one reason to show a carved replacement separately. State which of your observations requires the actual alabaster.</p>`},
  board:{venue:'National Gallery, London',title:'A picture with a downstairs',time:25,week:6,body:()=>`
  <p>Find ${outside('https://www.nationalgallery.org.uk/paintings/cimabue-the-virgin-and-child-with-two-angels','Cimabue, The Virgin and Child with Two Angels, NG6583')}. The Gallery listed Room 65 when checked. Confirm before travel. At home use its photograph and mark out 25.6 × 20.8 cm on paper. Keep the proportions of the original if the screen is too small.</p>
  <h2>Five minutes to set a distance</h2>
@@ -186,8 +202,9 @@ const visits=(()=>{
   main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
-  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("perugia")}${studyLink("redeemer")}</div>
+  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("rosebud")}${studyLink("perugia")}${studyLink("redeemer")}</div>
   <div class="courseBox"><h2>German sculpture at the Cloisters</h2>${studyLink("mitres")}</div>
+  <div class="courseBox"><h2>Burgundy across collections</h2>${studyLink("procession")}</div>
   <div class="courseBox"><h2>Two gardens in London</h2>
   <p>Allow 20 minutes for ${link(routeTo('16_2'),'Mantegna’s approaching soldiers')} or 35 for both versions of the Agony in the Garden. The National Gallery lists Mantegna and his brother-in-law Giovanni Bellini in ${outside(ng+'visiting/floorplans/level-2/room-63','Room 63')}. Check the display before travelling. Both pictures can also be studied online.</p>
   <p>For a separate Oxford visit, take the question of light to ${link(routeTo('18_11'),'Jerome’s book at the Ashmolean')}. Save the two observations on their own pages and download them together.</p></div>
