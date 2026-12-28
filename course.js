@@ -357,7 +357,7 @@ function board(){
  <h1>The making of<br>European art</h1><p>What can you reasonably claim about a painting after ten minutes in front of it? Begin with two strangers in Venice.</p>
  <div class="row">${button(resume||1,!next?'Revisit week 1':progress.last||done?'Continue week '+resume:'Begin week 1')}<span>${done} of 24 complete</span></div>
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
- <section>${yearTwo.board(progress)}<div class="courseIntro" style="margin-top:42px"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
+ <section><div class="courseIntro" style="margin-top:42px"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
  <p>This first syllabus concentrates on Italy and the Low Countries. All 24 weeks include full lessons and interactive tutorials. Use the shared project notebook from week 8 onwards and take the timed paper in week 23. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
@@ -379,6 +379,7 @@ function board(){
  let n=12*t+i+1
  return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=foundations.cases.length?'Full lesson':'Study guide'} →</small></a>`
  }).join('')}</div>`).join('')}
+ ${yearTwo.board(progress)}
  </section></div>`
 }
 const input=(id,label)=>`<label class="courseNote">${label}<textarea id="${id}" aria-describedby="${id}Count"></textarea></label><div class="hint" id="${id}Count"></div>`
