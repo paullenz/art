@@ -724,7 +724,8 @@ const library={
     "#The archive in the wall",
     "The upper church at Assisi poses a specific attribution problem. The biblical scenes high on the nave walls and the Francis cycle below are different undertakings, even though they share the building. In the National Gallery of Art’s account, Miklós Boskovits places Giotto in the upper church and connects the work with Roman painting. A reader can accept that encounter without accepting every proposed division of hands in the Francis cycle. An attribution assigns a particular area of work to a particular painter or team. It needs more evidence than the observation that two paintings portray bodies in a similar way.",
     "^26.0",
-    "The name of a painter on a document is evidence of a different kind. The Gallery’s catalogue cites a transaction in Assisi in January 1309 in which Palmerino di Guido repaid a debt for Giotto. That puts the painter’s business in the town. It supplies no subject and no wall. To make a case for his part in the upper church we still have to compare the frescoes and account for the way the work was divided.",
+    "Follow Boskovits down to the lower church. He tentatively connects a document of early 1309 with the frescoes in the Magdalene Chapel. The document concerns a debt repaid by Palmerino di Guido on behalf of himself and Giotto. Try moving the citation upstairs, to the life of Francis. Nothing in the repayment has to change. What you lose in the move is the sequence Boskovits has built by comparing the style of the paintings. His proposal depends on how he dates a particular group of frescoes. A date in an account can look deceptively firm beside a date arrived at by looking.",
+    "^r5Pal",
     "^26.0",
     "A quieter way to test what changed is to look for an unsuccessful gesture. Someone reaches for a body too late, turns away from a humiliation or cannot see past a neighbour. The obstacle makes us infer what that person wanted. A new power of these pictures lies in the amount of thinking we find ourselves doing on behalf of the people inside them.",
     "#A building that tells you when to turn round",
@@ -747,6 +748,7 @@ const library={
    ],
    "refs": [
     "r5Pad",
+    "r5Pal",
     "26.0",
     "50.2",
     "67.1",

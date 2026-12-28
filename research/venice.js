@@ -1133,9 +1133,9 @@ Object.assign(library.chapters,{
   ],
   "lines": [
    "#The man who owned the storm",
-   "A man walks into a room and leaves us with a painting, an owner and no bill. In 1530 Marcantonio Michiel recorded Giorgione’s little canvas of a storm in the study of the Venetian collector Gabriele Vendramin. Michiel noticed the landscape, the weather and two people whom he took for a soldier and a woman he described with a contemporary term for a Romani woman. These are the identifications of a visitor. The man holding a staff has no label attached to him.",
+   "Imagine drawing up a bill for Giorgione’s Tempest from the information Marcantonio Michiel left us in 1530. You could enter the painter’s name and the support, canvas. You could even give directions for finding the picture in Venice, in Gabriele Vendramin’s study. Now try filling in the date of delivery and the amount due. Leave a space for the customer’s name. It is surprisingly hard to resist writing Vendramin there.",
    "^storm",
-   "The distinction between owner and customer matters just as much. Vendramin could have specified every incident in the picture. He could have bought it when it was already old enough for the intended meaning of a figure to have become obscure. The description would work equally well in either case. It locates a painting in a particular room a generation after Giorgione’s death. If we use it to reconstruct the instructions a painter received, we have silently put the collector at the other end of the transaction.",
+   "Vendramin could have specified every incident in the picture. He could have bought it when it was already old enough for the intended meaning of a figure to have become obscure. The description would work equally well in either case. It locates a painting in a particular room a generation after Giorgione’s death. If we use it to reconstruct the instructions a painter received, we have silently put the collector at the other end of the transaction.",
    "#Who could get in?",
    "The room had a door. Someone decided whom to admit. Members of the household and people employed to keep the place in order might have seen the painting far more often than the visitor who wrote about it. A written account can make one exceptionally articulate guest seem representative of an audience we can scarcely enumerate.",
    "!29_3",
