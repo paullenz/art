@@ -1,5 +1,7 @@
 # The History of Looking
 
+### ACTIVE CLAIM · scheduled-224809-b790 · UTC start 2026-12-28T22:48:09Z · Q15f Masolino, Domenico Veneziano and Filippo Lippi · base b79050b
+
 ## Q15f · Valladolid workshops and chapel commissions · 28 December 2026
 
 Manual run manual-2217-daf79, 22:17–22:23 UTC, base 0c4b7e9, claim 5e55f6b. [Staged edition](https://github.com/paullenz/art/commit/943554a0b121f36a3093867c52d4e496eb9393f2) and [activation](https://github.com/paullenz/art/commit/9429352e1db02d76d7ba2a9881fe7327fe6ba15c). **Claim released.**
