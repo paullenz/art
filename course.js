@@ -359,7 +359,7 @@ function board(){
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
  <section><div class="courseIntro" style="margin-top:42px"><div><small>Year One · Terms 1 and 2</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
- <p>This first syllabus concentrates on Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work. Start the shared project notebook in week 8.</p>
+ <p>The current review covers Western Europe from 1250 to 1600. This first syllabus concentrates on Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work. Start the shared project notebook in week 8.</p>
  <p>The <a href="#course/23">90-minute visual analysis in week 23</a> is one of six portfolio assignments. The <a href="#course/final">three-hour Year One final</a> has its own mark.</p>
  <p>Choose a research object you can visit twice if possible. Keep your first account so you can compare it with your revised argument.</p></div></div>
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
@@ -380,6 +380,8 @@ function board(){
  let n=12*t+i+1
  return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=foundations.cases.length?'Full lesson':'Study guide'} →</small></a>`
  }).join('')}</div>`).join('')}
+ <div class="courseBox"><h2>After Week 24</h2>
+ <p>Year One ends here. When you’re ready, open the ${link('course/final','Year One final examination')}. Year Two begins with Term 4. The numbering skips Term 3, so you can go straight from Week 24 to ${link('course/y2w01','the first week of Year Two')}.</p></div>
  ${yearTwo.board(progress)}
  </section></div>`
 }
