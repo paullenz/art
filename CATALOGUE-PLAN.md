@@ -186,6 +186,10 @@ Check for new entries before each batch. Preserve numeric IDs. Load scripts in p
 
 Follow [stage 8 of the course plan](COURSE-PLAN.md#8--connected-navigation-across-the-three-year-programme) after the current consolidation work. Develop independent patron and place profiles, synchronised regional chronologies and routes between the catalogue, lessons and gallery guides. Record each relationship once with its participants and their roles, date or range where known, supporting evidence, degree of certainty and a sentence explaining its significance. Generate both directions from that record so corrections reach both pages. Preserve stable links for saved reading trails. Include relationship coverage and quality in future catalogue reviews.
 
+## Long-term coverage targets
+
+For the three-year Western European programme from 1250 to 1950, aim for 500–750 substantial artist profiles, 10,000–15,000 distinct illustrated works where rights permit, 750–1,000 detailed artwork studies, at least 100 gallery and architectural routes and 5,000 evidenced relationships. Track illustrated works separately from link-only records. Count a relationship once across both directions. Review these alongside the [development month and long-term targets](COURSE-PLAN.md#development-month-and-long-term-targets). The current chronological limit remains in place pending approval.
+
 ## Broader coverage
 
 Maintain two parallel research lists. One fills gaps in periods already represented. The other builds collections beyond the current teaching frontier. Select from both over time. Before choosing a new teaching topic, compare candidates across the catalogue and identify the primary works and disagreement that make the choice worthwhile.

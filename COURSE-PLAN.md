@@ -105,6 +105,25 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 
 Track distinct, evidenced relationships alongside words, artists and works. Count a reciprocal pair once. Report coverage by region and relationship type, missing return links and a sample review of whether the explanation helps a student interpret the work. Fix misleading or unhelpful links before expanding coverage.
 
+## Development month and long-term targets
+
+From 28 December 2026 to 28 January 2027, test how far sustained research and publication can take the three-year programme. Aim for roughly **3 million distinct words** across Western European art, 1250–1950. Reaching that volume this month is a stretch goal. Keep the active 1250–1600 queue and the existing approval point for later periods. Never enlarge an early period simply to hit the whole programme’s target.
+
+| Area | Indicative words |
+| --- | ---: |
+| Artist lives and critical assessments | 900,000 |
+| Artwork studies | 600,000 |
+| Movements | 350,000 |
+| Political, social and economic history | 300,000 |
+| Three years of teaching | 300,000 |
+| Patrons, institutions and workshops | 175,000 |
+| Materials, techniques and conservation | 125,000 |
+| Cities and regional histories | 100,000 |
+| Gallery and architectural routes | 100,000 |
+| Methodology, criticism and historiography | 50,000 |
+
+Use the catalogue targets for breadth and stage 8 for navigation. Establish a dated whole-programme baseline from published teaching and reading prose. Count each passage once, excluding interface text, repeated prompts, metadata, bibliography and hidden material. Keep the narrower pre-1600 reading series separately. At the end of each week compare net growth against the remaining time, sample factual accuracy and repetition, test a connected route and flag gaps in rights, sources and teaching. Estimate feasibility again from observed progress. At month end report gains, remaining gaps and the next priorities. Give corrections, original scholarship-based writing and usable connections priority over volume.
+
 ## Editorial and technical checks for every release
 
 - Audit object identifications, quotations, credits, primary evidence and scholarly disagreements. Label conjecture. Avoid giving different impressions of certainty in captions and prose.
