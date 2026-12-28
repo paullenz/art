@@ -156,6 +156,7 @@ Lübbeke compared the picture with a Judith by Lucas Cranach. Consider how many 
 Baldung binds the finery together with remarkably few colours. Warm orange travels between brocade, ornaments and hairnet. The deep green of the velvet comes close to black. The effect gives the woman a compelling unity even if every element of her costume could have been assembled in the workshop. The museum now allows that she may be an ideal figure. A dependence on Cranach’s models still leaves room for a real sitter who wanted to look like one of them. It is the name of a patron that disappears first under scrutiny.
 ^north9_bald9`)
 extend(140,{
+  "r9Predella": ["Städel Museum · Frankfurt predella, five scenes and overall dimensions", "https://sammlung.staedelmuseum.de/en/work/predella-of-the-high-altarpiece-of-the-dominican-church-in-f"],
   "north9_n140": [
     "Städel Museum · Hans Holbein the Elder",
     "https://sammlung.staedelmuseum.de/en/person/holbein-the-elder-hans"
@@ -175,13 +176,15 @@ The centre of Holbein’s San Paolo fuori le mura survives in Augsburg. It is a 
 ^north9_hol9
 One answer lies in what it takes to remember the identity of a church from a distance. A traveller could bring back a description of the approach, the number of columns or the arrangement of a roof. A preacher could tell a congregation why the place was worth the journey. The painter had the means to offer the two kinds of knowledge together. For the women in Augsburg the life of Paul supplied a way of finding their bearings in Rome.
 #An altarpiece without an address
-The contrast with the Saint Sebastian altarpiece of 1516 is striking. Here we have a continuous landscape running across the panels and an unusually coherent family of intercessors, yet the Bavarian collection leaves the original destination open. Holbein is documented at Isenheim after 1516 and subsequently in Augsburg again. It is easy to fill the gap in the painting’s history with a place from the painter’s itinerary. A large altarpiece could travel independently of its maker.
+The foreground of the Saint Sebastian altarpiece of 1516 gives the standing saint an unusually open interval around his body. On either side the wings repeat the arrangement of standing figures and a continuing landscape. The Frankfurt predella also asks the spectator to follow across boundaries, though there each arch separates an episode. The Städel lists the Washing beside the Last Supper and other episodes across the complete support. In Munich the ensemble is substantially present and the original destination remains open. In Frankfurt the Dominican commission is documented and some of the evidence for its original states has to be reconstructed from separated parts.
+^r9Predella
 ^north9_n140
 ^north9_s140
 Sebastian survived the arrows. Anyone who remembers only the spectacular assault in the foreground will leave the painting with a quite mistaken idea of how he died. His continued opposition to persecution led to a second execution. Look into the distance for the disposal of his body in the Roman sewers. A viewer seeking the help of the saint against plague could dwell on the prospect of recovery in front and still be reminded of the need to prepare for death behind.
 On the wings Barbara and Elizabeth occupy niches in a classical idiom. The painter has taken pains to join up the country behind them while giving each a little architecture of her own. The combination allows somebody standing before the open work to single out one intercessor for attention without losing sight of the others. We can say quite a lot about the choices available to such a worshipper even though we cannot name the church in which they were offered.
 ^north9_s140`)
 extend(138,{
+  "r9SynBerlin": ["Kupferstichkabinett, Berlin · Interior of the Regensburg synagogue, 1519", "https://search.smb.museum/en/object/obj-1058297"],
   "north9_r138": [
     "NGA · German Paintings, Albrecht Altdorfer, PDF p. 22",
     "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/publications/pdfs/german-painting-fifteenth-through-seventeenth-centuries.pdf#page=22"
@@ -199,7 +202,7 @@ He already had one. Around 1509 the monastery of Saint Florian had commissioned 
 #A view with an address
 The little Danube Valley with Wörth Castle in Munich presents a different problem. The museum identifies a position above the left bank of the Wellerbach where the stream comes out of the hills onto the plain. The picture is barely thirty centimetres high. The support is parchment on beech. A spectator can hold the dimensions of the entire prospect in mind while looking closely enough to follow a watercourse.
 ^north9_q138
-It matters that the panel is upright. A generous horizontal strip would let one proceed downstream almost indefinitely. In a narrow upright field the painter has to find other ways of making a country extensive. Try following the succession of intervals between the nearest vegetation and the most distant patches of land. The immense reach of the view depends on a remarkably economical use of the distance from the bottom to the top of the support.
+The view with Wörth Castle occupies an upright support of about 30.5 by 22.2 centimetres. The painter can make the Wellerbach turn the eye out of the nearer hills into a much wider plain without needing a long horizontal strip of river. In the Battle of Alexander the terrain sets the encounter within an immense territory. In this smaller work the repeated changes of direction of the watercourse can carry the eye almost without any human story. A recognisable viewpoint, proposed by the Munich catalogue, can be checked independently of the interpretation of the tiny painted buildings.
 #The councillor sits for his pupil
 By the 1530s Hans Mielich was working in Altdorfer’s shop. In a miniature of 1536 for Regensburg’s book of privileges he included his master among the councillors. It is a delightful reversal of the usual direction in which an artist’s image comes down to us. A younger painter found a reason in the business of the town to record the appearance of the man from whom he was learning.
 Altdorfer’s brother Erhard also worked in a related manner. Yet the Washington catalogue can name remarkably few members of what it takes to have been a substantial establishment. The inventory of his estate associated with Altdorfer’s death in 1538 ran to twenty pages. Property was much easier to enumerate than the skills and obligations that had accumulated around its owner.
