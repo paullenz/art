@@ -52,3 +52,9 @@ The [Commons record](https://commons.wikimedia.org/?curid=50945055) describes a 
 ### Q05 · David, 27_1 · 28 December 2026
 
 Checked the [existing view](https://paullenz.github.io/art/#27_1), [Commons reference](https://commons.wikimedia.org/?curid=110947601) in the register and [Accademia concessions guidance](https://www.galleriaaccademiafirenze.it/en/concession/). The image shows the Tribuna setting. Retain Commonists, resizing disclosure, CC BY-SA 4.0 and the Italian notice. The Galleria distinguishes image requests and authorisation, and specifies the personal-use fee position. That does not establish permission for redistribution on a public website. Keep the issue open for confirmation with the institution. No additional reproduction or change of access status in Q05.
+
+### Q06 · Petrus Christus · 28 December 2026
+
+[The Nativity, 48_3](https://paullenz.github.io/art/#48_3) · Courtesy National Gallery of Art, Washington, Andrew W. Mellon Collection, 1937.1.40. Checked the [object and its public-domain image designation](https://www.nga.gov/artworks/47-nativity), [terms](https://www.nga.gov/terms-and-notices) and the [full-composition IIIF image](https://api.nga.gov/iiif/23e1898b-a329-460e-a791-c69663f7539d/full/!800,800/0/default.jpg). Stored the unmodified 593 × 800 JPEG at plates/nga1937-1-40.jpg. The NGA requests this courtesy credit. Use the original record for the source and rights link. The gallery register now contains 265 local views, 158 public domain, 66 CC0 and 41 attribution licences. The historical inventory above and the archive counts are unchanged.
+
+Rechecked the two existing Met images in the same sequence, [1975.1.110](https://www.metmuseum.org/art/collection/search/459052) and [49.7.19](https://www.metmuseum.org/art/collection/search/435896). Both records mark the images public domain. Keep the existing Open Access credits and CC0 links.
