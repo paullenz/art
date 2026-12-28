@@ -94,3 +94,7 @@ Rechecked the [file description](https://commons.wikimedia.org/wiki/File:AdamEve
 ### P1600-Q08b · Michelangelo
 
 27_7 uses the unaltered web image DP826907.jpg (460 × 624), recto only. [The Met, 24.197.2](https://www.metmuseum.org/art/collection/search/337497) marks the sheet Public Domain and its collection API returns isPublicDomain true. [Open Access](https://www.metmuseum.org/hubs/open-access) supplies the CC0 terms. Purchase, Joseph Pulitzer Bequest, 1924. Checked the displayed side visually. The Vatican detail and reverse remain external references.
+
+### P1600-Q08c · Jost de Negker and Hans Burgkmair
+
+Unaltered Met web images in order 143_1–3. [18.20.2](https://www.metmuseum.org/art/collection/search/430728) DP834003, Rogers Fund, 1918. [30.53.10](https://www.metmuseum.org/art/collection/search/430742) DP834005, Harris Brisbane Dick Fund, 1930. [17.50.39](https://www.metmuseum.org/art/collection/search/336201) DP834179, Purchase, Joseph Pulitzer Bequest, 1917. Each public domain, API isPublicDomain true, [CC0](https://www.metmuseum.org/hubs/open-access). Verified portraits of the two groups and the separate impression of the lovers against the object records. The collection pages identify Negker as block cutter in addition to Burgkmair. The short API artist field alone would omit the cutter.
