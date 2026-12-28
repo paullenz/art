@@ -63,6 +63,8 @@ That placement has consequences for our sense of the painter’s labour. From th
 Vasari later saw the work at Castello in the company of the Birth of Venus. His account is precious evidence for a particular gathering of Botticelli’s pictures. Carrying that arrangement back into the painter’s workshop would give us an imagined joint commission on the strength of a later owner’s decision about where two pictures looked well together.
 ^study11_f17`)
 extend(12,{
+  "paeleXray": ["Maximiliaan P. J. Martens · Patronage, p. 367 and notes 58–60, Cambridge Core", "https://www.cambridge.org/core/books/abs/early-netherlandish-paintings/patronage/F18AF096B7CF6D9F5FA5C43A33E4ABA8"],
+  "paeleReading": ["Patronage · readable copy, search for Canon George van der Paele as patron", "https://www.academia.edu/128613805/Early_Netherlandish_Paintings_Rediscovery_Reception_and_Research"],
   "paeleCorpus": ["Groeningemuseum · Corpus, 1981, no. 9, p. 204 and documents on pp. 222–23 (Dutch)", "https://orfeo.belnet.be/bitstream/handle/internal/10027/CORPUS_01_-_GROENINGE_NL_-_1981.pdf#page=214"],
   "study11_a12": [
     "Musea Brugge · Van der Paele panel and original inscriptions",
@@ -81,8 +83,9 @@ The Latin on the lower frame distributes the credit with some care. Joris had th
 ^study11_a12
 The 1981 Groeningemuseum catalogue sets the inscription beside the records of the chapter. On 13 September 1434 Joris founded one chaplaincy. On 8 May 1441 he obtained permission for a second. The actual foundation of that second chaplaincy followed on 30 January 1443. By then Jan was dead. A person looking at the panel today can read in one breath a set of arrangements that took more than eight years to put in place.
 ^paeleCorpus
-Was the wording brought up to date? It would be satisfying to recover a singular beneath the plural. The catalogue reviews attempts to work out what an earlier line might have said. A reconstruction that fits the space is still a conjecture. A record of a decision by the chapter can date the decision. It cannot date a stroke of paint on the frame.
-^paeleCorpus
+The wording was brought up to date. Maximiliaan Martens discusses the radiograph of the lower frame. The image shows that the clause about the two chaplaincies belongs to a later intervention. Compare the two pieces of evidence. The radiograph makes it possible to distinguish the changed words. The documents give the reason that Martens places the change after 1443, when the second foundation was made. A reconstruction of the precise earlier wording still requires a further argument.
+^paeleXray
+^paeleReading
 One short word does give the beholder a place to stand. Hic means here. In Saint Donatian’s it would have joined the church in the words to the building around the reader. The richly dressed saint to the left has the same local force. Donatian was patron of the church. George, on the other side, shared the canon’s name.
 #Reading without spectacles
 The canon has interrupted his reading. He keeps hold of the spectacles and book while the armoured saint behind him undertakes the introduction. Follow the change of scale from the narrow rims in the old man’s hand to the broad curve of polished metal above him. Each surface has something to do with the trouble human beings take to see. One corrects the sight of an individual. The other turns a small part of the surrounding world into an image available to anyone who comes close enough.

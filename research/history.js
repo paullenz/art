@@ -402,8 +402,8 @@ Object.assign(library.sources, {
     "https://www.uffizi.it/en/artworks/botticelli-spring"
   ],
   "t19-ref-1": [
-    "On Botticelli’s Primavera · The 1499 inventory",
-    "https://fileserver-az.core.ac.uk/download/235415673.pdf#page=18"
+    "Webster Smith · On the Original Location of the Primavera, pp. 31–40, especially p. 34 (JSTOR)",
+    "https://www.jstor.org/stable/3049335"
   ],
   "t19-ref-2": [
     "Ovid · Fasti, Book V, lines 195–212",
