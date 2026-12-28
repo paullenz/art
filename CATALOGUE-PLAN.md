@@ -1,8 +1,17 @@
 # Artist catalogue
 
-## Active priority · Repair the existing edition · 28 December 2026
+## Active priority · Connected biographies and workshop evidence · 28 December 2026
 
-### Active claim · Q15d · manual-203946-df07 · started 2026-12-28 20:39:46 UTC from df07dbb · Bening family, sourced connections and ledger reconciliation. Leave other queues unchanged until release.
+### Q15d · Simon Bening and eleven connections · 28 December 2026
+
+Manual run manual-203946-df07 from df07dbb at 20:39:46 UTC. Claim 44f1786. [Staged edition](https://github.com/paullenz/art/commit/6efe3aa23b63f557665eb58ce3f1afe6d0f3572e) verified on Pages before [activation](https://github.com/paullenz/art/commit/2f12e618d40fc00e9e430119b456ec9d1a063e08). Claim released.
+
+- [Simon Bening](https://paullenz.github.io/art/#a146) · 1,597 → 2,188 ordinary chapter words, conservative 1,511 + 591 = 2,102. Six new analytical paragraphs, no exercises or separate studies in the addition. Thirteen reference links. The Morgan’s M.399 fols. 2v and 3r allow a January opening to be reconstructed. The Getty’s Gathering Twigs supports a winter reading but leaves the month unknown. No common origin claimed.
+- [Connections](https://paullenz.github.io/art/#connections/a146) · 21 of 163 reviewed, 142 remain. Eight documented, four inferred, three disputed and six observed. Hilliard and Oliver have two distinct comparisons. Count entries here, not unique artist pairs. New attribution filter. Distinguish the Horenbout family record from probable tuition, and the Teerlinc teaching hypothesis from documentary proof. [Fontana](https://paullenz.github.io/art/#connections/a73) connects to Hemessen and Nelli. Preserve the latter’s source-only status.
+- Western Europe 1250–1600 · 387,726 reading words (+591), including 228,879 in 103 biographies. Still 259 guided studies and 343 views, 336 embedded and seven source-only. No images or dimensions changed. Node schema, Bruges and relative scale checks passed. Local Chromium checks included study parity, scale photographs, search, connections, 320/390/1280 px routes, notes, assessments and exports. All twelve staged files and the activated index matched live bytes. Live Chromium checked the new reading, citation links, the Bening–Teerlinc return route and the Horenbout comparison text at 320, 390 and 1280 px. No physical Safari test.
+- Direct access sample across reviewed connections and the new Bening references · 16 of 39 URLs returned 200. Others returned 403, 418 or 429, including restrictions at the Morgan. Catalogue text checked separately. Do not treat automated refusals as proof of dead links.
+
+**Next · Q15e** Continue classifying relationships from reliable evidence alongside the women makers and Iberian workshop programme. Prioritise existing thin biographies where evidence adds substance. Keep disputed links qualified, Nelli withheld and the 1600 boundary. Check restricted references and preserve legacy routes, notes and assessments. Use editorial files and rebuild, stage, verify, then switch the index.
 
 ### Q15c · Comparative women-makers studies · verified and released · 28 December 2026
 
@@ -10,9 +19,11 @@ Released scheduled-194750-b37a (UTC start 19:47:50, base 903e3821). Runtime comm
 
 Live verification: Chromium at 320, 390 and 1280 px passed all four Q15c studies, notes, source links and noindex. Full live inventory passed: 343 curated views, 336 embedded, seven source-only, 191 scaled views, 259 guided studies, 103 biographies, 163 early relationship edges and 474 sitewide views. Hydrated 1250–1600 reading count is 387,135 words: 228,288 artist, 73,240 topic, 6,715 shared, 76,010 guided and 2,882 portrait. The four revised studies each contain seven paragraphs. Local study-index, schema and Bruges tests passed. No physical Safari/device test performed.
 
-Next Q15d: continue evidence-led comparisons and permissions, prioritising independent women makers and Iberian workshop records. Keep Nelli source-only until a specific reproduction permission is established. Continue the 153 unclassified relationships and 152 unscaled views. Preserve routes, notes, export, assessments, later material and private coursework.
+Earlier Q15d brief: continue evidence-led comparisons and permissions, prioritising independent women makers and Iberian workshop records. Keep Nelli source-only until a specific reproduction permission is established. Continue the 153 unclassified relationships and 152 unscaled views. Preserve routes, notes, export, assessments, later material and private coursework.
 
-Paul has put expansion on hold. This order supersedes every older queue, growth target and batch cycle in both plans. Apply it to Western Europe 1250–1600 only. Preserve later material, routes, notes and coursework. Defer all post-1600 review and development. Work on existing pages and their supporting evidence only, including substantive rewrites and missing documentation. No new artists, standalone essays, works, guides or weeks until the checks below pass. Preserve the normal claim and release process. Use the latest repair progress in both ledgers to continue across runs.
+### Original repair instructions · completed through R6 before Q15
+
+The following hold applied during repairs. This order supersedes every older queue, growth target and batch cycle in both plans. Apply it to Western Europe 1250–1600 only. Preserve later material, routes, notes and coursework. Defer all post-1600 review and development. Work on existing pages and their supporting evidence only, including substantive rewrites and missing documentation. No new artists, standalone essays, works, guides or weeks until the checks below pass. Preserve the normal claim and release process. Use the latest repair progress in both ledgers to continue across runs.
 
 ### Standing standard for artist chapters
 
@@ -38,7 +49,7 @@ Use existing Western European material from 1250–1600. Complete the following 
 6. **R6f · Connections.** Offer interactive exploration and an accessible list. Filter by relationship and evidence. Distinguish documented contact, possible access, inferred or disputed influence, visual analogy and teaching comparison. Show sources and reasons. Avoid arbitrary numerical confidence scores.
 7. **R6g · Migration and verification.** Migrate incrementally with a lightweight searchable index and detailed material loaded on demand. Check record parity, performance against baseline, accessibility, live routes, bookmarks, notes, export, assessments, credits and noindex on phone and desktop. Preserve later material and private coursework. Record test links, limitations, rollback steps and remaining issues.
 
-Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force. **Current status:** R5 and R6 have passed in both ledgers; Q15a–b are now published on main. Continue with Q15c.
+Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force. **Current status** · Both plans confirm R5 and R6 passed. Follow the latest Q15 entry above.
 
 ### Q15a–b · Batch verified and released · 28 December 2026
 
