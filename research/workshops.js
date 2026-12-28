@@ -45,4 +45,47 @@ A buyer could hardly have been offered a more flattering occupation than learnin
 ^q5power
 Now suppose you are asked to make a record of the firm’s achievement in the early 1520s. There are at least three different occasions for entering a success. The weavers have brought their last passage of coloured thread up to the edge. An intermediary has accepted the hanging as an asset of considerable value. A buyer has finally relieved the workshop of its debt. The season in which the workshop could most safely take on another job depends on which event you choose.
 One causal link should remain blank. The proximity of the Roman delivery to the difficulty with the Fuggers is striking. It gives us no account of what the workshop did with a particular payment from Rome. To claim that Raphael’s fishermen paid for the next venture we would need to follow money between the two accounts.`)
+ Object.assign(library.sources,{
+  q5mad:['National Gallery · The Ansidei Madonna, NG1171','https://www.nationalgallery.org.uk/paintings/raphael-the-ansidei-madonna'],
+  q5john:['National Gallery · Saint John the Baptist Preaching, NG6480','https://www.nationalgallery.org.uk/paintings/raphael-saint-john-the-baptist-preaching'],
+  q5manz:['National Gallery catalogue · NG6480, original construction, notes 10–17','https://www.nationalgallery.org.uk/paintings/catalogues/plazzotta-and-henry-2022/saint-john-the-baptist-preaching'],
+  q5col:['Metropolitan Museum · Colonna Altarpiece, 437372, with reconstruction','https://www.metmuseum.org/art/collection/search/437372'],
+  q5cal:['National Gallery · The Procession to Calvary, NG2919','https://www.nationalgallery.org.uk/paintings/raphael-the-procession-to-calvary'],
+  q5blood:['National Gallery · The Blood of the Redeemer, NG1233','https://www.nationalgallery.org.uk/paintings/giovanni-bellini-the-blood-of-the-redeemer'],
+  q5clean:['A. Braham, M. Wyld and J. Plesters · Technical Bulletin 2, especially pp. 19–22, figures 12–16','https://www.nationalgallery.org.uk/media/15877/braham_wyld_plesters1978.pdf#page=9'],
+  q5abstract:['National Gallery · Technical Bulletin, abstract and publication details','https://www.nationalgallery.org.uk/research/publications/technical-bulletin/bellini-s-the-blood-of-the-redeemer']
+ })
+ extend('a28',`#Two sets of instructions for a young man in Perugia
+In 1505 a painter of twenty-two could be expected to understand the internal geography of a church in some detail. The heirs of Filippo Ansidei had a chapel dedicated to Saint Nicholas in San Fiorenzo in Perugia. Raphael had to find a place in a single picture for an enthroned mother and child, a saint who wore a hair shirt and a bishop who needed room for a book and a crozier. He also had a second, much lower strip of wall to think about.
+^q5mad
+Look down the ranks of readers. Mary follows a line with a finger so that a second person can find it. The bishop on the right has brought his book up close and seems prepared to go on reading for as long as he wishes. On the left John has no book. Follow his forefinger and then his gaze. They lead to different places. A visitor arriving without a text of any kind has been given the means to move between the baby and the instrument of his death.
+The National Gallery describes a grid incised into the surface. A young painter facing the journey from a small design to a large panel could use such a grid to preserve an interval with some accuracy. Try plotting the positions of the two pointing hands on a squared sheet. The problem of getting the infant to seem interested in the right place on the page is still entirely yours.
+^q5mad
+Down below, in a narrow painting from the base or predella, John has acquired an audience. Almost everybody has found a different way of listening. A man in red stockings turns his back to us. A child near the foot of the bank has the advantage of being able to look at another child. The preacher has one foot up and an arm raised against the trees. How do you make a figure who appeared to have all the time in the world upstairs seem in danger of losing the attention of the crowd downstairs?
+^q5john
+#Whose right hand?
+An old description of the chapel places the preaching on the right and a shipwreck on the left. There is a good argument for putting John on our left. We have a picture of him standing there immediately above. The corresponding rescue of sailors would be appropriate to the bishop opposite him, Saint Nicholas. The National Gallery catalogue suggests that the writer supplied directions from Mary’s seat. It is possible to get a whole altarpiece backwards by failing to ask who is looking.
+^q5manz
+For years a marriage of the Virgin could find a home between those two stories in an account of Raphael’s work. A family with more than one commission in the same church had defeated the historian. A second altarpiece, by Sinibaldo Ibi, contained the marriage among stories of Saint Joseph. The shipwreck is lost. The case for a central scene in Raphael’s predella is weak. Try leaving the gap on the page of your notebook, even if you have just been looking at the very persuasive marriage Raphael painted for another town.
+#A lower register for the sisters
+At Sant’Antonio in Perugia the young artist had a different audience to consider. The Colonna Altarpiece occupied a part of the church reserved for the Franciscan nuns. The Metropolitan Museum raises the possibility that they specified the unusually complete clothing of the infant. A garment is visible evidence. The instructions one might infer from it remain a proposal about the women’s part in the design.
+^q5col
+This time we have a central episode for the base. Let your eye run ahead of Christ on the road to Calvary until it reaches the rider in yellow. The horse seems almost to be leaving the picture without him. Now come back to the eyes of the man under the cross. Time spent returning the look is time lost to the procession. In the space of two commissions Raphael had found remarkably different ways to make a spectator below an altar stop reading along a line.
+^q5cal`)
+ extend('a18',`#An angel’s red slippers
+A young painter has a choice of reds to make. In the Blood of the Redeemer at the National Gallery an angel has come to collect the blood issuing from a wound in Christ’s side. The angel kneels on a pavement of alternating light and dark stones. Look at the little sliver of red emerging below the blue garment. A shoe may be the last thing you expect to find yourself studying in a picture of the Eucharist.
+^q5blood
+The laboratory report puts the two reds surprisingly close together. Joyce Plesters identifies vermilion in the slippers and in the blood. When a painter sat down to work with a particular red he had within reach the means of making an angel look very much at home on a cold floor and of representing a substance of quite exceptional importance to a Christian. A list of pigments will give neither a hierarchy of subjects nor a price for the attention we pay them.
+^q5clean
+There is a nice complication about the floor. Look along a row of squares towards the feet of Christ. Some are easy to continue behind the legs. Elsewhere there is a pale, irregular obstruction. If you had learnt to recognise a Renaissance painter by his skill at getting the tiles to go back in space, you might be inclined to tidy up these troublesome interruptions. At one stage in the life of this particular picture somebody effectively did.
+#The curve beside the cup
+Work through Martin Wyld’s account of cleaning with the photographs beside you. A line curving between the angel’s head and the chalice posed a problem. What represented object could have followed that path? Evidence emerged on the opposite side of the picture. Beneath a repair there was blue paint with the appearance of original material, damaged light paint and traces of drawing. An odd curve could be half of a much more extensive arrangement.
+^q5clean
+The remains are understood as clouds. The authors proposed that winged heads had occupied them. Read the cautious formulation in the technical summary against the more definite language of the short gallery account. They differ in how readily they allow a visitor to see a company of heavenly beings in the surviving marks. A student can accept the identification of a cloud while reserving judgement on the number, colours and expressions of its former occupants.
+^q5abstract
+^q5blood
+Why give a painter so accomplished in the representation of distance a cloud to put in the way? The museum proposes a setting inside a tabernacle, the cupboard in which the consecrated bread was kept. Imagine the interval between the opening of a door and the moment when somebody reaches inside. The horizontal slabs offer a firm approach to the body. Across them something has begun to appear for which no amount of careful paving could provide support. It might have mattered very much to a spectator that both experiences were available in the same few seconds.
+^q5blood
+The hypothesis is testable up to a point. Make a paper door the proportions of the picture. Mark the level of the rim of the cup and open it slowly towards you. Which of the angel’s small actions would you see first with the hinge on the left? Reverse the hinge. Without evidence for the original fitting, keep both accounts of that first glimpse.`)
+
 })()
