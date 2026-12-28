@@ -30,6 +30,8 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
+### ACTIVE CLAIM · manual-171902-eaf4 · UTC start 2026-12-28T17:19:02Z · R2 a3/t3/a26 and R4 guide checks · base a36bab4
+
 ### Repair progress · 28 December 2026 · R4 guide returns and R2 repeated arguments
 
 - **Still open** · R1 complete. R2 first pass complete, conceptual review and source access still open. Next compare t3/a3 on the martyr’s name and a3’s two Petrarch passages, then a26 on the San Satiro exterior. Check whether the second account advances the argument. R3 still needs a decision on Haywain 21_7 upstream evidence and Italian notices 23_3, 27_1 and 34_8. Keep 29_12 link-only. R4 check restricted readings in a normal reader session and test remaining secondary links inside guides. R5 has not passed. Defer R6a–g and Q15.
