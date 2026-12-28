@@ -86,6 +86,11 @@ const BrugesPilot = (() => {
       c.sources.map(k=>sourceLink(get(k).url,k==='ng'?'Gallery':'Campbell')).join(' · ')+'</p>').join('')+
       '<p>'+link(other,id==='12_1'?'Look into the mirror':'Return to the full panel')+' · '+link(lesson.route.slice(1),lesson.label)+'</p>'
   }
-  return {reading,active:!!ready}
+  function scaleRecord(){
+    if(!ready) return null
+    const claim=ready.facts.dimensions
+    return {view:ready.get('12_1'),claim,source:ready.get(claim.sources[0])}
+  }
+  return {reading,active:!!ready,scaleRecord}
 })()
 if(typeof module!=='undefined' && module.exports) module.exports=BrugesPilot

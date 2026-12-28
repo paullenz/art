@@ -1,0 +1,23 @@
+.compareTools {margin:1rem 0;font:1rem/1.55 system-ui}
+.compareTools .row {margin:0;gap:.6rem}
+.compareTools button[aria-pressed=true],.compareTools button[aria-expanded=true] {color:#fff;background:var(--red)}
+.compareTools button:focus-visible,.detailWindow:focus-visible,.detailZoom input:focus-visible {outline:3px solid var(--red);outline-offset:3px}
+#physicalScale {padding:clamp(12px,3vw,32px);background:#eee8da;margin:1rem 0;overflow-wrap:anywhere}
+#physicalScale h3 {margin:0 0 1rem;font:normal 1.55rem Georgia,serif}
+#physicalScale a {color:var(--red);text-decoration:underline;text-underline-offset:3px}
+#physicalScale p:last-child {margin-bottom:0}
+.sizeChart {display:block;width:100%;max-height:60vh;margin:auto}
+.sizeChart text {font:34px system-ui;fill:currentColor;text-anchor:middle}
+.measurements {padding-left:1.6rem}
+.measurements li {margin:.5rem 0}
+.pair .detailWindow {height:54vh;overflow:auto;overscroll-behavior:contain}
+.pair .detailWindow img {height:100%;width:100%;max-width:none}
+.detailZoom {font:14px system-ui}
+.detailZoom input {display:block;width:100%;padding:0;min-width:0;min-height:36px;margin:2px 0 10px;accent-color:var(--red)}
+.detailZoom output {float:right;font-variant-numeric:tabular-nums}
+.pair .credit,.pair .objectFile,.pair figcaption {overflow-wrap:anywhere}
+@media(max-width:700px){
+ .pair .detailWindow {height:36vh}
+ .compareTools button {font-size:14px;padding:10px}
+ .sizeChart text {font-size:42px}
+}
