@@ -1,6 +1,13 @@
 # Artist catalogue
 
-## Active claim · manual-2217-daf79 · 28 December 2026 22:17 UTC · base 0c4b7e9 · Q15f Valladolid workshops
+## Q15f · Valladolid workshops and chapel commissions · 28 December 2026
+
+Manual run manual-2217-daf79, 22:17–22:23 UTC, base 0c4b7e9, claim 5e55f6b. [Staged edition](https://github.com/paullenz/art/commit/943554a0b121f36a3093867c52d4e496eb9393f2) and [activation](https://github.com/paullenz/art/commit/9429352e1db02d76d7ba2a9881fe7327fe6ba15c). **Claim released.**
+
+- Alonso Berruguete (a156, 3,070 words) · San Benito contract clauses, silver and gold, shelf and joint corrections, the draft appeal probably to María de Mendoza and differing archival identifications of the drawings. Follow the two studies by Manuel Arias Martínez in BRAC 51 and 52. Requests for alterations do not establish their execution.
+- Juan de Juni (a160, 3,124 words) · seats and sightlines at La Antigua, Francisca de Villafañe’s dispersed chapel, Inocencio’s distinct role, separate contracts for sculpture and colour. New in-chapter comparison 156_2/160_1. Fernández del Hoyo and indexed museum entries A26conjunto and CE0396 support the account. Both CERES direct requests returned 403 here. No new reproductions, dimensions or permissions assumed.
+- Net +1,939. Western Europe 1250–1600 **394,380 words** (234,842 artists, 73,240 topics, 6,715 shared, 76,701 guided, 2,882 portraits). 104 biographies, 262 studies, 346 early views, 477 sitewide. All ten local tests passed. Verified ten changed public runtime files and index byte for byte. Live Chromium checked both chapters and comparison at 320, 390 and 1280 px, plus search, noindex, bookmarks, note reload, assessment and export. Physical Safari untested.
+- Next Q15f · Masolino (1,879), Domenico Veneziano (1,901) and Fra Filippo Lippi (1,917) have no direct comparison markers in their chapter text. Review existing studies before linking. Consider 52_1 with 10_1 on the support of the Child and 53_1 with 11_2 on the assembly around the throne. Check for duplication with existing connections and add substantive evidence where available. Claus de Werve (1,794) has two comparisons already. Continue independent women makers where documentation permits. Preserve the 1600 boundary, rights restrictions and claim procedure.
 
 ## Q15f · Chapter repair and Florentine commissions · 28 December 2026
 
