@@ -126,6 +126,8 @@ Unaltered [Berlin Visitation](https://commons.wikimedia.org/wiki/File:Daret_Visi
 
 [HM 13](https://sammlung.staedelmuseum.de/de/werk/auferstehung-christi) expressly states Public Domain for the image. Its [XL view](https://cdn.staedelmuseum.de/images/5e/0b/hm13/thumb-xl.jpg) is used unaltered as 140_4, checked against the museum’s account, with the loan credit supplied by the Städel. For the pre-existing 140_1, [Commons](https://commons.wikimedia.org/?curid=21855062) marks the two-dimensional reproduction public domain. The [Berlin partner record](https://artsandculture.google.com/asset/ambrosius-and-hans-the-sons-of-the-artist-0104/CgEJxcllxGC6fA) carries a photo copyright line for Jörg P. Anders and bpk. Added the credit, attributed the status to Commons and flagged the discrepancy here for further rights review. No new copy of that drawing.
 
+R3 open · The [Berlin collection record for KdZ 2507](https://search.smb.museum/object/obj-954946) now credits Jörg P. Anders and displays Public Domain Mark 1.0. The partner record still carries the bpk photo copyright line. The composition matches the existing plate, but that alone does not establish that the museum’s current photograph and the local derivative share the same source file or terms. The existing attribution and credit remain in the register pending that check.
+
 Q09f · Baldung 136_4, https://www.metmuseum.org/art/collection/search/416796 · The Metropolitan Museum of Art, New York · Purchase, Joseph Pulitzer Bequest, 1917 · 17.50.46. Public Domain flag checked. Original web-large DP826629.jpg 444 × 624, plates/416796.jpg under CC0 per https://www.metmuseum.org/hubs/open-access. Compared with 41.1.201 and 19.28.2. The latter remains an external reference.
 
 ### P1600-Q10a · Simon Bening
