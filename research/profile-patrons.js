@@ -6,6 +6,8 @@ function extend(i,refs,text){
  ch.lines=[...text.trim().split('\n').filter(Boolean),...ch.lines]
 }
 extend(72,{
+  "r8SofCean": ["Diccionario Interactivo Ceán Bermúdez · Felipe II, attribution and radiography", "https://ceanbermudez.es/index.php?mobileaction=toggle_view_mobile&title=Felipe_II_-_Anguissola%2C_Sofonisba"],
+  "r8SofPrado": ["Museo del Prado · Felipe II, P001036", "https://www.museodelprado.es/coleccion/obra-de-arte/felipe-ii/7d7280d6-5603-488a-8521-933acc357d7a"],
   "sofBoston": [
     "Museum of Fine Arts, Boston · Self-Portrait, 60.155",
     "https://collections.mfa.org/objects/33656"
@@ -16,7 +18,7 @@ extend(72,{
   ],
   "sofFamily": [
     "Nivaagaard Collection · Amilcare, Minerva and Asdrubale",
-    "https://artsandculture.google.com/asset/portrait-group-with-the-artist-s-father-amilcare-anguissola-and-her-siblings-minerva-and-astrubale-0011/JAGpQtsl01t0Hw?hl=es"
+    "https://nivaagaard.dk/en/the-collection/anguissola-sofonisba/"
   ],
   "sofView": [
     "Alternate image · Boston miniature, Wikimedia Commons",
@@ -47,11 +49,13 @@ There is a way to test how much the game itself contributes. Cover all the piece
 The carpet under the board gives the players a second field of intricate marks. To follow the game one must distinguish a piece that can be moved from a square that stays put. To enjoy the textile one follows the return of a motif across the surface. Sofonisba gives a collector time to pursue both occupations while the people at the table are caught in an exchange that would be over in seconds.
 ^cat72_1
 #A family interrupted
-The Nivaagaard Collection dates its unfinished group of Amilcare, Minerva and the young Asdrubale to about 1559. A white dog has secured a place in the family. The museum connects the interruption of work with Sofonisba’s departure for Spain. Keep the two observations separate for a moment. An unfinished passage is a physical condition of a painting. A summons that left the artist little time to pack is an explanation of that condition.
+The Nivaagaard Collection dates its unfinished group of Amilcare, Minerva and the young Asdrubale to about 1559. On a canvas 157 × 122 cm the elaborate curtains and the standing father and daughter frame the small boy. Below them a white dog and a comparatively underdeveloped area at the lower left offer different degrees of finish. The museum connects the incompleteness with Sofonisba’s sudden departure to Spain to serve the queen as a lady-in-waiting. The unfinished paint is visible, while the specific cause of the interruption depends on connecting the object to the artist’s known chronology. The portrait gives the boy a prominence within the composition consistent with an investment in the future of the family, but it also gives the daughter a distinct face and position within the grouping.
 ^sofFamily
 Minerva gives us a link back to the chess table. The change in company is instructive. In the earlier group the differences among sisters provide the subject with its energy. Here a daughter appears alongside her father and brother. Compare the distribution of authority in the Boston miniature. The father whose name had to be disentangled from a cipher can now occupy a substantial part of the picture. In both cases a daughter decides the terms on which he is seen.
 #What counts as a royal likeness?
-The move to Spain changed the problem of representing a family. A likeness of a king could be required inside a portrait of his wife. A young princess could appear beside her sister in a picture whose owners had an interest in recognising both children at a distance. Intimacy remained useful to a painter, but the consequences of getting a face wrong now extended well beyond the sitter’s relations.
+The move to Spain changed the problem of representing a family. A likeness of a king might be displayed beside that of a new wife. The scholarly entry in the Ceán Bermúdez dictionary records the attribution of the Philip II portrait to Anguissola by Diego Angulo in 1972, supported in 1989 by María Kusche, who associated its revisions with the creation of a companion portrait of Anne of Austria. X-rays record the earlier hand against the chest and the more expansive outline of the king’s clothing. The visible rosary in the Prado portrait belongs to a revised arrangement rather than the first design. These differences matter when we compare this image against supposed workshop repetitions of an unchanging royal likeness. The establishment of the pairing and the attribution to Sofonisba are scholarly arguments, not statements carried by an inscription on the picture.
+^r8SofPrado
+^r8SofCean
 The portrait of the two infantas with a parrot is a useful comparison with the chess players. Smarthistory gives the attribution to Alonso Sánchez Coello with Anguissola as an alternative. Begin with the conspicuous animal. In a group of children it offers several sitters a plausible common interest. It also gives the viewer an excuse to compare how each child responds to the same thing. A device well suited to Sofonisba’s earlier interests could equally well recommend itself to another portraitist working for the same family.
 ^cat72_2
 It would be particularly unfair to her to treat every convincing observation of childhood as proof of a woman’s hand. A more demanding attribution would ask which decisions recur in secure paintings, which were required by the circumstances of the commission and which might have been introduced in a subsequent version. Technical examination can sometimes recover an alteration beneath the surface. Even then, we have to explain why a revision points to one person rather than to a request from the household.
