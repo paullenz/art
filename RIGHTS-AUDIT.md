@@ -160,3 +160,5 @@ Commons identifies both flat reproductions as public domain and cites Marilee Co
 
 ### P1600-Q11d · Jean Fouquet
 155_1 · [Matthieu.lett.ube](https://commons.wikimedia.org/?curid=167898606), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), 500 × 591 Commons resize with painted surround. 155_2 · [WGA via Commons](https://commons.wikimedia.org/?curid=15495440), flat frontal image of the painted enamel face, Commons PD-Art, 500 × 516. Inspected against Louvre INV 9106 and OA 56. Berlin reunion photographs consulted for context, linked only.
+
+The later technical comparison on Oliver’s page links to [Fitzwilliam 3868, figures 26–28](https://britishartstudies.ac.uk/issues/17/secrets-of-a-silent-miniaturist#cskimbrielpricciardi-fig26). The enlarged detail and barium map were examined on the publisher’s site. Neither is reproduced.
