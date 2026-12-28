@@ -233,6 +233,7 @@ Extended · Reconstruct a working year under the Siena agreement. Which decision
 Scholarly · Give the Perugia fountain three catalogue credits, each beginning with a different participant. What would have to change in the description of the object to justify each choice?
 ^nicWater`)
 extend(48,{
+  "r7Halos":["Maryan Ainsworth · Technical evidence for later alterations, including both Christus halos","https://www.metmuseum.org/essays/intentional-alterations-of-early-netherlandish-painting"],
   "petGrim": [
     "National Gallery · Edward Grimston, NG loan catalogue",
     "https://www.nationalgallery.org.uk/paintings/petrus-christus-edward-grimston"
@@ -252,7 +253,7 @@ extend(48,{
 },`#Two men with the same head
 In 1446 Petrus Christus painted an English diplomat and a member of a religious order. One wears an impressive quantity of gold. The other has a fly for company. The National Gallery reports a discovery considerably stranger than either accessory. At an early stage the Carthusian’s head was the same size as Edward Grimston’s, with the features in corresponding positions. Two extraordinarily individual likenesses appear to have begun with a model in common.
 ^petGrim
-Try the comparison with two pieces of tracing paper. Mark the inner corners of the eyes, the bottom of the nose and the division between the lips. Leave the contour of the cheek until last. A painter who could reuse the first few positions would still have a surprising amount of freedom to make the faces diverge. An enlarged image on a screen introduces a difficulty of its own. Unless both reproductions have been brought to the same physical scale, a match in the size of the heads is very easy to manufacture.
+Compare the surviving finished likenesses at the same physical scale. The match proposed by the National Gallery concerns an earlier version of the Carthusian’s head, examined beneath the paint. A tracing of the currently visible figures would not repeat that test. It can show what happened to the design on its way to two different finished portraits. The strongly lit, narrow cheek and slightly turned nose of Grimston fit a scheme that the painter could adapt to a sitter with very different clothing and business.
 #A visitor with business elsewhere
 Grimston served Henry VI of England. He travelled to Calais and Brussels in 1446 and probably visited Bruges. The little linked letters S that pass over his hand belong to a Lancastrian livery collar. The coats of arms on the wall identify a family and the collar identifies a service. Imagine seeing the panel in the house of a descendant who had never met the man. The gold would still say whose business had taken him across the Channel.
 ^petGrim
@@ -274,14 +275,17 @@ One way of looking at this object is to try to count the letters without going r
 The catalogue also relates the dry tree to the Tree of Knowledge, withered at the Fall and restored to life through the conception of Christ. Its interlacing twigs anticipate a crown of thorns. An extraordinary economy results. A single piece of vegetation can reach backwards to the beginning of human disobedience and forwards to the Passion while the child is still small enough to be held.
 Who ordered it? The painter’s membership makes him an obvious person to approach for an image of this kind. It also gives him a reason to want one for his own household. The Thyssen catalogue leaves both possibilities open. An archive that placed just one more member of the confraternity in the picture’s early history could materially alter our understanding of the transaction.
 ^petTree
+#What could be added to a portrait?
+Ainsworth’s account puts the goldsmith and the Carthusian in the same technical enquiry. Both had halos by the time they entered the Met’s collections. In the Carthusian the halo crossed the articulation of the room behind his head. Examination and early evidence led the museum to remove the later additions. The goldsmith’s counter, with a scale and weights in active use, supports a description of a professional transaction. The grounds for calling that man a particular goldsmith are less secure than the grounds for seeing the ring and scale he handles.
+^r7Halos
 #A job on the scale of a street
 In 1462–63 the city engaged Christus and Pieter Nachtegale to supervise two large decorations for the entry of Philip the Good into Bruges. The smallness of so many surviving works can make this commission a surprise. A man who could make a viewer lean forward to distinguish a gold letter also had to judge what would be visible in the time it took a procession to pass.
 ^petThyssen
 The verb supervise matters. Somebody had to decide how the work should be distributed, how much detail was worth paying for and how late an alteration could safely be made before the arrival of a duke. The civic entry gives a glimpse of the painter’s authority over the work of others that a signed portrait, however accomplished, would be unlikely to supply.
 #How to move a painting by twenty years
-The little Lamentation in New York has been placed in the 1440s, 1450s and 1460s. The Met explains that differences from other treatments of the theme, including the much larger Brussels painting, made a sequence difficult to establish by eye. Infrared examination of the work beneath the paint supported a date around 1450. That is a judgement about the relation of the drawing to other works. The instrument itself has no means of supplying a calendar year.
+The Met gives its small Lamentation a date of about 1450. Its catalogue places much of the weight for that dating on the character of the underdrawing in comparison with other works. This is a relative judgement. Infrared examination allows us to compare marks the painter made before the visible paint was completed. The resulting date remains an estimate, subject to further evidence about the order of Christus’s small panels.
 ^cat48_0
-Look at the two men taking the weight of the shroud. Their contemporary dress brings the labour of lifting the body close to a viewer in Bruges. Nearby the collapsing Mary makes the effect of the death visible in another body. A small painting intended for private contemplation can ask the eye to move repeatedly between these two kinds of response, the urgent need to do something and the temporary impossibility of doing anything at all.
+Joseph and Nicodemus raise the cloth beneath Christ. Their hands are busy at the points where the weight changes direction. Near them Mary’s body slackens and has to be supported. The Met relates that parallel to her participation in Christ’s suffering. The museum also points to a similar relief in Palermo as evidence that the image may have been known in Italy early. A close resemblance can support a history of transmission. It takes a different sort of evidence to establish who moved the small panel or whether a copy travelled in its place.
 ^petLam
 #Reading a portrait in London
 Essential · Find the S shapes and the family arms in Grimston. What could an English viewer identify without ever having seen the sitter?

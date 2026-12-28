@@ -127,6 +127,7 @@ Extended · Consult State’s three consecutive entries on the family. Make a ti
 Scholarly · Recalculate the labour estimate for the larger hanging using Campbell’s contrasting coarse and fine rates. Which surviving physical evidence would make the cheaper estimate implausible?
 ^aelLoom`)
 extend(47,{
+  r7Franciscan:["National Gallery · The Franciscan portrait and a matching oak support","https://www.nationalgallery.org.uk/paintings/workshop-of-robert-campin-portrait-of-a-franciscan"],
   "campLife": [
     "Museo Thyssen-Bornemisza · Robert Campin",
     "https://www.museothyssen.org/en/collection/artists/campin-robert"
@@ -148,7 +149,8 @@ The year of his legal trouble was also the year that Daret became an independent
 ^campHouse
 #What a carpenter can tell us
 In London there is a particularly good place to look for this young colleague. The National Gallery gives its Virgin and Child in an Interior to the workshop and suggests Daret as a possibility. Start at the very edge. A narrow ridge of timber stands above the painted area. To produce this frame the carpenter lowered the surface inside it, leaving the rim of the original plank proud. Painting and framing already belonged together before the first fold of Mary’s gown went in.
-The oak grew in the Baltic region. A panel bearing a portrait of a possible Franciscan in the same collection came from the very same tree. The gallery sees one carpenter behind both supports. Here we can follow a supply of material into two pictures whose subjects would give little reason to hang them together. The connection is strongest at the stage of manufacture least often represented by a personal name on a gallery wall.
+The London catalogue says that the wood of this panel and of a portrait of a possible Franciscan came from the same oak. The frame and support of the portrait were carved from one block. Both paintings can be placed in Campin’s workshop, and the museum distinguishes their painters. The shared timber thus supplies remarkably close evidence of a supply relationship while leaving the account of the painters’ hands to other tests.
+^r7Franciscan
 ^campDaret
 Suppose a new panel appeared with exactly the same pattern of growth rings and a quite unfamiliar figure style. It could widen our understanding of the carpenter’s clientele. To widen the painted oeuvre of Daret on those grounds alone we would have to assume that a carpenter supplied only one painter. Conversely, a painter who changed his supplier need have altered nothing in his way of describing a face.
 ^campDaret
