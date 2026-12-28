@@ -2,7 +2,13 @@
 
 ## Active priority · Repair the existing edition · 28 December 2026
 
-### ACTIVE CLAIM · scheduled-194750-b37a · UTC start 2026-12-28T19:47:50Z · Q15c comparative women makers · base 903e3821e9b10465892c942e46bcfe14da22b301
+### Q15c · Comparative women-makers studies · verified and released · 28 December 2026
+
+Released scheduled-194750-b37a (UTC start 19:47:50, base 903e3821). Runtime commit [84321e5](https://github.com/paullenz/art/commit/84321e5ae241ed2869c8b82f0b52a775d0b8b03f) is live and its index matched byte-for-byte. Added 539 counted reading words across four existing studies, using museum records from the Rijksmuseum, National Gallery and Metropolitan Museum. The Hemessen study now separates inscription, resemblance and sitter identity. The Anguissola study uses NG3817 as a concrete former-attribution case. The Fontana study distinguishes the spinet image from her documented portrait practice and retains a rights warning. Nelli's source-only route now makes the permission limitation explicit alongside the museum and Smarthistory sources. No new embeds, files or physical-size estimates were added.
+
+Live verification: Chromium at 320, 390 and 1280 px passed all four Q15c studies, notes, source links and noindex. Full live inventory passed: 343 curated views, 336 embedded, seven source-only, 191 scaled views, 259 guided studies, 103 biographies, 163 early relationship edges and 474 sitewide views. Hydrated 1250–1600 reading count is 387,135 words: 228,288 artist, 73,240 topic, 6,715 shared, 76,010 guided and 2,882 portrait. The four revised studies each contain seven paragraphs. Local study-index, schema and Bruges tests passed. No physical Safari/device test performed.
+
+Next Q15d: continue evidence-led comparisons and permissions, prioritising independent women makers and Iberian workshop records. Keep Nelli source-only until a specific reproduction permission is established. Continue the 153 unclassified relationships and 152 unscaled views. Preserve routes, notes, export, assessments, later material and private coursework.
 
 Paul has put expansion on hold. This order supersedes every older queue, growth target and batch cycle in both plans. Apply it to Western Europe 1250–1600 only. Preserve later material, routes, notes and coursework. Defer all post-1600 review and development. Work on existing pages and their supporting evidence only, including substantive rewrites and missing documentation. No new artists, standalone essays, works, guides or weeks until the checks below pass. Preserve the normal claim and release process. Use the latest repair progress in both ledgers to continue across runs.
 
@@ -32,7 +38,13 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force. **Current status:** R5 and R6 have passed in both ledgers; Q15a–b are now published on main. Continue with Q15c.
 
-### Q15a–b · Batch verified and released · 28 December 2026
+### Q15c · Comparative women-makers studies · verified and released · 28 December 2026
+
+Released scheduled-194750-b37a (UTC start 19:47:50, base 903e3821). Runtime commit [84321e5](https://github.com/paullenz/art/commit/84321e5ae241ed2869c8b82f0b52a775d0b8b03f) is live and its index matched byte-for-byte. Added 539 counted reading words across four existing studies, using museum records from the Rijksmuseum, National Gallery and Metropolitan Museum. The Hemessen study now separates inscription, resemblance and sitter identity. The Anguissola study uses NG3817 as a concrete former-attribution case. The Fontana study distinguishes the spinet image from her documented portrait practice and retains a rights warning. Nelli's source-only route now makes the permission limitation explicit alongside the museum and Smarthistory sources. No new embeds, files or physical-size estimates were added.
+
+Live verification: Chromium at 320, 390 and 1280 px passed all four Q15c studies, notes, source links and noindex. Full live inventory passed: 343 curated views, 336 embedded, seven source-only, 191 scaled views, 259 guided studies, 103 biographies, 163 early relationship edges and 474 sitewide views. Hydrated 1250–1600 reading count is 387,135 words: 228,288 artist, 73,240 topic, 6,715 shared, 76,010 guided and 2,882 portrait. The four revised studies each contain seven paragraphs. Local study-index, schema and Bruges tests passed. No physical Safari/device test performed.
+
+Next Q15d: continue evidence-led comparisons and permissions, prioritising independent women makers and Iberian workshop records. Keep Nelli source-only until a specific reproduction permission is established. Continue the 153 unclassified relationships and 152 unscaled views. Preserve routes, notes, export, assessments, later material and private coursework.\n### Q15a–b · Batch verified and released · 28 December 2026
 
 Released manual-190154-b37a (UTC start 19:01:54, base aaff8ef). No active overlap at claim. The 18:45 UK scheduled dispatch started 18:48:28 (+3m28s), correctly skipped the overlapping prior manual run and completed 19:01:21. No change to the hourly schedule; next due at 19:45 UK. R5 and R6 remain closed. Next Q15c, seek comparative objects and explicit permission for embeddable photographs, particularly Hemessen and Anguissola; then return to Gaspar Vaz, Iberian workshops and Valladolid chapel plans. No repeat work on Horenbout/Teerlinc. Continue the 153 unclassified relationship edges, 152 unscaled views and 13 previously restricted external destinations with alternatives. Documented attribution uncertainties and restricted reuse are not reasons to remove the artists or source-linked studies. Do not re-embed doubtful photographs. No change to later material or private coursework.
 
