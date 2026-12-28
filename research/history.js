@@ -4,13 +4,17 @@ Object.assign(library.chapters, {
     "lines": [
       "#A six-month painting",
       "In the Metropolitan Museum in New York there is a small Sienese painting dated 1343. Three men are doing the accounts. Their job titles can be recovered, the period for which they are responsible can be established to the day, and the name of the artist is unknown. For much of the history of painting in Siena that distribution of information would have seemed perfectly reasonable.",
-      "The picture was the cover of a book belonging to the Biccherna, the financial administration of the commune. It identifies a half-year’s income and expenditure and names the officials responsible. Think of the problem it solved for anybody confronted with a shelf of such volumes. Before opening the book you could tell whose figures you were about to inspect. The committee, meanwhile, could expect to survive in paint for considerably longer than it held office.",
-      "This is a useful object to take with us into the Palazzo Pubblico. Ambrogio Lorenzetti’s payments for the council chamber appear in the records of that same financial administration. The little cover in New York is from a later accounting period. It shows us the sort of institution through which a painter’s bill passed. It would be a splendid stroke of luck if we could open this particular volume and find his receipt. The dates rule it out.",
+      "The Met identifies the cover as a record of income and expenses of the Biccherna for a half year. Its inscription marks the period and names the officials. The 1980 catalogue distinguishes offices even where the images cannot be securely identified as portraits. It also notes that many earlier covers show the treasurer alone. Here the three men under one roof make reading, entering and presenting the account appear a collective business. The picture is much smaller than the register of public authority Ambrogio supplied for the walls of the palace.",
+      "^t6-ref-0",
+      "^r7Biccherna",
+      "The Museo Civico dates the campaign in the Sala della Pace to 1338 with payments continuing in 1339. That evidence secures the broad sequence of the commission. The room carries a painted verse inscription which the museum describes as a poem of sixty-two lines. Together the accounts and the inscription tell us who was answerable for the work and something of how it addressed its audience. They cannot recover which councillor chose a figure or asked for a sentence to be altered.",
+      "^r7Pace",
       "#Six governments a year",
       "The Nine who governed Siena served for two months at a time. During their term they lived in the palace. Now imagine a painter who has agreed a design with one group of men, prepared his wall, engaged assistants and begun work. When he comes to discuss the progress of the commission he could easily be explaining himself to nine different people.",
       "That is a thought experiment. We have much better evidence for the turnover of magistrates than for a particular conversation at the foot of Ambrogio’s scaffolding. But it helps explain why the word patron can be so misleading here. The people who approved an undertaking, the officials who authorised expenditure and the people obliged to sit in front of the result could all be different.",
       "!3_7",
-      "Simone Martini had already supplied the government with a Virgin and Child holding court under a canopy. In the painted inscriptions the Virgin takes a close interest in the conduct of those who govern. Picture yourself newly elected. Before you have done anything to distinguish yourself, the most powerful protector the city can call on has a few things to say about how you should behave.",
+      "Across the palace, Simone Martini’s Maestà had supplied an earlier image of authority. The Museo Civico reads the fragmentary inscription as evidence of completion in 1315 and records reworking in 1321. Its glass, metal, painted plaster and other inserts made the court of the Virgin shimmer unevenly as people moved. The Council of the Republic used this hall until 1343. The Virgin’s written admonition therefore faced an assembly that had substantial choices of its own to make. Ambrogio’s insistence on justice took place within a building where a painter could already address officeholders through an inscription longer than a label.",
+      "^r7Maesta",
       "#An audit conducted on horseback",
       "!4_11",
       "Ambrogio offers the new magistrate a different exercise. Take a horse out through the gate of the prosperous city and follow the road until it disappears. Who keeps the surface passable? Who can afford to lose a beast of burden? If a farmer is robbed on the way to market, where can he take his complaint?",
@@ -90,7 +94,10 @@ Object.assign(library.chapters, {
       "x1",
       "x1b",
       "x7",
-      "s5c"
+      "s5c",
+      "r7Biccherna",
+      "r7Pace",
+      "r7Maesta"
     ]
   },
   "t7": {
@@ -345,6 +352,10 @@ Object.assign(library.chapters, {
   }
 })
 Object.assign(library.sources, {
+ "r7Biccherna": ["Metropolitan Museum of Art · Catalogue of Sienese paintings, Biccherna cover transcription", "https://resources.metmuseum.org/resources/metpublications/pdf/Italian_Paintings_A_Catalogue_of_the_Collection_of_The_Metropolitan_Museum_of_Art_Vol_3_Sienese_a.pdf#page=112"],
+ "r7Pace": ["Museo Civico di Siena · Sala della Pace, payments and the painted verses", "https://museocivico.comune.siena.it/sale/sala-della-pace"],
+ "r7Maesta": ["Museo Civico di Siena · Maestà, inscriptions, materials and hall", "https://museocivico.comune.siena.it/opere/maesta"],
+
   "t6-ref-0": [
     "The Met · A Sienese account book cover, 1343",
     "https://www.metmuseum.org/art/collection/search/436757"
