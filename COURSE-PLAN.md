@@ -30,6 +30,8 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
+### ACTIVE CLAIM · manual-183904-eaf4 · UTC start 2026-12-28T18:39:04Z · R6d estimates and R6g-02 · base 3f98ad4
+
 ### R6g-01 verified · R6g remains open · 28 December 2026
 
 - **Next R6g-02.** Continue existing-material migration only. R5 closed, R6a–f features verified, Q15 held. Map the other 117 guided studies and downstream corrections. Plan chapter search parity, reduce startup requests and test the first full search. Repeat measurements and accessibility checks before closure. The 153 early links outside the reviewed relationship set have no new evidence classification. Thirteen previously challenged external destinations retain alternatives.
