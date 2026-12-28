@@ -151,3 +151,6 @@ Commons identifies both flat reproductions as public domain and cites Marilee Co
 
 ### P1600-Q11a · Nicholas Hilliard
 151_1–3 · Met Open Access, public domain records and isPublicDomain true, CC0. Inspected the three museum web-large files including mounts. DP102154 (507 × 624), DP327707 (498 × 624), DP327706 (529 × 624). Individual collection, fund and accession credits in the viewer and gallery.tsv, linked to [32.100.311](https://www.metmuseum.org/art/collection/search/436651), [35.89.2](https://www.metmuseum.org/art/collection/search/436650) and [35.89.4](https://www.metmuseum.org/art/collection/search/436649). No V&A reproduction.
+
+### P1600-Q11b · Isaac Oliver
+152_1 · [Catherine MacLeod, fig. 3](https://britishartstudies.ac.uk/issues/17/isaac-oliver-and-the-essex-circle#cmacleod-fig3) explicitly public domain, Yale Center for British Art, Paul Mellon Collection, B1974.2.75. Inspected the publisher’s 480 × 617 figure. The London comparison and Elizabeth are external. RCIN 420639 was checked visually against the Royal Collection account. Its partner page gives a copyright credit, so link only here. No reuse of the separate Elizabeth drawing on Commons.
