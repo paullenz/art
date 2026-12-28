@@ -362,7 +362,7 @@ Object.assign(library.sources, {
   ],
   "looka42": [
     "Brera · A detailed verbal description of the Lamentation",
-    "https://pinacotecabrera.org/wp-content/uploads/2019/04/ROOM-6-Mantegnas-Lamentation-over-the-dead-Christ-DescriVedendo-TEXT.pdf#page=1"
+    "https://pinacotecabrera.org/en/educazione/audio-guide/descrivedendo-brera/"
   ],
   "lookd40": [
     "Smarthistory · At the foot of the slab",
