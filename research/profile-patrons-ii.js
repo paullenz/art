@@ -140,6 +140,7 @@ Compare the Crucifixion on the Baptistery pulpit with the scene above the door. 
 The national catalogue reports a suggestion by Cristiani Testi that the arrangement resembles a drawing in the notebook of Villard de Honnecourt. It is an intriguing way of accounting for a harder, more angular quality than we might expect from the Pisa relief. Before imagining a meeting between a French draughtsman and an Italian sculptor, ask how many solutions were available to anyone trying to lower a body in a narrowing space. A shared, impractical detail would carry more weight as evidence of a travelling design than two men independently finding the best place to stand.
 ^study14_79_0`)
 extend(80,{
+  "r9PisaMet": ["Carmen Gómez-Moreno · Giovanni Pisano at the Metropolitan Museum Revisited, p. 58", "https://resources.metmuseum.org/resources/metpublications/pdf/Giovanni_Pisano_at_the_Metropolitan_Museum_Revisited_The_Metropolitan_Museum_Journal_v_5_1972.pdf#page=8"],
   "study14_80_0": [
     "Rizzoli Education · Il pulpito della Cattedrale di Pisa, corner figures",
     "https://www.rizzolieducation.it/wp-content/uploads/2016/09/7_PDF_Pulpito_Cattedrale_Pisa.pdf#page=1"
@@ -160,7 +161,8 @@ The city had work in hand at the cathedral, cemetery and campanile. An employer 
 #The privilege of walking round
 In the cathedral pulpit Giovanni put some of his most interesting figures precisely where a spectator might expect a joint. Look at the figures between the narrative reliefs. They include prophets, apostles and angels. Choose one and move from a position directly in front of a story to one from which the next story comes into view. What looks like a figure attending the end of one episode may turn out to offer a remarkably good introduction to its neighbour.
 ^study14_80_0
-There is now a practical limit to this experiment. After the fire of 1595 the pulpit was taken apart. The reconstructed monument stands between columns of the nave. Its earlier position under the dome allowed a freedom of movement that the present arrangement denies. A series of photographs taken from different angles can help recover something of that freedom. Resist the temptation to turn each relief into a flat page with a figure at either margin. The man who helped Pisa judge how far a tower leaned knew how much difference a small change in the position of a body could make.
+The reconstruction between columns in the nave supplies a useful view of the sculptural joints, but only limited access all the way around. The pulpit was dismantled during repairs after the late-sixteenth-century fire. Carmen Gómez-Moreno traces the dispersal of the components, including reuse in another pulpit and storage in the Camposanto. She records competing schemes for putting them back together and points to early descriptions with different levels of detail. Several centuries separate the original setting from the twentieth-century reconstruction. Before interpreting a statue’s orientation as a message to the congregation, establish whether the evidence concerns the original masonry setting, a description of the old ensemble or its reconstructed position.
+^r9PisaMet
 ^study14_80_1`)
 extend(128,{
   "study14_128_0": [

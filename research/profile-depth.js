@@ -571,6 +571,7 @@ Extended · In the Orvieto panorama choose a position from which to compare the 
 Scholarly · Read the discussion of the two gifts alongside the reproduction of the notarial act in figure 2. Prepare a catalogue entry for the unidentified painting. Which facts about its owner could survive the disappearance of every candidate for the object?
 ^cat56_2`)
 extend(81,{
+  "r9Hermanin": ["Federico Hermanin · Gli affreschi di Pietro Cavallini, 1902, Senate Library scan", "https://www.senato.it/sites/default/files/repository/relazioni/biblioteca/scaffale_memoria/Hermanin%20-%20Gli%20affreschi%20di%20Pietro%20Cavallini_1902%20%28IA%29.pdf#page=32"],
   "cavTomei": [
     "A. Tomei · Cavallini, Enciclopedia dell’Arte Medievale (Italian)",
     "https://www.treccani.it/enciclopedia/pietro-cavallini_%28Enciclopedia-dell%27-Arte-Medievale%29/"
@@ -597,13 +598,14 @@ The arrangement gives Bertoldo an extraordinary place in the company of Mary. He
 Try following the history through the people allowed to touch an infant. At Mary’s birth much of the activity belongs to the women attending the household. In the Presentation the question of who is to hold Christ gives an encounter between generations a point of intense concentration. A viewer who cannot read the accompanying words can still follow an argument about care and authority through the distance between two pairs of hands.
 ^cat81_0
 #What happened to 1291?
-The date in the municipal guide is a convenient way to find the cycle on a timeline. Tomei traces it to an attempt by Giovanni Battista de Rossi to make sense of the remains of an inscription. An earlier reader had arrived at 1351. Tomei doubts that the damaged evidence can guarantee 1291 and is equally sceptical of attempts to move the work into the early fourteenth century.
+The municipal guide retains the date 1291. It derives from an amended nineteenth-century reading of a now-unverifiable sequence of numerals, discussed in detail below. It gives no direct chronological priority to either the mosaics or the frescoes at Santa Cecilia. When comparing Cavallini with Giotto or the Roman mosaicist Jacopo Torriti, begin with the independently dated objects and ask what remains of the proposed sequence when the date of the Trastevere mosaics is left open.
 ^cavTomei
 That margin of uncertainty matters most when a historian tries to establish who taught whom. A decade makes relatively little difference to the history of the building. It makes an enormous difference to a claim that a young painter visiting Rome had already seen a particular experiment in giving a figure weight. A close resemblance between two figures cannot by itself establish which one was available to be seen first.
 #The image behind the arriving worshipper
 At Santa Cecilia the Last Judgement occupies the inside of the entrance wall. Walk into a basilica looking towards the altar and the picture is behind you. Turn to leave and it confronts you. At Santa Maria the patron’s introduction to Mary takes place in the direction of the apse. These positions offer quite different ways of making a congregation conscious of its own eventual appearance before a heavenly court.
 ^cavRome
-The fresco came to light again in 1900. Its publication by Federico Hermanin in 1902 changed the terms in which historians could discuss painting in Rome. Here were monumental bodies modelled by extraordinarily fine changes of colour. A history that treated the city principally as a meeting place between an inherited Byzantine tradition and the visiting Cimabue had to account for a local painter capable of this degree of invention.
+In 1900 the surviving upper part of the Last Judgement came to light behind the later nuns’ enclosure. Hermanin’s publication of 1902 gives us the reasoning of a scholar trying to connect a rediscovered picture with a medieval name. He compared the figures with those at Santa Maria in Trastevere and treated 1291 as a usable date for the mosaics. The figures can still be compared, especially the way each apostle’s gaze and body are angled to the central judgement, but the modern criticism of 1291 changes the dating argument. Hermanin’s published plates and the wall together supply a record of what the rediscovery made visible. The lower part of the original programme cannot be recovered by extending the surviving composition in imagination.
+^r9Hermanin
 ^cavTomei
 There is a useful date in the church, on Arnolfo di Cambio’s canopy over the altar. It is signed and dated 1293. Hermanin used it to help place the frescoes. A later interpretation saw the installation of the canopy as the conclusion of a wider campaign. On that reading some of the painting might already have been there when the canopy went up. The best date in the room belongs to a sculpture.
 ^cavTomei
@@ -726,6 +728,7 @@ Extended · Compare Lucia’s score with the apparatus of painting in the self-p
 Scholarly · Write a proposed caption for the letter in Annibale’s hand under each of the museum’s interpretations. How much of the argument about Laudomia survives if we give the letter no financial significance?
 ^lavFamily`)
 extend(80,{
+  "r9Fontana": ["Musei di Perugia · Fontana Maggiore and the lower basin", "https://www.museiapperugia.it/it/fontana-maggiore"],
   "pisCareer": [
     "Treccani · Giovanni Pisano (Italian)",
     "https://www.treccani.it/enciclopedia/giovanni-pisano/"
@@ -754,7 +757,8 @@ Giovanni’s age at the time is less certain than the date of the bargain. Trecc
 Watch what happens if we use the earlier birth date to prove that Giovanni was old enough to help at Pisa. An argument based on the supposed appearance of his hand has returned disguised as independent evidence about his age. This is a good reason to begin the history of the working relationship at Siena even when the more attractive story begins earlier.
 What sort of education does a pulpit provide? A carver given one corner has to know how much stone the person working round the angle intends to leave. A head emerging in high relief can take away the light from a face immediately beside it. A projection which looks alarmingly large at bench level may just clear the moulding below when seen from the floor. Each decision involves a colleague, a building and a future spectator.
 #Two names on a fountain
-In Perugia the father and son worked together again on the great fountain completed in 1278. This time Giovanni’s name appears on the monument. A contract kept by an employer and an inscription available to passers-by have different audiences. A person crossing the square had the opportunity to associate a second Pisano with an undertaking carried out for the city.
+The fountain signed by Nicola and Giovanni brings the assistant of the Siena payroll into clearer public view in Perugia. The Perugia museum associates the eagles of the lower basin with Giovanni’s personal signature and proposes a reference to his namesake, John the Evangelist. The first concerns carving and inscription, the second is a reading of an emblem. If the eagle were a reliable sign of authorship on its own, a reused heraldic or scriptural motif could lead us to the wrong hand. The larger monument brought together marbles designed for sustained circulation around the basin, an architectural scheme associated with Fra Bevignate and the hydraulic work of Boninsegna. Neither the date of the signed stonework nor the name of a carver defines the completion of every part of this water supply.
+^r9Fontana
 ^pisCareer
 Try walking round a fountain in imagination and then round a pulpit. In each case a succession of sculpted faces disappears round a corner before you can take in the whole. At a fountain the person coming from the opposite side of the square has as good a claim as you to have seen the beginning. In church an altar, a congregation and the direction from which a preacher addresses it may give certain positions a distinct advantage. The experience of a sculptor trained on one sort of structure would be particularly useful in thinking about how to distribute attention around the other.
 #The former assistant returns as master builder
