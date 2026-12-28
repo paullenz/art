@@ -209,7 +209,7 @@ const galleryTasks={
    "29_12",
    "22_102"
   ],
-  "Choose a patch of light that crosses from a body to its setting, or seems to. Describe it using edges and changes in colour. What does a comparison with the other panels allow you to say about technique, and what would require technical examination? Compare two images of earlier decisions. Write a caption explaining why a map of zinc and a monochrome illustration give different grounds for confidence."
+  "Choose a patch of light that crosses from a body to its setting, or seems to. Describe it using edges and changes in colour. What does a comparison with the other panels allow you to say about technique, and what would require technical examination? Compare two images of earlier decisions. Write a caption explaining why a zinc map and a published composite radiograph give different grounds for confidence."
  ],
  "14": [
   [
@@ -355,12 +355,13 @@ function board(){
  main.innerHTML=`<div class="course">
  <div class="courseCover"><div><small>Year One &nbsp; / &nbsp; 1250–1576</small>
  <h1>The making of<br>European art</h1><p>What can you reasonably claim about a painting after ten minutes in front of it? Begin with two strangers in Venice.</p>
- <div class="row">${button(resume||1,!next?'Revisit week 1':progress.last||done?'Continue week '+resume:'Begin week 1')}<span>${done} of 24 complete</span></div>
+ <div class="row">${button(resume||1,!next?'Revisit week 1':progress.last||done?'Continue week '+resume:'Begin week 1')}<span>${done} of 24 Year One weeks complete</span></div>
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
- <section><div class="courseIntro" style="margin-top:42px"><div><small>Two terms · 24 weeks</small><h2>How to use this course</h2></div>
+ <section><div class="courseIntro" style="margin-top:42px"><div><small>Year One · Terms 1 and 2</small><h2>How to use this course</h2></div>
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
- <p>This first syllabus concentrates on Italy and the Low Countries. All 24 weeks include full lessons and interactive tutorials. Use the shared project notebook from week 8 onwards and take the timed paper in week 23. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
- <p>Choose your own research object early. A work you can visit twice is ideal. Keep your first account, even if you later disagree with every word.</p></div></div>
+ <p>This first syllabus concentrates on Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work. Start the shared project notebook in week 8.</p>
+ <p>The <a href="#course/23">90-minute visual analysis in week 23</a> is one of six portfolio assignments. The <a href="#course/final">three-hour Year One final</a> has its own mark.</p>
+ <p>Choose a research object you can visit twice if possible. Keep your first account so you can compare it with your revised argument.</p></div></div>
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
  ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
