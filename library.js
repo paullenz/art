@@ -342,7 +342,7 @@ const library={
     "^r6Gordon",
     "Read the dates in reverse. Damiano made his case to officials administering the Medici estate after the family’s expulsion. The inventory of 1492 already put the three paintings in Lorenzo’s room. Earlier still, a letter from Damiano to Andrea listed the paintings among things moved to the family villa. The letter gives independent weight to the history of possession before the Medici. The charge of coercion comes to us from a claimant who had a fresh chance of redress.",
     "^r6Gordon",
-    "!15_6",
+    "!15_4",
     "London, Florence and Paris now have one panel each. Look towards the upper corners of the London picture, where the lances run into the dark foliage. Roy and Gordon found differences between the pigments in the additions at the corners and those in the main field. The later paint could still belong to the fifteenth century. We have a material reason to imagine another outline to the picture and an archival reason to imagine another room. To date the carpentry to the day Francione came for the paintings would require a third piece of evidence.",
     "^33.3",
     "#The anecdote that swallowed a career",
@@ -369,6 +369,7 @@ const library={
     "Giovanni Bellini also painted the sleeping disciples. In the conventional family tree the two painters were brothers-in-law through Andrea’s marriage to Nicolosia. Giovanni’s precise place in the family remains disputed. The London pictures let us test a relationship between painters even where the kinship terms are in doubt.",
     "^70.2",
     "#A description short enough to sell a painting",
+    "!16_8",
     "In the Lamentation in Milan, the soles have come so close to us that we can inspect the torn skin around the wounds. The hard front edge of the slab runs just beneath them. Christ’s hands lie beside his hips, turned to expose two more wounds. To see these four marks together we have to take a position quite different from that of the mourners crowded in on the left. One of them has lifted a cloth to an eye. The most painful advantage enjoyed by the spectator is an unobstructed view.",
     "The family’s financial troubles have a bearing on the history of this painting. Ludovico sold Cardinal Sigismondo Gonzaga a picture described by the extraordinary view it gave of Christ, seen in foreshortening. Brera considers it likely that the canvas in Milan is the one left in the studio when Andrea died in 1506. Several versions of the subject make the identification difficult. How efficiently that brief description picks out this work among the pictures on this page. How quickly it loses its usefulness when the choice is between variants of the same invention.",
     "^r6Brera",
@@ -391,18 +392,28 @@ const library={
   "a17": {
    "lines": [
     "#Fortitude among the Virtues",
-    "In 1470 an unusually public opportunity had come Botticelli’s way. The brothers Pollaiuolo were responsible for a series of Virtues for the commercial tribunal. Botticelli got to paint Fortitude. Imagine having your work permanently hung next to six opportunities for a client to decide he preferred somebody else.",
+    "In 1469 the Florentine commercial tribunal entrusted a cycle of seven Virtues to Piero del Pollaiuolo. Botticelli secured one of them, Fortitude, the following year. The Uffizi credits Tommaso Soderini, one of the men supervising the project, with the intervention. A young painter with useful political connections could thus enter a public competition of a rather exacting kind. His work would hang beside six opportunities for the merchants to decide that they preferred Piero.",
+    "^r6Fort",
+    "Even the wood is different. Botticelli’s panel is poplar. The others are cypress. Think what that small discrepancy might tell a cataloguer faced with seven panels dispersed among seven owners. In isolation the choice of timber would give a plausible reason to separate this Virtue from the rest. The commission explains why a difference in supply can survive within a cycle made for a single room.",
     "#Buying a place among the kings",
-    "Gaspare di Zanobi del Lama, a businessman with a chapel in Santa Maria Novella, commissioned an Adoration crowded with distinguished Florentines. The old man kneeling nearest the child is generally identified as Cosimo de’ Medici, already dead when the picture was painted. Other identifications are less secure. Near the edge, a man in a striking ochre cloak looks directly at us. Tradition recognises the painter himself.",
-    "The important transaction here is remarkably easy to miss. A client outside the Medici family paid to associate himself with its prestige. The presence of a Medici face is a poor guide to whose money changed hands.",
+    "Gaspare di Zanobi del Lama founded a chapel for the Magi in Santa Maria Novella in 1469. His own name gave him a place in their story before Botticelli so much as lifted a brush. The Uffizi identifies him among the men at the right, white-haired and pointing towards himself. A younger man in ochre on the same side looks out at us too. He may be Botticelli. The authority for recognising Cosimo de’ Medici in the oldest king is Vasari, writing long after Cosimo’s death in 1464.",
+    "^r6Lama",
+    "Follow the cloth over the old man’s hands. He can come so close to the infant that he can touch his feet, provided he covers his hands to do so. The men addressing us have to stand well back. It was Gaspare who paid for this arrangement of access. He was convicted of fraud in 1476. One of the ironies of the commission is how successfully a man who lost his own standing in Florence helped preserve the reputation of a family to which he did not belong.",
+    "^r6Lama",
     "#Work in Rome, play in Florence",
     "Sixtus IV summoned a team including Botticelli, Ghirlandaio, Perugino and Cosimo Rosselli to decorate the walls of the Sistine Chapel. The scenes of Moses and Christ had to correspond across a broad room. The painter we associate with isolated goddesses was also an experienced director of crowds.",
     "!17_14",
     "In Venus and Mars the god of war has slept through the theft of his equipment. A small satyr blows a shell into his ear. Notice how the long format stretches out the delay before the expected awakening. A picture designed to live among furniture can orchestrate a joke across the width of a piece of furniture.",
-    "#The difficulty of a happy ending",
-    "Botticelli lived through the expulsion of the Medici in 1494 and the preaching and execution of Savonarola. The Greek inscription on the Mystic Nativity places its maker in a time of apocalyptic trouble. It is good evidence for his state of mind around 1500. Popular tales in which he personally commits his mythological paintings to a bonfire are much harder to substantiate."
+    "#A date in two histories",
+    "At the top of the Mystic Nativity Botticelli puts his name and the year 1500 into a Greek inscription. He then attempts something more difficult than dating a painting. He locates Italy’s troubles within the sequence of events foretold in Revelation. The Nativity and the expected end of the world have been made to share a piece of canvas.",
+    "^r6Mystic",
+    "At ground level angels embrace men while little devils scuttle into cracks. Lift your eyes to the ring of angels dancing above the roof. The circle can go on turning indefinitely. The urgent meetings below look as though they have only just become possible. Botticelli’s words invite the reader to wonder where, in that movement from distress to reconciliation, a Florentine of his own day might stand. This is much closer evidence of his public engagement with prophecy than the familiar story that he threw his own pictures on a bonfire. The inscription offers no testimony about the fate of a single mythological painting."
    ],
    "refs": [
+    "r6Cest",
+    "r6Fort",
+    "r6Lama",
+    "r6Mystic",
     "17.0",
     "42.1",
     "42.0",
@@ -412,22 +423,30 @@ const library={
   },
   "a18": {
    "lines": [
-    "#Two versions of an approaching arrest",
-    "Here is Andrea’s Agony in the Garden. Open Giovanni’s treatment in the National Gallery link below and put the sleeping disciples side by side. Then look beyond them. Giovanni gives the approaching soldiers a road bathed in the uncertain light of dawn. The distance separating them from Christ can be measured in the few minutes it will take the sun to come up. An optical change has become narrative time.",
+    "#A landscape interrupted by a floor",
+    "!18_10",
+    "In the Holy Allegory Bellini brings the regular pavement of a palace to an abrupt end against water and rocks. Follow a dark strip in the paving towards the back. It disappears beneath the rail. Pick up a similar strip beyond it and the eye finds a reflection instead. A mountain village can seem within walking distance of a child playing on the terrace, yet nothing in the pavement tells us how to get there.",
+    "^r6Allegory",
+    "The Uffizi tentatively identifies the seated child as Christ. Try first to read the scene without that identification. The Virgin on her raised seat, the children at play and the two nearly naked men to the right appear to inhabit three neighbouring worlds. Give the child the proposed name and a direction emerges for the attention of the adults. The attribution of a name to a single small body has reorganised a whole stretch of painted space.",
     "#What a republic expected",
     "When Gentile went to Constantinople in 1479, Giovanni took on work in the Doge’s Palace. The Venetian state needed painters to make its account of its own past convincing on a very large scale. Fire subsequently destroyed much of that work. Small Madonnas survived in private hands in considerable numbers. The elementary accident of distributed ownership has made this painter of state history much easier to know as a painter of mothers and children.",
-    "!18_3",
     "In the devotional pictures a parapet frequently runs along the front. It can support a child, carry a signature or suggest the lower edge of an opening. Place a piece of card over it. The difference between being in the presence of a figure and looking through an aperture at one can depend on a strip of painted stone.",
-    "#Finishing a brother’s picture",
-    "When Gentile died in 1507 he left a huge canvas of Saint Mark preaching in Alexandria unfinished. His will linked Giovanni’s inheritance of a book of their father’s drawings to completion of the work. The commission for the Scuola Grande di San Marco thus brings three careers together in a single transaction. The family’s store of designs was still valuable enough to negotiate with when the surviving brother was already one of the most celebrated painters in Europe."
+    "#The terms of Gentile’s will",
+    "The Scuola Grande di San Marco ordered Saint Mark Preaching in Alexandria from Gentile Bellini in 1504. When he died in 1507 his will called on Giovanni to finish the vast canvas. A book of Jacopo’s drawings was at stake. It has been proposed that this was the album now in the British Museum. The identification is less secure than the link between the bequest and the unfinished job.",
+    "^r6Legacy",
+    "Look for the man on the little platform to the left. A single voice must carry from there across the square. Behind him the façade with its great rounded crowns would have looked curiously familiar to Venetians entering their confraternity’s meeting room. Brera assigns the broad conception of the setting to Gentile as the prevailing scholarly view. Nobody knows quite how much paint lay on the canvas when Giovanni took it over. A scholar can recognise a Venetian building in Alexandria with far more confidence than one can divide the square between two painters.",
+    "^60.0"
    ],
    "refs": [
+    "r6Christ",
+    "r6Allegory",
+    "r6Legacy",
     "70.0",
     "70.2",
     "60.0",
     "49.1"
    ],
-   "shop": "Jacopo Bellini was the family teacher. Gentile was a brother and fellow contractor. Mantegna was a relative by marriage who could supply a compositional challenge. The younger painters Giorgione and Titian emerged in a Venice dominated by Giovanni. The biographical traditions about their training differ in detail."
+   "shop": "Jacopo’s drawings were an important resource for the family. Giovanni completed a major commission left unfinished by Gentile. Mantegna was a relative by marriage who could supply a compositional challenge. The younger painters Giorgione and Titian emerged in a Venice dominated by Giovanni. The biographical traditions about their training differ in detail."
   },
   "a19": {
    "lines": [
@@ -1432,6 +1451,13 @@ const library={
   }
  ],
  "sources": {
+  "r6Legacy": ["Lorenzo Pericolo · Incorporating the Middle Ages, architecture and the bequest, notes 16–18", "https://warwick.ac.uk/fac/arts/ren/jhu/summerschool2019/reading/incorporating.pdf"],
+  "r6Allegory": ["Uffizi · Holy Allegory, competing identifications", "https://www.uffizi.it/en/artworks/holy-allegory"],
+  "r6Christ": ["Kimbell Art Museum · Christ Blessing, AP 1967.07", "https://kimbellart.org/collection/ap-196707"],
+  "r6Mystic": ["National Gallery · Mystic Nativity, NG1034, Greek inscription and Revelation", "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-mystic-nativity"],
+  "r6Lama": ["Uffizi · Del Lama chapel, portrait identifications and patron", "https://www.uffizi.it/en/artworks/boticelli-adoration-lami"],
+  "r6Fort": ["Uffizi · Fortitude, Soderini and the supports of the Virtues", "https://www.uffizi.it/en/artworks/fortitude"],
+  "r6Cest": ["Uffizi · Guardi commission, frame and two inscriptions from Luke", "https://www.uffizi.it/en/artworks/annunciation-d9604d56-89bb-414c-ba3c-fd71f4d28eec"],
   "r6Trace": ["Gemäldegalerie Berlin · Mantegna and Bellini, exhibition texts, Presentation and transfer", "https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2019/03/04_GG_190228_MantegnaBellini_WallTexts_EN.pdf#page=1"],
   "r6Brera": ["Pinacoteca di Brera · Lamentation, the studio picture and variant versions", "https://pinacotecabrera.org/en/collezioni/collezione-on-line/lamentation-over-the-dead-christ/"],
   "r6Garden": ["National Gallery · Mantegna, The Agony in the Garden, NG1417", "https://www.nationalgallery.org.uk/paintings/andrea-mantegna-the-agony-in-the-garden"],
