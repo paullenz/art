@@ -162,7 +162,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 8_8	https://commons.wikimedia.org/?curid=131673442	CC BY-SA 4.0	CC BY-SA 4.0	local		explicit request
 25_7	https://commons.wikimedia.org/?curid=5909516	Public domain	Public domain	local		
 22_101	https://commons.wikimedia.org/?curid=1627964	Public domain	Public domain	local		
-29_12	https://commons.wikimedia.org/?curid=50945055	Public domain	Public domain	local		
+29_12	https://archiv.badw.de/de/041766593/041766593.pdf#page=9	Published radiograph (external scholarly figure)	Source link only	source only		Legacy scan plate and reuse terms unverified; local image withdrawn
 15_7	https://commons.wikimedia.org/?curid=15886136	Public domain	Public domain	local		
 11_14	https://commons.wikimedia.org/?curid=197842514	CC BY-SA 4.0	CC BY-SA 4.0	local		
 18_11	https://commons.wikimedia.org/?curid=197842325	CC BY-SA 4.0	CC BY-SA 4.0	local		
@@ -257,7 +257,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 139_2	https://www.metmuseum.org/art/collection/search/471993	CC0	CC0	local		
 139_3	https://www.clevelandart.org/art/1959.42	CC0	CC0	local		
 139_4	https://www.clevelandart.org/art/1959.43	CC0	CC0	local		
-140_1	https://commons.wikimedia.org/?curid=21855062	Public domain	Public domain	local		Jörg P. Anders, bpk, Kupferstichkabinett Berlin via Google Art Project and Commons
+140_1	https://search.smb.museum/object/obj-954946	Public Domain Mark 1.0 (museum image)	Public Domain Mark 1.0	local		Staatliche Museen zu Berlin, Kupferstichkabinett / Jörg P. Anders; published museum thumbnail used without further alteration
 140_2	https://sammlung.staedelmuseum.de/en/work/exterior-wings-of-the-frankfurt-dominican-altarpiece	Public domain	Public domain	local		
 140_3	https://sammlung.staedelmuseum.de/en/work/christ-washing-st-peters-feet	Public domain	Public domain	local		
 141_1	https://commons.wikimedia.org/?curid=117750390	Public domain	Public domain	local		
@@ -278,7 +278,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 145_1	https://commons.wikimedia.org/?curid=185409147	Public domain	Public domain	local		STAM, Hugo Maertens, Art in Flanders
 145_2	https://commons.wikimedia.org/?curid=185409149	Public domain	Public domain	local		STAM, Hugo Maertens, Art in Flanders
 21_6	https://commons.wikimedia.org/?curid=104294850	Public domain	Public domain	local		Bosch Project via Commons
-21_7	https://commons.wikimedia.org/?curid=23521581	Public domain	Public domain	local		Commons, subscription art database
+21_7	https://commons.wikimedia.org/?curid=23521581	Public domain	Public domain	local		Current local file byte-identical to Commons 960 px thumbnail; upstream subscription database unnamed; photographer and its specific reuse terms still unverified
 140_4	https://sammlung.staedelmuseum.de/de/werk/auferstehung-christi	Public domain	Public domain	local		Städel Museum, Frankfurt am Main, Dauerleihgabe des Historischen Museums Frankfurt am Main
 136_4	https://www.metmuseum.org/art/collection/search/416796	CC0	CC0	local		The Metropolitan Museum of Art, New York · Purchase, Joseph Pulitzer Bequest, 1917 · 17.50.46
 146_1	https://www.metmuseum.org/art/collection/search/459254	CC0	CC0	local		The Metropolitan Museum of Art, New York · Robert Lehman Collection, 1975 · 1975.1.2487

@@ -1,4 +1,4 @@
-W['29_12']={id:'29_12',a:29,year:1508,title:'The Tempest • earlier composition, study image',file:'X-radiograph_of_The_Tempest_by_Giorgione.jpg',credit:'Public-domain illustration • Wikimedia Commons',size:[755,778],path:'plates/29_12.jpg'}
+W['29_12']={id:'29_12',a:29,year:1508,title:'The Tempest · radiograph and the earlier figure',credit:'Matthias Steinhart · Bavarian Academy of Sciences, 2015, fig. 2'}
 A[29].keys.push('29_12')
 Object.assign(foundations.sources,{
   "gibson": [
@@ -89,7 +89,7 @@ foundations.lessons.push(...[
   "#Two people on a riverbank",
   "!29_12",
   "~29_3/29_12",
-  "Match the bridge and the broken columns before comparing the left foreground. The monochrome illustration is circulated as an X-ray view. Its public file record gives very little information about processing. Treat it as a guide to the reported earlier figure. Do not use its neat contours to measure the exact extent of an underlying layer.",
+  "Open figure 2 from the source link. Match the bridge before comparing the left foreground. The published radiograph brings several exposures together. Identify a join before you interpret a line as part of the earlier figure. Ask how much of the riverbank could be reconstructed from this evidence.",
   "@earlier",
   "@tempest",
   "The man with a staff has taken the place of a seated woman. Try giving each arrangement a title based on the relation between the two banks. How much of the painting’s mystery disappears with the man? Now read the museum’s discussion of Marcantonio Michiel’s description in 1530. What could a visitor to the collection identify that a modern investigator might be reluctant to name?",
