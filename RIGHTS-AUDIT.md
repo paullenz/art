@@ -72,3 +72,13 @@ A second place to check is Morassi’s Giorgione (Milan, Hoepli, 1942), p. 34. [
 The [Regione Veneto catalogue entry CRV-F_0031668](https://catalogo.cultura.gov.it/detail/Veneto/PhotographicHeritage/CRV-F_0031668) identifies a glass negative relating to the radiography in the Archivio Fototeca Antonio Morassi at Ca’ Foscari, inventory 010230009_L. Indexed metadata only. Its CC BY 4.0 statement applies to metadata and supplies no licence for our illustration. No match to the Commons scan established. Retain the warning and do not extend use.
 
 Checked the two existing Met Cloisters images [1970.137.1](https://www.metmuseum.org/art/collection/search/470315) and [1975.25](https://www.metmuseum.org/art/collection/search/471993) against the Met records and Open Access data. No licence change. The Munich group and Ainsworth’s comparison plates remain external references.
+
+### P1600-Q07a · Three mourners
+
+The Cleveland Museum of Art designates all three photographs CC0 in its [Open Access](https://www.clevelandart.org/open-access) data. Checked each API record, dimensions, image and credit against the individual collection pages. Stored the complete web JPEGs without editing. Short descriptive titles distinguish the three figures from Philip the Bold’s tomb. The plaster cast in Dijon is not reproduced here.
+
+- 142_1 · [1958.66](https://www.clevelandart.org/art/1958.66) · Bequest of Leonard C. Hanna Jr. · [web image](https://openaccess-cdn.clevelandart.org/1958.66/1958.66_web.jpg)
+- 142_2 · [1958.67](https://www.clevelandart.org/art/1958.67) · Bequest of Leonard C. Hanna Jr. · [web image](https://openaccess-cdn.clevelandart.org/1958.67/1958.67_web.jpg)
+- 142_3 · [1940.128](https://www.clevelandart.org/art/1940.128) · Purchase from the J. H. Wade Fund · [web image](https://openaccess-cdn.clevelandart.org/1940.128/1940.128_web.jpg)
+
+269 local period views, 158 public domain, 70 CC0, 41 attribution licences. No archive changes.
