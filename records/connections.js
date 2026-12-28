@@ -8,16 +8,30 @@ const ConnectionPaths = (() => {
     influence:'Influence',
     'visual-analogy':'Visual analogy',
     'teaching-comparison':'Teaching comparison',
-    family:'Family',training:'Training'
+    attribution:'Attribution',family:'Family',training:'Training'
   }
   const evidence = {documented:'Documented',observed:'Observed',inferred:'Inferred',disputed:'Disputed'}
   const extra = {
+    fontanaKeys:['Smarthistory · Fontana at the spinet','https://smarthistory.org/lavinia-fontana-self-portrait-spinet/'],
+    hemessenEasel:['Smarthistory · Hemessen at the easel alongside Anguissola','https://smarthistory.org/sofonisba-anguissola/'],
+    nelliHall:['Santa Maria Novella · Nelli’s Last Supper','https://www.smn.it/en/magazine/the-last-supper-by-plautilla-nelli-in-santa-maria-novella/'],
     perspective:['Max Planck Institute · Reconstructing the geometry','https://www.mpiwg-berlin.mpg.de/research/projects/FG_Dupre_Masaccio_Elements_Painting'],
     padua:['The Met · Italian Paintings, vol. 4, Mantegna (PDF)','https://resources.metmuseum.org/resources/metpublications/pdf/Italian_Paintings_A_Catalogue_of_the_Collection_of_The_Metropolitan_Museum_of_Art_Vol_4_North_Ita.pdf#page=43'],
     francis:['The Frick Collection · Saint Francis','https://www.frick.org/blogs/curatorial/mapping_provenance_bellinis_st_francis_desert'],
     room:['National Gallery · NG186','https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait']
   }
   const reviews=[
+    ['a150','a146','family','documented','Levina was Simon’s daughter. The red inscription beneath his own likeness names his father. Nothing comparable on the English miniature names its maker. The Royal Collection now catalogues it as British School.',['cat150_4','cat146_1','cat150_2']],
+    ['a146','a49','attribution','inferred','Read the Met’s artist heading alongside its description. Two names appear above the picture, but the curator says Bening probably painted the landscape. The proposal concerns only part of the panel.',['cat146_5','cat146_3']],
+    ['a20','a146','possible-access','inferred','The Ghent guild transaction of 1469 links Hugo to Alexander Bening. Simon was born years afterwards. Drawings could have travelled through the family without the two painters ever meeting. The guarantee cannot tell us which sheets Simon saw.',['ghentSurety','cat146_0']],
+    ['a148','a147','family','documented','The father and son are securely identified. For the proposed lessons we depend on a reconstruction of how Gerard’s workshop functioned. No date for Lucas’s first instruction follows from the date of a manuscript.',['cat148_0','cat147_3']],
+    ['a147','a149','family','documented','Dürer identifies Susanna through her father and then records paying her for a little image of Christ. The subject matters. That transaction documents a devotional image, while the portrait shown here raises a separate question of authorship.',['cat149_5','cat149_0']],
+    ['a149','a148','family','documented','Susanna and Lucas were siblings. Saltmarsh’s first caption gives the Yale portrait to Lucas. Her conclusion considers Susanna as a possibility. A reader who stops at the caption misses the question the article sets out to answer.',['cat149_0','cat148_1']],
+    ['a151','a150','training','disputed','The Starr catalogue entertains instruction by Teerlinc. Town examines the difficulties with that proposal. If we use an uncertain Teerlinc attribution to identify her teaching in Hilliard, what independent check have we left?',['cat152_6','cat151_0','cat150_2']],
+    ['a151','a152','training','documented','Oliver is recorded as Hilliard’s pupil. The Starr catalogue explains why the dates often given for an apprenticeship remain estimates. The relevant run of guild records was lost in a fire.',['cat152_1','cat152_6']],
+    ['a152','a151','teaching-comparison','observed','Compare how the lower edge of each beard meets the ruff. The Met qualifies its identification of the younger sitter. A likeness between the two beards would still leave open the possibility of a shared fashion.',['cat152_4','cat151_4']],
+    ['a73','a68','visual-analogy','observed','In Hemessen’s picture the brush almost touches the face taking shape on the easel. In Fontana’s the fingers nearest us are at the keyboard. The empty easel behind her leaves us to supply a second activity for those hands.',['fontanaKeys','hemessenEasel']],
+    ['a74','a73','teaching-comparison','observed','Nelli’s canvas is roughly seven metres across. Fontana’s self-portrait is less than a foot high. Use the linked museum view for Nelli. Which gestures at the supper table could still be read from the far side of a refectory?',['nelliHall','fontanaKeys']],
     ['a169','a42','family','documented','Pieter Bruegel the Elder married Mayken Verhulst’s daughter, also called Mayken. The comparison of landscape labour tests a visual affinity; it does not establish tuition.',['cat169_0','cat169_14']],
     ['a9','a10','documented-contact','documented','The payment record places Donatello there as a witness. The two works below are examples of each artist’s practice. Neither is the payment document.',['10.1']],
     ['a9','a16','possible-access','inferred','The Met describes Mantegna studying sculpture in Padua. The marble David shown here is a Florentine comparison. The opportunity in Padua concerns different sculptures.',['padua']],
