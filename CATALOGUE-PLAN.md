@@ -2,7 +2,7 @@
 
 ## Active priority · Repair the existing edition · 28 December 2026
 
-- Active claim · R1 from a166 through a168 then a143 onward as time permits · run art-R1-20261228T104746Z (local ID, scheduler ID unavailable) · started 2026-12-28 10:47:46 UTC from a530b58
+- Active claim · R1 from a166 through a168 then a143 onward as time permits · run f43dc393-9908-8326-a2c8-76d040ada38b · started 2026-12-28T10:47:45.281241Z · local art-R1-20261228T104746Z from a530b58
 
 Paul has put expansion on hold. This order supersedes every older queue, growth target and batch cycle in both plans. Apply it to Western Europe 1250–1600 only. Preserve later material, routes, notes and coursework. Defer all post-1600 review and development. Work on existing pages and their supporting evidence only, including substantive rewrites and missing documentation. No new artists, standalone essays, works, guides or weeks until the checks below pass. Preserve the normal claim and release process. Use the latest repair progress in both ledgers to continue across runs.
 
