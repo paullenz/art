@@ -496,12 +496,21 @@ const library={
   "a21": {
    "lines": [
     "#The outside of the world",
-    "Close the Garden. A fragile sphere floats in darkness. The earth is still in the process of being made. The near absence of colour on the exterior is familiar from other folding pictures. What is extraordinary is the scale of the change when the panels open. From a position somewhere outside creation we have plunged straight into its most crowded recesses.",
+    "!21_3",
+    "The outside of the Garden of Earthly Delights shows a world taking shape inside a sphere. Its near absence of colour makes the first flush of pink across the open painting particularly startling. Look for it in the fountain at the left, then in the clusters of fruit and flesh further across. A form which can stand up like a building on one wing seems soft enough to bite in the middle. Imagine having to decide on the scale of a body before deciding which of these things it is going to inhabit.",
+    "^69.0",
     "#Which patron?",
-    "Philip the Handsome ordered a Last Judgement from Bosch in 1504. That gives us an exceptionally valuable piece of evidence for his standing at court. It does not securely identify a particular surviving triptych. For the Garden we have a different sort of evidence. Antonio de Beatis described the astonishing things he had seen in the Nassau palace in Brussels in 1517. Knowing where a picture hung a year after its maker died is a considerable advance on knowing nothing. It still leaves open who first asked for it.",
-    "The Temptation of Saint Anthony offers a useful control. Here there is a central religious problem with a long textual history. Find Anthony among the competing attractions. The effort it takes to keep looking at the saint while everything else solicits attention is a small practical experience of his predicament."
+    "In 1504 Philip the Handsome ordered a Last Judgement from Bosch. A court account offers a customer in search of a picture. In Vienna a surviving Last Judgement offers a picture in search of its original customer. Before joining the two, turn the Vienna triptych over.",
+    "^bos",
+    "On the outside of the right shutter the place prepared for a coat of arms appears empty. The Bosch Research and Conservation Project mapped the materials under the paint. Gold survives in the upper field. Traces of vermilion give parts of the rays of a red sun. Even the pattern of damage where somebody scraped paint away helps establish the shape of the lost device. The investigators make a strong case for the arms of Hippolyte de Berthoz. Saint Hippolytus on the same shutter now has an extra reason to be there.",
+    "^r6Vienna",
+    "This piece of obliteration belongs, in the team’s account, to the work of Bosch’s own shop. An initial customer could thus be written into a painting and written out again before it left the hands of its makers. The evidence favours Berthoz as the first patron of the Vienna work. It leaves us looking for the fate of Philip’s order. And it makes the distinction between the first patron and an early owner of the Garden in Brussels rather more than a lawyer’s nicety.",
+    "In the case of the Garden we have a palace and a visitor’s account from 1517. We lack the equivalent of those identifying scraps of gold and red. The comparison with Vienna suggests a precise question to ask of any proposed patron. Which feature of the painting would have had to change if somebody else had taken the order over?",
+    "^nassau"
    ],
    "refs": [
+    "r6Owl",
+    "r6Vienna",
     "21.1",
     "66.0",
     "69.0",
@@ -512,19 +521,31 @@ const library={
   "a22": {
    "lines": [
     "#The usefulness of a goldsmith’s shop",
-    "Andrea del Verrocchio’s Florentine enterprise could undertake a bronze monument, a painted altarpiece or an elaborate piece of ceremonial equipment. A young assistant could encounter the behaviour of light on real metal in the morning and the problem of representing it in pigment that afternoon. Leonardo’s later refusal to draw a firm boundary between painting and the investigation of nature becomes easier to understand in that setting.",
-    "The Baptism of Christ in the Uffizi offers a rare chance to inspect the working relationship. The angel at the far left is associated with Leonardo, as are parts of the landscape. Vasari supplies the perfect dramatic ending, in which the master recognises his defeat and gives up painting. Look instead at the extraordinary coordination required to make contributions by different hands add up to a single river.",
+    "The story of Verrocchio seeing an angel by his pupil and giving up painting is one of Vasari’s most efficient ways of organising a change of generation. It supplies a judge, a public test and an unequivocal verdict. The Baptism of Christ in Florence gives us a more demanding problem.",
+    "At the far left the angel associated with Leonardo turns almost completely away from us, obliging the spectator to follow the gaze towards Christ. Look down from the face to the cloth in the angel’s hands and then across to the legs in the river. The person responsible for that turn needed to know where the body of Christ would be and what the other angel would be doing. However highly we rate the invention, it depended on a great deal of information passing between painters.",
+    "^47.0",
     "!22_4",
     "#An abandoned commission",
     "The Augustinians of San Donato a Scopeto expected an Adoration of the Magi. What they got from Leonardo was an extraordinarily elaborate beginning. The Virgin and Child occupy a small island of calm inside a ring of people responding to an event they can scarcely see. Beyond them a complicated staircase rises out of ruins and horses seem to be fighting a private battle. Follow the drawing where one position for a limb gives way to another.",
-    "When Filippino Lippi eventually supplied a new Adoration in 1496, he had to meet the practical requirement that a functioning church have a finished altar. History has rewarded the unfinished experiment exceptionally handsomely. Spare a thought for the religious community that waited fifteen years.",
+    "In a finished altarpiece a change of mind may survive only as a ridge under the colour. Here a line can have a second life as part of our experience of a crowd in motion. The riders look as if they are still struggling to get their horses under control. We should allow for the possibility that painting these outlines in would have quietened the scene considerably. The extraordinary agitation we now prize owes something to the interruption of the work.",
+    "^39.0",
     "#Applying for a job in Milan",
     "A celebrated draft addressed to Ludovico Sforza offers ingenious solutions to the problems of moving troops, besieging towns and destroying fortifications. Painting comes surprisingly late. We cannot be certain that the document was sent in this form. It tells us a great deal about the order in which Leonardo thought his abilities might interest a ruler.",
     "!22_13",
     "The projected bronze horse commemorating Ludovico’s father Francesco posed a problem of casting on almost unimaginable terms. A great clay model was made. The bronze was diverted to military purposes. In the same city the Vitruvian drawing asks how the proportions of a man can be made to fit a circle and a square. Locate the two centres. A particularly elegant drawing conceals the fact that Leonardo has shifted the rules halfway through.",
-    "At Santa Maria delle Grazie the Sforza patronage of a Dominican house made a dining hall available for his most ambitious demonstration of collective emotion. After the French took Milan in 1499 the court that had sustained these experiments ceased to exist in its familiar form."
+    "#A table as wide as a wall",
+    "!22_100",
+    "The Dominican community of Santa Maria delle Grazie in Milan ate between a Crucifixion by Donato Montorfano and Leonardo’s Last Supper. Think of what happened at the end of each meal. Men rose, walked the length of the room and went out. The thirteen painted places were still occupied when they came back. The long cloth, stripped of the drama of the hands above it, is an excellent measure of the stability of this second dining room.",
+    "^r6Room",
+    "Now start at Christ’s outstretched arms. The gaps on either side of his head are among the few unoccupied spaces at this height. Further along the table a man has to lean across a neighbour to get a question heard. Several movements that we take to be signs of astonishment also solve the ordinary difficulty of talking down a long table. The narrative advantage of the arrangement is that nobody can check what Christ has said without making the disturbance travel.",
+    "The surface proved much less stable than the arrangement. The museum describes a white preparation over the dry wall, with the colour lying above it. Leonardo could return to a passage as he might on a panel. Loss began early. When a face today appears less responsive than its neighbour, ask how much survives of the touches around the eyes and mouth on which so fine a distinction would depend.",
+    "^r6Wall"
    ],
    "refs": [
+    "r6Sheet",
+    "r6Rocks",
+    "r6Room",
+    "r6Wall",
     "47.0",
     "39.0",
     "22.2",
@@ -1460,6 +1481,12 @@ const library={
   }
  ],
  "sources": {
+  "r6Wall": ["Museo del Cenacolo Vinciano · How the wall was prepared and how the paint deteriorated", "https://cenacolovinciano.org/en/museum/backstage/"],
+  "r6Room": ["Museo del Cenacolo Vinciano · The Dominican refectory and Montorfano’s Crucifixion", "https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-ENG.pdf#page=2"],
+  "r6Rocks": ["Keith, Roy, Morrison and Schade · The Virgin of the Rocks, contract, setting and chronology, National Gallery Technical Bulletin 32", "https://www.nationalgallery.org.uk/media/15698/keith_roy_morrison_schade2011.pdf#page=3"],
+  "r6Sheet": ["Uffizi and Opificio delle Pietre Dure · Inscriptions on both faces of 8P", "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure"],
+  "r6Vienna": ["Hoogstede and colleagues · Bosch Research and Conservation Project, Vienna reports 159–164, summary and RR 160", "https://sral.nl/application/files/8817/4669/4674/Hoogstede_et_al._2020_BRCP_RR159-164_Bosch_Last_Judgement_Triptych_Vienna.pdf#page=2"],
+  "r6Owl": ["Museum Boijmans Van Beuningen · The Owls’ Nest, technique and status as an independent sheet", "https://www.boijmans.nl/en/collection/artworks/90713"],
   "r6Jan": ["Getty ULAN 500005611 · Jan van Mimnelinghe, 30 January 1465", "https://www.getty.edu/vow/ULANFullDisplay?find=500005611&nation=&prev_page=1&role=&subjectid=500005611"],
   "r6Ward": ["University of Leeds · Bruges guardianship record, Wezengoederen f. 199v, discussion and document 26", "https://etheses.whiterose.ac.uk/id/eprint/21064/1/533469_vol.1.pdf#page=206"],
   "r6River": ["Uffizi · Route via Pisa and arrival on 28 May 1483", "https://www.uffizi.it/en/online-exhibitions/nativity-2018"],

@@ -533,13 +533,15 @@ const lives={
   "There are no known children of the marriage. Income and social standing associated with Aleid’s family must be taken into account when estimating the pressures on the shop. The ability to spend a long time on an unusually ambitious object is often described as a quality of the artist’s temperament. Sometimes it is also a question of whether the household has another way to pay the baker. There are no accounts fine enough to tell us how much of a particular garden Aleid’s property might have financed.",
   "#An elected insider",
   "Membership of the Brotherhood of Our Lady brought the painter into the company of clergy and people of substance. He became one of its sworn members in the late 1480s. The association maintained an elaborate devotional life in the church of Saint John. It had use for people able to advise on the appearance and condition of religious furnishings. It also ate together.",
-  "A dinner is one of the more intriguing settings in which to imagine Bosch at work. He could watch the negotiations over precedence, the moment at which somebody became a little too interested in what was on a neighbour’s plate and the great difference between the dignity of a man in procession and the same man trying to manage a difficult morsel. Such possibilities are worth entertaining because so much of the frightening machinery in his pictures begins with a rather good observation of perfectly normal people.",
+  "There is a temptation to turn one of the brotherhood’s dinners into a rehearsal for the pictures. Give the painter a seat at the table and he could observe a neighbour trying to manage a difficult morsel with dignity. The accounts that place him among the diners can do something more interesting for us. They make us include him among the respectable people who might have recognised themselves in such a joke.",
   "!21_4",
   "Go to the Temptation of Saint Anthony. Find one object you would be willing to have in your kitchen. What alterations were required to make it a hazard to the spiritual health of a saint? The pleasure of recognition was available to a member of the brotherhood in a way that the meanings supplied by modern dictionaries of symbols could never be.",
   "#What could you teach an assistant?",
   "!21_1",
   "A family shop producing unfamiliar creatures faces a very practical problem. If a customer admires an extraordinary little monster in a picture already delivered elsewhere, how does anybody make it again? A sheet of drawings can store combinations of parts. An assistant who understands the construction of a bird’s leg can graft it on to a different body. A younger painter can learn the principle behind the joke.",
-  "Take the drawing of the owl’s nest as an example of the attention required before invention begins. Follow the line of a piece of bark, the interruption of the hollow and the almost invisible passage from one sort of texture to another. What makes the eyes so effective is the amount of material through which we have had to look to discover them. A pupil who copied the eyes alone would have missed most of the lesson.",
+  "Look at the three owls in the Rotterdam drawing. Follow the fork of the tree out towards the tiny mounted figures in the distance. The eye seems to travel miles without ever getting a satisfactory view of the bit of ground on which the tree grows. We are up in the branches with the birds. How could a pupil hoping to reproduce the effect begin? A useful first decision would be how much of the trunk to leave out.",
+  "^r6Owl",
+  "Museum Boijmans Van Beuningen regards this as a drawing in its own right. That makes a difference to the argument for a workshop store of models. We have a finished arrangement of branch, bird and distant country which a collector could enjoy on paper. Whether anybody in the shop ever consulted this sheet in order to paint another owl is a separate question.",
   "The sworn brethren arranged the funeral observances for the painter in August 1516. Their records give us an account of the respect accorded him in the church at the end of his working life. His professional name had carried a version of the town’s own name far beyond its walls. At home the people meeting the cost of the service knew exactly which member of the van Aken family they had lost.",
   "^bos2"
  ],
@@ -553,7 +555,9 @@ const lives={
   "A page of Leonardo’s writing is so often introduced as a mystery that one of its most ordinary features goes almost unnoticed. The forms of the letters belong to the tradition of the merchant’s hand, mercantesca, familiar in the family. The direction in which the left-handed writer makes them is much more conspicuous to us. Turn the page in a mirror and an element of continuity with generations of business writing comes into view.",
   "A boy intended for a learned profession could expect a very considerable investment in Latin. Leonardo had to acquire much of his access to that world on his own account. His lists of words and his efforts to obtain books are a record of a grown man continuing to do the work that other boys had been obliged to do at school. He had very good reason to value knowledge available through observation, demonstration and conversation with a skilled practitioner.",
   "!22_6",
-  "Look at the pen drawing dated in August 1473. A set of flicks that would scarcely occupy a word in an account book can make a bank of trees. The writer’s ability to vary the direction and pressure of one mark after another has become a means of discriminating between the movement of water and the structure of rock. A line can be an instrument for finding something out before it becomes a means of telling anybody else.",
+  "The landscape dated 5 August 1473 offers an unusually good test of the importance of direction in recognising a writer. On the front of the sheet the date runs backwards. There is writing on the other side which runs the ordinary way. If you were sorting loose papers for the workshop, would you give the two inscriptions to different people?",
+  "The Opificio delle Pietre Dure compared the inks and the formation of the letters with other examples of Leonardo’s hand. The investigators attribute both inscriptions to him. Their explanation is that he probably wrote the date with his left hand and the inscription on the reverse with his right. A match between inks alone would leave every other person who had dipped a pen into the same pot in the running. For the attribution we need the habits of the writer as well as the contents of the pot.",
+  "^r6Sheet",
   "#The father’s connections",
   "Ser Piero’s professional life in Florence placed him in an excellent position to know people able to judge a promising boy’s drawings. Vasari describes a father showing them to Andrea del Verrocchio. The story gives us a wonderfully economical act of introduction. The exact age at which the boy went into the shop and the details of the interview are less secure than the connection with Verrocchio’s business.",
   "What an employer it was for a young man whose curiosity had an inconvenient tendency to spread. Metalwork could require the design of a support, the provision of lifting tackle and a judgement about the effect of weather on a surface. A painted angel might require the study of a young face, drapery arranged on a model and the appearance of the ground through running water. The change from a religious picture to a mechanical question might occur before lunch.",
@@ -562,7 +566,13 @@ const lives={
   "In Milan in 1490 a ten-year-old called Giacomo, later known as Salaì, entered Leonardo’s household. Leonardo recorded the cost and exasperation of looking after him with a degree of particularity that will be familiar to anybody who has bought clothes for a child. Accusations of theft sit beside expenditure on the boy. He remained associated with Leonardo for many years.",
   "There is very little in the polished surface of a painting to remind us that a master accepting a child into the household acquired a considerable occupation outside the hours of instruction. A person who had been left in charge of tools or sent to obtain something from another tradesman could cost money, waste time and cause acute embarrassment. A long association could also make him one of very few people who knew where things were kept and how the master expected them to be used.",
   "!22_10",
-  "Consider the two major versions of the Virgin of the Rocks. A workshop preserving a design through years of negotiations could produce a series of closely related heads, hands and studies of drapery. The family resemblance of pictures associated with Leonardo’s circle is among the most tangible remains of that long, daily proximity. The question of which pupil did what on any one panel is considerably more difficult.",
+  "#When is a commission finished?",
+  "Look at the Virgin of the Rocks in Paris. A hand hovers above the child at the right. Just below it a finger points across the picture. It takes a little effort to separate the two wrists and assign each hand to its owner. In London the Virgin still extends a hand over the child. The angel’s pointing finger has gone. The space left between mother and child makes the stretch of her palm seem almost sufficient to shelter him.",
+  "~22_10/22_102",
+  "A painter can make this change very late in the history of a design. So too can an entire workshop take up a problem again after a customer has had years to become familiar with a first solution. The Milanese confraternity had engaged Leonardo and Ambrogio and Evangelista de Predis in 1483. They were to paint and gild parts of a complex altarpiece for which Giacomo del Maino had already supplied carving. Someone had to settle accounts for a piece of church furniture whose parts could be ready at very different times.",
+  "^r6Rocks",
+  "The National Gallery’s technical study identifies the Louvre painting as the likely first version and reconstructs a possible sale to another buyer. The replacement now in London may have been in the chapel by 1503. In 1506 the parties were still at odds over payment and completion. Final payment followed in 1508. All three dates can be useful. A worshipper looking up at a panel, an artist calculating the work still to be done and a treasurer closing an account could give three different answers to the question of when a painting was finished.",
+  "^r6Rocks",
   "#Two inheritances",
   "Ser Piero died in 1504. The disposition of property after his death and that of Francesco brought Leonardo into dispute with his half-brothers. In 1507, when he was a man whose services were sought by rulers, he still had to attend to the awkward legal consequences of his place in a Tuscan family. The professional success that had taken him so far from the ordinary career of a notary’s son had not removed him from the family’s affairs.",
   "A younger associate, Francesco Melzi, would be crucial to a quite different inheritance. He accompanied Leonardo to France and received his papers and drawings when Leonardo died at Amboise in 1519. Try to imagine opening that collection with the intention of preparing a coherent treatise on painting. A question about the colour of distant mountains might occur beside a reminder to ask somebody for a book. A diagram of water could have a close bearing on a passage about hair written years earlier on another sheet.",
@@ -989,10 +999,6 @@ Object.assign(library.sources,{
   "National Gallery · Bellini and Dürer",
   "https://www.nationalgallery.org.uk/artists/giovanni-bellini"
  ],
- "leo4": [
-  "The Met · Leonardo’s life and work",
-  "https://www.metmuseum.org/fr/essays/leonardo-da-vinci-1452-1519"
- ],
  "sl3": [
   "Smarthistory · The carvers and painters at Champmol",
   "https://smarthistory.org/claus-sluter-the-well-of-moses/"
@@ -1055,8 +1061,7 @@ const further={
   "hgo"
  ],
  "22": [
-  "leo",
-  "leo4"
+  "leo"
  ]
 }
 for(const [id,life] of Object.entries(lives)){
