@@ -237,9 +237,11 @@ const galleryTasks={
   [
    "26_3",
    "26_4",
-   "26_5"
+   "26_5",
+   "27_5",
+   "28_4"
   ],
-  "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project."
+  "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project. For a second visit to the project, reconstruct the chapel in 1519 from the Sibyl’s painted seat to the woven scenes of papal succession. Which images could leave the room?"
  ]
 }
 function galleryTask(n){
