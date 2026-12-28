@@ -32,6 +32,12 @@ Resume Q15 only after both ledgers record verified R5 and R6 completion with no 
 
 ### ACTIVE CLAIM · manual-181119-eaf4 · UTC start 2026-12-28T18:11:19Z · R6d comparison · base 9451112
 
+### R6e complete · 28 December 2026 · R6f next
+
+- 7d389cd · [Mirrors and spectatorship](https://paullenz.github.io/art/#mirrors/ideas). Eight linked stops across the two views of NG186, the goldsmith’s shop, two comparisons, t14, a48 and Week 14. Reasons distinguish visible figures from proposed identities and analogies from influence. Existing pages link back to the route and its starting point. No change to notes or the assigned exercise.
+- Local and live Chromium at 320, 390 and 1280 px. All eight round trips from Ideas, reverse start at 48_1, invalid key fallback, Week 14 reload and note export, overflow and noindex passed. R6d live recount 380,846, no reading or image changes in R6e.
+- R6f review to resolve two mismatches. Connection 35 links to Bellini’s Saint Francis while describing a different painting. Connection 89 needs 50_2 for the lender. Review reasons, evidence and linked images before publishing filters. R6g and Q15 deferred.
+
 ### R6d-02 complete · 28 December 2026 · R6e next
 
 - 2a06134 · [Two Van Eycks](https://paullenz.github.io/art/#compare/12_0/12_1) and [portrait beside a banquet](https://paullenz.github.io/art/#compare/30_4/34_7). Fit both, shared and independent zoom, keyboard panning and a separate common scale with a labelled 170 cm silhouette. Fourteen inspected views have component-specific measurements and collection links in [the chart](records/compare.js). [Tests and method](records/README.md).
