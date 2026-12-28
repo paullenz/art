@@ -90,14 +90,15 @@
   "course.js?v=68",
   "research/portrait-studies.js?v=1",
   "records/study-text.js?v=2",
+  "research/q15-verhulst.js?v=1",
   "GUIDES",
   "research/citation-consolidation.js?v=1",
   "research/object-repairs.js?v=5",
   "records/schema-v1.js?v=1",
   "records/bruges-v1.js?v=2",
   "records/relative-scale.js?v=1",
-  "records/compare.js?v=2",
+  "records/compare.js?v=3",
   "records/mirrors.js?v=1",
-  "records/connections.js?v=1",
-  "app.js?v=57"
+  "records/connections.js?v=2",
+  "app.js?v=58"
 ]

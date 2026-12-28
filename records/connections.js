@@ -18,6 +18,7 @@ const ConnectionPaths = (() => {
     room:['National Gallery · NG186','https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait']
   }
   const reviews=[
+    ['a169','a42','family','documented','Pieter Bruegel the Elder married Mayken Verhulst’s daughter, also called Mayken. The comparison of landscape labour tests a visual affinity; it does not establish tuition.',['cat169_0','cat169_14']],
     ['a9','a10','documented-contact','documented','The payment record places Donatello there as a witness. The two works below are examples of each artist’s practice. Neither is the payment document.',['10.1']],
     ['a9','a16','possible-access','inferred','The Met describes Mantegna studying sculpture in Padua. The marble David shown here is a Florentine comparison. The opportunity in Padua concerns different sculptures.',['padua']],
     ['a2','a10','influence','inferred','The National Gallery traces the use of light to model bodies back to Giotto. The resemblance concerns a way of painting, across a gap of several generations.',['10.0']],

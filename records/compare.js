@@ -52,6 +52,8 @@ const WorkComparison = (() => {
 
   // Reviewed object extents, in cm. Never authorise a photograph with these rows.
   const extents={
+    "169_1":[35.2,87.3,"Met’s joined sheets, excluding photographic surround","https://www.metmuseum.org/art/collection/search/375772"],
+    "169_2":[34.7,68.2,"Met’s sheet measurement","https://www.metmuseum.org/art/collection/search/422765"],
     "0_4":[433, 390, "whole cross", "https://www.santacroceopera.it/en/catalogue-of-works/cimabue-crucifix/"],
     "1_10":[43, 44, "individual scene", "https://www.wga.hu/html_m/d/duccio/maesta/predel_f/pre_f_6.html"],
     "3_6":[49.5, 35.1, "catalogued work", "https://artsandculture.google.com/asset/christ-discovered-in-the-temple-simone-martini/DgFG2qsd4s1h7A?hl=en"],
