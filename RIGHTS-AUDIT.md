@@ -136,3 +136,7 @@ Q09f · Baldung 136_4, https://www.metmuseum.org/art/collection/search/416796 ·
 ### P1600-Q10b · Sforza Hours
 
 [British Library Add MS 34294](https://searcharchives.bl.uk/catalog/032-002025331), Gerard Horenbout and workshop. Both [147_1, f. 61r](https://commons.wikimedia.org/?curid=32356557) and [147_2, f. 12v](https://commons.wikimedia.org/?curid=32355733) name British Library Images Online. Unmodified Commons files 579 × 750 and 530 × 750, flat reproductions marked public domain there. Library digitisation unavailable at check. Compared both images with folio descriptions. Use the library’s campaign range and retain the qualification on workshop labour.
+
+### P1600-Q10c · Henry FitzRoy
+
+[148_1](https://commons.wikimedia.org/?curid=2910153), 567 × 550, unaltered. Commons marks this flat reproduction public domain and cites Marilee Cody. Follow the [Royal Collection record](https://www.rct.uk/collection/420019/henry-fitzroy-duke-of-richmond-and-somerset-1519-1536) over the uploader’s erroneous Henry VII, and use the collection’s dating. Cap, dress and both inscriptions checked. Royal Collection photographs in Saltmarsh remain link-only. The lettering and red mount in Commons 2910070 cannot safely illustrate either Royal Collection portrait of Henry VIII.
