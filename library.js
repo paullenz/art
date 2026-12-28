@@ -453,13 +453,18 @@ const library={
     "#A German painter in a city of foreigners",
     "Bruges offered an immigrant painter a remarkable clientele. Agents of foreign companies needed credit, trusted intermediaries and ways of remaining present in places from which they were absent. Their portraits could travel. So could the images of the saints they particularly honoured.",
     "#What has gone missing between husband and wife?",
-    "Place Tommaso Portinari at the left of Maria Baroncelli. Their hands are joined in prayer. Neither looks at the other. The two panels probably once closed over a central devotional image. The richly dressed young woman with the extraordinary translucent veil is therefore both the subject of a portrait and a participant in an act of worship.",
-    "Now turn to the great altarpiece the couple commissioned from Hugo van der Goes. Children have entered the family picture. Patron saints tower over them. What in the smaller works could be an intensely private exercise becomes a permanent public statement about the family in Florence.",
+    "Set Tommaso on the left and Maria on the right. Each presses their own hands together. The prayers converge in a space we have lost, probably occupied by a central devotional image. The Met’s X-rays give us a second arrangement to consider. Maria’s high headdress originally rose more steeply. When Memling tilted it towards the upper right corner he brought the veil down over the painted frame. Follow the sheer stuff where it crosses the moulding. Maria now comes forward at the very point furthest from the probable object of her devotion.",
+    "^r6Met",
+    "A reconstruction could put the lost centre back between these two oak panels. It would still have to decide how to represent the effect of two figures leaning out into the room. The darkening of Tommaso’s sleeve has made a once reciprocal gesture very much easier to see on Maria’s side. This matters when we try to decide which of the two people the painter wanted us to notice first.",
     "#A hospital with its own collection",
     "The brothers and sisters of Saint John’s Hospital in Bruges commissioned a splendid altarpiece, completed in 1479. Its two Johns, Baptist and Evangelist, offer different kinds of witness. On one wing a head is being delivered on a dish. On the other an old man on Patmos sees the end of the world.",
     "Ten years later the hospital received the shrine of Saint Ursula. The little building houses relics. Its walls tell of a journey and martyrdom in scenes on a scale that encourages us to lean in. The legend that Memling worked for the hospital in gratitude for treatment as a wounded soldier provides an attractive motive. The institution’s long record of ambitious patronage provides a rather better explanation."
    ],
    "refs": [
+    "r6Ward",
+    "r6Jan",
+    "r6Moreel",
+    "r6Met",
     "19.0",
     "19.1",
     "19.2",
@@ -471,12 +476,16 @@ const library={
   "a20": {
    "lines": [
     "#Two ways of reaching Italy",
-    "In Ghent, Joos van Wassenhove stood surety for Hugo when he entered the guild. Joos later worked in Italy, where he is generally identified with the painter called Justus of Ghent at Urbino. One colleague crossed the Alps in person. Hugo’s most consequential journey to Italy was made by three large pieces of painted furniture.",
+    "One of Hugo’s Ghent colleagues, Joos van Wassenhove, is generally identified with the painter known in Italy as Justus of Ghent. Joos worked at Urbino. Hugo reached a Florentine audience through a commission placed from Bruges by Tommaso Portinari. One painter could have watched people approach his work in Italy. The other was dead by the time the panels arrived.",
+    "^48.0",
     "#Two scales of attention",
+    "!20_4",
     "On the near side of the Nativity, flowers stand in a glass and a decorated ceramic vessel. Behind them a sheaf of wheat lies on the ground. In front of this picture the priest would handle bread during Mass. You do not need a dictionary of flower symbolism to see how effectively a bundle of grain can join the activity in the church to the body of the child.",
-    "Behind the angels, the shepherds have arrived at different stages of comprehension. One still seems to be finding a place from which to see. In Florence, look at the shepherds in Ghirlandaio’s 1485 Adoration in the Sassetti Chapel. The interval between the arrival of the Portinari panels and this response is remarkably short. The suggestion of influence rests on a visible resemblance, a route of access and a workable date."
+    "The Uffizi points to a remarkable licence taken with the scale of the shepherds. These men, so emphatically marked by their work and clothes, are big enough to hold their own beside the holy figures. Find the kneeling banker on the left wing. Had Hugo applied the same measure to the man who paid for the painting, where would the top of his head have come? The difference makes the shepherds’ early admission to the presence of the child a privilege we can see from the back of a church.",
+    "^20.5"
    ],
    "refs": [
+    "r6Death",
     "20.0",
     "20.1",
     "20.5",
@@ -1451,6 +1460,13 @@ const library={
   }
  ],
  "sources": {
+  "r6Jan": ["Getty ULAN 500005611 · Jan van Mimnelinghe, 30 January 1465", "https://www.getty.edu/vow/ULANFullDisplay?find=500005611&nation=&prev_page=1&role=&subjectid=500005611"],
+  "r6Ward": ["University of Leeds · Bruges guardianship record, Wezengoederen f. 199v, discussion and document 26", "https://etheses.whiterose.ac.uk/id/eprint/21064/1/533469_vol.1.pdf#page=206"],
+  "r6River": ["Uffizi · Route via Pisa and arrival on 28 May 1483", "https://www.uffizi.it/en/online-exhibitions/nativity-2018"],
+  "r6Lane": ["Barbara Lane · The Patron and the Pirate, The Art Bulletin, 1991, abstract", "https://www.tandfonline.com/doi/abs/10.1080/00043079.1991.10786782"],
+  "r6Death": ["Musea Brugge · Death of the Virgin, 0000.GRO0204.I, dating and conservation", "https://collectie.museabrugge.be/en/collection/work/id/0000_gro0204_i"],
+  "r6Met": ["Metropolitan Museum of Art · Looking to Connect, p. 16, changes to the Portinari portraits", "https://resources.metmuseum.org/resources/metpublications/pdf/Looking_to_Connect_with_European_Paintings_Visual_Approaches_for_Teaching_in_the_Galleries.pdf#page=16"],
+  "r6Moreel": ["Musea Brugge · Moreel triptych, 1484, family and landscape", "https://closertomemling.be/en/moreel-triptych"],
   "r6Legacy": ["Lorenzo Pericolo · Incorporating the Middle Ages, architecture and the bequest, notes 16–18", "https://warwick.ac.uk/fac/arts/ren/jhu/summerschool2019/reading/incorporating.pdf"],
   "r6Allegory": ["Uffizi · Holy Allegory, competing identifications", "https://www.uffizi.it/en/artworks/holy-allegory"],
   "r6Christ": ["Kimbell Art Museum · Christ Blessing, AP 1967.07", "https://kimbellart.org/collection/ap-196707"],
