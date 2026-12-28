@@ -70,6 +70,8 @@ The difficulty is in the timber. A strip added across the top has muddled the co
 London assigns the picture to a follower. That cautious term allows us to study the attraction of a Tournai manner without insisting on a place for this particular painter in the master’s house. It would be especially unfortunate to recruit him to the workshop on the strength of a detail for which a much later craftsman may have been responsible.
 ^north9_q47`)
 extend(135,{
+  "r9SchongauerNG": ["National Gallery · Schongauer, Colmar panel and Breisach wall painting", "https://www.nationalgallery.org.uk/artists/martin-schongauer"],
+  "r9SchongauerLouvre": ["Louvre · Martin Schongauer, workshop, dated panel and exhibition documentation", "https://presse.louvre.fr/martin-schongauer-en/?lang=en"],
   "north9_s135": [
     "Metropolitan Museum of Art Bulletin · May 1971, Schongauer",
     "https://resources.metmuseum.org/resources/metpublications/pdf/The_Metropolitan_Museum_of_Art_Bulletin_v_29_no_9_May_1971.pdf#page=29"
@@ -85,7 +87,9 @@ extend(135,{
 },`#A student in Leipzig
 In 1465 the name of Martin Schongauer turns up in the records of Leipzig University. The entry is especially interesting in a family whose livelihoods were so closely tied to precious metal. Caspar had moved from Augsburg to Colmar, where he was already a citizen and a member of the council in 1445. One of Martin’s brothers followed their father into goldsmithing. Another dealt in silver. For Martin there was at least the possibility of a very different kind of education.
 ^north9_s135
-It would be useful to know how long he stayed and what he read. A university entry cannot supply either answer. During the 1470s and 1480s he reappears in a much less glamorous series of records, the Colmar tax rolls. Between them these documents put a young man in two places. Virtually the entire process by which he became a master of the engraved line falls through the gap.
+The register establishes a place in 1465, while the Colmar tax rolls bring Schongauer back into view as an adult. Little securely dates what happened in between. The National Gallery connects his fully developed practice with the Rose Bower at Colmar, dated 1473 on the back. In 2026 the Louvre brought it together with other panels, drawings and engravings and described it as his only dated panel. The firm date belongs to an ambitious painted work, so it can anchor a discussion of his career without supplying a date for an engraving of related foliage. The two crafts demanded different choices about how to separate a pale figure from closely packed plants.
+^r9SchongauerNG
+^r9SchongauerLouvre
 ^north9_s135
 #Who bought a paper bishop’s staff?
 The Crozier offers a glimpse of what his brothers could have contributed to a conversation about a print. A dealer might ask how much of the elaborate head of the staff would have to be solid. A goldsmith would want to know how to approach its recesses with a tool. A painter about to put a crozier in the hand of a bishop had a different problem. How much detail could he afford to sacrifice before the openwork began to look like a shapeless lump?
@@ -97,6 +101,8 @@ Schongauer took care to sign his engravings with his initials. He supplied no da
 A colleague making a copy can sometimes help. Washington dates Israhel van Meckenem’s version of the Death of the Virgin after Schongauer to about 1480–90. What we gain here is a limit, as elastic as the dating of the copy itself. A design had to exist before another engraver could repeat it. The particular impression of Schongauer’s plate that we happen to be looking at today could perfectly well have been pulled after Meckenem made his own. A chronology of inventions and a chronology of pieces of paper can run in opposite directions.
 ^north9_q135`)
 extend(137,{
+  "r9BurgkAIC": ["Art Institute of Chicago · Museum Studies, the three-block Lovers, state 1b", "https://www.artic.edu/files/3135a330-4071-4e25-807b-56f6cb682973/AIC_MuseumStudies_30-1_UPDF.pdf#page=74"],
+  "r9BurgkCleveland": ["Cleveland Museum of Art · Lovers Surprised by Death, three blocks and Venetian setting", "https://www.clevelandart.org/art/1952.533"],
   "north9_s137": [
     "The Met · The Print in the North, Spring 1997",
     "https://resources.metmuseum.org/resources/metpublications/pdf/The_Print_in_the_North_The_Age_of_Albrecht_Durer_and_Lucas_van_Leyden_The_Metropolitan_Museum_of_Art_Bulletin_v_54_no_4_Spring_1997.pdf#page=49"
@@ -116,7 +122,9 @@ The drawings for the woodcuts came later. The Metropolitan Museum places the mai
 #Three kinds of author on a cart
 Take the Cart with Horn Musicians out of the line for a moment. The Met gives the sheet three credits. Burgkmair is the artist, Jost de Negker the engraver and Treitz-Sauerwein the author. Where in the image would one go looking for the contribution of the man who wrote? The very decision that this group of performers deserved a vehicle and a place among the emperor’s achievements belongs to the sort of question a programme can settle in advance.
 ^north9_q137
-A programme could require horns without determining how many overlapping curves a spectator could disentangle. A draughtsman could bring two outlines almost together. The man cutting away the wood had to judge how much material to leave standing between them if both were to print. The narrower the gap, the more important that last decision became. Read the catalogue backwards, from the impression to the cutter to the designer to the secretary, and the individual responsibilities become easier to see.
+A programme could require horns without determining how many overlapping curves a spectator might read together. The light opening at the end of each instrument needs to be distinguished both from the one next to it and from the hands of the players. Burgkmair and the cutters faced a related challenge in Lovers Surprised by Death, where lighter printed shapes help describe an edge even in the absence of an outline. Cleveland and Chicago both emphasise the three blocks in that print. Their records focus on the technical division of work and allow for a specific question about collaboration, since some of the forms needed the tone blocks and could not be recovered from the line design alone.
+^r9BurgkCleveland
+^r9BurgkAIC
 A sheet measuring about thirty by forty-four centimetres had to hold its own at reading distance and keep its place in a much longer band. The height of an axle and the patch of unprinted paper in front of a moving figure become matters of common concern. Too much space at successive joins and the march breaks up into isolated demonstrations. Too little and one cart threatens to run down the people ahead.
 ^north9_q137
 #Seven years without the patron
@@ -125,6 +133,7 @@ The emperor died in 1519 with the enterprise incomplete. The first edition appea
 The survival of the blocks creates a trap for the biographer. The Met also catalogues a much later set of restrikes. Such sheets can preserve the shape of an invention made during Burgkmair’s lifetime. Their paper and ink tell us about another occasion altogether. To reconstruct what the artist could have shown Maximilian, the crucial interval is the short one between the making of the designs and the death of the man who had dictated the spectacle.
 ^north9_b9max`)
 extend(136,{
+  "r9Freiburg": ["Virtual Museum of Nuremberg Art · Freiburg high altar and artist’s inscription", "https://www.nuremberg.museum/projects/show/2419-hochaltar"],
   "north9_r136": [
     "Mariela Bargueño · The Macabre in the Work of Hans Baldung Grien",
     "https://www.museothyssen.org/sites/default/files/document/2023-03/Ventanas6_eng_Bargue%C3%B1o_Grien.pdf#page=1"
@@ -137,7 +146,8 @@ extend(136,{
 A workshop full of young men called Hans would have had a practical use for nicknames. This is one proposed explanation for the name Grien that attached itself to Baldung during his years with Dürer. Another connects it with the colour green. Mariela Bargueño collects the competing explanations and points to something we can date much more confidently. In 1510 a G took its place in the monogram HBG. Whatever the original joke or convenience, Baldung had made it part of the mark by which a customer could recognise his work.
 ^north9_r136
 Bargueño also credits him with responsibility for the workshop during Dürer’s second Italian journey, begun in 1505. That is a considerable claim about a man barely out of his teens. If accepted, it changes the character of the education he received in Nuremberg. The person left in charge has to judge what can safely go out of the door in the master’s absence. A gifted assistant can learn a great deal from being asked to correct the work of somebody else.
-A call to Halle in 1507 to paint a Saint Sebastian altarpiece gave him responsibility for a substantial undertaking in his own right. In Strasbourg his marriage connected him with a merchant household. His brother Caspar’s career had taken him through teaching at Freiburg to the law and the imperial courts. The contrast between the brothers is less absolute than the usual story of the artist breaking with family tradition suggests. Both built careers that required other people to trust their judgement at a distance from home.
+The 1507 Saint Sebastian altarpiece in Halle offers a different witness to Baldung’s career from the little printed martyr of 1512. It precedes his Strasbourg marriage and early independent commissions. In Freiburg Baldung used Grien in the Latin inscription on the back of the predella. The form puts a nickname familiar from the monogram into a public statement of authorship, in proximity to the four named administrators. It establishes the name Baldung used by the time of the commission. The reason people in Dürer’s workshop first called him Grien remains uncertain.
+^r9Freiburg
 ^north9_r136
 #The problem of finding a customer for a face
 In the upper left of a small mystery in Madrid, the Portrait of a Lady, the monogram survives beside a date of which only three numerals can be read. The museum tentatively places it around 1530. An older identification made the woman a princess of Baden-Durlach. That would give the mature painter an attractive entry in a list of court connections. There are good reasons to hesitate before making it.
