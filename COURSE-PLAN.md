@@ -8,6 +8,8 @@ Paul has put expansion on hold. This order supersedes every older queue, growth 
 
 Write a sourced critical biography that stands on its own. Aim for 2,000–3,000 original prose words where evidence permits, more for major figures. Below 1,500 requires recorded evidence limits and substantive editorial review. Exclude exercises, headings, captions, references, shared essays and separate studies. Cover background, training, livelihood, turning points, patrons, collaborators, pupils and artistic development as evidence allows. Analyse two specific works where possible. Link relevant makers and context. Distinguish records, inferences, disputes and unknowns. For sparse lives use workshop evidence and attribution debates. Never invent, pad or exclude a maker. Apply this standard to future additions too.
 
+- Active claim · R3 remaining object records, prompts and rights checks · run fb38731d-dd58-8326-994c-b4fd7a93c9ed · started 2026-12-28T16:40:10.396363Z · parent 638c13d
+
 ### Repair sequence and acceptance checks
 
 1. **R1 · Biographies.** Recount the existing chapters. The review at 8a04405 flagged 20 and Q14 added five. Start with Pedro Berruguete through Francisco Henriques (a159–163), then Lescot through Abraham Smith (a164–168), then a143–145 and a147–158. Check all 102 for missed short entries. Record before/after prose counts, claims checked, sources, works discussed and any justified exceptions per revision. Check the other profiles for repeated arguments and weak sourcing in R2.
