@@ -75,8 +75,9 @@ const library={
     "Simone shows Louis in his episcopal vestments. Angels crown the saint while he places another crown on the head of his much smaller brother. The resulting chain of authority runs from heaven to the man who actually governs Naples. Beneath the splendour of the robes there is a Franciscan habit. Renunciation is the mechanism by which the family obtains both a saint and a king.",
     "#A book and an exasperated mother",
     "!3_6",
-    "In Avignon, where the papacy had drawn a remarkably international community into southern France, Simone knew Petrarch. A frontispiece for the poet’s manuscript of Virgil survives. The portrait of Laura celebrated in Petrarch’s verse does not. Literature can preserve the fame of a picture while leaving us unable to say what it looked like.",
-    "In the signed panel of 1342 now in Liverpool, Joseph presents the missing twelve-year-old Christ to Mary. She has a book again. Look back at the girl receiving Gabriel’s message nine years earlier. Now the child has folded his arms and seems disinclined to explain himself. Very few pictures make the practical difficulties of bringing up the Son of God quite so immediate."
+    "The small picture now in Liverpool asks us to read two lines of Latin at very different distances from the action. The words along the lower edge of the frame give Simone’s name, his city and the year 1342. Siena could still identify the painter to a buyer long after his move to Avignon. The other text lies inside the gold border, on the pages of a book tilted towards us. Here Mary asks her son why he has treated his parents this way. The painter who had made an angel’s greeting travel through the air in Siena has found a place for a mother’s question where the child need never see it.",
+    "^r19Walker",
+    "Joseph has brought the twelve-year-old back within reach. Look at the difference in height between Mary’s upturned palm and the hand Joseph extends above it. The two palms face upwards, one directly above the other. Neither adult points an accusing finger. Christ has folded his arms across his chest. We can read resistance into that gesture, though the painted child might equally be waiting for the adults to finish. The distance left between the hands makes the silence last."
    ],
    "refs": [
     "90.2",
@@ -666,7 +667,7 @@ const library={
    "#Which names can we trust?",
     "!3_1",
     "At the altar of Ansanus a patron of the city has risen to his feet. Look beyond Gabriel’s wing to the young man with a banner. Black and white, the colours of Siena, fit into the narrow space allotted to him. His companion on the other side of the Annunciation ought to be even easier to name. There is an inscription at her feet.",
-   "The Uffizi rejects the identification as Judith supplied by this lettering. It offers two possibilities for the martyr, Maxima and Margaret. You can see the uncertainty at work even in the museum’s English catalogue, where the two names occupy different headings. If we work backwards from a confident modern title to a story about why the city honoured that particular woman we risk explaining a choice the customer never made.",
+   "The lettering calls her Judith. The Uffizi rejects that name and leaves open a choice between Maxima and Margaret. Now set the proposed names aside and try to reconstruct the dedication of the altar. The banner would carry you as far as Siena. To single out Ansanus among the four protectors you would want to know where the panel stood and which saint was honoured there. The dedication helps identify the figure. Using that identification in turn to prove the original location would make a single piece of evidence do the work of two.",
    "^r3Ann",
    "Compare the inscription naming Simone Martini and Lippo Memmi. The Uffizi accepts that one as original. What exactly have we gained? We have two men prepared to put their names to a work in 1333. The two shared a shop and were related by marriage. We have no dividing line running down the panel telling us where one laid down a brush and the other picked it up. The usual judgement that Simone was responsible for most of the invention and execution depends on the assessment of his work elsewhere. The easiest names to read can be the hardest to distribute over the surface.",
    "^r3Ann",
@@ -2001,6 +2002,7 @@ const library={
    "Duccio di Buoninsegna - Madonna and Child - The Metropolitan Museum of Art",
    "https://www.metmuseum.org/art/collection/search/438754?searchField=ArtistCulture"
   ],
+  "r19Walker": ["Walker Art Gallery · Christ Discovered in the Temple, book and frame inscriptions","https://artsandculture.google.com/asset/christ-discovered-in-the-temple-simone-martini/DgFG2qsd4s1h7A?hl=en"],
   "r3Ann":["Uffizi · Martini and Memmi, inscriptions and possible identities","https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus"],"r3Pres":["Uffizi · Ambrogio Lorenzetti and the chapel of San Crescenzio","https://www.uffizi.it/en/artworks/presentation-at-the-temple"],"r3Hook":["Judith Hook · Siena, pp. 84–85, reading the council chamber","https://archlib.njit.edu/sites/archlib/files/lcms/docs/2004-summer-soa-siena-reader-partII.pdf#page=44"],
   "t3study0": [
    "Buon Governo | Visit Siena Official",
