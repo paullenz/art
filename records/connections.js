@@ -12,6 +12,7 @@ const ConnectionPaths = (() => {
   }
   const evidence = {documented:'Documented',observed:'Observed',inferred:'Inferred',disputed:'Disputed'}
   const extra = {
+    holAges:['National Gallery · The two age inscriptions, p. 3','https://www.nationalgallery.org.uk/media/31357/notes_holbein-ambassadors.pdf#page=3'],
     casciaTriptych:['Museo Masaccio · The San Giovenale Triptych','https://www.museomasaccio.it/en/the-triptych/'],
     marcoLoggia:['Museo di San Marco · Antonio Paolucci on the Annunciation','https://museodisanmarco.blog/2024/02/06/san-marco-impareggiabile-luogo-dello-spirito-il-museo-e-lannunciazione-di-beato-angelico-nelle-parole-di-antonio-paolucci/'],
     competitionRelief:['Museo Nazionale del Bargello · Brunelleschi and Ghiberti competition reliefs','https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900287016'],
@@ -31,6 +32,8 @@ const ConnectionPaths = (() => {
     room:['National Gallery · NG186','https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait']
   }
   const reviews=[
+    ['a148','a44','training','inferred','Van Mander names a Master Lucas as Holbein’s teacher in illumination. Saltmarsh identifies him with Horenbout. Both painters found ingenious places for the sitters’ ages. Look for gold on blue, a dagger sheath and the edge of a book. The panel in oils cannot tell us how he learnt to prepare vellum.',['cat148_4','cat148_1','holAmb','holAges']],
+    ['a149','a150','possible-access','inferred','The payment in 1551 names George Teerlinc and states the purpose of the journey with his wife. Saltmarsh asks whether Susanna might have had similar access to Mary. No comparable order for her is known here. The Elizabeth shown below is catalogued as British School and cannot document the 1551 commission.',['cat149_0','cat150_2']],
     ['a52','a10','teaching-comparison','observed','The Cascia museum traces the floor lines to a point at Mary’s neck. In the later panel, look to either side of her neck for the ends of Anne’s sleeves. A construction in depth and an embrace can both direct attention to the same place.',['casciaTriptych','cat52_1']],
     ['a53','a11','visual-analogy','observed','An oblique band of shade cuts across the rear wall above the throne at Santa Lucia. In the San Marco fresco the slender column between Gabriel and Mary changes gradually from light to dark. Compare the cast shadow with the shading that makes a shaft look round.',['cat53_1','marcoLoggia']],
     ['a45','a17','training','documented','The National Gallery identifies Filippo as Botticelli’s master. The fringe of fine hair against Mary’s forehead and the loose strands of the woman beside the blue wind in Primavera pose different problems. The apprenticeship alone cannot tell us how Botticelli learnt to paint hair in motion.',['17.0','cat45_1','study11_f17']],
