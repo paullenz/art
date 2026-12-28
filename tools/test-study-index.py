@@ -45,7 +45,13 @@ with sync_playwright() as pw:
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.route('**/*', serve)
         if legacy:
-            page.route('**/records/gallery-index.js*',lambda r:r.fulfill(path=root/'research/gallery-routes.js'))
+            # Restore the complete editorial scripts in the generated order.
+            def original(route):
+                path=root/route.request.url[len(base):].split('?')[0]
+                names=path.read_text().splitlines()[0].split(' from ')[1].split()
+                scripts=[(root/'research'/(name+'.js')).read_text() for name in names]
+                route.fulfill(body='\n;\n'.join(scripts),content_type='text/javascript')
+            page.route('**/records/guides-*.js*',original)
         page.goto(base+'#gallery',wait_until='domcontentloaded')
         return page
     canonical = open_page(True)
@@ -54,7 +60,7 @@ with sync_playwright() as pw:
     canonical.wait_for_load_state('networkidle')
     canonical.close()
     p = open_page(False)
-    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 135
+    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 252
     p.route('**/records/study-*.json',lambda r:r.abort(),times=1)
     p.evaluate("location.hash='12_1'")
     p.get_by_role('button',name='Try again',exact=True).focus()

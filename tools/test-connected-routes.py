@@ -57,8 +57,17 @@ def exercise(browser, width):
     go('compare/12_1/12_10')
     page.locator('[data-scale]').click()
     assert 'mirror' in page.locator('#physicalScale').inner_text()
-    assert not page.locator('.sizeChart').count()
+    assert page.locator('.sizeChart').count()
 
+    assert page.locator('.sizeChart rect[stroke-dasharray]').count()==1
+    assert 'Estimate' in page.locator('#physicalScale').inner_text()
+    for pair,word in [('0_1/2_10','384'),('7_4/8_8','surround'),('3_1/11_1','Disputed'),
+                      ('10_7/12_1','667'),('9_8/9_1','height only'),('21_6/21_7','source only')]:
+        go('compare/'+pair)
+        page.locator('[data-scale]').click()
+        assert word in page.locator('#physicalScale').inner_text()
+        assert page.locator('.sizeChart').count()==int(pair!='21_6/21_7')
+        fit()
     go('ideas')
     page.locator('.mirrorPath a').first.click()
     links = page.locator('.mirrorStops h2 a')
