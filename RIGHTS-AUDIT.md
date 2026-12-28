@@ -177,3 +177,6 @@ The later technical comparison on Oliver’s page links to [Fitzwilliam 3868, fi
 
 ### P1600-Q13b · San Francisco, Valladolid
 160_1 [Burial](https://commons.wikimedia.org/?curid=10878652) and 160_3 [Anthony](https://commons.wikimedia.org/?curid=10886406), Rodelar [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). 160_2 [Joseph](https://commons.wikimedia.org/?curid=59989953), José Luis Filpo Cabana [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All three 500 px Wikimedia Commons resizes of credited photographs, licences retained. Checked photographs against Museo Nacional de Escultura A25conjunto and CE0395. Two views of one group and one independent statue.
+
+### P1600-Q13c · Two cathedral towns
+Wikimedia Commons public-domain reproductions of paintings. 161_1 [Magi](https://commons.wikimedia.org/?curid=10112103) via University of Coimbra and 161_2 [Annunciation](https://commons.wikimedia.org/?curid=2273289) via Pintura Portuguesa at 500 px. 161_3 [Peter](https://commons.wikimedia.org/?curid=1216087) via See of Viseu, 960 px detail. Inspected against Viseu and Lamego museum descriptions. Link to the complete Peter for the predella. Do not substitute the older WGA photograph with a different assembly. Workshop attribution on 161_1, excluded from single-artist quiz.
