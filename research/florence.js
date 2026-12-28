@@ -28,6 +28,14 @@
     "National Gallery · Portrait of a Girl, NG1230",
     "https://www.nationalgallery.org.uk/paintings/workshop-of-domenico-ghirlandaio-portrait-of-a-girl"
   ],
+  "q4mi": [
+    "Vatican Museums · The Miraculous Draught of Fishes",
+    "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/mostre/2024/33_raffaello_pesca_miracolosa_en.pdf#page=1"
+  ],
+  "q4mir": [
+    "V&A · The story of the Raphael Cartoons",
+    "https://www.vam.ac.uk/articles/story-of-the-raphael-cartoons"
+  ],
   "q4tob": [
     "National Gallery · Tobias and the Angel, NG781",
     "https://www.nationalgallery.org.uk/paintings/workshop-of-andrea-del-verrocchio-tobias-and-the-angel"
@@ -35,6 +43,18 @@
   "q4va": [
     "V&A · The Fontignano fresco and its reception",
     "https://www.vam.ac.uk/articles/perugino-and-his-rediscovery-by-the-pre-raphaelites"
+  ],
+  "q4vamg": [
+    "V&A · Raphael Court",
+    "https://www.vam.ac.uk/collections/raphael-cartoons"
+  ],
+  "q4van": [
+    "V&A · Colour, relief and infrared viewer",
+    "https://www.vam.ac.uk/articles/explore-the-raphael-cartoons"
+  ],
+  "q4vatic": [
+    "Vatican Museums · Saint Paul Preaching at Athens",
+    "https://www.museivaticani.va/content/museivaticani-mobile/en/eventi-e-novita/iniziative/mostre/2026/predica-san-paolo-atene.html"
   ]
 })
  extend("a23",`#Two left hands and a fish
@@ -74,4 +94,31 @@ The Gallery compares the costume and hair with a portrait identified as Selvaggi
 ^q4gha
 !25_2
 Giovanna’s profile in Madrid makes a useful control. Follow the narrow strip between the front of the throat and the far edge of the dress. Turn the head towards us by the small amount the London painter has allowed and the task of joining head to body changes considerably. A shop that could offer either view possessed a rather more interesting stock of alternatives than a wardrobe of fashionable sleeves.`)
+ extend("t23",`#Seven places at a first performance
+There is a trap in the date at the beginning of this chapter. We have returned several times to the day after Christmas in 1519. We have also looked at the Death of Ananias. Put the two together and you will have hung a picture in the Sistine Chapel before it arrived.
+According to the V&A’s account only seven of the ten tapestries were ready for that first display. Ananias, Paul in Prison and the Sacrifice at Lystra had arrived by December 1521. We know enough to exclude three scenes from our reconstruction and considerably less about the order of the other seven. A history of composition usually asks what would happen if an artist moved a figure a little to the right. In a room furnished with hangings somebody with a quite different job could change a neighbour, a sequence of events and the amount of daylight falling on a face.
+^q4mir
+Try hanging the catch of fish beside Paul preaching in Athens. The fishermen bend almost to the water. The preacher raises both arms. A visitor who turned from one to the other could follow a tremendous change in altitude without looking any higher up the wall. One form of apostolic authority grows out of the experience of physical work. The other demands an audience able to stand quite still and follow an argument.
+There is evidence for just such a neighbourhood. The print by Étienne Dupérac reproduced by the V&A places the two together in 1578, with Paul nearer the altar. By then the wall towards which he stood had acquired the Last Judgement. The date matters. The print gives an arrangement worth trying, with the considerable advantage that we can specify some of the other things in view. To move that arrangement back to 1519 one would have to carry it across a transformation of the room.
+^q4mir
+#What could go wrong between a drawing and a loom?
+The word cartoon encourages the idea of a first thought, rapidly set down. At the scale of these sheets quite a lot of the business of invention consists of making a decision survive a journey. Choose a fold beside a knee in the London design. If you had to tell a stranger how to make that leg look bent, would you give the stranger its outline, the darkest patch behind it or the light running across its top?
+The V&A and Factum Foundation have made it possible to try this on the surviving paper in three different ways. Colour allows a change of hue to help the modelling. Infrared can reveal a charcoal line underneath. The recording of relief allows us to take account of the unevenness of the object carrying both. A person following a ridge across several limbs may be tracing the subsequent history of the paper with exemplary precision.
+^q4van
+A weaver had to resolve this problem in the other direction. A darkening which a painter could bring about with a gradual change in the brushful of colour had to be achieved by the distribution of threads. Look for the distance at which the individual decisions disappear. It may take a walk across a room to turn an arrangement of local differences into a single broad shoulder. A standard of beauty apparently founded on the authority of the human body was in practice dependent on the reach of the workshop, the size of a room and the eyesight of its occupants.`)
+ extend("t24",`#The man who returned a Raphael
+One of the most useful witnesses to the Sack of Rome is a small winged figure holding up a piece of cloth. Find it near the foot of the narrow border on the left of Saint Paul Preaching at Athens in the Vatican photographs. The hands are spread just far enough apart to let us inspect a shield. Two swords stand beside it. The device is quite different from the one at the top of the same strip.
+^q4vatic
+Here a little heraldry can take us further than a detailed knowledge of the Acts of the Apostles. Leo X’s hanging had reached the Vatican by the end of 1521. It was carried off in 1527. In 1554 Anne de Montmorency, Constable of France, returned it to the pope. Before it went back, the side border was altered. His arms and an inscription made sure that the identity of the man responsible for the return travelled with the gift.
+^q4vatic
+There is a temptation to fill the twenty-seven years between those events with a continuous account of possession. Consider what it would cost in evidence to do that. Someone had to get the hanging out of Rome. A sequence of sales, gifts or exchanges could have put it at the disposal of the constable. A record of the last transfer cannot tell us who performed the first one, how much money changed hands or when the textile crossed a frontier. The impressive public act at the end makes the silence in the middle particularly easy to miss.
+#Which Athens came back?
+The problem is harder than identifying the subject. The large designs had probably remained in Brussels, available for another round of weaving. The V&A records a set produced for the French king François I around 1533. By the time the constable made his gesture it was perfectly possible for two courts to possess a magnificent Paul preaching in Athens. A reference in a list to a Raphael of this subject would be a promising start and a dangerous place to finish.
+^q4mir
+The paper in London supplies another test. Find the standing preacher with his arms raised. In the tapestry Paul stands on the right, his back largely turned to us. Behind his audience a gilded Mars has a helmet and the advantage of a pedestal. The two figures reach much the same height. A perfectly good account of the way an unarmed speaker challenges an armed god could be written from a reversed image. A claim about the route of a particular set of threads through sixteenth-century Europe calls for evidence of a different kind.
+^q4vamg
+^q4vatic
+!28_4
+Return to the other border in this course, under the fishing boats. There an account of Leo’s rise to the papacy has been attached to the beginnings of Peter’s career. The altered border at Athens allows another man to make a claim on papal gratitude many years after Leo was dead. Try writing an inventory entry of sixty words that would enable somebody to recognise the returned hanging among several versions. How many of those words would you spend on Paul?
+^q4mi`)
 })()
