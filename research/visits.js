@@ -103,10 +103,43 @@ const visits=(()=>{
  const when=()=>date()>'2027-01-25'?'Room information is over a month old. Check each museum link before travelling.':'Locations can change. Check the museum links on the day.'
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
+ const studies={
+ tobias:{venue:'National Gallery, London',title:'Two journeys with Tobias',time:30,week:16,body:()=>`
+ <p>Find the two paintings by their inventory numbers. The Gallery listed ${outside('https://www.nationalgallery.org.uk/paintings/workshop-of-andrea-del-verrocchio-tobias-and-the-angel','Tobias and the Angel, NG781')} in Room 60 and ${outside('https://www.nationalgallery.org.uk/paintings/pietro-perugino-the-archangel-raphael-with-tobias','Raphael with Tobias, NG288.3')} in Room 61 when checked on 28 December 2026. Confirm both on the day. If one has moved, do its exercise online and mark the change of evidence in your notes.</p>
+ <h2>Ten minutes with a walking boy</h2>
+ <p>Begin far enough back to see both pairs of feet. Draw a single horizontal line and put four dots on it where the feet would meet the ground. Give a lifted heel a little arrow. Which traveller is setting the pace? Before you move closer, predict which of them is carrying the more valuable thing.</p>
+ <p>Move in until the little container and the fish are equally clear. The boy has been sent to recover a debt. His companion has kept parts of the fish for a cure. Name the first detail that would persuade a customer that the painter had actually handled a fish. Now look for the place where grass shows through the dog. Could a late addition also be a carefully observed one?</p>
+ <h2>Ten minutes with a boy who has stopped</h2>
+ <p>At Perugino’s panel, leave the faces until last. Find a dog using only the lower edge. What would you mistakenly conclude about the artist’s interest in animals if you had no information about the trimming of the panel? Follow the red stockings up to the meeting of two hands and decide whether you would describe this as leading, steadying or presenting.</p>
+ <h2>Ten minutes to change your mind</h2>
+ <p>Use the companions to Perugino’s panel to reconstruct the direction in which a worshipper’s attention might travel. Try the same operation with the workshop picture. Write one sentence about format that you could have written at the gallery entrance and a second that required the walk between rooms.</p>
+ <p>${link('a23','Verrocchio and the repeated hand')} · ${link('a24','Perugino and the Certosa panels')} · ${outside('https://www.nationalgallery.org.uk/technical-bulletin/dunkerton2011','Technical bulletin')}</p>`},
+ cartoons:{venue:'V&A South Kensington, London',title:'From paper in London to thread in Rome',time:35,week:20,body:()=>`
+ <p>Check the ${outside('https://www.vam.ac.uk/collections/raphael-cartoons','V&A display list')} for the Raphael Court. Look for The Miraculous Draught of Fishes, Royal Loans 2. The painted paper in London and ${link('28_4','the Vatican tapestry')} are separate objects. The ${outside('https://www.vam.ac.uk/articles/explore-the-raphael-cartoons','museum viewer')} also supports a complete remote visit.</p>
+ <h2>Eight minutes across the room</h2>
+ <p>With the entire cartoon in sight, name the first person you see. Let your eye get as far as the boats before you read the label. Trace an imaginary line from the head of the kneeling man to the nearest pair of working hands. Note where your eye slows down. What can you already tell about the weight of the catch?</p>
+ <h2>Twelve minutes along the paper</h2>
+ <p>Walk parallel to the surface at a comfortable viewing distance. Look for a line that crosses more than one represented material. A seam can run across water, cloth and a leg without changing direction. If you cannot see one, record the obstruction or the distance. On the museum viewer compare the same patch in colour and in the surface recording. Keep a ridge in the support separate from a dark line in the drawing.</p>
+ <h2>Fifteen minutes with the weavers</h2>
+ <p>Turn to the woven version. Give directions to a friend looking for Peter, using no words for left or right. Check that your directions work in both images. Now add a fifth instruction which will work only in the Vatican, using the band of figures beneath the water. What has that addition done to the identity of the person honoured by the hanging?</p>
+ <p>If the court is closed, use colour, infrared and surface views of one elbow. Which view is least helpful for deciding what the fisherman is doing? ${outside('https://www.vam.ac.uk/articles/story-of-the-raphael-cartoons','How the designs reached Brussels')} · ${link('t23','The High Renaissance')} · ${link('t24','The Sack of Rome')}</p>`}
+ }
+ function studyLink(id){
+  const s=studies[id]
+  return '<p>'+link('visits/'+id,s.title)+' · '+s.venue+' · '+s.time+' minutes</p>'
+ }
+ function studyPage(id){
+  const s=studies[id]
+  main.innerHTML=`<section class="field"><small>${s.venue} · ${s.time} minutes</small><h1>${s.title}</h1>
+  <p>${link('visits','All field guides')} · ${link('course/'+s.week,'Week '+s.week)}</p>
+  <article class="visitStop" data-stop="${id}">${s.body()}
+  <div class="fieldNotes"><div class="row"><label>Visit date<input type="date" data-field="date"></label><label>Evidence<select data-field="mode"><option value="">Choose a source</option><option>Original</option><option>Reproduction</option><option>Mixed</option><option>Not available</option></select></label></div>
+  ${fields(id)}<p class="fieldStatus hint" role="status">Saved in this browser and included in both downloads.</p></div></article>${controls()}</section>`
+ }
  function exportNotes(){
-  return Object.keys(stops).filter(id=>notes[id]&&Object.values(notes[id]).some(Boolean)).map(id=>{
+  return [...Object.keys(stops),...Object.keys(studies)].filter(id=>notes[id]&&Object.values(notes[id]).some(Boolean)).map(id=>{
    const d=notes[id]
-   return [places[city(id)].name,heading(id),d.date,d.mode,...Object.entries(fieldNames).map(([k,name])=>d[k]?name+'\n'+d[k]:'')].filter(Boolean).join('\n\n')
+   return [studies[id]?.venue||places[city(id)].name,studies[id]?.title||heading(id),d.date,d.mode,...Object.entries(fieldNames).map(([k,name])=>d[k]?name+'\n'+d[k]:'')].filter(Boolean).join('\n\n')
   }).join('\n\n———\n\n')
  }
  const save=()=>{
@@ -121,6 +154,7 @@ const visits=(()=>{
   main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
+  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}</div>
   <div class="courseBox"><h2>Two gardens in London</h2>
   <p>Allow 20 minutes for ${link(routeTo('16_2'),'Mantegna’s approaching soldiers')} or 35 for both versions of the Agony in the Garden. The National Gallery lists Mantegna and his brother-in-law Giovanni Bellini in ${outside(ng+'visiting/floorplans/level-2/room-63','Room 63')}. Check the display before travelling. Both pictures can also be studied online.</p>
   <p>For a separate Oxford visit, take the question of light to ${link(routeTo('18_11'),'Jerome’s book at the Ashmolean')}. Save the two observations on their own pages and download them together.</p></div>
@@ -243,7 +277,8 @@ const visits=(()=>{
   ${fields(id)}<p class="fieldStatus hint" role="status">Saved locally as you type. Download a copy before changing devices.</p></div></article>`
  }
  function render(k,mode){
-  if(Object.hasOwn(places,k))routePage(k,mode)
+  if(Object.hasOwn(studies,k))studyPage(k)
+  else if(Object.hasOwn(places,k))routePage(k,mode)
   else index()
   main.querySelectorAll('[data-stop]').forEach(box=>{
    const id=box.dataset.stop
@@ -279,7 +314,8 @@ const visits=(()=>{
  }
  function lesson(n){
   const ids=Object.keys(stops).filter(id=>stops[id].weeks.includes(n))
-  return ids.length?`<details class="courseBox"><summary>Optional gallery visits · ${ids.length} ${ids.length===1?'work':'works'}</summary><div class="visitList">${ids.map(preview).join('')}</div>${link('visits','All Oxford and London routes →')}</details>`:''
+  const nearby=Object.keys(studies).filter(id=>studies[id].week===Number(n)).map(studyLink).join('')
+  return nearby+(ids.length?`<details class="courseBox"><summary>Optional gallery visits · ${ids.length} ${ids.length===1?'work':'works'}</summary><div class="visitList">${ids.map(preview).join('')}</div>${link('visits','All Oxford and London routes →')}</details>`:'')
  }
  function work(id){
   return stops[id]?`<p class="fieldBack">${link(routeTo(id),'Study this work in '+places[city(id)].city+' · '+room(id)+' →')}</p>`:''
