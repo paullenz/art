@@ -6,6 +6,7 @@ function extend(i,refs,text){
  ch.lines=[...text.trim().split('\n').filter(Boolean),...ch.lines]
 }
 extend(83,{
+  "r9ChantillyLab": ["Chantilly and C2RMF · Très Riches Heures examination, 2025 dossier, p. 12", "https://chateaudechantilly.fr/app/uploads/2025/07/2025_DP_TRH_ete_BD_web-2.pdf#page=12"],
   "limMet": [
     "The Met · The artists and the inventory of 1411",
     "https://blog.metmuseum.org/artofillumination/the-artists-herman-paul-and-jean-de-limbourg/"
@@ -54,7 +55,8 @@ In January the Duke of Berry sits with a great fire at his back. Chantilly draws
 The wooden book played on the close resemblance between an object and a representation of it. January makes a comparable joke available to anyone with time to inspect a crowd. The duke owned the sort of thing an artist could reproduce so persuasively that his guests would seem to have walked into it.
 #A harvest that took most of a century
 For a useful corrective to the idea of a uniquely personal court art, open September in the Très Riches Heures. Workers gather grapes below the château of Saumur. Baskets travel on the backs of donkeys. Oxen draw barrels. Overhead the chariot of the sun marks the passage from Virgo to Libra. It takes only a moment to recognise the relationship between the time of year and the work on the ground.
-The Chantilly catalogue divides the making of this apparently continuous world into three campaigns. It places the beginning with the brothers between 1411 and 1416, assigns the castle to Barthélemy d’Eyck around 1446 and the grape harvest to Jean Colombe around 1485. These are the museum’s attributions. The neat division into castle and harvest makes an excellent starting point for looking for seams.
+The Chantilly calendar guide places the beginning of September with the Limbourg brothers, the castle with Barthélemy d’Eyck around 1446, and the grape harvest with Jean Colombe around 1485. The attribution to several campaigns applies to the work on the leaf, including the possibility of an earlier design beneath later paint. The C2RMF report on the manuscript describes underdrawing associated with the brothers on folios painted by successors. Its pigment survey found abundant high-quality lapis lazuli in the sampled folios attributed to the brothers. Neither result permits a confident division of every surface into the hands of Herman, Paul and Jean. A painter making a change years later could be following a prepared drawing, and an expensive blue records access to a material rather than an individual contribution.
+^r9ChantillyLab
 ^limSept
 Begin with the people nearest the castle. At what point does the land they work become the ground on which the building stands? A later painter had to make decisions about the scale of bodies, the incline of a field and the distance over which a cart might travel. Consistency across the leaf could be evidence of how attentively a successor looked at the work he inherited.
 That long interval changes the use we can make of the picture as historical evidence. An illustration captioned simply “French agriculture in the time of the Duke of Berry” would invite us to date the handling of the grapes by the lifetime of the man who commissioned the book. On Chantilly’s account the people doing the picking belong to the last stage of its decoration.

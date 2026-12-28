@@ -145,7 +145,8 @@ Object.assign(library.chapters, {
       "#Two meetings on one piece of metal",
       "!7_4",
       "In the Abraham story, three visitors bring news that Sarah will have a son. Years later Abraham takes that son up a mountain to sacrifice him. The appearance of an angel arrests the killing. Ghiberti has to accommodate the promise of a child and the apparent withdrawal of that promise on the same square of bronze.",
-      "Find the visitors and then the raised arm. The landscape between them has a peculiar responsibility. Walk it with your eyes and the distance between the two incidents becomes the time in which a child could be born and grow into the boy on the altar. The further incident can occupy comparatively little of the surface because a man about to bring down a knife has a very distinctive outline.",
+      "At the left the three visitors confront Abraham below a cluster of trees. The group on the mountain at the upper right appears on a smaller scale and in shallower relief. The Opera’s catalogue and frontal photograph are especially helpful here because the existing site view looks obliquely along the panel. Use the surviving edge and the intervals between the groups to compare the photographs before drawing conclusions about their relative size. The journey across the field is also a passage across the years between the promise of a child and the attempted sacrifice.",
+      "^r9AbrahamOpera",
       "Now look at Filippo Brunelleschi’s competition relief of 1401. The brief there centred on the sacrifice itself and the frame was a lobed quatrefoil. The body of Isaac, the restraining angel and the business of getting the knife to the boy’s throat can occupy a very large share of our attention.",
       "~7_4/8_5",
       "It would be easy to mistake this comparison for the famous contest. The two works here are separated by decades. Ghiberti also made a competition relief. The Abraham scene on the east doors belongs to his subsequent commission of 1425–52, by which time he could ask a spectator to remember the miraculous circumstances of Isaac’s birth at precisely the moment his father was preparing to kill him.",
@@ -177,12 +178,13 @@ Object.assign(library.chapters, {
       "#Which door did you photograph?",
       "!8_4",
       "In 1966 the Arno flooded Florence. Water forced the doors open and six of the ten narrative panels came loose. The Opera del Duomo records that two came from the top, two from the middle and two from below. The catastrophe demonstrated with brutal clarity that what looks like an immense unified surface is an assembly of parts.",
-      "A replacement went onto the Baptistery in 1990. The restored originals went on display in the museum in 2012. The Adam and Eve image here shows a replica. It can answer very good questions about how incidents are arranged. If you want to argue that you have identified the path of a particular fifteenth-century chasing tool, you will need a different photograph.",
+      "A replacement went onto the Baptistery in 1990. The original doors went on display after treatment in 2012. The Opificio’s work addressed deposits and instability in the gilding, and the Opera records the introduction of laser cleaning in 1999. Chicago’s account describes moisture and salts accumulating at cracks and raising portions of the gold layer. A shallow bubble near a cut line can therefore belong to deterioration rather than the shape of Ghiberti’s tool. Compare the original Abraham in the catalogue with the replica of Adam and Eve used here. A cast can transmit relief depth and the arrangement of figures while a photograph of the original is a better witness to the original metal surface and to its subsequent treatment.",
       "^techz41"
     ],
     "refs": [
       "techw20",
       "techw21",
+      "r9AbrahamOpera",
       "techz40",
       "techz41",
       "techs50",
@@ -386,6 +388,7 @@ Object.assign(library.sources, {
     "Art Institute of Chicago · The restored doors",
     "https://archive.artic.edu/ghiberti/overview.html"
   ],
+  "r9AbrahamOpera": ["Opera del Duomo · Abraham relief catalogue and restoration history", "https://catalogo.duomo.firenze.it/operedarte/1324"],
   "techz40": [
     "Opera del Duomo · Where the original panels are today",
     "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8622/lorenzo-ghiberti-porta-del-paradiso-del-battistero-1425-1452"

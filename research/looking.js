@@ -3,8 +3,10 @@ Object.assign(library.chapters, {
   "t11": {
     "lines": [
       "#A skeleton comes back to work",
-      "For a long time it was perfectly possible to look at Masaccio’s Holy Trinity in Florence without hearing from the dead man underneath it. In 1570 a new altar designed by Giorgio Vasari covered the fresco. When the principal scene eventually reappeared, it was taken off the wall and installed elsewhere in Santa Maria Novella. The skeleton stayed behind.",
-      "In 1952 another campaign of work brought the missing figure to light. The two parts could be seen together again. The dead man has something to say to the person standing in front of him. Once, the inscription explains, he was in our present condition. Eventually we shall be in his.",
+      "Vasari’s 1570 altar and Rosary altarpiece, installed under the terms of Camilla Capponi’s will, covered Masaccio’s Trinity. The Italian account of Santa Maria Novella places the upper fresco’s rediscovery and move to the inside of the façade in the nineteenth century. The English page gives the eighteenth century. The specified year of 1861 and the attribution of the operation to the restorer Gaetano Bianchi agree with the Italian chronology. The skeleton remained in the original wall under plaster.",
+      "^r9TrinityItalian",
+      "The modern campaign found the skeleton in 1951 under Ugo Procacci, according to the published restoration account, and brought the two parts back together in 1952. Leonetto Tintori distinguished work done on separate patches of fresh plaster and identified later repainting. Those observations matter if using the architectural edges to recover the painter’s construction. A line recovered from a reproduction may belong to an original painted edge, a retouching or the optical distortion introduced while photographing a high wall.",
+      "^r9TrinityRepair",
       "Try covering the bottom quarter of the picture. What remains is a convincingly deep chapel opening into a solid church wall. Now uncover the tomb. To take in the skeleton you have to look down. To see into the vault above Christ you have to look up. Somewhere between these two operations is a narrow strip of painting on which Masaccio has made provision for the whereabouts of your head.",
       "^looke10",
       "#Three sorts of line in a ceiling",
@@ -16,7 +18,7 @@ Object.assign(library.chapters, {
       "#Why a tiny error matters",
       "Repeat the test with another pair of edges. If the second answer is a little to one side of the first, look at the lengths of the lines you have been measuring. A straight section of painted moulding a few centimetres long is being asked to predict a meeting point a considerable distance away. A hair’s breadth at one end can become a hand’s breadth by the time you get there.",
       "There are also decisions to make about which parts of a moulding correspond. Start on the inside of the near frame of a coffer and finish on the outside of the next one, and you have introduced a small rotation. Repeat that choice on the other side and your two beautifully symmetrical lines may meet in quite the wrong place.",
-      "A band of plausible intersections near the ledge on which the donors kneel is a useful result. It puts a standing visitor’s eye close to the level of the knees of the painted worshippers. The donors look substantial enough to belong to our world, yet they have already gained a little height over us. Above them Mary turns towards the church and opens a hand towards her son. Her gesture crosses a distance that the architecture has just taught us how to feel.",
+      "Look for a cluster of intersections near the ledge where the donors kneel. The point establishes the relation of the painted chapel’s axis and horizon to a spectator facing the wall. Establishing where the spectator stood in the building calls for further evidence about the height of the pavement and access through the church. Santa Maria Novella relates the composition to a doorway opposite and a nearer view from the side aisle. Both are proposed historical viewing positions. Extend the coffers first and then ask which of the architectural observations is independently documented.",
       "^looka00",
       "#The view through a hole in a board",
       "!7_1",
@@ -57,7 +59,9 @@ Object.assign(library.chapters, {
       "^looka12"
     ],
     "refs": [
+      "r9TrinityItalian",
       "looke10",
+      "r9TrinityRepair",
       "looka00",
       "looka11",
       "looke04",
@@ -283,10 +287,12 @@ Object.assign(library.chapters, {
   }
 })
 Object.assign(library.sources, {
+  "r9TrinityItalian": ["Santa Maria Novella · La Trinità del Masaccio, Italian restoration chronology", "https://www.smn.it/it/opere/la-trinita-del-masaccio/"],
   "looke10": [
     "Santa Maria Novella · The mural and its rediscovery",
     "https://www.smn.it/en/artworks/masaccios-holy-trinity/"
   ],
+  "r9TrinityRepair": ["Ilaria Baratta · Masaccio’s Trinity, nineteenth- and twentieth-century treatments", "https://www.finestresullarte.info/en/works-and-artists/a-new-painting-masaccio-s-trinity"],
   "looka00": [
     "Smarthistory · Stand inside Santa Maria Novella",
     "https://smarthistory.org/masaccio-holy-trinity/"
