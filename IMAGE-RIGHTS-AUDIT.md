@@ -44,3 +44,7 @@ Met 470315 and 471993, public-domain flag confirmed, unmodified primaryImageSmal
 ## Holbein family
 
 Städel HM 6–9 and HM 19 use the museum’s public-domain collection images, including the museum’s own highlighting of the outer wings. Five Commons files (Berlin sons, Basel boys, Hermitage portrait and Folger Utopia) each returned Public domain in imageinfo. Source files and museum records are linked separately where available. The Folger sheet is distinct from the Portuguese copy. Original JPEGs and supplied thumbnails kept unchanged.
+
+### R3 correction · 28 December 2026 · Titian, Pietà (30_16)
+
+The [exact Commons file](https://commons.wikimedia.org/wiki/File:Accademia_-_Piet%C3%A0_by_Titian.jpg#Licensing) has separate artwork and photograph sections. The former carries a public-domain mark; the latter identifies a self-photographed image taken 4 November 2016 by Didier Descouens, explicitly licensed CC BY-SA 4.0. The earlier aggregate metadata audit selected the underlying work’s public-domain label. Corrected the site and current gallery register to the photograph licence, with photographer, source, licence link, resizing and same-licence statement. Existing 1280 × 1295 bitmap retained; no new image embedded. 340 early views: 190 public-domain labels, 88 CC0, 62 attribution licences. The dated JSON remains historical evidence of the automated audit, not a current clearance decision. Other Italian notices, 140_1 and 29_12 remain open.
