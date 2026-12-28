@@ -82,6 +82,7 @@ At just under forty-two centimetres high the whole man is shorter than many a ch
  const forsyth=['William H. Forsyth · A Fifteenth-Century Virgin and Child Attributed to Claux de Werve, pp. 41–63','https://resources.metmuseum.org/resources/metpublications/pdf/Fifteenth_Century_Virgin_and_Child_Claux_de_Werve_The_Metropolitan_Museum_Journal_v_21_1986.pdf#page=1']
  const exchange=['Dijon Musées · Archives of the ducal tombs, the tenth replacement mourner, September 2025, pp. 1–2','https://musees.dijon.fr/wp-content/uploads/sites/43/2025/09/CP-10e-pleurant-neogothique.pdf']
  Object.assign(library.sources,{r9Pleurant:["French national museum catalogue · Dijon mourner no. 12, CA 1416", "https://pop.culture.gouv.fr/notice/joconde/01370039501"],q7mary:mary,q7forsyth:forsyth,q7exchange:exchange,q7beard:cm[0]})
+ library.chapters.a142.refs.push('r9Pleurant')
  W['142_4']={id:'142_4',a:142,title:'Virgin and Child, Poligny · attributed to Claus de Werve',year:1417,path:'plates/poligny.jpg',size:[468,624],rights:mary[1],credit:'The Metropolitan Museum of Art, New York · Rogers Fund, 1933 · 33.23 · CC0'}
  A[142].keys.push('142_4')
  objectFiles['142_4']=['c. 1415–19','Limestone with paint and gilding · 135.5 × 104.5 × 68.6 cm','The Metropolitan Museum of Art, New York · 33.23','The Met qualifies both the attribution and the proposal that this was a ducal gift to the Poor Clares.',mary]
