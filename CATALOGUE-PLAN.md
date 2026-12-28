@@ -2,6 +2,8 @@
 
 ## Active priority · Connected biographies and workshop evidence · 28 December 2026
 
+### ACTIVE CLAIM · manual-214019-daf79 · UTC start 2026-12-28T21:40:19Z · Q15f · early Italian family workshops and commissions · base e2049c0
+
 ### Q15e · Gaspar Vaz, Iberian workshops and fifteen evidence reviews · 28 December 2026
 
 Manual run manual-210500-e534 from e534ec2 at 21:05:00 UTC; claim 2c34509. [Staged edition](https://github.com/paullenz/art/commit/c44703b4cf4bb159d7cea1fcd8da40daca3104be) and [activated index](https://github.com/paullenz/art/commit/3593278495ff2ce3d800be0ef630a8f83486cf9b). The published index matched the local activation file byte-for-byte. Live desktop Chrome displayed the new biography, all three studies, three reviewed connections, paired comparison and Week 24 return routes. Claim released.
