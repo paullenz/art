@@ -1,5 +1,7 @@
 # The History of Looking
 
+## Active claim · manual-2217-daf79 · 28 December 2026 22:17 UTC · base 0c4b7e9 · Q15f Valladolid workshops
+
 ## Q15f · Chapter repair and Florentine commissions · 28 December 2026
 
 Manual run manual-2200-daf79, 22:00–22:08 UTC, base 33daa88, claim b613c24. [Rebuilt files and regression test](https://github.com/paullenz/art/commit/83a9b1356320824ed5b3e7ca0cd30f967f7479d5) and [public activation](https://github.com/paullenz/art/commit/455b07b77968739f2ccd12b73f420599cf8c1fca). **Claim released.**
