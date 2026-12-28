@@ -595,11 +595,10 @@ Object.assign(W,{
   "year": 1573,
   "credit": "Public-domain artwork • Wikimedia Commons",
   "file": "The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_%28edited_2%29.jpg",
-  "path": "plates/34_8.jpg",
-  "size": [
-   1500,
-   629
-  ]
+  "external": true,
+  "sourceType": "VIEW AT SOURCE",
+  "rights": "https://commons.wikimedia.org/?curid=89347009",
+  "sourceNote": "Open the source photograph in a separate tab for the study. The museum’s conditions for reuse require separate review."
  },
  "34_7": {
   "id": "34_7",

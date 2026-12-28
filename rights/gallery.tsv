@@ -102,7 +102,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 22_6	https://commons.wikimedia.org/?curid=2835301	Public domain	Public domain	local		
 23_1	https://commons.wikimedia.org/?curid=164302456	Public domain	Public domain	local		
 23_2	https://commons.wikimedia.org/?curid=35354221	CC BY-SA 3.0	CC BY-SA 3.0	local		
-23_3	https://commons.wikimedia.org/?curid=35691561	CC BY-SA 3.0	CC BY-SA 3.0	local	ita-mibac	
+23_3	https://commons.wikimedia.org/?curid=35691561	CC BY-SA 3.0	Source link only	source only	ita-mibac	Notice retained. Institution guidance linked, applicability to this reproduction remains open. https://bargellomusei.it/en/services/
 23_4	https://commons.wikimedia.org/?curid=64674384	CC BY-SA 4.0	CC BY-SA 4.0	local		
 24_1	https://commons.wikimedia.org/?curid=38902703	Public domain	Public domain	local		
 24_2	https://commons.wikimedia.org/?curid=3828491	Public domain	Public domain	local		
@@ -120,7 +120,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 26_3	https://commons.wikimedia.org/?curid=512988	Public domain	Public domain	local		
 26_4	https://commons.wikimedia.org/?curid=15139118	CC BY-SA 3.0	CC BY-SA 3.0	local		explicit request
 26_5	https://commons.wikimedia.org/?curid=43509289	CC BY-SA 4.0	CC BY-SA 4.0	local		
-27_1	https://commons.wikimedia.org/?curid=110947601	CC BY-SA 4.0	CC BY-SA 4.0	local	ita-mibac	
+27_1	https://commons.wikimedia.org/?curid=110947601	CC BY-SA 4.0	Source link only	source only	ita-mibac	Notice retained. Institution guidance linked, applicability to this reproduction remains open. https://www.galleriaaccademiafirenze.it/en/concession/
 27_2	https://commons.wikimedia.org/?curid=3653602	CC BY 2.5	CC BY 2.5	local		
 27_3	https://commons.wikimedia.org/?curid=27931331	CC BY-SA 3.0	CC BY-SA 3.0	local		
 27_4	https://commons.wikimedia.org/?curid=79417962	Public domain	Public domain	local		
@@ -155,7 +155,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 33_4	https://commons.wikimedia.org/?curid=147388996	Public domain	Public domain	local		Gleb Simonov; resized; exact file match; uploader uses Public Domain Mark
 33_13	https://commons.wikimedia.org/?curid=15542295	Public domain	Public domain	local		
 33_2	https://commons.wikimedia.org/?curid=2546059	Public domain	Public domain	local		
-34_8	https://commons.wikimedia.org/?curid=89347009	Public domain	Public domain	local	ita-mibac	
+34_8	https://commons.wikimedia.org/?curid=89347009	Public domain	Source link only	source only	ita-mibac	Notice retained. Institution guidance linked, applicability to this reproduction remains open. https://www.gallerieaccademia.it/en/collections/image-use-request/
 34_7	https://commons.wikimedia.org/?curid=160027	Public domain	Public domain	local		The Yorck Project via Commons; photographer not identified
 34_2	https://commons.wikimedia.org/?curid=13361204	Public domain	Public domain	local		Google Art Project reproduction via Commons; matched to London NG294
 34_4	https://commons.wikimedia.org/?curid=38800978	Public domain	Public domain	local		National Gallery reproduction via Commons; matched to London NG931
@@ -277,7 +277,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 144_2	https://commons.wikimedia.org/?curid=15385634	Public domain	Public domain	local		Web Gallery of Art via Commons, Madrid
 145_1	https://commons.wikimedia.org/?curid=185409147	Public domain	Public domain	local		STAM, Hugo Maertens, Art in Flanders
 145_2	https://commons.wikimedia.org/?curid=185409149	Public domain	Public domain	local		STAM, Hugo Maertens, Art in Flanders
-21_6	https://commons.wikimedia.org/?curid=104294850	Public domain	Public domain	local		Bosch Project via Commons
+21_6	https://boschproject.org/#/artworks/The_Haywain_Prado	BRCP · Prado 2052	Source link only	source only		Former Commons 104294850 withheld. No independent reuse statement verified.
 21_7	https://boschproject.org/#/artworks/The_Haywain_Prado	Bosch Research and Conservation Project · Prado 2052	Source link only	source only		Subscription database and photographer unverified. Former Commons file 23521581 withheld.
 140_4	https://sammlung.staedelmuseum.de/de/werk/auferstehung-christi	Public domain	Public domain	local		Städel Museum, Frankfurt am Main, Dauerleihgabe des Historischen Museums Frankfurt am Main
 136_4	https://www.metmuseum.org/art/collection/search/416796	CC0	CC0	local		The Metropolitan Museum of Art, New York · Purchase, Joseph Pulitzer Bequest, 1917 · 17.50.46

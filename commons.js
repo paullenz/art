@@ -55,7 +55,7 @@ function archiveShell(id,standalone=false){
  </div>
  <div class="row"><span role="status" class="archive-count">Loading catalogue…</span>
  ${a&&!standalone?link('commons/'+a.id,'Open the catalogue →'):''}</div>
- <p class="hint">Records without a verified reuse category remain searchable, but open at the source rather than displaying an image here. Recognized licence labels are not a substitute for an individual rights audit.</p><div class="grid entries"></div><div class="archive-end"></div></div>`
+ <p class="hint">Records with unresolved reuse or attribution questions remain searchable, but open at the source rather than displaying an image here. Recognized licence labels are not a substitute for an individual rights audit.</p><div class="grid entries"></div><div class="archive-end"></div></div>`
 }
 function archivePage(id){
  const a=publishedArtists.find(x=>x.id===id)
@@ -114,7 +114,9 @@ function viewLarge(list,start){
  dialog.showModal()
 }
 // Show images only with a recorded, recognized reuse status; unverified items remain discoverable at source.
+const reviewFiles=new Set(["Pulpito di Donatello e Michelozzo - Duomo di Prato.jpg", "Taddei Tondo.JPG", "Bosch - Haywain Triptych (1512-1515).jpg", "The Haywain Triptych, 干草车.jpg"])
 function archiveImageAllowed(w){
+ if(heritageFiles.has(w.file)||reviewFiles.has(w.file))return false
  if(!w.by?.trim() || !w.source?.startsWith('https://commons.wikimedia.org/wiki/File:'))return false
  if(w.lic==='Public domain')return true
  const path=(w.license||'').replace(/^https?:\/\/creativecommons\.org\//,'/').replace(/\/(deed\.en)?$/,'')

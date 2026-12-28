@@ -482,7 +482,9 @@ const lookingGuides={
  ]]
 }
 function guidedLooking(id){
- const [key,steps]=lookingGuides[id], w=W[key],[width,height]=W[key].size||artworkSize[key]
+ const [key,steps]=lookingGuides[id], w=W[key]
+ if(w.external)return `<div class="guided" data-guide="${id}" id="guided"><small>Guided looking · ${w.title}</small><p>${sourceLink(w.rights,'Open the source image in a separate tab ↗')}</p><ol>${steps.map(([,,,,title,caption])=>`<li><strong>${title}</strong> · ${caption}</li>`).join('')}</ol></div>`
+ const [width,height]=w.size||artworkSize[key]
  return `<div class="guided" data-guide="${id}" role="group" aria-label="Guided looking">
  <small>Guided looking · ${w.title}</small>
  <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${w.title}" style="aspect-ratio:${Math.max(.82,width/height)}">
@@ -493,7 +495,7 @@ function guidedLooking(id){
  <small>${link(key,'Artwork and image credit →')}</small></div>`
 }
 function initLooking(root){
- if(!root)return
+ if(!root||!root.querySelector("svg"))return
  const [key,steps]=lookingGuides[root.dataset.guide],[width,height]=W[key].size||artworkSize[key]
  let i=0,zoom=false,hide=false
  const svg=root.querySelector('svg')

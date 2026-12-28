@@ -371,11 +371,10 @@ Object.assign(W, {
   "year": 1483,
   "credit": "Mongolo1984|by-sa/3.0",
   "file": "Incredulit%C3%A0_di_san_Tommaso_di_Andrea_di_Cione_detto_il_Verrocchio%2C1.JPG",
-  "path": "plates/23_3.jpg",
-  "size": [
-   1280,
-   1707
-  ]
+  "external": true,
+  "sourceType": "VIEW AT SOURCE",
+  "rights": "https://commons.wikimedia.org/?curid=35691561",
+  "sourceNote": "Open the source photograph in a separate tab for the study. The museum’s conditions for reuse require separate review."
  },
  "23_4": {
   "id": "23_4",
@@ -605,11 +604,10 @@ Object.assign(W, {
   "year": 1504,
   "credit": "Commonists|by-sa/4.0",
   "file": "Michelangelo%27s_David_-_right_view_2.jpg",
-  "path": "plates/27_1.jpg",
-  "size": [
-   1280,
-   1875
-  ]
+  "external": true,
+  "sourceType": "VIEW AT SOURCE",
+  "rights": "https://commons.wikimedia.org/?curid=110947601",
+  "sourceNote": "Open the source photograph in a separate tab for the study. The museum’s conditions for reuse require separate review."
  },
  "27_2": {
   "id": "27_2",

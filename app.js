@@ -10,11 +10,34 @@ const options=(list,val)=>list.map(x=>`<option ${x==val?'selected':''}>${x}</opt
 function grid(list){return '<div class="grid">'+list.map(o=>`<a class="tile" href="#${o.id}">${img(o.im||o.id)}<small>${o.year} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
 function sourceCard(id){
  const w=W[id], [date,material]=objectFiles[id]
+ if(w.year<=1600)return `<span class="sourceOnly">${w.sourceType||'View at source'} · ${date}</span>`
  const colour=['#295a56','#784431','#444650','#634058'][w.a-119]||'#433f38'
  return `<span style="display:grid;align-content:center;gap:.7em;min-height:12rem;padding:1.4em;box-sizing:border-box;background:${colour};color:#fffaf1;text-align:left;overflow-wrap:anywhere"><span style="font:13px system-ui;letter-spacing:.09em;color:inherit">${w.sourceType||'SCULPTURE'} · ${date}</span><span style="font:1.4rem Georgia,serif;color:inherit">${artist(w).title}</span><span style="font:15px system-ui;color:inherit">${material}</span></span>`
 }
 const waiverIds=new Set(["33_3","167_3","165_1","165_2","165_4","157_3","157_4","156_1","153_2","151_1","151_2","151_3","146_1","136_4","143_1","143_2","143_3","27_7","142_1","142_2","142_3","142_4","5_10", "1_3", "3_1", "15_6", "19_7", "19_8", "25_6", "43_1", "66_1", "66_5", "66_6", "66_7", "42_1", "47_2", "48_1", "48_2", "49_1", "49_2", "51_2", "54_1", "54_2", "55_1", "56_1", "63_1", "63_2", "64_1", "64_2", "65_1", "65_2", "65_3", "67_1", "67_2", "70_2", "83_1", "127_1", "127_2", "128_1", "128_2", "129_3", "44_2", "44_3", "44_4", "44_5", "44_6", "44_7", "65_4", "65_5", "65_6", "65_7", "65_8", "65_9", "135_1", "135_2", "135_3", "136_1", "136_2", "136_3", "137_1", "137_2", "137_3", "138_1", "138_2", "138_3", "139_1", "139_2", "139_3", "139_4"])
-const heritageIds=new Set(["23_3", "27_1", "34_8"])
+const heritageGuidance=new Map([
+ [
+  "23_3",
+  [
+   "Musei del Bargello",
+   "https://bargellomusei.it/en/services/"
+  ]
+ ],
+ [
+  "27_1",
+  [
+   "Galleria dell’Accademia di Firenze",
+   "https://www.galleriaaccademiafirenze.it/en/concession/"
+  ]
+ ],
+ [
+  "34_8",
+  [
+   "Gallerie dell’Accademia di Venezia",
+   "https://www.gallerieaccademia.it/en/collections/image-use-request/"
+  ]
+ ]
+])
 function reproductionCredit(id){
  const w=W[id], [name,lic]=w.credit.split('|')
  const src=w.rights||'https://commons.wikimedia.org/wiki/File:'+w.file
@@ -23,7 +46,7 @@ function reproductionCredit(id){
  if(lic && w.year>=1250 && w.year<=1600 && !/resiz/i.test(name))credit+=' · resized for display'
  if(lic)credit+=' · '+sourceLink('https://creativecommons.org/licenses/'+lic+'/','CC '+lic.replace('/',' ').toUpperCase())
  if(waiverIds.has(id))credit+=' · '+sourceLink('https://creativecommons.org/publicdomain/zero/1.0/','CC0 1.0')
- return credit+' · '+sourceLink(src,'Original & rights')+heritageNotice(heritageIds.has(id))
+ return credit+' · '+sourceLink(src,'Original & rights')
 }
 function imageRegister(){
  const records=works.filter(w=>w.year>=1250&&w.year<=1600&&!w.external).sort(byDate)
@@ -31,8 +54,9 @@ function imageRegister(){
 }
 function figure(id){
  if(W[id].external){
- const w=W[id]
- return `<figure class="plate"><a class="viewWork" href="${w.rights}" target="_blank" rel="noopener">${sourceCard(id)}View ${w.title} at source ↗</a><figcaption>${link(id,'Object record · '+w.title)}<br>${link('a'+w.a,label(w))}</figcaption><aside class="credit">${w.sourceNote||'Images remain with the credited source. Open the view in a new tab to compare.'}</aside>${recordFor(id)}</figure>`
+ const w=W[id], guidance=heritageGuidance.get(id)
+ const terms=guidance?heritageNotice(true)+' · '+sourceLink(guidance[1],guidance[0]+' image permissions'):''
+ return `<figure class="plate"><a class="viewWork" href="${w.rights}" target="_blank" rel="noopener">${sourceCard(id)}View ${w.title} at source ↗</a><figcaption>${link(id,'Object record · '+w.title)}<br>${link('a'+w.a,label(w))}</figcaption><aside class="credit">${w.sourceNote||'Images remain with the credited source. Open the view in a new tab to compare.'}${terms}</aside>${recordFor(id)}</figure>`
  }
  let [width,height]=W[id].size||artworkSize[id], w=W[id]
  return `<figure class="plate"><div>${img(id).replace('loading="lazy"',`width="${width}" height="${height}" loading="eager"`).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${link(id,w.title+' ↗')} · ${objectFiles[id]?.[0]||"c. "+w.year}<br>${link('a'+w.a,label(w))}</figcaption><aside class="credit">${reproductionCredit(id)}</aside>${recordFor(id)}</figure>`
@@ -230,7 +254,7 @@ function render(){
  else if(['gallery','artists','search','ideas'].includes(page)){
  if(!entry(window.previous)){query='';region='All regions'}
  category=({gallery:'Gallery',artists:'Artist',ideas:'Ideas',search:'Everything'})[page];catalogue(page)}
- else if(page==='about')main.innerHTML=`<section class="links" style="overflow-wrap:anywhere"><h1>About this edition</h1><p>The current editorial review covers Western Europe from 1250 to 1600. The wider collection remains available.</p><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>Selected studies of European, Mughal and New Spanish art. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline extends into the eighteenth century. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>A photograph can have its own licence even when the artwork is in the public domain. Check the original file for attribution, modification and reuse terms. A separate notice marks Italian cultural heritage restrictions reported by Commons. See the <a href="https://github.com/paullenz/art/blob/main/RIGHTS-AUDIT.md">rights audit and evidence tables</a>.</p>${imageRegister()}<p>Open any image’s page for its source and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. The course cover crops Lorenzo Lotto’s ${link('32_7','Andrea Odoni')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
+ else if(page==='about')main.innerHTML=`<section class="links" style="overflow-wrap:anywhere"><h1>About this edition</h1><p>The current editorial review covers Western Europe from 1250 to 1600. The wider collection remains available.</p><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>Selected studies of European, Mughal and New Spanish art. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline extends into the eighteenth century. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>A photograph can have its own licence even when the artwork is in the public domain. Check the original file for attribution, modification and reuse terms. A separate notice marks Italian cultural heritage restrictions reported by Commons. See the <a href="https://github.com/paullenz/art/blob/main/RIGHTS-AUDIT.md">rights audit and evidence tables</a>.</p>${imageRegister()}<p>Open any image’s page for its source and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The register covers embedded images. Where reuse is uncertain, the study links to the source without displaying the image. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. The course cover crops Lorenzo Lotto’s ${link('32_7','Andrea Odoni')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
  else home()
  course.back(page,l,r)
  if(fromVisit&&lastFieldRoute&&(page==='compare'||page==='course'||entry(page)))main.insertAdjacentHTML('afterbegin','<p class="fieldBack">'+link(lastFieldRoute,'← Return to gallery guide')+'</p>')

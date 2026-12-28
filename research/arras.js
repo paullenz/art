@@ -197,13 +197,13 @@ Then try the city messengers’ badge. For the person wearing it the back has a 
  const every=library.sources.every=['Margaret A. Sullivan · Bosch, Bruegel, Everyman and the Northern Renaissance, Oud Holland 121, especially pp. 121–23','https://rkddb.rkd.nl/rkddb/digital_book/18750176_121_02-03_s002_text.pdf#page=5']
  const pedlar=['Museum Boijmans Van Beuningen · The Pedlar, Rotterdam','https://www.boijmans.nl/en/collection/artworks/1556/the-pedlar']
  const technical=library.sources.haytech=['Museo del Prado · Pilar Silva and Jaime García-Máiquez on the technical study of The Haywain, 1512–15 (video)','https://www.youtube.com/watch?v=O7UGBkUpLbE']
- for(const [id,title,file,pic,h,credit,note] of [
- ['21_6','The Haywain · closed shutters','The_Haywain_Triptych,_ca._1516_(exterior).jpg','hout',1272,'Bosch Research Project via Wikimedia Commons','The join through the bundle belongs to the two wings of the Madrid triptych. Compare the separate Pedlar in Rotterdam.'],
- ['21_7','The Haywain · open triptych',null,null,null,null,'The Madrid version. The Prado technical presentation uses 1512–15. Wider estimates include 1510–16.']
+ for(const [id,title,note] of [
+ ['21_6','The Haywain · closed shutters','The join through the bundle belongs to the two wings of the Madrid triptych. Compare the separate Pedlar in Rotterdam.'],
+ ['21_7','The Haywain · open triptych','The Madrid version. The Prado technical presentation uses 1512–15. Wider estimates include 1510–16.']
  ]){
- const view=pic?{file,path:'plates/'+pic+'.jpg',size:[960,h],credit:'Hieronymus Bosch · Museo del Prado · '+credit+' · public domain'}:{
-  external:true,sourceType:'OPEN TRIPTYCH',rights:hay[1],credit:'Museo Nacional del Prado · Bosch Research and Conservation Project',
-  sourceNote:'On the Bosch Research and Conservation Project page, scroll past the traveller on the closed shutters. Select the three panels below to examine the open triptych.'
+ const view={
+  external:true,sourceType:id==='21_6'?'CLOSED SHUTTERS':'OPEN TRIPTYCH',rights:hay[1],credit:'Museo Nacional del Prado · Bosch Research and Conservation Project',
+  sourceNote:id==='21_6'?'Use the first image on the Bosch Research and Conservation Project page. The vertical join runs through the traveller’s pack.':'On the Bosch Research and Conservation Project page, scroll past the traveller on the closed shutters. Select the three panels below to examine the open triptych.'
  }
  W[id]={id,a:21,title,year:1514,...view}
  A[21].keys.push(id)
