@@ -30,7 +30,12 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
-### ACTIVE CLAIM · manual-174835-eaf4 · UTC start 2026-12-28T17:48:35Z · R5 reconciliation and R2/R4 access · base 7627134
+### R6d underway · 28 December 2026 · next work on relative scale
+
+- **Current decision** · R5 passed and verified at 3b859aa. R6a–c complete through a3393e0. R6d is open. Keep R6e–g and Q15 deferred. The existing edition remains limited to Western European repairs and connected learning, 1250–1600.
+- **R6d-01** · 2e985a1. [Measurement review](records/scale-review.tsv) and [method](records/README.md). Of 340 rows, six are source-only, 21 flag possible crops or states, five need measurements reconciled, 191 lack a simple centimetre pair, 54 flag a possible aspect or order issue, and 63 still require visual and source checks. These are triage categories. No automatic scale approval. All IDs and withholding decisions match the register. 262 study pair references preserved. Six layout cases and nine refusal conditions passed using [the offline test](tools/test-relative-scale.cjs).
+- **Next R6d-02** · Confirm exact edges and component against sources for 12_1 and another whole painting. Investigate 13_5 where the support and painted area differ, and 7_4/8_8 where the photographic proportions differ from the catalogue measurements. Connect the tested calculation to a labelled reference figure and physical scale view. Explain why details like 12_10 cannot inherit parent scale. Retain fit and zoom, add independent detail controls and check keyboard, phone, desktop, course returns, notes and export. No new scale controls are live yet.
+- **Final checks** · Pilot live at 320, 390 and 1280 px. The live data again returned 380,846 reading words (+149 net), 340 object records, 334 embedded views, six source links, no credit or archive decision mismatches. All three Node checks passed. The 13 challenged external destinations retain alternatives. No image changes. Prior scheduled 17:45 UK run completed after skipping overlap. Manual run manual-174835-eaf4 began 2026-12-28T17:48:35Z, claim 27a11b4 released with this entry. No schedule changes.
 
 ### R6c · Early Netherlandish pilot · 28 December 2026
 
