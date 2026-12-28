@@ -6,6 +6,8 @@ function extend(i,refs,text){
  ch.lines=[...text.trim().split('\n').filter(Boolean),...ch.lines]
 }
 extend(129,{
+  "r9LouvreDecember": ["Louvre · Brussels December, OA 7323, workshop mark and materials", "https://collections.louvre.fr/ark:/53355/cl010099561"],
+  "r9LouvreApril": ["Louvre · Brussels April, OA 7315, weaver’s mark and landscape attribution", "https://collections.louvre.fr/ark:/53355/cl010116743"],
   "orleyLife": [
     "Museo Thyssen-Bornemisza · Bernaert van Orley",
     "https://www.museothyssen.org/en/collection/artists/orley-bernaert-van"
@@ -29,12 +31,14 @@ The number alone leaves the organisation of that work open. Seven sittings, seve
 #What could arrive in Brussels?
 In 1520 he met Albrecht Dürer in Brussels. The case of Raphael is quite different. No Italian journey by Van Orley is on record. Marcantonio Raimondi’s prints offered one means of studying how Raphael constructed a group. The arrival of full-scale designs for weaving offered another. Enlarge a small print until a foot approaches the size of your own. You have had to invent a great deal about the transition from ankle to ground that a full-scale cartoon could specify for you.
 ^orleyLife
-Take the group around the infant in the Metropolitan Museum’s woven Adoration. The catalogue credits a further intermediary, Tommaso Vincidor, for elements of that group. Try drawing a boundary round the figures you would need to borrow to preserve the exchange between king and child. How much of the surrounding surge of arrivals could another designer invent independently? The same record points to a quieter treatment in a Philadelphia panel. The choice of how fast a king should move emerges as a decision that could be reopened each time the subject changed medium.
+Compare the glazed-off appearance of the wide stone floor in the drawing of the Adoration, 2014.100, with the crowded field of the woven Adoration, 14.40.706. The Met connects the central group in the weaving to Tommaso Vincidor’s design for a different tapestry cycle and allows the related drawing to be by Van Orley or a member of his workshop. The room to the left and right grows considerably on paper. A workshop could combine a motif available through the Raphael circle with a different framing plan for a large hanging. The two pictures offer evidence for that kind of recomposition even if their precise order and the individual maker of the drawing remain debated.
 ^orleyKings
 #Giving a family a landscape
 Henry III of Nassau, an adviser to Charles V, commissioned eight designs towards the end of the 1520s. His problem was the opposite of the young prince’s. He needed a series of distinct people, some long dead, whose kinship a visitor could grasp. In the surviving sheet of Count Otto and Adelheid, two fourteenth-century ancestors sit comfortably on horseback in front of an enormous tract of country. Above them the designer supplies names and arms. Cover the writing and look at how much authority the horses still confer.
 ^orleyOtto
-The nearest animals give the spectator a wonderfully convenient measure of distance. Use a horse’s head as a unit and carry it back into the landscape. Very soon a piece of land that could accommodate a whole party of riders will fit inside that measure. An ancestor acquires an expanse of territory simply through the organisation of the space behind him. The landscape can perform that service even if we cannot identify a single estate in it.
+The hunting designs can also be studied through surviving Brussels textiles. In the Louvre’s April, a path opens through the tall trees towards the distant residence. In December the movement of dogs and people brings the action back to the front edge, amid relatively bare trees. At the lower right of the latter textile a mark identifies Guillaume Dermoyen. The Louvre relates the landscape of April to Jan Tons and gives a more tentative credit in December. Here the emphases in distance and foreground are worth comparing even without assigning every tree to one designer. The marks, precious metal wefts and proportions of these sixteenth-century hangings belong to particular objects and cannot be inferred from a later instance of the same composition.
+^r9LouvreApril
+^r9LouvreDecember
 Turn the sheet over digitally. Black chalk picks out the figures again on the reverse. The paper preserves evidence of someone isolating just the part of the design that could carry a genealogy from one setting into another. We have less certainty about the appearance of the finished borders. Willem de Moyen’s Brussels weavings probably perished in a fire. A drawing can be unusually informative about a working procedure and a poor witness to the completed furnishing.
 ^orleyOtto
 #Reading the commission
@@ -89,6 +93,7 @@ Extended · Compare the authority given to writing in the portrait and to readin
 Scholarly · Read the technical account and the attribution discussion in Amsterdam separately. Write down which of your conclusions about the painter changes when you learn of the second variant.
 ^massAmsterdam`)
 extend(127,{
+  "r9Standen": ["Edith A. Standen · Some Sixteenth-Century Flemish Tapestries Related to Raphael’s Workshop, Metropolitan Museum Journal 4", "https://www.metmuseum.org/met-publications/some-sixteenth-century-flemish-tapestries-the-metropolitan-museum-journal-v-4-1971"],
   "aelFamily": [
     "Paul F. State · Historical Dictionary of Brussels, entries Aelst I–III (book record)",
     "https://books.google.com/books?id=ibgwls_TqlkC"
@@ -101,7 +106,9 @@ extend(127,{
 One of the most interesting things a young weaver in a successful family business might have to learn was how to run it in the absence of its most valuable member. The elder Pieter travelled in the service of the court. A journey to Spain could be good for the Brussels business while depriving it of the person who had negotiated its orders. Who would decide whether to buy more silk, accept a fresh undertaking or put an existing job ahead of it?
 In the account given by Paul F. State in the Historical Dictionary of Brussels, the eldest son learned in his father’s workshop in Aalst, moved to Brussels and took charge during his father’s absences. The same account gives the son a part-year appointment in 1509 to look after the future Charles V’s tapestries. Repair is a particularly revealing responsibility. A damaged hanging exposes how a predecessor managed an awkward junction of colours. To make a repair unobtrusive one has to understand the decisions embodied in the old work.
 ^aelFamily
-There is a difficulty in attaching dates to this attractive family history. State distributes the business over three generations of men called Pieter and gives the second a death date of 1532. The Metropolitan Museum uses the designation Younger with activity extending to 1555. Try combining those statements in a single life. You would produce more than twenty years of work after death. The dictionary’s account of training and succession belongs to its own reconstruction of the family. We retain the museum’s designation here so that the reader can follow the objects back to their records.
+The names in the surviving records need to be tied to particular offices, payments and objects. State distinguishes three weavers called Pieter and gives the second a death date of 1532. Brosens uses Pieter van Edingen, also known as Van Aelst, for the debtor involved with the Fuggers and dates his life from about 1450 to 1533. The Met records activity from 1509 to 1555 for the Younger it associates with the two hangings here. The label Younger and a sequence of approximate dates are insufficient to show who was obliged to make a particular delivery. The documented Brussels workshop that received the Raphael cartoons is the secure point of continuity. The biographies and object credits can be read side by side without assuming that they number the people in the same way.
+^q5bank
+^q5rome
 ^aelFamily
 ^cat127_2
 #The cost of a small face
@@ -110,12 +117,13 @@ Measure the Kings against a person. Its height of 1.27 metres would leave much o
 ^cat127_2
 Thomas Campbell suggests that a month of skilled labour might produce half a square yard of fine tapestry or less. At that illustrative rate the Kings, a little over two square yards, would absorb upwards of four months of one person’s time. Put several workers alongside one another and the calendar changes. The quantity of labour remains formidable. The estimate gives an order of magnitude only. Neither an attendance book for this particular loom nor a wage bill can be recovered from its dimensions.
 ^aelLoom
-Now hold a ruler across an imagined inch of the Kings. Twenty structural threads run through that distance. A quarter of an inch gives the weaver only five warp threads on which to negotiate a small change in the contour of a lip. A painter working at that scale might narrow the tip of a brushstroke as it travels. The weaver has to know where to turn back.
+The Met records 20 warps per inch in the Adoration and 20 to 21 per inch in the Crucifixion. A quarter inch in the Adoration spans about five warp threads. This gives a useful sense of the small intervals over which a line must shift its direction, though the tightly packed weft is also part of what makes the edge legible. The nearly square Crucifixion looks smaller than expected in the plate here because the photograph includes a deep grey surround. Compare the width of the woven borders, not the width of the photograph, before using the published dimensions. The similar warp densities cannot identify a workshop on their own.
 ^cat127_1
 #How to make a shadow out of separate colours
 One solution developed in the Low Countries was to send a narrow triangle of one colour deep into another. Send a second triangle back in the opposite direction. Repeat the exchange, varying how far the points penetrate, and the spectator stepping away sees a transition whose intermediate tones need never have been supplied as separate yarns. The term for these interpenetrating shapes is hachures. A magnification that reveals the intelligence of the solution can entirely destroy the effect it was meant to achieve.
 ^aelLoom
-Look for a place where that technique might be useful in the Crucifixion. The Magdalene pitches forward on one side while John advances from the other. In order for her clothing to seem to collapse beneath her, a long bright passage has to turn suddenly into a dark hollow. Decide where you would want an abrupt division and where you would spend time softening the change. Inspection of the textile at close range would be needed to establish how the weavers actually solved it.
+In the Crucifixion the Magdalene advances with a mass of drapery across one shoulder. Bright and dark wefts have to turn with the volume of the fabric, while a long edge in the sky can stay comparatively stable over successive rows. The design requires both skills in different places. A comparison with the smaller Adoration can describe the very different distribution of these demands without converting an association with Van Aelst into a signature. Standen sets the Adoration and other Brussels hangings alongside works by or after people in Raphael’s circle and identifies the reuse of motifs at that level.
+^r9Standen
 ^cat127_2
 An employer promising to reproduce a painted model had a delicate calculation to make. Every extra passage of finely graded colour could add labour in a place the customer might barely notice. Conversely, the shadow under a chin might be what made an important figure’s head readable across a room. The director’s artistic responsibility comes into focus if we ask where an exceptionally skilled colleague would be most usefully employed on a crowded loom.
 ^aelLoom
