@@ -926,7 +926,7 @@ Object.assign(library.sources, {
  ],
  "renx1_1": [
   "Vatican Museums · Perugino’s working life",
-  "https://www.vatican.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/eventi/2020/121_biografia_perugino_en.pdf#page=1"
+  "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/eventi/2020/121_biografia_perugino_en.pdf#page=1"
  ],
  "renx1_10": [
   "UmbriaSì · Family and marriage",
