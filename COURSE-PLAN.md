@@ -32,6 +32,11 @@ Resume Q15 only after both ledgers record verified R5 and R6 completion with no 
 
 ### ACTIVE CLAIM · manual-183904-eaf4 · UTC start 2026-12-28T18:39:04Z · R6d estimates and R6g-02 · base 3f98ad4
 
+### R6d-03 and R6g-02 verified · 28 December 2026 · R6g continues
+
+- dea6556 · [Object sizes](https://paullenz.github.io/art/#compare/0_1/2_10) for 129 of 340 views. Fourteen matched photos and 115 additional outlines or height markers. All five presets tested. [Evidence and method](records/README.md). The [Arnolfini detail](https://paullenz.github.io/art/#compare/12_1/12_10) covers an estimated 16 × 28.5 cm from image registration and NG186. The mirror alone is smaller. The Martini and Rogier measurements are disputed. 211 views lack confirmed scale in this edition, six withheld. No new images.
+- R6g-02 · 9ac9431 staged seven scripts and seven additional text files. All 22 assets including the earlier eight files matched Pages before 11e4bdd switched readers. All 252 guided readings now load on request, including the remaining 117. After loading, all 471 work records and guided text, links, routes, sources and chapter data matched. Local and live tests covered 320/390/1280 px, direct hashes, comparisons, search, profile and lesson returns, notes, both exports, viewport and noindex. Local assessment and failure recovery passed. Reading change +0, live count 380,846. Next R6g-03, defer chapter prose, preserve search and repeat measurements. Q15 held.
+
 ### R6g-01 verified · R6g remains open · 28 December 2026
 
 - **Next R6g-02.** Continue existing-material migration only. R5 closed, R6a–f features verified, Q15 held. Map the other 117 guided studies and downstream corrections. Plan chapter search parity, reduce startup requests and test the first full search. Repeat measurements and accessibility checks before closure. The 153 early links outside the reviewed relationship set have no new evidence classification. Thirteen previously challenged external destinations retain alternatives.
