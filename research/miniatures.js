@@ -307,7 +307,7 @@ A change in the size of a face might suggest a person adjusting a first attempt 
  [['Elizabeth I with flowers · former attribution',1563,'About 1560–65','Portrait miniature','Royal Collection · RCIN 420944','msel1',[740,735],'Levina_Teerlinc_Elizabeth_I_c_1565_b.jpg','British School. Former names include Teerlinc and Hilliard. The date on the timeline is a sorting approximation.',flower[1],rc+' · RCIN 420944'],
  ['Elizabeth I with folded hands · former attribution',1565,'About 1565','Watercolour on vellum laid on playing card · visible diameter 4.5 cm','Royal Collection · RCIN 420987','msel2',[493,488],'Levina_Teerlinc_Elizabeth_I_c_1565.jpg','British School. The record distinguishes the seventeenth-century suggestion about the sitter’s age from the present dating.',hands[1],rc+' · RCIN 420987']],
  [teer,salt,flower,hands,leh,
- ['The Elizabethan Court Day by Day · New Year 1562, the painted box','https://folgerpedia.folger.edu/mediawiki/media/images_pedia_folgerpedia_mw/archive/d/d9/20170519230153%21ECDbD_1562.pdf#page=1'],
+ ['The Elizabethan Court Day by Day · New Year 1562, the painted box','https://folgerpedia.folger.edu/images/d/d9/ECDbD_1562.pdf#page=1'],
  ['The Elizabethan Court Day by Day · New Year 1565, the house','https://folgerpedia.folger.edu/images/4/4b/ECDbD_1565.pdf#page=1'],
  ['The Elizabethan Court Day by Day · New Year 1568, the Knights','https://folgerpedia.folger.edu/images/5/5b/ECDbD_1568.pdf#page=1'],
  ['The Elizabethan Court Day by Day · New Year 1571, the card','https://folgerpedia.folger.edu/images/8/8b/ECDbD_1571.pdf#page=1'],
