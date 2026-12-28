@@ -285,13 +285,20 @@ const library={
   },
   "a13": {
    "lines": [
-    "#A hospital weighs its patients",
+    "#A hospital with two pictures on one altar",
     "!13_4",
-    "The Last Judgement at Beaune gives a different kind of institutional audience a wonderfully alarming measuring instrument. The archangel Michael holds a balance. The human figures being weighed are tiny, bare and deprived of every external distinction of rank. Imagine the force of that image in a hospital founded by one of the richest administrators in Europe.",
+    "From a bed in the great ward at Beaune the most familiar figures on the high altar would have been Nicolas Rolin and Guigone de Salins. The two founders appeared on the outside of the shutters with their patron saints and an Annunciation. On great feasts somebody opened the wings. The couple disappeared. A picture nearly three metres across became one more than five metres wide.",
+    "^r6Beaune",
+    "Follow the change of scale inside the open painting. Start with Michael’s white robe. It comes down almost to the bare earth. Look for the two little people in his balance, then for the bodies just managing to get their heads and shoulders out of the ground on either side. As they travel towards the ends of the picture the risen dead become large enough for us to follow individual gestures. At the left a pair of hands can be brought together in prayer. At the right hands go up to a face. The decision at the centre is very small. Its consequences take up most of the width of the ward’s new horizon.",
+    "The hospital dates the painting between its foundation in 1443 and the consecration of the chapel at the end of 1451. Its first inventory, in 1501, locates the work on the high altar. No contract has come to light. We can reconstruct quite precisely how the benefactors gave up their places to the people awaiting judgement. Whether either founder suggested that particular effect to Rogier remains an open question.",
+    "^r6Beaune",
     "#Pictures that taught painters",
-    "The Descent was copied, adapted and translated into other materials. Its eventual removal to Spain was made possible by the provision of a replacement for Leuven. The exchange tells us how precisely the original had come to be valued. Hans Memling inherited much of Rogier’s vocabulary of devotional portraiture. The temptation to seat him at a particular bench in the Brussels workshop has so far outrun the documentary evidence."
+    "A visitor to Leuven could still see a Descent in the archers’ chapel after Rogier’s panel had left it. The Leuven historian Molanus records a substitution and suggests a name for the copyist, Michiel Coxcie. The distinction matters. The local story of an exchange gives us a reason for two pictures to look very much alike even if we reserve judgement on the second painter. The history of the original took it into Mary of Hungary’s collection and subsequently into Philip II’s.",
+    "^r6Molanus",
+    "There is a harder problem in the portraits of Hans Memling. A turn of the shoulders, a ledge under the hands and a face isolated against a dark field can recall Rogier at once. A boy could have studied all three in a finished portrait. The likeness leaves the question of a place for Memling at a particular bench in the Brussels workshop unresolved."
    ],
    "refs": [
+    "r6Beaune",
     "13.0",
     "13.1",
     "13.3",
@@ -306,9 +313,17 @@ const library={
     "A chronological tour requires the visitor to keep turning round. Scenes of ceremony face one another, as do great battles. On one wall the Queen of Sheba kneels in reverence before a beam and then meets Solomon. On another, an angel descends towards the tent of the sleeping Constantine. Light strikes the sentry’s armour. For an instant a miracle is credible because of what it does to a piece of metal.",
     "!14_4",
     "#What a ruler chose to show",
-    "Federico da Montefeltro generally offered painters his left profile. A tournament injury had cost him his right eye. In the Brera altarpiece the kneeling warrior is still in armour. Above the silent company an egg hangs from a shell. Its significance is disputed, but its optical function is there for anyone to test. Follow the vertical downwards and watch the geometry gather the people into a single group."
+    "Federico da Montefeltro generally offered painters his left profile. He had lost the use of his right eye in a tournament. In the Brera altarpiece he kneels in armour. Above the silent company an egg hangs from a shell. Its significance is disputed. Follow the vertical down past the Virgin’s brow to the meeting of her fingers. Now follow the slope of the sleeping child’s body. Just beyond the tips of his toes Federico brings his own hands together.",
+    "^r6Duke",
+    "Look down by the duke’s knees. The empty steel gauntlets have articulated fingers of their own. The armourer has had to work out how to let a man close his hand around a weapon. Piero has found an occasion on which the most important thing about the fingers is that they can touch one another, skin against skin.",
+    "Brera records a suggestion that the Spanish painter Pedro Berruguete painted Federico’s hands. The museum qualifies the attribution. There is a small lesson here for anyone tempted to use the formal unity of a picture as evidence that one person painted every part. The correspondence between the two gestures could have been decided well before anybody came to lay the lights on the duke’s knuckles.",
+    "^r6Hands"
    ],
    "refs": [
+    "r6Miser",
+    "r6Terms",
+    "r6Duke",
+    "r6Hands",
     "34.0",
     "34.1",
     "14.1",
@@ -1399,6 +1414,12 @@ const library={
   }
  ],
  "sources": {
+  "r6Molanus": ["Museo del Prado · Van Asperen de Boer, note on Molanus and the exchange, PDF p. 12", "https://boletin.museodelprado.es/index.php/bmp/en/article/download/1215/1215/1215#page=12"],
+  "r6Hands": ["Pinacoteca di Brera · Berruguete, the disputed attribution of Federico’s hands", "https://pinacotecabrera.org/en/collezioni/collezione-on-line/christ-in-the-tomb-with-two-angels/"],
+  "r6Duke": ["Pinacoteca di Brera · Federico’s injury and profile", "https://pinacotecabrera.org/educazione/audio-guide/brera-in-famiglia/"],
+  "r6Terms": ["Arte.it · Museo Civico, the terms of the Misericordia commission", "https://arte.it/opera/polittico-della-madonna-della-misericordia-4788"],
+  "r6Miser": ["Piccoli Grandi Musei · Sansepolcro, phases and possible predella assistants", "https://www.piccoligrandimusei.it/blog/portfolio_page/museo-civico-pierp-della-francesca-arezzo/"],
+  "r6Beaune": ["Hospices Civils de Beaune · The shutters, dating and inventory, p. 3", "https://musee.hospices-de-beaune.com/sites/musee/files/2025-12/Communique_H%C3%B4tel-Dieu%20des%20Hospices%20Civils%20de%20Beaune_Restauration%20polyptyque_0.pdf#page=3"],
   "0.0": [
    "Cimabue (documented 1272, died 1302) | National Gallery, London",
    "https://www.nationalgallery.org.uk/artists/cimabue"
