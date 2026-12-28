@@ -52,6 +52,9 @@ const WorkComparison = (() => {
 
   // Reviewed object extents, in cm. Never authorise a photograph with these rows.
   const extents={
+    "68_1":[32.2,25.2,"oak panel, Basel museum dimensions","https://www.showonshow.com/kunstmuseum-basel/2024/ingenious-women/TOL%20-%20Ingenious%20Women%20KMB.pdf#page=2"],
+    "72_1":[88,72,"canvas, reported in Global Makers and Ceán Bermúdez","https://adhc.lib.ua.edu/makers/s/makers/item/159"],
+    "73_1":[27,23.8,"canvas, Accademia Nazionale di San Luca","https://artsandculture.google.com/asset/self-portrait-at-the-spinet-lavinia-fontana/_gH8Qmx8fVJNgA"],
     "169_1":[35.2,87.3,"Met’s joined sheets, excluding photographic surround","https://www.metmuseum.org/art/collection/search/375772"],
     "169_2":[34.7,68.2,"Met’s sheet measurement","https://www.metmuseum.org/art/collection/search/422765"],
     "0_4":[433, 390, "whole cross", "https://www.santacroceopera.it/en/catalogue-of-works/cimabue-crucifix/"],

@@ -80,7 +80,7 @@ def exercise(browser, width):
         page.locator('.mirrorPath a[href="#mirrors/ideas"]').click()
         page.wait_for_url(base+'#mirrors/ideas')
     go('connections')
-    for value,n in [('reviewed',9),('inferred',2),('observed',3),('disputed',2),('documented',2)]:
+    for value,n in [('reviewed',10),('inferred',2),('observed',3),('disputed',2),('documented',3)]:
         page.locator('#tieEvidence').select_option(value)
         assert page.locator('#threads [role=listitem]').count()==n
         fit()

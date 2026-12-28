@@ -26,7 +26,7 @@ const groups=[
   ['limning','iberia'],
   ['workshops-iberia'],
   ['buildings'],
-  ['women-publishing']
+  ['women-publishing','women-workshop']
 ]
 const first=chunks.length
 function transform(name){
@@ -52,7 +52,7 @@ index=index.replace("paragraphs:copy.split('\\n')","chunk:copy,paragraphs:[]")
 if(!index.includes('chunk:copy')||!index.includes('StudyText.marker'))throw Error('Source structure changed')
 
 const bundles=groups.map(names=>names.map(transform).join('\n;\n'))
-if(seen.size!==255)throw Error('Check the second study inventory')
+if(seen.size!==259)throw Error('Check the second study inventory')
 const paths=chunks.map(data=>{
   const content=JSON.stringify(data)+'\n'
   const digest=crypto.createHash('sha256').update(content).digest('hex').slice(0,16)

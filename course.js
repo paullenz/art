@@ -52,10 +52,16 @@ function accessNote(n){
  }[n]
  return text?'<details class="courseBox"><summary>If a reading is unavailable</summary><p>'+text+'</p></details>':''
 }
+const q15Optional={
+ 18:[['68_1','73_1','compare/68_1/73_1'],'Compare artists’ self-representations. Locate the easel, instrument, inscription and evidence of the support another person supplies. Test whether a description of family status changes the visual argument.'],
+ 21:[['a169','169_1','169_2','169_3','compare/169_1/169_2'],'Read Verhulst’s printer’s permit evidence. Distinguish design, publication and the block cutter’s work. Track the frieze as a sequence of impressions, then compare the book as a portable teaching tool.'],
+ 22:[['72_1','compare/72_1/32_7'],'Contrast the gestures of Philip II and Andrea Odoni. Mark the claim which depends on evidence of the earlier painted state.'],
+ 23:[['74_1','compare/74_1/25_3'],'Study Nelli’s painted meal at source. Compare techniques and what a meal painted for a refectory can tell us about a community’s theatre of devotion.']
+}
 function further(n){
  const item=extensions[n]
- const context=anchors[n]
- return item||context?'<aside class="courseBox catalogueVisit"><h3>From the catalogue · optional</h3>'+(item?link(item[0])+'<p>'+item[1]+'</p>':'')+(context?link(context[0])+'<p>'+context[1]+'</p>':'')+'</aside>':''
+ const context=anchors[n], extra=q15Optional[n]
+ return item||context||extra?'<aside class="courseBox catalogueVisit"><h3>From the catalogue · optional</h3>'+(item?link(item[0])+'<p>'+item[1]+'</p>':'')+(context?link(context[0])+'<p>'+context[1]+'</p>':'')+(extra?'<p>'+extra[1]+'</p><div class="row">'+extra[0].map(id=>id.startsWith('compare/')?link(id,'Open comparison'):link(id)).join(' · ')+'</div>':'')+'</aside>':''
 }
 const key='history-of-looking.course.v1'
 const titles=['Looking, belief and the city','Objects in motion, arguments in paint']
@@ -505,7 +511,7 @@ return {
  return
  }
  const n=progress.last,w=syllabus[n-1]
- if(w&&(w.readings.includes(page)||w.pair.includes(page)||galleryTasks[n]?.[0].includes(page)||comparisonWeeks[n]?.includes(page)||(page==='compare'&&l!==r&&comparisonWeeks[n]?.includes(l)&&comparisonWeeks[n].includes(r))||(n===2&&page==="1_6")||(n===22&&(page==='29_12'||(page==='compare'&&l==='29_3'&&r==='29_12')))||(n===23&&state(23).exam?.end&&page===state(23).exam.id)||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
+ if(w&&(q15Optional[n]?.[0].includes(page==='compare'?'compare/'+l+'/'+r:page)||w.readings.includes(page)||w.pair.includes(page)||galleryTasks[n]?.[0].includes(page)||comparisonWeeks[n]?.includes(page)||(page==='compare'&&l!==r&&comparisonWeeks[n]?.includes(l)&&comparisonWeeks[n].includes(r))||(n===2&&page==="1_6")||(n===22&&(page==='29_12'||(page==='compare'&&l==='29_3'&&r==='29_12')))||(n===23&&state(23).exam?.end&&page===state(23).exam.id)||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
  }
 }
 })()

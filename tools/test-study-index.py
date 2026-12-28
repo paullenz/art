@@ -49,7 +49,7 @@ with sync_playwright() as pw:
             def original(route):
                 html=(root/'index.html').read_text()
                 src=json.loads((root/'tools/reading-sources.json').read_text())
-                names='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing'
+                names='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing women-workshop'
                 idx=src.index('GUIDES')
                 src[idx:idx+1]=['research/'+name+'.js' for name in names.split()]
                 body=html[:html.index('<script src=')]+''.join('<script src="'+n+'"></script>' for n in src)+html[html.rindex('</script>')+9:]
@@ -72,7 +72,7 @@ with sync_playwright() as pw:
     canonical.wait_for_load_state('networkidle')
     canonical.close()
     p = open_page(False)
-    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 255
+    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 259
     p.route('**/records/study-*.json',lambda r:r.abort(),times=1)
     p.evaluate("location.hash='12_1'")
     p.get_by_role('button',name='Try again',exact=True).focus()
