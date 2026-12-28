@@ -104,6 +104,22 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ perugia:{venue:'National Gallery, London',title:'A lower shelf for a sermon',time:30,week:20,body:()=>`
+ <p>Start with the Gallery’s records for ${outside(ng+'paintings/raphael-the-ansidei-madonna','The Ansidei Madonna, NG1171')}, ${outside(ng+'paintings/raphael-saint-john-the-baptist-preaching','Saint John the Baptist Preaching, NG6480')} and ${outside(ng+'paintings/raphael-the-procession-to-calvary','The Procession to Calvary, NG2919')}. All three were listed in Room 61 when checked. Confirm the display before travelling. If one has moved, keep it at its catalogue proportions on screen and record the change of scale.</p>
+ <h2>Ten minutes in the wrong place</h2>
+ <p>Stand where you can see the whole throne. Give the person nearest its left arm a name. Now sit down if there is a free seat and write the same instruction as though you occupied the throne. Test both sets of directions by asking someone to locate Saint John. Which would a clerk describing an altar be more likely to use?</p>
+ <h2>Ten minutes with the listeners</h2>
+ <p>Find the little preaching scene. Look for the figure in red stockings who stands with his back towards you. Match the height of his shoulders against somebody seated closer to the preacher. Where would the bank have to flatten out to allow all those people to stand? Draw a rectangle for the missing story beneath Saint Nicholas. Give it a subject only after reading the evidence in ${link('a28','Raphael’s chapter')}.</p>
+ <h2>Ten minutes to disprove a match</h2>
+ <p>Look for another long panel by Raphael with a crowd on foot. Before checking the label, write down one reason for making it the missing companion and two reasons for refusing it. Test your answer against the ${outside('https://www.metmuseum.org/art/collection/search/437372','Met reconstruction of the Colonna Altarpiece')}. Stop with a two-line label explaining why two neighbouring objects in a gallery might be poor neighbours in a chapel.</p>`},
+ redeemer:{venue:'National Gallery, London',title:'A missing cloud in Venice',time:25,week:22,body:()=>`
+ <p>Find ${outside(ng+'paintings/giovanni-bellini-the-blood-of-the-redeemer','Giovanni Bellini, The Blood of the Redeemer, NG1233')}. The Gallery listed Room 63 at the time of checking. If the display has changed, use the collection image and the photographs in the conservation report. Work with the whole picture in view before enlarging anything.</p>
+ <h2>Five minutes at arm’s length</h2>
+ <p>Hold a finger above your notebook and point in the direction of the falling blood. Now draw that direction without looking down at the paper. How far would the angel have to move the chalice for the action to fail? If the fine line disappears at your viewing distance, which two shapes still tell you where it must go?</p>
+ <h2>Ten minutes with a missing floor</h2>
+ <p>Choose two dark paving stones separated by a light one. Continue their edges across the patch behind Christ’s legs in a sketch. Mark the first place where you have had to invent an edge. Compare the result with the photographs in ${outside(ng+'media/15877/braham_wyld_plesters1978.pdf#page=9','Technical Bulletin 2, pp. 19–22')}. Find a restorer who faced a version of your problem. Did you agree?</p>
+ <h2>Ten minutes for a correction</h2>
+ <p>Return to the painting. Choose one feature for which looking longer is helpful and one for which it is useless without an earlier photograph. Record what changed your mind. Close with a sentence about the original blue that a visitor could check against the evidence in ${link('a18','Bellini’s chapter')}. Keep your first attempt beside the correction.</p>`},
  tobias:{venue:'National Gallery, London',title:'Two journeys with Tobias',time:30,week:16,body:()=>`
  <p>Find the two paintings by their inventory numbers. The Gallery listed ${outside('https://www.nationalgallery.org.uk/paintings/workshop-of-andrea-del-verrocchio-tobias-and-the-angel','Tobias and the Angel, NG781')} in Room 60 and ${outside('https://www.nationalgallery.org.uk/paintings/pietro-perugino-the-archangel-raphael-with-tobias','Raphael with Tobias, NG288.3')} in Room 61 when checked on 28 December 2026. Confirm both on the day. If one has moved, do its exercise online and mark the change of evidence in your notes.</p>
  <h2>Ten minutes with a walking boy</h2>
@@ -154,7 +170,7 @@ const visits=(()=>{
   main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
-  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}</div>
+  <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("perugia")}${studyLink("redeemer")}</div>
   <div class="courseBox"><h2>Two gardens in London</h2>
   <p>Allow 20 minutes for ${link(routeTo('16_2'),'Mantegna’s approaching soldiers')} or 35 for both versions of the Agony in the Garden. The National Gallery lists Mantegna and his brother-in-law Giovanni Bellini in ${outside(ng+'visiting/floorplans/level-2/room-63','Room 63')}. Check the display before travelling. Both pictures can also be studied online.</p>
   <p>For a separate Oxford visit, take the question of light to ${link(routeTo('18_11'),'Jerome’s book at the Ashmolean')}. Save the two observations on their own pages and download them together.</p></div>

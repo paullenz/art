@@ -251,11 +251,18 @@ const galleryTasks={
   "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project. For a second visit to the project, reconstruct the chapel in 1519 from the Sibyl’s painted seat to the woven scenes of papal succession. Which images could leave the room?"
  ]
 }
+const comparisonWeeks={16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
 function galleryTask(n){
  const task=galleryTasks[n]
  if(!task)return ''
  const [ids,question]=task
- return '<details class="courseBox"><summary>Gallery seminar · '+guidedWorks[ids[0]].label+'</summary><p>'+question+'</p><ol>'+ids.map(id=>'<li>'+link(id,W[id].title+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>'
+ const option={
+  16:[comparisonWeeks[n],'Who gets to touch the body?', 'Choose one pair. List the supports a figure needs and the people entitled to handle it in the story. Test one inference about weight against an object record. End with a limit imposed by the photograph.'],
+  20:[comparisonWeeks[n],'Who witnessed the exchange?', 'Follow the transfer of a key or ring. Draw the people who could actually see it. In Florence a wedding guest could dine in front of a painted pope. Explain the difference between being seen at a ceremony and being there.'],
+  19:[comparisonWeeks[n],'A camera at the church door', 'Put one sentence about Bramante in each of two columns, visible from here and requiring a second view. Use the city guides to correct one sentence. Apply the same distinction to the photographed refectory in Milan.']
+ }[n]
+ const alternative=option?'<details class="courseBox"><summary>Optional comparison · 15 minutes · '+option[1]+'</summary><p>'+option[2]+'</p><ol>'+option[0].map(id=>'<li>'+link(id,artist(W[id]).title+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>':''
+ return alternative+'<details class="courseBox"><summary>Gallery seminar · '+guidedWorks[ids[0]].label+'</summary><p>'+question+'</p><ol>'+ids.map(id=>'<li>'+link(id,W[id].title+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>'
 }
 function exportCourse(){
  const lessons=syllabus.map((w,i)=>{
@@ -461,7 +468,7 @@ return {
  return
  }
  const n=progress.last,w=syllabus[n-1]
- if(w&&(w.readings.includes(page)||w.pair.includes(page)||galleryTasks[n]?.[0].includes(page)||(n===2&&page==="1_6")||(n===22&&(page==='29_12'||(page==='compare'&&l==='29_3'&&r==='29_12')))||(n===23&&state(23).exam?.end&&page===state(23).exam.id)||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
+ if(w&&(w.readings.includes(page)||w.pair.includes(page)||galleryTasks[n]?.[0].includes(page)||comparisonWeeks[n]?.includes(page)||(n===2&&page==="1_6")||(n===22&&(page==='29_12'||(page==='compare'&&l==='29_3'&&r==='29_12')))||(n===23&&state(23).exam?.end&&page===state(23).exam.id)||(n===19&&page==='22_101')||(n===16&&(page==='25_7'||(page==='compare'&&l==='20_4'&&r==='25_7')))||(page==='compare'&&w.pair.join('/')===l+'/'+r)))main.insertAdjacentHTML('afterbegin',`<div class="courseReturn">${link('course/'+n,'← Return to week '+n+' · '+w.title)}</div>`)
  }
 }
 })()
