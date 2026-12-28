@@ -1,6 +1,6 @@
 # Artist catalogue
 
-### ACTIVE CLAIM · scheduled-224809-b790 · UTC start 2026-12-28T22:48:09Z · Q15f Masolino, Domenico Veneziano and Filippo Lippi · base b79050b
+### ACTIVE CLAIM · bdb205f6-f088-8322-8cb6-7a80e38c49aa · UTC start 2026-12-28T22:48:08.274796Z · Q15f Masolino, Domenico Veneziano and Filippo Lippi · base b79050b
 
 ## Q15f · Valladolid workshops and chapel commissions · 28 December 2026
 
