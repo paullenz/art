@@ -395,7 +395,8 @@ function board(){
  return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=foundations.cases.length?'Full lesson':'Study guide'} →</small></a>`
  }).join('')}</div>`).join('')}
  <div class="courseBox"><h2>After Week 24</h2>
- <p>Year One ends here. When you’re ready, open the ${link('course/final','Year One final examination')}. Year Two begins with Term 4. The numbering skips Term 3, so you can go straight from Week 24 to ${link('course/y2w01','the first week of Year Two')}.</p></div>
+ <p>Year One ends here. When you’re ready, open the ${link('course/final','Year One final examination')}. Year Two is a working draft. Its lessons begin with Term 4. The numbering skips Term 3, so you can go straight from Week 24 to ${link('course/y2w01','the first week of Year Two')}.</p>
+ <p id="laterProgress">${[...yearTwo.weeks.keys()].filter(id=>progress[id]?.done).length} of ${yearTwo.weeks.size} Year Two weeks complete</p></div>
  ${yearTwo.board(progress)}
  </section></div>`
 }
