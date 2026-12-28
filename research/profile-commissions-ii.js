@@ -60,6 +60,7 @@ That placement has consequences for our sense of the painter’s labour. From th
 Vasari later saw the work at Castello in the company of the Birth of Venus. His account is precious evidence for a particular gathering of Botticelli’s pictures. Carrying that arrangement back into the painter’s workshop would give us an imagined joint commission on the strength of a later owner’s decision about where two pictures looked well together.
 ^study11_f17`)
 extend(12,{
+  "paeleCorpus": ["Groeningemuseum · Corpus, 1981, no. 9, p. 204 and documents on pp. 222–23 (Dutch)", "https://orfeo.belnet.be/bitstream/handle/internal/10027/CORPUS_01_-_GROENINGE_NL_-_1981.pdf#page=214"],
   "study11_a12": [
     "Musea Brugge · Van der Paele panel and original inscriptions",
     "https://collectie.museabrugge.be/en/collection/work/id/0000_GRO0161_I"
@@ -69,13 +70,17 @@ extend(12,{
     "https://www.museabrugge.be/volumes/general/PERSMAP_DEF_EN_mail_update.pdf#page=9"
   ]
 },`#A second employer in Bruges
-In 1434, the year in which Philip the Good stood godfather by proxy to Jan’s child, a canon in Bruges set in motion an undertaking that would keep the painter occupied close to home. Joris van der Paele wanted to provide for the time when he could no longer take his own place at worship in the church of Saint Donatian. Two years later Van Eyck delivered a picture in which the elderly man could go on kneeling indefinitely.
-The panel was part of a much larger arrangement. The canon endowed two chaplaincies. Masses were to be said for his soul after his death, and the painting was to serve as his epitaph. An institution could undertake to keep saying the words as one generation of clergy succeeded another. To keep the appearance of a single individual available to people who had never known him, the canon engaged the duke’s painter.
+Joris van der Paele, a canon of Saint Donatian’s, had a different problem of time. He could pay for services to continue in the church long after he could attend them himself. How could someone who came to pray there in fifty years know whose generosity had made them possible? Van Eyck painted the canon on his knees, close enough to the Virgin to have a good reason for losing his place in his book.
+Musea Brugge interprets the picture as a memorial for the canon. The striking thing about this memorial is that its subject was still alive when the painter finished it. Joris had time to make further provision for the future. And here a discrepancy opens up between two of the best sources we have.
 ^study11_f12
 #A sentence with two authors
-The original frame is unusually helpful about the division of credit. In the inscription below the picture Joris is the man who caused the work to be made. Jan is identified by name and profession as the painter through whom he did so. The declaration of the foundation follows. The dates 1434 and 1436 survive together, the latter attached to the completion of the work. The time it took to arrange a future for a soul has become part of the public account of an artist’s career.
+The Latin on the lower frame distributes the credit with some care. Joris had the work made. Jan is the painter through whom he did so. Then the words for two chaplaincies stand beside the year 1434. Completion of the picture gets a date of its own, 1436. Read straight through, the inscription seems to give us the whole sequence in a couple of lines.
 ^study11_a12
-There is a further instruction hidden in the little word hic, here. Read in Saint Donatian’s, it fixed the arrangement to the place in which a reader happened to be standing. Read in a museum, it obliges us to reconstruct a building and a body of people. The same problem attends the splendidly dressed figure at the left of the Virgin. Donatian was the patron of the very church in which one encountered his image. He had a quite different claim to be present from George, the saint who shared the kneeling man’s name.
+The 1981 Groeningemuseum catalogue sets the inscription beside the records of the chapter. On 13 September 1434 Joris founded one chaplaincy. On 8 May 1441 he obtained permission for a second. The actual foundation of that second chaplaincy followed on 30 January 1443. By then Jan was dead. A person looking at the panel today can read in one breath a set of arrangements that took more than eight years to put in place.
+^paeleCorpus
+Was the wording brought up to date? It would be satisfying to recover a singular beneath the plural. The catalogue reviews attempts to work out what an earlier line might have said. A reconstruction that fits the space is still a conjecture. A record of a decision by the chapter can date the decision. It cannot date a stroke of paint on the frame.
+^paeleCorpus
+One short word does give the beholder a place to stand. Hic means here. In Saint Donatian’s it would have joined the church in the words to the building around the reader. The richly dressed saint to the left has the same local force. Donatian was patron of the church. George, on the other side, shared the canon’s name.
 #Reading without spectacles
 The canon has interrupted his reading. He keeps hold of the spectacles and book while the armoured saint behind him undertakes the introduction. Follow the change of scale from the narrow rims in the old man’s hand to the broad curve of polished metal above him. Each surface has something to do with the trouble human beings take to see. One corrects the sight of an individual. The other turns a small part of the surrounding world into an image available to anyone who comes close enough.
 ^study11_a12

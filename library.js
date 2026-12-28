@@ -247,7 +247,8 @@ const library={
   "a12": {
    "lines": [
     "#What a duke bought with a salary",
-    "In 1435 the duke intervened when his financial officers proved reluctant to pay Jan at the rate he had authorised. Philip’s argument was essentially about the difficulty of replacing him. For all the romance of the artist at court, a well-timed letter to the accounts department was still necessary.",
+    "In 1435 Philip had to instruct his officers to pay the increased allowance he had authorised for Jan. An annuity for life gave the painter a claim on future income. Collecting it could still require intervention from the man who had granted it. Contrast the fixed task on the town hall façade. What could the duke point to as the thing he had bought? In a year when he needed a painter available for a journey, the important purchase might be the ability to send him at short notice.",
+    "^ey",
     "#The people who paid for Ghent",
     "The great altarpiece was made for the chapel of Joos Vijd and Elisabeth Borluut in the church then dedicated to Saint John, now Saint Bavo’s Cathedral. Close the wings. Husband and wife kneel outside two painted stone saints. Their flesh has colour. The saints, to whom worshippers might have attributed a much greater degree of spiritual life, appear to be made of inert grey matter. Open the doors and the distinction between the living and the represented has to be thought through all over again.",
     "#A chancellor at prayer",
@@ -257,9 +258,7 @@ const library={
    "refs": [
     "12.0",
     "12.1",
-    "12.2",
-    "64.0",
-    "78.0"
+    "12.2"
    ],
    "shop": "Hubert van Eyck was his elder brother and the initiator of the Ghent project according to its inscription. We have no equivalent document for Jan’s own training. Petrus Christus became a citizen of Bruges three years after Jan died. His knowledge of Jan’s pictures has sometimes been converted too readily into a claim that he inherited Jan’s workshop."
   },

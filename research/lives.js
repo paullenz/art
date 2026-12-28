@@ -299,14 +299,21 @@ const lives={
   "A diplomatic mission could also require discretion. Some journeys for which there are payments remain tantalisingly obscure. The temptation is to attach each unexplained absence to a surviving picture containing an unusual tower or a plant associated with southern Europe. A receipt for travelling expenses is an excellent reason to widen the field of possibilities. The tower still needs identifying independently.",
   "^ey",
   "#A godfather with a treasury",
-  "In Bruges Jan established a household with Margareta. In 1434 their first child acquired a godfather of considerable consequence. Philip was represented at the baptism and the ducal gift included six silver vessels made by the Bruges goldsmith Jan Peutin. For a moment the records of the court supply us with an almost absurdly detailed view of the goods arriving at a painter’s house while leaving us unsure even of the child’s sex.",
-  "A prince in this position did several things at once. He extended a relationship of service into the next generation. He recognised a family occasion in public. He put valuable metal, which could be kept, displayed or converted into money, into the hands of the household. A different craftsman in Bruges received an order to make the present. A court’s expenditure on one painter could have a surprisingly long tail through the trades of a city.",
+  "Philip the Good stood godfather by proxy to Jan’s child in 1434. There is a peculiarity about the information preserved by the court. We can count the six silver vessels given for the baptism and name the Bruges goldsmith, Jan Peutin. We are on much less certain ground about the child. The alternatives Philippe and Philippa offered in accounts of the family are a useful warning against turning a probable naming custom into a genealogy.",
+  "The gift put precious metal into a household and work into the hands of another craftsman. That autumn Jan himself took on work for the city. Six stone figures of counts of Flanders on the town hall façade needed colour and gilding. The magistrates paid him the following year. If the only record we had of his work in Bruges were the panels in museums, how likely would we be to picture him responsible for the appearance of sculpture above a public square?",
+  "^ey",
+  "#Finding the workshop",
+  "The address is easier to recover than the room. Ward Leloup and his colleagues followed an annual charge of thirty shillings through the records of Saint Donatian’s to locate Jan’s property on the street now called Gouden-Handstraat. The last payment they trace to him falls on 24 June 1441. There is a lovely temptation to stand at the back of the plot, facing north-east, and supply a window, an easel and a sitter in the cool light.",
+  "The evidence for a structure at the rear comes from much later descriptions and maps. A payment attaches a person to a property. It cannot put him in a particular room. Jan might have let the house or worked elsewhere. The authors favour a home and workshop on the same site, partly because other painters lived that way. That last step in the reconstruction depends on what we know about a trade.",
+  "^ey2",
   "#Margareta speaks",
   "!12_3",
   "In 1439 Jan painted his wife. She was thirty-three according to the lettering. The inscription has her speak of the person who finished her portrait as her husband. Try reading the words aloud while looking at the face. The customary museum introduction in which a famous man is the subject of the sentence and a woman its object has undergone a small domestic revolution.",
   "There are other pleasures in the frame. It is painted to resemble costly stone. Follow the fictitious material round the panel and ask yourself at what point the work begins. A visitor might reasonably say that a man has painted a woman and put a handsome surround on the result. The piece of stone from which the woman addresses us is itself a product of exactly the same illusion as the face.",
-  "Jan died in 1441. Margareta survived him. In the portrait she remains close enough for us to study the arrangement of pins and edges round her head, the turn of her mouth and the folds of the white linen. Of the hours in which the two of them talked about money, children, visitors or the inconvenience of a sitting we have no record. The decision to let her speak in the first person seems the more precious for that.",
-  "^mar"
+  "When Jan died in 1441 the duke made a payment to Margareta equal to a year of her husband’s allowance. She and their daughter Livina are among the likely heirs to the house. For all the precision of the painted portrait, it is the accounts that give us a glimpse of what the loss of the painter might have meant at home. One regular source of income had ended. The payment to the widow was a single one.",
+  "^mar",
+  "^ey",
+  "^ey2"
  ],
  "a13": [
   "#Roger of Tournai",
@@ -922,7 +929,7 @@ Object.assign(library.sources,{
   "https://www.treccani.it/enciclopedia/leonardo-da-vinci_%28Enciclopedia-Italiana%29/"
  ],
  "ey2": [
-  "The house in Bruges",
+  "Leloup and colleagues · Jan van Eyck’s house, workshop and neighbourhood in Bruges",
   "https://cris.vub.be/ws/portalfiles/portal/109336677/Meester_Jans_huus_van_Eicke_Jan_van_Eyc.pdf#page=6"
  ],
  "gdn": [

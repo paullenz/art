@@ -136,7 +136,7 @@ In the Seven Sacraments in Antwerp some faces entered the picture on their own s
  extend("a12",`#A commission with a back to it
 Jan could be employed by a prince and still have to solve a problem familiar to a maker of quite modest domestic objects. What would the customer see on turning the thing round? The answer in the case of Nicolas Rolin is a surface streaked with green, yellow and black, a piece of marble conjured out of an oak board. Compare it with the reverse of Margareta’s small portrait in Bruges. Expensive stone was one of the things a painter could supply without hiring a stonecutter.
 ^q3rlx
-^q3mar
+^mar
 In the Louvre photograph, begin at the seam where the foot of the chancellor’s blue desk covering meets the patterned pavement. Work upwards past the open book to his hands. They have parted company with the page. Continue across the interval between the hands and the infant. The space that separates them contains enough visible country for a long journey. Two people have reached the garden wall ahead of us and stopped to take in the view.
 The Louvre cataloguers can distinguish mills and vines in the countryside, a castle on an island and a considerable difference in the density of building on the two banks of the river. They cannot give the city a secure name. One of the uses of an artist with experience of travel on ducal business might have been his ability to make many places cohere in a single view. No itinerary survives for this particular act of invention.
 !12_3
