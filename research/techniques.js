@@ -67,7 +67,7 @@ Object.assign(library.chapters, {
     "lines": [
       "#The gap between Adam and Eve",
       "!10_5",
-      "Adam has got both hands over his face. Eve, who has other uses for her hands, has left hers appallingly exposed. It is quite possible to spend a long time in front of Masaccio’s Expulsion in the Brancacci Chapel in Florence without paying any attention to the strip of blue between their bodies.",
+      "Adam covers his face with both hands. Eve throws her head back in the open. The comparison photograph presents two records of the same figures under different conditions, with and without the covering leaves. It can help us identify interventions visible to the naked eye. For the workshop’s sequence look instead at what close examination discloses around the edges of the bodies.",
       "The discussion linked below traces a change in the plaster around Adam. At the level of the story the couple are expelled together. At the level of manufacture their bodies could be painted in separate sessions. A working join can sit at the boundary of a sleeve or of a body against the sky. A change in the blue visible in a photograph can also be caused by an older intervention or deterioration. Assigning a particular line to the plastering sequence requires close examination.",
       "That interval is our way into the working life of a fresco painter. What did the people on the scaffold have to know about Eve before they started work on Adam? How much of the scene could they still change once one figure was in place? And what sort of mistake would make it worth knocking off a perfectly sound piece of plaster?",
       "^techw11",
