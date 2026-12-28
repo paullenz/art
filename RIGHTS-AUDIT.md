@@ -82,3 +82,7 @@ The Cleveland Museum of Art designates all three photographs CC0 in its [Open Ac
 - 142_3 · [1940.128](https://www.clevelandart.org/art/1940.128) · Purchase from the J. H. Wade Fund · [web image](https://openaccess-cdn.clevelandart.org/1940.128/1940.128_web.jpg)
 
 269 local period views, 158 public domain, 70 CC0, 41 attribution licences. No archive changes.
+
+### P1600-Q07c · Poligny
+
+142_4 · [Virgin and Child](https://www.metmuseum.org/art/collection/search/467594), attributed to Claus de Werve. The Metropolitan Museum of Art, New York · Rogers Fund, 1933 · 33.23. Checked the object, public domain API flag and [Open Access terms](https://www.metmuseum.org/hubs/open-access). Stored the full [468 × 624 museum JPEG](https://images.metmuseum.org/CRDImages/md/web-large/DP144070.jpg) at plates/poligny.jpg unchanged with CC0 link. Register now 270 local views, 158 public domain, 71 CC0 and 41 attribution licences.
