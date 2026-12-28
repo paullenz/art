@@ -203,4 +203,42 @@ From the cathedral walk back to the east doors of the Baptistery. On the narrow 
 ^q7gate
 ^q7hours
 The inscription was part of an expensive and very public account of a life’s achievement. A clerk needed to make the identity of the man entitled to collect the money clear to the people paying it. It is quite possible for both forms of identification to have worked perfectly in Florence. Neither settles the biological question raised by the dispute about Lorenzo’s parentage. The difference tells us something much more accessible about the uses to which he and his employers put a father’s name.`)
+ Object.assign(library.sources,{
+ q7franchi:['Public Statues and Sculpture Association · Franchi and Son, South Kensington acquisitions','https://pssauk.org/public-sculpture-of-britain/biography/franchi-g-son/'],
+ q7elec:['Victoria and Albert Museum · How was it made? Electrotype','https://www.vam.ac.uk/articles/how-was-it-made-electrotype'],
+ q7bearzi:['Nelson-Atkins Museum of Art · The contemporary casts and Bearzi’s moulds','https://www.nelson-atkins.org/gates/contemporary-casts.html'],
+ q7eden:['Art Institute of Chicago · Original Adam and Eve panel, photograph by the Opificio delle Pietre Dure','https://archive.artic.edu/ghiberti/selected_00.html'],
+ q7front:['Art Institute of Chicago · The complete doors, Opificio delle Pietre Dure photograph','https://archive.artic.edu/ghiberti/selected_02.html'],
+ q7south:['Opera di Santa Maria del Fiore · Vittorio Ghiberti, south door frame, 1453–66','https://duomo.firenze.it/en/discover/baptistry/9176/'],
+ q7east:['Opera di Santa Maria del Fiore · Lorenzo and Vittorio Ghiberti, east door frame','https://duomo.firenze.it/en/discover/baptistry/9177/']
+ })
+ extend('a8',`#The part of the door that stays still
+Try a small piece of bookkeeping on behalf of Lorenzo’s son. Look at the photograph of the complete Gates of Paradise. Start at the top left and follow the outermost band of foliage across the doorway. Now imagine the doors standing wide open. How much of what you have just traced will have moved?
+^q7front
+In a list of masterpieces there is seldom any reason to distinguish a strip of bronze that frames a picture, a strip that frames a moving leaf and a strip that belongs to the building. A person quoting a price for fitting the doors would want that distinction made before agreeing to anything. So would somebody trying to recover the career of Vittorio Ghiberti.
+The cathedral works catalogue the surround separately. They give Lorenzo the assistance of Vittorio on the east front. The account of the design is so precise that you could give directions to a person putting the pieces together. Start at ground level with a vase on each side. Follow the two growths upwards, picking up birds and small creatures as you go. Where the two sides meet above the entrance you need shoots of vine and bunches of grapes. There is a real problem of composition here. How do you make two plants, each of which has spent several metres growing vertically, agree to turn a right angle?
+^q7east
+#What Vittorio did next
+Go round the corner on paper. The catalogue gives the frame on the south side to Vittorio himself. The dates run from 1453 to 1466. Lorenzo was alive at the beginning of that undertaking and had been dead for more than ten years by its end. It is a much better measure of the continuity of a family business than the day on which one man succeeded another.
+^q7south
+!8_4
+What has happened to Adam and Eve on the way round the building? On the east they are the subject of the first square. Eve comes out of Adam’s side. By the right edge of the field the two are having to make their way out of the garden. On the south the Opera describes them low down on the jambs, bearing the vessels out of which the great garlands grow. They have acquired children. People who have lost the use of one garden are made to support a prodigious flowering on the outside of another door.
+^q7south
+There is an occupational advantage to being brought up in a workshop which has spent years thinking about the same building. You know what a visitor may have seen a minute before arriving in front of your work. Whether Vittorio counted on anybody making this particular connection remains an open question. To test it, try the walk in reverse. What would it do to the expulsion if your last sight of the two people about to lose everything had been of them already surrounded by a family?`)
+ extend('t12',`#Three ways to get a tree out of bronze
+!8_4
+Pick the crown of a tree near the upper left corner of the Adam and Eve relief. It is a useful test piece. There are very small changes in level between the sprays of leaves. The whole mass stands clear against a distant stretch of sky. A reproduction might give an excellent account of the outline and leave you surprisingly little to go on inside it.
+Open the Opificio photograph of the original in Chicago’s exhibition catalogue. Match the fork in a trunk before comparing any of the leaves. The two photographs have a very different distribution of light. In the museum photograph there are passages in which the tree is one of the darkest things in a field of pale gold. In the view of the replacement at the Baptistery the dark lines on either side of the picture make a formidable rival for it. Crop both views to the same trunk. How much of the difference persists?
+^q7eden
+Suppose the topmost spray were missing in one picture. Would that give us evidence of something the Arno had carried away in 1966? We should first have to establish the date at which the copy took leave of its parent. The date of the finished metalwork can be quite misleading here.
+#A mould older than the flood
+The doors came down during the Second World War for safekeeping. In the course of the work that followed, Bruno Bearzi took plaster moulds directly from them. The Nelson-Atkins Museum reproduces a photograph of him at work in 1947. Both the casts now in Kansas City and the replacements fitted at the Baptistery in 1990 descend from those moulds.
+^q7bearzi
+Put the dates in order on a sheet of paper. There are forty-three years between the photograph of the moulding and the installation of the new doors. The flood falls inside that interval. A very young bronze can in principle preserve evidence for a condition of its parent that the parent itself has lost. This gives us a reason to examine the copy closely. It gives us no guarantee about a particular leaf. We should still need to find out what happened in the foundry between the negative in plaster and the last touches of the chasing tool.
+#A London tree grows in a bath
+In South Kensington there is a third route back to Ghiberti. The museum bought a reproduction of the doors from the firm of Franchi for £950 in 1866. Here the useful comparison is between two ways of getting metal into the smallest recesses of a mould.
+^q7franchi
+A founder needs the molten bronze to reach the ends of a complicated system of passages while it can still run. In electrotyping the surface on which metal is to collect has to conduct electricity. The metal builds up gradually from a solution. Watch the museum demonstration with the fork in the tree in mind. Where would a bubble trapped against the mould leave its mark? Would it make a lump or a hollow on the finished leaf?
+^q7elec
+We can now give the three trees different jobs. Look in Florence at the entrance to judge how much of the foliage can be made out from the pavement. Go to the museum original to study how gilding survives on the surface. Ask the London tree what detail could be transmitted by a process that allowed the maker to dispense with pouring bronze altogether. It would be an extraordinary piece of luck if a single photograph answered all three questions equally well.`)
 })()

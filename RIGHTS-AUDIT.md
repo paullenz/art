@@ -86,3 +86,7 @@ The Cleveland Museum of Art designates all three photographs CC0 in its [Open Ac
 ### P1600-Q07c · Poligny
 
 142_4 · [Virgin and Child](https://www.metmuseum.org/art/collection/search/467594), attributed to Claus de Werve. The Metropolitan Museum of Art, New York · Rogers Fund, 1933 · 33.23. Checked the object, public domain API flag and [Open Access terms](https://www.metmuseum.org/hubs/open-access). Stored the full [468 × 624 museum JPEG](https://images.metmuseum.org/CRDImages/md/web-large/DP144070.jpg) at plates/poligny.jpg unchanged with CC0 link. Register now 270 local views, 158 public domain, 71 CC0 and 41 attribution licences.
+
+### P1600-Q07g · Adam and Eve, 8_4
+
+Rechecked the [file description](https://commons.wikimedia.org/wiki/File:AdamEveGhiberti.jpg) and local view against the [Opificio photograph of the original](https://archive.artic.edu/ghiberti/selected_00.html) and the [account of the moulds](https://www.nelson-atkins.org/gates/contemporary-casts.html). Our photograph shows the replacement at the Baptistery. 1452 is the completion date of the original work. Commons still describes Thermos as assumed. Retain the qualified name, resized notice and CC BY-SA 2.5 link. No new reproduction of the original or the London electrotype. The other four presumed creator credits and Italian heritage notices remain open.
