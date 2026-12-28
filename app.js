@@ -183,7 +183,7 @@ function detail(o){
  let guide=T.find(x=>x.im===id)
  const guided=!o.kind&&guidedWorks[id]
  const study=guided||(!o.kind&&portraitStudies[id])
- let narrative=guided?guidedReading(id,guided):study?`<h2>${study.heading}</h2>${study.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<p class="links">${study.refs.map(([name,url])=>outside(url,name)).join('<br>')}</p>`:o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${owner.title} · ${objectFiles[id]?.[0]||"c. "+w.year}</p><p>${id===owner.im?owner.p:owner.keys[1]===id?owner.r:w.specificPrompt||'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
+ let narrative=guided?StudyText.show(id,guided):study?`<h2>${study.heading}</h2>${study.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<p class="links">${study.refs.map(([name,url])=>outside(url,name)).join('<br>')}</p>`:o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${owner.title} · ${objectFiles[id]?.[0]||"c. "+w.year}</p><p>${id===owner.im?owner.p:owner.keys[1]===id?owner.r:w.specificPrompt||'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
  main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||(!o.kind&&objectFiles[id]?.[0])||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1>${essayLinks(o)}${o.kind?"":visits.work(id)}<div class="split">${figure(id)}<article>${narrative}
  ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
  <div class="row"><a class="more" href="#compare/${id}/${study?.pair||second||others[0].im}">Compare${study?" with "+W[study.pair].title:""} ↗</a>${o!==owner?link(owner.id,'Read about '+owner.title):''}</div>
@@ -208,6 +208,7 @@ function catalogue(page){
 }
 function find(){
  let before=9999,after=0,active=0,terms=norm(query).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
+ StudyText.search(terms.length && ['Everything','Gallery','Work'].includes(category))
  let hits=all.filter(o=>{
  let a=A[W[o.im||o.id].a],north=[6,12,13,19,20,21].includes(A.indexOf(a))
  if(category!=='Everything'&&(category==='Ideas'?!T.includes(o):category==='Gallery'?!!o.kind:category!==(o.kind||'Work')))return false
