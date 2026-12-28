@@ -30,6 +30,8 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
+### ACTIVE CLAIM · manual-181119-eaf4 · UTC start 2026-12-28T18:11:19Z · R6d comparison · base 9451112
+
 ### R6d underway · 28 December 2026 · next work on relative scale
 
 - **Current decision** · R5 passed and verified at 3b859aa. R6a–c complete through a3393e0. R6d is open. Keep R6e–g and Q15 deferred. The existing edition remains limited to Western European repairs and connected learning, 1250–1600.
