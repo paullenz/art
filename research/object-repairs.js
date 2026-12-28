@@ -96,7 +96,6 @@
   'Hans Holbein the Elder. The museum photograph shows the paper edges. Compare the space around the two heads with the dimensions of the sheet.',
   ['Staatliche Museen zu Berlin · current object record and image credit','https://search.smb.museum/object/obj-954946']
  ]
- W['21_7'].credit='Museo del Prado, Madrid · reproduction via Commons, Public Domain Mark · photographer unrecorded'
  objectFiles['21_7'][1]='Oil on oak · hinged triptych, 147.1 × 224.3 cm overall (Pawlak, 2023)'
  objectFiles['21_7'][2]='Museo Nacional del Prado, Madrid · P002052'
  objectFiles['21_7'].push(

@@ -193,15 +193,19 @@ The Flemish account identifies the pale band as ermine and the patterned fabric 
 Stop at the gold character. The museum reads it as a Gothic G for Gent. Trace its short return at the bottom with your finger and compare the direction of that stroke on the other side. Now carry out the same test with the great returning curve of the tail. A painter has to make a special decision about lettering on an object that can be approached from two sides. A reversed lion would still be a lion. [1]
 At the broad end of the cloth compare the two pairs of eyes at the highest magnification available. STAM sees the Maiden looking out in front on one face and towards the bearer on the other. How certain could you be from these photographs alone? A small displacement of the dark of a pupil can change a glance. So can a small loss in the paint. Record which side you find the easier to read before consulting the catalogue. [1]
 Then try the city messengers’ badge. For the person wearing it the back has a very different use from the front. Think of one change you could make to the painted design if you were released from the obligation to make a picture for the people behind it. [2]`)
- const hay=library.sources.hay=['Bossche Encyclopedie · De hooiwagen, Madrid P2052, closed and open','https://www.bossche-encyclopedie.nl/overig/schilderijen%20%28bosch%29/0108.htm']
+ const hay=library.sources.hay=['Bosch Research and Conservation Project · catalogue 20, Madrid 2052, closed and open','https://boschproject.org/#/artworks/The_Haywain_Prado']
  const every=library.sources.every=['Margaret A. Sullivan · Bosch, Bruegel, Everyman and the Northern Renaissance, Oud Holland 121, especially pp. 121–23','https://rkddb.rkd.nl/rkddb/digital_book/18750176_121_02-03_s002_text.pdf#page=5']
  const pedlar=['Museum Boijmans Van Beuningen · The Pedlar, Rotterdam','https://www.boijmans.nl/en/collection/artworks/1556/the-pedlar']
  const technical=library.sources.haytech=['Museo del Prado · Pilar Silva and Jaime García-Máiquez on the technical study of The Haywain, 1512–15 (video)','https://www.youtube.com/watch?v=O7UGBkUpLbE']
  for(const [id,title,file,pic,h,credit,note] of [
  ['21_6','The Haywain · closed shutters','The_Haywain_Triptych,_ca._1516_(exterior).jpg','hout',1272,'Bosch Research Project via Wikimedia Commons','The join through the bundle belongs to the two wings of the Madrid triptych. Compare the separate Pedlar in Rotterdam.'],
- ['21_7','The Haywain · open triptych','Bosch_-_Haywain_Triptych.jpg','hin',632,'Wikimedia Commons · source recorded as a subscription art database','The Madrid version. The Prado technical presentation uses 1512–15. Wider estimates include 1510–16.']
+ ['21_7','The Haywain · open triptych',null,null,null,null,'The Madrid version. The Prado technical presentation uses 1512–15. Wider estimates include 1510–16.']
  ]){
- W[id]={id,a:21,title,year:1514,file,path:'plates/'+pic+'.jpg',size:[960,h],credit:'Hieronymus Bosch · Museo del Prado · '+credit+' · public domain'}
+ const view=pic?{file,path:'plates/'+pic+'.jpg',size:[960,h],credit:'Hieronymus Bosch · Museo del Prado · '+credit+' · public domain'}:{
+  external:true,sourceType:'OPEN TRIPTYCH',rights:hay[1],credit:'Museo Nacional del Prado · Bosch Research and Conservation Project',
+  sourceNote:'On the Bosch Research and Conservation Project page, scroll past the traveller on the closed shutters. Select the three panels below to examine the open triptych.'
+ }
+ W[id]={id,a:21,title,year:1514,...view}
  A[21].keys.push(id)
  objectFiles[id]=['About 1512–15','Paint on oak · hinged triptych','Museo Nacional del Prado, Madrid · P2052',note,hay,technical]
  }
