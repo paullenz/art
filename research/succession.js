@@ -35,7 +35,9 @@ What had actually passed from one man to the other? Consider a mason asked for a
 #How much of a tomb can a nephew inherit?
 Dijon credits Jean de Marville, Sluter, de Werve and their workshops. Read those names as a sequence and it is easy to imagine a single design executed in instalments. Following Susie Nash, the museum raises a much more unsettling possibility. Sluter may have set aside Marville’s scheme and started the monument we know. In that case even an accurately dated payment for work on Philip’s tomb could concern a different object from the one in front of us.
 ^cat142_0
-The museum assigns de Werve a formidable share of the final undertaking. Besides completing the procession he was responsible for the figure of Philip himself, the lion at his feet and the angels carrying the helmet. Jean Malouel’s colour and gilding helped bring the different pieces into relation. By the end of 1410 de Werve had been paid. He would remain in ducal service until his death in 1439.
+The museum assigns de Werve a formidable share of the final undertaking. Besides completing the procession he was responsible for the figure of Philip himself, the lion at his feet and the angels carrying the helmet. Jean Malouel’s colour and gilding helped bring the different pieces into relation. Dijon dates the installation to 1410. Henri Drouot places the closing account for the work in 1411. He would remain in ducal service until his death in 1439.
+^cat142_0
+^q15Dijon
 ^cat142_1
 #The one person who cannot join in
 !142_2
