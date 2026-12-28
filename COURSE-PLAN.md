@@ -2,8 +2,18 @@
 
 ## Active priority · Connected biographies and workshop evidence · 28 December 2026
 
-### ACTIVE CLAIM · manual-214019-daf79 · UTC start 2026-12-28T21:40:19Z · Q15f · early Italian family workshops and commissions · base e2049c0
+### Q15f · Masaccio and Fra Angelico commission biographies · verified group · 28 December 2026
 
+Manual run **manual-214019-daf79**, UTC start **2026-12-28T21:40:19Z**, claimed against expected head **e2049c0f8359784ae2541ac59f498720be1f7457**. Claim commit e9c6a1276159685fa9a6b003fe3088d7bfd6ceb2. Published source and generated runtime updates in commits [fea48f6](https://github.com/paullenz/art/commit/fea48f6be720a61fe677176c624c754631d65133), [a7bb49a](https://github.com/paullenz/art/commit/a7bb49a5e7732ff8ac2dc9981e4ebf59ddca6eb8) and [8626e7f](https://github.com/paullenz/art/commit/8626e7f1e9c534865011da3f45f617b08bfc45ae). No overlap was present at claim time.
+
+- **Masaccio (a10)** · 506 new original biography words on the Berlin *desco da parto*, family workshop attribution and the social function of perspective. The Berlin record remains the evidence for the object and Neville Rowley’s attribution; Scheggia’s authorship of the reverse is retained as a proposal, not a fact.
+- **Fra Angelico (a11)** · 534 new original biography words on the Linen Weavers’ guild commission, Dominican workshop context, the Uffizi *Glorification of Mary* and the debated *Thebaid*. The Uffizi’s Bridget-of-Sweden connection is marked probable; the *Thebaid* attribution history remains explicit.
+- **Rights and images** · no new image embeds, files, dimensions or reuse claims. Existing 346 early artwork views remain 336 embedded and ten source-only; 191 scaled and 155 unscaled. Existing routes, notes, assessments, exports, noindex and later material are unchanged.
+- **Reading count** · +1,040 counted biography words. Western Europe 1250–1600 now **392,205**: 232,667 artist, 73,240 topic, 6,715 shared, 76,701 guided, 2,882 portrait. Inventory remains 104 biographies, 262 guided studies and 477 sitewide views.
+- **Verification** · GitHub main contains the source, generated core markers and seven/eight generated chapter records; direct HTTP checks returned 200 for the home, core and chapter payload. Cloud Chrome loaded the Masaccio route and existing gallery at the fresh published URL. A cloud-browser lazy chapter request still displayed “This chapter could not be loaded” while the direct chapter payload was 200; this is recorded as an open deployment/runtime verification issue rather than silently treated as passed. No physical Safari test. No new issue was created for an image or attribution.
+- **Next** · retry the lazy chapter loader at 320, 390 and 1280 px after CDN/runtime convergence, then continue Q15f with documented early-Italian workshop or Iberian Valladolid evidence. Keep doubtful reproductions source-only and preserve the 1600 boundary.
+
+Claim released after the ledger updates; the next run must recheck main before claiming.
 ### Q15e · Gaspar Vaz, Iberian workshops and fifteen evidence reviews · 28 December 2026
 
 Manual run manual-210500-e534 from e534ec2 at 21:05:00 UTC; claim 2c34509. [Staged edition](https://github.com/paullenz/art/commit/c44703b4cf4bb159d7cea1fcd8da40daca3104be) and [activated index](https://github.com/paullenz/art/commit/3593278495ff2ce3d800be0ef630a8f83486cf9b). The published index matched the local activation file byte-for-byte. Live desktop Chrome displayed the new biography, all three studies, three reviewed connections, paired comparison and Week 24 return routes. Claim released.
