@@ -183,3 +183,6 @@ Wikimedia Commons public-domain reproductions of paintings. 161_1 [Magi](https:/
 
 ### P1600-Q13d · Setúbal
 162_1 [Annunciation](https://commons.wikimedia.org/?curid=57579709), public domain via Universidade do Porto. 162_2 [Angel and saints](https://commons.wikimedia.org/?curid=75170198), GualdimG, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Use the photograph licence although the painting is public domain. Local Wikimedia Commons resizes at 500 px with source and credit. Inspected against the published subject list and municipal attribution. Keep both works under the workshop designation. Reflections limit identification of small objects.
+
+### P1600-Q13e · Évora
+163_1 [Two friars](https://commons.wikimedia.org/?curid=61574816), Sailko [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), resized. Follow MNAA 293 Pint for the second subject, Anthony, despite the filename. 163_2 [Entombment](https://commons.wikimedia.org/?curid=23338577) MNAA 98 Pint via MatrizNet, public domain. Both 500 px Wikimedia Commons versions inspected. Keep credit and exact source filename.
