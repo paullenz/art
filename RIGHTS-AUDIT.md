@@ -180,3 +180,6 @@ The later technical comparison on Oliver’s page links to [Fitzwilliam 3868, fi
 
 ### P1600-Q13c · Two cathedral towns
 Wikimedia Commons public-domain reproductions of paintings. 161_1 [Magi](https://commons.wikimedia.org/?curid=10112103) via University of Coimbra and 161_2 [Annunciation](https://commons.wikimedia.org/?curid=2273289) via Pintura Portuguesa at 500 px. 161_3 [Peter](https://commons.wikimedia.org/?curid=1216087) via See of Viseu, 960 px detail. Inspected against Viseu and Lamego museum descriptions. Link to the complete Peter for the predella. Do not substitute the older WGA photograph with a different assembly. Workshop attribution on 161_1, excluded from single-artist quiz.
+
+### P1600-Q13d · Setúbal
+162_1 [Annunciation](https://commons.wikimedia.org/?curid=57579709), public domain via Universidade do Porto. 162_2 [Angel and saints](https://commons.wikimedia.org/?curid=75170198), GualdimG, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Use the photograph licence although the painting is public domain. Local Wikimedia Commons resizes at 500 px with source and credit. Inspected against the published subject list and municipal attribution. Keep both works under the workshop designation. Reflections limit identification of small objects.
