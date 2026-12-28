@@ -30,6 +30,8 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
+### ACTIVE CLAIM · manual-174835-eaf4 · UTC start 2026-12-28T17:48:35Z · R5 reconciliation and R2/R4 access · base 7627134
+
 ### Repair progress · 28 December 2026 · R2 patronage and gifts, R4 access
 
 - **Remaining review** · R1 complete. R2 conceptual checks continue. Next review a160/a49 and a144/a20 for distinct arguments about shared evidence. R2/R4 access priority is [13_1](https://paullenz.github.io/art/#13_1), where both guided sources challenged retrieval. Find a stable public object record and independent technical evidence for the support, preserving the Prado reference. R3 keep all doubtful reproductions withdrawn pending proof. R5 still open, including credit checks, archive exceptions and editorial reconciliation. Keep R6a–g and Q15 deferred.
