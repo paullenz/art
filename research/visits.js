@@ -204,7 +204,7 @@ const visits=(()=>{
  jewels:{venue:'The Met, New York · online object table',title:'How small is a court?',time:25,week:9,body:()=>`
  <p>Before opening the images, draw three ovals on paper. Give them heights of 27, 40 and 47 millimetres and widths of 22, 33 and 39. Leave a thumb’s breadth between them. The measurements refer to the paintings. Keep the sheet on the table throughout the visit.</p>
  <h2>Seven minutes to set the scale</h2>
- <p>Match ${link('151_1','a woman in a jewelled surround')}, ${link('151_2','a woman with a pendant')} and ${link('151_3','a young man in black')} to the ovals using their object records. Mark the height of the eyes and the lowest visible point of the chin on each. Which sitter has effectively bought the most room for a face?</p>
+ <p>Match ${link('151_1','a woman with a pendant')}, ${link('151_2','a woman in a jewelled surround')} and ${link('151_3','a young man in black')} to the ovals using their object records. Mark the height of the eyes and the lowest visible point of the chin on each. Which sitter has effectively bought the most room for a face?</p>
  <h2>Ten minutes to change the light</h2>
  <p>Set ${link('compare/151_1/151_2','the women together')}. Is the brightest point on each head inside the painted oval? Find one shadow cast on the photographic background and one you think the painter supplied. Give a reason for your distinction. Use ${link('a151','Hilliard’s training')} to suggest a third possibility for a highlight.</p>
  <h2>Eight minutes for an ambassador</h2>
