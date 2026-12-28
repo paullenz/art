@@ -41,12 +41,13 @@ The museum assigns de Werve a formidable share of the final undertaking. Besides
 !142_2
 Try giving an account of Philip’s funeral from the position of the man who has turned his head. He can look along the arcade, across the church or at the back of a companion. However far he tips his head he cannot look through the slab above him. His lord lies there with his eyes open.
 ^cat142_0
-A visitor has a privilege denied the mourners. A step backwards and a change in the height of the head bring the two levels of the monument together. The man represented as permanently present upstairs can be experienced as quite painfully absent downstairs. I find that a more affecting contrivance than anything one can infer about the sadness of an individual face.
+The Dijon monument offers its spectator two levels of attention. The duke occupies an open slab, with a lion below his feet and angels carrying his helmet. The much smaller mourners appear and disappear between carved arcade supports as the spectator moves. Their individual poses hold together even when the columns hide an adjacent figure. The national catalogue for mourner no. 12 credits Sluter and de Werve, identifying a design and inception under Sluter and completion under de Werve. That collaborative attribution is compatible with Cleveland cataloguing individual figures under De Werve. A credit for making part of the procession does not establish who planned each interval or modelled the first version of a hand.
+^r9Pleurant
 #A choice of neighbours
 !142_1
 Set the man with a hand at his chest beside the one looking sharply to the side. A look that went out into the empty museum photograph now has a possible destination. Exchange their positions. One man seems to have made a conspicuous decision to look away. With a pair of photographs we can manufacture a quite convincing rebuff in a few seconds.
 ~142_2/142_1
-The experiment explains the interest of a very small piece of information in the Cleveland record. A plaster substitute occupies the place of the bearded man on the tomb in Dijon. The cast gives the people on either side a neighbour again. A scholar wanting to know how the sculptor finished the inside of the hood would have good reason to go to Cleveland. Someone studying the timing of a glance would want to see the substitute too. Neither journey by itself would demonstrate the order of the procession in 1410.
+Cleveland records that a plaster cast stands in the Dijon tomb in place of 1958.66. It gives the original’s depth as 15 centimetres, greater than its width of 12.7 centimetres. In a frontal photograph the deep folds at the side can disappear into the shape of the hooded figure. In a cast installed under an arcade, shadows and changing lines of sight recover some of that depth. The situation of the cast can be studied in Dijon while the material, surface and traces of work on the original remain questions for the Cleveland object.
 ^cat142_2
 #The second journey to Cleveland
 !142_3
@@ -80,7 +81,7 @@ At just under forty-two centimetres high the whole man is shorter than many a ch
  const mary=['The Met · Attributed to Claus de Werve, Virgin and Child, 33.23','https://www.metmuseum.org/art/collection/search/467594']
  const forsyth=['William H. Forsyth · A Fifteenth-Century Virgin and Child Attributed to Claux de Werve, pp. 41–63','https://resources.metmuseum.org/resources/metpublications/pdf/Fifteenth_Century_Virgin_and_Child_Claux_de_Werve_The_Metropolitan_Museum_Journal_v_21_1986.pdf#page=1']
  const exchange=['Dijon Musées · Archives of the ducal tombs, the tenth replacement mourner, September 2025, pp. 1–2','https://musees.dijon.fr/wp-content/uploads/sites/43/2025/09/CP-10e-pleurant-neogothique.pdf']
- Object.assign(library.sources,{q7mary:mary,q7forsyth:forsyth,q7exchange:exchange,q7beard:cm[0]})
+ Object.assign(library.sources,{r9Pleurant:["French national museum catalogue · Dijon mourner no. 12, CA 1416", "https://pop.culture.gouv.fr/notice/joconde/01370039501"],q7mary:mary,q7forsyth:forsyth,q7exchange:exchange,q7beard:cm[0]})
  W['142_4']={id:'142_4',a:142,title:'Virgin and Child, Poligny · attributed to Claus de Werve',year:1417,path:'plates/poligny.jpg',size:[468,624],rights:mary[1],credit:'The Metropolitan Museum of Art, New York · Rogers Fund, 1933 · 33.23 · CC0'}
  A[142].keys.push('142_4')
  objectFiles['142_4']=['c. 1415–19','Limestone with paint and gilding · 135.5 × 104.5 × 68.6 cm','The Metropolitan Museum of Art, New York · 33.23','The Met qualifies both the attribution and the proposal that this was a ducal gift to the Poor Clares.',mary]

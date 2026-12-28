@@ -163,7 +163,15 @@ The account of the catastrophe in Job 1 is delivered to the father by a survivor
 Instead he has gone to the trouble of grouping four slim shafts together in a single support. Look for the little medallions, the garlands and the heads of rams. Before accepting a description of this architecture as Italian influence, try a simpler piece of reconstruction. Pick out one of the complicated supports and work out what has to land on the people below if it gives way. Every added piece of carving increases the pleasure of looking at the structure and the horror of being under it.
 Here the court painter’s ability to describe expensive things acquires a peculiarly bitter use. Job’s prosperity has to be credible before the loss of it can mean much. We get to spend a little time admiring a family’s wealth at the very instant when the family can no longer enjoy it.
 ^study13_129_1`)
+Object.assign(library.sources,{
+ cat141_4:["Commons reproduction · Portrait of a Boy with Brown Hair, Kunstmuseum Basel",library.sources.cat141_4[1]],
+ cat141_5:["Commons reproduction · Portrait of a Boy with Fair Hair, Kunstmuseum Basel",library.sources.cat141_5[1]],
+ cat141_6:["State Hermitage Museum · Portrait of a Young Man, ГЭ-685","https://hermitagemuseum.org/digital-collection/38777"],
+ cat141_7:["Commons reproduction · The Island of Utopia, Folger copy",library.sources.cat141_7[1]]
+});
 extend(141,{
+  "r9HermCatalogue": ["State Hermitage · Western European Art catalogue, p. 171, monogram and material", "https://hermitagemuseum.org/uploads/files/publications/d41d8cd98f00b204e9800998ecf8427e1731921599.pdf#page=98"],
+  "r9BaselVerso": ["Kunstmuseum Basel · Verso exhibition, Jörg Schweiger and his family arms", "https://kunstmuseumbasel.ch/en/file/7512/bac17df0/Verso_Saalbooklet_EN.pdf#page=11"],
   "study13_141_0": [
     "Morgan Library · Utopia, PML 19444, title border credits",
     "https://www.themorgan.org/exhibitions/online/holbein/utopia"
@@ -180,7 +188,9 @@ extend(141,{
 Open the Basel Utopia at the title page and it is possible to meet the wrong Holbein twice before reaching Ambrosius. The Morgan Library’s description of its copy, PML 19444, gives the design of the woodcut border to Hans the Younger. The man credited with translating it into a printable block is another Hans, Hans Hermann. Ambrosius enters the account as the designer of the new island map. A family history written from a handful of illustrations needs to allow room for a printer’s stock cupboard.
 Johann Froben had at his disposal a border designed in 1516. He could use it again in 1518 around a fresh setting of type. Ambrosius’s new work and his brother’s earlier design thus reached a reader together. They could do so without the two young men sitting down together to plan a book. A bound volume is excellent evidence for a working relationship with the same printing house and much less decisive evidence for a shared afternoon at a drawing table.
 ^study13_141_0
-The Bavarian State Library’s digital copy gives some idea of the competition for attention. Try finding the island by turning the leaves from the beginning. A title has to persuade somebody to go on reading. A border has to work around the words the printer thinks will accomplish that. The island gets a chance to detain the reader. It is easy to lose several minutes finding a way in from the sea before asking who will be waiting ashore.
+The Bavarian State Library’s digital copy preserves the sequence in which the reader can examine these choices. The title border and the map occupy distinct positions in a single book, and the Morgan identifies the cutter of the reused border as Hans Hermann. A block could be moved from one setting of type to another. This makes the volume evidence of connected work by a printer, a cutter and two designers, while a printed title page alone cannot supply an account of who cut the island image. Compare the change of direction between the two processes of looking, from the ornate frame around the title to the observer who looks down on the settlement.
+^r9BaselVerso
+^r9HermCatalogue
 ^study13_141_2
 #Fifty-four towns
 More gave his island fifty-four towns built to a common plan. The Library of Congress reproduces the 1518 map and singles out the capital, Amaurot, on the Anyder. Suppose Froben had asked Ambrosius for a picture from which a traveller could distinguish each town from its neighbours. The better the Utopians had succeeded in making their settlements alike, the more trouble the draughtsman would have had meeting that request.
