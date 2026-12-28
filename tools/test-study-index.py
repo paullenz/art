@@ -1,7 +1,7 @@
 """From repo root run python tools/test-study-index.py with Playwright + Chromium.
 Set CHROMIUM for a custom executable. Requests stay inside this test context.
 """
-import os
+import os, json, re
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -45,18 +45,30 @@ with sync_playwright() as pw:
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.route('**/*', serve)
         if legacy:
-            # Restore the complete editorial scripts in the generated order.
+            # Rebuild the unmodified editorial script order in an isolated page.
             def original(route):
-                path=root/route.request.url[len(base):].split('?')[0]
-                names=path.read_text().splitlines()[0].split(' from ')[1].split()
-                scripts=[(root/'research'/(name+'.js')).read_text() for name in names]
-                route.fulfill(body='\n;\n'.join(scripts),content_type='text/javascript')
-            page.route('**/records/guides-*.js*',original)
+                html=(root/'index.html').read_text()
+                src=json.loads((root/'tools/reading-sources.json').read_text())
+                names='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings'
+                idx=src.index('GUIDES')
+                src[idx:idx+1]=['research/'+name+'.js' for name in names.split()]
+                body=html[:html.index('<script src=')]+''.join('<script src="'+n+'"></script>' for n in src)+html[html.rindex('</script>')+9:]
+                route.fulfill(body=body,content_type='text/html')
+            page.route(base,original)
         page.goto(base+'#gallery',wait_until='domcontentloaded')
         return page
+    def searches(page):
+        page.evaluate("location.hash='search'")
+        answers={}
+        for value in ['patchwork masonry skyline','perspectvie','Dürer','duccio','fountain','van Eyck before 1450','Burgundy','Teerlinc','Ognissanti','under-drawing','église','Lorenzo','zzqxx']:
+            page.locator('#query').fill(value)
+            page.wait_for_function("document.querySelector('#readingStatus').textContent===''")
+            answers[value]=page.locator('#results .tile').evaluate_all("xs=>xs.map(x=>x.hash)")
+        return answers
     canonical = open_page(True)
     baseline = snapshot(canonical)
     totals = count(canonical)
+    expected=searches(canonical)
     canonical.wait_for_load_state('networkidle')
     canonical.close()
     p = open_page(False)
@@ -68,10 +80,18 @@ with sync_playwright() as pw:
     p.locator('.italianReading').wait_for()
     assert p.evaluate("document.activeElement.getAttribute('aria-label')==='Guided reading'")
     p.evaluate("location.hash='search'")
-    p.route('**/records/study-*.json',lambda r:r.abort(),times=1)
+    p.route('**/records/terms-*.json',lambda r:r.abort(),times=1)
     p.locator('#query').fill('patchwork masonry skyline')
     p.get_by_text('Retry full search',exact=True).click()
     p.locator('#results a[href="#18_8"]').wait_for()
+    actual=searches(p)
+    assert actual==expected,[k for k in expected if expected[k]!=actual[k]]
+    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length')>200
+    p.route('**/records/chapters-*.json',lambda r:r.abort(),times=1)
+    p.evaluate("location.hash='a12'")
+    p.get_by_role('button',name='Retry chapter').click()
+    p.locator('.reading .passage').first.wait_for()
+    assert '§' not in p.locator('main').inner_text()
     p.evaluate('StudyText.all()')
     current = snapshot(p)
     for key in baseline:

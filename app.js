@@ -135,7 +135,7 @@ function filterTies(){
 }
 function essayLinks(o){
  if(!essays[o.id])return ''
- const jump=(cls,title)=>`<button onclick="document.querySelector('.${cls}').scrollIntoView()">${title} ↓</button>`
+ const jump=(cls,title)=>`<button onclick="(document.querySelector('.${cls}')||document.querySelector('.reading')).scrollIntoView()">${title} ↓</button>`
  return `<div class="row">${jump('reading','Read the essay')}${lookingGuides[o.id]?jump('guided','Guided looking'):''}${o.keys?jump('archive','More artworks'):''}${o.keys?jump('workshop','Training &amp; connections'):''}${jump('bibliog','Sources')}${link('connections','All connections →')}</div>`
 }
 function readPart(i){
@@ -188,7 +188,7 @@ function detail(o){
  ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
  <div class="row"><a class="more" href="#compare/${id}/${study?.pair||second||others[0].im}">Compare${study?" with "+W[study.pair].title:""} ↗</a>${o!==owner?link(owner.id,'Read about '+owner.title):''}</div>
  <div class="links hint">Further reading &nbsp; <a href="${a.link}" target="_blank" rel="noopener">${new URL(a.link,location.href).hostname.replace(/^www\./,"")} ↗</a> · <a href="${owner.reference||'https://en.wikipedia.org/wiki/'+owner.wiki}" target="_blank" rel="noopener">Artist reference ↗</a></div><hr>${notebook(o.id)}</article></div>
- ${essays[o.id]?chapters(o):'<h2>Connections</h2>'+grid([...related,...others].slice(0,4))}
+ ${essays[o.id]?(typeof ChapterText==='undefined'?chapters(o):ChapterText.display(o)):'<h2>Connections</h2>'+grid([...related,...others].slice(0,4))}
  ${o.keys?`<h2>Selected works</h2><div class="row"><select aria-label="Gallery order" onchange="sortGallery('${o.id}',this.value)">${options(['Curated order','By date','By title'])}</select><a href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(o.title)}" target="_blank" rel="noopener">Explore more on Commons ↗</a></div><div id="selected">${grid(o.keys.map(k=>W[k]))}</div>${o.noArchive?'':archiveShell(o.id)}`:''}
  <div class="row">${n>0?link(topics[n-1].id,'← '+topics[n-1].title):''} ${link('home','Timeline')} ${n>=0&&topics[n+1]?link(topics[n+1].id,topics[n+1].title+' →'):''}</div></section>`
  if(lookingGuides[o.id])initLooking(main.querySelector('.guided'))
@@ -208,13 +208,14 @@ function catalogue(page){
 }
 function find(){
  let before=9999,after=0,active=0,terms=norm(query).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
- StudyText.search(terms.length && ['Everything','Gallery','Work'].includes(category))
+ if(typeof ChapterText!=="undefined")ChapterText.search(terms.length)
+ else StudyText.search(terms.length && ['Everything','Gallery','Work'].includes(category))
  let hits=all.filter(o=>{
  let a=A[W[o.im||o.id].a],north=[6,12,13,19,20,21].includes(A.indexOf(a))
  if(category!=='Everything'&&(category==='Ideas'?!T.includes(o):category==='Gallery'?!!o.kind:category!==(o.kind||'Work')))return false
  if(region!=='All regions'&&region!==(a.region|| (a.id==='a37'?'Mughal India':north?'Northern Europe':'Italy')))return false
  if(active&&(!o.keys||active<Number(o.ev[0][0].match(/\d{4}/)?.[0]||o.year)||active>+(o.life.match(/\d{4}/g).at(-1))))return false
- let s=norm([o.title,o.year,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,o.extra,a.region||(a.id==='a37'?'mughal india':north?'northern europe burgundy netherlandish':'italian italy'),o.keys?.map(k=>W[k].title)].join(' '))
+ let s=norm([o.title,o.year,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,typeof ChapterText==="undefined"?o.extra:ChapterText.extra(o),a.region||(a.id==='a37'?'mughal india':north?'northern europe burgundy netherlandish':'italian italy'),o.keys?.map(k=>W[k].title)].join(' '))
  return o.year<before&&o.year>after&&terms.every(t=>s.includes(t)||s.split(/\W+/).some(x=>similar(t,x)))})
  if(terms.length)hits.sort((a,b)=>Number(norm(b.title).includes(terms[0]))-Number(norm(a.title).includes(terms[0])))
  else hits.sort(category==='Artist'?(a,b)=>a.title.localeCompare(b.title):byDate)

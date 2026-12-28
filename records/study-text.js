@@ -31,7 +31,7 @@ const StudyText=(()=>{
     pending.set(n,task)
     return task
   }
-  function all(){return Promise.all(studyFiles.map((_,n)=>load(n)))}
+  function all(){return Promise.all([...studyFiles.map((_,n)=>load(n)),typeof ChapterText==="undefined"?null:ChapterText.all()])}
   function show(id,study) {
     if(study.chunk==null)return guidedReading(id,study)
     const token=++generation
