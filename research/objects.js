@@ -24,7 +24,7 @@ const objectFiles={
 function recordFor(id){
  if(!objectFiles[id])return ''
  const [date,material,place,note,...refs]=objectFiles[id]
- return `<details class="objectFile"><summary>Object record · ${date}</summary><p><strong>${material}</strong><br>${place}</p><p>${note}</p>${refs.map(key=>{
+ return `<details class="objectFile"><summary>Object record · ${date}</summary><p><strong>${material}</strong><br>${place}</p><p>${note}</p>${typeof BrugesPilot==='undefined'?'':BrugesPilot.reading(id)}${refs.map(key=>{
  const [title,url]=Array.isArray(key)?key:foundations.sources[key]
  return outside(url,title)
  }).join('<br>')}</details>`
