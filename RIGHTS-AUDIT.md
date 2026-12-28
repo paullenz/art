@@ -171,3 +171,6 @@ The later technical comparison on Oliver’s page links to [Fitzwilliam 3868, fi
 
 ### P1600-Q12c · Lisbon
 158_1 · [Daniel VILLAFRUELA](https://commons.wikimedia.org/?curid=38070328) as requested, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), 1280 px full assembly. 158_2–4 · Sailko [Infante](https://commons.wikimedia.org/?curid=61574450), [Fishermen](https://commons.wikimedia.org/?curid=61574445), [Knights](https://commons.wikimedia.org/?curid=61574466), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), 500 px. Commons resizes with credits in viewer. All inspected, matched against the Lisbon museum sequence. Four views of the same set, no separate works inferred. The photographic colour and framing record earlier displays.
+
+### P1600-Q13a · Santo Tomás, Ávila
+159_1 [Ordeal](https://commons.wikimedia.org/?curid=430020) and 159_2 [Auto](https://commons.wikimedia.org/?curid=279413). Inspected full panels against The Lost Mirror nos. 52 and 65. Museo Nacional del Prado via Wikimedia Commons, faithful two-dimensional reproductions marked public domain. Local 500 px derivatives. The catalogue range takes precedence over the year in a filename.
