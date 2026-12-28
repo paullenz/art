@@ -90,3 +90,7 @@ The Cleveland Museum of Art designates all three photographs CC0 in its [Open Ac
 ### P1600-Q07g · Adam and Eve, 8_4
 
 Rechecked the [file description](https://commons.wikimedia.org/wiki/File:AdamEveGhiberti.jpg) and local view against the [Opificio photograph of the original](https://archive.artic.edu/ghiberti/selected_00.html) and the [account of the moulds](https://www.nelson-atkins.org/gates/contemporary-casts.html). Our photograph shows the replacement at the Baptistery. 1452 is the completion date of the original work. Commons still describes Thermos as assumed. Retain the qualified name, resized notice and CC BY-SA 2.5 link. No new reproduction of the original or the London electrotype. The other four presumed creator credits and Italian heritage notices remain open.
+
+### P1600-Q08b · Michelangelo
+
+27_7 uses the unaltered web image DP826907.jpg (460 × 624), recto only. [The Met, 24.197.2](https://www.metmuseum.org/art/collection/search/337497) marks the sheet Public Domain and its collection API returns isPublicDomain true. [Open Access](https://www.metmuseum.org/hubs/open-access) supplies the CC0 terms. Purchase, Joseph Pulitzer Bequest, 1924. Checked the displayed side visually. The Vatican detail and reverse remain external references.
