@@ -12,6 +12,8 @@ const ConnectionPaths = (() => {
   }
   const evidence = {documented:'Documented',observed:'Observed',inferred:'Inferred',disputed:'Disputed'}
   const extra = {
+    casciaTriptych:['Museo Masaccio · The San Giovenale Triptych','https://www.museomasaccio.it/en/the-triptych/'],
+    marcoLoggia:['Museo di San Marco · Antonio Paolucci on the Annunciation','https://museodisanmarco.blog/2024/02/06/san-marco-impareggiabile-luogo-dello-spirito-il-museo-e-lannunciazione-di-beato-angelico-nelle-parole-di-antonio-paolucci/'],
     competitionRelief:['Museo Nazionale del Bargello · Brunelleschi and Ghiberti competition reliefs','https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900287016'],
     castileFamily:['PARES · Alonso Berruguete, family and career','https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/64389'],
     juniInocencio:['Museo Nacional de Escultura · retable by Juni and Inocencio Berruguete','https://ceres.mcu.es/pages/Main?idt=5684&inventary=A26conjunto&museum=MNEV&table=FMUS'],
@@ -29,6 +31,10 @@ const ConnectionPaths = (() => {
     room:['National Gallery · NG186','https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait']
   }
   const reviews=[
+    ['a52','a10','teaching-comparison','observed','The Cascia museum traces the floor lines to a point at Mary’s neck. In the later panel, look to either side of her neck for the ends of Anne’s sleeves. A construction in depth and an embrace can both direct attention to the same place.',['casciaTriptych','cat52_1']],
+    ['a53','a11','visual-analogy','observed','An oblique band of shade cuts across the rear wall above the throne at Santa Lucia. In the San Marco fresco the slender column between Gabriel and Mary changes gradually from light to dark. Compare the cast shadow with the shading that makes a shaft look round.',['cat53_1','marcoLoggia']],
+    ['a45','a17','training','documented','The National Gallery identifies Filippo as Botticelli’s master. The fringe of fine hair against Mary’s forehead and the loose strands of the woman beside the blue wind in Primavera pose different problems. The apprenticeship alone cannot tell us how Botticelli learnt to paint hair in motion.',['17.0','cat45_1','study11_f17']],
+    ['a55','a45','family','documented','The National Gallery cites a report from about 1490 that recommends Filippino by naming his teacher and invoking his father’s reputation. In the two Madonnas, look for the cushion. It has moved from the mother’s chair to the child’s book. Family ties leave the route by which a particular design travelled open.',['cat55_0','cat55_1','cat45_1']],
     ['a170','a161','attribution','inferred','The museum identifies Vaz as a contributor to the predellas. Its attribution of the Cassurrães panel separates the handling of the two men. The 1515 deed places both painters at the same transaction, without documenting a division of brushwork in the 1529 ensemble.',['cat170_2','cat170_5','cat170_10']],
     ['a170','a162','documented-contact','documented','Viterbo’s account likewise identifies Vaz as in Afonso’s service. The museum says he trained in Afonso’s shop. This is stronger evidence than resemblance, but neither source sets out the terms of an apprenticeship.',['cat170_2','cat170_3','cat170_1']],
     ['a170','a43','influence','inferred','Compare the museum’s proposed source for Mary with Melencolia I itself. The Prodigal Son is also proposed for the architecture. The engravings suggest a route for visual ideas, not an encounter between artists.',['cat170_4','cat170_11','cat170_12']],

@@ -210,7 +210,7 @@ A generation later Domenico Veneziano had to find room on a high altar for the s
 ^q15AnneLucy
 At Santa Lucia it takes a little local knowledge to appreciate why the woman at the edge has a particular claim upon the people in front of the altar. In the Sant’Ambrogio picture a stranger can see immediately why Anne matters to Mary. A Florentine would be well placed to explain what else she might mean on a July morning.`)
 extend(53,{
- "q15MagnoliMarco":["Museo di San Marco · Magnolia Scudieri on Angelico’s high altarpiece","https://museitoscana.cultura.gov.it/news/firenze-museo-di-san-marco-beato-angelico-visto-da-magnolia-scudieri-e-la-pala-di-san-marco/"]
+ "q15MagnoliMarco":["Museo di San Marco · The rebuilding, Medici patronage and Angelico’s high altarpiece","https://museodisanmarco.blog/2020/11/18/langelico-a-san-marco-raccontato-da-padre-marchese-prima-puntata-la-pala-di-san-marco/"]
 },`#Who gets the best place on the floor?
 The Medici letter gives us a rare chance to hear Domenico competing for work. The paintings can tell us something about the competition he faced even when the correspondence runs out. While the Dominican convent of San Marco was being rebuilt with the backing of Cosimo and Lorenzo de’ Medici, Fra Angelico was making a great panel for the high altar of its church. For a painter interested in what the Medici might buy, this was an exceptionally public answer.
 ^q15MagnoliMarco
@@ -237,4 +237,16 @@ The London panel offers a warning about the ease with which one can turn Filippo
 For years the London picture itself passed for the work of an unidentified follower. X-rays disclosed a plait underneath the padded band round Mary’s head and earlier positions for the haloes. Somebody was still designing while painting. The Gallery takes that freedom to revise as evidence in favour of the head of a workshop and makes a further comparison between an angel’s face and the sculpted David by Andrea del Verrocchio, to whom it now gives the panel.
 ^q15LippiLondon
 A changed headdress alone could hardly tell us who held the brush. What it does establish is particularly valuable for Filippo’s biography. A composition recognisable as a relative of his could still leave another ambitious artist with decisions to make. The distance between the two mothers’ hands is one measure of how much scope an inherited design allowed.`)
+extend(55,{
+ "q15FilPortico":["Uffizi · The high altar of Santa Lucia de’ Magnoli and its portico","https://www.uffizi.it/en/news/restoration-domenico-veneziano-en"]
+},`#Two books and a window
+There is a second book in Filippino’s New York picture. Look to the right of Mary, in the dim recess behind her shoulder. A red cover projects a little beyond the block of pages and the fastening hangs down over the edge of the shelf. It would take someone with a free hand to fetch it. The open volume at the opposite corner of the painting is already in use.
+Which way is the page turning? One small fist has caught the paper and lifted it into a tent. The fingers of the other hand are spread out against the book. A page that should be falling under its own weight curves back against the pull. It is just possible to imagine how much longer the book on the shelf will last than this one. Filippino has put a joke familiar to anyone who has tried to read with a baby on their lap into a picture meant to reward sustained attention.
+^cat55_1
+The two books give us a way of measuring the room. Draw a line from the shelf beneath the closed book towards the window on the left. It comes out almost exactly on the sill. Continue past the sill and there is a pair of columns so close to the house that their bases disappear below the opening. Between them we catch a sliver of wall. To see the people at the water we have to look round the first column.
+~55_1/53_1
+In the altarpiece Domenico Veneziano made for Santa Lucia, two pale shafts leave just enough room between them for the Virgin on her throne. Their capitals carry the arch above her head. Filippino could have given Mary much the same architectural honour by shifting the arcade across the width of his panel. Instead, the narrow triangle between his arches contains the Strozzi crescents. The same form that marks a place of honour on a Florentine altar makes a family legible inside a palace.
+^q15FilPortico
+^cat55_1
+That makes the distribution of attention in this picture rather pointed. The arms can be seen from across a room. The people working beyond the arcade almost disappear at that distance. To give them as much time as we have just spent on a child’s fingers we have to come close and look past the splendid carving of a capital that gets in the way. The obstruction is part of what a household picture can tell us about a household.`)
 })()

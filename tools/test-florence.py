@@ -5,7 +5,8 @@ edition = re.search(r'records/reader-([0-9a-f]+)\.js',Path("index.html").read_te
 chapters = [
  ('a52','A grandmother and a civic feast','52_1/53_1','Stinche'),
  ('a53','Who gets the best place on the floor?','53_1/11_2','pavement'),
- ('a45','What to do with two free hands','45_1/52_1','headdress')
+ ('a45','What to do with two free hands','45_1/52_1','headdress'),
+ ('a55','Two books and a window','55_1/53_1','fastening')
 ]
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
