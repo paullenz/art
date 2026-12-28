@@ -104,6 +104,43 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ flight:{venue:'Louvre · Cour Carrée and the Henri II stair',title:'Predict the landing from the courtyard',time:25,week:4,body:()=>`
+ <p>Use the photographs throughout if access to the stair is restricted. Start in the Cour Carrée facing the west side. Find the length of wall south of the central pavilion in ${link('164_1','the courtyard view')}. Allow five minutes to choose the door behind which you would expect to meet a stair. Mark one clue above head height and one at ground level.</p>
+ <h2>Ten minutes with a plan</h2>
+ <p>Turn ${link('166_2','du Cerceau’s plans')} until the word for courtyard lies in front of you. Start on the right-hand plan and trace a route to the first long flight. Count the window openings you pass on the way. Exchange your original prediction for a second one about the source of light at the landing.</p>
+ <h2>Ten minutes inside</h2>
+ <p>Use ${link('164_2','the staircase photograph')}. Decide which hand would be nearest the light as you turn. If the photograph cannot tell you the direction of the turn, draw both possibilities. Save an instruction for a companion to check the one observation that would settle the matter. In a museum, today’s permitted route may differ from either of them.</p>`},
+ fountaincorner:{venue:'Paris · Les Halles, Petit Palais and Louvre online',title:'Return a fountain to a corner',time:30,week:7,body:()=>`
+ <p>Draw two streets meeting at a right angle. From ${link('165_3','the account of the fountain')} put two arches on one street and one on the other. Give yourself five minutes to walk a pencil along both approaches. Mark the point where you first see a second face of the building.</p>
+ <h2>Fifteen minutes with the displaced figures</h2>
+ <p>Open the Petit Palais record from the study. Give each upright nymph a paper strip. Try sharing a support between the two neighbouring arches and then giving each arch two supports of its own. Which scheme can accommodate five women? Decide what happens at the corner before committing yourself.</p>
+ <p>Cut a strip for ${link('165_2','the reclining nymph')} in the ratio of height to width given by the Louvre. Find two positions where that proportion might work. Label each as a proposal.</p>
+ <h2>Ten minutes in the square</h2>
+ <p>Return to the photograph of the fountain under repair. Separate the date of the royal entry, the removal of the horizontal relief and the replacement of the vertical figures. Write a visitor label that explains why an original stone and a working water supply might now have to be seen at separate addresses.</p>`},
+ gallerymusic:{venue:'Louvre · Salle des Caryatides',title:'Give the musicians a sightline',time:20,week:12,body:()=>`
+ <p>Spend four minutes on ${link('165_4','the four figures')}. Choose one fold that seems pressed by a weight and one that hangs freely. Follow each to its upper end before deciding whether it describes the pressure of a load or a way of dressing.</p>
+ <h2>Eight minutes across the room</h2>
+ <p>Use ${link('166_3','the raised end in the book')}. Place a dancer below the steps and a guest at the top. Draw a side view of the gallery opposite. What would have to be true of the gallery rail for a seated musician to take a signal from the guest? Make your unknown heights conspicuous.</p>
+ <h2>Eight minutes to change the room</h2>
+ <p>Read ${link('a165','Goujon’s career')} and the museum history of the hall. Strike out anything in your side view that depends on a later doorway, a sculpture now standing in the room or the modern treatment of the ceiling. Record the most consequential loss.</p>`},
+ prospect:{venue:'Wollaton and Hardwick · online exterior study',title:'Find the entrance without using the path',time:25,week:11,body:()=>`
+ <p>Give the two houses the same width on screen. For five minutes ignore the lawns, paths and visitors. At ${link('167_1','Wollaton')} circle the most expensive-looking feature. At ${link('167_2','Hardwick')} mark the deepest shadow. Predict the main entrance of each house from those two clues.</p>
+ <h2>Ten minutes in the listings</h2>
+ <p>Use the Historic England descriptions to test both decisions. At Wollaton identify the side you have actually been looking at. At Hardwick compare the description of the opposite side with the entrance side. Write down the smallest alteration that could make your test unreliable.</p>
+ <h2>Ten minutes for a client</h2>
+ <p>Return to ${link('a167','Smythson’s patrons')}. Suppose a guest arrives late, after the household has gone inside. Give instructions for directing attention to the right door using only changes in the stonework. Save a second version for somebody approaching in failing light.</p>`},
+ plaster:{venue:'Hardwick Old Hall and New Hall · online',title:'Borrow a plasterer for a day',time:30,week:13,body:()=>`
+ <p>Take five minutes to inspect ${link('168_1','the surviving stag')}. Make an inventory of the surfaces needed to keep this piece of work dry. Distinguish protection offered by a roof over the room from the small cover visible today.</p>
+ <h2>Fifteen minutes for two crafts</h2>
+ <p>Enlarge ${link('168_3','the deer among the trees')}. Trace one branch in two colours. Use one for an edge you think would cast a shadow and the other for colour lying flat against the ground. Use dots wherever the photograph leaves a choice. Repeat the test on a hoof. Which part would benefit most from a second photograph lit from the side?</p>
+ <h2>Ten minutes for the accounts</h2>
+ <p>Read ${link('a168','the letters to Longleat')}. Draft a request for the loan of a craftsman, specifying the task so precisely that the recipient knows whether to send a modeller or a painter. Underneath your request write one reason an account naming a single man might conceal a team.</p>`},
+ roomsurvey:{venue:'Hardwick · the prospect from the Old Hall',title:'Two houses on the same afternoon',time:20,week:24,body:()=>`
+ <p>Begin with ${link('167_3','the view through the ruin')}. For five minutes write the history that the photograph seems to tell. Give each event a verb. Include one decision you think the owner made.</p>
+ <h2>Ten minutes to challenge the sequence</h2>
+ <p>Use English Heritage’s dates and ${link('168_1','the record of plasterwork')} to draw a separate line for each building campaign. Shade their overlap. Choose a year inside it and write a possible instruction that would require a workman to visit both houses that afternoon.</p>
+ <h2>Five minutes to revise</h2>
+ <p>Compare your account with ${link('167_2','the entrance front')}. Replace one verb that made the new house sound inevitable. Keep a sentence explaining why the instruction you invented remains possible and one piece of surviving evidence that would be needed to claim it was actually given.</p>`},
  tribunal:{venue:'Prado, Madrid · two panels from Ávila',title:'Separate the hearing from the sentence',time:20,week:23,body:()=>`
  <p>The second picture includes an execution. For an alternative use only ${link('159_1','the trial of the books')} and make a diagram of the hands that could touch a book. Give yourself five minutes before consulting the account of the miracle.</p>
  <h2>Eight minutes for two witnesses</h2>
@@ -429,6 +466,7 @@ const visits=(()=>{
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
   <div class="courseBox"><h2>From the workshop to the gallery</h2>${studyLink("letters")}${studyLink("elbow")}${studyLink("cutedge")}${studyLink("model")}${studyLink("proof")}</div>
+  <div class="courseBox"><h2>Paris and the English Midlands</h2>${studyLink("flight")}${studyLink("fountaincorner")}${studyLink("gallerymusic")}${studyLink("prospect")}${studyLink("plaster")}${studyLink("roomsurvey")}</div>
   <div class="courseBox"><h2>From Ávila to Viseu</h2>${studyLink("tribunal")}${studyLink("thorn")}${studyLink("seal")}${studyLink("carver")}${studyLink("passage")}</div>
   <div class="courseBox"><h2>Lisbon, Valladolid and Toledo</h2>${studyLink("niche")}${studyLink("paving")}${studyLink("contract")}${studyLink("assembly")}${studyLink("chapel")}</div>
   <div class="courseBox"><h2>From a royal sitting to the workshop</h2>${studyLink("jewels")}${studyLink("patternroom")}${studyLink("bathhouse")}${studyLink("janet")}${studyLink("velvet")}</div>
