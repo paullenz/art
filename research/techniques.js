@@ -6,7 +6,9 @@ Object.assign(library.chapters, {
       "In a small painting of Pentecost in London, narrow rays descend towards the heads of the apostles. They have a job to do. A number of men are sitting in a room and, unless something extraordinary happens, they could go on sitting there indefinitely. The lines tell us that the Holy Spirit has entered.",
       "^techf20",
       "Giotto’s workshop had several ways of getting those lines onto the panel. A painter could have drawn them in yellow. A gilder could have brushed a sticky substance along the intended path and laid gold across it. Someone went to the considerable trouble of cutting strips of gilded tin.",
-      "Look at the photographs in Rachel Billinge and Dillian Gordon’s study. The rays had physical edges. They rose above the surface and caught the light differently from the smooth haloes below. Tin sounds like an economy until you look at a price cited by the researchers. In one document from 1366, gilded tin cost more than gold leaf. We cannot reconstruct Giotto’s bill from a later transaction. We can dispense with the assumption that the introduction of a cheaper metal must have saved money.",
+      "Look at Rachel Billinge and Dillian Gordon’s plate 10. An incision and a fleck of surviving tin trace an earlier route for the ray towards the apostle sitting with his back to us, second from the left. The original line would have crossed the face of the man in red. The workshop moved the ray. The alteration lets us infer a priority. A thread of metal meant to identify a recipient of divine attention could also blot out somebody else’s expression.",
+    "^r5Tin",
+    "The authors report that microanalysis identified tin and that magnification revealed a trace of gilding. The dark residues on the finished picture give a misleading impression of the original material’s effect. Their comparison with a price recorded in 1366 also complicates a simple account of tin as a saving. It is evidence about one transaction decades later. What the Pentecost needed was a strip of workable metal thick enough to retain its shape and take a visible edge.",
       "^techs11",
       "#Thirteen years before you leave the shop",
       "Cennino Cennini, writing around the turn of the fifteenth century, set out a formidable programme for a prospective painter. Allow a year for drawing on small tablets. Spend six with a master learning to grind colours, prepare glue, put grounds on panels, smooth them, build up ornament and gild. Allow another six for painting, including work on walls and the imitation of luxury textiles. Keep drawing through the lot, even on holidays.",
@@ -15,7 +17,8 @@ Object.assign(library.chapters, {
       "^techz20",
       "#Buying a piece of furniture",
       "!1_6",
-      "Stand the Rucellai Madonna upright in your imagination beside the door to your room. At about four and a half metres high it would probably disappear through the ceiling. Before Duccio could work on the turn of the Virgin’s wrist, somebody had to solve the problem of making a stable wooden object of that size.",
+      "The Uffizi gives the Rucellai Madonna as 450 by 290 centimetres. The Florentine Laudesi commissioned it from the Sienese painter Duccio in 1285 for Santa Maria Novella. The later name refers to the chapel where it hung near the end of the sixteenth century. The change of place matters to the material history. The carpentry and the face of the panel had to survive another setting and another group of people used to looking at it on their way through the church.",
+    "^r5Ruc",
       "A broad panel could be assembled from narrower planks, often poplar in Italy. Grain matters because a plank responds to humidity much more across its width than along its length. Join several together, attach a frame and put a rigid skin across the front. With every seasonal change the different parts of your object will have slightly different ideas about how wide it ought to be.",
       "Glue sized the wood. Fabric could help bridge vulnerable joins. Over this went gesso, commonly gypsum mixed with animal glue, built into a white bed that could be scraped smooth. A flaw in the surface might scarcely matter under a heavily worked passage of drapery. Under polished metal the same flaw could announce itself from the other side of the church.",
       "^techw00",
@@ -29,7 +32,8 @@ Object.assign(library.chapters, {
       "!5_8",
       "Follow a ring of ornament around a saint’s head in the Arezzo Polyptych. Pick the smallest shape you can recognise more than once. A craftsman could strike the same little metal punch dozens of times, turning it as he went, laying down a succession of flowers, rings or dots. Each blow displaced the surface. Each hollow now offered the approaching visitor another angle of reflection.",
       "There is a detective story in these repetitions. Two workshops could buy punches bearing a very similar rosette. A tiny fault in one petal, repeated with the same spacing and dimensions in separate panels, would be better evidence of a shared tool. You would want photographs at a known scale, preferably in light from several directions. A convincing match would then raise a fresh problem. Who travelled, the painter, an assistant, or the punch?",
-      "The difference matters in a dismantled altarpiece. Similar punchwork might help bring separated saints back into consideration as neighbours. To put them back together you would also want agreement in the carpentry, dimensions, sight lines and history of ownership. A workshop could own a very good punch for a very long time.",
+      "The difference matters in a dismantled altarpiece. Comparable punch marks can justify setting two photographs side by side. To put the panels back in the same structure we would also need to compare their cut edges, measurements, the height of each halo and any known history of ownership. The National Gallery of Art’s chronology takes the signed Arezzo altarpiece as a dated point in Pietro Lorenzetti’s career and discusses other panels whose relation to his early work is less secure. A comparison of tools can assist with that second problem. The signature and date do a different part of the work.",
+    "^r5Punch",
       "#What an egg contributes",
       "!1_2",
       "The colour in a bowl of ground earth will brush beautifully across a white surface with a little water. When the water goes, much of the earth will brush off again. Egg yolk supplies a binder. Dispersed with the pigment and diluted to a workable consistency, it holds the particles together in a thin film.",
@@ -49,6 +53,7 @@ Object.assign(library.chapters, {
       "On your next visit to a gallery, choose a gold panel and move slowly sideways, keeping roughly the same distance from it. Watch a patterned halo, a flat area of gold and a highlight on a sleeve. Write down which brightens first. Then take out your phone and repeat the movement in front of a photograph. The discrepancy is a useful measure of how much of the original work a perfectly serviceable illustration leaves behind."
     ],
     "refs": [
+    "r5Ruc", "r5Tin", "r5Punch",
       "techw00",
       "techw01",
       "techw03",
@@ -461,6 +466,7 @@ Object.assign(library.sources, {
     "Smarthistory · Peter and the tax collector",
     "https://smarthistory.org/masaccio-the-tribute-money-in-the-brancacci-chapel/"
   ],
+  "r5Ruc": ["Uffizi · Rucellai Madonna, the 1285 commission and later name", "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-known-as-the-rucellai-madonna"], "r5Tin": ["National Gallery Technical Bulletin · Billinge and Gordon, gilded tin and the altered ray", "https://www.nationalgallery.org.uk/media/15530/billinge_gordon2008.pdf#page=4"], "r5Punch": ["National Gallery of Art · Pietro Lorenzetti, signed panels, distribution and attribution", "https://www.nga.gov/artists/1492-pietro-lorenzetti"],
   "techf20": [
     "National Gallery · Look at Giotto and workshop’s Pentecost",
     "https://www.nationalgallery.org.uk/paintings/giotto-and-workshop-pentecost"
