@@ -453,11 +453,12 @@ const library={
   },
   "t0": {
    "lines": [
-    "#Start a century too early",
+    "#A building inherited in 1250",
     "To understand what a European artist inherited in 1250, go back to the choir rebuilt for Abbot Suger at Saint-Denis outside Paris and consecrated in 1144. An ambulatory allowed people to circulate behind the high altar and approach chapels containing relics. Try imagining the congestion if each chapel has heavy dividing walls and a single narrow entrance. At Saint-Denis slender supports and linked vaults allow a visitor to look obliquely across a sequence of spaces. Several windows contribute light to the same experience.",
     "That arrangement matters more than hunting for a first pointed arch. Builders in the Mediterranean and Islamic world had used pointed arches long before. A pointed profile gave masons considerable freedom to carry vaults across unequal spans while bringing their crowns to similar heights. Ribs, supports and external buttressing could be coordinated in different ways. A Gothic church is a history of such decisions, sometimes taken by successive generations who disagreed about the solution.",
     "#How many people made a window?",
-    "At Chartres, rebuilt after the fire of 1194, begin at the bottom of a narrative window. Beneath the life of a saint you may find somebody cutting leather or selling cloth. The appearance of a trade in a window has often been taken to mean its practitioners paid for it. The exact relations between finance, representation and the authority of the cathedral chapter need to be argued case by case.",
+    "At Chartres, rebuilt after the fire of 1194, look for the shoemakers at the foot of the Good Samaritan window. A person kneeling before a saint and a person bending over a shoe can occupy much the same place in a composition. The work of the hands changes the subject. Such scenes at the bottoms of windows have been read as records of guild patronage. Jane Welch Williams asks what the cathedral’s clergy had to gain by depicting this work. A picture can make a trade visible while telling us little about who paid the glazier. The accounts we would need to establish the transaction are a separate question.",
+    "^r5Trade",
     "A designer had to divide a scene into shapes that could be cut in coloured glass. The glazier could add a face or the folds of a garment with fired paint. Lead strips held the pieces together. Look at a dark line from the nave and it may be doing three things at once, making a joint, defining a shoulder and carrying your eye into the next episode.",
     "#What crossed the Alps?",
     "Look for the pointed arches, miniature towers and elaborate canopies that migrated from buildings into the frames of paintings and objects made by goldsmiths. In Simone Martini’s civic picture the roof has become a textile. In Siena Cathedral the pulpit carved by Nicola Pisano and his collaborators combines Gothic architectural members with massive figures indebted to Roman sculpture. Several different historical languages could be spoken in one building.",
@@ -465,19 +466,24 @@ const library={
     "#Two encounters at the door of Reims",
     "On the west front of Reims Cathedral, Mary appears twice within a few feet. Gabriel comes to tell her that she will bear a child. Next to them, Mary visits her older relative Elizabeth, herself pregnant with John the Baptist. Take a moment to decide which of the two Marys looks the older sculpture. A surprisingly large piece of the history of European art hangs on the answer.",
     "The women in the Visitation have an air of Roman matrons about them. Each rests her weight on one leg. Cloth pulls across a projecting knee and gathers in deep, looping folds. Turn to the Mary of the Annunciation and the body becomes harder to recover from the long channels of her dress. Gabriel, meanwhile, seems about to draw the passer-by into his conversation with a smile.",
-    "It would be easy to arrange photographs of these figures in a persuasive sequence ending with the recovery of classical sculpture. The conspicuously classical pair is generally dated earlier. Several sculptors worked on the cathedral over many years, and the present grouping brings their different solutions into unusually intimate contact. The date at which a figure was carved and the date at which someone decided where it should stand are two separate questions.",
+    "The conspicuously classical pair is generally dated earlier than the smiling angel of the Annunciation. Smarthistory notes that Reims sculptures were moved as the building developed. Consider the difference between Mary’s long vertical silhouette beside Gabriel and the projecting knees and folded cloth of the Visitation. In the finished doorway you can compare their surfaces during a single walk. Recovering the sequence of the carving requires evidence of construction and relocation as well as of style.",
+    "^r5Reims",
     "!6_10",
     "Try the same exercise with the prophets carved by Claus Sluter and his workshop at Champmol more than a century later. Follow the hem of a garment until you can find a foot. How much room would you need to make for one of these men if he stepped off his pedestal? A figure can belong to a building and still give a powerful impression of being in somebody else’s way.",
     "#Who could get upstairs?",
     "In Paris in 1248 Louis IX had a new chapel consecrated in the royal palace on the Île de la Cité. He had acquired the Crown of Thorns from the Latin emperor of Constantinople, followed by other relics of the Passion. Anyone who had seen a goldsmith’s shrine with little gables, pinnacles and compartments for precious objects would have recognised something of its form in the Sainte-Chapelle. Here you could walk inside the shrine.",
     "Which part you walked into depended considerably on who you were. The palace household could worship in the low, crowded forest of vaults below. The king could reach the luminous upper chapel directly from his apartments. A section through this building would make a remarkably good diagram of the French court.",
-    "Upstairs, try to locate the boundary between biblical time and the history of France. Across the great windows episodes from scripture accumulate in hundreds of small compartments. One window follows the relics on their journey into the keeping of the French king. The act of collecting has acquired a place in sacred history. The royal lilies repeated across the interior make it difficult to forget whose keeping that was.",
+    "Upstairs, try to locate the boundary between biblical time and the history of France. One of the windows follows the relics on their journey into the keeping of the French king. Castles and fleurs-de-lis carry dynastic associations without requiring a visitor to decipher every episode. Allow for the difference between reading an enlarged panel on a screen and finding a small figure high in a window while standing on the floor.",
+    "^r5Glass",
+    "The relics also had an address inside the upper room. The Centre des monuments nationaux dates the installation of the tribune to the 1260s. Its platform supported a large reliquary. This was an addition to the chapel consecrated in 1248. The tribune was reconstructed in the nineteenth century and the great reliquary was destroyed during the Revolution. A photograph of the present choir thus preserves the location of display while leaving the most valuable object to be reconstructed from records. An empty platform can be harder to interpret than a figure in a window.",
+    "^r5Paris",
     "#When architecture becomes a piece of furniture",
     "!3_7",
     "Return to Simone Martini’s painted assembly in Siena. Start at the very top, where the pattern on the canopy is quite easy to enjoy as ornament. Now count the poles and try to identify the hands responsible for keeping the canopy aloft. Suddenly much of the celestial court has a practical occupation.",
-    "The distinction between permanent and temporary magnificence mattered in a medieval city. A great stone portal could take generations to complete. A canopy could turn a stretch of street into a place of honour for the few minutes it took a procession to pass. Simone could make that passing arrangement last for centuries on a council chamber wall. One of the pleasures of following Gothic forms from one trade to another is discovering how often painters give us evidence for splendid things made of cloth and timber that have all but disappeared."
+    "Consider how differently a window and a canopy attach splendour to a place. A window depends on a particular opening and on light arriving from outside. A canopy can be carried, taking the zone of honour with it. Simone makes the cloth broad enough for a court and shows the slender poles that keep it standing. The council chamber had acquired an image of a temporary arrangement that could be revisited from one meeting to the next."
    ],
    "refs": [
+    "r5Reims", "r5Paris", "r5Glass", "r5Trade",
     "23.0",
     "23.5",
     "23.3",
@@ -613,7 +619,10 @@ const library={
     "!2_5",
     "Look at the division between the arms and the trunk of the crucified Christ. Does the weight appear to hang from the nails? Put the Rimini cross beside Cimabue’s at Santa Croce. Then reverse the historical question. What expressive resources of the older, more sweeping outline have disappeared in the newer arrangement?",
     "#The archive in the wall",
-    "Assisi shows why attribution matters. The upper church contains a great cycle of Francis’s life traditionally associated with Giotto. Arguments over its authorship involve Roman as well as Tuscan painters, different ways of organising scaffold levels, and the division of labour between a designer and those who put colour on plaster. Giving all the decisive discoveries to a single young visitor makes a very different history from allowing several established workshops to exchange procedures on site.",
+    "The upper church at Assisi poses a specific attribution problem. The biblical scenes high on the nave walls and the Francis cycle below are different undertakings, even though they share the building. In the National Gallery of Art’s account, Miklós Boskovits places Giotto in the upper church and connects the work with Roman painting. A reader can accept that encounter without accepting every proposed division of hands in the Francis cycle. An attribution assigns a particular area of work to a particular painter or team. It needs more evidence than the observation that two paintings portray bodies in a similar way.",
+    "^r5Ass",
+    "The name of a painter on a document is evidence of a different kind. The Gallery’s catalogue cites a transaction in Assisi in January 1309 in which Palmerino di Guido repaid a debt for Giotto. That puts the painter’s business in the town. It supplies no subject and no wall. To make a case for his part in the upper church we still have to compare the frescoes and account for the way the work was divided.",
+    "^r5Ass",
     "A quieter way to test what changed is to look for an unsuccessful gesture. Someone reaches for a body too late, turns away from a humiliation or cannot see past a neighbour. The obstacle makes us infer what that person wanted. A new power of these pictures lies in the amount of thinking we find ourselves doing on behalf of the people inside them.",
     "#A building that tells you when to turn round",
     "The Arena Chapel in Padua is small enough for a visitor to take in much of Giotto’s work at once. That is a considerable inconvenience if you want to follow the story. Start high on the wall with Joachim, the father of the Virgin, and follow his fortunes. To continue through the lives of Mary and Christ you must repeatedly cross from one side of the building to the other and return to familiar parts of the room at a different height.",
@@ -626,11 +635,15 @@ const library={
     "!2_7",
     "In the Lamentation several mourners turn their backs on us. It is worth spending a minute trying to decide exactly what the nearest one is doing. The answer lies partly in the position of Christ’s head and partly in the way the weight of a seated body spreads across the ground. Above, the angels are free to express grief with their entire bodies. Down below, somebody has to hold the corpse.",
     "#What the patron gets to keep",
-    "On the entrance wall, amid the Last Judgement, Enrico Scrovegni offers a model of his chapel to the Virgin. He has had himself painted giving away the very building in which the spectator stands. It is an exceptionally ingenious way of ensuring that the gift and the giver will continue to be seen together.",
-    "The family fortune was associated with lending money at interest. Dante gave Enrico’s father a place among the usurers in the Inferno, identifying him through the blue sow on his purse. It is tempting to imagine the entire commission as an anxious son’s attempt to settle a family account with God. The picture supplies evidence for an act of devotion and for the public commemoration of a family. The exact balance of fear, faith, affection and ambition in the mind of the man paying the bills is much harder to recover.",
-    "Walk mentally towards the exit. Having watched Judas receive his money and Enrico part with his building, you leave under an image of judgement. The chapel has spent a great deal of its painted surface asking what one human being can give to another, and what can be expected in return."
+    "On the entrance wall of the Scrovegni Chapel, Enrico offers a model of his chapel in the Last Judgement. Compare the size of the model with the space needed to hold it. Several hands approach it and a figure helps carry it. You can imagine an exchange as the roof inches from one set of hands to the other. Looking up from the actual floor, you are already inside the object being offered.",
+    "^r5Pad",
+    "Enrico secured an indulgence from Benedict XI in 1304 for visitors to the chapel. The Padua site distinguishes that grant from the consecration of 25 March 1305. The model on the wall makes the act of giving visible. The papal grant gives some purchase on what a visit could mean for someone beyond Enrico’s household. Each piece of evidence describes a different relationship between the patron and the people coming through the door.",
+    "^r5Pad",
+    "Dante describes a usurer with a blue sow on his purse, conventionally identified as Enrico’s father. His poem gives us a way to understand how a family could be recognised by its heraldry and judged by its business. It is also a poet’s judgement. We would need evidence from the commission or the patron himself to determine how far it explains Enrico’s choice of subjects.",
+    "On your way out, compare the man presenting the model with the two figures who could scarcely see beyond each other in the Kiss of Judas. Enrico’s model gives the spectator time to inspect an exchange. Judas’s gesture forces the soldiers to decide in an instant. An account of Giotto’s importance has to explain the painter’s command of both durations."
    ],
    "refs": [
+    "r5Pad", "r5Ass",
     "26.0",
     "50.2",
     "67.1",
@@ -1789,6 +1802,8 @@ const library={
    "Lippo Memmi",
    "https://www.nga.gov/artists/1713-lippo-memmi"
   ],
+  "r5Pad": ["Padova Urbs Picta · Scrovegni Chapel, commission and chronology", "https://www.padovaurbspicta.org/home-page-2/scrovegni-ed-eremitani/"], "r5Ass": ["National Gallery of Art · Giotto, Assisi and the Roman connection", "https://www.nga.gov/artists/1342-giotto"],
+  "r5Reims": ["Smarthistory · Reims, the central portal and the placement of the statues", "https://smarthistory.org/reims-cathedral/"], "r5Paris": ["Centre des monuments nationaux · Sainte-Chapelle, the 1260s tribune and the restoration", "https://www.sainte-chapelle.fr/en/discover/history-of-the-sainte-chapelle"], "r5Glass": ["Centre des monuments nationaux · The windows and royal emblems", "https://www.sainte-chapelle.fr/en/discover/a-unique-set-of-stained-glass-windows"], "r5Trade": ["Jane Welch Williams · Bread, Wine, and Money, the trade windows of Chartres", "https://press.uchicago.edu/ucp/books/book/chicago/B/bo3634804.html"],
   "t0study0": [
    "Smarthistory – Reims Cathedral",
    "https://smarthistory.org/reims-cathedral/"
