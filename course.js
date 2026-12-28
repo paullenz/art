@@ -251,12 +251,15 @@ const galleryTasks={
   "Draw a section through a painted room, an open court and an excavated foundation. Mark the position of a witness in each. Use one early design and the foundation account to explain why a visitor to Saint Peter’s might walk straight past the starting point of the project. For a second visit to the project, reconstruct the chapel in 1519 from the Sibyl’s painted seat to the woven scenes of papal succession. Which images could leave the room?"
  ]
 }
-const comparisonWeeks={9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
+const comparisonWeeks={5:['81_1','81_2'],12:['9_8','27_1'],15:['20_2','20_1'],9:['142_1','142_2','142_3','142_4'],14:['50_1','50_2','48_1'],3:['5_10','5_4'],4:['139_1','139_2'],7:['4_11','4_10'],13:['48_1','48_2','48_3'],16:["23_1","23_2","27_1","27_2"],19:["26_2","26_1"],20:["24_1","24_2","28_2","28_5"]}
 function galleryTask(n){
  const task=galleryTasks[n]
  if(!task)return ''
  const [ids,question]=task
  const option={
+  5:[comparisonWeeks[n],'Who can read the gold?', 'Draw three equal areas of the ground. In each, outline a hand or vessel that interrupts the gold. Which gesture depends most on that empty space? Explain one limit imposed by the photographs.'],
+  12:[comparisonWeeks[n],'A victory before or after the fight?', 'Cover the heads of both Davids and draw the line of weight through each body. Use a detail below the waist to place the action in time, then test your choice against the face.'],
+  15:[comparisonWeeks[n],'The view from the floor', 'Mark where you could kneel closest to the bed and to the infant. Describe how a seated or kneeling figure makes room for you or cuts off your approach. Separate the effect of a painted obstacle from that of a trimmed edge.'],
   9:[comparisonWeeks[n],'A gift and a wage','Identify one object made under a documented commission and one proposed as a gift. Which name in your account of each transaction could be changed without disturbing the evidence? Cite one museum record and distinguish the workshop from the hand.'],
   14:[comparisonWeeks[n],'What the frame can say','Give a gesture at the ledge two incompatible meanings. Choose one of the shops and consider the evidence for a missing inscription or a later halo. Does that change your confidence in the meaning of the gesture? Explain why.'],
   3:[comparisonWeeks[n],'A hand suddenly goes slack','Draw the arm of the Virgin at the foot of the cross and one of Christ’s arms in the Deposition. Mark the point where somebody else takes the weight. Write a caption for a reader unable to see either image. Give the physical action before naming the emotion.'],

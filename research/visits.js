@@ -104,6 +104,46 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ letters:{venue:'Santa Maria in Trastevere, Rome · in church or online',title:'Read the middle line first',time:25,week:5,body:()=>`
+ <p>Use the two photographs if the church is in use, access is limited or the lower band of the apse is hard to see. Find the lower row of stories before you try to identify a figure. The best starting point is a line of red.</p>
+ <h2>Five minutes to separate the bands</h2>
+ <p>Choose one section of the frame. Draw the relative sizes of a square, an oval and the small discs between. Follow that series towards the floor. Where it changes direction, identify the first piece of this pattern that you can pick out again. Record which side of the turn was easier to follow.</p>
+ <h2>Ten minutes with the writing</h2>
+ <p>Open ${link('81_1','the birth of Mary')}. On a strip of paper make three bands for the verses. Use just two pencils or two pressures of the same pencil to show the change in contrast. Reduce the photograph until one band begins to merge with its background. Which lasts longest, the division between words, the outline of an individual letter or the impression of a continuous line?</p>
+ <h2>Ten minutes with another reader</h2>
+ <p>Repeat this on ${link('81_2','the Presentation')}. Mark where the camera loses the ends of the lines. Read ${link('a81','the story of the manuscript in Avignon')}. Give two reasons why the reader with a book might be at an advantage over a person standing here and identify one word for which the Roman had an advantage. Say which claims depend on eyesight and which on local knowledge.</p>`},
+ elbow:{venue:'Bargello, Florence · two collection photographs',title:'Leave a gap for an elbow',time:20,week:12,body:()=>`
+ <p>Set ${link('compare/9_1/9_8','the two Davids')} side by side. Work from the photographs even if you have visited Florence. You are going to test what the photographer can change. Start by fitting both full figures into view.</p>
+ <h2>Five minutes in the dark</h2>
+ <p>Make a small drawing of just the piece of background trapped between the bent arm and the hip in each view. Include any light that comes through. Do the same for the opening between the legs. Label each shape with the part of the body responsible for its narrowest point.</p>
+ <h2>Ten minutes with a new background</h2>
+ <p>Give the outline of the marble the arch that you see in the room behind the bronze. Move its vertical edge slowly across the gap at the elbow. Find a position that makes two edges appear to join. Which sentence in your account of the pose would now need revising? Decide whether a step sideways in the gallery would settle the question.</p>
+ <h2>Five minutes for a commission</h2>
+ <p>Write the instructions you would send a photographer to obtain a fairer comparison. Specify one constant, such as the height of the camera above the figure’s feet, and one deliberate variation. Read ${link('a9','the evidence from the square at Prato')} and name a question that even excellent new photographs of a museum installation could never answer.</p>`},
+ model:{venue:'The Met and the Vatican Museums · online',title:'A sheet with two fronts',time:30,week:20,body:()=>`
+ <p>In ${outside('https://www.metmuseum.org/art/collection/search/337497','the Met record for 24.197.2')} find the red drawing and the dark one on the other side of the paper. Keep the catalogue essay closed for the first part of the visit.</p>
+ <h2>Ten minutes for the other side</h2>
+ <p>Draw two rectangles of the same size. Locate the largest head on each side and mark the point furthest from it that you can still connect with the same body. Do you have to turn one drawing to make the comparison? Mark the edge of the paper you used as a baseline.</p>
+ <h2>Ten minutes to move the weight</h2>
+ <p>Open ${link('27_7','the red chalk study')}. Make two tiny diagrams of the main figure. Put a low stool under one and a much higher seat under the other. Work out how much of the missing leg you would need to supply to make each convincing. Then open ${outside('https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta/sibille-e-profeti/sibilla-libica.html','the Vatican view')}. Mark the new information in a second colour.</p>
+ <h2>Ten minutes on the scaffold</h2>
+ <p>Imagine that you are to carry just one of these diagrams up to someone working on ${link('27_3','the vault')}. Add the one measurement you would most want to be sure of. Now read the Met’s argument about the order in which the two sides were used. Would a different order have changed your choice?</p>`},
+ cutedge:{venue:'Berlin and Florence · online',title:'An exhibition with a removable top',time:25,week:16,body:()=>`
+ <p>Begin with ${link('20_1','the surviving Berlin panel')}. Cover the label. Copy the horizontal line where the picture stops at the top. Hang a short vertical stroke from it wherever a figure seems to be cut off or a line of masonry comes to an abrupt end.</p>
+ <h2>Ten minutes to place an addition</h2>
+ <p>Give yourself an extra piece of paper. Extend the architecture by continuing only lines already visible on your drawing. Mark the first decision for which you have no instruction from the painting. Read the first page of ${outside('https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2023/03/02_GG_230330_HugovanderGoes_ExhibtionTexts_en.pdf#page=1','Berlin’s 2023 exhibition texts')}. Replace one guess with a measurement and leave an explanation of what the number refers to.</p>
+ <h2>Ten minutes with a different commission</h2>
+ <p>Look at the junctions between the shutters and the centre in ${link('20_4','the Portinari triptych')}. Identify a line in the landscape that encourages you to ignore a join. Find a change in scale that makes that same join significant. Which of these strategies would make an addition to Berlin more persuasive than the evidence warranted?</p>
+ <h2>Five minutes for the label</h2>
+ <p>Give a visitor a way of detecting the intervention without having to read a long account of the project. Draft a label of forty words. Specify which part could be taken away at the end of the exhibition. Do not assume the temporary display is still in place.</p>`},
+ proof:{venue:'The Metropolitan Museum of Art, New York · online print room',title:'What did the cutter leave behind?',time:30,week:24,body:()=>`
+ <p>You need four sheets of scrap paper and a pencil. The works are small. Use the collection images online so that you can put impressions normally kept apart beside one another.</p>
+ <h2>Ten minutes for a control</h2>
+ <p>Begin with ${link('compare/143_3/137_1','the two impressions of the lovers')}. Choose an area of masonry that contains no figures. On separate scraps copy five adjoining joints or mouldings from each print. Lay the drawings over one another against a light. How much variation has your own copying introduced into something that looked identical?</p>
+ <h2>Ten minutes to change the subject</h2>
+ <p>Move to ${link('compare/143_1/143_2','the two trios of heroes and heroines')}. Choose the smallest patch in which you can identify a repeated shape. A feather, the edge of a veil or a row of studs will do. Make two more drawings. Compare the range of differences you see now with the range you produced by accident in the first experiment.</p>
+ <h2>Ten minutes for the catalogue</h2>
+ <p>Cover the printed initials. Would you put all four prints under one name on this evidence? Uncover them and consult ${link('a143','the cutter’s biography')} and ${link('a137','the designer’s biography')}. Prepare a catalogue card with separate lines for who devised the image, who cut it and who printed this particular impression. Identify the source of each name. Keep a blank line wherever one of those activities has left no reliable record.</p>`},
  beans:{venue:'Florence · cathedral square or online',title:'Three salaries and a hole in the sky',time:25,week:10,body:()=>`
  <p>Choose a public position from which the lantern is visible, or use ${link('7_1','the distant view of the cathedral')}. No climb is required. Keep a space at the bottom of your page for three names.</p>
  <h2>Five minutes on the ground</h2>
@@ -218,6 +258,7 @@ const visits=(()=>{
   main.innerHTML=`<section class="field"><small>The History of Looking · Field guides</small><h1>Oxford &amp; London</h1>
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
+  <div class="courseBox"><h2>From the workshop to the gallery</h2>${studyLink("letters")}${studyLink("elbow")}${studyLink("cutedge")}${studyLink("model")}${studyLink("proof")}</div>
   <div class="courseBox"><h2>London workshop visits</h2>${studyLink("tobias")}${studyLink("cartoons")}${studyLink("board")}${studyLink("rosebud")}${studyLink("leaves")}${studyLink("perugia")}${studyLink("redeemer")}</div>
   <div class="courseBox"><h2>German sculpture at the Cloisters</h2>${studyLink("mitres")}</div>
   <div class="courseBox"><h2>Burgundy across collections</h2>${studyLink("procession")}</div>
