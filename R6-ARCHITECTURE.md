@@ -41,3 +41,34 @@ NG186 appears in data.js, research/term-two.js, research/gallery-routes.js and r
 - history-of-looking.course.v1 holds week and assessment state including last position, answers to individual claims, completion and later week keys. history-of-looking.visits.v1 holds stop and study fields used by both exports. Keep all three keys, names, value types and origin. Never send their values to the site build.
 - Begin with an offline schema and invalid fixtures. For the pilot project one object into the existing structures before app.js takes its snapshots. Compare old and new output and mutate one fact in a test copy. Keep legacy values until parity is proved. Roll back by removing the pilot script from the versioned index, leaving browser data untouched.
 - Introduce optional comparison, idea and relationship views separately. Defer splitting scripts until R6g. Then ship a versioned index plus immutable chapter payloads and an explicit retry for failed requests. Test a direct hash, Back, rapid route changes, lazy image errors, keyboard focus, noindex, both note exports and untouched assessment state. Publish payloads before the index. Revert the index first if any check fails.
+
+## R6g-01 · First migration · 28 December 2026
+
+The release at [3e04b12](https://github.com/paullenz/art/commit/3e04b1256a0c25a66023be348979084e55dfc347) keeps the [editorial source](research/gallery-routes.js) and changes how a browser reads it. The [generated index](records/gallery-index.js) is 90,852 bytes before compression, down from 322,819. The text of 135 existing studies now lives in eight files of up to 18 studies apiece, 233,085 bytes altogether. Other guided studies, portrait studies and chapters are still eager. Never count the generated files alongside the editorial source.
+
+A direct [panel bookmark](https://paullenz.github.io/art/#12_1) requests one group. Titles, prompts, comparisons and record links remain available while the reading loads. A text search that includes works fetches the remaining groups and reruns against the original complete text. This preserves substring and approximate matches at the cost of loading all eight groups on the first such search. A failed group has a retry button. A late response may populate memory but cannot replace another page. No browser storage keys were added.
+
+### Maintenance and rollback
+
+1. Edit the original study source. Run `node tools/build-study-index.cjs` at repository root. This regenerates the index and content-addressed files. Check the intended inventory before changing the count guard. Keep prior payloads available for cached pages.
+2. Run `python tools/test-study-index.py` and `python tools/test-connected-routes.py` with Python Playwright and Chromium. Set CHROMIUM for a custom browser path. The first test substitutes the original script in a fresh context, then checks route order, content, markup, all work records, topics, connections and search text after loading the generated version. The second checks failed thumbnails, keyboard use, cross-links, notes, both exports and a disposable untimed answer at three widths. It uses no personal data.
+3. For an in-browser inventory await `StudyText.all()` before reading paragraphs or extra search text. The count in the first test uses catalogue years 1250–1600 inclusive. Include chapter lines without control markers and paragraphs from guided and portrait studies. Strip numbered references and split on whitespace. Do not add interface text, captions, questions or route notes.
+4. The first release put the data and index in one atomic main commit and checked every group on Pages. For subsequent changes publish new JSON files first and verify them on Pages, then switch the index with a fresh version parameter. Keep its script after study-text.js. Recheck the public bookmark, search and both exports.
+5. For immediate fallback replace the generated gallery-index.js script reference with research/gallery-routes.js?v=66 (or the latest editorial version). Keep study-text.js. The reader handles ordinary paragraphs without a chunk key. This is the rollback path tested by the parity check. Reverting both app.js and index.html to 6fc4c90 is also possible after checking intervening edits. Never clear saved data.
+
+### Public Pages measurements
+
+Same Chromium protocol as R6a. [Repeat the measurement](tools/measure-reading.py) in fresh contexts. Times below are seconds. The last column runs from the first response byte of the HTML to the load event.
+
+| Width | Requests including HTML | Transferred bytes | First contentful paint | Load event end | After first byte |
+|---|---:|---:|---|---|---|
+| 390 | 126 | 2,505,644 | 10.69 and 7.00 | 11.55 and 7.61 | 1.05 and 1.01 |
+| 1280 | 128 | 3,405,770 | 7.84 and 7.33 | 8.39 and 7.80 | 0.95 and 0.73 |
+
+Both widths transferred 66,693 fewer bytes than R6a. The 115 scripts accounted for 1,539,537 transferred and 3,844,159 decoded bytes. The request count rose by eight including the stylesheet. Both mobile load times were longer than their R6a counterparts. Most elapsed time occurred before the HTML request started. The R6a intervals after the first byte were 1.19 and 1.30 seconds on mobile, 1.30 and 1.71 on desktop. This sample cannot establish a speed gain for readers. On separate cold visits the Arnolfini reading was present by 7.44 seconds at 390 px and 8.50 at 1280 px, with one text group fetched.
+
+An additional repeat with the reusable harness gave the same request and byte counts. Mobile load events were 8.51 and 6.15 seconds, desktop 7.70 and 6.24. The panel reading was visible by 7.75 and 6.71 seconds respectively. These results illustrate timing variability. The byte and request counts were stable.
+
+### Remaining work
+
+Keep R6g open. Identify the remaining 117 eager guided studies by source, including the initial Early Italy group. Check downstream corrections before deferring their prose. Separate the chapter search index from full readings without losing exact or approximate matches. Measure the cost of the first full search and investigate reducing the number of startup scripts while retaining the order of record corrections. Repeat the baseline and the route suite before closure. The evidence filters cover only nine reviewed connections. Extending that set needs individual evidence checks.
