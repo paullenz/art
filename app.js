@@ -217,11 +217,10 @@ history.scrollRestoration='manual'
 let lastFieldRoute=''
 function render(){
  const fromVisit=route==='visits'
- if(/^#visits\/(oxford|london)(\/(short|long|[0-9_]+))?$/.test(location.hash))lastFieldRoute=location.hash.slice(1)
- else if(location.hash==='#visits')lastFieldRoute='visits' 
+
  if(route)positions[route]=scrollY
  let [page,l,r]=location.hash.slice(1).split('/');page=page||'home';route=page;records=[]
- if(page==='visits')visits.render(l,r)
+ if(page==='visits')lastFieldRoute=visits.render(l,r)
  else if(page==='course')course.render(l)
  else if(entry(page))detail(entry(page))
  else if(page==='commons')archivePage(l)

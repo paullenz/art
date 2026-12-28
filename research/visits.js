@@ -598,8 +598,15 @@ const visits=(()=>{
   ${fields(id)}<p class="fieldStatus hint" role="status">Saved locally as you type. Download a copy before changing devices.</p></div></article>`
  }
  function render(k,mode){
-  if(Object.hasOwn(studies,k))studyPage(k)
-  else if(Object.hasOwn(places,k))routePage(k,mode)
+  let route='visits'
+  if(Object.hasOwn(studies,k)){
+   route+='/'+k
+   studyPage(k)
+  }else if(Object.hasOwn(places,k)){
+   route+='/'+k
+   if(Object.hasOwn(routeNames,mode)||(Object.hasOwn(stops,mode)&&city(mode)===k))route+='/'+mode
+   routePage(k,mode)
+  }
   else index()
   main.querySelectorAll('[data-stop]').forEach(box=>{
    const id=box.dataset.stop
@@ -632,6 +639,7 @@ const visits=(()=>{
    a.href=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}))
    a.download='History-of-Looking-visits.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
   })
+  return route
  }
  function lesson(n){
   const ids=Object.keys(stops).filter(id=>stops[id].weeks.includes(n))
