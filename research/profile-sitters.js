@@ -95,7 +95,7 @@ In the Departure of the Ambassadors look for a fairly inconspicuous official in 
 ^study12_64_1
 #A clock that tells the wrong time
 Now put the Departure beside the Arrival. The titles give a perfectly satisfactory answer to the question of which comes first in the story. The dates that Carpaccio entered under his name on several canvases show that he worked on episodes out of narrative order. Even the familiar range of 1490 to 1495 for the cycle needs a qualification.
-In the distance in the Arrival the Venetian museum identifies the clock tower of the Piazza San Marco. It was inaugurated in 1499. Perhaps some work on the backgrounds continued later than the dates would lead us to expect. The inauguration of a building is a rather different event from the first moment at which a painter could know what it would look like. The tower supplies a reason to investigate the chronology and a poor excuse for redating nine canvases at a stroke.
+In the Arrival the Accademia identifies the clock tower of San Marco, inaugurated in 1499, as evidence that some of the canvases may have been completed later than the dated panels of 1490–95. A building could, however, be represented while in construction or from a model. The institutional catalogue provides an argument for a later phase, not a precise year for every part of the painting. The signed dates remain useful evidence for the stages of the cycle.
 Look back at that scribe. He and the tower bring the machinery of contemporary Venice into a legendary past. Only one of the two can help us date the painter’s work with much precision. A clerk could go on doing much the same job under much the same canopy for years.
 ^study12_64_2`)
 extend(74,{

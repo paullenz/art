@@ -66,6 +66,9 @@ Extended · Follow the Rijksmuseum sequence from the emperor to the feast. Choos
 Scholarly · Put the Thyssen biography beside the account of the memorial in Leiden. Draw up a chronology with separate entries for the date of an event and the date of its witness. Which claim about Lucas’s social or artistic education becomes hardest to sustain when you insist on filling both columns?
 ^lucLeiden`)
 extend(63,{
+  "r8AntonelloCatalogue": ["Met exhibition catalogue · Antonello da Messina: Sicily’s Renaissance Master, entries 4–5", "https://resources.metmuseum.org/resources/metpublications/pdf/Antonello_da_Messina_Sicilys_Renaissance_Master.pdf#page=43"],
+  "r8AntonelloDesk": ["National Gallery · Building the Picture, Saint Jerome in his Study", "https://www.nationalgallery.org.uk/research/publications/exhibition-catalogues/building-the-picture/entering-the-picture/antonello-da-messina-saint-jerome"],
+  "r8AntonelloMet": ["Keith Christiansen · Antonello da Messina, Met essay, 2010", "https://www.metmuseum.org/essays/antonello-da-messina-ca-1430-1479"],
   "antBless": [
     "National Gallery · Christ Blessing, technique and inscription",
     "https://www.nationalgallery.org.uk/paintings/antonello-da-messina-christ-blessing"
@@ -88,7 +91,8 @@ This small revision offers a way into the career of a Sicilian painter often cre
 Born around 1430, Antonello belonged to a generation for whom the court of Alfonso of Aragon at Naples offered an extraordinary opportunity to study pictures made elsewhere. The Museo Thyssen links him to the Neapolitan painter Colantonio on the strength of testimony dated 1524. By then Antonello had been dead for some forty-five years. The connection deserves serious attention. A year-by-year account of his apprenticeship would ask considerably more of that testimony.
 ^antMadrid
 The distinction matters because two different educations are at stake. A master could demonstrate how to prepare a support, judge the consistency of a mixture or rescue a passage going wrong. A finished painting could show a young visitor that the light caught on the rim of a jar might be sufficiently important to determine where the jar stood. It would be much less forthcoming about the order in which its maker had laid down the paint.
-A Saint Jerome in his study by Jan van Eyck was in Naples, where the National Gallery places Antonello in 1456. Perhaps he saw it. Even if he did, seeing a painting and being taught by its maker are quite different propositions. The intriguing question is what a young painter might remember of a room full of books when he came to invent another room for the same scholar years afterwards.
+Netherlandish painting was esteemed in Naples, where Antonello is documented in the 1450s. Keith Christiansen discusses several possible routes to such work, including the collections of the southern Italian court and the possibility of travel which no known document verifies. The traditional idea that Antonello brought oil technique back from a personal encounter with Jan van Eyck confuses possible technical transmission with a documented meeting. The different degrees of certainty are important when comparing two pictures that happen to depict the same learned saint.
+^r8AntonelloMet
 ^antJerome
 By 1457 a record places Antonello in a studio in Messina. The family history of that workshop includes his son Jacobello and two nephews. It would be easy to misread a compact museum biography here. The date gives us a working address for Antonello. It does not put three fully trained relatives at their benches beside him that year. Nor does a list of relatives tell us who painted a particular sleeve in a surviving picture.
 ^antMadrid
@@ -109,7 +113,8 @@ Compare the Met’s cautious description of Christ Crowned with Thorns, oil perh
 #A scholar with a fitted desk
 In Saint Jerome in his Study the great stone opening promises a building on a grand scale. Inside it a carpenter seems to have built a second, much smaller architecture to accommodate the reach of one seated man. The steps lift him above the tiled floor. Books can be put away sideways or above the level of his head. The difference between church and furniture is easiest to measure by imagining how far Jerome would have to move to fetch something.
 ^antJerome
-The National Gallery brings a surprising document to bear on this piece of furniture. An inventory of Lorenzo di Pierfrancesco de’ Medici’s possessions in 1498 describes an elaborate writing station with cupboards and compartments. It is later than the painting and belongs to a different household. Its value is to make the wooden structure credible as an expensive contemporary convenience. It offers no grounds for naming the Medici as the owners of this picture.
+The National Gallery’s separate exhibition essay connects the furnishing of Saint Jerome’s study with an inventory of Lorenzo di Pierfrancesco de’ Medici’s property at Fiesole in 1498. The inventory describes a substantial wooden unit equipped with storage compartments. It is later than Antonello’s panel and does not identify its owner. Instead the comparison helps distinguish the architecture enclosing Jerome from an elaborate piece of contemporary furniture in which books can be kept and consulted.
+^r8AntonelloDesk
 Here is a fourth-century translator of scripture furnished with the equipment of a prosperous Renaissance reader. The room makes a historical claim almost without our noticing. Jerome’s labour can be understood by somebody accustomed to arranging a place for study, keeping several books available at once and deciding how to shut out disturbance. The vaulted building lends grandeur to an activity that could be imitated at home.
 A lion walks in the aisle. At the front a peacock and a partridge occupy the ledge. Try to find all three without moving your attention away from the open book. It is remarkably difficult. The painter has made a picture about concentration that rewards almost every lapse in ours. One pleasure of possessing it would be the possibility of returning tomorrow to a shelf or a distant opening scarcely examined today.
 ^antJerome
@@ -369,6 +374,7 @@ Extended · Find the shield, the hanging ring and the sword on the London man. R
 Scholarly · Write two catalogue entries for 1548. In the first assume that the woman against green represents Catharina. In the second require independent evidence for every identification. Return to the Basel panel below and isolate the words that make its case different.
 ^cat68_0`)
 extend(61,{
+  "r8JacLeaf": ["Louvre Département des arts graphiques · Flagellation formerly in the Paris album", "https://arts-graphiques.louvre.fr/detail/oeuvres/0/111973-La-Flagellation"],
   "jacLife": [
     "Treccani · Iacopo Bellini",
     "https://www.treccani.it/enciclopedia/iacopo-bellini/"
@@ -391,7 +397,8 @@ extend(61,{
   ]
 },`#What Anna Rinversi could leave to her son
 On 25 November 1471 Anna Rinversi, widow of Jacopo Bellini, made a will. Among the things she wanted her son Gentile to have were the books of drawings. It is a particularly fortunate piece of evidence for anyone trying to understand how the Bellini family made a living. We hear a good deal about what a young man might pick up by watching his father paint. Here was a part of his father’s practice that his mother could dispose of as property.
-The Louvre cautiously connects the volume now in Paris with the books in Anna’s will. The distinction between a plural noun in a document and a particular survivor is worth keeping. We know of two great collections of Jacopo’s drawings, in Paris and at the British Museum in London. The existence of two books today gives us no means of counting the books Anna had in mind.
+The Louvre cautiously associates the Paris album with the books mentioned in Anna’s will. It has also identified a sheet now separately catalogued as the Flagellation that formerly belonged to the volume. The department relates it to a period in the 1440s and 1450s extending to about 1460, and supplies the British Museum accession series for a comparable album. A later separation of individual sheets complicates what we think of as the boundaries of a workshop object. The two surviving volumes cannot tell us how many books Anna disposed of.
+^r8JacLeaf
 ^jacBook
 ^jacLife
 #Before there was a Bellini workshop
@@ -406,7 +413,7 @@ Yet what would a successful likeness have had to do? Someone who saw Leonello ev
 The Louvre retains an unusually helpful uncertainty in its title for the Virgin of Humility. The kneeling man is a prince of the house of Este. Leonello has often been the favourite candidate. In 1996 Dominique Cordellier proposed two half-brothers instead, Ugo and Meliaduse. There is an obvious temptation to take Jacopo’s documented interest in Leonello’s face as the deciding vote.
 ^cat61_0
 Try the case with the dates visible. The Louvre assigns the picture to the second quarter of the fifteenth century. Ugo died in 1425, Leonello in 1450 and Meliaduse in 1452. Identifying the donor as Ugo would therefore raise an immediate question about a likeness made in memory of the dead. An identification can have consequences for the entire purpose we attribute to a picture. The broad catalogue date alone cannot decide whether the patron lived to see it.
-The panel itself offers another warning about what we inherit. Giuseppe Molteni restored it in Milan between 1860 and 1862. The Louvre records that the spaces in the upper corners were originally unpainted and suggests that the composition ended in an arch at the limit of the sky. Trace an imaginary curve there. The area above the heads changes from a rectangular field to a shape that gathers the figures beneath it.
+The Louvre identifies the support of RF 41 as poplar with oil paint. The painted panel is sixty centimetres high and forty wide, not the size of the frame visible in our reproduction. Molteni restored the object in Milan between 1860 and 1862. The Louvre proposes that the upper composition originally ended in an arch at the edge of the sky. The current rectangular appearance and the gold frame are therefore poor evidence for how the painted figures related to the upper edge in the fifteenth century.
 ^cat61_0
 Even the artist’s name has moved. When the picture entered the Louvre in 1873 it was inventoried under Gentile da Fabriano. Here the closeness of teacher and pupil had consequences for the public identity of a painting centuries after both had died. A catalogue history that retained only the present attribution would lose a revealing piece of evidence about what later viewers found conspicuous in the work.
 ^cat61_0

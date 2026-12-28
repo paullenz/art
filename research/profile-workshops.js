@@ -67,6 +67,7 @@ Extended · Put September beside January below. Draw a boundary on a sketch wher
 Scholarly · Reconstruct the careers of the three brothers in separate columns. Enter an apprenticeship, employment or gift only where your source supplies a name or explicitly identifies all three. Which brother’s early career would be most distorted by treating the workshop as a single person?
 ^limHome`)
 extend(64,{
+  "r8CarpOlder": ["Met · Masterpieces of the Metropolitan Museum of Art (2006), earlier catalogue description", "https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_of_the_Metropolitan_Museum_of_Art_2006.pdf#page=107"],
   "carWill": [
     "Franco R. Pesenti · Vittore Carpaccio, Dizionario Biografico (Italian)",
     "https://www.treccani.it/enciclopedia/vittore-carpaccio_%28Dizionario-Biografico%29/"
@@ -93,7 +94,7 @@ It makes a difference to the story of his education. Suppose we want to know how
 The key to one of Carpaccio’s most ingenious paintings is a lily so conspicuously out of scale with its surroundings that it looks like a mistake. In the Getty’s Hunting on the Lagoon, a flower at the lower edge appears to have grown to a size quite out of keeping with boats, men and birds. If it really belongs to the distant water, the painter has lost control of the distance.
 In Venice, in the Museo Correr, two women sit on a balcony. A stem in a vase reaches the upper edge of their picture and stops. Join the views and the flower acquires a stem and a perfectly plausible size. Now the people on the water seem further away. A distance that needed a whole expanse of lagoon to describe can suddenly be felt in the difference between the size of a blossom and the size of a man.
 ^carHunt
-A sceptic could object that lilies and vases are common enough. The decisive evidence in the Getty account comes from following the grain of the wood. The grain continues across the division between the two objects. A botanical observation suggested a reunion that a carpenter’s observation could test. The strength of the case depends on the independence of the two observations.
+The Getty’s reconstruction is supported by an independent material observation: the matching grain of the boards. Its record gives 75.6 × 63.8 cm for the unframed section with the hunters. The small boats are not evidence of an uncontrolled perspective once the large flower is recognised as part of the balcony foreground. The reconstructed distance depends on both halves having belonged together, but the device does not establish whether the full object hung before a real window or formed part of a cabinet.
 #What would a hinge allow?
 The Getty panel has another painted face. It presents a rack for letters. Surviving fittings suggest a door or shutter, perhaps on a cabinet or at a window. The distinction matters for the illusion. Open a shutter in front of a real window and one view of Venice could give way to another. Open a cabinet and a painted place for keeping papers could give way to a real place for keeping things.
 ^carHunt
@@ -237,6 +238,7 @@ Extended · Compare the door in the Mercury hanging with the architecture of the
 Scholarly · Read Delmarcel’s documents 1, 3 and 7 in sequence. Prepare a list of what could be identified at each stage without knowing the subsequent record. What evidence would you require before assigning a surviving Last Supper to the payment of 1531?
 ^panContract`)
 extend(62,{
+  "r8GentileHall": ["Gallerie dell’Accademia · Sala XX, chronology and collective commission", "https://www.gallerieaccademia.it/esps-opera-sala/sala-xx/"],
   "genThyssen": [
     "Museo Thyssen · Gentile Bellini, family and commissions",
     "https://www.museothyssen.org/en/collection/artists/bellini-gentile"
@@ -278,10 +280,10 @@ Suppose the identification is right. We still have to decide whether the London 
 The cloth over the ledge carries a pomegranate pattern also found in the robes. The Gallery traces the design to eastern Mediterranean textiles and notes its production and export by Venetians. In a state portrait, such a fabric can do two jobs at once. It gives the wearer an appropriate surface of costly silk and displays something a merchant standing before the picture might know how to sell.
 ^genDoge
 #A different bargain over a face
-In 1479 a request for a painter reached the Venetian authorities from Mehmet II. Gentile’s assignment lasted about a year and a half. Diplomatic and commercial relations gave both parties reasons to make the exchange work. The National Gallery dates the surviving portrait to 1480. The date is worth keeping beside a reproduction because the Brera account of the later Saint Mark picture prints 1497 for the mission. The earlier date agrees with both the London account of the request and the Thyssen chronology.
+The Venetian authorities received Mehmet II’s request in 1479, and the London portrait is dated 1480. Gentile’s visit extended into 1481. A diplomatic errand was an unusual kind of artistic employment: the Venetian government selected a painter already trusted with the portraits of its own leaders. The Brera interpretation of the later Saint Mark scene should not be used to move the trip to a later date. The titles conferred on Gentile at the Ottoman court and recorded in the National Gallery’s discussion of his medal of the sultan are evidence of recognition extending beyond his Venetian contracts.
 ^cat62_0
 ^genThyssen
-What travelled with the Venetian painter? The ledge would have been entirely familiar to a person who knew the portraits of doges. The angle of the head has changed. Turn a profile a little towards the spectator and the far side of the face begins to emerge. The sitter can now seem on the point of meeting an approaching visitor’s eyes. Gentile declines to complete the encounter. The head turns sufficiently for us to see more while the direction of attention keeps the ruler at a distance.
+The relatively frontal position opens the sitter’s far cheek without turning his gaze towards us. The National Gallery likens the painted arch to the decorative entrance of San Zaccaria, a Venetian architectural form. The dark opening contrasts with the distribution of crowns outside it. The catalogue offers three territories as a possible interpretation of the crowns; their presence itself is observable. The gold and pearl effects of the textile are independent of that political interpretation. They articulate a ledge that crosses the entire width of the foreground and keeps the spectator on its nearer side.
 ^cat62_0
 #Who gets into the water?
 When the Scuola di San Giovanni Evangelista commissioned its cycle about the True Cross, Gentile contributed three canvases. In the Miracle at the Bridge of San Lorenzo a procession has suffered an accident. The relic has fallen into the canal. Near the bottom of the composition Andrea Vendramin, the head of the confraternity, recovers it from the water, where it has miraculously remained afloat.
@@ -292,7 +294,8 @@ What has happened to rank? A person of distinction watching from the bank can pr
 Compare Carpaccio’s contribution to the same room. His miraculous cure takes place under a loggia to one side of the Rialto view. Between them the painters provide two quite different ways of rewarding a member who knew where to look. One brings the head of the organisation to the front at the cost of immersing him. The other lets a busy city almost swallow the evidence of the relic’s power.
 ^carRialto
 #The last instruction to Giovanni
-The canvas for San Marco was still unfinished in 1507. Gentile asked in his will that Giovanni complete it. Brera distinguishes this secure arrangement from the much harder question of how far the elder brother had got. Its catalogue describes a widely accepted division in which Gentile laid out the great public space and Giovanni contributed the particularly searching portraits of confraternity members on the left.
+The canvas for San Marco was left unfinished in 1507. Gentile requested in his will that Giovanni complete it. The Brera entry gives its extraordinary dimensions as 347 × 770 cm and separates the documented completion from the debated distribution of labour. It places the overall organisation of the scene and its composite architecture among the elements usually ascribed to Gentile. It does not claim a map of the two brothers’ brushstrokes.
+The image itself combines buildings familiar in Venice with features associated with Mediterranean cities further east. This makes the work useful evidence of how the Venetian confraternity represented Alexandria, rather than an architectural survey of Alexandria by Gentile.
 ^genBrera
 Try describing the group without its setting. A set of beautifully differentiated faces tells us surprisingly little about what has brought those men together. Now remove the faces. The square remains a considerable invention, but the Venetian patrons have lost their claim to be individually present at the preaching of their saint. If the proposed division is right, the most important achievement of either brother may be the social relationship between a face and a place that neither produced alone.
 #A Venetian reading route
