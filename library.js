@@ -70,7 +70,8 @@ const library={
     "In Siena’s great council hall the Virgin sits under a canopy held aloft on long poles. Study the material stretched across them. It suggests a procession that has stopped for a moment to receive petitions. Members of the council occupied the floor on which that procession might have continued. The inscriptions give the Virgin a political voice. Even the intercession of Siena’s own saints has limits if the strong are allowed to injure the weak.",
     "Simone returned to work on the painting in 1321. What looks like a single magnificent ceremony is also the product of revision. Real materials were worked into the painted surface. Think of the different skills required to lay out a vast crowd on plaster, punch a pattern in metal leaf and produce lettering legible from the floor.",
     "#A prince who gave up a kingdom",
-    "Robert of Anjou had a problem perfectly suited to a painter. His elder brother Louis had entered religious life and died young. Once Louis was canonised in 1317, the awkward fact that he had stood ahead of Robert in the succession could become a tremendous dynastic advantage.",
+    "Robert of Anjou had an elder brother who had entered religious life and died young. In Simone’s panel his relinquishment of the succession takes a form that a viewer can see. Louis must extend his arm beyond his own enormous figure to reach the place where the younger man waits. Robert’s reduced size allows him to receive the crown without taking up enough room to look like a second enthroned figure.",
+  "^r5Cap",
     "Simone shows Louis in his episcopal vestments. Angels crown the saint while he places another crown on the head of his much smaller brother. The resulting chain of authority runs from heaven to the man who actually governs Naples. Beneath the splendour of the robes there is a Franciscan habit. Renunciation is the mechanism by which the family obtains both a saint and a king.",
     "#A book and an exasperated mother",
     "!3_6",
@@ -90,8 +91,9 @@ const library={
   "a4": {
    "lines": [
     "#The length of a piece of rope",
-    "In the council chamber, begin with Justice. Above her, Wisdom holds a balance. Below her, Concord gathers the strands that descend from its two sides. Follow the cord through the hands of the citizens until it reaches the great seated figure representing the community. A political abstraction has acquired a physical property. Let go anywhere along the line and the connection fails.",
-    "Siena’s Nine were drawn from a restricted section of the population. The ordered citizens in the painting make a claim to common purpose on behalf of a society in which many had no share of office. Put a simple question to each figure in the street. Could this person have sat in the room in which I am standing?",
+    "The civic history chapter follows the cord that passes from Justice through the citizens. Look across the room now for a quite different length of material. On the west wall, Justice is bound beneath Tyranny. The civic museum notes the loss of her regal mantle. The rest of the allegory can be hard to make out where the surface is damaged. The chains still communicate a dramatic change in what the figure can do. On one wall the connection passes through many hands. On the other it leaves Justice seated low and unable to act.",
+  "^r5Sala",
+    "From the council bench that would have been a disturbing transformation to see. The Nine exercised an office for which eligibility was restricted. The painting requires someone who did hold power to consider the condition of people outside the room. The road and the city gate extend the exercise beyond the portraits of virtues. What has to happen in the chamber before a trader or traveller can count on what happens at the gate?",
     "!4_1",
     "The opposite wall gives us Tyranny, cross-eyed and horned, with Justice tied up at his feet. In the damaged street beyond, force has become a private possession. The effects of political failure are distributed through the picture just as the commodities and pleasures of good rule are distributed on the other wall. The cycle is particularly shrewd about fear. A person who expects to be robbed will change behaviour long before the robber appears.",
     "#The problem of showing a miracle",
@@ -111,11 +113,12 @@ const library={
   "a5": {
    "lines": [
     "#An altar for an exceptionally powerful bishop",
-    "A document of 1320 places Pietro at work for Guido Tarlati, bishop of Arezzo. Tarlati was also a formidable political and military figure. The multi-panel altarpiece made for the Pieve of Santa Maria is a useful corrective to the idea that a Sienese painter’s natural market stopped at the city gates.",
+    "The Arezzo panel survives in the church for which Tarlati ordered it. The national catalogue records a removal to make way for an altar by Vasari, followed by reinstatement in 1880–81 after restoration. This history complicates the evidence of the object itself. The date of the commission tells us what the patron ordered. It takes separate research to work out how the surviving parts were arranged in the original building.",
+  "^r5Arezzo",
     "!5_8",
     "Look at the openings cut by the gilded frame. Each saint has an individual lodging. Across the divisions, however, heads turn, eyes travel and gestures answer one another. A particularly fruitful way of following Pietro’s career is to watch what happens to the narrow strips separating adjacent panels. By the Birth of the Virgin a wooden division can pass for part of a continuous house.",
     "#Night work in Assisi",
-    "At the lower church of San Francesco, the Last Supper is a feat of logistics. Christ and the apostles occupy an elaborate polygonal pavilion. Off to one side a fire is burning. A servant, utensils and animals belong to the labour that produced the meal. Try following the light between the spaces. Gold grounds have prepared us for a world of permanent radiance. Here it matters what time of day it is.",
+    "At Assisi we can follow a distinction that the frame at Arezzo made for us. The Last Supper’s pavilion has a series of open bays. The surface at their feet is enough to tell us how many people have been admitted to the table. At the edge the kitchen fits into a much narrower compartment. The tall vertical beside its entrance makes the wall both a division between spaces and an element of the story. Leave the pavilion uncovered and hide the service room. For a moment the meal becomes an event for which nobody seems to have done any work.",
     "!5_4",
     "In the Deposition, several people have to cooperate to get a heavy object down from a height. One takes the torso, another attends to the legs, others reach up. Follow the load through wrists, elbows and shoulders. Grief is everywhere, but the participants still have to solve the physical problem of preventing the body from falling.",
     "#Two brothers, two interiors",
