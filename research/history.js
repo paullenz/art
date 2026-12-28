@@ -115,7 +115,8 @@ Object.assign(library.chapters, {
       "!3_1",
       "In 1951 the art historian Millard Meiss connected the trauma of the epidemic with greater solemnity and abstraction in Florentine and Sienese religious images. Judith Steinhoff’s discussion of his method identifies Orcagna’s 1354–57 Strozzi Altarpiece as a particularly important witness for that argument. The hierarchical scale of Christ and the arrangement of saints were strikingly different from some of the human-scale narratives celebrated in earlier Florentine painting. But the altarpiece and a narrative scene are not interchangeable sorts of commission. The choice to commission a majestic image for the Strozzi Chapel needs to be understood within the chapel’s function, not just within a general chronology of styles. The scholarship linked below makes Meiss’s explanatory strategy itself a subject of study.",
       "^t7-ref-3",
-      "Simone Martini and Lippo Memmi’s Annunciation was painted in 1333. The angel’s words travel across a field of gold. The Virgin draws her cloak about her and shrinks away. Which evidence would you put in a column headed ceremonial distance, and which in one headed immediate human experience? You may find yourself entering the same gesture twice.",
+      "Suppose a historian had only the two outer saints of Simone Martini and Lippo Memmi’s Annunciation of 1333. Each stands upright in a narrow space under a pointed arch. The gold continues behind them both. How much could we say about the pace of the story from these two witnesses? Now give the historian the central figures alone. Gabriel has yet to settle his wings and Mary has drawn back so far that the angle of her body seems to contradict the upright behind her. How much of the difference between two historical periods could we manufacture simply by cutting up one altarpiece?",
+      "^r3Ann",
       "!5_9",
       "Nine years later Pietro Lorenzetti placed the birth of the Virgin in a household where a visitor might be kept waiting in the next room. Both pictures were made for Siena Cathedral. A scholar fortunate enough to possess only one of them might form a very different estimate of the taste of pre-plague Siena.",
       "The epidemic also changed the sample available to us. The Lorenzetti brothers disappear from the record around 1348. We have lost whatever work they might have done in their fifties or sixties. To infer a change of heart among surviving painters from a change in the pictures produced by the city as a whole is a considerable leap. At Orsanmichele we can follow something more tangible, the route by which an existing devotion acquired an extraordinarily expensive new home.",
@@ -173,6 +174,7 @@ Object.assign(library.chapters, {
       "^x1b"
     ],
     "refs": [
+      "r3Ann",
       "r8OrsanBent",
       "t7-ref-0",
       "r8OrsanContext",
@@ -196,7 +198,8 @@ Object.assign(library.chapters, {
       "The Arte di Calimala, the guild of merchants who traded in and finished imported cloth, was responsible for Florence’s Baptistery. It already possessed an expensive precedent. Andrea Pisano’s fourteenth-century doors had established a pattern of twenty-eight compartments, each with a four-lobed surround. The successful competitor would have to make that inherited shape interesting over and over again.",
       "#The man with a sore foot",
       "!7_4",
-      "Look in the lower left of Brunelleschi’s relief. While Abraham prepares to cut his son’s throat, one of the servants has taken the opportunity to attend to his foot. His pose recalls an ancient bronze known as the Spinario, a boy extracting a thorn. It is a splendidly perverse place to put a quotation from antiquity. A visitor delighted to recognise the famous statue can be distracted from the impending murder quite as effectively as the servant is.",
+      "Begin with the donkey. Its back runs under the altar and its lowered head leads towards the man bending down on the right. At the other end a servant bends over his foot. Cover the upper half of Brunelleschi’s relief and see how neatly those two curved backs close the ends of the group. The pose of the ancient thorn puller on the left has a practical use here. It helps fit three bodies along the scalloped lower edge of a frame the competitors had to share.",
+      "^r8BrunBargello",
       "Follow Abraham’s arm instead. The angel has arrived in time to seize it. Father, son and messenger are locked into a knot of physical effort. The most urgent action in the relief is happening in a space scarcely larger than the head of the donkey below.",
       "Open the paired photographs in the first reading below. Ghiberti puts the workers and animal on one side of a diagonal rocky bank, separating them from the altar, Abraham and the exposed torso of Isaac. The national cultural catalogue compares the torso with ancient sculptural types, including the Gaddi Torso now in the Uffizi, and tentatively associates the latter with Ghiberti’s own collection. That suggested ownership does not prove the object was available to him in 1401. In the relief the carefully turned and modelled body of the boy sets off the violent interruption of the sacrifice. The diagonal separates the two groups without breaking the continuity of the landscape.",
       "^r8GhibBargello",
