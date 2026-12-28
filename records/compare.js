@@ -50,19 +50,165 @@ const WorkComparison = (() => {
     return RelativeScale.check(record.view,record.claim,record.source,inspection)
   }
 
+  // Reviewed object extents, in cm. Never authorise a photograph with these rows.
+  const extents={
+    "17_14":[69.2, 173.4, "catalogued work", "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-venus-and-mars"],
+    "17_12":[207, 319, "catalogued work", "https://www.uffizi.it/en/artworks/botticelli-spring"],
+    "17_13":[172.5, 278.5, "catalogued work", "https://www.uffizi.it/en/artworks/birth-of-venus"],
+    "15_2":[55.6, 74.2, "catalogued work", "https://www.nationalgallery.org.uk/paintings/paolo-uccello-saint-george-and-the-dragon"],
+    "15_4":[182, 320, "catalogued work", "https://www.nationalgallery.org.uk/paintings/paolo-uccello-the-battle-of-san-romano"],
+    "22_102":[189.5, 120, "catalogued work", "https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-virgin-of-the-rocks"],
+    "42_1":[119, 162, "overall with added strips", "https://www.metmuseum.org/art/collection/search/435809"],
+    "42_2":[112.1, 83.9, "catalogued work", "https://www.nationalgallery.org.uk/paintings/pieter-bruegel-the-elder-the-adoration-of-the-kings"],
+    "43_1":[25.1, 20, "catalogued work", "https://www.metmuseum.org/art/collection/search/336222"],
+    "44_1":[207, 209.5, "catalogued work", "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors"],
+    "45_1":[95, 62, "catalogued work", "https://www.uffizi.it/en/artworks/lippi-madonna-and-child-with-two-angels"],
+    "47_1":[40.6, 28.1, "catalogued work", "https://www.nationalgallery.org.uk/paintings/robert-campin-a-woman"],
+    "47_2":[64.5, 117.8, "entire triptych open", "https://www.metmuseum.org/art/collection/search/470304"],
+    "48_2":[29.2, 21.6, "overall panel", "https://www.metmuseum.org/art/collection/search/435896"],
+    "49_1":[53.3, 39.8, "catalogued work", "https://www.metmuseum.org/art/collection/search/436101"],
+    "49_2":[25.4, 21, "overall with added strip", "https://www.metmuseum.org/art/collection/search/436103"],
+    "50_1":[62.4, 45.5, "catalogued work", "https://www.nationalgallery.org.uk/paintings/quinten-massys-an-old-woman-the-ugly-duchess"],
+    "51_1":[300, 282, "catalogued work", "https://www.uffizi.it/en/artworks/adoration-of-the-magi"],
+    "51_2":[85.7, 50.8, "catalogued work", "https://www.metmuseum.org/art/collection/search/436452"],
+    "52_1":[175, 103, "catalogued work", "https://www.uffizi.it/en/artworks/saint-anne-masaccio"],
+    "54_1":[40, 45.7, "catalogued work", "https://www.metmuseum.org/art/collection/search/436563"],
+    "54_2":[39.4, 45.7, "catalogued work", "https://www.metmuseum.org/art/collection/search/436565"],
+    "55_1":[81.3, 59.7, "catalogued work", "https://www.metmuseum.org/art/collection/search/436892"],
+    "56_1":[51.4, 47.6, "catalogued work", "https://www.metmuseum.org/art/collection/search/437674"],
+    "62_1":[69.9, 52.1, "catalogued work", "https://www.nationalgallery.org.uk/paintings/gentile-bellini-the-sultan-mehmet-ii"],
+    "63_1":[27, 20.6, "catalogued work", "https://www.metmuseum.org/art/collection/search/435581"],
+    "63_2":[42.5, 30.5, "catalogued work", "https://www.metmuseum.org/art/collection/search/435580"],
+    "64_1":[70.5, 86.7, "overall panel", "https://www.metmuseum.org/art/collection/search/435851"],
+    "65_1":[15.8, 10.7, "sheet", "https://www.metmuseum.org/art/collection/search/358260"],
+    "65_2":[33.3, 23.2, "catalogued work", "https://www.metmuseum.org/art/collection/search/436047"],
+    "65_3":[101.9, 71.1, "catalogued work", "https://www.metmuseum.org/art/collection/search/436037"],
+    "66_1":[61.3, 46, "catalogued work", "https://www.nga.gov/artworks/46118-small-crucifixion"],
+    "67_1":[11.4, 15.5, "sheet", "https://www.metmuseum.org/art/collection/search/364745"],
+    "67_2":[28.3, 40.7, "sheet", "https://www.metmuseum.org/art/collection/search/336252"],
+    "22_7":[38.1, 37, "original panel only", "https://www.nga.gov/artworks/50724-ginevra-de-benci-obverse"],
+    "25_6":[84.5, 63.8, "overall panel", "https://www.metmuseum.org/art/collection/search/436489"],
+    "17_18":[150, 156, "catalogued work", "https://www.uffizi.it/en/artworks/annunciation-d9604d56-89bb-414c-ba3c-fd71f4d28eec"],
+    "17_5":[111, 137, "catalogued work", "https://www.uffizi.it/en/artworks/boticelli-adoration-lami"],
+    "18_10":[73, 119, "catalogued work", "https://www.uffizi.it/en/artworks/holy-allegory"],
+    "22_4":[244, 240, "catalogued work", "https://www.uffizi.it/en/artworks/leonardo-adoration-of-the-magi"],
+    "24_5":[168, 176, "catalogued work", "https://www.uffizi.it/en/artworks/pieta-perugino-uffizi-en"],
+    "23_1":[177, 151, "catalogued work", "https://www.uffizi.it/en/artworks/verrocchio-leonardo-baptism-of-christ"],
+    "157_3":[119.4, 146.1, "catalogued work", "https://www.metmuseum.org/art/collection/search/436572"],
+    "157_4":[105, 79, "catalogued work", "https://www.metmuseum.org/art/collection/search/459087"],
+    "14_7":[167, 116, "catalogued work", "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ"],
+    "30_9":[176.5, 191, "catalogued work", "https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne"],
+    "31_10":[381, 289.6, "catalogued work", "https://www.nationalgallery.org.uk/paintings/sebastiano-del-piombo-incorporating-designs-by-michelangelo-the-raising-of-lazarus"],
+    "34_2":[236.2, 474.9, "catalogued work", "https://www.nationalgallery.org.uk/paintings/paolo-veronese-the-family-of-darius-before-alexander"],
+    "34_4":[117.5, 163.5, "catalogued work", "https://www.nationalgallery.org.uk/paintings/paolo-veronese-the-conversion-of-mary-magdalene"],
+    "70_2":[20, 30.5, "catalogued work", "https://www.metmuseum.org/art/collection/search/337489"],
+    "127_2":[250.2, 255.9, "catalogued work", "https://www.metmuseum.org/art/collection/search/226697"],
+    "128_1":[335, 350, "catalogued work", "https://www.metmuseum.org/art/collection/search/459205"],
+    "128_2":[21.3, 14.3, "surviving fragment", "https://www.metmuseum.org/art/collection/search/230643"],
+    "129_3":[36.5, 50, "sheet", "https://www.metmuseum.org/art/collection/search/428753"],
+    "44_2":[52.4, 38.1, "overall panel", "https://www.metmuseum.org/art/collection/search/436657"],
+    "44_3":[18.4, 14.2, "overall panel", "https://www.metmuseum.org/art/collection/search/459080"],
+    "44_4":[42.2, 32.4, "including added strip", "https://www.metmuseum.org/art/collection/search/436658"],
+    "44_5":[53.3, 42.5, "catalogued work", "https://www.metmuseum.org/art/collection/search/436659"],
+    "44_6":[6.5, 4.8, "sheet", "https://www.metmuseum.org/art/collection/search/365207"],
+    "65_4":[12.2, 11.7, "sheet", "https://www.metmuseum.org/art/collection/search/434112"],
+    "65_5":[28.6, 20.5, "sheet", "https://www.metmuseum.org/art/collection/search/622987"],
+    "65_6":[153.4, 137.8, "overall panel", "https://www.metmuseum.org/art/collection/search/436039"],
+    "65_7":[137.2, 39.4, "catalogued work", "https://www.metmuseum.org/art/collection/search/439081"],
+    "65_8":[21.5, 14.3, "sheet", "https://www.metmuseum.org/art/collection/search/434162"],
+    "65_9":[36.5, 25.7, "sheet", "https://www.metmuseum.org/art/collection/search/625019"],
+    "135_1":[30, 21.8, "sheet", "https://www.metmuseum.org/art/collection/search/336142"],
+    "135_2":[25.3, 16.8, "sheet", "https://www.metmuseum.org/art/collection/search/336159"],
+    "135_3":[27.1, 20.7, "sheet, excluding the mat", "https://www.metmuseum.org/art/collection/search/336167"],
+    "136_1":[38.9, 27, "sheet", "https://www.metmuseum.org/art/collection/search/336235"],
+    "136_2":[12.8, 8.7, "sheet", "https://www.metmuseum.org/art/collection/search/416644"],
+    "136_3":[21.8, 32.6, "sheet", "https://www.metmuseum.org/art/collection/search/336237"],
+    "137_1":[23.2, 15.7, "sheet", "https://www.metmuseum.org/art/collection/search/336203"],
+    "137_2":[32.5, 23.1, "sheet", "https://www.metmuseum.org/art/collection/search/336204"],
+    "137_3":[22.1, 19.7, "sheet", "https://www.metmuseum.org/art/collection/search/431206"],
+    "138_1":[15.9, 11.1, "sheet", "https://www.metmuseum.org/art/collection/search/336256"],
+    "138_2":[19.7, 15, "sheet", "https://www.metmuseum.org/art/collection/search/428955"],
+    "138_3":[21.2, 9.4, "sheet", "https://www.metmuseum.org/art/collection/search/430256"],
+    "139_1":[90.2, 35.6, "height and width, depth 14.9 cm", "https://www.metmuseum.org/art/collection/search/470315"],
+    "139_2":[117, 34, "height and width, depth 24.1 cm", "https://www.metmuseum.org/art/collection/search/471993"],
+    "1_3":[48, 86.8, "including original frame", "https://www.nga.gov/artworks/10-nativity-prophets-isaiah-and-ezekiel"],
+    "1_9":[44.5, 45.8, "catalogued work", "https://www.nationalgallery.org.uk/paintings/duccio-the-annunciation"],
+    "1_1":[43.3, 46.2, "overall panel", "https://www.nga.gov/artworks/282-calling-apostles-peter-and-andrew"],
+    "1_2":[27.9, 21, "including engaged frame", "https://www.metmuseum.org/art/collection/search/438754"],
+    "5_10":[41.9, 31.8, "overall panel", "https://www.metmuseum.org/art/collection/search/438605"],
+    "142_4":[135.5, 104.5, "height and width, depth 68.6 cm", "https://www.metmuseum.org/art/collection/search/467594"],
+    "143_1":[20.7, 13.2, "sheet", "https://www.metmuseum.org/art/collection/search/430728"],
+    "143_2":[19.4, 13.1, "sheet", "https://www.metmuseum.org/art/collection/search/430742"],
+    "143_3":[22.8, 15.2, "sheet", "https://www.metmuseum.org/art/collection/search/336201"],
+    "136_4":[36.6, 25.9, "sheet", "https://www.metmuseum.org/art/collection/search/416796"],
+    "146_1":[8.5, 5.7, "catalogued work", "https://www.metmuseum.org/art/collection/search/459254"],
+    "146_2":[7, 4.8, "catalogued work", "https://www.nga.gov/artworks/47220-resurrection"],
+    "153_2":[39.7, 34.3, "catalogued work", "https://www.metmuseum.org/art/collection/search/435914"],
+    "154_2":[92.3, 81.2, "catalogued work", "https://www.nga.gov/artworks/46112-lady-her-bath"],
+    "156_1":[103, 37, "catalogued work", "https://www.metmuseum.org/art/collection/search/729911"],
+    "0_1":[384, 223, "catalogued work", "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-and-prophets-santa-trinita-maesta"],
+    "2_10":[325, 204, "catalogued work", "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-and-saints-ognissanti-maesta"],
+    "1_6":[450, 290, "catalogued work", "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-known-as-the-rucellai-madonna"],
+    "16_2":[62.9, 80, "catalogued work", "https://www.nationalgallery.org.uk/paintings/andrea-mantegna-the-agony-in-the-garden"],
+    "48_1":[100.1, 85.8, "overall panel. Painted surface 98 × 85.2 cm", "https://www.metmuseum.org/art/collection/search/459052"],
+    "13_5":[34, 25.5, "painted surface. Whole panel 37 × 27 cm", "https://www.nga.gov/artworks/51-portrait-lady"],
+    "3_1":[184, 210, "Italian catalogue dimensions. The English entry gives 184 × 168 cm. The width is disputed. The chart uses the wider figure for the whole group.", "https://www.uffizi.it/opere/annunciazione-e-i-santi-ansano-e-massima", "https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus"],
+    "11_1":[230, 321, "catalogued work", "https://www.wga.hu/html/a/angelico/09/corridor/annunci.html"],
+    "127_1":[127, 152, "tapestry", "https://www.metmuseum.org/art/collection/search/192746"],
+    "151_1":[2.7, 2.2, "oval miniature, excluding mount", "https://www.metmuseum.org/art/collection/search/436651"],
+    "151_2":[4.7, 3.9, "oval miniature, excluding mount", "https://www.metmuseum.org/art/collection/search/436650"],
+    "151_3":[4, 3.3, "oval miniature, excluding mount", "https://www.metmuseum.org/art/collection/search/436649"],
+    "7_4":[53.3, 43.2, "relief without the photographic surround", "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"],
+    "8_8":[53.3, 43.2, "relief without the photographic surround", "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"],
+    "10_7":[667, 317, "fresco including the lower register", "https://smarthistory.org/masaccio-holy-trinity/"],
+    "9_8":[191, null, "marble figure, height only", "https://www.wga.hu/html/d/donatell/1_early/david/index.html"],
+    "9_1":[158, null, "bronze figure, height only", "https://www.wga.hu/html/d/donatell/1_early/david/index.html"],
+    "13_1":[204.5, 261.5, "collection dimensions. The technical paper reports a different height. Use this as an approximate extent.", "https://canon.codart.nl/artwork/descent-from-the-cross/", "https://boletin.museodelprado.es/index.php/bmp/en/article/download/1215/1215/1215#page=2"],
+    "12_3":[41.5, 35, "portrait as catalogued by Musea Brugge. The photograph may exclude part of the frame.", "https://www.museabrugge.be/objects/production/general/MB_2304_web.pdf#page=10"],
+    "18_8":[124.6, 142, "panel", "https://www.frick.org/sites/default/files/pdf/press/2023/Image%20List_GiorgioneBellini_FINAL.pdf#page=1"],
+    "12_10":[16, 28.5, "estimated area of the enlargement, including part of the woman and the mirror. Matching the detail against the full view gives about 333 by 189 pixels of a 702 by 960 image. We applied these fractions to the Gallery’s painted dimensions and rounded to half a centimetre. Small differences in cropping affect the result.", "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"]
+  }
+  function extent(id) {
+    const measured=measurement(id)
+    if(!measured.reason||!extents[id]||W[id]?.external)return measured
+    const [height,width,component,source,alternative]=extents[id]
+    if(id==='12_10'){
+      const parent=measurement('12_1')
+      const w=W[id]
+      if(parent.height!==82.2||parent.width!==60||(w.path||id+'.webp')!=='12_10.webp'||
+          (w.size||artworkSize[id]).join('/')!=='960/546')return measured
+    }
+    const estimate=id==='12_10', disputed=['3_1','13_1'].includes(id)
+    return {id,height,width,component,source,alternative,estimate,disputed,outline:true}
+  }
+
   function renderScale(ids) {
-    const items=ids.map(measurement)
-    const result=RelativeScale.layout(items[0],items[1],920,510)
+    const items=ids.map(extent)
+    const outline=items.some(i=>i.outline)
+    const qualified=items.some(i=>i.estimate||i.disputed)
+    // A height-only marker needs space for its number, never a guessed object width.
+    const boxes=items.map(i=>i.reason||i.width?i:{...i,width:20})
+    const result=RelativeScale.layout(boxes[0],boxes[1],920,510)
     const legend=items.map((v,i)=>{
       const title=htmlText(W[ids[i]].title)
       return '<li><strong>'+title+'</strong> · '+(v.reason?htmlText(v.reason):
-        v.height+' × '+v.width+' cm · '+htmlText(v.component)+' · '+sourceLink(v.source,'Measurement source'))+'</li>'
+        (v.estimate?'<strong>Estimate</strong> · ':v.disputed?'<strong>Disputed</strong> · ':'')+
+        v.height+(v.width?' × '+v.width:'')+' cm · '+htmlText(v.component)+' · '+
+        sourceLink(v.source,v.estimate?'Whole painting dimensions':'Measurement source')+
+        (v.alternative?' · '+sourceLink(v.alternative,'Other measurement'):''))+'</li>'
     }).join('')
     const list='<ol class="measurements">'+legend+'</ol>'
     if(result.reasons) return '<h3>Why scale is unavailable</h3>'+list+
       '<p>Try '+link('compare/12_0/12_1','two paintings by Van Eyck')+' or '+link('compare/30_4/34_7','a portrait beside The Wedding at Cana')+'.</p>'
     const [a,b,h]=result.boxes
     const picture=(box,n)=>{
+      const item=items[n-1],mid=box.x+box.width/2
+      if(item.outline) {
+        const tag='<text x="'+mid+'" y="550">'+n+'</text>'
+        if(!item.width)return '<path d="M'+mid+' '+box.y+' v'+box.height+' m-12 0 h24 M'+(mid-12)+' '+box.y+' h24" stroke="currentColor" stroke-width="4"/>'+tag
+        const dash=item.estimate||item.disputed?' stroke-dasharray="9 6"':''
+        return '<rect x="'+box.x+'" y="'+box.y+'" width="'+box.width+'" height="'+box.height+'" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity=".12"'+dash+'/>'+tag
+      }
       const original=W[box.id]
       const path=htmlText(original.path||box.id+'.webp')
       return '<image href="'+path+'" x="'+box.x+'" y="'+box.y+'" width="'+box.width+'" height="'+box.height+'" preserveAspectRatio="xMidYMax meet"/>'+
@@ -72,11 +218,12 @@ const WorkComparison = (() => {
     const human='<g transform="translate('+h.x+' '+h.y+') scale('+result.pixelsPerCm+')" fill="currentColor">'+
       '<ellipse cx="25.5" cy="10.5" rx="8" ry="10.5"/>'+
       '<path d="M21 18 L20 23 Q8 25 6 31 L3 62 1 84 Q2 92 6 89 L10 67 13 47 15 68 11 87 14 126 15 162 10 167 10 170 22 170 23 130 25.5 97 28 130 29 170 41 170 41 167 36 162 37 126 40 87 36 68 38 47 41 67 45 89 Q49 92 50 84 L48 62 45 31 Q43 25 31 23 L30 18Z"/></g>'
-    const description=items.map((v,i)=>W[ids[i]].title+', '+v.height+' cm high').join('. ')+'. Reference figure, 170 cm tall.'
-    return '<h3>Relative size</h3><svg class="sizeChart" viewBox="-30 -12 980 586" role="img" aria-label="'+htmlText(description)+'">'+
+    const description=items.map((v,i)=>W[ids[i]].title+(v.estimate?', estimated ':v.disputed?', disputed ':', ')+v.height+' cm high').join('. ')+'. Reference figure, 170 cm tall.'
+    const key=outline?'<p>Read the numbers against the list below. Outlines show the height and width of the named object or part. A vertical line gives height alone. Photographs above may include frames or show only a detail.'+(qualified?' Dashed outlines mark estimates or disputed measurements.':'')+'</p>':''
+    return '<h3>'+(qualified?'Approximate relative size':'Relative size')+'</h3>'+key+'<svg class="sizeChart" viewBox="-30 -12 980 586" role="img" aria-label="'+htmlText(description)+'">'+
       '<path d="M0 511H920" stroke="currentColor" stroke-width="1.5"/>'+picture(a,1)+picture(b,2)+human+
       '<text x="'+(h.x+h.width/2)+'" y="550">3</text></svg>'+list.replace('</ol>','<li>Reference figure · 170 cm tall</li></ol>')+
-      '<p>Both works and the figure use one scale. The bottom edges line up for comparison. Their position here tells us nothing about the height at which either picture hung. Dimensions are height × width.</p>'
+      '<p>Both works and the figure use one scale. The bottom edges line up for comparison. This alignment does not reconstruct the original display. Dimensions are height × width.</p>'
   }
 
   function attach(ids,section) {
@@ -144,5 +291,5 @@ const WorkComparison = (() => {
     const fit=toolbar.querySelector('[data-fit]')
     if(fit)fit.onclick=()=>{independent(false);together(1)}
   }
-  return {attach,measurement}
+  return {attach,measurement,extent}
 })()
