@@ -2,6 +2,8 @@
 
 ## Active priority · Repair the existing edition · 28 December 2026
 
+### ACTIVE CLAIM · scheduled-194750-b37a · UTC start 2026-12-28T19:47:50Z · Q15c comparative women makers · base 903e3821e9b10465892c942e46bcfe14da22b301
+
 Paul has put expansion on hold. This order supersedes every older queue, growth target and batch cycle in both plans. Apply it to Western Europe 1250–1600 only. Preserve later material, routes, notes and coursework. Defer all post-1600 review and development. Work on existing pages and their supporting evidence only, including substantive rewrites and missing documentation. No new artists, standalone essays, works, guides or weeks until the checks below pass. Preserve the normal claim and release process. Use the latest repair progress in both ledgers to continue across runs.
 
 ### Standing standard for artist chapters
