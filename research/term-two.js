@@ -55,8 +55,8 @@ Object.assign(foundations.sources,{
     "https://cds.library.brown.edu/projects/Decameron/plague/effects/death_toll.php"
   ],
   "chronicle": [
-    "The Black Death · Longer translated extract from Agnolo di Tura (PDF, search for Siena)",
-    "https://library.ljbc.wa.edu.au/wp-uploads/2016/11/Black_Death_Social_Impact.pdf#page=9"
+    "University of Naples · Cronaca Senese, p. 555, in Italian (find “E io Agnolo”)",
+    "https://www.rm.unina.it/didattica/fonti/anto_bme/cap_XVII/XVII_2.htm"
   ]
 })
 foundations.lessons.push(...[
@@ -163,7 +163,9 @@ foundations.lessons.push(...[
   "#Route B · A chronicler counts the dead",
   "@plague",
   "@chronicle",
-  "Set the short Brown extract beside the longer translated passage attributed to Agnolo di Tura. Mark the shift from losses within a household to claims about an entire city. What could the narrator know by taking part? What would require reports from other people? Two English versions of the same testimony do not independently verify a number.",
+  "On Brown’s page, find Siena and put a pencil mark where the quotation begins. Which side of your mark does the figure of 80,000 fall on? Read the credit at the foot of the page. Brown has adapted a modern account by George Deaux. Write a sentence reporting the number that makes clear whose text you have actually read.",
+  "In the Naples extract, look for “E io Agnolo” (And I, Agnolo). The writer says he buried five of his children himself. Follow the paragraph down to the square brackets containing “cifre dei morti”. Here the editors say that the chronicler gives a series of unclear figures for the dead. They omit those figures. Even without Italian you can see where a modern editor has intervened.",
+  "Try revising this claim in two sentences. “Agnolo counted the dead of Siena.” Keep what the first person can establish about a household. Then explain why these two pages alone cannot tell us how the city total was calculated. What would you need to consult to check the omitted figures?",
   "Return to the Lamentation from week 8. Explain the risk of using a Florentine religious picture as evidence for behaviour in Siena. Decide what separate record, such as a dated burial register or a series of wills, could test a narrower claim. Find and cite an independent source before submitting.",
   "@lament",
   "#Your 1,500 words",
