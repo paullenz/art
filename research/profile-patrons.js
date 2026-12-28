@@ -63,6 +63,8 @@ Extended · Follow Minerva from the chess table into the group with Amilcare. Wh
 Scholarly · Take one disputed royal portrait in the Spanish household reading. Write the strongest attribution you can without using the perceived temperament of a sitter as evidence of the painter’s sex. Name a finding that could overturn your conclusion.
 ^cat72_2`)
 extend(49,{
+  "r8DavidThyssen": ["Thyssen-Bornemisza · David, proposed northern training and career", "https://www.museothyssen.org/en/collection/artists/david-gerard"],
+  "r8DavidRijks": ["Rijksmuseum · David’s guild career and the detached forest wing", "https://www.rijksmuseum.nl/en/collection/object/View-in-a-Forest-outer-right-wing-of-a-triptych--62b1e0bfdb389ea4045c0e72280c36b7"],
   "davMet": [
     "The Met · Gerard David, documents and workshop patterns",
     "https://www.metmuseum.org/essays/gerard-david-born-about-1455-died-1523"
@@ -85,9 +87,12 @@ The English scholar James Weale spent part of the nineteenth century working thr
 ^davMet
 A pair of landmarks is a mixed blessing. A painter can alter his practice considerably in eleven years. Equally, a large commission for a town hall and an assembly of holy women might have looked very different had he painted them in the same month. Before dating a third picture by its distance from these two, we need to know what sort of occasion it was intended to serve.
 #A newcomer in a city of newcomers
-David’s arrival in Bruges belongs to a long history of recruitment. Jan van Eyck came from Maaseik, Petrus Christus from Baerle and Hans Memling from Seligenstadt. Follow the route from the coast through the Zwin and the advantages of the city become easier to understand. Merchants with business in Italy, Spain and England could encounter one another in a place also frequented by the Burgundian court.
+David came from Oudewater near Gouda, according to the information recorded about his burial monument. His birth is usually placed in the 1450s or around 1460. The National Gallery proposes training with his father; the Thyssen account discusses connections to the painters Albert van Ouwater and Geertgen tot Sint Jans. None of these proposals supplies a surviving apprenticeship agreement. The shared qualities of the pictures can give us a map of artistic possibilities but not a list of the people present in the room where David learned to paint.
+^r8DavidThyssen
+On 14 January 1484 he entered the Bruges guild that brought painters together with other makers. The Rijksmuseum lists his successive positions of responsibility, culminating in the deanship in 1501. It also places him in a house in Sint Jorisstraat from 1494 onwards, sharing it with Antheunis Huyghe, probably an assistant. A painter with a permanent address and a leading role in the trade could receive both local orders and customers arriving through the city’s commercial networks. His circumstances changed after Memling’s death in 1494, but the archives do not turn that event into a transfer of Memling’s customers.
+^r8DavidRijks
 ^davMet
-A painter could find customers here who wanted quite different things from the same view. A resident might value the likeness of a building he passed every morning. A merchant preparing to leave could take away a panel in which the remembered character of the town survived in the treatment of a roof or a stretch of water. A civic employer had a more pressing use for a recognisable place. It could implicate the people looking at a story in what happened there.
+The town hall commission illustrates one aspect of this established business. Both oak panels together are more than three metres wide. In the scene of accusation, the little circles of classical ornament punctuate an elaborate architectural setting. In the punishment scene the crowded field of upright onlookers is interrupted by the low horizontal body. A magistrate could recognise the city’s social arrangements in the surrounding group without needing to recognise anyone as an individual portrait.
 #A picture for the men who passed judgement
 In the two panels of 1498 a corrupt judge called Sisamnes is punished on the orders of Cambyses. The Bruges museum points out how much of the setting would have been familiar to the aldermen who saw the pictures in their town hall. Look first for the circular reliefs beside the judge’s seat and the garlands. They offer a way of assigning the event to a distant past. Now look at the clothes of the men who have turned up to watch.
 ^davJustice
@@ -108,7 +113,7 @@ In 1519–20 David and his assistant Ambrosius Benson were involved in litigatio
 The mention of illumination matters. The Met relates a Nativity in a book of hours presented to Isabella of Castile in 1496 to a reversed version of an early panel. A design could cross the boundary between a wooden support and a page. The museum also records a payment by David’s wife after his death in 1523 to the book traders’ confraternity for funeral expenses including a cloth and a Mass. Neither the suit nor the payment identifies the hand responsible for a particular miniature. Together they make the traffic between the trades considerably easier to understand.
 ^davMet
 #What the congregation saw on a closed day
-The Mauritshuis owns two woodland views from the outsides of an altarpiece. No human figure supplies a reason to stop at one tree rather than the next. Open the wings in imagination and a Nativity with donors and saints appears. Close them again. A congregation could spend time in front of a forest without once being given the opportunity to see the people inside.
+The Mauritshuis displays two wooded outer faces on loan from the Rijksmuseum. The provenance of accession 843.b records their separation from the altarpiece in New York between 1930 and 1932. Each narrow forest is roughly ninety centimetres tall and thirty-one wide. The museum relates the subject to a biblical announcement of the Messiah: absence of a human episode does not entail absence of religious content. The reverse faces once belonged with an ensemble centred on the Nativity, so the trees participated in a change of image enacted by opening the wings.
 ^davWood
 This is a useful extreme against which to judge the two pictures below. The presence of a tiny figure can be enough to turn a wood into a route. Its absence can make a modern viewer think they have found an independent landscape. In this instance the history of the support tells us exactly how dependent the apparently self-sufficient forest was.
 #Reading a working life

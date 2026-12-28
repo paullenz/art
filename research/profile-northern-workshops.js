@@ -214,6 +214,7 @@ Stone for the next stage of the Great Cross appears to have been unavailable unt
 The argument gets us surprisingly close to the working week of a ducal sculptor. It stops short of identifying those first two figures by a particular way of cutting a hood. To go from the delivery of steel to the attribution of an individual mourner would require another kind of evidence altogether.
 ^north9_r6`)
 extend(50,{
+  "r8MassRestore": ["KMSKA · Restoration of the Joiners’ Guild altarpiece, structure and paint", "https://kmska.be/en/the-restoration-of-a-masterpiece-five-things-you-didnt-know-about-quinten-massijs-altarpiece-of-the"],
   "north9_q50": [
     "KMSKA · Altarpiece of the Joiners’ Guild, 245–249",
     "https://kmska.be/en/masterpiece/altarpiece-of-the-joiners-guild"
@@ -239,6 +240,7 @@ Follow the hands that carry things across the three panels. The horizontal beari
 #What the city bought
 In 1577 both Philip II and Elizabeth I tried to acquire the painting. During Antwerp’s Calvinist republic the painter Maerten de Vos persuaded the municipal authorities to buy it. Enlarged under Michiel Coxcie’s supervision, it hung in the town hall from 1582 to 1589. An object paid for by one trade had become something a city could claim as its own.
 ^north9_cod9
-The conservation history adds a warning for anyone judging Massys’s skill from the expressions of the mourners. Cleaning has cost the faces of the three Marys and John some of their delicate modelling. The condition of those passages is particularly cruel to a painter who made so much depend on the difference between one mourner’s grief and another’s. Where the paint looks thin, allow for the work of the people who tried to make the picture easier to see.
+The KMSKA’s account of the treatment begun in 2021 distinguishes the exterior grisaille saints from the much brighter open configuration. It identifies differences between the Rogier-like central mourning scene and the more animated episodes on the wings, and traces an alteration of the originally curved top associated with the move to the town hall. That altered silhouette belongs to the painting’s institutional history, not necessarily to Massys’s original design. Conservators also found candle damage beneath the central scene. The marks are evidence that the panel stood in a place of worship, not proof by themselves of the number of services at which its wings were opened. Earlier aggressive cleaning has affected the delicate faces, so a contrast between two passages on the present surface need not reflect the artist’s original handling.
+^r8MassRestore
 ^north9_cod9`)
 })()
