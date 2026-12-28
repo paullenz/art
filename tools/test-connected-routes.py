@@ -62,7 +62,7 @@ def exercise(browser, width):
     assert page.locator('.sizeChart rect[stroke-dasharray]').count()==1
     assert 'Estimate' in page.locator('#physicalScale').inner_text()
     for pair,word in [('0_1/2_10','384'),('7_4/8_8','surround'),('3_1/11_1','Disputed'),
-                      ('10_7/12_1','667'),('9_8/9_1','height only'),('21_6/21_7','source only')]:
+                      ('10_7/12_1','667'),('9_8/9_1','height only'),('20_4/21_4','586'),('66_5/66_6','668'),('20_4/21_4','586'),('66_5/66_6','668'),('21_6/21_7','source only')]:
         go('compare/'+pair)
         page.locator('[data-scale]').click()
         assert word in page.locator('#physicalScale').inner_text()

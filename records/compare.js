@@ -52,6 +52,64 @@ const WorkComparison = (() => {
 
   // Reviewed object extents, in cm. Never authorise a photograph with these rows.
   const extents={
+    "0_4":[433, 390, "whole cross", "https://www.santacroceopera.it/en/catalogue-of-works/cimabue-crucifix/"],
+    "1_10":[43, 44, "individual scene", "https://www.wga.hu/html_m/d/duccio/maesta/predel_f/pre_f_6.html"],
+    "3_6":[49.5, 35.1, "catalogued work", "https://artsandculture.google.com/asset/christ-discovered-in-the-temple-simone-martini/DgFG2qsd4s1h7A?hl=en"],
+    "4_5":[130, 152, "catalogued work", "https://www.pinacotecanazionalesiena.it/portfolio/dal-palazzo-pubblico-di-siena/"],
+    "4_4":[155, 206, "catalogued work", "https://www.wga.hu/html_m/l/lorenzet/ambrogio/various/50maesta.html"],
+    "5_9":[188, 183, "catalogued work", "https://www.wga.hu/html_m/l/lorenzet/pietro/2/15birth.html"],
+    "11_2":[220, 227, "main panel", "https://www.wga.hu/html/a/angelico/07/altar_sm.html"],
+    "11_8":[181, 152, "cell fresco", "https://www.wga.hu/html_m/a/angelico/09/cells/06_trans.html"],
+    "13_6":[200, 223, "open triptych", "https://kmska.be/en/masterpiece/the-seven-sacraments"],
+    "14_4":[251, 172, "catalogued work", "https://pinacotecabrera.org/en/collezioni/collezione-on-line/madonna-and-child-with-saints-angels-and-federico-da-montefeltro-san-bernardino-altarpiece/"],
+    "15_1":[855, 527, "approximate overall dimensions given by the cathedral", "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/ingresso-storico/9125/paolo-uccello-monumento-equestre-a-giovanni-acuto-1436"],
+    "15_6":[182, 317, "catalogued work", "https://collections.louvre.fr/ark%3A/53355/cl010065339"],
+    "16_8":[68, 81, "catalogued work", "https://pinacotecabrera.org/en/collezioni/collezione-on-line/lamentation-over-the-dead-christ/"],
+    "16_1":[255, 140, "catalogued work", "https://collections.louvre.fr/en/ark%3A/53355/cl010064796"],
+    "18_2":[44.2, 30, "museum essay. The collection record rounds differently at 44 × 29.9 cm.", "https://barber.org.uk/giovanni-bellini-about-1430-1516/"],
+    "20_2":[147.8, 122.5, "without the frame", "https://collectie.museabrugge.be/en/collection/work/id/0000_gro0204_i"],
+    "22_10":[199.5, 122, "without the surrounding frame", "https://collections.louvre.fr/en/ark%3A/53355/cl010062373"],
+    "24_4":[160, 191, "catalogued work", "https://collections.louvre.fr/ark%3A/53355/cl010059230"],
+    "25_4":[167, 167, "entire panel. The image above shows only a detail.", "https://www.wga.hu/html_m/g/ghirland/domenico/5sassett/shepherd/shepher.html"],
+    "28_2":[170, 118, "catalogued work", "https://pinacotecabrera.org/en/collezioni/collezione-on-line/the-marriage-of-the-virgin/"],
+    "31_1":[208, 315, "catalogued work", "https://www.nationalgallery.org.uk/research/publications/exhibition-catalogues/building-the-picture/architectural-time/sebastiano-del-piombo-judgement-of-solomon"],
+    "32_5":[50.7, 43.8, "painted image", "https://search.smb.museum/en/object/obj-870078?sammlungen=Gem%C3%A4ldegalerie"],
+    "25_7":[167, 167, "whole panel", "https://explore-research.uibk.ac.at/arts/metapictor/katalogeintrag/ghirlandaio-domenico-anbetung-der-hirten-1485-florenz-santa-trinita-cappella-sassetti/"],
+    "15_7":[73.3, 177, "catalogued work", "https://ashmolean.org/hunt-forest"],
+    "50_2":[70.5, 67, "panel without the frame", "https://collections.louvre.fr/ark%3A/53355/cl010061690"],
+    "61_1":[60, 40, "catalogued work", "https://collections.louvre.fr/ark%3A/53355/cl010064965"],
+    "82_2":[1138, 1170, "whole wall painting", "https://www.santacroceopera.it/en/catalogue-of-works/tree-of-life-and-last-supper-taddeo-gaddi/"],
+    "66_5":[376, 534, "closed ensemble", "https://www.musee-unterlinden.com/en/oeuvres/isenheim-altarpiece-closed/"],
+    "66_6":[376, 668, "outer wings open", "https://www.musee-unterlinden.com/en/oeuvres/isenheim-altarpiece-outer-wings-opened/"],
+    "144_2":[59.5, 53, "catalogued work", "https://www.museothyssen.org/en/collection/artists/daret-jacques/nativity"],
+    "153_1":[96, 74, "catalogued work", "https://collections.louvre.fr/ark:/53355/cl010062204"],
+    "154_1":[91, 70, "catalogued work", "https://collections.louvre.fr/en/ark:/53355/cl010063610"],
+    "155_1":[85.7, 70.6, "catalogued work", "https://collections.louvre.fr/ark:/53355/cl010064847"],
+    "158_3":[207, 60, "single fishermen’s panel", "https://artsandculture.google.com/asset/pain%C3%A9is-de-s%C3%A3o-vicente-nuno-gon%C3%A7alves/mgFO3TD8CyFazg?hl=pt-PT"],
+    "161_1":[131, 81, "catalogued work", "https://artsandculture.google.com/asset/adoration-of-the-magi-0101-et-0104/ywFz7PTSYwA3oQ"],
+    "163_1":[142.5, 87, "catalogued work", "https://raiz.museusemonumentos.pt/DetalhesObra/Index/248475?tipo=OBJ"],
+    "163_2":[167, 88, "catalogued work", "https://raiz.museusemonumentos.pt/DetalhesObra/Index/248473?tipo=OBJ"],
+    "2_7":[200, 185, "fresco scene", "https://www.wga.hu/html_m/g/giotto/padova/3christ/chris20.html"],
+    "33_5":[240, 360, "painted oval", "https://www.wga.hu/html_m/t/tintoret/3b/1albergo/1/01ceilin.html"],
+    "10_3":[247, 597, "fresco including all three episodes", "https://www.arthistoryproject.com/artists/masaccio/the-tribute-money/"],
+    "20_4":[253, 586, "estimated open span. Add the centre panel (304 cm) to two wings (141 cm each). The result omits any gaps or frame and assumes the wings lie flat.", "https://www.wga.hu/html_m/g/goes/portinar/index.html"],
+    "21_4":[131.5, 225, "estimated open span. The centre measures 119 cm across and each wing 53 cm. Gaps, frame and hinge angles are excluded.", "https://beta.wga.hu/artists/bosch-hieronymus-r0d0cb96519d18e/triptych-of-temptation-of-st-anthony-ra74281f0041940"],
+    "2_6":[200, 185, "catalogued work", "https://www.wga.hu/html_m/g/giotto/padova/3christ/chris15.html"],
+    "2_5":[430, 303, "height and span of the cross", "https://catalogo.fondazionezeri.unibo.it/scheda/opera/2082/Giotto%20di%20Bondone%2C%20Cristo%20crocifisso"],
+    "11_13":[176, 185, "catalogued work", "https://www.wga.hu/html_m/a/angelico/08/1trinita.html"],
+    "18_3":[59, 47, "catalogued work", "https://kimbellart.org/collection/ap-196707"],
+    "19_1":[223.5, 306, "estimated open span. The central panel is 161 cm across and 221 cm high. Two 72.5 cm wings bring the width to 306 cm laid flat, before gaps and frames. The height shown is that of the taller wings.", "https://www.wga.hu/html_m/m/memling/1early3/index.html"],
+    "19_4":[56.7, 92.2, "catalogued work", "https://rkddb.rkd.nl/rkddb/digital_book/202500504.pdf#page=1"],
+    "24_1":[335, 550, "catalogued work", "https://www.wga.hu/cgi-bin/highlight.cgi?file=html%2Fp%2Fperugino%2Fsistina%2Fkeys.html&find=portrait"],
+    "24_2":[236, 186, "catalogued work", "https://mba.caen.fr/oeuvre/le-mariage-de-la-vierge"],
+    "25_3":[400, 880, "Ognissanti fresco", "https://www.wga.hu/html/g/ghirland/domenico/4lastsup/index.html"],
+    "27_4":[280, 570, "single painted scene", "https://www.wga.hu/html_m/m/michelan/3sistina/1genesis/6adam/06_3ce6.html"],
+    "27_5":[400, 380, "approximate painted field", "https://www.wga.hu/html_m/m/michelan/3sistina/4sibyls/07_1si4.html"],
+    "28_6":[269.5, 201, "catalogued work", "https://guide.skd.museum/document/98986ff2c33aa5173fedb3bf3aaa4bad.pdf#page=1"],
+    "29_4":[125.5, 146.2, "catalogued work", "https://press.khm.at/fileadmin/content/KHM/Presse/2025/Arcimboldo_-_Bassano_-_Bruegel/PT_ArcimboldoBassanoBruegel_E.pdf#page=9"],
+    "30_7":[690, 360, "catalogued work", "https://www.wga.hu/html/t/tiziano/01a/1assunt11.html"],
+    "33_13":[365, 568, "catalogued work", "https://beta.wga.hu/artists/tintoretto-jacopo-rd67c173db626ef/the-last-supper-r09474fa5b87c50"],
+    "74_1":[200, 700, "approximate dimensions reported by Santa Maria Novella, 2 by 7 metres", "https://www.smn.it/en/magazine/the-last-supper-by-plautilla-nelli-in-santa-maria-novella/"],
     "17_14":[69.2, 173.4, "catalogued work", "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-venus-and-mars"],
     "17_12":[207, 319, "catalogued work", "https://www.uffizi.it/en/artworks/botticelli-spring"],
     "17_13":[172.5, 278.5, "catalogued work", "https://www.uffizi.it/en/artworks/birth-of-venus"],
@@ -178,7 +236,7 @@ const WorkComparison = (() => {
       if(parent.height!==82.2||parent.width!==60||(w.path||id+'.webp')!=='12_10.webp'||
           (w.size||artworkSize[id]).join('/')!=='960/546')return measured
     }
-    const estimate=id==='12_10', disputed=['3_1','13_1'].includes(id)
+    const estimate=['12_10','20_4','21_4','15_1','19_1','74_1','27_5'].includes(id), disputed=['3_1','13_1'].includes(id)
     return {id,height,width,component,source,alternative,estimate,disputed,outline:true}
   }
 
@@ -194,7 +252,7 @@ const WorkComparison = (() => {
       return '<li><strong>'+title+'</strong> · '+(v.reason?htmlText(v.reason):
         (v.estimate?'<strong>Estimate</strong> · ':v.disputed?'<strong>Disputed</strong> · ':'')+
         v.height+(v.width?' × '+v.width:'')+' cm · '+htmlText(v.component)+' · '+
-        sourceLink(v.source,v.estimate?'Whole painting dimensions':'Measurement source')+
+        sourceLink(v.source,v.id==='12_10'?'Whole painting dimensions':v.estimate?'Source for estimate':'Measurement source')+
         (v.alternative?' · '+sourceLink(v.alternative,'Other measurement'):''))+'</li>'
     }).join('')
     const list='<ol class="measurements">'+legend+'</ol>'
