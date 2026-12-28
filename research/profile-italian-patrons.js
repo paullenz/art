@@ -167,7 +167,8 @@ extend(9,{
 },`#The other side of the crossing
 In the early 1430s the people responsible for Florence Cathedral could at last begin to plan what worship would sound like beneath the great dome. They needed places for singers and organs. Two galleries were to face into the crossing from high on the piers near the altar. Luca della Robbia and Donatello each had the chance to give visible form to an activity whose practitioners would spend much of the service above the congregation’s heads.
 ^italy10_i9
-Donatello’s assignment was on the south-east side, over the sacristy used by the canons. In the course of the 1430s he brought together coloured and white marble, glass paste and bronze. It is worth considering what a departure this was from the conditions of work on a figure intended for a niche in a street. A passer-by at Orsanmichele could cross the road, come back and examine a sandal. Only a privileged few would ever get near the feet of the children on the cathedral gallery.
+Donatello’s gallery was for the south side over the sacristy of the canons. The Opera’s records put Neri di Gino Capponi between the works officials and the sculptor in July 1433. They expected its initial price to stay below that of Luca della Robbia’s gallery. The two teams shared a building and a budgeting problem. An account for one gallery could enter the negotiation over the other before someone carved a foot or joined a piece of mosaic.
+^r5Choir
 ^italy10_k9
 #Making the beat visible
 The children hold hands and dance behind pairs of columns. Follow a forearm until the stone shaft cuts it off. The fingers that complete the gesture may be difficult to find, yet the next body is already responding to the pull. By allowing an obstruction to recur at regular intervals Donatello has given the spectator a means of judging how quickly these irregular little people are moving.
@@ -175,7 +176,8 @@ The mosaic does something else. A continuous pale background would make each dan
 ^italy10_k9
 Across the crossing Luca supplied words as well as bodies. The text of Psalm 150 runs beneath the musicians, calling on a succession of instruments to praise God. Reading a list and watching the dancers afford two ways of anticipating a sound. With Luca we can wait for the next instrument to have its turn. With Donatello we can feel a recurrent accent even when the organ is silent.
 ^italy10_i9
-Two older faces occupy the supports below Donatello’s gallery. The cathedral catalogue entertains an association with ancient models as well as a possible identification as prophets. Even the division of labour is open to question, with Michelozzo suggested as a participant in the bronze work. The old partnership has a way of reappearing just where a modern catalogue would find a single name most convenient. Here a decision about authorship has to be made separately for a pair of heads and for the great sweep of dancing marble above them.
+Compare the two heads below the gallery with the children in the frieze. A head can stand alone against the support where the other figures need a stretch of marble in which to dance. The Opera’s catalogue identifies a reference to the second bronze head in an account of October 1439. A 1456 entry concerns the gilding of the heads. The accounts give those pieces a history at the level of casting and finishing. Whether they are prophets and how much work to assign to Donatello or to another sculptor remain questions to put to the objects and compare with other evidence.
+^r5Choir
 ^italy10_k9`)
 extend(23,{
   "italy10_i23": [

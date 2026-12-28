@@ -227,7 +227,12 @@ const library={
     "At the Brancacci Chapel the two painters had to sustain a cycle about Saint Peter across corners, levels and a window. On the entrance piers Masolino’s Adam and Eve stand poised before the catastrophe. Opposite, Masaccio’s pair have been driven into bright light. Adam hides his face. Eve leaves hers exposed and covers her body. The difference between shame and anguish becomes something one can demonstrate with two pairs of hands.",
     "Felice Brancacci belonged to a family with rights in the chapel. Changes in Florentine politics, the departure of the original painters and a long interruption complicate the story of what we see today. Filippino Lippi eventually completed missing stretches in the 1480s. Try to find where a later generation had to imitate the scale of its grandparents’ figures.",
     "#A notary keeps the accounts",
-    "In Pisa we know the client’s name, the price and a good deal about the progress of payment. The notary Giuliano di Colino degli Scarsi ordered an altarpiece for his chapel in the Carmelite church in 1426. The dispersed pieces include a Virgin and Child in London and a Crucifixion in Naples. Seen close up, the crucified Christ appears to have almost no neck. Put that panel high above the Virgin in your imagination and look up from the floor. A startling anatomical decision begins to make optical sense."
+    "In Pisa the notary Ser Giuliano di Colino degli Scarsi commissioned Masaccio’s altarpiece for his family chapel in Santa Maria del Carmine in 1426. Dillian Gordon distinguishes two surviving sets of notes, a personal account book and a record of daily income and outgoings. One can condense a transaction that the other records in stages. In October the notary wanted Masaccio to set aside other work until the altarpiece was finished. The request tells us what the customer wanted from a painter who might be occupied elsewhere. It is weaker evidence for exactly where Masaccio was painting that month.",
+  "^r5Pisa",
+  "The notes turn a familiar museum picture back into one part of a chapel. Giuliano had paid for building, for holders for lights and for a curtain. A painted cover and frontal belonged to the altar itself. The small lutes in the London panel extend the equipment into the painted space. Look at the angles at which the lute bodies turn across the steps. Some of the objects paid for in the accounts would have projected towards a person approaching the altar. Masaccio could achieve a comparable effect with the short edges visible on a flat board.",
+  "^r5Pisa",
+  "The current room was subsequently remodelled. The original position of the chapel is debated. Proposals for reconstructing the painted panels also depend on what is accepted as part of the commission. Gordon distinguishes several identifications of family name saints from what can be recovered of the main framing. A proposed name can guide the search for a panel. It cannot supply a missing edge, or tell us how high the figure was visible above the altar.",
+  "^r5Pisa"
    ],
    "refs": [
     "57.4",
@@ -242,9 +247,11 @@ const library={
   "a11": {
    "lines": [
     "#Cosimo’s audiences",
-    "At San Marco the patron was Cosimo de’ Medici, who financed the rebuilding of the convent by Michelozzo. A visitor might encounter the Medici patron saints Cosmas and Damian in the high altarpiece. A friar going upstairs encountered Gabriel. A man alone in a cell might have only one scene to look at for years. The programme is calibrated to those different kinds of attention.",
+    "Michelozzo began rebuilding San Marco in 1437 with support from Cosimo and Lorenzo de’ Medici. The lower rooms and dormitory gave Angelico audiences with different reasons for looking. A visitor in the church could recognise Cosmas and Damian in the high altarpiece. A friar walking along a corridor met an image during the business of getting from one room to the next. A brother in a cell faced a work of a size he could return to from nearly the same place every day.",
+  "^r5Lap",
     "#Who painted the cells?",
-    "The paintings vary in complexity and execution. A large team was involved. One risk of assigning every especially moving passage to the master is that we quietly define the master as whoever moved us, and then use the result to prove his superiority.",
+    "The prior Giuliano Lapaccini gave Fra Giovanni credit for the high altarpiece and the paintings through the building in a chronicle datable before 1444. The description shows how much work the convent could associate with one friar’s name. Marco Mozzo places most of the dormitory work in 1441–43 and describes sectors for clerics, novices and lay brothers. There is a difference between naming the person whose responsibility made an entire programme possible and assigning the brushwork of an individual cell. The prior’s testimony is unusually close to the undertaking. It still leaves room to investigate the team.",
+  "^r5Lap",
     "#An artist changes employers",
     "!11_9",
     "At the Vatican, Nicholas V’s chapel offered a different set of possibilities. The lives of Stephen and Lawrence unfold against imposing buildings. Lawrence handles the Church’s wealth in full public view as he distributes assistance to the poor. Look at the crutches, outstretched palms and differences in the heights of the recipients. The architecture dignifies an institution whose purpose is being demonstrated by the movement of coins."
@@ -481,7 +488,7 @@ const library={
     "On the west front of Reims Cathedral, Mary appears twice within a few feet. Gabriel comes to tell her that she will bear a child. Next to them, Mary visits her older relative Elizabeth, herself pregnant with John the Baptist. Take a moment to decide which of the two Marys looks the older sculpture. A surprisingly large piece of the history of European art hangs on the answer.",
     "The women in the Visitation have an air of Roman matrons about them. Each rests her weight on one leg. Cloth pulls across a projecting knee and gathers in deep, looping folds. Turn to the Mary of the Annunciation and the body becomes harder to recover from the long channels of her dress. Gabriel, meanwhile, seems about to draw the passer-by into his conversation with a smile.",
     "The conspicuously classical pair is generally dated earlier than the smiling angel of the Annunciation. Smarthistory notes that Reims sculptures were moved as the building developed. Consider the difference between Mary’s long vertical silhouette beside Gabriel and the projecting knees and folded cloth of the Visitation. In the finished doorway you can compare their surfaces during a single walk. Recovering the sequence of the carving requires evidence of construction and relocation as well as of style.",
-    "^r5Reims",
+    "^t0study0",
     "!6_10",
     "Try the same exercise with the prophets carved by Claus Sluter and his workshop at Champmol more than a century later. Follow the hem of a garment until you can find a foot. How much room would you need to make for one of these men if he stepped off his pedestal? A figure can belong to a building and still give a powerful impression of being in somebody else’s way.",
     "#Who could get upstairs?",
@@ -497,7 +504,7 @@ const library={
     "Consider how differently a window and a canopy attach splendour to a place. A window depends on a particular opening and on light arriving from outside. A canopy can be carried, taking the zone of honour with it. Simone makes the cloth broad enough for a court and shows the slender poles that keep it standing. The council chamber had acquired an image of a temporary arrangement that could be revisited from one meeting to the next."
    ],
    "refs": [
-    "r5Reims", "r5Paris", "r5Glass", "r5Trade",
+    "r5Paris", "r5Glass", "r5Trade",
     "23.0",
     "23.5",
     "23.3",
@@ -634,9 +641,9 @@ const library={
     "Look at the division between the arms and the trunk of the crucified Christ. Does the weight appear to hang from the nails? Put the Rimini cross beside Cimabue’s at Santa Croce. Then reverse the historical question. What expressive resources of the older, more sweeping outline have disappeared in the newer arrangement?",
     "#The archive in the wall",
     "The upper church at Assisi poses a specific attribution problem. The biblical scenes high on the nave walls and the Francis cycle below are different undertakings, even though they share the building. In the National Gallery of Art’s account, Miklós Boskovits places Giotto in the upper church and connects the work with Roman painting. A reader can accept that encounter without accepting every proposed division of hands in the Francis cycle. An attribution assigns a particular area of work to a particular painter or team. It needs more evidence than the observation that two paintings portray bodies in a similar way.",
-    "^r5Ass",
+    "^26.0",
     "The name of a painter on a document is evidence of a different kind. The Gallery’s catalogue cites a transaction in Assisi in January 1309 in which Palmerino di Guido repaid a debt for Giotto. That puts the painter’s business in the town. It supplies no subject and no wall. To make a case for his part in the upper church we still have to compare the frescoes and account for the way the work was divided.",
-    "^r5Ass",
+    "^26.0",
     "A quieter way to test what changed is to look for an unsuccessful gesture. Someone reaches for a body too late, turns away from a humiliation or cannot see past a neighbour. The obstacle makes us infer what that person wanted. A new power of these pictures lies in the amount of thinking we find ourselves doing on behalf of the people inside them.",
     "#A building that tells you when to turn round",
     "The Arena Chapel in Padua is small enough for a visitor to take in much of Giotto’s work at once. That is a considerable inconvenience if you want to follow the story. Start high on the wall with Joachim, the father of the Virgin, and follow his fortunes. To continue through the lives of Mary and Christ you must repeatedly cross from one side of the building to the other and return to familiar parts of the room at a different height.",
@@ -657,7 +664,7 @@ const library={
     "On your way out, compare the man presenting the model with the two figures who could scarcely see beyond each other in the Kiss of Judas. Enrico’s model gives the spectator time to inspect an exchange. Judas’s gesture forces the soldiers to decide in an instant. An account of Giotto’s importance has to explain the painter’s command of both durations."
    ],
    "refs": [
-    "r5Pad", "r5Ass",
+    "r5Pad",
     "26.0",
     "50.2",
     "67.1",

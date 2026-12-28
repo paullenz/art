@@ -712,6 +712,9 @@ const studies={
  ]
 }
 Object.assign(library.sources,{
+ r5Choir:["Opera del Duomo · Cantoria, commission records and surviving bronze heads","https://catalogo.duomo.firenze.it/operedarte/894"],
+ r5Pisa:["Dillian Gordon · The Pisa altarpiece, Ser Giuliano’s accounts and the chapel","https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2003/the-virgin-and-child"],
+ r5Lap:["Marco Mozzo · San Marco, Lapaccini’s chronicle and the rooms, p. 21","https://www.palazzostrozzi.org/wp-content/uploads/2024/05/BA_Press-Kit_Fra-Angelico_DEF_ENG.pdf#page=21"],
  r5Cross:["Susie Nash · The Great Cross at Champmol, Burlington Magazine 166, 2024", "https://pure.courtauld.ac.uk/ws/portalfiles/portal/74141771/Nash_Burlington_166_October_2024.pdf#page=1"],
  r5Tomb:["Dijon Musées · Tomb of Philip the Bold, foundation and workshop chronology","https://musees.dijon.fr/artworks/tombeau-de-philippe-le-hardi/"],
  r5Site:["La Chartreuse, Dijon · The Well of Moses and its setting", "https://www.ch-lachartreuse-dijon-cotedor.fr/patrimoine-culture/puits-de-moise/"],
