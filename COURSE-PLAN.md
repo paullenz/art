@@ -30,6 +30,8 @@ Use existing Western European material from 1250–1600. Complete the following 
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
 
+### ACTIVE CLAIM · R4 terms, guide links and learner returns · manual-eaf4b6f5692c · UTC start 2026-12-28T17:04:47Z · base d0f61a8
+
 ### Repair progress · 28 December 2026 · R3 and Year One navigation
 
 - **Open review first** · R1 is complete and R2 has a first substantive pass on all 102 biographies, 31 topics and eight shared essays. Source-access exceptions and the review of conceptual repetition remain open. R3 has complete structured coverage and specific prompts. Keep the source, credit and access exceptions below open, especially the upstream Haywain reproduction and Italian heritage notices. R4 now has a verified Year One overview, internal reading and comparison returns and assessment orientation. Review links to optional guides and external reading, and clarify the later term labels during the remaining navigation audit. The R5 acceptance check is open. Queue R6a only after verified R5 closure. Q15 remains deferred.
