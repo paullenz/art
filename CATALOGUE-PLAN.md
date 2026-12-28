@@ -32,6 +32,11 @@ Resume Q15 only after both ledgers record verified R5 and R6 completion with no 
 
 ### ACTIVE CLAIM · manual-174835-eaf4 · UTC start 2026-12-28T17:48:35Z · R5 reconciliation and R2/R4 access · base 7627134
 
+### R6a complete · 28 December 2026
+
+- [Architecture audit](R6-ARCHITECTURE.md) after R5 closure 3b859aa. Four live Chromium home loads, 390 and 1280 px. 2,572,337 and 3,472,463 transferred bytes. All 108 scripts loaded at both widths. Measured the image difference, script dependencies, URL reuse, identifiers, cross-period references and three browser stores. Documented rollback and the NG186 test case. No change to reading or images.
+- **Next** · R6b versioned shared records and validation. Keep public view IDs and independent notes. R6c–g and Q15 pending.
+
 ### R5 passed · 28 December 2026 · reconciliation through 8bbe96c
 
 - **Decision** · R1–R5 closed for the existing Western European edition, 1250–1600. Compared the original 8a04405 review and the expanded queue with current main and the live site. No outstanding defect from that scope found after the following repairs. Evidence limits remain documented below. Supersedes earlier open queues. Next R6a architecture audit, then R6b–g in order, existing material only. Q15 remains on hold.
