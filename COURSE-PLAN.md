@@ -2,6 +2,8 @@
 
 ## Active priority · Connected biographies and workshop evidence · 28 December 2026
 
+### Active claim · Q15e · manual-210500-e534 · started 2026-12-28 21:05:00 UTC from e534ec2 · Evidence-led artist connections and Iberian workshop research. Leave other queues unchanged until release.
+
 ### Q15d · Simon Bening and eleven connections · 28 December 2026
 
 Manual run manual-203946-df07 from df07dbb at 20:39:46 UTC. Claim 44f1786. [Staged edition](https://github.com/paullenz/art/commit/6efe3aa23b63f557665eb58ce3f1afe6d0f3572e) verified on Pages before [activation](https://github.com/paullenz/art/commit/2f12e618d40fc00e9e430119b456ec9d1a063e08). Claim released.
