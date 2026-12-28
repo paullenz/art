@@ -157,3 +157,6 @@ Commons identifies both flat reproductions as public domain and cites Marilee Co
 
 ### P1600-Q11c · Jean and François Clouet
 153_1 and 154_1 · Commons PD-Art files [41464908](https://commons.wikimedia.org/?curid=41464908) and [15385316](https://commons.wikimedia.org/?curid=15385316), 500 px derivatives of flat paintings matched to Louvre INV 3256 and RF 1719. No borrowing of Louvre site photography. 153_2 · [Met 46.68](https://www.metmuseum.org/art/collection/search/435914) CC0 Open Access, public domain flag true, DP-25742-001. 154_2 · [NGA 1961.9.13](https://www.nga.gov/artworks/46112-lady-her-bath) public domain media, IIIF 57074db9-ec8f-4f04-aeb7-f9feba2fe245 at 900 × 1024. Viewed all four. Collection and fund credits in register and viewer.
+
+### P1600-Q11d · Jean Fouquet
+155_1 · [Matthieu.lett.ube](https://commons.wikimedia.org/?curid=167898606), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), 500 × 591 Commons resize with painted surround. 155_2 · [WGA via Commons](https://commons.wikimedia.org/?curid=15495440), flat frontal image of the painted enamel face, Commons PD-Art, 500 × 516. Inspected against Louvre INV 9106 and OA 56. Berlin reunion photographs consulted for context, linked only.
