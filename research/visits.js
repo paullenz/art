@@ -104,6 +104,36 @@ const visits=(()=>{
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'Revised claim'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'Make one prediction.':k==='seen'?'Record your position, a detail and any limits on access.':'Keep your original sentence. What would you change?'}"></textarea></label>`).join('')
  const studies={
+ niche:{venue:'New York and Valladolid · online sculpture study',title:'Build a corner for a missing saint',time:25,week:12,body:()=>`
+ <p>Prop two books upright at right angles. Cut a paper strip ten centimetres tall for ${link('156_1','the unidentified figure at the Met')}. At roughly one tenth scale mark the turn of the head and the reach of the arm. Leave the first five minutes for moving the books apart and together until the hand just clears the corner.</p>
+ <h2>Three approaches in ten minutes</h2>
+ <p>Walk a pencil towards the corner from the left, the right and straight ahead. Keep the point below the level of the feet. Which approach reveals the gesture first? Draw a dotted line for the face you would leave unpainted to save materials. Compare your decision with the Met record.</p>
+ <h2>Ten minutes in a known niche</h2>
+ <p>Replace the strip with a second one scaled to ${link('156_2','Abraham and Isaac')}. Mark the depth given by the Spanish museum. If a ledge hid the lowest quarter of the group, which person would suffer most? Leave a note for a designer explaining why ${link('a156','Berruguete’s workshop')} might need to know the viewing height before beginning a carving.</p>`},
+ paving:{venue:'The Met, New York · online painting room',title:'A crowd at the edge of a cure',time:20,week:19,body:()=>`
+ <p>Give yourself four minutes with ${link('157_3','Christ Healing the Blind')}. Make a tally of people whose eyes are visible, people whose direction of attention you can infer from a turn of the head and people you cannot place in either group. Mark the most troublesome example.</p>
+ <h2>Eight minutes to make a route</h2>
+ <p>Start at the arch. Use the pavement to walk towards the viewer until you meet a body. Can you reach the kneeling man without crossing the line of an outstretched arm? Compare this interruption with a hand that cuts across the table in the week’s meal. Decide which gesture you could remove at less cost to the story.</p>
+ <h2>Eight minutes with no witnesses</h2>
+ <p>Open ${link('compare/157_3/157_4','the two New York canvases')}. In the second place a witness where you think the artist has left a gap. Write three sentences about the effect of that insertion on the viewer’s position. Check the proposed function in the museum entry before revising the last sentence.</p>`},
+ contract:{venue:'Toledo · online document room',title:'Settle an account for three altars',time:30,week:23,body:()=>`
+ <p>Read the Toledo section in ${link('t28','Who judged a religious picture?')}. Follow the municipal link to document 14. Spend five minutes finding the words for three retablos and the provision for a third person. The account in the chapter supplies a route through the Spanish.</p>
+ <h2>A ledger for the next fifteen minutes</h2>
+ <p>Draw a line for each stage from design to installation, appraisal and payment. Beside each put the person who can authorise the next step. If the document leaves an appointment open, leave the name blank. Distinguish an amount received from an amount still to be agreed. What could the painter reasonably promise to pay a carpenter on the day of signing?</p>
+ <h2>Ten minutes to hear an objection</h2>
+ <p>Bring ${link('157_2','the painting with two female saints')} before the appraisers. One questions the identity of the woman with the palm. Decide whether that objection could be settled from the words of the contract. Consult ${link('a157','the account of the two patrons')} before writing a reply. State what would count as contrary evidence.</p>`},
+ assembly:{venue:'Museu Nacional de Arte Antiga, Lisbon · online panel study',title:'A seat at the front in Lisbon',time:25,week:9,body:()=>`
+ <p>Open ${link('158_1','the whole assembly')}. On a strip of paper give each person in the back row a single mark for the width of a head. Repeat with the foremost rank, leaving spaces where a body turns sideways. After five minutes compare the number of people who can share the same width of oak.</p>
+ <h2>Ten minutes for two acts of prayer</h2>
+ <p>Match the heights of ${link('compare/158_3/158_4','the two narrow panels')} using the recorded dimensions. Put a dot beside the nearest pair of hands in each. How much of each person’s face can another worshipper behind him see? Give one reason why the painter might want the spectator to see more.</p>
+ <h2>Ten minutes to test a name</h2>
+ <p>In ${link('158_2','the third panel')} find the hat used in the argument about Prince Henry. Read ${link('a158','the history of the identification')}. Write one caption for a display about court dress and another for a history of the Avis dynasty. Underline every word in the second that needs evidence outside this room.</p>`},
+ chapel:{venue:'National Gallery of Art, Washington · online rehang',title:'Leave a space for Joseph',time:20,week:10,body:()=>`
+ <p>Set ${link('compare/157_2/157_1','the two side paintings')} in their original order. On paper sketch two rectangles in the ratio given by the object records. Leave a space between them. Spend four minutes sketching the lines of the sword, the palm, the rein and the child’s arm.</p>
+ <h2>Eight minutes for the absent centre</h2>
+ <p>Extend each line into the gap if it will go there. Which movements send your eye towards the main altar? Which bring it back to the worshipper? Now exchange the sides. Record a single observation that makes you prefer the historical order or the alternative.</p>
+ <h2>Eight minutes with a patron</h2>
+ <p>Follow the Athens catalogue in ${link('a157','El Greco’s chapter')} to the chapel. Add the subject of the main altar and the names of the family members proposed for commemoration. Compare the evidence of a repeated personal name with the evidence of a written instruction. Could either settle the original spacing of the pictures?</p>`},
  jewels:{venue:'The Met, New York · online object table',title:'How small is a court?',time:25,week:9,body:()=>`
  <p>Before opening the images, draw three ovals on paper. Give them heights of 27, 40 and 47 millimetres and widths of 22, 33 and 39. Leave a thumb’s breadth between them. The measurements refer to the paintings. Keep the sheet on the table throughout the visit.</p>
  <h2>Seven minutes to set the scale</h2>
@@ -369,6 +399,7 @@ const visits=(()=>{
   <p class="lead">Start with a single painting or follow a route. Bring a pencil and give the first minute to the picture. The label can wait.</p>
   <div class="cityGrid">${Object.entries(places).map(([k,v])=>`<a href="#visits/${k}">${img(v.image)}<small>${v.city} · 20, 75 or 120 minutes</small><h2>${v.name} →</h2><p>${v.intro}</p></a>`).join('')}</div>
   <div class="courseBox"><h2>From the workshop to the gallery</h2>${studyLink("letters")}${studyLink("elbow")}${studyLink("cutedge")}${studyLink("model")}${studyLink("proof")}</div>
+  <div class="courseBox"><h2>Lisbon, Valladolid and Toledo</h2>${studyLink("niche")}${studyLink("paving")}${studyLink("contract")}${studyLink("assembly")}${studyLink("chapel")}</div>
   <div class="courseBox"><h2>From a royal sitting to the workshop</h2>${studyLink("jewels")}${studyLink("patternroom")}${studyLink("bathhouse")}${studyLink("janet")}${studyLink("velvet")}</div>
   <div class="courseBox"><h2>From the open book to the Tudor portrait</h2>${studyLink("openings")}${studyLink("sureties")}${studyLink("glasscase")}${studyLink("layers")}${studyLink("ivorybox")}</div>
   <div class="courseBox"><h2>From Ghent to the Upper Rhine</h2>${studyLink("pennant")}${studyLink("shutters")}${studyLink("measurechild")}${studyLink("treesofkin")}${studyLink("vapour")}</div>
