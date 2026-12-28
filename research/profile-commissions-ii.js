@@ -6,6 +6,7 @@ function extend(i,refs,text){
  ch.lines=[...ch.lines,...text.trim().split('\n').filter(Boolean)]
 }
 extend(2,{
+  "r5Bardi": ["Opera di Santa Croce · Bardi Chapel, conservation and the painters’ working methods", "https://www.santacroceopera.it/en/news-events/restorationgiottocompleted/"],
   "study11_c2": [
     "Santa Croce · Bardi Chapel",
     "https://www.santacroceopera.it/en/places/bardi-chapel/"
@@ -32,7 +33,9 @@ In Pisa the stigmatisation occupied the great upper field of a portable panel. B
 ^study11_c2
 #A father loses his temper
 The account of Francis written by Bonaventure supplied a narrative. It could hardly settle the question of what two boys at the edge of a crowd should be doing with their heads. In the Renunciation, as Francis gives up his worldly possessions, adults have taken hold of the boys by the hair. Look from those small acts of restraint to the fury of Francis’s father. It is suddenly possible to see how many people at this public occasion have an interest in keeping the younger generation in order.
-The building high on the wall has been adjusted for someone looking up from the chapel floor. The anger is adjusted for distance too. A hand at the scalp gives a spectator who cannot resolve the expression on a child’s face a remarkably precise idea of the trouble he is in. Between the scale of the architecture and the small indignity of having one’s hair pulled lies a considerable part of what the Bardi acquired when they employed Giotto.
+The conservation campaign completed in 2026 found that the team used considerable painting a secco over the fresco. Working on the dried wall allowed a different range of colour and effects, and gave painters further opportunities after the initial work on a patch of wet plaster. The report describes the cycle as the work of a team. That matters when we try to assign a particular stroke to Giotto, even where sightlines and the arrangement of the crowd appear to belong to a single conception.
+^r5Bardi
+The building high on the wall has been adjusted for someone looking up from the chapel floor. So has the anger. The shape of a reaching arm survives from a distance at which the expression on a child’s face begins to blur. Between the scale of the architecture and the small indignity of having one’s hair pulled lies a considerable part of what the Bardi acquired.
 ^study11_f2`)
 extend(17,{
   "study11_d17": [
@@ -134,7 +137,7 @@ extend(1,{
     "https://operaduomo.siena.it/en/cathedral-museum/"
   ]
 },`#Six metres of glass
-Somewhere between the order for the great Florentine Madonna in 1285 and the undertaking that would occupy the high altar of Siena Cathedral, Duccio faced a problem that a painter at an easel could scarcely have solved alone. The cathedral needed an image for the great circular opening above the chancel. The window associated with him is six metres across. Its colours would have to hold together when the brightest light in the building was coming straight through them.
+The years between the great Florentine panel and the Maestà also take Duccio into a different medium. Siena Cathedral needed an image for the broad circular opening above the chancel. The window associated with him is six metres across. Its colours had to hold together with the brightest light in the building coming straight through them.
 The cathedral museum dates the window to the years between 1287 and 1290. The Metropolitan Museum gives the narrower range 1287–88 for Duccio’s design. It is quite possible for separate accounts to be dating different stages of such a job. Before we can imagine the designer leaving his bench to direct work on the glass we would need evidence for the terms on which he was employed. The word design leaves a great deal of room for another person’s expertise.
 ^study11_g1
 ^study11_d1

@@ -3,7 +3,8 @@ const library={
   "a0": {
    "lines": [
     "#A man in a Roman document",
-    "In June 1272 a Florentine painter witnessed a legal transaction in Rome. The occasion had nothing to do with painting. That is much of its value. Here, quite independent of the stories subsequently told about him, is a professional called Cimabue, already sufficiently established to be in consequential company a long way from home. Try to trace the career backwards from that day and the trail almost immediately goes cold.",
+    "The National Gallery’s catalogue places Cenni in Rome in 1272 as witness to a legal transaction. This sets a lower limit on what we can say about his movements. It gives us neither an earlier date of arrival nor a list of Roman workshops he visited. A painted feature common to Roman and Tuscan work could have come to him by more than one route. Read the document alongside the Pisa evidence of a named fellow contractor and you can see how much more definite the record becomes when the reason for mentioning him is a commission.",
+    "^0.0",
     "Between that Roman appearance and the late Pisan records, historians have assembled an artistic personality by comparing the way heads are constructed, the distribution of lights across a nose and the peculiar habits of the hand that draws a fold. A date under a picture in this part of a museum often represents the conclusion of a long argument.",
     "#A cross seen from the floor",
     "The painted crucifix for the Franciscans at Santa Croce was made to address someone standing well below it. The outline of the support remains rigid. Against it the body describes a long, yielding curve, the abdomen pushing out on one side while the head falls away on the other. The older crucifixes of Giunta Pisano had already made the suffering body central to the image. Cimabue could make a change in degree feel like a change in kind.",
@@ -21,8 +22,11 @@ const library={
   "a1": {
    "lines": [
     "#What a city bought from a painter",
-    "In 1278 the Sienese authorities paid Duccio for work on the covers of account books. Municipal departments in Siena kept their books between painted boards. The same professional world could accommodate an image to close a ledger and one to dominate a cathedral. The difference in prestige is ours to imagine. Both jobs involved making the authority of an institution visible.",
-    "The contract of 1285 takes us inside another institution. The Laudesi, a group of lay worshippers who sang praises to the Virgin at Santa Maria Novella in Florence, specified a payment of 150 lire for their great Madonna. They reserved considerable power to reject the result. Think about what it meant for the painter to commit expensive materials and many months of work to the judgement of a committee.",
+    "The most conspicuous order from Siena put a different price on the painter’s time. The signed undertaking of October 1308 obliged Duccio to keep working on the cathedral panel and to accept no other work until it was completed. Dillian Gordon distinguishes that agreement from a further, undated one about the scenes and angels on the back. This second agreement counts them for payment by the unit, at two and a half gold florins apiece. It gives the future abundance of the picture a number with which someone could make up an account.",
+  "^90.1",
+    "The Laudesi order, recorded in 1285, gives us a different case. The confraternity fixed a price of 150 lire for the panel in Florence and made its satisfaction a condition. The programme of work for Siena left more traces of negotiation as an unusually large project went forward. Gordon discusses whether the introduction of payment per scene answered an open-ended commitment to pay for time. There is evidence of a change in how the output was priced. We have to infer why the patrons wanted it.",
+  "^1.2",
+  "^90.1",
     "#Taking the cathedral apart",
     "Imagine walking all the way round the Maestà when it was new. Under the Virgin’s feet an inscription asks her to bring peace to Siena and life to Duccio, who painted her. Near the front kneel local saints. Behind, in the Passion sequence, the organisation of attention changes radically. You have to move from incident to incident, sometimes reading upwards before moving sideways. The entry into Jerusalem occupies an unusually generous space. The Crucifixion arrests the whole procession of little rectangles.",
     "!1_9",
