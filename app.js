@@ -249,6 +249,7 @@ function render(){
  else if(page==='course')course.render(l)
  else if(entry(page))detail(entry(page))
  else if(page==='commons')archivePage(l)
+ else if(page==='mirrors')MirrorRoute.render(location.hash.slice(9))
  else if(page==='connections')connectionsPage()
  else if(page==='study')study()
  else if(page==='compare')compare(l,r)
@@ -258,10 +259,11 @@ function render(){
  else if(page==='about')main.innerHTML=`<section class="links" style="overflow-wrap:anywhere"><h1>About this edition</h1><p>The current editorial review covers Western Europe from 1250 to 1600. The wider collection remains available.</p><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>Selected studies of European, Mughal and New Spanish art. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline extends into the eighteenth century. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>A photograph can have its own licence even when the artwork is in the public domain. Check the original file for attribution, modification and reuse terms. A separate notice marks Italian cultural heritage restrictions reported by Commons. See the <a href="https://github.com/paullenz/art/blob/main/RIGHTS-AUDIT.md">rights audit and evidence tables</a>.</p>${imageRegister()}<p>Open any image’s page for its source and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The register covers embedded images. Where reuse is uncertain, the study links to the source without displaying the image. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. The course cover crops Lorenzo Lotto’s ${link('32_7','Andrea Odoni')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
  else home()
  course.back(page,l,r)
+ MirrorRoute.connect(location.hash.slice(1),window.previous)
  if(fromVisit&&lastFieldRoute&&(page==='compare'||page==='course'||entry(page)))main.insertAdjacentHTML('afterbegin','<p class="fieldBack">'+link(lastFieldRoute,'← Return to gallery guide')+'</p>')
- document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+(page==='commons'?'gallery':page)))
- document.title=(['course','visits'].includes(page)?$('main h1').textContent:entry(page)?.title||'Europe, Mughal India and New Spain')+' · The History of Looking'
- scrollTo(0,entry(window.previous)&&!entry(page)?positions[page]||0:0);window.previous=page;scrollYear()
+ document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+(page==='commons'?'gallery':page==='mirrors'?'ideas':page)))
+ document.title=(['course','visits','mirrors'].includes(page)?$('main h1').textContent:entry(page)?.title||'Europe, Mughal India and New Spain')+' · The History of Looking'
+ scrollTo(0,entry(window.previous)&&!entry(page)&&page!=='mirrors'?positions[page]||0:0);window.previous=page;scrollYear()
 }
 addEventListener('hashchange',render)
 addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)&&!$('dialog').open){e.preventDefault();location.hash='search'}})
