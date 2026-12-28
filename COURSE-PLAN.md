@@ -92,6 +92,19 @@ Add patronage, money and labour, liturgy, domestic life, gender and access to tr
 
 Choose the first twenty extended studies by teaching need. Start with the Arnolfini Portrait, the Baptistery reliefs, Primavera, the Portinari Altarpiece and the Venetian banquets. Add further studies when they introduce a distinct problem. Review student workload, missing voices, broken sources and mobile use before restarting chronological expansion. The next course can then take up northern print culture, the Reformation and competing traditions of painting.
 
+### 8 · Connected navigation across the three-year programme
+
+**Later stages agreed 28 December 2026.** Keep the current consolidation queue and geographical limits in force. Build on the existing artist connections, comparison viewer, notebook and gallery routes. The aim is for a student to follow a question across the collection, understand each step and return to the precise place they left.
+
+1. **Patrons and commissions.** Give patrons, families, courts and institutions substantial profiles of their own. Pilot Nicolas Rolin and Guigone de Salins. Follow the different roles they played in the commissions associated with Jan van Eyck and Rogier van der Weyden. Extend to the Burgundian dukes, Medici, Sforza, Gonzaga, papal and merchant patrons. Connect works, makers, workshops, funding, institutions and historical events in both directions.
+2. **Places and parallel chronologies.** Start with Florence around 1480. Show active artists and workshops, patrons, commissions, political and economic conditions, surviving buildings and works to visit. Distinguish original location from present collection. Keep the date visible while switching to contemporary developments in the Low Countries, German lands, France, Spain and England. Show uncertain date ranges and gaps in coverage.
+3. **Explain each connection.** Make relationships searchable by person, place, date and type. Give each link a short explanation of why it matters and a source. Distinguish documented collaboration, disputed training, possible influence and comparisons proposed for study. Link events back to affected artists, works back to gallery stops, and catalogue entries back to course questions. Offer side-by-side looking where the images support the argument.
+4. **Preserve the reader’s route.** Let students retrace a chain of discoveries, save a relationship with a note, assemble personal reading lists and resume the exact lesson or gallery stop with their place and work preserved. Keep personal trails private. Test on mobile and desktop, including browser Back and reload.
+
+**Pilot and review.** Start in a lesson on the Arnolfini Portrait, follow Van Eyck to Rolin, then Rogier and the Beaune Last Judgement. Ask how a hospital setting changes the audience for a religious image. Save the comparison and return to the original question. Verify the journey in reverse from the catalogue. Test the Florence date comparison separately.
+
+Track distinct, evidenced relationships alongside words, artists and works. Count a reciprocal pair once. Report coverage by region and relationship type, missing return links and a sample review of whether the explanation helps a student interpret the work. Fix misleading or unhelpful links before expanding coverage.
+
 ## Editorial and technical checks for every release
 
 - Audit object identifications, quotations, credits, primary evidence and scholarly disagreements. Label conjecture. Avoid giving different impressions of certainty in captions and prose.

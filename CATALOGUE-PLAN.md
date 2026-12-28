@@ -182,6 +182,10 @@ The first 42 profiles include strong Italian Renaissance coverage and six northe
 
 Check for new entries before each batch. Preserve numeric IDs. Load scripts in publication order. Use registerArtist in a separate script after all currently published data scripts. Validate that each artist ID matches its index and all linked works. Check for new or overlapping claims before writing. Verify rights for individual reproductions, supply object records and sources, link relevant comparisons, and test search, notes, mobile layout and the course. The extended Commons archives require separate curation.
 
+## Later catalogue development · connected navigation
+
+Follow [stage 8 of the course plan](COURSE-PLAN.md#8--connected-navigation-across-the-three-year-programme) after the current consolidation work. Develop independent patron and place profiles, synchronised regional chronologies and routes between the catalogue, lessons and gallery guides. Record each relationship once with its participants and their roles, date or range where known, supporting evidence, degree of certainty and a sentence explaining its significance. Generate both directions from that record so corrections reach both pages. Preserve stable links for saved reading trails. Include relationship coverage and quality in future catalogue reviews.
+
 ## Broader coverage
 
 Maintain two parallel research lists. One fills gaps in periods already represented. The other builds collections beyond the current teaching frontier. Select from both over time. Before choosing a new teaching topic, compare candidates across the catalogue and identify the primary works and disagreement that make the choice worthwhile.
