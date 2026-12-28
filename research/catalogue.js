@@ -13,8 +13,8 @@ function artistPage(i,name,life,city,region,wiki,events,works,refs,opening,lines
  A[i]={id,title:name,life,city,region,wiki,ev:events,keys,im:keys[0],link:refs[0][1],year:W[keys[0]].year,kind:'Artist',p,q,r,noArchive:true}
  library.chapters[id]={lines,refs:refs.map((ref,j)=>{const k='cat'+i+'_'+j;library.sources[k]=ref;return k})}
  for(const t of topics)library.subjects[t].push(i)
- const [type,text,pic]=relation
- library.ties.push({ids:[id,'a'+W[pic].a],type,text,group:4,pics:[keys[0],pic]})
+ const [type,text,pic,own=keys[0]]=relation
+ library.ties.push({ids:[id,'a'+W[pic].a],type,text,group:4,pics:[own,pic]})
 }
 const harvest='https://www.metmuseum.org/art/collection/search/435809',kings='https://www.nationalgallery.org.uk/paintings/pieter-bruegel-the-elder-the-adoration-of-the-kings'
 artistPage(42,'Pieter Bruegel the Elder','c. 1525–1569','Antwerp and Brussels','Northern Europe','Pieter_Bruegel_the_Elder',

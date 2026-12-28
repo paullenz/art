@@ -119,16 +119,18 @@ function references(o){
 }
 function thread(c,id){
  let pair=c.ids.filter(x=>x!==id).map(x=>link(x)).join(' &amp; ')
- return `<div class="thread"><small>${c.type}</small><h3>${pair}</h3><p>${c.text}</p>${c.pics?`<a class="more" href="#compare/${c.pics.join('/')}">Compare the works →</a>`:''}</div>`
+ return `<div class="thread"${id?"":' role="listitem"'}><small>${c.type}</small><h3>${pair}</h3><p>${c.text}</p>${ConnectionPaths.note(c)}${c.pics?`<a class="more" href="#compare/${c.pics.join('/')}">Compare the works →</a>`:''}</div>`
 }
-function connectionsPage(){
+function connectionsPage(focus){
  main.innerHTML=`<section class="reading"><small>People &amp; patronage</small><h1>How artists were connected</h1><p class="lead">Follow a commission, an apprenticeship or a family tie. The comparisons suggest things to look for where a meeting between artists is uncertain.</p><div class="row"><input type="search" id="person" aria-label="Search connections" placeholder="Try Rolin or Medici" oninput="filterTies()"><select id="tieType" aria-label="Connection type" onchange="filterTies()">${options(['All connections','Training and collaboration','Patrons and courts','Family','Influence and comparison'])}</select><span id="total"></span></div><div id="threads" class="threads"></div></section>`
+ ConnectionPaths.mount(focus)
  filterTies()
 }
 function filterTies(){
  let val=norm($('#person').value),idx=$('#tieType').selectedIndex
  let found=connections.filter(c=>(!idx||idx===c.group)&&norm(c.ids.map(x=>entry(x).title).join(' ')+' '+c.type+' '+c.text).includes(val))
- $('#threads').innerHTML=found.map(c=>thread(c)).join('')||'No results. Try a surname or another connection type.'
+ found=ConnectionPaths.filter(found)
+ $('#threads').innerHTML=found.map(c=>thread(c)).join('')||'No matches. Clear the filters or try another surname.'
  $('#total').textContent=found.length+(found.length===1?' connection':' connections')
 }
 function essayLinks(o){
@@ -250,7 +252,7 @@ function render(){
  else if(entry(page))detail(entry(page))
  else if(page==='commons')archivePage(l)
  else if(page==='mirrors')MirrorRoute.render(location.hash.slice(9))
- else if(page==='connections')connectionsPage()
+ else if(page==='connections')connectionsPage(l)
  else if(page==='study')study()
  else if(page==='compare')compare(l,r)
  else if(['gallery','artists','search','ideas'].includes(page)){

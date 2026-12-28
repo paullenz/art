@@ -1375,7 +1375,7 @@ const library={
     "a18"
    ],
    "type": "Family and exchange",
-   "text": "Mantegna married Nicolosia Bellini, Giovanni’s sister. Their treatments of the Agony in the Garden provide a particularly clear case of artists sharing a design problem.",
+   "text": "Mantegna married Nicolosia Bellini, Giovanni’s sister. Compare Christ kneeling above the sleeping apostles with Francis standing outside his shelter. How does the edge of a rock set each praying figure apart?",
    "pics": [
     "16_2",
     "18_8"

@@ -61,7 +61,7 @@ artistPage(50,'Quinten Massys','1465/6–1530','Leuven and Antwerp','Northern Eu
  '!50_1','#Reading and reckoning','The Louvre panel places a woman with an open book beside a man handling the scales. Her hand remains in contact with the page as her gaze moves towards the work of weighing. An exchange can draw a reader away from a sacred text without making the book an accidental prop. Our existing image is a photograph of the framed painting taken obliquely in the gallery. For exact alignment of the two gazes and the small marks around the mirror, the institution’s straight-on photograph and details are better evidence than this reproduction.',
  'Compare the balance and mirror in the shop painted by Petrus Christus in 1449. A small reflective surface can make a viewer ask who else is present. A scale can invite a judgement about fairness. For each object distinguish its use in the business from its usefulness to an interpreter.',
  '~48_1/50_2','#Finding the same artist','The names Quentin Matsys, Quinten Massijs and Quentin Massys occur in different catalogues. Search by the date and the objects in the composition as well as by surname. A change of spelling is poor evidence for a change of maker.'],
- ['t14','t31','t22'],['Balances and mirrors','Follow the shift from a professional serving clients to two people sharing a counter. Who gets to check a measurement?','48_1'])
+ ['t14','t31','t22'],['Balances and mirrors','Follow the shift from a professional serving clients to two people sharing a counter. Who gets to check a measurement?','48_1','50_2'])
 A[50].q+=' Other spellings include Quentin Matsys and Quinten Massijs.'
 
 })()
