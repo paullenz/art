@@ -188,7 +188,7 @@ Follow [stage 8 of the course plan](COURSE-PLAN.md#8--connected-navigation-acros
 
 ## Long-term coverage targets
 
-For the three-year Western European programme from 1250 to 1950, aim for 500–750 substantial artist profiles, 10,000–15,000 distinct illustrated works where rights permit, 750–1,000 detailed artwork studies, at least 100 gallery and architectural routes and 5,000 evidenced relationships. Track illustrated works separately from link-only records. Count a relationship once across both directions. Review these alongside the [development month and long-term targets](COURSE-PLAN.md#development-month-and-long-term-targets). The current chronological limit remains in place pending approval.
+For the three-year Western European programme from 1250 to 1950, aim for 500–750 substantial artist profiles, 10,000–15,000 distinct illustrated works where rights permit, 750–1,000 detailed artwork studies, at least 100 gallery and architectural routes and 5,000 evidenced relationships. Track illustrated works separately from link-only records. Count a relationship once across both directions. Review these indicators daily alongside the [development month and long-term targets](COURSE-PLAN.md#development-month-and-long-term-targets). Use the figures to describe coverage without setting production quotas. Preserve uncertainty in biographies and relationships, including gaps in the surviving records. The current chronological limit remains in place pending approval.
 
 ## Broader coverage
 

@@ -107,7 +107,7 @@ Track distinct, evidenced relationships alongside words, artists and works. Coun
 
 ## Development month and long-term targets
 
-From 28 December 2026 to 28 January 2027, test how far sustained research and publication can take the three-year programme. Aim for roughly **3 million distinct words** across Western European art, 1250–1950. Reaching that volume this month is a stretch goal. Keep the active 1250–1600 queue and the existing approval point for later periods. Never enlarge an early period simply to hit the whole programme’s target.
+From 28 December 2026 to 28 January 2027, test how far sustained research and publication can take the three-year programme. **Three million distinct words** gives a rough sense of scale for the eventual Western European programme, 1250–1950. The figures below are illustrative. There is no quota, deadline for that volume or ceiling. Keep the active 1250–1600 queue and the existing approval point for later periods. Never enlarge an early period simply to hit the whole programme’s target.
 
 | Area | Indicative words |
 | --- | ---: |
@@ -122,7 +122,7 @@ From 28 December 2026 to 28 January 2027, test how far sustained research and pu
 | Gallery and architectural routes | 100,000 |
 | Methodology, criticism and historiography | 50,000 |
 
-Use the catalogue targets for breadth and stage 8 for navigation. Establish a dated whole-programme baseline from published teaching and reading prose. Count each passage once, excluding interface text, repeated prompts, metadata, bibliography and hidden material. Keep the narrower pre-1600 reading series separately. At the end of each week compare net growth against the remaining time, sample factual accuracy and repetition, test a connected route and flag gaps in rights, sources and teaching. Estimate feasibility again from observed progress. At month end report gains, remaining gaps and the next priorities. Give corrections, original scholarship-based writing and usable connections priority over volume.
+Use the catalogue targets for breadth and stage 8 for navigation. Establish a dated whole-programme baseline from published teaching and reading prose. Count each passage once, excluding interface text, repeated prompts, metadata, bibliography and hidden material. Keep the narrower pre-1600 reading series separately. Review progress daily. Compare like-for-like counts, sample a passage against its sources, check for repetition, follow a connected route and flag gaps in rights, coverage and teaching. Distinguish documentary evidence from inference, contested readings and unanswered questions. Explain why interpretations differ and where the evidence runs out. Recommend the next priority on educational grounds. At month end report gains, remaining gaps and the next priorities. Give corrections, original scholarship-based writing and usable connections priority over volume.
 
 ## Editorial and technical checks for every release
 
