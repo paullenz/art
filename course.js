@@ -174,9 +174,12 @@ const galleryTasks={
   [
    "20_2",
    "13_4",
-   "19_1"
+   "19_1",
+   "66_1",
+   "66_6",
+   "66_7"
   ],
-  "Move from one deathbed to two visions of judgement. Find an act of care in each, then ask what the painted helper could do for a person actually lying in a hospital bed."
+  "Move from one deathbed to two visions of judgement. Find an act of care in each, then ask what the painted helper could do for a person actually lying in a hospital bed. As an alternative, measure the spread of the arms in Washington, then track the place of the cross through two openings at Isenheim. Distinguish a change of scale from a change in what the worshipper can approach."
  ],
  "16": [
   [
