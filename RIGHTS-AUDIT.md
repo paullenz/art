@@ -174,3 +174,6 @@ The later technical comparison on Oliver’s page links to [Fitzwilliam 3868, fi
 
 ### P1600-Q13a · Santo Tomás, Ávila
 159_1 [Ordeal](https://commons.wikimedia.org/?curid=430020) and 159_2 [Auto](https://commons.wikimedia.org/?curid=279413). Inspected full panels against The Lost Mirror nos. 52 and 65. Museo Nacional del Prado via Wikimedia Commons, faithful two-dimensional reproductions marked public domain. Local 500 px derivatives. The catalogue range takes precedence over the year in a filename.
+
+### P1600-Q13b · San Francisco, Valladolid
+160_1 [Burial](https://commons.wikimedia.org/?curid=10878652) and 160_3 [Anthony](https://commons.wikimedia.org/?curid=10886406), Rodelar [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). 160_2 [Joseph](https://commons.wikimedia.org/?curid=59989953), José Luis Filpo Cabana [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All three 500 px Wikimedia Commons resizes of credited photographs, licences retained. Checked photographs against Museo Nacional de Escultura A25conjunto and CE0395. Two views of one group and one independent statue.
