@@ -544,6 +544,21 @@ extend(10,{
 ^italy10_j10
 §51§
 §52§
+^italy10_j10
+#The tray as a family document
+§54§
+^italy10_j10
+#The brother behind the reverse
+§56§
+§57§
+^italy10_j10
+#A perspective that serves the customer
+§59§
+§60§
+^italy10_j10
+#What the record cannot tell us
+§62§
+§63§
 ^italy10_j10`)
 extend(8,{
   "italy10_m8": [
@@ -669,6 +684,14 @@ extend(11,{
   "italy10_l11": [
     "Museo di San Marco · Compianto and the payment in wheat",
     "https://museitoscana.cultura.gov.it/news/firenze-museo-di-san-marco-apre-al-pubblico-la-nuova-sala-del-beato-angelico-interamente-riallestita-grazie-al-contributo-dei-friends-of-florence/"
+  ],
+  "italy10_u11": [
+    "Uffizi · Glorification of Mary, catalogue record",
+    "https://www.uffizi.it/en/artworks/angelico-glorification"
+  ],
+  "italy10_u11b": [
+    "Uffizi · Thebaid, catalogue record and attribution note",
+    "https://www.uffizi.it/en/artworks/thebaid"
   ]
 },`#A friar at the guild headquarters
 §31§
@@ -683,7 +706,24 @@ extend(11,{
 ^italy10_j11
 #Payment in wheat
 §42§
-^italy10_l11`)
+^italy10_l11
+#A guild frame larger than the panel
+§55§
+^italy10_k11
+§57§
+^italy10_j11
+#A friar’s workshop
+§59§
+§60§
+^italy10_j11
+#A crown with a question inside
+§62§
+§63§
+^italy10_u11
+#An attribution that changed rooms
+§65§
+§66§
+^italy10_u11b`)
 })()
 
 ;
