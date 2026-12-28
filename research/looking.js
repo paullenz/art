@@ -99,7 +99,8 @@ Object.assign(library.chapters, {
       "^looke21",
       "#A city small enough to carry",
       "!19_4",
-      "Hans Memling’s Scenes from the Passion of Christ in Turin measures about 57 by 92 centimetres. Hold your hands a little under a metre apart. Between them you must accommodate the entrance into Jerusalem, a meal indoors, an arrest at night, a series of hearings, a public execution, a burial and events after the Resurrection. You must leave room for the people who paid for the picture.",
+      "Memling’s Turin Passion measures about 57 by 92 centimetres. Nelleke de Vries reads it in the context of Tommaso Portinari’s marriage to Maria Baroncelli around the approximate date of the painting. The couple’s likenesses are recognisable independently of that proposal for the occasion. At each lower corner their joined hands are about the same height. Above them the scale of the moving figures diminishes as the narrative enters the city. The plan of streets, gates and openings lets the spectator make journeys inaccessible to the motionless donors, who remain visible even as parts of the Passion pass out of sight.",
+      "^r9MemlingNarrative",
       "Memling has given us an enviable position well above the city. We can see into rooms, look over walls and follow people along the streets. The distance from which it would be possible to enjoy this commanding view would be quite hopeless for identifying the participants in a supper. He has taken the roofs and walls away where we most need access.",
       "Start by locating the three crosses against the skyline. It is an appalling place to begin if you want the story in order and an excellent place to begin if you want to know what it is about. See how few turns of the eye take you there, then try to find the donkey on which Christ enters the city.",
       "^lookd21",
@@ -113,7 +114,7 @@ Object.assign(library.chapters, {
       "The analogy is particularly persuasive when the eye has to negotiate an obstacle. Lose sight of a procession behind a gate and you must pick it up again on the other side. Pause in front of an opening, identify the figures and decide which of several possible exits to take. You can return to a place of particular concern as often as you wish.",
       "^lookd20",
       "There are limits to what this comparison can establish. A route through episodes does not prove that a specific owner followed a prescribed series of prayers. Shared landmarks could come from the biblical story, pilgrimage accounts, other images or some combination of the three. A tiny recognisable Jerusalem could be useful precisely because several kinds of knowledge fitted inside it.",
-      "Try making two circuits. On the first visit only scenes in which Christ is surrounded by a crowd. On the second seek out the moments in which he is alone or almost alone. The physical map has stayed the same. You will have spent your time in different parts of it.",
+      "Compare the left edge of the Brancacci picture with the left side of Memling’s city. The Florentine painter moves Peter from the gathering to the water and ultimately to a building at the other end of the image. In Memling the spectator must negotiate a gate, a wall or an interior and then find a protagonist amid another crowd. Wherever Peter recurs in Florence his task locates him within a compact transaction. The relatively small participants in the Turin streets depend more heavily on remembered locations and recurring members of the escort. These are two ways to make the spectator account for a change of place between very different moments.",
       "#Two people the procession never reaches",
       "!19_7",
       "!19_8",
@@ -138,6 +139,7 @@ Object.assign(library.chapters, {
       "looka20",
       "lookb60",
       "looke21",
+      "r9MemlingNarrative",
       "lookd21",
       "lookd20",
       "lookc40",
@@ -333,6 +335,7 @@ Object.assign(library.sources, {
     "The Met · Early Renaissance Narrative Painting in Italy",
     "https://resources.metmuseum.org/resources/metpublications/pdf/Early_Renaissance_Narrative_Painting_in_Italy_The_Metropolitan_Museum_of_Art_Bulletin_v_41_no_2_Fall_1983.pdf#page=5"
   ],
+  "r9MemlingNarrative": ["Nelleke de Vries · Migrating Motifs, Galleria Sabauda Passion and Portinari commission, p. 211 of PDF", "https://edoc.ub.uni-muenchen.de/34712/6/Vries_Nelleke_de.pdf#page=211"],
   "lookd21": [
     "Web Gallery of Art · Explore the city in Memling’s Passion",
     "https://www.wga.hu/html_m/m/memling/1early2/04passi.html"

@@ -867,13 +867,15 @@ const library={
     "Alongside these large commissions came little portraits, drawings, tapestries and prints. The exchange went both ways. Italian fashions in architecture and figure design became available to northern artists. The familiar opposition between a calculating south and an observant north breaks down very quickly in front of an actual building painted by Rogier or a plant painted by Leonardo.",
     "#The crossbowmen’s chapel",
     "!13_1",
-    "Start in the two upper corners of Rogier van der Weyden’s Descent from the Cross. Among the curls of imitation carved wood hang two tiny crossbows. The Great Crossbowmen’s Guild of Leuven commissioned the picture for its chapel. Having found their emblems, step back far enough for the whole panel to fit comfortably within your field of vision.",
+    "Start in the two upper corners of the Descent from the Cross. Small crossbows hang in the painted tracery. Kemperdick relates them to the work’s commission for the Crossbowmen’s chapel in Leuven and dates the painting before 1443. A dated early copy supplies evidence that the design existed by then. The guild emblems explain the intimacy of the commission without establishing a precise year. If viewing the reproduction, step back until the painted box and high central extension both fit within the field of vision. The form was designed to accommodate a tall cross without losing the low, crowded company of figures below.",
+    "^r9DescentCanon",
     "A narrow extension rises from the middle of the picture to accommodate the top of the cross and the young man on the ladder. The rest of the company must manage in a shallow box. A gilded shrine containing carved and painted figures might have looked something like this. Rogier has even supplied the delicate tracery that a woodcarver might put across the corners. Imagine closing a pair of heavy doors across the front. Whose elbows would get caught?",
     "The trick becomes especially disconcerting when you get close enough to see the tears. A carved group has apparently begun to weep. Follow the line from Christ’s head along his torso and down to his feet. A little lower the swooning Virgin repeats the movement, her hand coming close to his. The idea that Mary shared her son’s suffering has been made available to anyone capable of recognising the same curve twice.",
-    "There is a considerable practical difficulty here. In a real emergency the sensible thing would be to move the fainting woman away from the men handling the weight of a dead body on a ladder. Rogier makes any such rescue almost impossible. One of the most emotionally convincing pictures in Europe depends on some thoroughly improbable arrangements of space.",
+    "In a real emergency the men taking down the body would leave room to help the swooning woman. Rogier brings the gestures close together so that the fall of her body follows the line of Christ’s. When Mary of Hungary obtained the painting, a copy by Michiel Coxcie replaced it in Leuven. Conservation literature cites infrared evidence that Coxcie also used tracings when preparing his mid-sixteenth-century copy of the Ghent Altarpiece, then adapted features of the designs. This gives reuse of a painted composition a more specific meaning than the broad idea of imitation. A purchaser could take the first panel away while a close rendering preserved much of its arrangement in the chapel.",
+    "^r9Coxcie",
     "#A hospital with a view of the docks",
     "In 1479 Hans Memling signed and dated a triptych for the hospital of Saint John in Bruges. Open, it brings the two Johns, Baptist and Evangelist, into the company of the Virgin and Child. Saint Catherine receives a ring from the infant. Look past this extraordinary gathering, between the columns, and there is a large wooden crane.",
-    "A visitor to Bruges could have recognised equipment used to unload barrels of wine. The hospital enjoyed the valuable right to gauge wine coming into the city. An apparently casual glimpse of commercial life identifies a source of revenue for the institution in which the painting stood. Imagine a modern hospital commissioning a chapel window and finding room in a corner for the premises from which it collected rent.",
+    "Musea Brugge identifies the wooden apparatus between the painted columns as the crane used to unload wine. It connects the detail to the hospital’s income from wine imports. The crane is visible, whereas its relation to that revenue is an interpretation supported by the museum’s institutional history. The scale of the commission, with a central panel about 1.9 metres wide, belongs to a larger picture of the hospital’s resources. Compare the tiny machinery with the much larger John figures. A recognition of local work could fit inside the devotional occasion without making the market the main subject.",
     "The outer faces of the wings show members of the hospital community with their patron saints. Mentally turn the panels on their hinges. The people responsible for the place disappear and their city comes into view. The familiar distinction between a religious painting and a picture of everyday life becomes very difficult to maintain in front of this particular object.",
     "#What can a mirror prove?",
     "!12_10",
@@ -887,7 +889,9 @@ const library={
     "29.5",
     "12.1",
     "45.0",
+    "r9DescentCanon",
     "t13study0",
+    "r9Coxcie",
     "t13study1",
     "t13study2"
    ]
@@ -2036,13 +2040,15 @@ const library={
    "The Duke and Duchess of Urbino Federico da Montefeltro and Battista Sforza by Piero della Francesca",
    "https://www.uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza"
   ],
+  "r9DescentCanon": ["Stephan Kemperdick · Descent from the Cross, CODART Canon", "https://canon.codart.nl/artwork/descent-from-the-cross/"],
   "t13study0": [
    "Smarthistory – Rogier van der Weyden, The Descent from the Cross",
    "https://smarthistory.org/rogier-van-der-weyden-deposition/"
   ],
+  "r9Coxcie": ["KIK-IRPA · Ghent Altarpiece conservation studies, copy and tracing, p. 40 of PDF", "https://data.closertovaneyck.be/ec2/data/GA_conservation_contributions_14.pdf#page=40"],
   "t13study1": [
    "Musea Brugge · Memling’s Saint John Triptych",
-   "https://www.museabrugge.be/en/collection/work/id/o_sj0175_i"
+   "https://collectie.museabrugge.be/en/collection/work/id/O_SJ0175_I"
   ],
   "t13study2": [
    "Jan van Eyck | The Arnolfini Portrait | NG186 | National Gallery, London",

@@ -210,12 +210,13 @@ Object.assign(library.chapters, {
       "!12_0",
       "Take an opaque red and mix in a little white. You have made a lighter colour which scatters more light back to the eye. Now imagine a very thin translucent red over a light preparation. Some of the light passes through the red, is scattered back from below and travels through the coloured film again. The thickness of that film affects how much light gets back and which parts of the spectrum survive the journey.",
       "A glaze is a comparatively transparent layer of this kind. It can deepen a shadow without entirely hiding a fold already modelled beneath it. Put too much opaque colour in the way and much of that effect is lost. Put only transparent layers over a dark preparation and you may have very little light left to work with. A well-placed opaque stroke can restore the glint of a ridge.",
-      "Take the cloth wound round the head of the man in London. Find a narrow strip which goes from a red so dark it nearly disappears to a ridge bright enough to suggest a crisp edge. Trace the same piece of fabric through the next turn. Does the width of the highlight stay constant?",
+      "Take the red chaperon in the Portrait of a Man of 1433. Its brightest turns are legible from a surprising distance against the dark field around the sitter. The National Gallery reports that the background was once blue and that the present black is almost certainly later paint. The shadows across a fold belong to the observed shape of the hood, while the extreme contrast of the outline with the background has been affected by the history of the panel. Look separately at a fold within the reds and at the point where red meets black.",
+      "^r9NG222",
       "These are possible ways to produce the effects in front of us. Counting glazes from a photograph would be a wonderfully easy way of writing technical art history and a very unreliable one. Even a microscopic cross-section taken from a single fold would give you only the local answer.",
       "#How firmly did he hold her hand?",
       "!12_1",
       "The published infrared images of the Arnolfini Portrait let you get much closer to an actual decision. Rachel Billinge and Lorne Campbell describe fluid brush drawing beneath the paint. In places a little pool marks the end of a stroke. A dark line in a reflectogram can thus record the moment a loaded brush left the panel.",
-      "Look at the man’s raised hand. Imagine it presenting its palm more fully to you. Enlarge his face, turn his attention towards the woman and give him a firmer hold on her hand. You have begun to reconstruct an earlier disposition of the figures discussed by the researchers. In the finished painting the contact is so light you might wonder which person is about to let go.",
+      "Billinge and Campbell describe an earlier right hand with the palm more fully visible and a left hand holding the woman’s more firmly. They also record an eight-sided drawn object on the wall, presumably a mirror, where the painted frame has ten sides. Note the sequence each feature permits us to test. A shift in the fingers is evidence of the adjustment of a gesture. The difference in framing establishes a change to an object that houses the two reflected figures. The suggestion that the gesture was adjusted to welcome the arrivals is an interpretation of those revisions.",
       "That difference should give anyone interpreting the gesture a moment’s pause. A reading that depends on the exact form of a legal or ceremonial act must reckon with an artist who was willing to revise the action. Equally, a painter working out how a hand should turn may have had a very definite social meaning in mind throughout.",
       "Look at the comparisons in the paper before reading the authors’ explanation. Pick a finger. Follow the earlier line until it diverges from the painted edge. At what point can you be sure which part of the hand you are following?",
       "^techr30",
@@ -232,11 +233,11 @@ Object.assign(library.chapters, {
       "^techoil12",
       "#For a time the Lamb had four ears",
       "!12_2",
-      "In 1951 treatment of the central scene of the Ghent Altarpiece removed some of the later green paint around the head of the sacrificial Lamb. An earlier pair of ears emerged. The later face still had its own ears. For decades it was possible to see a perfectly serious account of the redemption of humanity presided over by an animal with two pairs.",
+      "The treatment sequence discussed in the Northern Renaissance essay gives one kind of evidence about the Lamb’s face. The scientific examination asks a different question about its body. Researchers reconstructed a smaller version with a rounded back, changes to the hooves and the location of a larger altar sketched below the visible surface. Compare the traced edges against the full painted image. Underlying marks can record compositional decisions even where the face was the most immediately striking change on display.",
       "The problem awaiting subsequent conservators was far more difficult than choosing the best-looking ears. The head and body contained changes by painters at different dates. Some alterations might belong to the early making of the altarpiece itself. Removing every passage that lay above another would have destroyed parts of the creative process.",
       "^techlamb3",
       "Researchers combined maps of elements obtained by X-ray fluorescence with infrared imaging spectroscopy. A map showing mercury can help locate passages likely to contain vermilion, a mercury-based red. It does not label the pigment with the name of a painter or tell you automatically which layer contains it. Information from the different images had to be fitted together and checked against the surface.",
-      "The earlier face that emerged has an arresting frontal gaze and a shorter-looking muzzle. Look at the position of the eyes relative to the nose. A change you could measure over a very short distance on the panel transforms the experience of meeting the gaze of the animal at the centre of an immense landscape.",
+      "The earlier face was visible after the removal of later overpaint. The fuller, more squared-off body was left in place. The researchers could tell that this contour preceded the sixteenth-century treatment. They could not settle whether it belonged to the initial painting process or to an earlier intervention. That difference has consequences for what an exhibition photograph can claim to show. Evidence for the sequence of layers narrows the possibilities without yet assigning this change to Jan, Hubert or a later restorer.",
       "^techlamb1",
       "#A small experiment in looking at glass",
       "!20_5",
@@ -246,6 +247,7 @@ Object.assign(library.chapters, {
       "^techz10"
     ],
     "refs": [
+      "r9NG222",
       "techw32",
       "techw33",
       "techoil22",
@@ -264,7 +266,7 @@ Object.assign(library.chapters, {
       "Somewhere in southern Germany, around the middle of the fifteenth century, somebody acquired a coloured picture of a man renowned for his ability to protect a town against fire. We know exactly where one owner decided to keep it. The print is still stuck to the inside of the front cover of a book. The rest of the book has gone.",
       "The man is Saint Florian. According to his story he was drowned, a fate which gave him an especially useful association with water. In Regensburg he was invoked against fire. The name printed at the lower left is Casper, a woodcutter and publisher associated with Regensburg and Ulm. The Metropolitan Museum of Art dates the sheet to about 1460.",
       "^techx10",
-      "The surviving cover answers one of the most awkward questions about early prints. Where did people actually look at them? In this case somebody opening a book encountered a saint before getting to the text. A sheet cheap and flexible enough to paste down acquired a stout protective casing. It may owe its survival to an action which would make a modern collector wince.",
+      "The Met catalogues the sheet together with the detached front board of the leather-bound volume. Its printed figure and the larger support give two different measurements. In the museum photograph the latter is part of the evidence for use. The edge of the paper may delimit the illustration, while the binding determines the surface the reader once saw when opening the book. The image’s placement gives grounds for thinking it served a devotional use, but the rest of the book is missing and the reader’s precise intentions are unknown.",
       "Imagine trying to estimate the size of Casper’s business by counting surviving sheets. Where would you look for the ones pasted to a wall in a kitchen heated by an open fire?",
       "#What a woodcutter has to leave alone",
       "Draw a black whisker on a block of wood. Your first instinct might be to run a knife along the line. Do that, take a roller of ink across the flat surface and press paper against it. Your whisker comes out white.",
@@ -302,7 +304,7 @@ Object.assign(library.chapters, {
       "#One plate, several states, many impressions",
       "An impression is the individual print taken from a block or plate. If the maker goes back into the plate and adds a substantial group of lines or changes an inscription, cataloguers may distinguish the results before and after as different states. Many impressions can belong to one state. Ordinary variations in wiping do not create a new state every time the printer reaches for a cloth.",
       "Now give an impression to a second engraver and ask for a faithful copy on another plate. You have begun a second family of impressions, with its own prospects of wear, repair and alteration. The difference may be nearly invisible to anyone interested chiefly in the subject.",
-      "There is a lovely opportunity to get this wrong in the Met’s catalogue. Find Martin Schongauer’s Saint Anthony Tormented by Demons, then the sheet of the same subject by the engraver known as Master FVB. The latter is described as a second state. Of whose plate? The little word “after” attached to Schongauer’s name is doing essential work.",
+      "Compare the Met’s Schongauer impression with record 17.50.61, the copy after Schongauer engraved by Master FVB. Both sheets can be catalogued by state without belonging to the same plate. As a visual check, follow the position of the long-tailed demon in relation to the saint’s body and the direction of the silhouettes before comparing the finer cuts. Even when the pose survives very closely, a new engraver has to cut each outline and build the shading again. The designation second state on the copy refers to changes in its own matrix.",
       "^techs21",
       "^techs22",
       "#A young Florentine gets hold of a German nightmare",
@@ -407,12 +409,13 @@ Object.assign(library.sources, {
   ],
   "techr30": [
     "Billinge and Campbell · Examine the underdrawing in infrared",
-    "https://www.nationalgallery.org.uk/upload/pdf/billinge_campbell1995.pdf#page=3"
+    "https://www.nationalgallery.org.uk/media/15730/billinge_campbell1995.pdf#page=3"
   ],
   "techr32": [
     "National Gallery · Changes to the Arnolfini Portrait",
     "https://www.nationalgallery.org.uk/technical-bulletin/billinge_campbell1995"
   ],
+  "r9NG222": ["National Gallery · Portrait of a Man (Self Portrait?), NG222, paint and dated frame", "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-self-portrait"],
   "techw32": [
     "National Gallery · Jan van Eyck",
     "https://www.nationalgallery.org.uk/artists/jan-van-eyck"
@@ -484,7 +487,7 @@ Object.assign(library.sources, {
   ],
   "techoil22": [
     "The Met · How oil painting spread",
-    "https://www.metmuseum.org/es/essays/painting-in-oil-in-the-low-countries-and-its-spread-to-southern-europe"
+    "https://www.metmuseum.org/essays/painting-in-oil-in-the-low-countries-and-its-spread-to-southern-europe"
   ],
   "techoil12": [
     "National Gallery · Explore the room and its visitors",
