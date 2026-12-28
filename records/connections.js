@@ -12,6 +12,14 @@ const ConnectionPaths = (() => {
   }
   const evidence = {documented:'Documented',observed:'Observed',inferred:'Inferred',disputed:'Disputed'}
   const extra = {
+    competitionRelief:['Museo Nazionale del Bargello · Brunelleschi and Ghiberti competition reliefs','https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900287016'],
+    castileFamily:['PARES · Alonso Berruguete, family and career','https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/64389'],
+    juniInocencio:['Museo Nacional de Escultura · retable by Juni and Inocencio Berruguete','https://ceres.mcu.es/pages/Main?idt=5684&inventary=A26conjunto&museum=MNEV&table=FMUS'],
+    henriquesMarriage:['eViterbo, NOVA FCSH · Francisco Henriques, family and commissions','https://eviterbo.fcsh.unl.pt/wiki/Francisco_Henriques'],
+    viseuTeam:['Museu Nacional Grão Vasco · early cathedral retable and disputed authorship','https://www.museunacionalgraovasco.gov.pt/?p=258'],
+    cranachWords:['Met · Luther as an Augustinian Monk, 20.64.21','https://www.metmuseum.org/art/collection/search/358260'],
+    gaddiMeal:['Santa Croce · Taddeo Gaddi, Tree of Life and Last Supper','https://www.santacroceopera.it/en/catalogue-of-works/tree-of-life-and-last-supper-taddeo-gaddi/'],
+    mehmet:['National Gallery · Gentile Bellini, The Sultan Mehmet II','https://www.nationalgallery.org.uk/paintings/gentile-bellini-the-sultan-mehmet-ii'],
     fontanaKeys:['Smarthistory · Fontana at the spinet','https://smarthistory.org/lavinia-fontana-self-portrait-spinet/'],
     hemessenEasel:['Smarthistory · Hemessen at the easel alongside Anguissola','https://smarthistory.org/sofonisba-anguissola/'],
     nelliHall:['Santa Maria Novella · Nelli’s Last Supper','https://www.smn.it/en/magazine/the-last-supper-by-plautilla-nelli-in-santa-maria-novella/'],
@@ -21,6 +29,21 @@ const ConnectionPaths = (() => {
     room:['National Gallery · NG186','https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait']
   }
   const reviews=[
+    ['a170','a161','attribution','inferred','The museum identifies Vaz as a contributor to the predellas. Its attribution of the Cassurrães panel separates the handling of the two men. The 1515 deed places both painters at the same transaction, without documenting a division of brushwork in the 1529 ensemble.',['cat170_2','cat170_5','cat170_10']],
+    ['a170','a162','documented-contact','documented','Viterbo’s account likewise identifies Vaz as in Afonso’s service. The museum says he trained in Afonso’s shop. This is stronger evidence than resemblance, but neither source sets out the terms of an apprenticeship.',['cat170_2','cat170_3','cat170_1']],
+    ['a170','a43','influence','inferred','Compare the museum’s proposed source for Mary with Melencolia I itself. The Prodigal Son is also proposed for the architecture. The engravings suggest a route for visual ideas, not an encounter between artists.',['cat170_4','cat170_11','cat170_12']],
+    ['a162','a161','visual-analogy','observed','In the two Annunciations both angels have entered a room: the distribution of space differs. This comparison concerns the painted arrangements rather than a specific lesson. See the separate entry for the documented 1515 transaction.',['cat162_3','cat161_2'],'One subject, two rooms'],
+    ['a162','a161','documented-contact','documented','Viterbo identifies both Viseu painters as witnesses to Maria Lopes’s assent to a property transaction in Lisbon. Vaz is described as attached to Afonso. Viterbo regards the earlier training of Fernandes with Afonso as a hypothesis, not a documented part of that deed.',['cat170_2','cat161_5'],'Gaspar Vaz between two shops'],
+    ['a163','a162','family','documented','Henriques married a sister of Afonso; one of their daughters married Garcia Fernandes. The family link says nothing about which painter executed the particular figures shown here.',['henriquesMarriage','cat162_9']],
+    ['a163','a161','attribution','disputed','The Viseu museum considers Henriques the likely leader of the early cathedral team, with the young Fernandes among its members, while explicitly acknowledging disagreement over authorship. Neither of these works supplies a signature establishing that distribution.',['viseuTeam','cat163_4']],
+    ['a159','a156','family','documented','The Spanish archival authority names Pedro and Elvira González as Alonso’s parents. It does not specify all of the son’s training. The painted and carved compositions are distinct commissions.',['castileFamily','cat159_6','cat156_3']],
+    ['a160','a156','teaching-comparison','observed','The original groups belong to different churches. The Museo Nacional de Escultura records Inocencio Berruguete, Alonso’s nephew and Juni’s follower, working on a retable contracted by Juni. That is an independently attested workshop connection, not proof of shared execution of the two works shown.',['juniInocencio','cat160_1','cat156_2']],
+    ['a161','a156','teaching-comparison','observed','Use the collection records to compare how each kneeling figure presents a gift, and how the figure receiving it is placed. Different media and distinct commissions; resemblance alone does not establish contact.',['cat161_1','cat156_3']],
+    ['a163','a160','teaching-comparison','observed','The Lisbon inventory names Anthony and describes his book and crucifix; the Valladolid record identifies the sculpted child. Changes of attributes help establish how recognition works across distinct commissions.',['cat163_2','cat160_2']],
+    ['a156','a7','teaching-comparison','observed','Compare the sacrifice at San Benito with Brunelleschi’s Baptistery competition relief, not the unrelated Met figure. Similarities in pose cannot demonstrate that Alonso studied this specific relief.',['cat156_2','cat156_4','competitionRelief']],
+    ['a68','a65','visual-analogy','observed','Hemessen’s written self-description identifies the painter at work; Cranach’s inscription distinguishes the mortal likeness from Luther’s enduring thought. His emblem identifies his own authorship. Compare the functions of text without claiming any meeting.',['cat68_0','cranachWords']],
+    ['a72','a62','teaching-comparison','observed','The Prado portrait was altered after its first execution; the National Gallery notes the different material and condition history of Gentile’s portrait. Compare how the two courts made an authority legible, without treating the present surfaces as unchanged original evidence.',['cat72_0','r8SofCean','mehmet']],
+    ['a82','a74','teaching-comparison','observed','Gaddi’s fresco occupied the far wall of the friars’ dining room at Santa Croce; Nelli’s canvas belonged to the Dominican sisters’ refectory. Follow these two source links to view the meals in context. The legacy Gaddi chapel detail is not the refectory picture. No direct influence is asserted.',['gaddiMeal','nelliHall']],
     ['a150','a146','family','documented','Levina was Simon’s daughter. The red inscription beneath his own likeness names his father. Nothing comparable on the English miniature names its maker. The Royal Collection now catalogues it as British School.',['cat150_4','cat146_1','cat150_2']],
     ['a146','a49','attribution','inferred','Read the Met’s artist heading alongside its description. Two names appear above the picture, but the curator says Bening probably painted the landscape. The proposal concerns only part of the panel.',['cat146_5','cat146_3']],
     ['a20','a146','possible-access','inferred','The Ghent guild transaction of 1469 links Hugo to Alexander Bening. Simon was born years afterwards. Drawings could have travelled through the family without the two painters ever meeting. The guarantee cannot tell us which sheets Simon saw.',['ghentSurety','cat146_0']],
@@ -44,10 +67,10 @@ const ConnectionPaths = (() => {
     ['a63','a48','visual-analogy','observed','Look for the corner of a room behind the Carthusian. The darker ground behind Antonello’s sitter makes it harder to judge his distance from a wall.',['cat63_1','cat48_2']]
   ]
   const reviewed=new Map()
-  for(const [from,to,kind,status,statement,sources] of reviews) {
-    const matches=library.ties.filter(t=>t.ids.join('/')===from+'/'+to)
+  for(const [from,to,kind,status,statement,sources,tieType] of reviews) {
+    const matches=library.ties.filter(t=>t.ids.join('/')===from+'/'+to&&(!tieType||t.type===tieType))
     if(matches.length!==1||sources.some(k=>!(extra[k]||library.sources[k])))continue
-    reviewed.set(matches[0],{id:'tie.'+from+'.'+to,from,to,kind,status,statement,sources})
+    reviewed.set(matches[0],{id:'tie.'+from+'.'+to+(tieType?'.'+tieType.toLowerCase().replace(/[^a-z0-9]+/g,'-'):''),from,to,kind,status,statement,sources})
   }
   function note(tie) {
     const edge=reviewed.get(tie)

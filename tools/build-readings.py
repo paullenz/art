@@ -48,7 +48,7 @@ with sync_playwright() as pw:
     page.wait_for_load_state('networkidle')
     assert not errors,errors
     browser.close()
-assert len(chapters)==142 and len(index)==401
+assert len(chapters)==143 and len(index)==405
 created=[]
 def output(kind,content,extension='json'):
     text=content if extension=='js' else json.dumps(content,ensure_ascii=False,separators=(',',':'))+'\n'
