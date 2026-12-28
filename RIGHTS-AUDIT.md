@@ -186,3 +186,6 @@ Wikimedia Commons public-domain reproductions of paintings. 161_1 [Magi](https:/
 
 ### P1600-Q13e · Évora
 163_1 [Two friars](https://commons.wikimedia.org/?curid=61574816), Sailko [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), resized. Follow MNAA 293 Pint for the second subject, Anthony, despite the filename. 163_2 [Entombment](https://commons.wikimedia.org/?curid=23338577) MNAA 98 Pint via MatrizNet, public domain. Both 500 px Wikimedia Commons versions inspected. Keep credit and exact source filename.
+
+### P1600-Q14a · Pierre Lescot and the changing design of the Louvre
+[164_1](https://commons.wikimedia.org/?curid=125054) Beckstet · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [164_2](https://commons.wikimedia.org/?curid=19095899) Vania Teofilo · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Both Wikimedia Commons photographs inspected at 960 px. CC BY-SA 3.0 retained on resizes, including the migration option for the front. Compared with Louvre dossier and building chronology. Views of surviving fabric with subsequent changes.
