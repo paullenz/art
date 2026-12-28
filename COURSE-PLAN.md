@@ -32,6 +32,12 @@ Resume Q15 only after both ledgers record verified R5 and R6 completion with no 
 
 ### ACTIVE CLAIM · manual-181119-eaf4 · UTC start 2026-12-28T18:11:19Z · R6d comparison · base 9451112
 
+### R6f feature verified · 28 December 2026 · R6g next
+
+- 6fc4c90 · [Explore from Masaccio](https://paullenz.github.io/art/#connections/a10) or [Christus](https://paullenz.github.io/art/#connections/a48). Keyboard links, accessible list, relationship and evidence selectors. Nine reviewed cases among 162 early relationships. The remaining 153 are searchable without an invented classification. All 228 original connections across the site remain accessible. Further evidence work can extend the reviewed set.
+- [Evidence table](records/connections.js) includes Gordon on Donatello witnessing a payment, Padua as possible access, Giotto as inferred precedent, contrasting accounts of the Trinity perspective, disputed training, family evidence, two visual analogies and a teaching comparison. No numerical confidence scores. R6f-35 now discusses the actual rock ledges in 16_2 and 18_8. R6f-89 now opens the Louvre lender 50_2 beside the Met goldsmith 48_1. Inspected local pictures against collection descriptions. No new image uses.
+- Local and live Chromium 320/390/1280 passed filter counts, search, reset, keyboard navigation, Back, both corrected pairs from profiles, Week 14 notes and export, overflow and noindex. Next R6g. Snapshot at 6fc4c90 for parity before migration. R5 and R6a–f feature checks complete. Q15 held.
+
 ### R6e complete · 28 December 2026 · R6f next
 
 - 7d389cd · [Mirrors and spectatorship](https://paullenz.github.io/art/#mirrors/ideas). Eight linked stops across the two views of NG186, the goldsmith’s shop, two comparisons, t14, a48 and Week 14. Reasons distinguish visible figures from proposed identities and analogies from influence. Existing pages link back to the route and its starting point. No change to notes or the assigned exercise.
