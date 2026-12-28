@@ -24,7 +24,11 @@
  [['Apostle or Saint',1525,'1520s','Carved, painted and gilded walnut · 103 × 37 cm','The Met, New York · 2017.141','729911',[446,624],null,'Three finished sides suggest a corner. The place of origin and the subject are unknown.',apost[1],'The Metropolitan Museum of Art, New York · Gift of Fabrizio Moretti, in honor of Luke Syson, 2017 · 2017.141'],
  ['The Sacrifice of Isaac',1529,'About 1526–32 · San Benito el Real','Painted and gilded wood · 89 × 46 × 32 cm','Museo Nacional de Escultura, Valladolid · CE0271/013','isaB',[500,750],'Alonso_Berruguete_-_Sacrificio_de_Isaac.jpg','Designed for a niche in the second tier. The Spanish museum gives the dates used here. Washington allows until 1533. The commission employed a substantial workshop.',isa[1],'Dorieo · Museo Nacional de Escultura via Wikimedia Commons · resized|by-sa/3.0'],
  ['The Adoration of the Magi',1529,'1526–32 · San Benito el Real','Wood relief with colour and gilding · 133 × 106 × 40 cm','Museo Nacional de Escultura, Valladolid · CE0271/006','magB',[500,614],'Berruguete_-_Adoración_-_20140705.jpg','Part of the high altarpiece. Distinguish the smaller, later Adoration made for a private chapel.',mag[1],'Luis Fernández García · Museo Nacional de Escultura via Wikimedia Commons · resized|by-sa/3.0']],
- [bg,apost,isa,mag,sm],
+ [bg,apost,isa,mag,sm,
+ ['PARES · Alonso de Berruguete, family and offices, authority record 64389','https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/64389'],
+ ['Archivo de la Real Chancillería de Valladolid · El escribano, delegation and transfer','https://www.cultura.gob.es/gl/cultura/areas/archivos/mc/archivos/acv/actividades/doc-destacados/alonso-berruguete/alonso-berruguete-escribano.html'],
+ ['PARES · Register of instruments before Antonio Quintano, record 12738467','https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12738467'],
+ ['Flemish Art in Spain · Toledo, division of the upper stalls and the Latin inscription','https://www.flemishartinspain.com/en/work/451']],
  ['One of the most useful things we know about this man is how many sides he has. Three were finished. Try finding a place in a church where three would be enough.','Start with the distance from a raised hand to the nearest wall.','A painter comes back from Italy and finds a living in the space behind a Spanish altar.'],
  `#An education in two directions
 !156_1
@@ -37,12 +41,35 @@ Look at the dark designs near the old man’s shins. At the top of a ridge a pat
 Around 1506, still in his teens, Alonso left for Italy. His presence in Rome, his encounter with Michelangelo and his subsequent activity in Florence place him among people for whom the relation between drawing and sculpture was a live professional question. He made a name there as a painter. The Salome reproduced in the Washington exhibition materials belongs to the last part of his Italian stay.
 ^cat156_0
 The word Mannerism comes easily to a historian looking back at those elegant distortions. From the young man’s point of view the urgent question may have been which of his accomplishments would earn him a living. When he returned in 1518 it was as a painter that he found employment with Charles I at Zaragoza. In Valladolid he turned to an enterprise that could occupy a team of people for years.
+#A second profession in Valladolid
+For nearly all the years in which Berruguete was making his reputation as a sculptor he had another, quite specific occupation. On 20 October 1523 he became a clerk in the criminal division of the royal court at Valladolid. The appointment rewarded service to the crown. The archive of the court gives the end of his tenure as 24 March 1554. It would be difficult to find room alongside those dates for the high altarpiece of San Benito, let alone for much travelling between Castile’s churches.
+^cat156_6
+The difficulty was real enough for Alonso to refer to it himself. The archivists point to his statements about the incompatibility of his work as an artist with the demands of the post. Other officers did the business and he received fees. One can find his name in the description of a register of instruments drawn up before Antonio Quintano. The man who gave the office its name and the man before whom you actually appeared might be two quite different people.
+^cat156_6
+^cat156_7
+In 1553 he sold the office to Sebastián Laso for five thousand ducats. The date of the sale and the formal end of his tenure fall in different years. It is tempting to treat the sum as a measure of what an exceptionally successful carver could hope to put by. What it measures much more directly is the value another man placed on the right to an income from the business of the court. A history assembled solely from payments by churches would miss one of the most valuable assets of this particular household.
+^cat156_6
+His parents were Pedro Berruguete and Elvira González. In 1526, the year of the San Benito commission, Alonso married Juana de Pereda Sarmiento, from a merchant family of Medina de Rioseco. Among their children the Spanish archives name Isabel and Juana. We know too little here to say what part his wife played in negotiating credit for a workshop with bills for timber and wages to meet. Her family circumstances make it worth asking. They do not give us the answer.
+^cat156_5
+There is a warning attached to the biographical record. The heading in the Spanish archive suggests a birth around 1486. Its descriptive text gives a much earlier year, 1460, difficult to reconcile with the generation of his father or with the account of Alonso’s youth in the Washington exhibition. The date around 1488 used here follows Washington. No exact year is needed to recognise how young the visitor to Italy was in relation to the masters whose work he studied.
+^cat156_0
+^cat156_5
 #A building behind the altar
 ~156_2/156_3
 A retablo can be thought of as a second façade inside a church. An order of supports divides it into bays. Horizontal courses make floors on which figures can stand. A projecting ledge gives a spectator some way below an excellent view of its underside and a very poor view of anything set too far back on top. A drawing that looks perfectly legible spread out on a table has to survive that change of angle.
 In 1526 the Benedictines entrusted Berruguete with the high altarpiece of San Benito el Real in Valladolid. The Museo Nacional de Escultura places the sacrifice in a niche on the second tier. Hold the picture above your eyes. The projecting knee and the underside of Abraham’s beard become important pieces of evidence about where his head is going. A spectator looking up at the father would find him looking further up still.
 ^cat156_2
 The two objects here are remarkably different solutions to a problem of depth. The two struggling people take up thirty-two centimetres from front to back. For all the people in the Adoration, the shell over them and the rocky foreground the workshop needed only another eight. What would count as a deep relief in one account of sculpture seems almost extravagantly thrifty beside a group in the round.
+^cat156_3
+#A sacrifice seen from below
+From the front of the group a broad band of gold passes over Abraham’s shoulder. Follow it until it crosses the body. A second band comes up to meet it so tightly that it seems for an instant to hold him together. Above the crossing his breast is bare. Below it the back of the boy comes forward into the light. A sculptor content to describe two naked bodies would have had a much harder time keeping them distinct for a spectator looking up from the church.
+^cat156_2
+One of the most disturbing things about the arrangement is the small distance between the two heads measured horizontally. The father could almost be looking down into his son’s face. Instead the direction of his appeal carries our eyes up out of the niche. Below, Isaac has turned far enough for us to see his mouth in profile. The act of looking for an answer elsewhere has made it possible for Abraham to miss an expression which the spectator can hardly avoid.
+^cat156_2
+^cat156_4
+It is worth comparing the child on the Virgin’s knees in the Adoration. An adult arm comes round the small body from behind. A leg is left to hang, the foot exposed almost level with the head of the kneeling visitor. There is nothing to prevent an interchange of looks here. Yet the man has to bring his entire body down to the level at which it can take place. In both carvings the determination of the height at which a child is to be seen governs the posture of a grown man.
+^cat156_3
+A shallow canopy opens over the visitors like the ribs of a great shell. Beneath it a man at the right seems to have to throw back his head to see the underside. Drop a line from the centre of that fan. It runs close to the Virgin’s head before reaching the crowded passage in front of her knees. The splendour overhead has an unexpectedly practical effect. It tells us how much room there is for all these arrivals before we start trying to count the figures.
 ^cat156_3
 #How many hands made a hand?
 The museum records the participation of a large workshop. A name attached to the commission can identify the person who assumed responsibility for the result. It leaves us to find out who decided on the thrust of a particular knee, who cut the channel between two toes and who put the final colour across the joint.
@@ -53,6 +80,10 @@ Start again with the Adoration. A man at the front leans so far down that his ha
 #A different audience in Toledo
 Cardinal Juan Pardo de Tavera gave Berruguete work in Toledo. There the seats of the cathedral choir brought carved relief into close proximity to the backs of actual people. High above them the Transfiguration presented the opposite difficulty, an alabaster group to be read across a great interval of air. The Washington exhibition used film to show the parts of this commission that could not travel.
 ^cat156_0
+In the choir the arrangement of the contract made it possible for the occupants to compare two makers at almost every service. Felipe Bigarny had responsibility for the Gospel side and Berruguete for the facing range. The programme is credited to a canon, López de Ayala. Comparison here starts with agreements. Both sculptors had to accept the demands of the same building and the same body of clergy. How much more striking a small difference in the projection of a knee might become when the intervals between seats had already been decided.
+^cat156_8
+A commemorative inscription goes so far as to anticipate disagreement among the people who would judge the work. It makes the competition between two artists a pleasure to be prolonged by successive audiences. Yet the history of the most prestigious seat in the choir complicates that beautifully balanced arrangement. Bigarny died before completing the archbishop’s chair and Berruguete finished it. Even in a place where the names of the two masters are publicly attached to opposite sides, the cathedral had to be able to call on one man to take up the other’s responsibilities.
+^cat156_8
 Berruguete was at work on Tavera’s marble tomb when he died in Toledo in 1561. To call him a woodcarver would make a strange ending to a career that began with painting and ended in marble. One continuity is his attention to the way bodies occupy an allotted space. The anonymous man in New York has lost that space. His raised hand and the turn of his torso still give us instruments with which to search for it.
 ^cat156_1`.split('\n'),['t23','t28'],['The moment of reprieve','Compare the old man’s reach with Abraham’s grip in Brunelleschi’s relief. Where would an intervening arm have to enter the space?','7_4'])
  A[156].reference=apost[1]
