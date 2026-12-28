@@ -17,6 +17,9 @@ const archiveRevisions={
 }
 function archiveEntry(w,a){
  const row={...w,...archiveRevisions[w.id],artist:a.title,aid:a.id}
+ // Qualify the photograph, independently of the artist or depicted object.
+ if(w.file==='Medicibib.jpg')row.by='Richardfabi~commonswiki (photographer by own account in upload history, assumed in Commons metadata)'
+ if(w.file==='Taddei Tondo.JPG')row.by='Ham II (presumed photographer) · background removed by PawełMM'
  const modern=/P\.1947\.Lf\.41\b/i.test(w.file)
  if(modern||/\bcopy after\b/i.test(w.file)){
    row.qualified=true

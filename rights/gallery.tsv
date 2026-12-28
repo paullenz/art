@@ -36,7 +36,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 7_1	https://commons.wikimedia.org/?curid=73169115	CC BY 2.0	CC BY 2.0	local		
 7_6	https://commons.wikimedia.org/?curid=132174983	CC BY-SA 4.0	CC BY-SA 4.0	local		explicit request
 7_4	https://commons.wikimedia.org/?curid=131673444	CC BY-SA 4.0	CC BY-SA 4.0	local		explicit request
-8_4	https://commons.wikimedia.org/?curid=871658	CC BY-SA 2.5	CC BY-SA 2.5	local		assumed
+8_4	https://commons.wikimedia.org/?curid=871658	CC BY-SA 2.5	CC BY-SA 2.5	local		assumed in metadata · Thermos self-credit in original upload, perspective and crop by JoJan
 8_5	https://commons.wikimedia.org/?curid=6951282	CC BY 2.5	CC BY 2.5	local		explicit request
 8_7	https://commons.wikimedia.org/?curid=15311833	CC BY 2.5	CC BY 2.5	local		explicit request
 9_1	https://commons.wikimedia.org/?curid=4854705	CC BY-SA 2.0	CC BY-SA 2.0	local		
@@ -208,7 +208,7 @@ record	evidence	source_label	site_label	use	notice	credit_check
 73_1	https://commons.wikimedia.org/?curid=15883827	Public domain	Public domain	local		
 74_1	https://commons.wikimedia.org/?curid=61335870	Public domain	Public domain	local		
 79_1	https://commons.wikimedia.org/?curid=35936297	CC BY-SA 4.0	CC BY-SA 4.0	local		
-79_2	https://commons.wikimedia.org/?curid=377572	Public domain	Public domain	local		assumed
+79_2	https://commons.wikimedia.org/?curid=377572	Public domain	Public domain	local		assumed in metadata · JoJan self-credit in original upload
 80_1	https://commons.wikimedia.org/?curid=90313346	CC BY 3.0	CC BY 3.0	local		
 81_1	https://commons.wikimedia.org/?curid=134533784	CC BY 3.0	CC BY 3.0	local		
 81_2	https://commons.wikimedia.org/?curid=134533791	CC BY 3.0	CC BY 3.0	local		

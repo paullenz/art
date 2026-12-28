@@ -98,3 +98,14 @@ Rechecked the [file description](https://commons.wikimedia.org/wiki/File:AdamEve
 ### P1600-Q08c · Jost de Negker and Hans Burgkmair
 
 Unaltered Met web images in order 143_1–3. [18.20.2](https://www.metmuseum.org/art/collection/search/430728) DP834003, Rogers Fund, 1918. [30.53.10](https://www.metmuseum.org/art/collection/search/430742) DP834005, Harris Brisbane Dick Fund, 1930. [17.50.39](https://www.metmuseum.org/art/collection/search/336201) DP834179, Purchase, Joseph Pulitzer Bequest, 1917. Each public domain, API isPublicDomain true, [CC0](https://www.metmuseum.org/hubs/open-access). Verified portraits of the two groups and the separate impression of the lovers against the object records. The collection pages identify Negker as block cutter in addition to Burgkmair. The short API artist field alone would omit the cutter.
+
+### P1600-Q08i · Upload summaries and later edits, 28 December 2026
+
+The five structured descriptions flagged above still leave authorship inferred. The earliest upload comments provide additional evidence for three. These are first-person claims, not independent authentication. Keep the original metadata and distinguish the following bylines on display.
+
+- [8_4 · file history](https://commons.wikimedia.org/wiki/File:AdamEveGhiberti.jpg#filehistory) · Thermos explicitly credits the photograph to Thermos on 17 June 2006. JoJan corrected perspective and cropped it later that day. The current 1254 × 798 proportions agree with the 960 × 611 local derivative. Credit both and retain CC BY-SA 2.5.
+- [79_2 · file history](https://commons.wikimedia.org/wiki/File:Pisa.Baptistery.pulpit01.jpg#filehistory) · JoJan reports taking the picture on 10 October in the 18 October 2005 upload. Retain the public domain dedication.
+- [a27/153 · file history](https://commons.wikimedia.org/wiki/File:Medicibib.jpg#filehistory) · Richardfabi~commonswiki describes taking the photograph and dedicates it to the public domain in the 10 May 2005 upload.
+- [a27/158 · file history](https://commons.wikimedia.org/wiki/File:Taddei_Tondo.JPG#filehistory) · Ham II’s 12 February 2007 summary names the object. Keep the photographer presumed. Credit PawełMM’s background removal on 5 June 2018. Retain CC BY-SA 2.5.
+- [a9/104 · file history](https://commons.wikimedia.org/wiki/File:Pulpito_di_Donatello_e_Michelozzo_-_Duomo_di_Prato.jpg#filehistory) · RicciSpeziari~commonswiki identifies the subject in two languages on 20 September 2008. This leaves authorship presumed. Retain CC BY-SA 3.0.
+- [29_12 · file history](https://commons.wikimedia.org/wiki/File:X-radiograph_of_The_Tempest_by_Giorgione.jpg#filehistory) · The 2016 UploadWizard line adds no plate source to the self-scan description. No change in use. Continue the comparison with the original publication. Keep Italian cultural heritage notices separate from copyright labels.

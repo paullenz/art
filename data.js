@@ -1159,7 +1159,7 @@ const [A,W,T]=[
    "year": 1452,
    "a": 8,
    "file": "AdamEveGhiberti.jpg",
-   "credit": "Thermos (assumed)|by-sa/2.5"
+   "credit": "Thermos (credited in the original upload, assumed in Commons metadata) · perspective and crop by JoJan|by-sa/2.5"
   },
   "8_5": {
    "id": "8_5",
