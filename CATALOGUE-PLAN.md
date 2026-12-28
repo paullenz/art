@@ -8,8 +8,6 @@ Paul has put expansion on hold. This order supersedes every older queue, growth 
 
 Write a sourced critical biography that stands on its own. Aim for 2,000–3,000 original prose words where evidence permits, more for major figures. Below 1,500 requires recorded evidence limits and substantive editorial review. Exclude exercises, headings, captions, references, shared essays and separate studies. Cover background, training, livelihood, turning points, patrons, collaborators, pupils and artistic development as evidence allows. Analyse two specific works where possible. Link relevant makers and context. Distinguish records, inferences, disputes and unknowns. For sparse lives use workshop evidence and attribution debates. Never invent, pad or exclude a maker. Apply this standard to future additions too.
 
-- Active claim · R4 course overview order · run manual-20261228T163820Z-573202ef · started 2026-12-28T16:38:20Z · parent 573202e
-
 ### Repair sequence and acceptance checks
 
 1. **R1 · Biographies.** Recount the existing chapters. The review at 8a04405 flagged 20 and Q14 added five. Start with Pedro Berruguete through Francisco Henriques (a159–163), then Lescot through Abraham Smith (a164–168), then a143–145 and a147–158. Check all 102 for missed short entries. Record before/after prose counts, claims checked, sources, works discussed and any justified exceptions per revision. Check the other profiles for repeated arguments and weak sourcing in R2.
@@ -31,6 +29,11 @@ Use existing Western European material from 1250–1600. Complete the following 
 7. **R6g · Migration and verification.** Migrate incrementally with a lightweight searchable index and detailed material loaded on demand. Check record parity, performance against baseline, accessibility, live routes, bookmarks, notes, export, assessments, credits and noindex on phone and desktop. Preserve later material and private coursework. Record test links, limitations, rollback steps and remaining issues.
 
 Resume Q15 only after both ledgers record verified R5 and R6 completion with no unresolved review defects. The 1600 boundary remains in force.
+
+### Course overview repair · 28 December 2026
+
+- **R4-COURSE-ORDER** · [Course overview](https://paullenz.github.io/art/#course) now starts with the Year One introduction, instructions and weeks 1–24. The Year Two list follows both Year One terms. The defect was the position of the Year Two list in the overview template. Existing course routes, lesson contents and progress keys were preserved. Change 8f5ca10.
+- **Verification** · Live Chromium at 320, 390 and 1280 px confirmed card order, the Study-to-Course link, start and resume links, Year One and Year Two completion markers, persistence after reload and a download containing notes from both years. The live HTML retains the noindex directives. The reading total remains 380,395 and the image inventory remains 340. The broader R4 audit, including term numbering, remains open.
 
 ### Repair progress · 28 December 2026 · 16:08 UTC manual run · R2/R3 in progress
 
