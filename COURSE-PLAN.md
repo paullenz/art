@@ -1,5 +1,7 @@
 # The History of Looking
 
+## Active claim · manual-2200-daf79 · 28 December 2026 22:00 UTC · base 33daa88 · Q15f chapter verification and early Italian workshop evidence
+
 ## Active priority · Connected biographies and workshop evidence · 28 December 2026
 
 ### Q15f · Masaccio and Fra Angelico commission biographies · verified group · 28 December 2026
