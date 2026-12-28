@@ -1,0 +1,69 @@
+// New readings use existing figures and leave chapter and notebook identifiers intact.
+;(()=>{
+ const extend=(id,text)=>{
+   const chapter=library.chapters[id]
+   const lines=text.trim().split('\n')
+   const keys=lines.filter(s=>s.startsWith('^')).map(s=>s.slice(1))
+   chapter.refs=[...new Set([...chapter.refs,...keys])]
+   chapter.lines.push(...lines)
+}
+ function study(label,id,heading,pair,question,refs,text){
+   const group=studyRoutes[label] ||= Object.create(null)
+   group[id]={heading,pair,refs,paragraphs:text.trim().split('\n')}
+   guidedWorks[id]={...group[id],label,group}
+   studyQuestions[id]=question
+   W[id].extra=[W[id].extra,label,heading,...group[id].paragraphs,...objectFiles[id].slice(0,4),question].join(' ')
+ }
+ const life=['Museo Thyssen-Bornemisza · Tournai, the two apprenticeships and Daniel Daret','https://www.museothyssen.org/en/collection/artists/daret-jacques']
+ const berlin=['Gemäldegalerie, Berlin · The Visitation, via Google Arts & Culture','https://artsandculture.google.com/asset/the-visitation-0000/3QHKvPKRBan6_w']
+ const madrid=['Mar Borobia, Museo Thyssen-Bornemisza · The Nativity and the account of 1651','https://www.museothyssen.org/en/collection/artists/daret-jacques/nativity']
+ const joubert=['Fabienne Joubert · Jacques Daret et Nicolas Froment, Revue de l’Art 88 (1990), opening paragraphs','https://cour-de-france.fr/art-et-culture/arts-decoratifs/etudes-modernes/article/jacques-daret-et-nicolas-froment-cartonniers-de-tapisseries?lang=fr']
+ const martens=library.sources.martensPay
+ registerArtist(144,'Jacques Daret','c. 1400/05–active in 1468','Tournai and Arras','Northern Europe','Jacques_Daret',
+ [['1418','Living in Robert Campin’s household in Tournai.'],['1432','Registered as an independent master in Tournai.'],['1433–35','Works for Jean du Clercq at Saint-Vaast in Arras.'],['1454','Decorations for the Feast of the Pheasant in Lille.'],['1468','Employed for the ducal wedding festivities in Bruges.']],
+ [['The Visitation with the abbot of Saint-Vaast',1435,'1434–35','Oil on oak · about 57 × 52 cm','Gemäldegalerie, Staatliche Museen zu Berlin','davis',[1000,1084],'Daret_Visitation.jpg','An exterior scene from the shutters at Saint-Vaast. The kneeling patron is Jean du Clercq.',berlin[1],'Jacques Daret · Gemäldegalerie, Berlin · Web Gallery of Art via Wikimedia Commons · public domain'],
+ ['The Nativity with the two midwives',1435,'About 1434–35','Oil on panel · 59.5 × 53 cm','Museo Nacional Thyssen-Bornemisza, Madrid · 124 (1935.17)','danat',[900,1028],'Jacques_Daret_-_Adoration_of_the_Child_-_WGA5933.jpg','Another exterior scene. The museum also calls it the Adoration of the Christ Child.',madrid[1],'Jacques Daret · Museo Nacional Thyssen-Bornemisza, Madrid · Web Gallery of Art via Wikimedia Commons · public domain']],
+ [life,berlin,madrid,joubert,martens],
+ ['Open the shutters of Jacques Daret’s most famous commission and every painting by which we recognise him disappears. There was still a good deal of his work to see.','Follow a painter from a sculptor’s family to the business of putting colour on other people’s carvings.','Two panels survive in Berlin, one in Madrid and one in Paris. A fifth scene owes its place here to a reader in the seventeenth century.'],
+ `#An abbot takes off his hat
+!144_1
+It is a considerable hat to have to put down in a field. Jean du Clercq has found a little piece of ground for his mitre beside the broad stream of red cloth coming downhill towards him. He has kept his staff. Take a moment to see what it would cost him to get to his feet. The point of the staff is very close to the precious object on the grass. His own black habit runs out of the picture. There is a surprisingly small interval between the end of his nose and a very fine piece of metalwork.
+An abbot could reasonably have asked to be painted in the act of receiving distinguished visitors. Here he is the one who has gone visiting. The meeting is between Mary and her older relative Elizabeth. Their hands pass very close to one another while the abbot’s hands remain occupied on his side of the scene. The little patch of grass under the mitre gives us a way of imagining how he got there and what he did on arrival.
+^cat144_1
+Jean entered the abbey of Saint-Vaast at Arras in 1391. By the time he commissioned the altarpiece for his funerary chapel he had spent more than forty years in the community. He had become abbot in 1428 and would live until 1462. A picture made in the middle of the 1430s in anticipation of his death had a long potential audience in the living man. What would he want the next abbot to remember about his tenure?
+^cat144_2
+#Growing up with a trade
+Jacques came from Tournai. His father was a sculptor. We know more about the household into which the boy moved than about his own first lessons. In 1418 he was living with the painter Robert Campin. Years later he appears as an apprentice alongside the man we know as Rogier van der Weyden. The Berlin account gives 1427 for registration, Madrid 1428. Neither date tells us when a grown man first entrusted the boy with something he was afraid of spoiling.
+^cat144_0
+^cat144_1
+When Jacques became a master in 1432 there was still another apprenticeship to undertake. The Thyssen biography records a qualification in miniature painting in 1436. Put the years of the commission in Arras between those dates. A man taking responsibility for painting the shutters of an important altar could still have the status of a learner in a neighbouring trade. It makes a difference to the sorts of people we should expect to find on the receiving end of a lesson.
+^cat144_0
+There is a further turn in the family story. Among the people taught by Jacques was his stepbrother Daniel Daret, who went on to receive commissions from Philip the Good in 1449. The two men shared a name and a connection with the Burgundian court. Beyond that, resist the attractions of a family firm until we have an address, a joint payment or some other sign of a continuing arrangement. One person can teach another very effectively how to set up in competition.
+^cat144_0
+#What the painter did when the altar was open
+~144_1/144_2
+Put the Visitation next to the Nativity. Bring in the Adoration of the Magi in Berlin and the Presentation in Paris and you have the four surviving scenes around which Daret’s reputation as a painter has been built. Even this imaginary exhibition is short of a picture. Mar Borobia draws attention to an account by Jean Collard in 1651. His description includes an Annunciation. There is a world of difference between being able to give a picture its place in a story and knowing how much space to leave for it on a shutter.
+^cat144_2
+Open the wings. The painted narratives turn away. According to the reconstruction in the Madrid catalogue twelve alabaster apostles occupied four niches, in companies of three. Their maker was Collard de Hordain. The abbot had already bought a Coronation of the Virgin from a German merchant in 1432. A central ensemble that might have looked wonderfully coherent from the chapel floor brought together the products of very different transactions.
+Daret was paid to give the apostles colour. He worked on the niches, the pieces of architecture separating them and the framework on the inside of the wings. Try specifying where the painter should stop on the figure furthest back in a group of three. A patch of unpainted stone invisible from the front might come into view as a worshipper passed the end of the altar. A deep cut between two locks of hair might already be quite dark enough without help. Can you think of an easier passage to delegate than the last half inch before painted stone gave way to painted wood?
+^cat144_2
+Fabienne Joubert’s account of the commission gives as much weight in money to the colouring of the case and sculpture together as to the painted panels. We should need to know who supplied the materials before drawing conclusions about the time Daret spent on each. But if you were reconstructing the artist’s career from the distribution of expenditure, about half the importance of this particular job would fall on work for which our four pictures give us scarcely any visual evidence.
+^cat144_3
+#Drawing for somebody else
+A commission at Saint-Vaast could take Jacques well beyond the altar. Joubert records a pattern for a hanging light fitting in the choir. Consider a problem shared with the painter of the Visitation. At what point does a fine stem, elaborately ornamented at the top, become too thin to see? In the picture he could always lighten the shaft of the staff against a dark field. For the brassworker who had to make the object there were questions of weight and balance, and an actual source of light to reckon with.
+^cat144_3
+The abbey called on his services again in 1441 and 1452. At Lille in 1454 he worked with other artists on the festivities remembered for the extravagant vows made before a pheasant. Fourteen years later he was in Bruges for the marriage of Charles the Bold and Margaret of York. One of the few occasions on which we can put a duration to his labour is a job so ephemeral that it would have been entirely successful if it looked splendid for a handful of evenings.
+^cat144_0
+^cat144_3
+Maximiliaan Martens found sixteen days for Jacques at a daily rate of twenty-seven shillings in the wedding accounts. He also found a rate of eight for an assistant named Massin de Tournai. The place name makes one want to give Massin a childhood in the same streets as his employer. Leave that as a question. Even whether Massin was there for all sixteen days needs a separate entry in the accounts. Try writing the biography of an assistant using only the occasions on which an employer’s customer had to know his name.
+^cat144_4`.split('\n'),['t58'],['A member of the household','Jacques lived with Campin’s family and trained in the workshop. Compare the space left for a kneeling visitor at Arras and in the Mérode triptych.','47_2'])
+ A[144].reference=berlin[1]
+ study('Jacques Daret · Outside the shutters','144_1','How far has the abbot walked?','47_2','Compare the edge of the black habit with the doorway beside the Mérode donors. Which barrier to entering the sacred story is easiest to cross?',[berlin,madrid],`Begin with the little bend in the path just beyond the abbot’s head. To reach the buildings in the distance a traveller would have to walk away from them for a while, round a curve, past the upright of the staff and into a narrowing strip of country behind the women. Try to keep the path in sight. Where you lose it, look for a change in the direction of a slope that would give you a pretext for letting the road disappear.
+The journey from the city is long enough to make the last few inches particularly interesting. Elizabeth’s red mantle reaches down almost to the point of the mitre. Hold a finger over the mitre and look at the red again. It makes a long triangle from the older woman’s shoulders to a point somewhere under the staff. Put the headgear back. Now there is a reason to linger here, comparing the border on the cloth with the ornament of a real office held in Arras. [1]
+Move up the shaft until its head stands out against a much darker patch of landscape. A horizontal line here would take you close to the faces of the two women. An upright piece of church furniture can claim nearly as much height in a picture as a haloed person. Its owner has had to kneel to get his head into the lower half.
+The shield on the tree offers a second means of identifying the person in black. There is no requirement that the heraldry should diminish in size as his face recedes from living memory. The commission was for the abbot’s funerary chapel. Ask which of the two likenesses, the face or the shield, would have been easier to check a century after his death. [2]`)
+ study('Jacques Daret · Outside the shutters','144_2','An arm that has to reach the ground','144_1','Compare the hand near the infant with Elizabeth’s hand near Mary’s body. What tells you that a touch has already happened or is still to come?',[madrid,life],`Look for a pair of hands on the right of the child. They hang down from the sleeves of a woman wearing a great roll of white cloth on her head. The fingers are very close to their destination. They also look oddly slack for someone about to pick up a baby. Behind her another woman has a hand high against her breast. Between the two gestures there is almost a diagram of the distance from adult chest to floor.
+The Madrid catalogue identifies the women from the story in the Gospel of Pseudo-Matthew. They are midwives who arrive after the delivery. One accepts that Mary has remained a virgin. Salome demands a physical test, loses the use of her hands and is told that contact with the child will heal her. The museum places us at the second attempt to touch. What looked like an awkward way of offering help becomes a very precise account of needing it. [1]
+Now look at Joseph. A long support runs down at a slant in front of him. Close by is a much shorter upright with a light at the end. Try to decide what the candle illuminates. Almost directly above the flame a white angel leans into the building. Higher still a shower of fine strokes descends onto the roof. Giving a source of light a visible shape and making it responsible for the brightness of the things around it are quite different operations.
+Finally follow the line of the roof to the open country on the right. A flock is scattered over the grass. How much evidence of the event in the foreground could a person standing out there have seen? The four surviving scenes belonged on the outside of the wings. A person arriving at a closed altarpiece was already being asked to consider the limits of what a witness could establish by looking. [2]`)
+})()
