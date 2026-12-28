@@ -74,6 +74,7 @@ The border poses a particular challenge. To imitate the disciplined movement of 
 The Louvre places Giotto’s Saint Francis Receiving the Stigmata on the same screen a few years later. The two painters so often made to compete for a place in a story about progress had work to do for the same community in the same stretch of architecture. That is a much more concrete relationship than the celebrated story of a first encounter between a master and a gifted boy.
 ^italy10_i0`)
 extend(10,{
+  "italy10_lorenzo": ["Metropolitan Museum of Art · Scheggia, The Triumph of Fame, both faces and measurements", "https://www.metmuseum.org/art/collection/search/436516"],
   "italy10_j10": [
     "Neville Rowley · Birth tray, Gemäldegalerie Berlin",
     "https://search.smb.museum/object/obj-863076?involved=Masaccio"
@@ -89,21 +90,19 @@ Why give a domestic event the setting of a cloister? Rowley draws attention to t
 The claim for Scheggia on the reverse rests partly on a perceived drop in quality. That judgement deserves resistance. One face had to carry a complex account of the ceremony by which the household presented itself to its neighbours. The other had to make a child and a dog interesting enough to reward someone for turning the object over. A change of register was practically written into the commission.
 Giovanni’s subsequent success with objects for domestic use makes him an attractive candidate. It also makes for a dangerous shortcut. Assign all the simpler domestic pictures to the brother with the longer career in that business and we lose the chance to discover how much of it the young Masaccio might have undertaken for himself.
 ^italy10_j10
-#The tray as a family document
-The Berlin record gives the object a diameter of 66 centimetres with its frame. That scale matters. A birth tray is intimate enough to be handled, but large enough for the arrival scene to become a small public theatre when it is shown to visitors. The procession of men and women is not only an exercise in perspective. It is an account of who could cross the threshold, who was expected to wait, and how a prosperous household wished its neighbours to remember the birth.
+#A second tray and three diameters
+To give Giovanni a fair hearing, leave the disputed child and dog for a moment. Go to the Metropolitan Museum’s record for the tray he painted to celebrate the birth of Lorenzo de’ Medici in 1449. Open the two photographs at the same size. How much of the circle has the painter been allowed to use on each face?
+The catalogue gives three answers to the innocent question of how big this object is. Across the frame it measures 92.7 centimetres. The painting of Fame occupies a circle 62.5 centimetres across. Turn the tray over and the painted field expands to 75.2 centimetres. That extra hand’s breadth gives the reverse nearly half as much surface again. The face we are accustomed to calling the back is the larger painting.
+^italy10_lorenzo
+Berlin gives a diameter of 66 centimetres for its poplar panel. If you were laying out a comparison on a screen, would you match that circle to the New York frame or to the scene inside it? The Berlin entry gives no equivalent set of three measurements. Aligning the photographs by their outer edges would answer a question about the space the trays might take up on a wall. It could badly mislead someone comparing the scale at which the brothers painted figures.
 ^italy10_j10
-#The brother behind the reverse
-The simpler reverse has often been used to make Giovanni di Ser Giovanni, called Scheggia, appear as Masaccio’s foil: one brother discovers a new pictorial world, the other supplies its domestic souvenirs. That contrast is too convenient. The Berlin attribution is a scholarly proposal, not a signature. The front and back were designed to be seen in succession, and the change from civic visitors to a child with a dog may have been part of the pleasure of turning the panel over.
-The family connection still has explanatory force. Giovanni was active in the trade in household pictures, while Masaccio’s surviving commissions are unusually concentrated in large religious projects. A difference in surviving record can therefore become a difference in imagined talent. The safer conclusion is that the tray preserves a family workshop problem in which the hand, the object and the market cannot be separated.
-^italy10_j10
-#A perspective that serves the customer
-The columns do not merely prove that the painter understood a construction system. They make the new mother’s room visible to a viewer who cannot enter it. The guest in the arcade is half on the public side of the household and half on the private side. In that passage the geometry has a social function: it lets the customer display a carefully ordered domestic world while keeping its most important event just out of reach.
-This is why the tray belongs in a biography even if the attribution of the reverse remains open. Its experiment is not detached from use. A perspective line carries a visitor towards the bed, a flag identifies Florence, and the edge of the picture holds back the bodies that would otherwise crowd the room. Masaccio’s innovation is inseparable from the commission’s modest scale and occasion.
-^italy10_j10
-#What the record cannot tell us
-The Berlin page supplies a robust object record and a persuasive account of the perspective. It does not tell us the name of the family that received the tray, the price paid, or whether Masaccio painted every part of the front. Those absences should remain visible. The temptation to turn an anonymous domestic commission into a named Medici episode would add drama but not evidence.
-The more useful inference is narrower. The tray shows a young painter working for a market that valued both novelty and recognisable social ritual. It places his perspective in a room where birth, visiting and status were being negotiated. That is a different kind of evidence from the Brancacci frescoes, but it makes the same question unavoidable: who was looking, and what did the commission ask them to see?
-^italy10_j10`)
+#What the knights are promising
+Look first at the men’s hands. A succession of arms reaches up towards Fame. Imagine the same knights with their hands on their reins. We should still have a splendid gathering of horsemen, but the gathering would have lost its purpose. The men have come to pledge themselves. Fame has a sword and a winged Cupid at her disposal. Which of the two will earn the child a place in the world?
+On the wider field behind them Giovanni had a different problem. He had to make two families legible. Find the paired coats of arms near the upper edge, then move down to the ring and the three feathers. The arms bring the Tornabuoni and Medici together. The device belongs specifically to the child’s father, Piero. On one side a crowd agrees on a single object of allegiance. On the other a marriage between two houses leaves considerably more room for one partner’s emblem.
+^italy10_lorenzo
+Lorenzo kept the tray in his private rooms. Try looking at it once as a present for a newborn boy and again as a possession of the grown man. Fame has meanwhile acquired a past against which her promise can be measured. The object could do that work long after the occasion for giving it had passed.
+More than twenty years separate Lorenzo’s birth from Masaccio’s death. The younger brother had a career of his own in which to learn what a powerful household wanted to see. His solution in 1449 gives us an excellent reason to take the design of a reverse seriously. It gives us very little purchase on who painted a particular dog in the early 1420s.
+^italy10_lorenzo`)
 extend(8,{
   "italy10_m8": [
     "Opera del Duomo · Assumption of the Virgin, rose window",
@@ -217,6 +216,9 @@ The finished bust once had colour. Washington also allows for the possibility of
 On 26 April 1478 Giuliano was murdered during Mass in Florence Cathedral. It is almost impossible to put that knowledge aside when looking at the exposed young face above the elaborate protection. Yet the possibility that the portrait celebrated his coming of age deserves to be kept alive. The man who commemorated the family’s dead had also found a way of showing how much it expected of the living.
 ^italy10_i23`)
 extend(11,{
+  "italy10_u11": ["Uffizi · Glorification of Mary and its predella", "https://www.uffizi.it/en/artworks/angelico-glorification"],
+  "italy10_u11b": ["Uffizi · The reunion of the panels and the transfer of the Thebaid", "https://www.uffizi.it/en/news/the-glorification-of-the-virgin-by-fra-angelico"],
+  "italy10_desert": ["Uffizi · Thebaid, on loan to San Marco", "https://www.uffizi.it/en/artworks/thebaid"],
   "italy10_k11": [
     "Opificio delle Pietre Dure · Il Tabernacolo dei Linaioli restaurato",
     "https://opificiodellepietredure.cultura.gov.it/pubblicazioni/il-tabernacolo-dei-linaioli-del-beato-angelico-restaurato/"
@@ -243,24 +245,27 @@ The guild register places the painting between 1433 and 1435. The marble itself 
 #Payment in wheat
 The accounts of another Florentine undertaking offer a glimpse of the practical value of a friar’s earnings. For the Lamentation painted for Santa Maria della Croce al Tempio, dated between 1436 and 1441, part of the payment took the form of sixty staia of wheat. The measure belongs as properly in a biography of Angelico as the dimensions of the tabernacle. An artist living in a religious community could earn something that his brothers would quite literally consume. We know the quantity more securely than we know how the convent distributed it.
 ^italy10_l11
-#A guild frame larger than the panel
-The Tabernacle of the Linen Weavers was not a private image made for a friar’s cell. Its commission came from a Florentine guild and its frame had to announce the guild’s resources before a visitor reached the painted surface. The surviving restoration record distinguishes the structure, the gilded ground and the layers of paint; it is a reminder that Angelico’s work depended on carpenters, gilders and metalworkers as well as on the painter’s brush.
-^italy10_k11
-The guild’s choice also places Angelico between devotion and display. A tabernacle could organise prayer, but it could equally make a trade visible in a public building. The linen workers were asking for an image whose softness and brilliance could stand for their material while remaining legible as a corporate gift. That is a commission in which theology, surface and professional identity meet.
-^italy10_j11
-#A friar’s workshop
-Angelico’s entry into the Dominican community did not end the practical problems of painting. It changed the people around him. The San Marco complex was founded in 1436 and its decoration involved an institution, an architect and a workshop rather than an isolated genius. Later rooms preserve the atmosphere in which a friar could paint for communal use while assistants, carpenters and conservators made the work possible.
-^italy10_j11
-When we describe an Annunciation as Angelico’s, we should distinguish the conception visible in the arrangement from the execution of every passage. The sources establish a leading hand and a working environment; they do not license us to assign each brushstroke. That distinction becomes especially important in a convent where repeated images could serve many cells and where the same visual solution might be adapted for different viewers.
-^italy10_j11
+#A name sewn into the picture
+In a crowd of more than forty saints, how would a painter let a visitor know which one had a particular claim on the building? Try to find Giles in the Glorification of Mary before reading the Uffizi description. A bishop can be recognised by his dress. Recognising one particular bishop among the many who had become saints presents a much harder problem.
+Start low on the left with Jerome in his cardinal’s clothes. Pass the black and white habit of Dominic and look closely at the bishop’s collar. Angelico has put the name there in gold. The letters do two jobs. From a distance they enrich a piece of ecclesiastical dress. To a reader who can come close enough they give the painting an address.
+^italy10_u11
+The panel stood on an altar in the screen dividing the hospital church of Santa Maria Nuova in Florence. The church was dedicated to Giles. A visitor to the hospital could have supplied the name before making out a single letter. In a gallery the order of discovery can run the other way. A few marks on a collar lead us out of the painted assembly and back into a building.
+Now cross to Lucy on the right. She has brought her lamp. Compare the two devices as solutions to a practical difficulty in a painter’s shop. An assistant asked to preserve the identity of Lucy in a smaller version might keep the lamp and simplify the folds of her blue dress. What happens to Giles if the lettering becomes too small to read? A commission to reduce a design could require someone to rethink how it conveyed information. This is an experiment in looking. We have no instructions here for such a copy.
+^italy10_u11
 #A crown with a question inside
 The Uffizi’s Glorification of Mary is dated 1431–35 and preserves a rare variation on the Coronation: Christ is about to add a precious stone rather than simply place a crown. The difference is small enough to disappear in a quick reproduction. It changes the action, however. The painting asks us to watch an object being made more valuable, not merely to witness a ceremony already complete.
 ^italy10_u11
 The Uffizi connects the detail with Bridget of Sweden’s visions, but marks the connection as probable. That wording is useful. A Dominican painter could draw on a text or devotional tradition without giving us a direct statement of intention. The jewels are evidence of a theological imagination at work; the specific route by which the idea reached Angelico remains an inference.
 ^italy10_u11
+#What the hospital lost
+There were once two more scenes below the assembly. In the low strip known as the predella, Mary married and her life on earth ended. Read those events from left to right and then raise your eyes. The movement upwards takes you from a funeral to the same woman alive, seated beside her son. A visitor who saw the upper panel by itself had to supply the funeral from memory.
+The lower scenes were detached in the second half of the sixteenth century, possibly during alterations to the church. They turn up in a Medici inventory by 1629. The great gathering above them stayed at the hospital until 1825. For nearly two centuries we can therefore follow the parts of a single commission through different kinds of record. A search confined to the possessions of the Medici would recover the beginning and end of Mary’s earthly story and lose the very picture that gave the sequence its point.
+^italy10_u11
+After the Second World War the lower panels went to San Marco and the upper one to the Uffizi. Their reunion in 2024 restored a direction of looking. It could hardly restore the position of a person approaching the hospital screen. Try the sequence once more, this time beginning with the tiny stone above Mary’s head. How much further does Christ’s hand seem from the funeral when you have to travel down through all those faces to reach it?
+^italy10_u11b
 #An attribution that changed rooms
 The Thebaid now shown with Angelico’s works at San Marco carries a different kind of history. The Uffizi records that it entered the collection attributed to Gherardo Starnina, was associated with Angelico’s early career by Roberto Longhi in 1940 and only gained wider acceptance later. The painting’s move through attributions is part of its biography, not an embarrassment to hide.
 ^italy10_u11b
 A landscape crowded with monks, animals and small acts of care can look like a catalogue of Angelico’s interests. It is safer to say that the panel fits a Florentine taste for images of monastic life and that its attribution has been debated. The open question changes how we use it: as evidence of the painter’s range only with a qualification, and as evidence of the period’s appetite for contemplative narrative with much greater confidence.
-^italy10_u11b`)
+^italy10_desert`)
 })()
