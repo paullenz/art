@@ -88,6 +88,21 @@ Why give a domestic event the setting of a cloister? Rowley draws attention to t
 ^italy10_j10
 The claim for Scheggia on the reverse rests partly on a perceived drop in quality. That judgement deserves resistance. One face had to carry a complex account of the ceremony by which the household presented itself to its neighbours. The other had to make a child and a dog interesting enough to reward someone for turning the object over. A change of register was practically written into the commission.
 Giovanni’s subsequent success with objects for domestic use makes him an attractive candidate. It also makes for a dangerous shortcut. Assign all the simpler domestic pictures to the brother with the longer career in that business and we lose the chance to discover how much of it the young Masaccio might have undertaken for himself.
+^italy10_j10
+#The tray as a family document
+The Berlin record gives the object a diameter of 66 centimetres with its frame. That scale matters. A birth tray is intimate enough to be handled, but large enough for the arrival scene to become a small public theatre when it is shown to visitors. The procession of men and women is not only an exercise in perspective. It is an account of who could cross the threshold, who was expected to wait, and how a prosperous household wished its neighbours to remember the birth.
+^italy10_j10
+#The brother behind the reverse
+The simpler reverse has often been used to make Giovanni di Ser Giovanni, called Scheggia, appear as Masaccio’s foil: one brother discovers a new pictorial world, the other supplies its domestic souvenirs. That contrast is too convenient. The Berlin attribution is a scholarly proposal, not a signature. The front and back were designed to be seen in succession, and the change from civic visitors to a child with a dog may have been part of the pleasure of turning the panel over.
+The family connection still has explanatory force. Giovanni was active in the trade in household pictures, while Masaccio’s surviving commissions are unusually concentrated in large religious projects. A difference in surviving record can therefore become a difference in imagined talent. The safer conclusion is that the tray preserves a family workshop problem in which the hand, the object and the market cannot be separated.
+^italy10_j10
+#A perspective that serves the customer
+The columns do not merely prove that the painter understood a construction system. They make the new mother’s room visible to a viewer who cannot enter it. The guest in the arcade is half on the public side of the household and half on the private side. In that passage the geometry has a social function: it lets the customer display a carefully ordered domestic world while keeping its most important event just out of reach.
+This is why the tray belongs in a biography even if the attribution of the reverse remains open. Its experiment is not detached from use. A perspective line carries a visitor towards the bed, a flag identifies Florence, and the edge of the picture holds back the bodies that would otherwise crowd the room. Masaccio’s innovation is inseparable from the commission’s modest scale and occasion.
+^italy10_j10
+#What the record cannot tell us
+The Berlin page supplies a robust object record and a persuasive account of the perspective. It does not tell us the name of the family that received the tray, the price paid, or whether Masaccio painted every part of the front. Those absences should remain visible. The temptation to turn an anonymous domestic commission into a named Medici episode would add drama but not evidence.
+The more useful inference is narrower. The tray shows a young painter working for a market that valued both novelty and recognisable social ritual. It places his perspective in a room where birth, visiting and status were being negotiated. That is a different kind of evidence from the Brancacci frescoes, but it makes the same question unavoidable: who was looking, and what did the commission ask them to see?
 ^italy10_j10`)
 extend(8,{
   "italy10_m8": [
@@ -227,5 +242,25 @@ The guild register places the painting between 1433 and 1435. The marble itself 
 ^italy10_j11
 #Payment in wheat
 The accounts of another Florentine undertaking offer a glimpse of the practical value of a friar’s earnings. For the Lamentation painted for Santa Maria della Croce al Tempio, dated between 1436 and 1441, part of the payment took the form of sixty staia of wheat. The measure belongs as properly in a biography of Angelico as the dimensions of the tabernacle. An artist living in a religious community could earn something that his brothers would quite literally consume. We know the quantity more securely than we know how the convent distributed it.
-^italy10_l11`)
+^italy10_l11
+#A guild frame larger than the panel
+The Tabernacle of the Linen Weavers was not a private image made for a friar’s cell. Its commission came from a Florentine guild and its frame had to announce the guild’s resources before a visitor reached the painted surface. The surviving restoration record distinguishes the structure, the gilded ground and the layers of paint; it is a reminder that Angelico’s work depended on carpenters, gilders and metalworkers as well as on the painter’s brush.
+^italy10_k11
+The guild’s choice also places Angelico between devotion and display. A tabernacle could organise prayer, but it could equally make a trade visible in a public building. The linen workers were asking for an image whose softness and brilliance could stand for their material while remaining legible as a corporate gift. That is a commission in which theology, surface and professional identity meet.
+^italy10_j11
+#A friar’s workshop
+Angelico’s entry into the Dominican community did not end the practical problems of painting. It changed the people around him. The San Marco complex was founded in 1436 and its decoration involved an institution, an architect and a workshop rather than an isolated genius. Later rooms preserve the atmosphere in which a friar could paint for communal use while assistants, carpenters and conservators made the work possible.
+^italy10_j11
+When we describe an Annunciation as Angelico’s, we should distinguish the conception visible in the arrangement from the execution of every passage. The sources establish a leading hand and a working environment; they do not license us to assign each brushstroke. That distinction becomes especially important in a convent where repeated images could serve many cells and where the same visual solution might be adapted for different viewers.
+^italy10_j11
+#A crown with a question inside
+The Uffizi’s Glorification of Mary is dated 1431–35 and preserves a rare variation on the Coronation: Christ is about to add a precious stone rather than simply place a crown. The difference is small enough to disappear in a quick reproduction. It changes the action, however. The painting asks us to watch an object being made more valuable, not merely to witness a ceremony already complete.
+^italy10_u11
+The Uffizi connects the detail with Bridget of Sweden’s visions, but marks the connection as probable. That wording is useful. A Dominican painter could draw on a text or devotional tradition without giving us a direct statement of intention. The jewels are evidence of a theological imagination at work; the specific route by which the idea reached Angelico remains an inference.
+^italy10_u11
+#An attribution that changed rooms
+The Thebaid now shown with Angelico’s works at San Marco carries a different kind of history. The Uffizi records that it entered the collection attributed to Gherardo Starnina, was associated with Angelico’s early career by Roberto Longhi in 1940 and only gained wider acceptance later. The painting’s move through attributions is part of its biography, not an embarrassment to hide.
+^italy10_u11b
+A landscape crowded with monks, animals and small acts of care can look like a catalogue of Angelico’s interests. It is safer to say that the panel fits a Florentine taste for images of monastic life and that its attribution has been debated. The open question changes how we use it: as evidence of the painter’s range only with a qualification, and as evidence of the period’s appetite for contemplative narrative with much greater confidence.
+^italy10_u11b`)
 })()
