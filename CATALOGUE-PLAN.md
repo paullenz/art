@@ -32,6 +32,11 @@ Resume Q15 only after both ledgers record verified R5 and R6 completion with no 
 
 ### ACTIVE CLAIM · manual-174835-eaf4 · UTC start 2026-12-28T17:48:35Z · R5 reconciliation and R2/R4 access · base 7627134
 
+### R6b · Version 1 contract · 28 December 2026
+
+- [Shared records](records/README.md) after R6a 4c423e5. Six arrays separate entities, claims, sources, images, relationships and teaching. Explicit assessments for dates, attribution, sitters and patronage. Typed links, version and rights checks. The [Node tests](tools/test-records.cjs) passed a valid dataset, the review list and all 21 deliberate failures. No runtime switch or reading changes at this stage.
+- **Next** · R6c apply the contract to existing NG186 views and verify projection, evidence and navigation. R6d–g and Q15 deferred.
+
 ### R6a complete · 28 December 2026
 
 - [Architecture audit](R6-ARCHITECTURE.md) after R5 closure 3b859aa. Four live Chromium home loads, 390 and 1280 px. 2,572,337 and 3,472,463 transferred bytes. All 108 scripts loaded at both widths. Measured the image difference, script dependencies, URL reuse, identifiers, cross-period references and three browser stores. Documented rollback and the NG186 test case. No change to reading or images.
