@@ -712,6 +712,12 @@ const studies={
  ]
 }
 Object.assign(library.sources,{
+ r5Cross:["Susie Nash · The Great Cross at Champmol, Burlington Magazine 166, 2024", "https://pure.courtauld.ac.uk/ws/portalfiles/portal/74141771/Nash_Burlington_166_October_2024.pdf#page=1"],
+ r5Tomb:["Dijon Musées · Tomb of Philip the Bold, foundation and workshop chronology","https://musees.dijon.fr/artworks/tombeau-de-philippe-le-hardi/"],
+ r5Site:["La Chartreuse, Dijon · The Well of Moses and its setting", "https://www.ch-lachartreuse-dijon-cotedor.fr/patrimoine-culture/puits-de-moise/"],
+ r5Model:["Opera del Duomo · Wooden model of the dome and two tribunes, attributed to Brunelleschi", "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-della-cupola/8638/"],
+ r5Lantern:["Opera del Duomo · Wooden lantern model, attributed to Brunelleschi", "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-della-cupola/8639/filippo-brunelleschi-modello-architettonico-della-lanterna"],
+ r5Cast:["Art Institute of Chicago · Modelling, casting, gilding and conserving the Gates of Paradise","https://archive.artic.edu/ghiberti/themes.html"],
  r5Memmi:["Treccani · Lippo Memmi, the San Gimignano Maestà","https://www.treccani.it/enciclopedia/lippo-memmi/"],
  r5Cap:["Capodimonte · Simone Martini, Louis of Toulouse and Robert of Anjou","https://capodimonte.cultura.gov.it/il-restauro-del-san-ludovico-da-tolosa-di-simone-martini-il-cantiere-didattico/"],
  r5Sim:["Treccani · Simone Martini in Avignon, documentary chronology","https://www.treccani.it/enciclopedia/simone-martini_%28Enciclopedia-dell%27-Arte-Medievale%29/"],

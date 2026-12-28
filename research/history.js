@@ -402,8 +402,8 @@ Object.assign(library.sources, {
     "https://www.uffizi.it/en/artworks/botticelli-spring"
   ],
   "t19-ref-1": [
-    "Webster Smith · On the Original Location of the Primavera, pp. 31–40, especially p. 34 (JSTOR)",
-    "https://www.jstor.org/stable/3049335"
+    "Paul Barolsky · Botticelli’s Primavera and the Poetic Imagination, pp. 5 and 30 (open PDF)",
+    "https://www.bu.edu/arion/files/2010/03/Barolsky-Botticelli.pdf"
   ],
   "t19-ref-2": [
     "Ovid · Fasti, Book V, lines 195–212",
