@@ -4,6 +4,10 @@
 
 Package 8 is complete. Package 9 has a verified first group of 25 fresh claims, IDs 501–525, with the 100-claim target still open. The next run must resume at B506–W520, then complete the remaining category quotas before Package 10. The run began at 2026-12-29T20:49:13Z from expected head bb02c924 and released this handover after saving commits.
 
+## ACTIVE · AR29 Package 9 · claims 506–550 · 29 December 2026 · manual-20261229T214553Z
+
+Started 2026-12-29T21:45:53Z from expected head 8c74b4a7. Package 9 resumes after verified claims 501–525. This group checks the next 45 propositions across biographies, objects, connections, historical essays and coursework, then records the exact continuation before Package 10.
+
 ## AR29 · Packages 6 and 7 · 29 December 2026 · released
 
 Manual run manual-20261229T202219Z, UTC start 2026-12-29T20:22:19Z. Expected-head claim 5096c3c from 56b3d8a, released here. Previous scheduled run 28860c14 started 19:47:25 UK and recorded complete 20:12:32. No overlap. Continue planning the next four unfinished packages or all remaining. Paul requested two in this block, from the initial 6–9 group.
