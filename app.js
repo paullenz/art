@@ -278,6 +278,307 @@ for(let o of topics){
 }
 
 const checkedPassages={
+ "t13": [
+  "251–255",
+  "A date borrowed from a copy",
+  "The museum in Leuven gives the Edelheere Triptych a date of 1443 in its catalogue fields and says “circa 1443” in the description. The copy tells us that Rogier’s composition was already available to another painter by about then. How much earlier could he have devised it?",
+  [
+   "https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/collection/edelheere-triptych/",
+   "M Leuven · Edelheere Triptych, S/85/V"
+  ],
+  [
+   "https://canon.codart.nl/artwork/descent-from-the-cross/",
+   "Stephan Kemperdick · Descent from the Cross"
+  ]
+ ],
+ "t14": [
+  "256–260",
+  "What was behind the red hood?",
+  "Try to draw the outline of the sitter’s hood against blue paper. The National Gallery identifies the former colour of the background and considers the black almost certainly a later addition. A change to the background alone can change how sharply the red appears to turn at the edge.",
+  [
+   "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-self-portrait",
+   "National Gallery · NG222, changes in colour"
+  ]
+ ],
+ "t16": [
+  "261–265",
+  "Where a publisher signed",
+  "Look for Casper at the lower left. The Met identifies him as both woodcutter and publisher. The book cover tells us something quite different about the sheet’s history. It gives us one place where a reader actually encountered Florian.",
+  [
+   "https://www.metmuseum.org/art/collection/search/337951",
+   "The Met · Saint Florian, signature and mounting"
+  ]
+ ],
+ "t31": [
+  "266–270",
+  "Reading a channel",
+  "A beacon on a chart and a pilot on board offered different kinds of help. Bruges paid pilots and in 1456 installed a signalling system. The guild deans had asked for better navigation in 1436. What evidence would connect a particular request to the later expenditure?",
+  [
+   "https://www.cambridge.org/core/journals/urban-history/article/so-one-would-notice-the-good-navigability-economic-decline-and-the-cartographic-conception-of-urban-space-in-late-fifteenth-and-sixteenthcentury-bruges/9F1DF5482E5B8F9E0B6190BCA4ABD27F",
+   "Dewilde and colleagues · the Zwin, notes 8 and 17"
+  ]
+ ],
+ "t59": [
+  "271–275",
+  "Counting an edition",
+  "The Library of Congress estimates about 180 copies of the Gutenberg Bible, 145 on paper. Subtracting gives a useful estimate for vellum copies. Why should the result keep the word “about”?",
+  [
+   "https://loc.gov/exhibits/bibles/interactives/gutenberg/index.html",
+   "Library of Congress · Gutenberg Bible, production"
+  ],
+  [
+   "https://www.metmuseum.org/art/collection/search/369268",
+   "The Met · German Nuremberg Chronicle, publication details"
+  ]
+ ],
+ "a147": [
+  "276–280",
+  "Two jobs in one manuscript",
+  "The British Library separates the 1517 commission to replace missing text from the work on miniatures in 1519–21. Gerard then hired a scribe himself. If a payment names a painter, how much writing might still lie behind the sum?",
+  [
+   "https://searcharchives.bl.uk/catalog/032-002025331",
+   "British Library · Add MS 34294, replacement leaves"
+  ],
+  [
+   "https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady",
+   "Polly Saltmarsh · Ghent and the court, notes 30–31"
+  ]
+ ],
+ "a148": [
+  "281–285",
+  "A painter with barley to export",
+  "The licences for 1531 and 1532 tell us what Lucas had permission to export. To calculate a profit on those 400 quarters in either year, we would first need to know how much actually left port.",
+  [
+   "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580695848",
+   "Susan Foister · Lucas Horenbout, export licences (access may vary)"
+  ],
+  [
+   "https://www.rct.uk/collection/420019/henry-fitzroy-duke-of-richmond-and-somerset-1519-1536",
+   "Royal Collection · Henry FitzRoy, titles and family"
+  ]
+ ],
+ "a149": [
+  "286–290",
+  "A gift with two recipients",
+  "John Parker and Susanna appear together in the record of royal gifts. Compare the black satin Princess Mary gave Susanna in 1544. Which record would be easier to find if you began your search with her husband’s name?",
+  [
+   "https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady",
+   "Polly Saltmarsh · New Year gifts and household service"
+  ],
+  [
+   "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580693340",
+   "Oxford Dictionary of National Biography · Gerard’s family (access may vary)"
+  ]
+ ],
+ "a151": [
+  "291–295",
+  "Counting the months",
+  "The interval between 13 November 1562 and 29 July 1569 falls short of seven years. Edward Town’s discussion starts with that awkward interval. What evidence could tell us when training began if enrolment recorded a later stage?",
+  [
+   "https://britishartstudies.ac.uk/issues/17/hilliard-and-the-painters-of-1560s-london/",
+   "Edward Town · enrolment and freedom of the company"
+  ],
+  [
+   "https://www.vam.ac.uk/articles/nicholas-hilliard-an-introduction",
+   "V&A · Exeter and the French court"
+  ]
+ ],
+ "a152": [
+  "296–300",
+  "The setting travels",
+  "Follow the path towards the figures in the garden. The Royal Collection traces the setting to a pattern book published in 1568. That link is strong enough to question the old identification of a particular English garden. The sitter remains elusive.",
+  [
+   "https://artsandculture.google.com/asset/KAHUsW9tQO3WpQ",
+   "Royal Collection · the proposed Sidney identification"
+  ],
+  [
+   "https://www.nelson-atkins.org/starr/contents/Volume-4/biographies/",
+   "Nelson-Atkins · Starr biographies, Isaac Oliver"
+  ]
+ ],
+ "12_1": [
+  "326–330",
+  "A visitor above the glass",
+  "Read the final words of the inscription before deciding whether the painter is one of the two small figures in the glass. The date is plain. The National Gallery leaves the identity of the visitors open.",
+  [
+   "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+   "National Gallery · NG186, signature and dimensions"
+  ]
+ ],
+ "17_13": [
+  "331–335",
+  "A cloak at the water’s edge",
+  "The title puts birth into our minds. Follow the woman reaching out with the flowered cloak and the event shifts forward in time. The Uffizi describes an arrival on land and leaves more than one possibility for the woman’s identity.",
+  [
+   "https://www.uffizi.it/en/artworks/birth-of-venus",
+   "Uffizi · arrival on Cyprus"
+  ]
+ ],
+ "22_10": [
+  "336–340",
+  "Two supports in one entry",
+  "The Louvre gives both the material a visitor would find today and the support the paint originally rested on. An inventory sorted by canvas alone would put this picture in surprising company. Look for “transposition” under technique.",
+  [
+   "https://collections.louvre.fr/en/ark%3A/53355/cl010062373",
+   "Louvre · INV 777, technique and dimensions"
+  ]
+ ],
+ "28_1": [
+  "341–345",
+  "A room that changed its name",
+  "Try placing the philosophers in the working library of Julius II. Then imagine them above a meeting of the papal court that later gave the room its name. Which details would each group of occupants have reason to notice?",
+  [
+   "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html",
+   "Vatican Museums · original function and later court"
+  ],
+  [
+   "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html",
+   "Vatican Museums · School of Athens"
+  ]
+ ],
+ "30_9": [
+  "346–350",
+  "Three dates in a journey",
+  "Lomazzo recorded the picture in Ferrara in 1584. It went to Rome in 1598 and the National Gallery bought it in 1826. The first date establishes where a writer placed the work. The other two identify changes in its history.",
+  [
+   "https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne",
+   "National Gallery · NG35, provenance and acquisition"
+  ]
+ ],
+ "t11": [
+  "376–380",
+  "What happened in 1952?",
+  "Santa Maria Novella dates the discovery of the skeleton to the restoration of 1952. Francesca Interguglielmi gives two dates. She places the discovery under Ugo Procacci in 1951 and the return of the fresco to its original wall in 1952. Both accounts allow us to date the reunited display.",
+  [
+   "https://www.finestresullarte.info/en/works-and-artists/a-new-painting-masaccio-s-trinity",
+   "Francesca Interguglielmi · A new painting, 5 May 2023"
+  ],
+  [
+   "https://www.smn.it/it/opere/la-trinita-del-masaccio/",
+   "Santa Maria Novella · Italian restoration account"
+  ],
+  [
+   "https://www.smn.it/en/artworks/masaccios-holy-trinity/",
+   "Santa Maria Novella · English account"
+  ]
+ ],
+ "t18": [
+  "381–385",
+  "From a relic to a procession",
+  "The Accademia gives the history of the relic in its entry for another picture in the cycle, Carpaccio’s miracle at the Rialto. Between the gift in 1369 and Bellini’s picture of 1496 lie 127 years. What did the confraternity choose to remember?",
+  [
+   "https://www.gallerieaccademia.it/opera/processione-in-piazza-san-marco/",
+   "Accademia · Processione, cat. 567"
+  ],
+  [
+   "https://www.gallerieaccademia.it/opera/miracolo-della-reliquia-della-croce-al-ponte-di-rialto/",
+   "Accademia · the relic and the confraternity"
+  ],
+  [
+   "https://smarthistory.org/renaissance-patrons/",
+   "Smarthistory · the Scuola as patron"
+  ]
+ ],
+ "t20": [
+  "386–390",
+  "How many faces?",
+  "Nine faces in seven pictures give two ways to count the material in the study by de Viguerie and colleagues. Two faces on one panel may share a history of storage and treatment. How would that affect a comparison of paint thickness?",
+  [
+   "https://onlinelibrary.wiley.com/doi/10.1002/anie.201001116",
+   "De Viguerie and colleagues · 2010 paper, DOI and publication details"
+  ],
+  [
+   "https://www.sciencedaily.com/releases/2010/07/100715090917.htm",
+   "CNRS · research summary, sample and methods"
+  ],
+  [
+   "https://www.nationalgallery.org.uk/exhibitions/past/leonardo-experience-a-masterpiece/unlocking-leonardo",
+   "National Gallery · imaging the London panel"
+  ]
+ ],
+ "t24": [
+  "391–395",
+  "Who fired the shot?",
+  "Bourbon’s death early in the assault and Cellini’s claim to have fired the shot require separate judgements. Read the qualification in the account of the white cloak. What could a witness on the wall have recognised at that distance?",
+  [
+   "https://smarthistory.org/sack-of-rome/",
+   "Smarthistory · the assault of 6 May"
+  ],
+  [
+   "https://www.vatican.va/content/benedict-xvi/en/homilies/2006/documents/hf_ben-xvi_hom_20060506_swiss-guard.html",
+   "Vatican · commemoration of the Swiss Guard, 2006"
+  ]
+ ],
+ "t28": [
+  "396–400",
+  "The dog and the missing conversation",
+  "Kaplan points out that no transcript survives of the prior’s conversation with the inquisitors. We can follow the proposal about Mary Magdalene back through Veronese’s answer. How would you cite it without putting words into the mouth of a particular judge?",
+  [
+   "https://warwick.ac.uk/fac/arts/ren/jhu/summerschool2019/reading/day_2-paul_kaplan_veronese_and_the_inquisition._the_geopolitcal_context.pdf",
+   "Paul Kaplan · PDF pp. 4 and 13"
+  ],
+  [
+   "https://history.hanover.edu/texts/trent/CT25IM.html",
+   "Council of Trent · Session XXV, unusual images"
+  ]
+ ],
+ "a156": [
+  "401–405",
+  "Who sat against the carving?",
+  "A substantial part of Berruguete’s work for Toledo Cathedral was made for the backs of choir seats. Consider how a standing procession and a seated chapter would see different amounts of that carving. The National Gallery of Art’s account identifies Tavera as a major patron.",
+  [
+   "https://www.nga.gov/press/alonso-berruguetes-expressive-renaissance-sculptures-focus-first-major-exhibition-outside-spain",
+   "National Gallery of Art · San Benito and the Toledo commissions"
+  ]
+ ],
+ "a157": [
+  "406–410",
+  "Already a master",
+  "The Washington biography records Domenikos as a master in Candia in 1566. The Athens catalogue cites a document using the title in 1563. Both dates come before his documented presence in Venice. Neither gives us the day he qualified.",
+  [
+   "https://www.nationalgallery.gr/wp-content/uploads/2021/10/theotokopoulos_both.pdf#page=8",
+   "National Gallery, Athens · exhibition catalogue, PDF p. 8"
+  ],
+  [
+   "https://www.nga.gov/artists/1356-el-greco",
+   "National Gallery of Art · Crete and Rome"
+  ]
+ ],
+ "a158": [
+  "411–415",
+  "What an allowance records",
+  "The increase in Gonçalves’s allowance in 1452 tells us something about his place at court. For a payment tied to a particular altarpiece, turn to the receipt for Sintra in 1470. It also tells us what title the painter could use by then.",
+  [
+   "https://www.infopedia.pt/artigos/%24nuno-goncalves",
+   "Porto Editora · tença and carta de quitação"
+  ]
+ ],
+ "a159": [
+  "416–420",
+  "A name that falls short",
+  "Banco de España places Berruguete in Urbino with Justus of Ghent. The Palencia dictionary gives the words Perus Spagnuolus and the date 15 April 1477. Try constructing the strongest case for the identification without quietly supplying a surname to that document.",
+  [
+   "https://coleccion.bde.es/wca/en/secciones/coleccion/artistas/pedro-berruguete-136.html",
+   "Banco de España · Urbino"
+  ],
+  [
+   "https://biografias.tellotellez.com/biografias/berruguete-pedro/",
+   "Diccionario Biográfico de la Cultura Palentina · the disputed identification"
+  ]
+ ],
+ "a160": [
+  "421–425",
+  "The dates of a commission",
+  "Juni’s will puts the commission for the Burial of Christ in place by 1540. The museum gives 1541–44 for the work. A sculptor could be bound to deliver a group before he made the first cut. Which date would you put on a label?",
+  [
+   "https://www.realacademiaconcepcion.net/index_files/publicaciones/ConocerValladolidII.pdf#page=114",
+   "M.ª Antonia Fernández del Hoyo · El escultor Juan de Juni, pp. 112–14"
+  ],
+  [
+   "https://artsandculture.google.com/asset/the-burial-of-christ-juan-de-juni/5wEXlcuoh6tZfg?hl=en",
+   "Museo Nacional de Escultura · Burial of Christ"
+  ]
+ ],
  "t1": [
   "126–130",
   "A ray changes course",

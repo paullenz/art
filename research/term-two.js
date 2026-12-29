@@ -2,6 +2,10 @@ W['20_2'].year=1480 // Approximate timeline placement within the Bruges catalogu
 W['25_7']={id:'25_7',a:25,year:1485,title:'Adoration of the Shepherds • Sassetti altarpiece',file:'Cappella_Sassetti_Adoration_of_the_Shepherds.jpg',credit:'Public-domain artwork • Wikimedia Commons',size:[1071,1059],path:'plates/25_7.jpg'}
 A[25].keys.push('25_7')
 Object.assign(foundations.sources,{
+  "ghentEars": [
+    "The conservation treatment of the Ghent Altarpiece · the earlier ears, PDF p. 4",
+    "https://visit.gent.be/sites/default/files/content/brochure/files/2020.01.27%20Restoration%20Ghent%20Altarpiece%20Synthesis.pdf#page=4"
+  ],
   "infra": [
     "Rachel Billinge and Lorne Campbell · The infrared reflectograms, National Gallery Technical Bulletin, 1995 (PDF)",
     "https://www.nationalgallery.org.uk/media/15730/billinge_campbell1995.pdf#page=6"
@@ -78,7 +82,8 @@ foundations.lessons.push(...[
   "Suppose you had devoted a chapter to the ceremonial significance of the final gesture. Would the discovery of an earlier version destroy it? Give a reason why someone particularly anxious to convey a precise meaning might revise a hand several times. Give another reason why a painter with no interest in ceremony might do exactly the same.",
   "#The animal with four ears",
   "@lamb",
-  "Find the first illustration in the conservation report. In 1951 a treatment of the area around the head exposed an earlier pair of ears while a later face remained in place. For a time a visitor could count four. Draw a rectangle round the smallest area a conservator could have treated to produce this odd result. Now enlarge the rectangle to include the entire head. What decision would the second operation have forced?",
+  "@ghentEars",
+  "Compare figure 1 of the chemical imaging report with the conservation summary on page 4. In 1951 a treatment of the area around the head exposed an earlier pair of ears while a later face remained in place. For a time a visitor could count four. Draw a rectangle round the smallest area a conservator could have treated to produce this odd result. Now enlarge the rectangle to include the entire head. What decision would the second operation have forced?",
   "Look for the distinction the researchers make between predicting a feature under the paint and verifying it during treatment. Record a prediction, the observation that checked it and one question the observation leaves open. Our whole-altarpiece reproduction is useful for locating the Lamb. Use the dated conservation photographs for the history of its face.",
   "#Two kinds of earlier",
   "In London an earlier state can belong to the making of a single picture. In Ghent a change can belong to another generation’s idea of what a finished picture ought to look like. Underneath tells you about position in a sequence. To turn that sequence into a history of people you need evidence about materials, dates or working practice.",

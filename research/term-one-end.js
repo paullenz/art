@@ -35,6 +35,10 @@ Object.assign(foundations.sources,{
     "Smarthistory · Masaccio’s Holy Trinity, conversation and transcript",
     "https://smarthistory.org/masaccio-holy-trinity/"
   ],
+  "trinityRestoration": [
+    "Francesca Interguglielmi · A new painting: Masaccio’s Trinity, Finestre sull’Arte, 5 May 2023",
+    "https://www.finestresullarte.info/en/works-and-artists/a-new-painting-masaccio-s-trinity"
+  ],
   "trinitySite": [
     "Santa Maria Novella · The history of the fresco",
     "https://www.smn.it/en/artworks/masaccios-holy-trinity/"
@@ -137,7 +141,8 @@ foundations.lessons.push(...[
   "#A spectator has died",
   "Below the donors lies a skeleton. The inscription invites the living reader to recognise a future condition in the body on the tomb. Put that address into the first person and speak it to someone standing beside you. Now try to deliver the same thought as a museum label in the third person. What happened to the distance between speaker and listener?",
   "@trinitySite",
-  "The church records the covering of the fresco in 1570 and the recovery of the skeleton in 1952. Imagine writing an account with the upper portion visible and the lower register concealed. Which parts of your argument about perspective would survive? Which claims about a visitor’s eventual destination would you have to surrender?",
+  "@trinityRestoration",
+  "Vasari’s altar covered the fresco in 1570. For the modern restoration, compare the two accounts above. Santa Maria Novella places the discovery of the skeleton in 1952. Francesca Interguglielmi dates its discovery to 1951 and the return of the upper fresco to 1952. Imagine writing an account with the upper portion visible and the lower register concealed. Which parts of your argument about perspective would survive? Which claims about a visitor’s eventual destination would you have to surrender?",
   "#Build the 1,500-word comparison",
   "Start with one shared problem. A guest in a palace and a worshipper in a church can both stop and look. Who has the power to determine where they stop? Give a provisional answer in 150 words. Devote three passages of about 350 words each to access, height and the direction of a gaze. Bring both works into each passage. Use the remaining 300 words for the strongest objection and the conclusion it forces you to draw.",
   "A useful objection would reverse the apparent contrast. The gateway can frame a sculpture as strictly as a painting. A fresco can invite movement as a visitor looks from a tomb to a vault. Find the exact point where that reversal ceases to work. Your best sentence may begin there.",

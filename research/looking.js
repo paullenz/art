@@ -5,7 +5,7 @@ Object.assign(library.chapters, {
       "#A skeleton comes back to work",
       "Vasari’s 1570 altar and Rosary altarpiece, installed under the terms of Camilla Capponi’s will, covered Masaccio’s Trinity. The Italian account of Santa Maria Novella places the upper fresco’s rediscovery and move to the inside of the façade in the nineteenth century. The English page gives the eighteenth century. The specified year of 1861 and the attribution of the operation to the restorer Gaetano Bianchi agree with the Italian chronology. The skeleton remained in the original wall under plaster.",
       "^r9TrinityItalian",
-      "The modern campaign found the skeleton in 1951 under Ugo Procacci, according to the published restoration account, and brought the two parts back together in 1952. Leonetto Tintori distinguished work done on separate patches of fresh plaster and identified later repainting. Those observations matter if using the architectural edges to recover the painter’s construction. A line recovered from a reproduction may belong to an original painted edge, a retouching or the optical distortion introduced while photographing a high wall.",
+      "The church dates the discovery of the skeleton to 1952. Francesca Interguglielmi separates the discovery under Ugo Procacci in 1951 from the return of the upper fresco to this wall in 1952. Whichever discovery date we accept, the two parts could be seen together again in 1952. Leonetto Tintori distinguished work done on separate patches of fresh plaster and identified later repainting. Those observations matter if using the architectural edges to recover the painter’s construction. A line recovered from a reproduction may belong to an original painted edge, a retouching or the optical distortion introduced while photographing a high wall.",
       "^r9TrinityRepair",
       "Try covering the bottom quarter of the picture. What remains is a convincingly deep chapel opening into a solid church wall. Now uncover the tomb. To take in the skeleton you have to look down. To see into the vault above Christ you have to look up. Somewhere between these two operations is a narrow strip of painting on which Masaccio has made provision for the whereabouts of your head.",
       "^looke10",
@@ -294,7 +294,7 @@ Object.assign(library.sources, {
     "Santa Maria Novella · The mural and its rediscovery",
     "https://www.smn.it/en/artworks/masaccios-holy-trinity/"
   ],
-  "r9TrinityRepair": ["Ilaria Baratta · Masaccio’s Trinity, nineteenth- and twentieth-century treatments", "https://www.finestresullarte.info/en/works-and-artists/a-new-painting-masaccio-s-trinity"],
+  "r9TrinityRepair": ["Francesca Interguglielmi · A new painting: Masaccio’s Trinity, Finestre sull’Arte, 5 May 2023", "https://www.finestresullarte.info/en/works-and-artists/a-new-painting-masaccio-s-trinity"],
   "looka00": [
     "Smarthistory · Stand inside Santa Maria Novella",
     "https://smarthistory.org/masaccio-holy-trinity/"

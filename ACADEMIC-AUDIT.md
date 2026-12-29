@@ -580,7 +580,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 322|T|[tie.a15.a17](https://paullenz.github.io/art/#connections/a15)|San Romano series in Palazzo Medici in 1492|r6Gordon section on 1492|Supported
 323|T|[tie.a12.a13](https://paullenz.github.io/art/#connections/a12)|Rolin kneels opposite Virgin|q3rlx description|Supported
 324|T|[tie.a18.a30](https://paullenz.github.io/art/#connections/a18)|NGA credits both Titian and Bellini|italy10_j18 accession 1942.9.1|Supported
-325|T|[tie.a149.a148](https://paullenz.github.io/art/#connections/a149)|Saltmarsh caption names Lucas on Yale miniature|cat149_0 opening caption B1974.2.59, caption only|Supported
+325|T|[tie.a149.a148](https://paullenz.github.io/art/#connections/a149)|Saltmarsh caption names Lucas on Yale miniature|cat149_0 fig. 1 B1974.2.59, caption only|Supported
 
 - [cat154_0 · www.larousse.fr](https://www.larousse.fr/encyclopedie/peinture/Fran%C3%A7ois_dit_Janet_Clouet/151625)
 - [cat168_0 · historicengland.org.uk](https://historicengland.org.uk/listing/the-list/list-entry/1015889)
@@ -666,7 +666,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 362|G|[course/12](https://paullenz.github.io/art/#course/12)|Visible to passers-by|bronze courtyard|Supported
 363|G|[course/12](https://paullenz.github.io/art/#course/12)|Inscription anticipates viewer’s death|trinitySite skeleton text|Supported
 364|T|[course/12](https://paullenz.github.io/art/#course/12)|Fresco covered 1570|trinitySite Vasari|Supported
-365|T|[course/12](https://paullenz.github.io/art/#course/12)|Skeleton recovered 1952|trinitySite restoration, compare r9TrinityRepair below|Qualified. Church groups recovery with reinstallation. Baratta separates discovery in 1951 from return in 1952
+365|T|[course/12](https://paullenz.github.io/art/#course/12)|Skeleton recovered 1952|trinitySite restoration, compare r9TrinityRepair below|Qualified. Church groups recovery with reinstallation. Interguglielmi separates discovery in 1951 from return in 1952
 366|G|[course/13](https://paullenz.github.io/art/#course/13)|Earlier ears uncovered|lamb fig.1|Supported
 367|G|[course/13](https://paullenz.github.io/art/#course/13)|Later face initially retained|lamb fig.1 comparison|Supported
 368|G|[course/13](https://paullenz.github.io/art/#course/13)|Four ears visible|lamb fig.1 caption and previous paragraph|Supported
@@ -750,7 +750,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 406|G|[a157](https://paullenz.github.io/art/#a157)|Born in 1541|cat157_0 opening|Supported
 407|G|[a157](https://paullenz.github.io/art/#a157)|In Venice by August 1568|cat157_6 PDF p.9|Supported
 408|G|[a157](https://paullenz.github.io/art/#a157)|Recorded as master by 1566|cat157_0 Candia, compare cat157_6 PDF p.8 for 1563|Supported
-409|T|[a157](https://paullenz.github.io/art/#a157)|Clovio wrote on his behalf in 1570|cat157_6 PDF pp.9–11|Supported
+409|T|[a157](https://paullenz.github.io/art/#a157)|Clovio wrote on his behalf in 1570|cat157_6 PDF p.10, 16 November|Supported
 410|T|[a157](https://paullenz.github.io/art/#a157)|Saint Luke admission as miniaturist in 1572|cat157_0 Rome|Supported
 411|G|[a158](https://paullenz.github.io/art/#a158)|Royal appointment 20 July 1450|cat158_1 first record|Supported
 412|G|[a158](https://paullenz.github.io/art/#a158)|Allowance raised 1452|cat158_1 tença|Supported
@@ -758,7 +758,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 414|T|[a158](https://paullenz.github.io/art/#a158)|Sintra receipt names him knight in 1470|cat158_1 carta de quitação|Supported
 415|T|[a158](https://paullenz.github.io/art/#a158)|Succeeded João Eanes in 1471|cat158_1 12 April|Supported
 416|G|[a159](https://paullenz.github.io/art/#a159)|Banco places Pedro with Justus in Urbino|cat159_0 1477, attribution of account only|Supported
-417|G|[a159](https://paullenz.github.io/art/#a159)|Perus document dated 15 April 1477|cat159_6 Perus Spagnuolus|Supported
+417|G|[a159](https://paullenz.github.io/art/#a159)|Perus document dated 15 April 1477|cat159_6 Perus Spagnuolus, palace residence|Supported
 418|G|[a159](https://paullenz.github.io/art/#a159)|Ceán reports work with Antonio in 1483|cat159_6 Ceán 1800|Supported
 419|T|[a159](https://paullenz.github.io/art/#a159)|1483 record no longer located|cat159_6 Toledo paragraph|Supported
 420|T|[a159](https://paullenz.github.io/art/#a159)|Marías questioned return date|cat159_6 Marías 1989|Supported
@@ -771,7 +771,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 
 - [cat156_0 · nga.gov](https://www.nga.gov/press/alonso-berruguetes-expressive-renaissance-sculptures-focus-first-major-exhibition-outside-spain)
 - [cat157_0 · nga.gov](https://www.nga.gov/artists/1356-el-greco)
-- [cat157_6 · nationalgallery.gr](https://www.nationalgallery.gr/wp-content/uploads/2021/10/theotokopoulos_both.pdf#page=90)
+- [cat157_6 · nationalgallery.gr](https://www.nationalgallery.gr/wp-content/uploads/2021/10/theotokopoulos_both.pdf#page=8)
 - [cat158_1 · infopedia.pt](https://www.infopedia.pt/artigos/%24nuno-goncalves)
 - [cat159_0 · coleccion.bde.es](https://coleccion.bde.es/wca/en/secciones/coleccion/artistas/pedro-berruguete-136.html)
 - [cat159_6 · biografias.tellotellez.com](https://biografias.tellotellez.com/biografias/berruguete-pedro/)
@@ -821,3 +821,12 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [vault · museivaticani.va](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html)
 - [sleeve · nationalgallery.org.uk](https://www.nationalgallery.org.uk/media/16257/vol-34-cat-1-to-7-2013.pdf#page=26)
 
+
+### Corrections and recheck · 251–450 · 29 December 2026
+
+Eight groups of 25, each with 15 general and ten targeted checks. Of these 200 statements, 199 were supported at the scope stated and one needed qualification after comparison across pages. At 450 the cumulative baseline counts are 442 supported, five qualified, two contradicted and one unverifiable. The 270 general and 180 targeted claims share sources. The counts describe this sample alone.
+
+- **365** · The first pass followed Santa Maria Novella. Both language versions place the discovery of the skeleton in 1952. [Francesca Interguglielmi](https://www.finestresullarte.info/en/works-and-artists/a-new-painting-masaccio-s-trinity) reports discovery in 1951 and reinstallation in 1952. Reclassified after reading the restoration history for 376–380. Rechecked the two accounts and the revised [lesson](https://paullenz.github.io/art/#course/12), [perspective essay](https://paullenz.github.io/art/#t11), [gallery study](https://paullenz.github.io/art/#10_7) and [shared reading](https://paullenz.github.io/art/#study-a10). The year of discovery remains disputed. The article’s byline also corrects an erroneous credit to Ilaria Baratta. This bibliographical repair is outside the count.
+- **255, 325, 408 and 425** · The dated Edelheere copy limits the chronology of the design. Saltmarsh’s figure caption establishes the wording used in print, leaving the attribution open. The El Greco source note distinguishes 1566 evidence from an earlier use of the title in 1563. Juan de Juni’s 1540 contract is distinct from the museum’s execution dates (425).
+- **369, 446–450** · Added the [Ghent conservation summary, PDF p. 4](https://visit.gent.be/sites/default/files/content/brochure/files/2020.01.27%20Restoration%20Ghent%20Altarpiece%20Synthesis.pdf#page=4) for 1951 alongside the imaging report’s decade. Located Titian’s sample in catalogue 5, printed p. 55, fig. 108. Checked both links in the lessons.
+- **Access** · Oxford Dictionary of National Biography access can vary. For 306, 311 and 381–385, some direct Italian museum and catalogue requests failed. The indexed institutional texts, including the Accademia’s companion entry for the relic, supplied the cited passages. For the Titian cross-section the museum PDF was read directly. For 421–425 consult Fernández del Hoyo’s printed pp. 111–14 for Juni’s commissions and testament.

@@ -14,8 +14,8 @@ Object.assign(foundations.sources,{
     "https://smarthistory.org/bosch-the-garden-of-earthly-delights/"
   ],
   "sleeve": [
-    "National Gallery Technical Bulletin 34 · Catalogue entry 5, NG1944 (PDF)",
-    "https://www.nationalgallery.org.uk/media/16257/vol-34-cat-1-to-7-2013.pdf#page=23"
+    "National Gallery Technical Bulletin 34 · Titian, cat. 5, NG1944, p. 55, fig. 108 (PDF)",
+    "https://www.nationalgallery.org.uk/media/16257/vol-34-cat-1-to-7-2013.pdf#page=26"
   ],
   "tempest": [
     "Gallerie dell’Accademia · La tempesta, Italian",

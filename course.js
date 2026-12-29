@@ -322,6 +322,56 @@ function methods(n){
  ${foundations.methods.map(([name,q,body,w])=>`<details><summary>${name} · ${q}</summary><p>${body}</p>${n===w?'':link('course/'+w,'Practise in week '+w+' →')}</details>`).join('')}</details>`
 }
 const sourcePractice={
+ "10": [
+  "Two ways to identify a sitter",
+  "Cover the Madrid label. Write down what you could use to recognise Giovanna in the Visitation. Then add the evidence of the medal in one sentence.",
+  "A likeness can connect two images while leaving both sitters unnamed. The medal brings a written name into the comparison. Cite the Thyssen entry and say which step still depends on your eye."
+ ],
+ "11": [
+  "A verdict in thirty words",
+  "Draft a museum label for the two competition panels. Give Ghiberti and Manetti room for one claim each.",
+  "Try this opening. “Ghiberti recalled an outright victory. Manetti later described an offer to share the work that Brunelleschi declined.” Use your remaining words to explain why the distinction matters."
+ ],
+ "12": [
+  "Which year goes on the label?",
+  "Write two short entries for a conservation chronology, one for the discovery and one for redisplay. Mark the entry that another reader could challenge.",
+  "Interguglielmi places discovery in 1951. The church puts it in 1952. Both accounts support a reunited view in 1952. A label about that view can give a year with greater confidence."
+ ],
+ "13": [
+  "Reading a prediction",
+  "Fold a sheet of paper in half. On the left sketch the position of the nostrils from the mercury map in figure 2. On the right draw them from the photograph after cleaning.",
+  "Compare the height of each pair against the same landmark on the head. The map records an element. The comparison with the cleaned surface tests the identification of a painted feature."
+ ],
+ "14": [
+  "How far does the signature take us?",
+  "A draft label reads “Van Eyck tells us he witnessed the marriage.” Revise it twice, first for a transcription and then for a proposed interpretation.",
+  "Quote fuit hic in the transcription. “Van Eyck was here” translates the words. A wedding and the painter’s legal role would each need a further argument. Give them separate sentences."
+ ],
+ "16": [
+  "What could the carriers know?",
+  "Give the sixteen men one sentence in a history of painting. Add a second sentence about what Ghirlandaio might have seen. Which verb would you defend most firmly?",
+  "The Uffizi records the arrival and the waiting men. A date of 1485 for Ghirlandaio’s panel allows time for a visit. To turn that opportunity into a documented visit you would need another source."
+ ],
+ "17": [
+  "Audit the instructions",
+  "Imagine that Perugino has asked to leave out one small incident and one of the four principals. Draft Isabella’s reply using the final clause of the instructions.",
+  "The phrase quatro prime protects the four protagonists. Quote the permission to reduce the cast alongside it. A convincing reply must explain why the two requests would receive different answers."
+ ],
+ "19": [
+  "An earlier Judas",
+  "Write a caption for the upper left of the Windsor drawing. Now write one for the episode to its right. Put the two possible arrangements beside the mural.",
+  "On the left Judas sits on the near side. On the right he rises to take bread. Both appear on one sheet. Their positions on the paper alone cannot establish which idea came first."
+ ],
+ "20": [
+  "A brief for a ceiling",
+  "Give a classmate the 1508 terms without showing the finished vault. Ask them to sketch a distribution of figures and compare their scheme with the central scenes.",
+  "Allow twelve apostles in the pendentives and ornament elsewhere. Explain which part of the finished ceiling requires a change to that brief. A difference between plan and execution tells us little on its own about who proposed the change."
+ ],
+ "22": [
+  "Write a condition note",
+  "A catalogue draft says “The sitter wore purple.” Replace it with two sentences, one about the sample in figure 108 and one about the likely appearance of the painted sleeve.",
+  "A sample answer might read “The upper layers contain ultramarine, red lake and lead white. Some red lake has probably faded, so the painted sleeve may once have looked more purple.” The garment itself remains a separate question."
+ ],
  3:['A view from the nave','Sketch two possible heights for the screen. Mark the parts of the cross you could see from the same seat in each reconstruction. Which sentence in your account would you have to change if the cross hung elsewhere?','A good answer keeps the measured dimensions fixed and labels the hanging height as a proposal.'],
  4:['A disputed occasion','Write the shortest museum label you can for the Well of Moses. Then add one sentence about Nicopolis using Susie Nash’s argument on pp. 997–998. Underline the verb that signals how certain you are.','Keep the patron and the site in the first sentence. Name Nash in the second and say what evidence would help decide whether the monument commemorated the campaign.'],
  5:['A trace of use','Write a caption for the candle marks on the small Duccio. Would you carry that caption over to the Rucellai Madonna?','Give the location of the damage on the small frame. A claim about candles before the other panel needs evidence from its own setting.'],
