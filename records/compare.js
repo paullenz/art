@@ -221,8 +221,8 @@ const WorkComparison = (() => {
     "151_1":[2.7, 2.2, "oval miniature, excluding mount", "https://www.metmuseum.org/art/collection/search/436651"],
     "151_2":[4.7, 3.9, "oval miniature, excluding mount", "https://www.metmuseum.org/art/collection/search/436650"],
     "151_3":[4, 3.3, "oval miniature, excluding mount", "https://www.metmuseum.org/art/collection/search/436649"],
-    "7_4":[53.3, 43.2, "relief without the photographic surround", "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"],
-    "8_8":[53.3, 43.2, "relief without the photographic surround", "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"],
+    "7_4":[45, 38, "relief, excluding the photographic surround · Smarthistory gives 53.3 × 43.2 cm", "https://staticmy.zanichelli.it/catalogo/assets/9788808840202_04_CAP.pdf#page=17", "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"],
+    "8_8":[45, 38, "relief, excluding the photographic surround · Smarthistory gives 53.3 × 43.2 cm", "https://staticmy.zanichelli.it/catalogo/assets/9788808840202_04_CAP.pdf#page=17", "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"],
     "10_7":[667, 317, "fresco including the lower register", "https://smarthistory.org/masaccio-holy-trinity/"],
     "9_8":[191, null, "marble figure, height only", "https://www.wga.hu/html/d/donatell/1_early/david/index.html"],
     "9_1":[158, null, "bronze figure, height only", "https://www.wga.hu/html/d/donatell/1_early/david/index.html"],
@@ -241,7 +241,7 @@ const WorkComparison = (() => {
       if(parent.height!==82.2||parent.width!==60||(w.path||id+'.webp')!=='12_10.webp'||
           (w.size||artworkSize[id]).join('/')!=='960/546')return measured
     }
-    const estimate=['12_10','20_4','21_4','15_1','19_1','74_1','27_5'].includes(id), disputed=['3_1','13_1'].includes(id)
+    const estimate=['12_10','20_4','21_4','15_1','19_1','74_1','27_5'].includes(id), disputed=['3_1','13_1','7_4','8_8'].includes(id)
     return {id,height,width,component,source,alternative,estimate,disputed,outline:true}
   }
 
