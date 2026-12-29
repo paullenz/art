@@ -778,3 +778,46 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [cat160_4 · larousse.fr](https://www.larousse.fr/encyclopedie/personnage/Juan_de_Juni/126211)
 - [cat160_5 · realacademiaconcepcion.net](https://www.realacademiaconcepcion.net/index_files/publicaciones/ConocerValladolidII.pdf#page=109)
 
+
+## 426–450 · Coursework on transport, contracts, drawings and paint · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+426|G|[course/16](https://paullenz.github.io/art/#course/16)|Portinari a Florentine banker in Bruges|arrival Hugo van der Goes|Supported
+427|G|[course/16](https://paullenz.github.io/art/#course/16)|Route up the Arno|arrival via Pisa|Supported
+428|G|[course/16](https://paullenz.github.io/art/#course/16)|Destination Sant’Egidio|arrival hospital church|Supported
+429|T|[course/16](https://paullenz.github.io/art/#course/16)|Arrived 28 May 1483|arrival transport|Supported
+430|T|[course/16](https://paullenz.github.io/art/#course/16)|Sixteen carriers awaited it|carriers PDF p.10|Supported
+431|G|[course/17](https://paullenz.github.io/art/#course/17)|Wasps linked tentatively to Vespucci|wasps pun paragraph|Supported
+432|G|[course/17](https://paullenz.github.io/art/#course/17)|Malatesta acted for Marchioness|brief heading|Supported
+433|G|[course/17](https://paullenz.github.io/art/#course/17)|Perugino contracted January 1503|brief date|Supported
+434|T|[course/17](https://paullenz.github.io/art/#course/17)|Latin to Italian switch|brief videlicet and La poetica|Supported
+435|T|[course/17](https://paullenz.github.io/art/#course/17)|Four principals protected in permitted reductions|limits quatro prime|Supported
+436|G|[course/19](https://paullenz.github.io/art/#course/19)|Ghirlandaio at Ognissanti|ognissanti Cenacolo|Supported
+437|G|[course/19](https://paullenz.github.io/art/#course/19)|Leonardo’s mural in Milan refectory|windsor description|Supported
+438|G|[course/19](https://paullenz.github.io/art/#course/19)|Judas draws back|table next to Peter and John|Supported
+439|T|[course/19](https://paullenz.github.io/art/#course/19)|Windsor calls this earliest surviving sketch|windsor first paragraph|Supported
+440|T|[course/19](https://paullenz.github.io/art/#course/19)|Judas appears in two episodes on sheet|windsor seated at left, rising at right|Supported
+441|G|[course/20](https://paullenz.github.io/art/#course/20)|Ceiling cracked May 1504|vault opening|Supported
+442|G|[course/20](https://paullenz.github.io/art/#course/20)|Bramante installed ties|vault opening|Supported
+443|G|[course/20](https://paullenz.github.io/art/#course/20)|Contract signed 8 May 1508|vault original terms|Supported
+444|T|[course/20](https://paullenz.github.io/art/#course/20)|Original plan twelve apostles and ornament|vault original terms|Supported
+445|T|[course/20](https://paullenz.github.io/art/#course/20)|First half reached Creation of Eve|vault August 1510|Supported
+446|G|[course/22](https://paullenz.github.io/art/#course/22)|Quilted sleeve is catalogue entry 5|sleeve p.52|Supported
+447|G|[course/22](https://paullenz.github.io/art/#course/22)|Fig.108 is a paint cross-section|sleeve p.55 caption|Supported
+448|G|[course/22](https://paullenz.github.io/art/#course/22)|First pink layer contains red lake and lead white|sleeve p.55|Supported
+449|T|[course/22](https://paullenz.github.io/art/#course/22)|Upper mixtures include ultramarine|sleeve p.55|Supported
+450|T|[course/22](https://paullenz.github.io/art/#course/22)|Fading of red lake judged likely|sleeve p.55 n.7, not certain|Supported
+
+
+- [arrival · uffizi.it](https://www.uffizi.it/en/online-exhibitions/nativity-2018)
+- [carriers · ap.uffizi.it](https://ap.uffizi.it/1689165962-la-storia-pi-bella_ita.pdf#page=10)
+- [wasps · nationalgallery.org.uk](https://www.nationalgallery.org.uk/stories/a-creepy-crawl-through-the-collection)
+- [brief · irds-project.org](https://irds-project.org/doc/1562/)
+- [limits · irds-project.org](https://irds-project.org/doc/1562/2434/)
+- [ognissanti · museitoscana.cultura.gov.it](https://museitoscana.cultura.gov.it/luoghi_della_cultura/cenacolo_di_ognissanti/)
+- [table · cenacolovinciano.org](https://cenacolovinciano.org/en/story/a-powerful-theatrical-machine/)
+- [windsor · rct.uk](https://www.rct.uk/collection/912542/recto-sketches-for-the-last-supper-and-other-studies-verso-calculations-with-architectural-engineering-and-geometric-sketches)
+- [vault · museivaticani.va](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html)
+- [sleeve · nationalgallery.org.uk](https://www.nationalgallery.org.uk/media/16257/vol-34-cat-1-to-7-2013.pdf#page=26)
+
