@@ -278,6 +278,206 @@ for(let o of topics){
 }
 
 const checkedPassages={
+ "t1": [
+  "126–130",
+  "A ray changes course",
+  "Follow the ray that skirts an apostle’s face in plate 10. The photograph lets us trace a decision about placement. To establish what the ray was made of, Billinge and Gordon needed a sample and X-ray analysis.",
+  [
+   "https://www.nationalgallery.org.uk/media/15530/billinge_gordon2008.pdf#page=4",
+   "Billinge and Gordon · pp. 76–77 and note 17"
+  ]
+ ],
+ "t2": [
+  "131–135",
+  "Counting the frame",
+  "Start at the top with the four archangels. The Louvre counts 26 medallions, including the worn one in the middle of the lower rail. A list of figures we can name would give a different total.",
+  [
+   "https://collections.louvre.fr/en/ark%3A/53355/cl010064463",
+   "Louvre · description of the frame"
+  ]
+ ],
+ "t3": [
+  "136–140",
+  "Whose name can we trust?",
+  "The inscription gives the year and the names of both painters. The Uffizi rejects the name Judith beside the woman at the right and proposes two candidates, Maxima and Margaret. How much of a label can you accept before you need to know when it was added?",
+  [
+   "https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus",
+   "Uffizi · inscriptions and saints"
+  ]
+ ],
+ "t6": [
+  "141–145",
+  "How long is an accounting year?",
+  "The inscription on the 1343 cover runs from July to January. Its three officials were responsible for six months of accounts. Try reading the picture as a record of their term of office before using it as an emblem of Siena.",
+  [
+   "https://www.metmuseum.org/art/collection/search/436757",
+   "The Met · Sienese account book cover"
+  ]
+ ],
+ "t7": [
+  "146–150",
+  "Seven years in the making",
+  "George Bent distinguishes the commission of 1352 from the installation of 1359. He also reports Villani’s suspicions about the administrators. What sort of account would allow us to test the chronicler’s charge?",
+  [
+   "https://florenceasitwas.wlu.edu/art/orsanmichele-tabernacle",
+   "George Bent · Orsanmichele tabernacle"
+  ]
+ ],
+ "150_1": [
+  "176–180",
+  "A portrait without a painter’s name",
+  "The Royal Collection files this miniature under British School. Teerlinc and Hilliard both appear in its attribution history. A search for either name can therefore find the object even though the catalogue leaves the painter unidentified.",
+  [
+   "https://www.rct.uk/collection/420944/elizabeth-i-1533-1603",
+   "Royal Collection · previous attributions"
+  ]
+ ],
+ "153_1": [
+  "181–185",
+  "Two Clouets",
+  "The Louvre lists Jean as painter. Further down, under Historique, it allows for help from François. Neither entry assigns the hands or the face to a particular member of the family.",
+  [
+   "https://collections.louvre.fr/ark:/53355/cl010062204",
+   "Louvre · INV 3256, Historique"
+  ]
+ ],
+ "164_1": [
+  "186–190",
+  "A wing of the palace",
+  "The Louvre dates the commission to 1546 and the completion of the wing to 1553–55. The photograph gives us a convenient view of the sculpture. The building history supplies the link between Lescot’s architecture and Goujon’s work.",
+  [
+   "https://api-www.louvre.fr/sites/default/files/2022-07/1_Du%20Palais%20au%20mus%C3%A9e-OK.pdf#page=11",
+   "Louvre · Du palais au musée, p. 11"
+  ]
+ ],
+ "166_1": [
+  "191–195",
+  "What scale is the façade?",
+  "The first volume appeared in 1576. The image here comes from a reduced reprint of 1972. Ratios between bays survive a uniform reduction, but the width of a bay on the page will have changed.",
+  [
+   "https://www.metmuseum.org/art/collection/search/348953",
+   "The Met · publication history of volume I"
+  ],
+  [
+   "https://commons.wikimedia.org/wiki/File:Bastiments_v1_(Gregg_1972_p20)_-_Louvre_west_wing_court_facade.jpg",
+   "Reproduction · Gregg edition, p. 20"
+  ]
+ ],
+ "169_1": [
+  "196–200",
+  "Who brought the frieze into print?",
+  "The Met distinguishes two roles. It traces the design to Pieter Coecke van Aelst and credits Mayken Verhulst with publishing the woodcut in 1553. Which role would disappear from a caption headed simply “Pieter Coecke”?",
+  [
+   "https://www.metmuseum.org/art/collection/search/375772",
+   "The Met · maker and publisher"
+  ]
+ ],
+ "a17": [
+  "201–205",
+  "A commission for one panel",
+  "The Uffizi dates Fortitude to 1470. Its account of the commission explains why a painting by Botticelli appears in a series entrusted to Piero del Pollaiolo.",
+  [
+   "https://www.uffizi.it/en/artworks/fortitude",
+   "Uffizi · Fortitude"
+  ],
+  [
+   "https://www.nationalgallery.org.uk/artists/sandro-botticelli",
+   "National Gallery · family and career"
+  ]
+ ],
+ "a22": [
+  "206–210",
+  "What does July 1481 date?",
+  "A document from July records a commission Leonardo had already received. It helps date his obligations to the monks. It leaves open the day he began drawing on the panel.",
+  [
+   "https://www.uffizi.it/en/artworks/leonardo-adoration-of-the-magi",
+   "Uffizi · Adoration of the Magi"
+  ],
+  [
+   "https://www.nationalgallery.org.uk/artists/leonardo-da-vinci",
+   "National Gallery · Milan and Rome"
+  ]
+ ],
+ "a27": [
+  "211–215",
+  "Finding a place for David",
+  "The cathedral authorities assigned the work in August 1501. A committee considered its location in January 1504. Read the two decisions in order. How much could the original brief have told Michelangelo about the eventual spectator?",
+  [
+   "https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/",
+   "Galleria dell’Accademia · David"
+  ],
+  [
+   "https://www.nationalgallery.org.uk/artists/michelangelo",
+   "National Gallery · Roman commissions"
+  ]
+ ],
+ "a28": [
+  "216–220",
+  "Two jobs in Rome",
+  "Raphael came to the papal apartments as a painter in 1508. Six years later he succeeded Bramante at St Peter’s. The shift in responsibility is easy to miss in a chronology organised by paintings.",
+  [
+   "https://www.nationalgallery.org.uk/artists/raphael",
+   "National Gallery · Rome and St Peter’s"
+  ]
+ ],
+ "a30": [
+  "221–225",
+  "An uncertain birthday",
+  "The National Gallery explains why it puts Titian’s birth around 1490. If you work out his age when the Assumption went on view in 1518, keep that uncertainty in the answer.",
+  [
+   "https://www.nationalgallery.org.uk/artists/titian",
+   "National Gallery · Youth and debut"
+  ]
+ ],
+ "42_1": [
+  "226–230",
+  "A dining room in Antwerp",
+  "The Met places this harvest in July or August and describes a cycle of six paintings for a merchant’s dining room. Where might a guest’s eye have travelled after reaching the edge of this panel?",
+  [
+   "https://www.metmuseum.org/art/collection/search/435809",
+   "The Met · 19.164, overview"
+  ]
+ ],
+ "43_1": [
+  "231–235",
+  "Two impressions of one plate",
+  "The sheet reproduced here is 68.793.16. The Met discusses Dürer’s proportions under 19.73.1. Compare the fine lines in the shadow beside the tree. A difference in the two photographs could arise from printing, wear or photography.",
+  [
+   "https://www.metmuseum.org/art/collection/search/360385",
+   "The Met · the sheet shown here, 68.793.16"
+  ],
+  [
+   "https://www.metmuseum.org/art/collection/search/336222",
+   "The Met · proportion, 19.73.1"
+  ]
+ ],
+ "44_1": [
+  "236–240",
+  "Moving to the right",
+  "The National Gallery describes a view from close to the right edge. Try that movement with a reproduction. Record where the skull comes into focus and what happens to the faces above it.",
+  [
+   "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+   "National Gallery · hidden details"
+  ]
+ ],
+ "139_2": [
+  "241–245",
+  "The first surface",
+  "The Met describes a transparent treatment through which the grain remained visible. Imagine light moving across those folds before the addition of paint and gilding. Which changes of direction would still be easy to follow?",
+  [
+   "https://www.metmuseum.org/art/collection/search/471993",
+   "The Met Cloisters · surface history"
+  ]
+ ],
+ "157_1": [
+  "246–250",
+  "Leaving the chapel",
+  "The Washington provenance records two sales in 1906. The directors of the chapel sold the picture to a Paris dealer, who sold it to Peter Widener that same year. Which stage in that journey separated the painting from its altar?",
+  [
+   "https://www.nga.gov/artworks/1164-saint-martin-and-beggar",
+   "National Gallery of Art · Provenance"
+  ]
+ ],
  "47_1": [
   "026–030",
   "The original frames",

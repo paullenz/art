@@ -12,7 +12,7 @@
   "commons.js?v=8",
   "syllabus.js?v=2",
   "foundations.js?v=1",
-  "research/term-one.js?v=1",
+  "research/term-one.js?v=101",
   "research/term-one-end.js?v=1",
   "research/term-two.js?v=2",
   "research/term-two-middle.js?v=1",
@@ -87,7 +87,7 @@
   "research/profile-sitters.js?v=2",
   "research/profile-evidence.js?v=4",
   "research/profile-patrons-ii.js?v=4",
-  "course.js?v=70",
+  "course.js?v=101",
   "research/portrait-studies.js?v=1",
   "records/study-text.js?v=2",
   "research/q15-verhulst.js?v=1",
@@ -106,5 +106,5 @@
   "records/compare.js?v=4",
   "records/mirrors.js?v=1",
   "records/connections.js?v=2",
-  "app.js?v=59002"
+  "app.js?v=59101"
 ]

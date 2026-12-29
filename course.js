@@ -321,7 +321,15 @@ function methods(n){
  <p>Use one question on an object you have already studied. Choose a different one tomorrow. Keep the two accounts side by side.</p>
  ${foundations.methods.map(([name,q,body,w])=>`<details><summary>${name} · ${q}</summary><p>${body}</p>${n===w?'':link('course/'+w,'Practise in week '+w+' →')}</details>`).join('')}</details>`
 }
+const sourcePractice={
+ 3:['A view from the nave','Sketch two possible heights for the screen. Mark the parts of the cross you could see from the same seat in each reconstruction. Which sentence in your account would you have to change if the cross hung elsewhere?','A good answer keeps the measured dimensions fixed and labels the hanging height as a proposal.'],
+ 4:['A disputed occasion','Write the shortest museum label you can for the Well of Moses. Then add one sentence about Nicopolis using Susie Nash’s argument on pp. 997–998. Underline the verb that signals how certain you are.','Keep the patron and the site in the first sentence. Name Nash in the second and say what evidence would help decide whether the monument commemorated the campaign.'],
+ 5:['A trace of use','Write a caption for the candle marks on the small Duccio. Would you carry that caption over to the Rucellai Madonna?','Give the location of the damage on the small frame. A claim about candles before the other panel needs evidence from its own setting.'],
+ 7:['A claim about security','Cover the gallows. Write a sentence about safety on the road. Restore the gallows and revise the sentence for someone who might fear the government’s punishments.','Account for the presence of both the scroll and the body. Say whose idea of security the image might express and what you would need to know about an actual journey.'],
+ 9:['Who is speaking?','Turn the first person on Margareta’s frame into a third-person catalogue entry. Keep every piece of information you can justify. What has the change in grammar cost you?','Distinguish the voice offered to a reader from the person who composed the words. The inscription can give an age without settling who chose the wording.']
+}
 function lesson(n){
+ const task=sourcePractice[n]
  const [title,prompt,...lines]=foundations.lessons[n-2]
  return `<div class="courseText"><small>Looking laboratory · 30 minutes</small><h2>${title}</h2>${input('initial',prompt)}
  ${lines.map(l=>{
@@ -340,7 +348,7 @@ function lesson(n){
  return `<div class="reading-link">${outside(url,label)}</div>`
  }
  return `<p>${l}</p>`
- }).join('')}</div>`
+ }).join('')}${task?`<h3>${task[0]}</h3><p>${task[1]}</p><details class="courseBox sourcePractice"><summary>Check your argument</summary><p>${task[2]}</p></details>`:''}</div>`
 }
 function challenge(n,d){
  const choices=foundations.cases[n-1], [before,after]=foundations.revisions[n-1]

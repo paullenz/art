@@ -456,3 +456,13 @@ Access note · PARES and the Lehman catalogue checked in indexed extracts. The l
 - [139_2 · metmuseum.org](https://www.metmuseum.org/art/collection/search/471993)
 - [157_1 · nga.gov](https://www.nga.gov/artworks/1164-saint-martin-and-beggar)
 
+
+### Corrections and access · 101–250 · 29 December 2026
+
+Six groups of 25, each with 15 general and ten targeted checks. Of these 150 original statements, 149 were supported within the limits recorded above. One was contradicted. Cumulative baseline totals at 250 are 243 supported, four qualified, two contradicted and one unverifiable. Related statements often rely on the same catalogue entry.
+
+- **114** · [Week 5](https://paullenz.github.io/art/#course/5) previously suggested amethyst. Compare Cennini’s term *lapis amatisto* with Christiana Herringham’s identification of hard haematite in [chapter 135, p. 111, note 1](https://warwick.ac.uk/fac/arts/ren/ugstudy/syllabus-t1-2022-23/term1/cennino_cennini_extracts.pdf#page=56). The revised exercise separates the recipe from the translator’s identification. The text cannot establish which stone Duccio used.
+- **125** · Direct access to the English Bruges page varied. The indexed museum description supports the reverse. **191–195** use the Met volume and the reproduction record because the Tours link could not be checked directly. The latter identifies the reprint only.
+- **164 and 172** · Added the Latin locator in Luca’s testament and directed the Bening family reference to PDF p. 132. The testament establishes what Luca said. Claim 018 separately concerns the biographer’s account of training.
+- **234–235** · The object record now leads to the [specific sheet](https://www.metmuseum.org/art/collection/search/360385). The comparative note retains [the second impression](https://www.metmuseum.org/art/collection/search/336222). **240** · Narrowed the viewing instruction to the direction specified by the National Gallery.
+- Follow the source notes on five essays, five biographies and ten objects. The five course exercises ask readers to test a reconstruction, an interpretation, a material trace, a political claim and an inscription. The dates beside notes apply to the selected claims only.
