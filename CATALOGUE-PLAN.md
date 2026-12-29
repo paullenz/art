@@ -1,8 +1,16 @@
 # Artist catalogue\n
 
-## ACTIVE · AR29 Package 4 · manual-20261229T190745175Z
+## AR29 · Package 4 substantive review published · 29 December 2026 · released
 
-Started 2026-12-29T19:07:45Z on 6da528fecab14e7ea4101a4bb498464d34291d24. Review workshop relationships: Portugal, Ghiberti and Lippi, della Robbia. Skip overlapping development.
+Manual run `manual-20261229T190745175Z`, actual start 19:07:19 UTC, claim 19:07:45 UTC, from 6da528f. [Final staged assets](https://github.com/paullenz/art/commit/73c517ee205ac3166762faddd4646ab9c9ba639e) · [activation](https://github.com/paullenz/art/commit/5f555fcc8f1a8819d4153cc82922a34c94c00876) · [academic audit](ACADEMIC-AUDIT.md) · [findings register](RESEARCH-FINDINGS.md).
+
+**Published P4-PT, P4-GH, P4-LI, P4-DR; one reference-label follow-up remains open.** Ten existing biographies, associated timelines and six connection rows revised; precise evidence distinctions and links in the audit. Gaspar Vaz's documented service is not proof of training; Haines and Caglioti separate the bronze-door hiring from the service term and challenge proposed creative attributions; the 1472 Filippino confraternity entry records association and liability for dues, not formal apprenticeship terms; Luca's 1427 tax notice is distinct from the explicit teaching statement in his 1471 will. The competing dates of Andrea's revocation remain attributed; Mather and Marquand reflect one printed transmission. No new research-discovery claim.
+
+**Counts.** 925 original words in materially affected passages became 1,311, net +386 ordinary reading words, now **415,493** by the established reading-array method. 107 artists, 277 guided studies, ten portrait studies, 361 catalogue views (343 embedded, 18 source-only); no acquisitions or new rights. 500-claim register untouched. First voice pass remains complete, no new full or partial general style chapters; this is selective evidence repair rather than a second stylistic pass. No new content or changes to assessment, notes/export, later material, routes or noindex.
+
+**Next run: [Package 5](ACADEMIC-PACKAGES.md)** before any expansion. Preselected a10/10_7 Trinity → a2/2_10 Ognissanti Madonna → a51/51_1 Strozzi Adoration, then existing northern objects. Start with the church conservation records, Uffizi variant dating and Louvre separated predella panel, with locators in the audit. Verify actual images, condition, measurement boundaries and original versus present display across metadata, readings, comparisons and course Weeks 6 and 12. One small Package 4 follow-up: the new a170 reference cat170_19 labels the eViterbo Gaspar Vaz entry as 1515; it actually says 1514. Correct the label to “1514 service record” in the next staged build (the prose correctly names Afonso and the 1515 deed is cited separately). No Package 5 repair completed yet. Primary/deed and manuscript checks for F001–F003, Falkenburg timings and Budapest pagination remain open; preserve evidence caveats. BIG29 deferred through AR29.
+
+**Live verification.** The activated index matched the local copy at 19:27:42 UTC. Direct live Chromium at 320 and 1280 px passed the ten revised biographies, 282 citation placements per width, five related guided studies, two comparisons, Vaz connections and Weeks 11, 20 and 24, widths and noindex. Images/fonts excluded; shared notes and export code unchanged. No manual re-marking or private repository access. No development overlap detected. The preceding 18:45 scheduled run was recorded complete at 19:06:28 UTC; no dispatch delay greater than three minutes established. No schedule created or changed.
 
 ## AR29 · Packages 2 and 3 · 29 December 2026 · released
 
