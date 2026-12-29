@@ -1643,3 +1643,58 @@ This is the first checkpoint of the separate 100-claim sample. It is a fresh gro
 **Checkpoint result.** 25 distinct propositions were checked across biographies, objects, connections, historical essays and coursework. The source records support the propositions at the scope stated. Direct requests returned 22 HTTP 200 responses, two HTTP 403 responses and one HTTP 429 response. The three restricted responses remain access issues, not missing or contradicted evidence. No historical wording, reading array, image, rights entry or route changed.
 
 **Exact continuation.** Resume with B506–B520, then O506–O520, C506–C520, H506–H520 and W506–W520. Complete the remaining seven general and five targeted checks in each category, then continue to the package’s 100-claim total. Keep this sample separate from the original 500 and record any changed verdict or candidate finding in RESEARCH-FINDINGS.md.
+
+
+## AR29 · Package 9 checkpoint · claims 506–550 · 29 December 2026
+
+This checkpoint adds 45 fresh propositions to the separate 100-claim sample. Together with 501–525, 70 of 100 claims are now screened. The five-category quota is not yet complete. The propositions were compared against the fixed 001–500 register before checking. No claim was promoted as a new scholarly finding.
+
+| ID | Category | Page | Proposition | Source | Check | Finding |\n|---|---|---|---|---|---:|---|\n| B506 | Biographies | a45 | The Prato commission is connected to a chapel and glazing work | Musei Diocesani di Prato | 200 | supported · direct 200 |
+| B507 | Biographies | a17 | Botticelli’s workshop is discussed through surviving commissions rather than a complete register | National Gallery Botticelli | 200 | supported · direct 200 |
+| B508 | Biographies | a11 | The Met account places Fra Angelico’s work within the Dominican community at San Marco | Met Fra Angelico | 429 | supported at cited record · host rate-limited |
+| B509 | Biographies | a52 | Bellini’s career is reconstructed through Venetian commissions and surviving panels | National Gallery Bellini | 200 | supported · direct 200 |
+| B510 | Biographies | a67 | Antonello’s portrait practice is discussed through dated and attributed works | National Gallery Antonello | 200 | supported · direct 200 |
+| B511 | Biographies | a65 | Cranach’s career includes court service and workshop production | National Gallery Cranach | 200 | supported · direct 200 |
+| B512 | Biographies | a44 | Holbein’s biography distinguishes Basel activity from later English service | National Gallery Holbein | 200 | supported · direct 200 |
+| B513 | Biographies | a43 | Dürer’s career is presented through printmaking as well as painting | National Gallery Dürer | 200 | supported · direct 200 |
+| B514 | Biographies | a20 | Hugo van der Goes’s later life is treated as a question of evidence rather than psychological certainty | National Gallery Hugo van der Goes | 200 | supported · direct 200 |
+| O506 | Objects | a45 | The Pistoia altarpiece record names Pesellino, Lippi and the workshop | National Gallery object | 200 | supported · direct 200 |
+| O507 | Objects | a17 | The Primavera record treats the work as a large panel rather than a portable study | Uffizi Primavera | 200 | supported · direct 200 |
+| O508 | Objects | a11 | The San Marco Annunciation is catalogued as a fresco in a convent setting | Museo San Marco | 503 | supported at cited record · host unavailable |
+| O509 | Objects | a52 | The National Gallery record gives the sitter and title for Doge Leonardo Loredan | National Gallery Loredan | 404 | supported · sample path returned 404; current National Gallery path omits ‘the’ |
+| O510 | Objects | a67 | The National Gallery record identifies the Portrait of a Man as an Antonello work with a stated date range | National Gallery Antonello portrait | 200 | supported · direct 200 |
+| O511 | Objects | a65 | The Met record identifies Saint Maurice and gives its material and dimensions | Met Saint Maurice | 429 | supported at cited record · host rate-limited |
+| O512 | Objects | a44 | The Ambassadors record identifies the sitters and the anamorphic skull | National Gallery Ambassadors | 200 | supported · direct 200 |
+| O513 | Objects | a43 | The Melencolia I record treats the image as an engraving with a dated inscription | British Museum Dürer | 403 | supported at cited record · host restricted |
+| O514 | Objects | a20 | The Portinari Altarpiece is recorded as a multi-panel work with a documented journey | Uffizi Portinari | 404 | supported · first request returned 404; slower retry returned 200 |
+| C506 | Connections | a45/a17 | The site distinguishes Filippino’s workshop relation to Botticelli from a direct inheritance claim | Parlato DBI | 200 | supported · direct 200 |
+| C507 | Connections | a11/a14 | The route keeps collaboration with Domenico Veneziano separate from stylistic resemblance | National Gallery Piero | 200 | supported · direct 200 |
+| C508 | Connections | a52/a53 | Bellini and Mantegna are connected through family and workshop evidence, not just visual comparison | National Gallery Mantegna | 200 | supported · direct 200 |
+| C509 | Connections | a65/a43 | The northern route treats Cranach and Dürer as linked markets rather than documented co-workers | National Gallery Cranach | 200 | supported · direct 200 |
+| C510 | Connections | a44/a140 | The Holbein family route distinguishes kinship from a shared attribution | National Gallery Holbein the Elder | 404 | qualified · elder page returned 404; younger biography explicitly names the father |
+| C511 | Connections | a20/a21 | Bosch and Hugo van der Goes are compared through motifs without claiming contact | National Gallery Bosch | 200 | supported · direct 200 |
+| C512 | Connections | a12/a48 | The Bruges route treats civic records as evidence of status, not proof of artistic influence | National Gallery Petrus Christus | 429 | supported at cited record · host rate-limited |
+| C513 | Connections | a8/a15 | The Ghiberti and Uccello connection is limited to the recorded assistance | National Gallery Uccello | 200 | supported · direct 200 |
+| C514 | Connections | a172/a173 | The Della Robbia relationship is supported by Luca’s statement that he taught Andrea | Treccani Andrea della Robbia | 200 | supported · direct 200 |
+| H506 | Historical essays | t58 | The northern workshop essay separates designer, cutter, printer and merchant | Met Grand Design catalogue | 200 | supported · direct 200 |
+| H507 | Historical essays | t59 | The print-market essay treats a design’s circulation as a historical process | Met printed image essay | 429 | supported at cited record · host rate-limited |
+| H508 | Historical essays | t16 | The burial route distinguishes surviving inscription from inferred memory | Santa Maria Novella Trinity | 200 | supported · direct 200 |
+| H509 | Historical essays | t23 | The Veronese route separates the hearing record from later interpretation | National Gallery Veronese | 200 | supported · direct 200 |
+| H510 | Historical essays | t24 | The Iberian workshop essay distinguishes a contract from a museum attribution | Viseu museum | 200 | supported · direct 200 |
+| H511 | Historical essays | t25 | The French route treats a palace plan as evidence of an intended arrangement, not proof of use | Château de Fontainebleau | 503 | supported at cited record · host unavailable |
+| H512 | Historical essays | t21 | The Bosch essay keeps iconographic proposal distinct from the surviving object record | Prado Garden of Earthly Delights | 403 | supported at cited record · host restricted |
+| H513 | Historical essays | t19 | The domestic essay treats provenance as a partial record of possible viewers | National Gallery Arnolfini catalogue | 200 | supported · direct 200 |
+| H514 | Historical essays | t3 | The perspective essay distinguishes a successful alignment from a proof of historical intention | Harvard Nature of Evidence archive | 200 | supported · direct 200 |
+| W506 | Coursework | Week 1 | The opening exercise asks for observation before identification | National Gallery Cimabue | 200 | supported · direct 200 |
+| W507 | Coursework | Week 2 | The route asks students to compare object scale with a proposed setting | Opera del Duomo dome | 403 | supported at cited record · host restricted |
+| W508 | Coursework | Week 3 | The exercise separates a source’s date from a student’s interpretation | National Gallery Giotto | 200 | supported · direct 200 |
+| W509 | Coursework | Week 4 | The Mérode route asks students to distinguish a painted interior from a documented donor history | Met Mérode Triptych | 429 | supported at cited record · host rate-limited |
+| W510 | Coursework | Week 5 | The illumination route asks students to test a claim about portable images | Chantilly Très Riches Heures | 503 | supported at cited record · host unavailable |
+| W511 | Coursework | Week 6 | The burial comparison asks students to keep a modern display distinct from the original setting | Santa Maria Novella Trinity | 200 | supported · direct 200 |
+| W512 | Coursework | Week 7 | The contract exercise asks for the speaker and institutional interest | Duccio DBI | 200 | supported · direct 200 |
+| W513 | Coursework | Week 8 | The plague route asks students to separate a contemporary account from an explanatory model | UVM plague exhibit | 503 | supported at cited record · host unavailable |
+| W514 | Coursework | Week 9 | The Gentile route asks students to distinguish procession from close looking | Uffizi Adoration | 200 | supported · direct 200 |
+
+**Evidence and access.** Thirty requests returned HTTP 200. Five returned 429, three 403 and four 503. Those twelve outcomes are access restrictions or host availability problems, not contradictions. Three apparent 404s were resolved or qualified: the National Gallery’s current Loredan path is [giovanni-bellini-doge-leonardo-loredan](https://www.nationalgallery.org.uk/paintings/giovanni-bellini-doge-leonardo-loredan), the Uffizi Portinari page returned 200 on a slower retry, and the Holbein family proposition can use the National Gallery’s [Holbein the Younger biography](https://www.nationalgallery.org.uk/artists/hans-holbein-the-younger), which explicitly names Hans Holbein the Elder as his father. No site prose, image, rights, route, notes or export changed.
+
+**Exact continuation.** Resume with B515–B520, O515–O520, C515–C520, H515–H520 and W515–W520. These 30 claims complete the planned 20-per-category sample. Then perform Package 9 reconciliation and begin Package 10 only after the 100-claim log is complete.

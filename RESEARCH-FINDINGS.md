@@ -79,3 +79,8 @@ Package 8 produced no new candidate finding and no changed historical verdict. I
 ## 29 December · Package 9 partial sample 501–525
 
 The first 25 claims of the fresh 100-claim sample are checked. Five claims in each of the five categories were screened against the fixed 001–500 register and their cited source records. All 25 are supported at the stated scope. Three direct requests were restricted or rate-limited, so the evidence is retained with an access qualification. No new candidate finding, changed historical verdict or repair was made. Continue with B506–W520, then the remaining category groups, before Package 9 can be labelled complete.
+
+
+## 29 December · Package 9 checkpoint 506–550
+
+Forty-five further claims were screened. The cumulative sample is 70/100. Thirty source requests returned 200, with twelve protected or unavailable responses and three apparent 404s resolved through a current National Gallery path, a slower Uffizi retry and a father–son biography. No new candidate finding or changed historical verdict was made. Complete B515–W520 in each category before labelling Package 9 complete.
