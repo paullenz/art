@@ -92,6 +92,7 @@ extend(62,{
     "Gallerie dell’Accademia · Processione in piazza San Marco, cat. 567",
     "https://www.gallerieaccademia.it/opera/processione-in-piazza-san-marco/"
   ],
+  "vSalis": ["Catalogo delle R.R. Gallerie di Venezia (1914), p. 165, no. 567 · the merchant and his son (Italian, PDF, 18 MB)", "https://upload.wikimedia.org/wikipedia/commons/e/e7/Catalogo_delle_R.R._Gallerie_di_Venezia_%28IA_catalogodellerrg00serr%29.pdf#page=197"],
   "study14_62_1": [
     "Smarthistory · Gentile Bellini, Procession in Piazza San Marco, the miracle story",
     "https://smarthistory.org/gentile-bellini-procession-piazza-san-marco/"
@@ -101,6 +102,7 @@ The act of healing described in the story took place at Brescia, while the fathe
 ^r8GentileHall
 Gentile left him out. The child’s father is down on one knee a little to the right of the canopy. Look for a break in the file of men, a bare head and a patch of red. The position gives us some idea of how long the father has in which to make his appeal. The relic will be past him in a few steps.
 ^study14_62_0
+^vSalis
 The account discussed by Smarthistory supplies what a visitor to the meeting house could have learnt from a member. Jacopo de’ Salis was a merchant from Brescia. News reached him in Venice that his son had been badly hurt in a fall. Before setting off for home Jacopo stopped to reverence the fragment of the True Cross. Only on reaching Brescia did he learn that the boy had recovered on the very day of the procession.
 #A merchant writes back
 The story still needed to get back to the people who had carried the relic past him. Jacopo wrote to the confraternity and promised to return with his son. The promised visit would have given the brothers an opportunity to see the one person whose presence in the square on the day of the miracle would have made nonsense of the story.
