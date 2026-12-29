@@ -1,10 +1,14 @@
 # Artist catalogue\n
 
+## ACTIVE · AR29 package 1 · manual run 29 December 2026, 18:34 UTC
+
+Base c4b1e24. Reviewing Weeks 7–12 and 16 with linked Weeks 13–15 and synthetic marking. Skip concurrent development until release.
+
 ## Standing practice · Research findings · 29 December 2026
 
 Maintain the [research findings register](RESEARCH-FINDINGS.md) in every substantive review. Check for existing entries before adding a lead. Record the evidence, alternative explanation, prior scholarship, novelty assessment and next check. Update the same entry as evidence changes. Routine internal corrections stay in the [academic audit](ACADEMIC-AUDIT.md). A package may yield no new finding.
 
-[Ten proposed work packages](ACADEMIC-PACKAGES.md) develop the AR29 priorities. The current handover below remains in force. Begin with the Week 12 comparison and Week 16 source commentary.
+[Approved ten-package sequence](ACADEMIC-PACKAGES.md) governs AR29 from 29 December. Follow the latest handover and continue at the first unfinished package. Keep BIG29 and expansion deferred until the final review.
 
 ## AR29 · Year One and documentary checks · 29 December 2026
 

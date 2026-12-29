@@ -4,7 +4,7 @@
 
 This is an internal source check conducted with ChatGPT. It records how far individual sources support specific statements. Several claims may depend on a single publication. No figure here estimates the accuracy of the site or represents independent peer review.
 
-[Research findings and assessments of originality](RESEARCH-FINDINGS.md) · [Proposed review sequence](ACADEMIC-PACKAGES.md)
+[Research findings and assessments of originality](RESEARCH-FINDINGS.md) · [Approved review sequence](ACADEMIC-PACKAGES.md)
 
 ## Sampling and revision history
 

@@ -1,8 +1,8 @@
-# Ten proposed academic work packages
+# Ten approved academic work packages
 
 29 December 2026 · [Course plan](COURSE-PLAN.md) · [Catalogue plan](CATALOGUE-PLAN.md) · [Research findings](RESEARCH-FINDINGS.md)
 
-This is a proposed order for the existing AR29 review. The current handover governs scheduled work. The first package develops its next assignment. Stay within Western Europe, 1250–1600. Use large connected groups and save tested work progressively. A package may span runs. Where evidence is inaccessible, leave a precise lead and continue the accessible work.
+Approved 29 December 2026. Follow this sequence in manual and scheduled runs, checking both plans for the latest checkpoint and active claim. Aim for 30–45 minutes of productive work per substantial package where feasible. Use evidence and tested improvements to judge completion. The first package develops its next assignment. Stay within Western Europe, 1250–1600. Use large connected groups and save tested work progressively. A package may span runs. Where evidence is inaccessible, leave a precise lead and continue the accessible work.
 
 ## 1 · From looking to using a document
 
