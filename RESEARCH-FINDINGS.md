@@ -64,3 +64,8 @@ Gentilini places the revocation on 12 June in the year following the February 15
 ## 29 December · Workshop-context application (Package 4)
 
 Applied the existing F001–F003 decisions to the live-reading source files. F001: the site now calls the Fernandes entry ambiguous, with links to the two entries that name Afonso. F002: Haines and Caglioti are cited for the distinction between the January resolution and the March service start; their chronological objection to assigning design passages to Benozzo is explicitly juxtaposed with the BeGo view. F003: Mather's earlier transcription is cited as the source also used by Marquand, not a second independent witness. The manuscript-dependent work remains open. The Lippi confraternity entry is already published by Horne (1908), p. 31, and discussed by Parlato (2005); the different readings of Filippino's status are an ordinary scholarly distinction, not a new candidate finding. See the [Package 4 audit](ACADEMIC-AUDIT.md).
+
+
+## 29 December · Package 5 application
+
+Package 5 made no new candidate finding. The Ognissanti date disagreement is now explicit at object-page and exhibition-account level; the Trinity display history is qualified by the Santa Maria Novella conservation record; the Strozzi predella correction uses the Louvre’s separated-panel record. These are ordinary corrections to the site’s evidence trail. The 1514 Gaspar Vaz label correction is likewise a local locator repair. No originality claim or change to F001–F003.

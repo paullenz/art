@@ -21,7 +21,7 @@
   ['Sousa Viterbo · Notícia de alguns pintores (1903), pp. 65–66, deed of 3 March 1515, final witness clause and note 1 (PDF 100)','https://resources.warburg.sas.ac.uk/pdf/clh1500b2915060.pdf#page=100'],
   ['Sousa Viterbo · Notícia de alguns pintores (1903), Gregório Lopes, pp. 104–105, witnesses in Afonso’s house (PDF 139)','https://resources.warburg.sas.ac.uk/pdf/clh1500b2915060.pdf#page=139'],
   ['eViterbo · Jorge Afonso, Lisbon workshop and 1515 record','https://eviterbo.fcsh.unl.pt/wiki/Jorge_Afonso_%281%29'],
-  ['eViterbo · Gaspar Vaz, 1515 record','https://eviterbo.fcsh.unl.pt/wiki/Gaspar_Vaz']
+  ['eViterbo · Gaspar Vaz, 1514 service record','https://eviterbo.fcsh.unl.pt/wiki/Gaspar_Vaz']
  ]
  const place='Museu Nacional Grão Vasco, Viseu'
  const note='Reproduction not embedded: the holding institution’s page provides the image and record; independent permission for reuse has not been established.'

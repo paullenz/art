@@ -145,6 +145,10 @@ extend(51,{
   "fabTomb": [
     "National Gallery of Art · The tomb of Saint Nicholas, 1939.1.268",
     "https://www.nga.gov/artworks/411-crippled-and-sick-cured-tomb-saint-nicholas"
+  ],
+  "fabPredella": [
+    "Louvre Collections · Presentation at the Temple, predella element from the Strozzi altarpiece",
+    "https://collections.louvre.fr/en/ark:/53355/cl010064451"
   ]
 },`#Two months of May
 In May 1423 Gentile da Fabriano put his name on a great procession arriving at the feet of a child. In May 1425, according to an early transcription of a second inscription, he signed an altarpiece in which the child holds a daisy. The first picture is still famous as a single object. To study the second you need the catalogues of several collections and a willingness to move pieces of paper about on a table.
@@ -171,8 +175,9 @@ Where are the riders under the right arch going? The Uffizi sends the kings home
 The three arches overhead supply the pauses. Try covering the arches with a straight strip of paper. The hills still hold together, but it becomes more difficult to determine how often we have been asked to recognise the same travellers.
 At the sides, Gentile has painted flowers, putting living things on the very structure that tells us where the represented country ends. Below, in the smaller scenes of Christ’s childhood, blue skies take over from the great field of precious metal. The change in the appearance of the world coincides with a change in the height at which we are invited to inspect it.
 ^cat51_1
-Even this unusually complete object has a substitute in it. The Presentation at the Temple at the right of the lower strip is a modern copy. The original is in the Louvre. The copy is useful evidence for the rhythm of the three episodes beneath the main scene. A judgement about the touch of Gentile’s brush made from that part of the Florentine display would be another matter.
+Even this unusually complete object has a substitute in it. The Presentation at the Temple at the right of the lower strip is a modern copy. The Louvre catalogue identifies the surviving panel as a predella element from the Strozzi altarpiece. The copy is useful evidence for the rhythm of the three episodes beneath the main scene, but a judgement about the touch of Gentile’s brush made from the Florentine display would be another matter.
 ^cat51_1
+^fabPredella
 #What Bernardo Quaratesi bought
 Bernardo di Castello Quaratesi held patronage rights over the high altar of San Niccolò Oltrarno from 1421. He died in 1423, leaving provision for the altarpiece in his will. Those dates complicate the familiar picture of artist and patron talking things over in the painter’s shop. The finished ensemble of 1425 had to satisfy people carrying out a dead man’s intentions.
 ^fabSaints
