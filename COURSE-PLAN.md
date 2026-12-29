@@ -10,6 +10,10 @@ Apply these principles to light edits and future writing across the course and c
 
 Before saving, compare changed questions and endings with the originals. Restore any insight lost in smoothing the prose. Carry these principles into subsequent handovers.
 
+## ACTIVE · AR29-D · manual-light-20261229-173832-UTC
+
+Started 17:38:32 UTC from c58c5a4. Paul requests one extended pass over t59, all 277 guided studies and the ten portrait studies. Skip concurrent development while this claim is active. No expansion.
+
 ## AR29-D · All artist biographies covered · 29 December 2026
 
 Manual run manual-light-20261229-170754-UTC, started 17:07:54 UTC on b32e6c7. Claim 1b733d8. [First stage](https://github.com/paullenz/art/commit/935b62c1b217bc58ff2066d34c587e5ef3463f67), [additional readings](https://github.com/paullenz/art/commit/11f5c6f131b1194c118537027a9d6c67e12387f7) and [activation](https://github.com/paullenz/art/commit/f88972ef1f26f23c13fdedea5f9a95df27b779fe). This handover releases the claim.
