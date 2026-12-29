@@ -1,8 +1,27 @@
 # Artist catalogue\n
 
-## ACTIVE CLAIM · AR29-D · manual-light-20261229-163849-UTC, started 16:38:49 UTC on 3113b55
+## AR29-D · Northern workshops, patrons and print · 29 December 2026
 
-Manual run in progress. Skip overlapping scheduled runs. Extended target 40,000–45,000 words reviewed, same light editing. a6 a142 a144 a47 / a48 a19 a20 a49 / a50 a21 a42 / a43 a65 a66 / a67 a145 a44. No expansion.
+Manual run manual-light-20261229-163849-UTC, started 16:38:49 UTC on 3113b55. Claim a5e9e7e. [Stage](https://github.com/paullenz/art/commit/062a3c06884ab6295244cdf8db917bf8935a8bd8) and [activation](https://github.com/paullenz/art/commit/c6f974fdccfcd88a8cda310bc86fd62d9f2aea27). This handover releases the claim. The scheduled run for 16:45 UTC was recorded complete during this reservation without an intervening change on main.
+
+Paul requested greater coverage. The development task now aims to review 40,000–45,000 existing reading words per available run, typically 15–19 readings in several groups. Continue the light stylistic pass with no cutting quota. Keep the argument, anecdotes, evidence, qualifications and teaching points. Leave fluent prose alone.
+
+| Completed readings | Original words reviewed | Paragraphs edited | Words in edited passages | Net |
+| --- | ---: | ---: | ---: | ---: |
+| a6, a142, a144, a47 | 9,471 | 24 | 1,999 → 1,861 | −138 |
+| a48, a19, a20, a49 | 10,040 | 28 | 2,171 → 1,947 | −224 |
+| a50, a21, a42 | 8,015 | 20 | 1,616 → 1,424 | −192 |
+| a43, a65, a66 | 8,895 | 21 | 2,196 → 1,994 | −202 |
+| a67, a145, a44 | 7,538 | 21 | 1,755 → 1,622 | −133 |
+| Total | 43,959 | 114 | 9,737 → 8,848 | −889 |
+
+All 17 complete, none partial. No paragraph deletions. Campin now gives the interval before Daret’s registration as about a decade, leaving both dates in the Daret reading. Retained competing identifications, the uncertainty about Verhulst’s part in Bruegel’s education and the distinction between intended consolation at Isenheim and recorded responses. All 203 headings, 53 image markers, 365 citation markers and 32 comparisons preserved. Reading total carried forward from 420,295 to **419,406**. Still 107 artists, 361 views (343 embedded and 18 source-only), 277 studies and 175 connections.
+
+Verified all 20 source files against the baseline, rebuilt the chapter and search records, checked all 38 staged files on main and all 18 runtime files on Pages before activation. Checked the live index and all 146 chapter arrays against the intended text. Local and public Chromium at 320 and 1280 px covered the 17 readings, 32 comparison links, four searches, noindex and page width. Live paragraph checks ignored only external-link arrows. Image downloads excluded. No changes to rights or assessments.
+
+AR29 remains open. No new source checks counted. Carry forward Falkenburg film timings, Budapest pagination, earlier access limits, Gentile’s journey wording in a51 and the date of Andrea della Robbia’s June 1524 revocation. Keep expansion deferred.
+
+**Next route** · 42,100 words. Take a79, a80, a52, a53, a54 (11,931), then a45, a55, a56 (6,912), then a153–a157 (11,329) and a158–a162 (11,928).
 
 ## AR29-D · Women’s workshops, illumination and court miniatures · 29 December 2026
 
