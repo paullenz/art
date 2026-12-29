@@ -260,4 +260,16 @@ lesson.splice(place,0,
  '?What can I check without reading Italian?|You can check that there are six names before that phrase, that Lorenzo has yet to name himself in the list and that the number 34 further down the page refers to the judges. The vote is being reported by one of the competitors. This page is a printed edition of his account.',
  'Now return to your first vote. If you used the colour of either relief as evidence for its maker’s skill, read Alison Wright’s note 16 on page 9. Make a second version of your sentence which gives the designer credit only for what you can still defend. If you voted on other grounds, explain whether the decision to test gilders might have mattered to the guild’s timetable.',
  '@fWright')
+for(const key of ['cat172_3','cat172_9','cat172_0','cat173_6'])foundations.sources[key]=library.sources[key]
+lesson.splice(lesson.indexOf('#File two reports'),0,
+ '#What could the judges keep?',
+ 'A generation later the cathedral officers had an unusually good way to check what they were buying. As a clerk, draw the face of the proposed sacristy door from the specification on printed page 197. Allow two leaves and five squares on each. Put a head at each corner. How can the answer come to twenty-four?',
+ '@cat172_3',
+ '?Where have the other sixteen heads gone?|Each pair of adjacent squares on a leaf shares two corners. There are four such boundaries per leaf. Check one finished square against the detail of Augustine. The contract also specifies a shrine for the seated figure. Is it there?',
+ '@cat172_9',
+ 'The officers kept a model, and the agreement distinguishes some ornament visible on it from the work covered by the price. Write a single sentence explaining what a model could settle. Write another about what it left for negotiation. Would you change either sentence for the earlier Baptistery trial, where the work submitted was itself being judged?',
+ '?Why does February 1445 follow July 1445 here?|The Florentine year began on 25 March. Look for the modern equivalent in the heading on page 196. Gentilini dates the invitation to July 1445 and the agreement to February 1446. This is one commission with three contractors.',
+ '@cat172_0',
+ 'Optional follow-up. In the Opificio photographs find the infant numbered 6 with the pieces apart. As the person receiving the shipment, what information would you want written on the pieces themselves? Find out what the workshop actually did before firing.',
+ '@cat173_6')
 })()

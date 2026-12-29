@@ -265,3 +265,9 @@ Re-examined the local views of Catharina van Hemessen (68_1), Sofonisba Anguisso
 ### Q15e · Gaspar Vaz · 28 December 2026
 
 Three new objects are represented by direct holding-institution records only (170_1–170_3). The site embeds none of their reproduction files. The museum catalogue provides an attribution and dimensions for each object; these facts cannot authorise image reuse or a relative-scale photograph. Existing seven source-only records, including Nelli, remain unchanged. The new three rows are recorded in rights/gallery.tsv.
+
+### Q15f · Della Robbia · 29 December 2026
+
+The seven Met object pages and corresponding Collection API records for 172_1, 172_4, 173_1, 173_2 and 173_4–6 identify public domain objects with downloadable Open Access photographs. Checked each primary image against the object, maker qualification and accession number. The Met releases these images under [CC0](https://www.metmuseum.org/hubs/open-access). The display JPEGs retain the full composition with the longer edge reduced to 1,450 pixels. Individual sources, credit lines and use appear in [gallery.tsv](rights/gallery.tsv). 173_5 shows a later frame in monochrome. 173_6 shows the unframed roundel and belongs to the workshop category.
+
+The Opera photographs and conservation plates for 172_2, 172_3 and 173_3 remain external. Other photographs used for details of the organ gallery and bronze door are links only. No photographic clearance inferred from the age of the sculptures. The table above remains a historical snapshot.

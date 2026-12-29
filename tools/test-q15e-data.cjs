@@ -3,7 +3,7 @@
 'use strict'
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const cp=require('node:child_process')
-const guideNames='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing women-workshop q15-gaspar-vaz gaspar-vaz-studies q15-michelozzo michelozzo-studies'.split(' ')
+const guideNames='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing women-workshop q15-gaspar-vaz gaspar-vaz-studies q15-michelozzo michelozzo-studies q15-robbia robbia-studies'.split(' ')
 const manifest=()=>JSON.parse(fs.readFileSync('tools/reading-sources.json','utf8'))
 function editorial(generated=false){
  const scripts=manifest()
@@ -40,8 +40,27 @@ const count=c=>read(c,`(()=>{
  const a=snapshot(canonical),b=snapshot(built)
  for(const k of Object.keys(a))assert.deepEqual(b[k],a[k],k)
  const inv=count(built);assert.deepEqual(inv,count(canonical))
- assert.equal(inv.artists,105);assert.equal(inv.views,348);assert.equal(inv.embedded,336);assert.equal(inv.sitewide,479);assert.equal(inv.studies,264);assert.equal(inv.edges,170);assert.equal(inv.reviewed,170)
+ assert.equal(inv.artists,107);assert.equal(inv.views,358);assert.equal(inv.embedded,343);assert.equal(inv.sitewide,489);assert.equal(inv.studies,274);assert.equal(inv.edges,175);assert.equal(inv.reviewed,175)
  assert.ok(inv.newBiography>=2000)
+ const gallery=fs.readFileSync('rights/gallery.tsv','utf8').split('\n')
+ for(const [n,refs,views] of [[172,16,4],[173,9,6]]){
+  const row=read(built,`(()=>{
+   const chapter=essays['a'+${n}]
+   return {words:chapter.lines.filter(x=>!/^([!#^%~])/.test(x)).join(' ').trim().split(/\\s+/).length,
+    refs:new Set(chapter.refs.map(k=>library.sources[k][1])).size,
+    works:A[${n}].keys.map(k=>[k,!!W[k].external,W[k].path,W[k].rights,!!W[guidedWorks[k].pair],figure(k)])}
+  })()`)
+  assert.ok(row.words>=2000);assert.equal(row.refs,refs);assert.equal(row.works.length,views)
+  for(const [id,external,path,url,pair,html] of row.works){
+   assert.ok(pair&&html.includes(url))
+   assert.equal(external,['172_2','172_3','173_3'].includes(id))
+   const evidence=gallery.filter(line=>line.startsWith(id+'\t'+url+'\t'))
+   assert.equal(evidence.length,1)
+   if(external)assert.ok(!path&&!html.includes('<img')&&evidence[0].includes('source only'))
+   else assert.ok(fs.existsSync(path)&&html.includes('CC0 1.0')&&evidence[0].includes('CC0\tCC0\tlocal'))
+  }
+  console.log('Della Robbia',n,row.words)
+ }
  const mi=read(built,`({
   words:essays.a171.lines.filter(x=>!/^([!#^%~])/.test(x)).join(' ').trim().split(/\\s+/).length,
   refs:new Set(essays.a171.refs.map(k=>library.sources[k][1])).size,

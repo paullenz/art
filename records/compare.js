@@ -52,6 +52,12 @@ const WorkComparison = (() => {
 
   // Reviewed object extents, in cm. Never authorise a photograph with these rows.
   const extents={
+    "172_1":[47.3,38.7,"overall niche","https://www.metmuseum.org/art/collection/search/204722"],
+    "173_1":[74.9,51,"unframed relief","https://www.metmuseum.org/art/collection/search/204566"],
+    "173_2":[164.5,164.5,"diameter of roundel","https://www.metmuseum.org/art/collection/search/194838"],
+    "173_4":[79.1,157.2,"whole lunette","https://www.metmuseum.org/art/collection/search/202499"],
+    "173_5":[91.4,47,"Met catalogue dimensions, component unspecified","https://www.metmuseum.org/art/collection/search/198564"],
+    "173_6":[54.6,54.6,"diameter without the wooden frame","https://www.metmuseum.org/art/collection/search/200557"],
     "68_1":[32.2,25.2,"oak panel, Basel museum dimensions","https://www.showonshow.com/kunstmuseum-basel/2024/ingenious-women/TOL%20-%20Ingenious%20Women%20KMB.pdf#page=2"],
     "72_1":[88,72,"canvas, reported in Global Makers and Ceán Bermúdez","https://adhc.lib.ua.edu/makers/s/makers/item/159"],
     "73_1":[27,23.8,"canvas, Accademia Nazionale di San Luca","https://artsandculture.google.com/asset/self-portrait-at-the-spinet-lavinia-fontana/_gH8Qmx8fVJNgA"],
