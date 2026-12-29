@@ -1361,3 +1361,30 @@ Reading count carried forward from 419,406 to **418,546**. No expansion or new s
 Verified 11 source files against the baseline, all 26 staged files on main and all 15 rebuilt runtime files on Pages before activation. Checked the activated index and all 146 chapter arrays. Local and live Chromium at 320 and 1280 px tested all 18 readings, their comparison links, four searches, noindex and page widths. Desktop navigation timed out once and passed on retry in a fresh session. Public paragraph checks ignored external-link arrows. Images and fonts excluded from live browser checks. No change to rights, exports or assessment.
 
 **Next route** · 41,786 words. Continue from Afonso into a170 and a163–a168 (15,278). Read t13 (3,268), then a127–a129 and a135–a137 (12,494), then a138–a141 and a143 (10,746). Reconcile coverage across all 107 biographies before moving on to remaining thematic readings.
+
+
+## AR29-D · All artist biographies covered · 29 December 2026
+
+Manual run manual-light-20261229-170754-UTC, started 17:07:54 UTC on b32e6c7. Claim 1b733d8. [First stage](https://github.com/paullenz/art/commit/935b62c1b217bc58ff2066d34c587e5ef3463f67), [additional readings](https://github.com/paullenz/art/commit/11f5c6f131b1194c118537027a9d6c67e12387f7) and [activation](https://github.com/paullenz/art/commit/f88972ef1f26f23c13fdedea5f9a95df27b779fe). This handover releases the claim.
+
+Paul increased the light editing target to about 60,000 existing reading words per available run. The hourly task now uses that guide. No cutting quota. Keep the standing guidance above, especially questions that invite a fresh look, varied endings and precise qualifications where a reader could mistake an inference for evidence.
+
+| Completed readings | Words reviewed | Paragraphs edited | Passage words | Net |
+| --- | ---: | ---: | ---: | ---: |
+| a170, a163–a168 | 15,278 | 37 | 3,238 → 2,732 | −506 |
+| t13, a127–a129, a135–a137 | 15,762 | 33 | 2,406 → 2,117 | −289 |
+| a138–a141, a143 | 10,746 | 23 | 1,696 → 1,473 | −223 |
+| t6, t7, t9, t10 | 11,984 | 32 | 2,559 → 2,139 | −420 |
+| t18, t20 | 3,124 | 11 | 823 → 673 | −150 |
+| t31, t28 | 4,191 | 16 | 1,298 → 986 | −312 |
+| First pass | 61,085 | 152 | 12,020 → 10,120 | −1,900 |
+| t15, t22 revisited after the earlier voice pilot | 3,169 | 8 | 490 → 412 | −78 |
+| Total | 64,254 | 160 | 12,510 → 10,532 | −1,978 |
+
+29 complete, none partial. Kept all paragraphs, 276 headings, 101 image markers, 490 citation markers, 49 comparisons and three other directives. Checked changed questions and endings against the originals. Retained the bend of Peter’s back, the fate of the couple inside Bosch’s globe and the argument about what losing the garden would cost. Corrected the location of the Four Crowned Saints in t10 using the [Musei del Bargello guide, p. 9](https://bargellomusei.it/wp-content/uploads/2024/01/ORS-brochure-1.pdf#page=9). The originals are upstairs at Orsanmichele.
+
+Reading count carried forward from 418,546 to **416,568**. No expansion or new claims counted. Still 107 artists, 361 views (343 embedded, 18 source-only), 277 studies and 175 connections. Carry forward the 1515 Vaz/Fernandes service wording for comparison against the deed, the Ghiberti agreement dates, Lucrezia Buti accounts, Gentile journey, Andrea della Robbia revocation, Falkenburg timings and pagination, and earlier access limits. AR29 remains open. No BIG29 or expansion.
+
+Checked 26 source files against the baseline, both stages on main and all 23 final changed runtime files byte for byte on Pages before activation. The second stage superseded the first deployment. Verified the activated index and all 146 chapter arrays. Local and live Chromium at 320 and 1280 px checked 29 readings, comparisons, four searches, page widths and noindex. Live paragraph checks ignored external link arrows. Images and fonts excluded from browser checks.
+
+**Next route** · The completed lists and pilot now account for all 107 biographies, 30 of 31 themes and all eight shared study chapters. Start with t59, Print, trade and religious change (5,411 words). Then move to the individual guided artwork studies in build-study-index.cjs order. Read the first ten study groups (zero-based 0–9, from 2_5 to 135_2, 171 study bodies, 54,758 words). Combined guide 60,169. Check prior study edits before counting fresh coverage, skip completed work and continue into group 10 from 27_7 if needed. Keep purposeful instructions in exercises. Record exact last ID. Edit sources, rebuild study data and search, and test actual study routes. Preserve all outstanding academic checks.
