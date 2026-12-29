@@ -830,3 +830,57 @@ Eight groups of 25, each with 15 general and ten targeted checks. The pages were
 - **255, 325, 408 and 425** · The dated Edelheere copy limits the chronology of the design. Saltmarsh’s figure caption establishes the wording used in print, leaving the attribution open. The El Greco source note distinguishes 1566 evidence from an earlier use of the title in 1563. Juan de Juni’s 1540 contract is distinct from the museum’s execution dates (425).
 - **369, 446–450** · Added the [Ghent conservation summary, PDF p. 4](https://visit.gent.be/sites/default/files/content/brochure/files/2020.01.27%20Restoration%20Ghent%20Altarpiece%20Synthesis.pdf#page=4) for 1951 alongside the imaging report’s decade. Located Titian’s sample in catalogue 5, printed p. 55, fig. 108. Checked both links in the lessons.
 - **Access** · Oxford Dictionary of National Biography access can vary. For 306, 311 and 381–385, some direct Italian museum and catalogue requests failed. The indexed institutional texts, including the Accademia’s companion entry for the relic, supplied the cited passages. For the Titian cross-section the museum PDF was read directly. For 421–425 consult Fernández del Hoyo’s printed pp. 111–14 for Juni’s commissions and testament.
+
+## 451–475 · Connections · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+451|G|[tie.a165.a164](https://paullenz.github.io/art/#connections/a165)|Larousse links Goujon and Lescot at the Louvre|cat165_0 nouveau Louvre|Supported
+452|G|[tie.a29.a30](https://paullenz.github.io/art/#connections/a29)|Giorgione disputed payment for canal façade in 1508|night 8 November|Supported
+453|G|[tie.a26.a22](https://paullenz.github.io/art/#connections/a26)|Bramante and Leonardo both active in Milan|renx3_2 chronology, Castello Sforzesco|Supported
+454|G|[tie.a24.a25](https://paullenz.github.io/art/#connections/a24)|Four painters contracted for ten frescoes|edSist PDF 36, 27 October 1481|Supported
+455|G|[tie.a7.a9](https://paullenz.github.io/art/#connections/a7)|Arched reliefs over Old Sacristy doors|edOld stuccos|Supported
+456|G|[tie.a8.a9](https://paullenz.github.io/art/#connections/a8)|Donatello assisted on Ghiberti’s north doors|edDuomoDon Battistero before Mandorla|Supported
+457|G|[tie.a2.a3](https://paullenz.github.io/art/#connections/a2)|Robert kneels as Louis crowns him|edLouis Roberto inginocchiato|Supported
+458|G|[tie.a19.a20](https://paullenz.github.io/art/#connections/a19)|Met identifies the Portinari couple|45.0 title and sitter names|Supported
+459|G|[tie.a28.a31](https://paullenz.github.io/art/#connections/a28)|Sebastiano’s picture went to Narbonne|lazarus paragraph on 1520|Supported
+460|G|[tie.a0.a1](https://paullenz.github.io/art/#connections/a0)|Laudesi commissioned Duccio’s panel in 1285|1.2 commission paragraph|Supported
+461|G|[tie.a3.a4](https://paullenz.github.io/art/#connections/a3)|Presentation for San Crescenzio chapel|comm8_p4 first paragraph|Supported
+462|G|[tie.a172.a171](https://paullenz.github.io/art/#connections/a172)|Agreement names Luca, Michelozzo and Maso|cat172_3 PDF 240, document 5|Supported
+463|G|[tie.a171.a8](https://paullenz.github.io/art/#connections/a171)|Michelozzo working on Matthew by January 1422|cat171_2 nettatura and Catasto|Supported
+464|G|[tie.a170.a162](https://paullenz.github.io/art/#connections/a170)|Viterbo reports Vaz in Afonso’s service|cat170_2 PDF 38, criado spelled creado|Supported
+465|G|[tie.a9.a10](https://paullenz.github.io/art/#connections/a9)|Donatello witnessed a payment to Masaccio|10.1 Gordon n.117, 18 December 1426|Supported
+466|T|[tie.a18.a29](https://paullenz.github.io/art/#connections/a18)|First Vasari edition puts Giorgione with Bellini|night stando coi Bellini, first edition only|Supported
+467|T|[tie.a29.a31](https://paullenz.github.io/art/#connections/a29)|Treccani calls Sebastiano’s involvement probable|ecMich probabile intervento|Supported
+468|T|[tie.a33.a34.competing-for-san-rocco](https://paullenz.github.io/art/#connections/a33)|Four San Rocco competitors in May 1564|roc opening named list|Supported
+469|T|[tie.a23.a22](https://paullenz.github.io/art/#connections/a23)|Vasari credited Leonardo with angel on left|reny1_0 Vasari paragraph|Supported
+470|T|[tie.a128.a127](https://paullenz.github.io/art/#connections/a128)|Met credits Last Supper weaving to Pannemaker provisionally|cat128_0 Probably woven by|Supported
+471|T|[tie.a142.a6](https://paullenz.github.io/art/#connections/a142)|De Werve called Sluter’s heir|q15Dijon PDF 61, nepveu et heritier|Supported
+472|T|[tie.a162.a161.gaspar-vaz-between-two-shops](https://paullenz.github.io/art/#connections/a162)|Vaz and Vasco Fernandes witnessed Maria Lopes’s assent|cat170_2 PDF 38, testemunhas da outorga|Supported
+473|T|[tie.a163.a162](https://paullenz.github.io/art/#connections/a163)|Henriques married Jorge Afonso’s sister|henriquesMarriage family, irmã|Supported
+474|T|[tie.a151.a150](https://paullenz.github.io/art/#connections/a151)|Town questions Teerlinc teaching Hilliard|cat151_0 n.10 on Strong’s hypothesis|Supported
+475|T|[tie.a13.a19](https://paullenz.github.io/art/#connections/a13)|National Gallery recognises Rogier’s influence on Memling|19.0 opening, scholarly judgement|Supported
+
+- [cat165_0 · www.larousse.fr](https://www.larousse.fr/encyclopedie/personnage/Jean_Goujon/121934)
+- [night · www.treccani.it](https://www.treccani.it/enciclopedia/giorgio-da-castelfranco-detto-giorgione_%28Dizionario-Biografico%29/)
+- [renx3_2 · www.cittametropolitana.mi.it](https://www.cittametropolitana.mi.it/aree-tematiche/turismo/Attrattori-turistici/bramante/bramante-nel-suo-tempo/)
+- [edSist · www.museivaticani.va](https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/eventi/2014/convegno_sistina_guida_en.pdf#page=36)
+- [edOld · www.wga.hu](https://www.wga.hu/html/d/donatell/2_mature/sacristy/index.html)
+- [edDuomoDon · duomo.firenze.it](https://duomo.firenze.it/it/opera-magazine/post/6760/donatello-e-l-opera-del-duomo)
+- [edLouis · capodimonte.cultura.gov.it](https://capodimonte.cultura.gov.it/litalia-chiamo-capodimonte-oggi-racconta-il-san-ludovico-di-tolosa-che-incorona-roberto-dangio-di-simone-martini/)
+- [45.0 · www.metmuseum.org](https://www.metmuseum.org/art/collection/search/437056)
+- [lazarus · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/sebastiano-del-piombo-incorporating-designs-by-michelangelo-the-raising-of-lazarus)
+- [1.2 · www.uffizi.it](https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-known-as-the-rucellai-madonna)
+- [comm8_p4 · www.uffizi.it](https://www.uffizi.it/en/artworks/presentation-at-the-temple)
+- [cat172_3 · upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/f/f7/Luca_della_Robbia_%28IA_lucadellarobbia00marq_0%29.pdf#page=240)
+- [cat171_2 · www.treccani.it](https://www.treccani.it/enciclopedia/lorenzo-ghiberti_%28Dizionario-Biografico%29/)
+- [cat170_2 · resources.warburg.sas.ac.uk](https://resources.warburg.sas.ac.uk/pdf/clh1500b2915060.pdf#page=38)
+- [10.1 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2003/the-virgin-and-child)
+- [ecMich · www.treccani.it](https://www.treccani.it/enciclopedia/sebastiano-del-piombo/)
+- [roc · www.scuolagrandesanrocco.org](https://www.scuolagrandesanrocco.org/en/tintoretto/sala-dellalbergo/)
+- [reny1_0 · www.uffizi.it](https://www.uffizi.it/en/artworks/verrocchio-leonardo-baptism-of-christ)
+- [cat128_0 · www.metmuseum.org](https://www.metmuseum.org/art/collection/search/459205)
+- [q15Dijon · www.acad.be](https://www.acad.be/sites/default/files/downloads/revue_tijdschrift_1932_vol_2_1.pdf#page=60)
+- [henriquesMarriage · eviterbo.fcsh.unl.pt](https://eviterbo.fcsh.unl.pt/wiki/Francisco_Henriques)
+- [cat151_0 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/hilliard-and-the-painters-of-1560s-london/)
+- [19.0 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/hans-memling)
