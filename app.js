@@ -148,6 +148,107 @@ function essayRoute(id){
  if(i<0)return ''
  return `<div role="navigation" aria-label="${name} essays"><small>${title} · Essay ${i+1} of ${route.length}</small><div class="row">${i?link(route[i-1],'← '+entry(route[i-1]).title):''}${i+1<route.length?link(route[i+1],'Next · '+entry(route[i+1]).title+' →'):link('ideas','Explore all ideas →')}</div></div>`
 }
+// Match the passage itself so a reordered chapter keeps its evidence beside it.
+const evidenceNotes={
+ "a7": [
+  [
+   "By the time Filippo was old enough",
+   "The span of the dome",
+   "The Opera gives 45.5 metres for the interior diameter and 55 for the exterior. The smaller number describes the gap the builders had to bridge.",
+   [
+    0,
+    "Opera del Duomo · Dome, opening description"
+   ]
+  ],
+  [
+   "Think about a single load",
+   "How the hoist reversed",
+   "The Vinci museum explains how changing the gearing reversed the winch while the oxen stayed yoked. The estimate of time saved is a thought experiment. No timed journey is recorded here.",
+   [
+    1,
+    "Museo Leonardiano · Three-speed winch, screw and gearing"
+   ],
+   [
+    0,
+    "Opera del Duomo · Construction dates and brickwork"
+   ]
+  ]
+ ],
+ "a8": [
+  [
+   "Twenty-eight compartments",
+   "Two commissions, two kinds of evidence",
+   "The museum in Florence counts the panels in the first set of doors. The casting evidence in Chicago concerns the later set. The traces left by cut channels survive whichever method produced the wax model.",
+   [
+    2,
+    "Opera del Duomo · North Doors, competition and format"
+   ],
+   [
+    3,
+    "Art Institute of Chicago · Gates of Paradise, lost-wax casting"
+   ]
+  ]
+ ],
+ "a172": [
+  [
+   "The words of Psalm 150",
+   "The inscription and the organ",
+   "The cathedral museum identifies the complete Latin psalm and describes the organ and singers on the north-east side of the crossing. The comparison with the rhythm of the columns is this essay’s reading.",
+   [
+    4,
+    "Opera del Duomo · Cantoria, first two paragraphs"
+   ]
+  ]
+ ],
+ "a173": [
+  [
+   "He had been born in Florence",
+   "The family and the workshop",
+   "Gentilini reconstructs the household in the opening paragraphs. Search for Via Guelfa for the purchase and apprese for the account of Andrea’s training with Luca.",
+   [
+    5,
+    "Giancarlo Gentilini · Della Robbia, Andrea, DBI 37 (1989)"
+   ]
+  ],
+  [
+   "At the hospital of the Innocenti",
+   "When did the children arrive?",
+   "The conservators date the commission to 1487. Gentilini goes further. In the paragraph beginning “Per lo spedale degli Innocenti” he dates installation in the existing openings to August that year.",
+   [
+    6,
+    "Opificio delle Pietre Dure · Tondi con putti, opening account"
+   ],
+   [
+    5,
+    "Gentilini · Della Robbia, Andrea, paragraph on the Innocenti"
+   ]
+  ],
+  [
+   "The workshop began with discs",
+   "What the kiln left behind",
+   "In Tecnica esecutiva the conservators describe the matching patches of glaze. Firing the pieces on edge is their reconstruction. The closing account records where the ten original roundels went after treatment.",
+   [
+    6,
+    "Opificio delle Pietre Dure · Technique and reinstallation"
+   ]
+  ]
+ ]
+}
+const evidenceLinks=[
+ "https://duomo.firenze.it/en/discover/dome",
+ "https://museoleonardiano.it/en/opera/three-speed-winch/",
+ "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8623/lorenzo-ghiberti-porta-nord-del-battistero",
+ "https://archive.artic.edu/ghiberti/themes.html",
+ "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-delle-cantorie/8629/luca-della-robbia-cantoria",
+ "https://www.treccani.it/enciclopedia/andrea-della-robbia_%28Dizionario-Biografico%29/",
+ "https://opificiodellepietredure.cultura.gov.it/attivita/andrea-della-robbia-tondi-con-putti-1487-ospedale-degli-innocenti-firenze/"
+]
+function passageEvidence(id,line){
+ const note=evidenceNotes[id]?.find(row=>line.startsWith(row[0]))
+ if(!note)return ''
+ const [,title,body,...sources]=note
+ return '<details class="auditNote"><summary>Sources · '+title+'</summary><p>'+body+'</p>'+sources.map(([key,label])=>'<div class="reading-link">'+outside(evidenceLinks[key],label)+'</div>').join('')+'</details>'
+}
 function chapters(o){
  let e=essays[o.id], headings=e.lines.filter(s=>s.startsWith('#')), seen=new Set(), figures=[],html='',parts=[]
  function flush(){if(html){parts.push(`<div class="passage"><div>${html}</div><aside>${figures.join('')}</aside></div>`);html='';figures=[]}}
@@ -161,7 +262,7 @@ function chapters(o){
   }else if(line.startsWith('~')){
    let [l,r]=line.slice(1).split('/')
    html+='<div class="reading-link">'+link('compare/'+l+'/'+r,'Compare '+W[l].title+' with '+W[r].title+' →')+'</div>'
-  }else html+='<p>'+annotate(line,o.id,seen)+'</p>'
+  }else html+='<p>'+annotate(line,o.id,seen)+'</p>'+passageEvidence(o.id,line)
  }
  flush()
  let ties=tiesFor(o.id)
@@ -260,7 +361,7 @@ function render(){
  else if(['gallery','artists','search','ideas'].includes(page)){
  if(!entry(window.previous)){query='';region='All regions'}
  category=({gallery:'Gallery',artists:'Artist',ideas:'Ideas',search:'Everything'})[page];catalogue(page)}
- else if(page==='about')main.innerHTML=`<section class="links" style="overflow-wrap:anywhere"><h1>About this edition</h1><p>The current editorial review covers Western Europe from 1250 to 1600. The wider collection remains available.</p><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>Selected studies of European, Mughal and New Spanish art. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline extends into the eighteenth century. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><h2>Images</h2><p>A photograph can have its own licence even when the artwork is in the public domain. Check the original file for attribution, modification and reuse terms. A separate notice marks Italian cultural heritage restrictions reported by Commons. See the <a href="https://github.com/paullenz/art/blob/main/RIGHTS-AUDIT.md">rights audit and evidence tables</a>.</p>${imageRegister()}<p>Open any image’s page for its source and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The register covers embedded images. Where reuse is uncertain, the study links to the source without displaying the image. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. The course cover crops Lorenzo Lotto’s ${link('32_7','Andrea Odoni')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
+ else if(page==='about')main.innerHTML=`<section class="links" style="overflow-wrap:anywhere"><h1>About this edition</h1><p>The current editorial review covers Western Europe from 1250 to 1600. The wider collection remains available.</p><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>Selected studies of European, Mughal and New Spanish art. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline extends into the eighteenth century. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><div class="auditNote"><h2>How this edition is made</h2><p>ChatGPT researches, drafts and revises the text under the project owner’s direction. It can misread a document or carry a mistake from one account into another. This edition has no independent academic peer review.</p><p>Where a passage has a Sources disclosure, open it to see which claim a document, object record or technical examination supports. A reading list gives wider context. For assessed work, consult and cite the original publication, recording the page or catalogue number you used.</p><p>The <a href="https://github.com/paullenz/art/blob/main/ACADEMIC-AUDIT.md">audit and corrections register</a> identifies the passages checked, dates and unresolved questions. A check covers only the claim listed. Automated tests check that the site works. They cannot verify an interpretation.</p><p>To <a href="https://github.com/paullenz/art/issues/new">report a correction on GitHub</a>, include the page link, the sentence in question and the evidence for a change. Issues are public. Please leave out personal details and coursework.</p></div><h2>Images</h2><p>A photograph can have its own licence even when the artwork is in the public domain. Check the original file for attribution, modification and reuse terms. A separate notice marks Italian cultural heritage restrictions reported by Commons. See the <a href="https://github.com/paullenz/art/blob/main/RIGHTS-AUDIT.md">rights audit and evidence tables</a>.</p>${imageRegister()}<p>Open any image’s page for its source and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The register covers embedded images. Where reuse is uncertain, the study links to the source without displaying the image. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. The course cover crops Lorenzo Lotto’s ${link('32_7','Andrea Odoni')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
  else home()
  course.back(page,l,r)
  MirrorRoute.connect(location.hash.slice(1),window.previous)
