@@ -322,11 +322,11 @@ Now give one of the judges a bishop’s question. Might a worshipper mistake the
 ^cat157_5`)
  extend('t58',`#The geography of a hat
 ~158_2/155_1
-Imagine building a map of northern painting from the hats worn by important men. In the Lisbon panel a dark brim stretches out over the hands joined in prayer. The museum calls the hat Burgundian. In the portrait in Paris, brilliant strokes on blue make it possible to follow the rise and fall of the folds without once touching the face. Cut out just the headgear and the two pieces might find themselves neighbours in a history of court dress.
+The dark brim above the folded hands in the Lisbon panel is identified by the museum as Burgundian. In the Paris portrait the bright strokes on blue describe the folds of another remarkable hat. The two details make suggestive neighbours in a history of clothing at court.
 ^cat158_0
 That arrangement tells us very little about the training of the man in Lisbon. The shape of a hat can travel on a head, in a merchant’s baggage or in the portrait of someone whose costume a second painter has been asked to reproduce. To make a case for the movement of a painter we need a detail less likely to travel independently.
-Try the transition from one cheek to the white cloth that frames it in Lisbon. The boundary between flesh and cloth changes from a fine brown line to a soft shadow in a very short distance. Find a similarly abrupt transition at the neck of the French king. A comparison of the sequence of colours in such tiny passages could tell us about habits of making. The common use of lead white detected in a sample would scarcely settle the question. Which colour went on first, which was allowed to dry and which was drawn through another might together prove much more revealing.
+In Lisbon a fine brown line marking the boundary between cheek and white cloth becomes a soft shadow within a short distance. A similar transition occurs at the neck of the French king. Technical analysis of the sequence of colours in these passages could reveal habits of work more distinctive than the shared presence of a common pigment such as lead white.
 ^cat158_3
-There is a political reason to keep Lisbon on this map. The Burgundian label can make a whole court look like a recipient of other people’s fashions. The same court was sending armed expeditions across the sea. A description of the people who arrived at the centre of this painted assembly needs a companion account of the power that allowed them to assemble on such terms.
+Lisbon’s place in this history was political as well as artistic. The court that adapted Burgundian fashions was itself dispatching armed expeditions overseas. The depiction of its assembly needs to be understood alongside the power that brought those people together.
 ^cat158_4`)
 })()

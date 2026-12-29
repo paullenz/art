@@ -58,7 +58,7 @@
     "https://musee.hospices-de-beaune.com/le-musee"
   ]
 })
- pair("a12",22,"There are other pleasures in the frame. It is pa","12_3/13_5","The photograph here stops inside the frame. Compare the two headdresses instead. Margareta’s pleated linen falls in dense white strips beside her cheeks. In Rogier’s Portrait of a Lady the dark ground shows through the transparent wings of the veil.",["mar","edLady"])
+ pair("a12",22,"The frame is painted to resemble costly stone.","12_3/13_5","The photograph here stops inside the frame. Margareta’s pleated linen falls in dense white strips beside her cheeks; in Rogier’s Portrait of a Lady the dark ground shows through the transparent wings of the veil.",["mar","edLady"])
  pair("a13",33,"There is a harder problem in the portraits of Ha","13_5/19_8","The hands change the terms of the comparison. Rogier’s sitter lays one hand across the other at the bottom of the panel. Maria Portinari raises both towards someone beyond the left edge. Her gesture gives the absent neighbour a place.",["edLady","45.0"])
  pair("a14",28,"Federico da Montefeltro generally offered painte","14_4/14_7","In the Baptism the dove hovers above Christ’s head. In the altarpiece the egg hangs above Mary’s. Cover the top of each painting and the joined hands below still mark the centre. The geometry survives a change of subject more readily than the meaning of a suspended white shape.",["r5Brera","r7Baptism"])
  pair("a16",29,"In the Lamentation in Milan, the soles have come","16_8/13_1","Rogier van der Weyden takes us along the length of Christ’s body. We can follow the pull of its weight from one bearer to the next. Mantegna turns the same distance into the short, steep climb from the soles to the chin.",["r6Brera","r9DescentCanon"])

@@ -75,7 +75,7 @@ extend(12,{
     "https://www.museabrugge.be/volumes/general/PERSMAP_DEF_EN_mail_update.pdf#page=9"
   ]
 },`#A second employer in Bruges
-Joris van der Paele, a canon of Saint Donatian’s, had a different problem of time. He could pay for services to continue in the church long after he could attend them himself. How could someone who came to pray there in fifty years know whose generosity had made them possible? Van Eyck painted the canon on his knees, close enough to the Virgin to have a good reason for losing his place in his book.
+Joris van der Paele, a canon of Saint Donatian’s, could endow services in the church long after his own death. A painted likeness kept his identity before those who used the church in subsequent years. Van Eyck represented the canon kneeling near the Virgin, with his reading momentarily interrupted.
 Musea Brugge interprets the picture as a memorial for the canon. The striking thing about this memorial is that its subject was still alive when the painter finished it. Joris had time to make further provision for the future. And here a discrepancy opens up between two of the best sources we have.
 ^study11_f12
 #A sentence with two authors
@@ -83,17 +83,17 @@ The Latin on the lower frame distributes the credit with some care. Joris had th
 ^study11_a12
 The 1981 Groeningemuseum catalogue sets the inscription beside the records of the chapter. On 13 September 1434 Joris founded one chaplaincy. On 8 May 1441 he obtained permission for a second. The actual foundation of that second chaplaincy followed on 30 January 1443. By then Jan was dead. A person looking at the panel today can read in one breath a set of arrangements that took more than eight years to put in place.
 ^paeleCorpus
-The wording was brought up to date. Maximiliaan Martens discusses the radiograph of the lower frame. The image shows that the clause about the two chaplaincies belongs to a later intervention. Compare the two pieces of evidence. The radiograph makes it possible to distinguish the changed words. The documents give the reason that Martens places the change after the second foundation was made in 1443. A reconstruction of the precise earlier wording still requires a further argument.
+Maximiliaan Martens discusses a radiograph of the lower frame showing that the words referring to the two chaplaincies belong to a later intervention. On the basis of the documentary sequence, he places the change after the establishment of the second foundation in 1443. The precise wording of the earlier inscription remains a subject of reconstruction.
 ^paeleXray
 ^paeleReading
 One short word does give the beholder a place to stand. Hic means here. In Saint Donatian’s it would have joined the church in the words to the building around the reader. The richly dressed saint to the left has the same local force. Donatian was patron of the church. George, on the other side, shared the canon’s name.
 #Reading without spectacles
-The canon has interrupted his reading. He keeps hold of the spectacles and book while the armoured saint behind him undertakes the introduction. Follow the change of scale from the narrow rims in the old man’s hand to the broad curve of polished metal above him. Each surface has something to do with the trouble human beings take to see. One corrects the sight of an individual. The other turns a small part of the surrounding world into an image available to anyone who comes close enough.
+The canon has interrupted his reading, retaining the spectacles and book while the armoured saint behind him undertakes the introduction. The thin rims in his hand and the curved, polished armour above his head have complementary functions: one surface corrects an individual’s sight, the other reflects the surrounding world in miniature.
 ^study11_a12
 It is especially revealing to look up from the reflections to the text across the top of the frame. There the language of divine wisdom invokes everlasting light and a mirror without blemish. A man who could register a change in the angle of a metal surface by altering a few touches of colour had been given an opportunity to show just how dependent an earthly reflection is on the shape and finish of the receiving object.
 The two texts demand quite different things from the painter. At the top the terms of comparison are the sun, the stars and eternal light. At the bottom there is a particular ecclesiastical office, a particular man and an obligation incurred in Bruges. The interval is occupied by a face that has been left free to show what happens to skin over a lifetime. An ideal young canon would have served the lower inscription very badly indeed.
 ^study11_a12
-For a salaried court artist the work offers an instructive measure of professional independence. During the same years that ducal officers were disputing his remuneration, Jan could put his name on a major undertaking for a local churchman. The two kinds of employment overlapped. The evidence does not tell us which mornings belonged to the duke or whether the canon ever had to wait while a messenger from court was answered.
+The painting also demonstrates the professional latitude of a salaried court artist. In the years during which ducal officers disputed his remuneration, Jan undertook a major commission from a Bruges churchman. How he divided his working time between the two kinds of employment is lost.
 ^study11_f12`)
 extend(21,{
   "study11_c21": [

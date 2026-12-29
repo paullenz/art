@@ -446,10 +446,10 @@ A useful photograph for identifying a borrowed pose might be a very poor one for
 ^cat168_1`)
  extend('t58',`#The building a visitor could take home
 ~166_1/167_1
-Compare these two royal and aristocratic worlds from a distance of about a foot. It is an excellent distance for a reader of a French architectural book. It is a preposterous distance from which to inspect a house in Nottinghamshire. Photography gives us the pleasure of comparing two arrangements of projecting bays at the cost of concealing an important historical difference. One of these buildings already existed as a portable, repeatable view before the other had gone up.
+Reproductions bring a French palace and a house in Nottinghamshire down to the same scale. Historically the comparison was less symmetrical. A view of one of these buildings could already be carried from room to room and consulted at leisure in a book before the other was built.
 ^cat166_1
 ^cat167_1
 Du Cerceau’s first volume appeared in 1576. Work at Wollaton began in 1580. An opportunity for influence is easy to construct. A useful test would be to find a detail in the plate that a builder would be unlikely to arrive at independently and then look for it in an early drawing for Wollaton. The regular spacing of windows has too many good practical explanations to carry much weight. Even a convincing match would leave the question of who produced the book at a meeting, if there was one.
-Now reverse the direction of enquiry. The payment of a plasterer at Chatsworth, the correspondence of a patron looking for a particular craftsman and the later employment of a team at Hardwick tell us something about the circulation of skills without any resemblance between buildings having to bear the whole argument. A history organised by region needs to make room for journeys of very different lengths and for people who tried to arrange a journey that may never have taken place.
+Payment for plastering at Chatsworth, a patron’s correspondence about a craftsman and the subsequent employment of a team at Hardwick document the prospects and progress of skilled workers. Together with the publication of architectural designs, these records reveal a geography of the trades in which the extent of actual movement varies greatly.
 ^cat168_2`)
 })()

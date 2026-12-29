@@ -4,6 +4,8 @@
 
 Northern Renaissance route t58 → a12/a13 → t14 → Arnolfini/Descent and Weeks 14–15, then perspective t11/t17 and companion early Tuscan biographies if time permits. AR29 tone and reading flow first; no expansion. Local preparation waited for the previous manual claim to release.
 
+**Checkpoint · northern reading group.** Edited 92 existing paragraphs in t58, a12, a13 and t14 (7,177 original words → 4,746 revised, net −2,431). Kept all section, citation, image and pair markers, and all chapter reference totals. Local 320/1280 checks passed for the four chapters, study-a6, Arnolfini/Descent studies and Weeks 14–15; all 146 chapter arrays compared exactly to intended edits. Staged files await activation after further related work and public asset checks. The current public reading total remains 424,622. No sample changes.
+
 ## AR29-D first · Voice across a long read · 29 December 2026
 
 Paul has asked that the next work concentrate on tone and make the writing feel less AI-generated. **Make the sustained prose edit the first job of every free block for now.** Preserve AR29’s evidence standards, teaching aims and authorship disclosure. Correct consequential errors as they surface. All expansion including BIG29 and the missing Term 3 bridge stays deferred.

@@ -470,12 +470,12 @@ The Lisbon catalogue identifies Joseph of Arimathea at the head and compares the
 One woman has lifted both hands clear of the work. In the darkness under the rock those two light sleeves make a second opening above the tomb. Compare the woman with the raised arm in Juni’s carving. The space overhead can be left to the mourners precisely because the business of bearing weight takes place so much lower down. Set the two images at the same height and notice how much more of the Portuguese picture the gesture occupies. [3]`)
  extend('t58',`#How far did a workshop travel?
 ~161_1/163_1
-A Flemish painter living in Lisbon made work for Évora. A painter from Viseu trained in Lisbon and took part in commissions back in Viseu. If you shade a map according to the birthplace of the painter you give the two careers very different colours. Shade it according to where men learnt whom they could call upon when a large order came in and Lisbon begins to stand out.
+A Flemish painter resident in Lisbon worked for Évora. A painter from Viseu trained in Lisbon and returned to commissions in his home city. Both careers depended significantly on the professional networks of the capital, irrespective of where their earliest training took place.
 ^cat163_0
 ^cat161_5
-The scale of the order matters. In the Évora commission a carved structure could impose nearly identical widths on panels filled with a crowd and panels occupied by a pair of figures. To explain that similarity by a common taste in composition would leave the carpenter with very little to do. Follow the drawing for the structure as well as the movements of the painter.
+A carved framework for the Évora commission imposed similar panel widths on crowded scenes and more sparsely populated ones. The resulting compositional resemblance was in part a matter of carpentry. Drawings for the structure are therefore important alongside evidence for the activities of the painters.
 ^cat163_2
-There is a limit to the usefulness of “northern” here. It locates one journey in the career of Henriques. It fails to tell us why Anthony holds a crucifix, why a community of women at Setúbal looked towards an apparition to three women saints or why a single figure could take over the principal field of an altarpiece at Viseu. For those questions the relevant distances may be the length of a nave and the height of a ledge.
+The term northern helps locate the migration of Henriques. The crucifix in Anthony’s hands, the apparition to three women saints at Setúbal and the commanding scale of a single figure at Viseu have much to do with the institutions and buildings to which the paintings belonged.
 ^cat162_4
 ^cat161_3`)
 })()
