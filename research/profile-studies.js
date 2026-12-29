@@ -42,6 +42,7 @@ for(const [header,{members,lines}] of groups){
 ;(()=>{
  const c=library.chapters.a45
  const sources={
+ lippiReturn:['Dizionario Biografico degli Italiani · Lippi, Filippo (2004), return to Santa Margherita and renewal of vows','https://www.treccani.it/enciclopedia/filippo-lippi_(Dizionario-Biografico)/'],
  lippiPrato:['Musei Diocesani di Prato · Filippo Lippi, chapel commission and glass','https://www.museidiocesanidiprato.it/it/filippo-lippi/'],
  lippiPistoia:['Dillian Gordon · The Pistoia Santa Trinita Altarpiece, especially notes 36–38','https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2003/the-pistoia-santa-trinita-altarpiece'],
  lippiTrinity:['National Gallery · The Pistoia Santa Trinità Altarpiece, 1455–60','https://www.nationalgallery.org.uk/paintings/francesco-pesellino-and-fra-filippo-lippi-and-workshop-the-pistoia-santa-trinita-altarpiece'],
@@ -84,9 +85,10 @@ for(const [header,{members,lines}] of groups){
  'The window also supplies a warning for anyone using the chapel as evidence. The diocesan account dates the saints of the lowest register to the nineteenth century. A comparison of their faces with those on the adjoining wall could yield a long list of differences, all irrelevant to the question of how Lippi and Lorenzo worked together. Begin with the upper scene and keep a record of which part of the window you have examined.',
  '^lippiPrato',
  '#Lucrezia Buti and the limits of the family story',
- 'In 1456 Lippi was serving as chaplain to a community of women at Prato. Lucrezia Buti was a nun there. Even the National Gallery’s accounts differ in how they describe her departure. Its biography of Filippo uses the language of abduction. Its biography of their son describes an elopement. One formulation assigns the action to the painter, the other implies a shared decision. Neither museum summary supplies Lucrezia’s own account. A responsible biography should leave room for that silence.',
+ 'In 1456 Lippi was serving as chaplain to a community of women at Prato. Lucrezia Buti was a nun there. Even the National Gallery’s accounts differ in how they describe her departure. Its biography of Filippo uses the language of abduction. Its biography of their son describes an elopement. One formulation assigns the action to the painter, the other implies a shared decision. Neither museum summary supplies Lucrezia’s own account. There was also a journey back. The Dizionario Biografico records her return to Santa Margherita late in 1458 and her vows in December 1459. A story that ends at the convent gate loses a year in which Lucrezia was living inside it again.',
  '^cat45_0',
  '^lippiSon',
+ '^lippiReturn',
  'Their son Filippino was probably born in Prato in 1457. He would have been about twelve when Filippo died in Spoleto in 1469, during another great fresco commission. Filippino later trained with his father’s pupil Botticelli. A resemblance between father and son might therefore have passed through the practice of a third artist.',
  '^lippiSon',
  '#The halo and the family likeness',

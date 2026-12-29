@@ -100,7 +100,7 @@
     "https://www.metmuseum.org/art/collection/search/200557"
   ],
   [
-    "Allan Marquand · Andrea della Robbia and his atelier, vol. I, documents 67–69, division and revocation (Latin)",
+    "Allan Marquand · Andrea della Robbia and his atelier, vol. I, documents 67–69, division and revocation (Latin, doc. 69 starts on PDF 68)",
     "https://upload.wikimedia.org/wikipedia/commons/f/ff/Andrea_della_Robbia_and_his_atelier_%28IA_andreadellarobbi01marq%29.pdf#page=64"
   ]
 ]
@@ -408,7 +408,7 @@ Two of Andrea’s sons, Marco Giovanni and Francesco Iacopo, received the Domini
 ^cat173_0
 When Andrea came to divide the enlarged house in Via Guelfa between Giovanni Antonio, Luca Bartolomeo and Girolamo Domenico in 1522, an awkward question arose about a room by the kitchen. It contained a kiln and troughs. The arrangement would give Girolamo the room but require Giovanni to build a wall to make a passage two and a half braccia wide to the garden. In February 1523 Andrea changed his mind. Giovanni was to have the room intact, with a door through to the garden. Girolamo was to have a small room elsewhere. Even the position of a brick column by a path mattered to the settlement.
 ^cat173_8
-In June 1524 Andrea revoked the will. The published transcription gives the third of the month, Gentilini the twelfth. The day needs checking against the manuscript. He died in Florence on 4 August 1525 and his funeral took place at San Marco. We cannot use those beautifully detailed provisions as a plan of the workshop the sons actually inherited. They tell us something almost as valuable. The family had learnt to break up an altarpiece six metres high and put it together again on a mountain. Yet even a second attempt to settle the use of a single room at home proved provisional.
+In June 1524 Andrea revoked the will. Look at the opening line of document 69 in Marquand. The number twelve belongs to the indiction, a cycle used in dating documents. The day follows in words, die tertio, the third. Gentilini gives 12 June. To settle the discrepancy we would need to check the notary’s register against the printed Latin. He died in Florence on 4 August 1525 and his funeral took place at San Marco. We cannot use those beautifully detailed provisions as a plan of the workshop the sons actually inherited. They tell us something almost as valuable. The family had learnt to break up an altarpiece six metres high and put it together again on a mountain. Yet even a second attempt to settle the use of a single room at home proved provisional.
 ^cat173_8
 ^cat173_0`.split('\n'),
  ['t10'],['A lesson in clay','Andrea learnt his trade from his uncle. Compare where the weight of the child falls and what that leaves the mother free to do.','172_1'])

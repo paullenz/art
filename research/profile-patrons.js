@@ -128,6 +128,7 @@ Extended · Set the closed wings beside the Flight below. Which features still d
 Scholarly · Use the Met essay to separate evidence for the ownership of designs, the practice of illumination and the attribution of a particular page. Which of those claims could a court settle without looking at a single brushstroke?
 ^davMet`)
 extend(51,{
+  "fabRoute": ["Web Gallery of Art · Gentile da Fabriano, Adoration detail, first two paragraphs on the route out of Jerusalem", "https://www.wga.hu/html_m/g/gentile/adormagi/adormag1.html"],
   "r8GentileLife": ["Dizionario Biografico · Gentile’s documented family and Florentine guild entry", "https://www.treccani.it/enciclopedia/gentile-di-niccolo-di-giovanni-di-massi-detto-gentile-da-fabriano_%28Dizionario-Biografico%29/"],
   "fabLife": [
     "Treccani · Gentile da Fabriano, career (Italian)",
@@ -164,7 +165,10 @@ The Venetian painting is lost. Treccani nevertheless gives it a consequential pl
 The November 1422 guild entry helps place Gentile close to the church where Palla Strozzi’s altarpiece would stand. The Uffizi gives 300 × 282 cm for the object. In the image on this site the small episodes in the predella are not shown. Their painted sky is one important counterweight to the concentration of gilding above. The original spurs and sword hilts include ornament raised from the surface. Unlike highlights carried in paint, a reflection on the metal can alter with a viewer’s position. At a reduced scale this interplay of painted and physical light is difficult to recover from the photograph.
 ^fabLife
 ^cat51_1
-Follow the little party on the skyline from its first sighting of the star to the visit to Herod and the journey home. The rocks give these events a continuous piece of country. The three arches overhead supply the pauses. Try covering the arches with a straight strip of paper. The hills still hold together, but it becomes more difficult to determine how often we have been asked to recognise the same travellers.
+Where are the riders under the right arch going? The Uffizi sends the kings home after their visit to the child. The Web Gallery of Art follows them out of Jerusalem and down towards the waiting family. Follow the bend in the road with a finger. How far can you trace a continuous procession before the rocks hide the connection?
+^cat51_1
+^fabRoute
+The three arches overhead supply the pauses. Try covering the arches with a straight strip of paper. The hills still hold together, but it becomes more difficult to determine how often we have been asked to recognise the same travellers.
 At the sides, Gentile has painted flowers, putting living things on the very structure that tells us where the represented country ends. Below, in the smaller scenes of Christ’s childhood, blue skies take over from the great field of precious metal. The change in the appearance of the world coincides with a change in the height at which we are invited to inspect it.
 ^cat51_1
 Even this unusually complete object has a substitute in it. The Presentation at the Temple at the right of the lower strip is a modern copy. The original is in the Louvre. The copy is useful evidence for the rhythm of the three episodes beneath the main scene. A judgement about the touch of Gentile’s brush made from that part of the Florentine display would be another matter.

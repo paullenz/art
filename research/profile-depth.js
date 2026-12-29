@@ -139,6 +139,7 @@ Extended · In Saint Jerome find the most distant object you can recognise. Retu
 Scholarly · Compare the two museums’ accounts of the London inscription. Write a catalogue date with a short justification. Name one further observation about the painted label that would change your confidence in your answer.
 ^antMadrid`)
 extend(54,{
+  "benDate": ["Enrico Brockhaus · Ricerche sopra alcuni capolavori d’arte fiorentina (1902), chronology under 1444 and note 1, PDF 79", "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ricerche_sopra_alcuni_capolavori_d%27arte_fiorentina_%28IA_gri_33125015573351%29.pdf#page=79"],
   "r8BenGate": ["BeGo · Ghiberti contract, wages and proposed bronze passages", "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-works/benozzo-in-the-international-scene/visit-of-the-queen-of-sheba-to-king-solomon-and-the-stories-of-saul-and-david/"],
   "benEarly": [
     "BeGo · Early training and documents, 1430–47",
@@ -169,7 +170,10 @@ Even the name of his first master escapes us. Bicci di Lorenzo had a busy worksh
 At San Marco the museum identifies Benozzo as a collaborator on Fra Angelico’s ambitious project. By 1447 we can follow him with Angelico to Rome and Orvieto as a principal assistant. An artist trusted to help execute an ambitious cycle may already have spent years learning his trade elsewhere. Calling him a pupil can obscure just what made him valuable to an older colleague.
 ^cat54_0
 #What a wage can tell us about a bronze door
-The BeGo’s career account dates Benozzo’s agreement with Ghiberti to 1 March 1444. Its separate entry for the Gates gives 24 January 1444 and specifies an arrangement with Lorenzo and Vittorio lasting three years: sixty, seventy and eighty florins for the successive years. It calls him a qualified painter. The difference between the dates in the two accounts warrants a check of the original documents and dating conventions rather than a silent change to one of them. Either account places him in paid, skilled work in bronze by 1444, a strong reason not to describe the relationship solely as a painter’s apprenticeship.
+Vittorio Ghiberti contracted on his father’s behalf with a man described as a painter. The BeGo museum gives Benozzo’s pay as sixty gold florins in the first year, seventy in the second and eighty in the third. Even before we know which piece of the door he touched, we have good reason to question the picture of a beginner learning a trade.
+^r8BenGate
+The museum gives two dates for the agreement, 24 January 1444 on the page about the door and 1 March 1444 in the biography. Enrico Brockhaus dates the agreement to 24 January, still 1443 by the Florentine calendar, and takes the three years up to 1 March 1447. Count back three years. March would make sense as the start of paid service. That is an inference from the term, and the change of calendar explains only the year.
+^benDate
 ^r8BenGate
 ^benEarly
 How far can we get from a rate of pay to a particular patch of bronze? Passages in the stories of Saul and David and the meeting of Solomon and the Queen of Sheba have been associated with Benozzo through comparison with his paintings. Put those attributions in pencil. The contract establishes a relationship. It cannot guide a finger to the exact point on a crowded door where one artist took over from another.
@@ -447,6 +451,8 @@ Extended · Open the two Louvre drawing records. Separate details belonging to t
 Scholarly · Compare the language of probability in the Louvre accounts of the donor and of Anna’s bequest. In which case is a named person securely documented but the identification of an object still in doubt?
 ^jacBook`)
 extend(55,{
+  "lippiFather": ["National Gallery · Fra Filippo Lippi, account of the departure from Prato’s convent", "https://www.nationalgallery.org.uk/artists/fra-filippo-lippi"],
+  "filFamily": ["Dizionario Biografico degli Italiani · Lippi, Filippino (2004), opening paragraphs on the complaint of 1461 and the will of 1488", "https://www.treccani.it/enciclopedia/filippino-lippi_(Dizionario-Biografico)/"],
   "filPair": [
     "National Gallery · Botticelli and Filippino, Adoration of the Kings",
     "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-and-filippino-lippi-adoration-of-the-kings"
@@ -468,7 +474,10 @@ Around 1490 a Milanese agent reporting from Florence summed up Filippino Lippi b
 By the time the report was written Filippino had a reputation capable of carrying him between major commissions. The National Gallery records demand for his altarpieces from Milan, Bologna and Genoa as well as work in Florence and Rome. The agent’s little genealogy helped make that independent career intelligible to strangers. It has been rather less helpful to a posterity inclined to leave him permanently in the company of his teachers.
 ^cat55_0
 #The boy from Prato
-Filippino was probably born in Prato in 1457. Biographers differ over how his mother Lucrezia Buti left the convent. The National Gallery describes an elopement in its account of Filippino and an abduction in its account of his father. Neither gives us Lucrezia’s own words. Filippino knew a working painter’s household as a boy, but his father died before he could see his son take charge of substantial parts of a commission.
+Filippino was probably born in Prato in 1457. An anonymous complaint of 8 May 1461 gets the boy’s name right and his mother’s name wrong. It names Spinetta, Lucrezia Buti’s sister. In his will of 1488 Filippino himself names Lucrezia as his mother. The complaint is much closer in time to the birth. Which of the two writers was better placed to tell the sisters apart?
+^filFamily
+The National Gallery describes an elopement in its account of Filippino and an abduction in its account of his father. The son’s will settles a question of kinship. It tells us nothing about Lucrezia’s wishes when she left the convent. Filippino was about twelve when his father died in 1469.
+^lippiFather
 ^cat55_0
 What would Sandro Botticelli have recognised in the younger Lippi? A modern viewer can line up three Madonnas and trace a resemblance between the faces. The more revealing evidence of what Botticelli was prepared to entrust to his colleague may be a line of backs and shoulders in a very crowded painting in London.
 #The man rolling up his sleeve
