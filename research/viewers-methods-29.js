@@ -1,0 +1,31 @@
+// Additional seminar material for existing lessons. No saved state.
+;(() => {
+ const seminars = {
+  10: ['Who could inspect the work?', `
+<p>The beggar has already taken hold of the green cloth. Follow his hand up to Martin’s, then step back far enough to take in <a href="#compare/157_2/157_1">both side altars at San José</a>. In the gap between the canvases imagine the main altar with Joseph. How much of the exchange could you follow from the far side of the chapel?</p>
+<p>In Toledo one group of viewers had a financial reason to get close. In <a href="https://www.toledo.es/wp-content/uploads/2017/01/siete-letras-libro-02.pdf#page=173" target="_blank" rel="noopener">the transcription of Pedro Ortiz’s protocol, document 14, printed pp. 157–58</a>, find <i>dos personas</i>. El Greco and Martín Ramírez would each choose one person to value the finished work. Disagreement could bring in a third. Their brief extended to three installed altarpieces, down to the gilded woodwork. A badly fitted joint could matter to an appraiser even if invisible to a worshipper.</p>
+<p>Which Martín had the power to choose? Check <a href="#a157">Two men called Martín</a> before you answer. The arrangement gives us a reason to expect an inspection. It leaves us without an attendance list. Could a poor man like the one in the <a href="https://www.nga.gov/artworks/1164-saint-martin-and-beggar" target="_blank" rel="noopener">Washington canvas</a> have come in to pray? What kind of chapel record would you look for?</p>
+<p>Take the distinction between judging and entering to <a href="#course/11">Florence</a>.</p>`],
+  11: ['The door from the other side', `
+<p>Imagine a Florentine walking up to the finished Baptistery doors in 1424. The reliefs face the cathedral. Someone inside, waiting to come out, has a series of lions for company. The <a href="https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-delle-sculture/9253/lorenzo-ghiberti-retro-della-porta-nord-di-ghiberti" target="_blank" rel="noopener">Opera’s record of the reverse</a> describes bronze panels on a timber frame and suggests an allusion to the city’s lion, the Marzocco. Why put a civic emblem where a crowd outside could never see it with the doors shut?</p>
+<p>There is a third position, in the workshop. In <a href="#a8">the biography of Ghiberti</a> find the Calimala’s requirement of 1 June 1407 for a daily account of the work. What could the merchants learn about the labour behind a door before anyone could walk through it? The competition bronzes in this lesson were trials. Neither viewer would find the trial scene of Abraham on the finished North Doors.</p>
+<p>Follow the change of viewpoint into <a href="#course/13">a hospital church in Bruges</a>.</p>`],
+  13: ['Who would recognise the crane?', `
+<p>Between the columns of <a href="https://collectie.museabrugge.be/en/collection/work/id/O_SJ0175_I" target="_blank" rel="noopener">Memling’s St John Altarpiece, Musea Brugge, O.SJ0175.I</a>, you can pick out the crane used to lift wine barrels in Bruges. The museum connects the wine levy to the hospital whose sisters and brothers commissioned the work for their church. A tiny incident in a landscape gives us a way into the institution’s accounts.</p>
+<p>How near would a patient have to be to recognise that machine? Try the view with the whole triptych visible, then enlarge the centre. A sister responsible for hospital business might recognise the source of income at once. A porter might recognise the work before he saw any connection with a tax. Both are imagined responses. What would you need to know about the route from the ward to the altar before putting either person in front of it?</p>
+<p>Compare <a href="#a19">Memling’s other patrons</a> with <a href="#course/14">a woman who could order a picture locked</a>.</p>`],
+  14: ['A key to the chamber', `
+<p>Who lets us into Van Eyck’s painted chamber? The <a href="#12_10">mirror</a> gives two figures a place at the threshold. Outside the painting, the first door we can say much about belongs to the picture itself.</p>
+<p>In <a href="https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait" target="_blank" rel="noopener">Campbell’s catalogue, Provenance, notes 3–6</a>, Margaret of Austria orders a lock at Mechlin in 1516. With the shutters closed, the donor’s arms could announce a gift at court while the couple’s hands remained out of sight. The order survives. Who kept the key?</p>
+<p>In Madrid in 1599 Jakob Quelviz saw a gesture that reminded him of a promise to marry. Keep the comparison in his wording. We have a visitor’s reading of the hands more than a century after Van Eyck painted them. How close can we come to recovering the responses of <a href="#course/19">the women who lived with one in Florence</a>?</p>`],
+  19: ['A seat at supper', `
+<p>In <a href="#a74">Plautilla Nelli’s Last Supper</a> the cloth hides a whole row of knees. Across the room, real diners could have looked down at their own. How would painting the figures at life size change the relation between those two tables?</p>
+<p><a href="https://www.smn.it/en/magazine/the-last-supper-by-plautilla-nelli-in-santa-maria-novella/" target="_blank" rel="noopener">Santa Maria Novella’s installation account</a> places the canvas in the refectory of Santa Caterina di Cafaggio. A woman of the community made the picture. Other women there had opportunities to see it repeatedly. A visitor who bought a smaller painting from the convent might never have seen this one. Read the passage on Vasari’s report of paintings in Florentine homes in Nelli’s biography. Which crossed the threshold more readily, a buyer or a painting?</p>
+<p>Set one possible response at dinner beside <a href="#course/14">Quelviz’s description in Madrid</a>. What can an account of a room recover that a visitor might leave out? Whose words would you still like to hear?</p>`]
+ }
+ const original = academicPractice.reading
+ academicPractice.reading = id => {
+  const row = seminars[id]
+  return original(id) + (row ? '<details class="courseBox evidenceSeminar" style="overflow-wrap:anywhere"><summary>Looking and evidence · '+row[0]+'</summary>'+row[1]+'<small>Teaching interpretation · 29 December 2026</small></details>' : '')
+ }
+})()
