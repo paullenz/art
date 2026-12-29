@@ -57,3 +57,42 @@ Pages in reading order are [Brunelleschi](https://paullenz.github.io/art/#a7), [
 - [Gibson’s article](https://www.uvm.edu/~hag/bosch/gibson-bosch-iconography.pdf) downloaded successfully. Title page confirms the 1973 article in volume 24, pp. 1–26.
 - [Cristina Neagu’s translation of Dürer’s letter](https://emlo-edit.bodleian.ox.ac.uk/culturesofknowledge/transcripts/durer/1049401_Durer_Heller_24071509_Neagu_transl_v3.pdf) was indexed with the correct date and text but returned HTTP 503 on a direct request. For comparison search [T. Sturge Moore’s Albert Dürer](https://www.gutenberg.org/files/9837/9837-h/9837-h.htm) for “July 24, 1509”. Identify the version used. The wording differs.
 - [Report a correction](https://github.com/paullenz/art/issues/new) with the page, passage and supporting source. Omit private details. Record future corrections here with date, previous wording, reason, revision and verification.
+
+## 026–050 · Northern object records · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+026|G|[47_1](https://paullenz.github.io/art/#47_1)|About 1435|o0 date|Supported
+027|G|[47_1](https://paullenz.github.io/art/#47_1)|Oil on oak|o0 materials, Baltic or Polish oak|Supported
+028|G|[47_1](https://paullenz.github.io/art/#47_1)|NG653.2|o0 inventory|Supported
+029|T|[47_1](https://paullenz.github.io/art/#47_1)|Unnamed sitters|o0 description, opening|Supported
+030|T|[47_1](https://paullenz.github.io/art/#47_1)|Present frame modern|c0 technical notes, obverses|Unverifiable. Original frames lost, current date unspecified
+031|G|[47_2](https://paullenz.github.io/art/#47_2)|About 1427–32|o1 date|Supported
+032|G|[47_2](https://paullenz.github.io/art/#47_2)|Oil on oak|o1 medium|Supported
+033|G|[47_2](https://paullenz.github.io/art/#47_2)|56.70a–c|o1 number|Supported
+034|T|[47_2](https://paullenz.github.io/art/#47_2)|Workshop attribution|o1 artist|Supported as catalogue attribution
+035|T|[47_2](https://paullenz.github.io/art/#47_2)|Wings and portraits added in stages|o1 final overview paragraph|Supported as technical inference
+036|G|[48_1](https://paullenz.github.io/art/#48_1)|1449|o2 date|Supported
+037|G|[48_1](https://paullenz.github.io/art/#48_1)|Oil on oak|o2 medium|Supported
+038|G|[48_1](https://paullenz.github.io/art/#48_1)|1975.1.110|o2 number|Supported
+039|T|[48_1](https://paullenz.github.io/art/#48_1)|Later halo encouraged Eligius identification|o2 opening and audio transcript|Supported
+040|T|[48_1](https://paullenz.github.io/art/#48_1)|Halo removed|o2 opening|Supported
+041|G|[49_1](https://paullenz.github.io/art/#49_1)|About 1512–15|o3 date|Supported
+042|G|[49_1](https://paullenz.github.io/art/#49_1)|Oil on wood|o3 medium|Supported
+043|G|[49_1](https://paullenz.github.io/art/#49_1)|49.7.21|o3 number|Supported
+044|T|[49_1](https://paullenz.github.io/art/#49_1)|Family recurs in the distance|o3 opening, continuous narrative|Supported
+045|T|[49_1](https://paullenz.github.io/art/#49_1)|Town is their destination|o3 opening|Supported as museum reading
+046|G|[139_1](https://paullenz.github.io/art/#139_1)|About 1495|o4 date|Supported
+047|G|[139_1](https://paullenz.github.io/art/#139_1)|Limewood|o4 medium|Supported
+048|G|[139_1](https://paullenz.github.io/art/#139_1)|1970.137.1|o4 number|Supported
+049|T|[139_1](https://paullenz.github.io/art/#139_1)|Grey-black stain|o4 medium and eyes|Supported
+050|T|[139_1](https://paullenz.github.io/art/#139_1)|90.2 × 35.6 × 14.9 cm|o4 dimensions|Supported
+
+- [o0 · National Gallery, A Woman](https://www.nationalgallery.org.uk/paintings/robert-campin-a-woman)
+- [c0 · Lorne Campbell, A Man and a Woman (1998)](https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/a-man-and-a-woman)
+- [o1 · Met, Annunciation Triptych](https://www.metmuseum.org/art/collection/search/470304)
+- [o2 · Met, A Goldsmith in his Shop](https://www.metmuseum.org/art/collection/search/459052)
+- [o3 · Met, The Rest on the Flight into Egypt](https://www.metmuseum.org/art/collection/search/436101)
+- [o4 · Met, Seated Bishop](https://www.metmuseum.org/art/collection/search/470315)
+
+**Checkpoint** · 24 supported, one unverified. The catalogue discusses the lost frames through colour traces at the edges. That evidence cannot date the replacement. Narrow 47_1 accordingly at publication. No claim of independent review. The three general checks per object cover date, material and inventory identification. The targeted checks address interpretation, attribution, alteration or measurements.
