@@ -55,4 +55,61 @@ The horse is doing something very different. It has to supply a motive force for
 There is an instructive difference between that stag and the donkey in Giovanni’s Saint Francis. Jacopo gives the animal a precarious footing to make us conscious of height. Giovanni plants his squarely in a meadow. The surprise comes when we follow the grass to the left and find that the meadow itself ends in a precipice. A spectator who had learnt to look down from Jacopo’s ledge would have had some preparation for the drop. This is one sense in which the practice of a family workshop might survive a thorough change of technique. The comparison requires neither a tracing of the stag nor proof that Giovanni once held this particular book open on a table.
 ^vMountain
 ^cat61_0`)
+extend(62,{
+ "vMaze": [
+  "Daniel Wallace Maze · Giovanni Bellini: Birth, Parentage, and Independence, Renaissance Quarterly 66, an alternative genealogy",
+  "https://www.journals.uchicago.edu/doi/full/10.1086/673583"
+ ],
+ "vLayard": [
+  "Tatiana Sizonenko · Artists as Agents, 2013, discussion of Layard’s catalogue and the Leeds exhibition, pp. 10–11",
+  "https://escholarship.org/uc/item/41f3k4p0"
+ ],
+ "vTransfer": [
+  "Jill Dunkerton · National Gallery Technical Bulletin 31, note 20 on NG3099 and Molteni",
+  "https://www.nationalgallery.org.uk/media/15400/dunkerton_2010.pdf#page=24"
+ ]
+},`#Where to hang a piece of cloth
+~62_1/62_2
+There is a patch of darkness so deep under the canopy in the Piazza San Marco that one can look straight at a precious object and fail to see it. Start at the lower edge of the red roof carried above the procession. Follow the fringe inwards from each end. Directly below the middle of it, against the mass of heads, there is a little structure of gold. Below that again a length of black seems to have been cut out of the procession. The white line on the pavement runs straight into the gap.
+The relic has a shelter with a roof but no walls. Look what a fine job the people have done of providing the walls. The men just beyond the reliquary have crowded so close that it is almost impossible to see the ground between their bodies. An elaborate piece of goldsmiths’ work that might have been lost against an expanse of sunlit paving acquires a background dark enough to show off its spires. The structure is moving through the square. Its setting has to move with it.
+^study14_62_0
+^study14_62_1
+The problem in the portrait of Mehmet is almost the reverse. The sultan has a deep, dark space to himself. Look at the length of stone visible on either side of the embroidered hanging. Two substantial piers appear to come down on it. What stops this magnificent opening looking like a niche occupied by a bust? One answer lies in the small tick of darkness where the cloth turns over the sill. You can follow the material from the space occupied by the sitter down the side of the wall facing you. Of all the things the painter could have allowed to come out into our space he has chosen a piece of the sultan’s property.
+The two dark rectangles to either side of the hanging invite us to read. The National Gallery transcribes part of the inscription on the right as imperator orbis, ruler of the world. How much are you prepared to transcribe from the photograph? There is good historical reason to distinguish reading a label from accepting somebody else’s reading of it.
+^cat62_0
+In 1865 Austen Henry Layard acquired the painting. The seller’s story took it back a little further. His father had apparently obtained it in settlement of a debt. By the time the portrait was exhibited at Leeds in 1868, it had been restored and visitors had the benefit of a full transcription. As Tatiana Sizonenko shows, Layard took a particular interest in the inscription as evidence of a sitting. A man trying to establish the history of a possession had an excellent reason for wanting to know just what those dark panels had once said.
+^vLayard
+^cat62_0
+The National Gallery catalogues the work as Gentile’s and gives the date 1480. A conservation specialist writing in the same institution’s Technical Bulletin uses the more cautious formula of attribution and treats Giuseppe Molteni’s involvement in the restoration as probable. The paint has been transferred from wood to canvas and parts of the picture were repainted in the nineteenth century. The two descriptions tell us how much can depend on the question being put to a picture. For the distribution of honours between a person, an inscription and a display of riches we still have an exceptionally articulate witness. For the last touches of a portrait painter working in front of a living face, we have a difficult one.
+^vTransfer
+^cat62_0`)
+extend(63,{
+ "vContracts": [
+  "The Met · Antonello da Messina: Sicily’s Renaissance Master, documents of 1461–62 and the letters of Colazio and Bon",
+  "https://resources.metmuseum.org/resources/metpublications/pdf/Antonello_da_Messina_Sicilys_Renaissance_Master.pdf#page=52"
+ ],
+ "vFrame": [
+  "Keith Christiansen · Framing the European paintings at The Metropolitan Museum, part 4, the Antonello montage",
+  "https://theframeblog.com/2025/03/30/framing-the-european-paintings-at-the-metropolitan-museum-part-4/"
+ ],
+ "vCorner": [
+  "Louvre · Le Condottiere, MI 693, inscription and proposed identification",
+  "https://collections.louvre.fr/ark:/53355/cl010065016"
+ ]
+},`#How long could a customer keep him?
+On the last day but one of January 1461 Antonello entered into an undertaking with another painter of Messina, Giovanni Mirulla, to supply an image of the Virgin by the end of Lent. That short interval is almost all the time we get with these two colleagues. We should like to know which of them brought the design, whether one paid the other and how the customer knew whom to blame if the deadline slipped.
+A commission of July the following year gives us a much better idea of how a customer could specify the result. The confraternity of Sant’Elia dei Disciplinati wanted a standard like the ones Antonello had made for two other associations, Santa Maria della Carità and San Michele. For an artist whose fame now rests in part on his ability to distinguish one man’s face from another it is worth knowing that in his home town he could obtain a third order on the strength of his ability to repeat himself.
+^vContracts
+In Venice a customer in danger of losing his painter took the remarkable step of writing to the Duke of Milan. Matteo Colazio had reported Antonello at work on the San Cassiano altarpiece in 1475. On 16 March 1476 Pietro Bon asked Galeazzo Maria Sforza to give the painter time to finish it before calling him away. The work was very nearly done, according to the man waiting for it. Bon had every incentive to make the delay sound trifling. An appeal for a few more days of a painter’s time can tell us a great deal about the competing demands on him and very little about how many days he still needed.
+^vContracts
+#What has happened to the bottom of the portrait?
+~63_1/62_1
+Start with a fastening the size of a seed. Under the young man’s chin a little metal hook seems to have drawn the two sides of his clothes together. Above it a sliver of white marks the turn of the neck. Below it the two dark edges of the cloth are beginning to part again when the painting ends. Compare the room Gentile Bellini has found below the sultan’s shoulders for a whole spread of embroidered cloth. Should we conclude that Antonello wanted his young man to come closer?
+^cat63_1
+A difficulty with that conclusion is the history of the wood. Keith Christiansen reports that the New York portrait has been trimmed. The frame in which he saw it at the Met was made up from old pieces. In a wonderfully literal experiment he illustrates the portrait fitted into the surround of a different picture, Antonello’s suffering Christ in Genoa. The moulding that belongs to the Genoa panel gives the New York sitter a place to stand behind. The experiment also makes clear how easily we can accept as original an arrangement that somebody has just made for us.
+^vFrame
+Go to the Louvre and find the man known as Le Condottiere. There is the narrow white collar again and a little bright fastening in the dark. This time we can follow the opening much further down the chest. A ledge cuts it off. A little to the right of the catch, a folded piece of paper on the front of the ledge gives us the date 1475 and the name of the painter from Messina. The name we most want for a portrait is missing. The Louvre registers a recent proposal that the sitter was Giorgio Corner, brother of the queen of Cyprus, with a question mark.
+^vCorner
+The Paris picture makes a lost lower strip in New York especially tempting to invent. We could put back the ledge, add the painter’s name and supply a year precise enough to decide whether a young man with red hair sat to him before or after he reached Venice. Trimming gives us grounds to doubt the present ending of the portrait. No amount of looking at the man in Paris will tell us what was on the missing wood.
+^vFrame`)
 })()

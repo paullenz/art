@@ -32,6 +32,7 @@ const ConnectionPaths = (() => {
     room:['National Gallery · NG186','https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait']
   }
   const reviews=[
+    ["a66","a63","teaching-comparison","observed","The kneeling witness brings her eyes almost level with the knees of the crucified man. Follow her gaze up to his head. Antonello leaves us alone with the face, and the strip of stone gives us a place from which to look.",["grSmall","cat63_2"]],
     ["a61","a51","teaching-comparison","observed","The oldest king has got close enough for the child to touch his head. The Este prince is close to the hem of a mantle, still a considerable distance below the blessing hand. The Louvre’s old attribution to Gentile gives us another reason to compare these two ways of kneeling.",["cat61_0","cat51_1"]],
     ["a18","a30","attribution","documented","The National Gallery of Art credits Titian as well as Bellini on the painting. Compare the reconstructed screen of trees with the opening in the landscape today. Dosso Dossi also intervened. The sequence shows that painters could work on the same canvas without meeting over it.",["italy10_j18","italy10_l18"]],
     ['a144','a47','training','documented','Madrid records Daret living with Campin’s family from 1418 and lists him as an apprentice in 1428. Berlin gives 1427. The Met separates the making of the wings from the addition of the kneeling woman. Neither date identifies a painter for her.',['cat144_0','cat144_1','cat47_2']],
