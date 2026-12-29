@@ -466,3 +466,44 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - **164 and 172** · Added the Latin locator in Luca’s testament and directed the Bening family reference to PDF p. 132. The testament establishes what Luca said. Claim 018 separately concerns the biographer’s account of training.
 - **234–235** · The object record now leads to the [specific sheet](https://www.metmuseum.org/art/collection/search/360385). The comparative note retains [the second impression](https://www.metmuseum.org/art/collection/search/336222). **240** · Narrowed the viewing instruction to the direction specified by the National Gallery.
 - Follow the source notes on five essays, five biographies and ten objects. The five course exercises ask readers to test a reconstruction, an interpretation, a material trace, a political claim and an inscription. The dates beside notes apply to the selected claims only.
+
+## 251–275 · Northern workshops, trade and print · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+251|G|[t13](https://paullenz.github.io/art/#t13)|Descent by Rogier|r9DescentCanon artist|Supported
+252|G|[t13](https://paullenz.github.io/art/#t13)|Original destination Leuven|r9DescentCanon opening|Supported
+253|G|[t13](https://paullenz.github.io/art/#t13)|Chapel of the Crossbowmen|r9DescentCanon opening|Supported
+254|T|[t13](https://paullenz.github.io/art/#t13)|Kemperdick dates it before 1443|r9DescentCanon caption|Supported
+255|T|[t13](https://paullenz.github.io/art/#t13)|An early dated copy establishes the design|cross251 S/85/V, date field 1443, prose c.1443|Supported
+256|G|[t14](https://paullenz.github.io/art/#t14)|Man in a red chaperon|r9NG222 clothing|Supported
+257|G|[t14](https://paullenz.github.io/art/#t14)|Portrait dated 1433|r9NG222 inscription|Supported
+258|G|[t14](https://paullenz.github.io/art/#t14)|Arnolfini examined by infrared reflectography|techr32 abstract|Supported
+259|T|[t14](https://paullenz.github.io/art/#t14)|Portrait background formerly blue|r9NG222 changes in colour|Supported
+260|T|[t14](https://paullenz.github.io/art/#t14)|Black almost certainly overpaint|r9NG222 changes in colour, probability preserved|Supported
+261|G|[t16](https://paullenz.github.io/art/#t16)|Florian sheet c.1460|techx10 date|Supported
+262|G|[t16](https://paullenz.github.io/art/#t16)|Casper worked in Ulm and Regensburg|techx10 overview|Supported
+263|G|[t16](https://paullenz.github.io/art/#t16)|Florian drowned in the saint’s story|techx10 martyrdom|Supported
+264|T|[t16](https://paullenz.github.io/art/#t16)|Casper printed at lower left|techx10 signature|Supported
+265|T|[t16](https://paullenz.github.io/art/#t16)|Invoked against fire at Regensburg|techx10 final sentence|Supported
+266|G|[t31](https://paullenz.github.io/art/#t31)|City employed pilots|q3trone before n. 8|Supported
+267|G|[t31](https://paullenz.github.io/art/#t31)|Masts placed in dunes|q3trone before n. 8|Supported
+268|G|[t31](https://paullenz.github.io/art/#t31)|Buoys and beacons installed|q3trone before n. 8|Supported
+269|T|[t31](https://paullenz.github.io/art/#t31)|Signal system in 1456|q3trone before n. 8|Supported
+270|T|[t31](https://paullenz.github.io/art/#t31)|Guild deans demanded Zwin improvements in 1436|q3trone n. 17|Supported
+271|G|[t59](https://paullenz.github.io/art/#t59)|German Chronicle in 1493|p1600EChron date|Supported
+272|G|[t59](https://paullenz.github.io/art/#t59)|Koberger published it|p1600EChron publisher|Supported
+273|G|[t59](https://paullenz.github.io/art/#t59)|Schedel responsible for text|p1600EChron author|Supported
+274|T|[t59](https://paullenz.github.io/art/#t59)|Gutenberg Bible run estimated at 180|p1600EGut production paragraph|Supported
+275|T|[t59](https://paullenz.github.io/art/#t59)|Majority on paper|p1600EGut 145 copies|Supported
+
+
+- [r9DescentCanon · canon.codart.nl](https://canon.codart.nl/artwork/descent-from-the-cross/)
+- [cross251 · vlaamseprimitieven.vlaamsekunstcollectie.be](https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/collection/edelheere-triptych/)
+- [r9NG222 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-self-portrait)
+- [techr32 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/technical-bulletin/billinge_campbell1995)
+- [techx10 · metmuseum.org](https://www.metmuseum.org/art/collection/search/337951)
+- [q3trone · cambridge.org](https://www.cambridge.org/core/journals/urban-history/article/so-one-would-notice-the-good-navigability-economic-decline-and-the-cartographic-conception-of-urban-space-in-late-fifteenth-and-sixteenthcentury-bruges/9F1DF5482E5B8F9E0B6190BCA4ABD27F)
+- [p1600EGut · loc.gov](https://loc.gov/exhibits/bibles/interactives/gutenberg/index.html)
+- [p1600EChron · metmuseum.org](https://www.metmuseum.org/art/collection/search/369268)
+
