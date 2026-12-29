@@ -1,4 +1,8 @@
-# Artist catalogue\n
+# Artist catalogue
+
+## ACTIVE · AR29 Packages 5–8 · 29 December 2026 · run 28860c14-2590-8332-acca-41b23da5bfad
+
+Started 2026-12-29T19:47:25.372681Z on bfc6ce5c4950649ae188ca6921dfa08f7cd87821. First package: Package 5 object survival and modern display, beginning a10/10_7 Holy Trinity → a2/2_10 Ognissanti Madonna → a51/51_1 Strozzi Adoration. Continue only through verified checkpoints; Package 4's a170 cat170_19 label correction (1514, not 1515) is included before Package 5. Packages 6–8 remain queued and no completion is implied.
 
 ## AR29 · Package 4 substantive review published · 29 December 2026 · released
 
