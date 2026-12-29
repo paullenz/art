@@ -309,7 +309,7 @@ passage('a171','#An agreement about missing books',0,`
 On 9 May 1427 a letter went from Florence to the cathedral administration at Siena with the names of both partners at the foot. Twenty-two days later Ghiberti wrote to the same customer with a request for gold for the second of his reliefs. All three sculptors had been engaged on the same six-sided font. In the meantime they had acquired obligations to two different men called Antonio.
 ^siPartners
 ^siGold
-The partners directed their payment to Antonio d’Esaù. Lorenzo named Antonio di Jacopo Pini as his banker. There is no reason to transfer the second man’s job to the first. The useful point of likeness is that the customer had to know about both men before the business could be settled. A history of the font compiled from the names of the sculptors alone would have a good deal of trouble explaining where the money went.
+The partners directed their payment to Antonio d’Esaù. Lorenzo named Antonio di Jacopo Pini as his banker. There is no reason to transfer the second man’s job to the first. The customer did, however, need to know about both men before settling the accounts. A history of the font compiled from the names of the sculptors alone would have a good deal of trouble explaining where the money went.
 ^siPartners
 That summer Michelozzo had to translate arrangements of this sort into a picture of the assets of a Florentine household. A sum owed to the shop might have been promised away already. The partners’ declaration of the money advanced for marble and the fraction of a tomb still to be completed belongs to the same effort to distinguish what looked like wealth from what would eventually be theirs to spend.
 ^cat171_1
