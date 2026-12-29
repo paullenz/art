@@ -236,3 +236,43 @@ Across 026–100 the original readings included 69 supported statements, four re
 - [bruges · museabrugge.be](https://www.museabrugge.be/en/collection/work/id/0000_GRO0162_I)
 
 Week 5 checked against the scanned Warwick extract, printed page 111, chapter 135, note 1. A [second copy of the same translation](https://www.paduan.dk/Kunsthistorie%202008/Tekster/Cennino%20Cennini%20-%20On%20Painting.pdf#page=151) confirms the note. These are not independent witnesses.
+
+## 126–150 · Materials and civic history · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+126|G|[t1](https://paullenz.github.io/art/#t1)|London Pentecost includes rays aimed at apostles|r5Tin pp. 76–77|Supported
+127|G|[t1](https://paullenz.github.io/art/#t1)|Gilded tin used|r5Tin p. 76|Supported
+128|G|[t1](https://paullenz.github.io/art/#t1)|Rucellai panel 450 × 290 cm|r5Ruc dimensions|Supported
+129|T|[t1](https://paullenz.github.io/art/#t1)|EDX identification of tin|r5Tin p. 76 n. 17|Supported
+130|T|[t1](https://paullenz.github.io/art/#t1)|Ray moved away from face in red|r5Tin plate 10 and text after plate 1|Supported
+131|G|[t2](https://paullenz.github.io/art/#t2)|Pisa San Francesco provenance|r2frame0 historical data|Supported
+132|G|[t2](https://paullenz.github.io/art/#t2)|Twenty-six medallions on frame|r2frame0 description|Supported
+133|G|[t2](https://paullenz.github.io/art/#t2)|Four archangels at top|r2frame0 gable|Supported
+134|T|[t2](https://paullenz.github.io/art/#t2)|Clare and Francis on lower left|r2frame0 bottom rail|Supported
+135|T|[t2](https://paullenz.github.io/art/#t2)|Centre of lower rail unidentified|r2frame0 wear in central roundel|Supported
+136|G|[t3](https://paullenz.github.io/art/#t3)|Annunciation for Ansanus altar|r3Ann description|Supported
+137|G|[t3](https://paullenz.github.io/art/#t3)|1333 date|r3Ann inscription|Supported
+138|G|[t3](https://paullenz.github.io/art/#t3)|Martini and Memmi named|r3Ann inscription|Supported
+139|T|[t3](https://paullenz.github.io/art/#t3)|Judith label rejected|r3Ann lateral figures|Supported
+140|T|[t3](https://paullenz.github.io/art/#t3)|Maxima or Margaret proposed|r3Ann lateral figures|Supported as alternatives
+141|G|[t6](https://paullenz.github.io/art/#t6)|Sienese book cover dated 1343|t6-ref-0 artist field|Supported
+142|G|[t6](https://paullenz.github.io/art/#t6)|Three accounts officials|t6-ref-0 description|Supported
+143|G|[t6](https://paullenz.github.io/art/#t6)|Half-year period|t6-ref-0 inscription, July to January|Supported
+144|T|[t6](https://paullenz.github.io/art/#t6)|Payments into 1339|r7Pace campaign dates|Supported
+145|T|[t6](https://paullenz.github.io/art/#t6)|Sixty-two lines of verse|r7Pace canzone|Supported
+146|G|[t7](https://paullenz.github.io/art/#t7)|Daddi painting enclosed by Orcagna shrine|r8OrsanBent opening|Supported
+147|G|[t7](https://paullenz.github.io/art/#t7)|Commission in 1352|r8OrsanBent commission|Supported
+148|G|[t7](https://paullenz.github.io/art/#t7)|Installation in 1359|r8OrsanBent final paragraph|Supported
+149|T|[t7](https://paullenz.github.io/art/#t7)|Plague bequests to association|r8OrsanBent captains and wills|Supported
+150|T|[t7](https://paullenz.github.io/art/#t7)|Villani accused administrators of dishonesty|r8OrsanBent chronicle paragraph|Supported as reported accusation only
+
+
+- [r5Tin · nationalgallery.org.uk](https://www.nationalgallery.org.uk/media/15530/billinge_gordon2008.pdf#page=4)
+- [r5Ruc · uffizi.it](https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-known-as-the-rucellai-madonna)
+- [r2frame0 · collections.louvre.fr](https://collections.louvre.fr/en/ark%3A/53355/cl010064463)
+- [r3Ann · uffizi.it](https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus)
+- [t6-ref-0 · metmuseum.org](https://www.metmuseum.org/art/collection/search/436757)
+- [r7Pace · museocivico.comune.siena.it](https://museocivico.comune.siena.it/sale/sala-della-pace)
+- [r8OrsanBent · florenceasitwas.wlu.edu](https://florenceasitwas.wlu.edu/art/orsanmichele-tabernacle)
+
