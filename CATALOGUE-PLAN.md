@@ -1,8 +1,26 @@
 # Artist catalogue\n
 
-## ACTIVE CLAIM · AR29-D · manual-light-20261229-165022-UTC, started 16:50:22 UTC on 26035c5
+## AR29-D · From the Pisani to Jorge Afonso · 29 December 2026
 
-Light editing of 42,100 words in a79 a80 a52 a53 a54, a45 a55 a56, a153 a154 a155 a156 a157, a158 a159 a160 a161 a162. Skip overlapping runs until released.
+Manual run manual-light-20261229-165022-UTC, started 16:50:22 UTC on 26035c5. Claim 0f3f487. [Staged changes](https://github.com/paullenz/art/commit/b08d8b6f25f1630d33448941081b047adcf5d6ec) and [activation](https://github.com/paullenz/art/commit/8dca92a0d1b83b13a9483fea7dd040609dbc1440). This handover releases the claim.
+
+Continue the light stylistic pass over 40,000–45,000 existing words per available run. Keep distinctive language, evidence, concrete detail and productive questions. No cutting quota.
+
+| Completed readings | Words reviewed | Paragraphs edited | Passage words | Net |
+| --- | ---: | ---: | ---: | ---: |
+| a79, a80, a52, a53, a54 | 11,931 | 30 | 2,296 → 2,063 | −233 |
+| a45, a55, a56 | 6,912 | 15 | 1,118 → 1,050 | −68 |
+| a153–a157 | 11,329 | 29 | 2,483 → 2,223 | −260 |
+| a158–a162 | 11,928 | 32 | 2,881 → 2,582 | −299 |
+| Total | 42,100 | 106 | 8,778 → 7,918 | −860 |
+
+All 18 complete. No partial chapters or deleted paragraphs. Filippino’s chapter now acknowledges the conflicting accounts of Lucrezia Buti’s departure already discussed in Filippo’s biography. Preserved both dates for Benozzo’s agreement with the Ghiberti workshop (24 January and 1 March 1444). Check the original documents and dating conventions in the evidence pass. Kept the competing readings of the Siena wages and the distinction between permission to bring Giovanni and actual payments. All 165 headings, 33 image markers, 423 citation markers and 25 comparison links retained.
+
+Reading count carried forward from 419,406 to **418,546**. No expansion or new source checks counted. Unchanged at 107 artists, 361 views (343 embedded, 18 source-only), 277 studies and 175 connections. AR29 remains open. Carry forward Falkenburg film timings, Budapest pagination, earlier access limits, Gentile’s journey wording in a51 and Andrea della Robbia’s June 1524 revocation. Expansion remains deferred.
+
+Verified 11 source files against the baseline, all 26 staged files on main and all 15 rebuilt runtime files on Pages before activation. Checked the activated index and all 146 chapter arrays. Local and live Chromium at 320 and 1280 px tested all 18 readings, their comparison links, four searches, noindex and page widths. Desktop navigation timed out once and passed on retry in a fresh session. Public paragraph checks ignored external-link arrows. Images and fonts excluded from live browser checks. No change to rights, exports or assessment.
+
+**Next route** · 41,786 words. Continue from Afonso into a170 and a163–a168 (15,278). Read t13 (3,268), then a127–a129 and a135–a137 (12,494), then a138–a141 and a143 (10,746). Reconcile coverage across all 107 biographies before moving on to remaining thematic readings.
 
 ## AR29-D · Northern workshops, patrons and print · 29 December 2026
 
