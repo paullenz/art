@@ -1,5 +1,10 @@
 # Artist catalogue
 
+
+### ACTIVE CLAIM · cron-light-20261229-144319-UTC · 2026-12-29T14:43:19Z · base 2e548dd526b8d66647e05d6e66cc53a045103f89
+
+AR29-D light stylistic editing, user-approved. Next connected route: t2, a0, a1, a81, a2, a82, t5, t4, t3, a3, a4, a5, with study-a0 and study-a3 continuity checks. Aim to review 25,000–30,000 existing reading words, not rewrite or cut a quota. Work in three resumable groups; preserve useful detail, citations, exercises, comparisons, images, routes and uncertainty. No expansion while AR29 remains open.
+
 ## AR29-D · Light stylistic edit · Bellini and connected routes · 29 December 2026
 
 Manual run light-voice-20261229-142009-UTC, started 14:20:09 UTC, base 91fa47e. Claim b79a5d0, [stage e30c6b9](https://github.com/paullenz/art/commit/e30c6b9e417b6e169efcadc4c5adb2a23ddbc0e8), [activation 230e7f1](https://github.com/paullenz/art/commit/230e7f1f4a8e72c192de7ec1f21cd137e65ae26e).
