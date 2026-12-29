@@ -2,11 +2,11 @@ W['29_12']={id:'29_12',a:29,year:1508,title:'The Tempest · radiograph and the e
 A[29].keys.push('29_12')
 Object.assign(foundations.sources,{
   "gibson": [
-    "Walter S. Gibson · The Iconography of the Central Panel, 1973, pp. 1–26 (PDF)",
-    "https://www.uvm.edu/~hag/bosch/gibson-bosch-iconography.pdf#page=1"
+    "Walter S. Gibson · The Garden of Earthly Delights by Hieronymus Bosch · The Iconography of the Central Panel, Nederlands Kunsthistorisch Jaarboek 24 (1973), pp. 1–26. Start on pp. 16–18 (PDF 17–19)",
+    "https://www.uvm.edu/~hag/bosch/gibson-bosch-iconography.pdf#page=17"
   ],
   "falk": [
-    "Reindert Falkenburg · In Conversation with the Garden of Earthly Delights (lecture)",
+    "Optional film · Reindert Falkenburg, Conversando con el Jardín de las delicias, Museo Nacional del Prado, 5 min 31 sec",
     "https://www.youtube.com/watch?v=icLESpoS7rI"
   ],
   "garden": [
@@ -54,20 +54,22 @@ foundations.lessons.push(...[
   "These two routes give you a small piece of evidence about your own looking. They give you no direct access to the experience of a guest in a sixteenth-century palace. Keep the distinction. It will matter when you decide whether a scholar has made a claim about a picture, its first audience or the person standing next to you.",
   "#A historian makes a connection",
   "@gibson",
-  "Read Walter Gibson’s 1973 article in two passes. Begin near the end where he brings the command in Genesis to multiply and exercise dominion over the earth into contact with the enormous birds and fruit. Then go back to his treatment of the garden of love. Locate a comparison that does more than supply another picture of people enjoying themselves out of doors.",
+  "In the last lines of page 16 Gibson brings a voice into the garden. It belongs to God, addressing the first couple in Genesis 1:28. Two parts of the same blessing will take the argument in different directions. One concerns having children. The other gives humans dominion over living things. The giant birds acquire their importance on page 18. Read across the page turns before deciding which part of the blessing they put in doubt.",
   "Here is a way of testing the argument. Make the birds smaller in your account of the scene while keeping everything else constant. If the people still look foolish but no longer look as though the natural world has got the better of them, what part of Gibson’s reasoning have you isolated?",
-  "Return to the fountain. Gibson sets the water of life against a literary tradition in which a fountain can intoxicate and destroy. Record the title of the text he uses and the page on which he makes the connection. Now ask whether a viewer needs to know the text for the reversal to work. That is a question about the reach of the argument, quite distinct from whether Gibson has read his medieval source correctly.",
-  "#Who has been invited to speak?",
+  "The fountain introduces a different kind of evidence. On page 18 Gibson evokes a dangerous drink in the Romance of the Rose. A reader who has never heard of that poem can still see the disproportion between a bird and a person. How much of Gibson’s argument about the water could that reader recover?",
+  "#A second account of the same garden",
+  "@pradoGarden",
+  "The text route pairs Gibson with Pilar Silva Maroto. Read her catalogue entry for the Prado’s 2016 Bosch exhibition, no. 46, pp. 330–346, in the linked web version. Find the paragraph on the high horizon and then the one beginning “In the background” on the five constructions in the water. A landscape can carry the eye across the hinge so smoothly that the people on the other side appear to have inherited Eden. A break in one of the fountains makes that inheritance precarious.",
+  "Where Gibson brings a poem to the fountain, Silva Maroto brings its neighbour on the other wing. The second account has the advantage that a visitor can make the comparison on the spot. The first offers a reason why drinking might be dangerous. Look closely at the two structures before deciding which reading best explains a particular feature of the stonework. Agreement about the fate of the revellers leaves plenty of room to argue about how an image makes that fate intelligible.",
+  "#An alternative route through conversation",
   "@falk",
-  "Listen to Reindert Falkenburg’s lecture. Pause when he makes a comparison with another object or a form of sociability. Note the timestamp and describe what the comparison allows him to say about the sort of conversation that might occur in front of the triptych. Find one qualification that would disappear if you summarised the argument as “the picture was a party game”.",
+  "If you choose the film instead of the catalogue, record the start and end of a passage you have heard. Reconstruct Falkenburg’s argument in your own words. Separate what he says about a possible audience from what the painted figures do. A later review of an essay with a similar title cannot supply a quotation or a time from the film.",
   "Try that conversation. Ask a second person to choose the most alarming detail in the central panel without telling them your choice. If you are working alone, construct an opposing case from an object you had overlooked. How much of the composition have you now examined because you had to persuade somebody?",
   "?If the conversation was pleasurable, has Gibson lost the argument?|A discussion can give pleasure while arriving at a severe judgement. To establish a contradiction, find a proposition about the same feature, audience and occasion that one account requires and the other excludes. If you cannot find one, explain what the second account changes about the first.",
-  "#A hostile witness",
-  "@pradoGarden",
-  "Consult the Prado catalogue entry. Locate the claim about the continuous landscape and check it at the hinge. Can you find a break in scale, colour or action strong enough to warn a spectator against accepting the continuity? A deceiving landscape and a spectator willing to be deceived are two separate hypotheses.",
-  "The publisher’s description and book review in the seminar below can lead you to other arguments. Cite them as descriptions or reviews. The article and lecture above give you two scholars speaking for themselves.",
+  "#What the review can supply",
+  "Eric De Bruyn’s review on Jeroen Bosch Plaza concerns Falkenburg’s 2022 Budapest catalogue essay. Its opening paragraphs describe courtly tapestries and the social activities associated with them. The comparison suggests how a picture might sustain a conversation. We would need a different kind of source to recover the words of anyone who stood before this triptych. The date of the review and the name of its author belong in your notes if you use it. Its two page ranges disagree, so check the printed volume before citing the essay by page.",
   "#The 2,500-word essay",
-  "Give the reader a disputed detail in the first 200 words. Allow about 500 words to reconstruct each scholar’s reasoning, 700 to test both accounts against the same passage of paint, 400 for the hardest counterexample and 200 for your verdict. Use a page number for the article and a timestamp for the lecture.",
+  "Give the reader a disputed detail in the first 200 words. Allow about 500 words to reconstruct each scholar’s reasoning, 700 to test both accounts against the same passage of paint, 400 for the hardest counterexample and 200 for your verdict. Cite Gibson by printed page. For Silva Maroto give the catalogue number and the paragraph you consulted. Use a timestamp only if you chose the film.",
   "In the margin next to every “whereas”, write down the two claims it separates. If one concerns what the fountain means and the other concerns who could talk about it, you have probably found a change of question. Make that discovery part of the essay."
  ],
  [
@@ -127,13 +129,13 @@ foundations.lessons.push(...[
   "#Twenty-two planks",
   "In Venice an enormous painted woman is moving upwards. To keep her there, somebody had to arrange twenty-two poplar planks horizontally. Start with the oddness of the two directions. The support is an accumulation of relatively short rises, edge against edge. The event asks us to imagine that a body can clear the distance between earth and heaven.",
   "@assunta",
-  "Read the conservators’ account of the Assumption and the stone surround. Record one contribution to the ensemble that cannot be credited to Titian. Then return to the photograph and look for visible evidence of it. What has the photographer included in the picture of the picture? What will you have to retrieve from a view of the church?",
+  "The conservators had a reason to study the space beyond the frame. They noticed movement in the panel when the organ sounded. Measurements confirmed that parts of the painting vibrated. A photograph can preserve the relationship between the Virgin and the arch above her while leaving out a physical relationship that could endanger the paint. The opening description of the frame and the report of the vibration tests support different degrees of certainty.",
   "%",
   "Begin at the two lifted arms among the apostles. Follow their different angles into the cloud. Continue up to the hands of the Virgin, then to the figure above her. At what point does a human gesture cease to be a sufficient explanation of the movement? Reduce the image until faces are illegible. Which parts of the argument can you still make?",
   "#A much older arrangement",
   "@duccio",
-  "In Florence, put Duccio’s lowest pair of angels beside Titian’s apostles. The angels touch the throne. The apostles reach into a gap. Try writing the history of the intervening centuries as a change in what a witness can do with a pair of hands. You may get a vivid opening paragraph. Now give it to an unsympathetic reader.",
-  "The earlier work presents a seated Virgin and Child. The later one represents an Assumption. A good deal of your historical development may be explained by the difference between sitting on a throne and leaving the earth. Specify the two further pictures you would need to test your account. Hold the subject constant in one comparison and the date approximately constant in the other.",
+  "Duccio’s lowest angels touch the throne. Titian’s apostles reach into a gap. A history of the intervening centuries might begin with that change in what a witness can do with a pair of hands.",
+  "The difficulty lies in the choice of paintings. One woman sits on a throne and the other is leaving the earth. The difference in what the hands can reach might survive a complete reversal of dates. Propose two further pictures for the exhibition, one that holds the subject constant and one that holds the date approximately constant. Explain what result would persuade you to retain a historical explanation.",
   "?Would a continuous tradition of building wooden panels abolish the Renaissance?|Continuity in a support can coexist with a change in how people organised workshops, valued a painter or represented space. Identify the practice your proposed boundary explains. Then ask whether it makes the same prediction about the carpenter and the person paying for the altarpiece.",
   "#An exhibition with five loans",
   "Take five works you have studied. Include one made north of the Alps, one you know chiefly through a detail and one whose original setting has changed. Give each an index card with a production date, the earliest location you can defend and the name of somebody other than the principal artist.",
@@ -201,5 +203,5 @@ Object.assign(objectFiles,{
  '29_12':['Technical illustration','Monochrome reproduction · earlier figure','Related to Giorgione’s Tempest, Venice','The public scan is labelled as an X-radiograph. Its processing history is unclear. Use it to locate the reported change, with the discussion of the examination alongside.','earlier'],
  '34_8':['1573','Oil on canvas · 560 × 1,309 cm','Gallerie dell’Accademia, Venice · cat. 203','Made for the Dominican refectory of Santi Giovanni e Paolo. Distinguish the Last Supper discussed at the hearing from the present title.','banquet','hearing'],
  '33_13':['1592–94','Oil on canvas','San Giorgio Maggiore, Venice','A later comparison beyond the survey’s 1576 endpoint. The position of the canvas beside the altar matters to the direction of the table.','nightMeal'],
- '30_7':['1516–18','Oil on 22 horizontal poplar planks','High altar, Santa Maria Gloriosa dei Frari, Venice','Study the stone frame by Giovanni Battista and Lorenzo Bregno together with the panel. The photograph alone gives little sense of the distance from the nave.','assunta']
+ '30_7':['1516–18','Oil on 22 horizontal poplar planks','High altar, Santa Maria Gloriosa dei Frari, Venice','Save Venice attributes the Istrian stone frame to Lorenzo and Giambattista Bregno and describes Titian’s part in its design. The photograph alone gives little sense of the distance from the nave.','assunta']
 })

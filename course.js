@@ -47,7 +47,7 @@ function accessNote(n){
   11:'If the discussion of the trial panels is inaccessible, use the Opera del Duomo entry for the commission. Work out the positions of the two knives from the photographs. The later door cannot tell us how the judges reached their decision.',
   12:'The Art Bulletin link may show only a citation. For the altar and skeleton use Santa Maria Novella’s account. For the bronze use the V&A text. Distinguish an interpretation you can check there from one you know only by its title.',
   15:'If the Prado PDF is unavailable, Kemperdick’s CODART entry identifies the guild and explains the painted shrine. The American Friends of the Prado trace the panel’s journey. Neither source reproduces the infrared evidence. Cite the technical study as reported in the course if you have not examined its figures.',
-  21:'The film is optional. For the historiography essay use Gibson’s article and Falkenburg’s lecture. Record a page number for one and a timestamp for the other. Whose experience of the painting is each scholar trying to recover? If you can consult only a review, identify the reviewer and keep the limits of the extract clear.',
+  21:'For a text-only essay, compare Gibson, pp. 16–18, with Silva Maroto, Prado catalogue no. 46, on the horizon and the two fountains. Alternatively pair Gibson with a passage you can locate in Falkenburg’s film. Either route can earn full credit. A summary of the 2022 essay is a separate source.',
   23:'If the films are unavailable, compare the account of the hearing linked under Veronese with the Web Gallery of Art view of San Giorgio. Mark where you change from reporting a witness’s words to describing a space.'
  }[n]
  return text?'<details class="courseBox"><summary>If a reading is unavailable</summary><p>'+text+'</p></details>':''
@@ -322,6 +322,15 @@ function methods(n){
  ${foundations.methods.map(([name,q,body,w])=>`<details><summary>${name} · ${q}</summary><p>${body}</p>${n===w?'':link('course/'+w,'Practise in week '+w+' →')}</details>`).join('')}</details>`
 }
 const sourcePractice={
+ 1:["Portrait A without adverbs","Read your description aloud, leaving out every word about the sitter’s mood. Which detail does the most work now?","The shoulder and the direction of the eyes can sustain several readings of the man’s expression. Keep the one you favour if you can explain what a second reading would leave out."],
+ 2:["A witness to fame","A caption calls Giotto a pupil of Cimabue and cites Dante. Which words can the citation carry?","Dante can support a claim about the painters’ relative reputations. To use Vasari for the meeting you would have to introduce a later storyteller. Leave the apprenticeship open unless you have separate evidence."],
+ 6:["The view from the floor","Choose an architectural detail of Giotto’s throne. Imagine the panel on a partition, then on a side altar. Does your sentence about the detail need changing?","A step may project towards you in either position. Its alignment with the real floor depends on the height of the installation. The Uffizi gives two possible positions. Keep both in play."],
+ 8:["An awkward date","A classmate wants to explain the difference between the two Annunciations by the plague of 1348. What would you put in the margin?","The paintings date to 1333 and 1344. They give you evidence of earlier variation. To ask whether that variation narrowed or widened, you now need comparable commissions from after the epidemic."],
+ 15:["The bend of a body","Imagine finding a later carved version of Mary’s pose. Where would it belong in a paragraph about the first viewers of Rogier’s painting?","The carving might make an excellent last sentence about the design’s later life. A first viewer’s response is harder to recover. Explain which part of Kemperdick’s interpretation the pose alone allows you to test."],
+ 18:["One figure twice?","Cover the catalogue. Which detail would persuade a friend that two adjacent women could represent successive moments of a single transformation?","Give the flowers a precise starting point and trace where they reappear. The Uffizi supplies names and a story. Your description should let a sceptic follow the proposed sequence before accepting either."],
+ 21:["Two accounts of a fountain","Put the two explanations side by side. Can both be true of the same patch of paint?","A damaged structure could recall its counterpart in Eden while the act of drinking recalls a poem. A disagreement about the best explanation can survive agreement about the danger. Say which detail costs your preferred account most effort."],
+ 23:["The dog in the transcript","Write one sentence about the proposed change to the dog. Keep every speaker in view.","Veronese told the tribunal that the prior had reported a proposal to put Mary Magdalene in the dog’s place. The sentence is cumbersome for a good reason. Shortening it to a direct order would change the evidence."],
+ 24:["Two clocks in Florence","Would the consecration date of the Baptistery alone settle the question of whether an architect took it for an ancient building?","A date helps place the building in a chronology. To reconstruct its reputation, look for a dated account of what people thought they were seeing. Even a widely repeated tradition would leave room for individual doubt."],
  "10": [
   "Two ways to identify a sitter",
   "Cover the Madrid label. Write down what you could use to recognise Giovanna in the Visitation. Then add the evidence of the medal in one sentence.",
@@ -492,7 +501,8 @@ ${input('initial','Record five things you see and one impression you cannot yet 
 <p><b>Observation.</b> The blue sleeve interrupts the top edge of the ledge. Another viewer can check the claim by looking.</p>
 <p><b>Inference.</b> The overlap brings the sitter towards our side of the ledge. A viewer might agree about the edge yet experience the ledge as a barrier.</p>
 <p><b>Historical claim.</b> The sitter chose this pose to assert his rank. This needs independent support. Who made the decision about the pose? What other uses did contemporaries make of it?</p>
-<p>Mark your opening notes with O, I or H. If a sentence needs two letters, split it. Keep the daring part of the sentence and decide how to test it.</p></div>`
+<p>Mark your opening notes with O, I or H. If a sentence needs two letters, split it. Keep the daring part of the sentence and decide how to test it.</p>
+<h3>${sourcePractice[1][0]}</h3><p>${sourcePractice[1][1]}</p><details class="courseBox sourcePractice"><summary>Check your argument</summary><p>${sourcePractice[1][2]}</p></details></div>`
 function week(n){
  const w=syllabus[n-1],d=state(n),due=assessment.find(a=>a[0]===n)
  progress.last=n
