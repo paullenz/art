@@ -158,4 +158,26 @@ Compare the hair. In Adam and Eve a lock blown out behind Eve’s neck twists ba
 A brush that could multiply a line at will would be a wonderful thing to own. It would still leave the painter to decide when to let the hair disappear. The story takes for granted that Bellini would have been particularly interested in how to maintain an unbroken sequence of fine marks. The picture suggests he might have been just as interested in how to interrupt one. The print, made in 1504, gives us an example of Dürer’s skill available before the encounter. Nothing in the letter identifies it as the work that caught Bellini’s eye.
 What the letter does record is something rather harder to illustrate. Dürer tells his friend Willibald Pirckheimer that Italian acquaintances have warned him against eating and drinking with local painters. He complains that some copy what he makes and then find fault with it. Against this account of professional jealousy he sets Bellini’s willingness to praise him to men of standing, visit him in person and offer good money for work. Whether or not a sale followed, here is a use for the reputation the older man had spent decades acquiring. He could make it respectable for a Venetian gentleman to admire a foreigner’s picture.
 ^vDurer`)
+extend(18,{
+ "vBembo": [
+  "Julia Cartwright · Isabella d’Este, vol. I, pp. 357–360, letters to and from Pietro Bembo and a note on the Venetian year",
+  "https://upload.wikimedia.org/wikipedia/commons/0/07/Isabella_d%27Este%2C_marchioness_of_Mantua%2C_1474-1539_-_a_study_of_the_renaissance_%28IA_cu31924082155171%29.pdf#page=401"
+ ],
+ "vMantua": [
+  "Archivio di Stato di Mantova · Leonardo da Vinci nei documenti dell’Archivio di Stato di Mantova, Il «Cristo giovinetto», May and October 1504",
+  "https://archiviodistatomantova.cultura.gov.it/fileadmin/risorse/Pubblicazioni/Leonardo_Archivio_di_Stato.pdf#page=92"
+ ]
+},`#The measurements that never arrived in time
+By the first day of 1506 Giovanni Bellini had apparently cleared the most formidable obstacle between himself and a painting for Isabella d’Este. He had agreed to do it. Now somebody had to measure the space.
+The exchange survives in letters between Isabella in Mantua and Pietro Bembo, the Venetian writer who had undertaken to negotiate with the painter. Read the sequence in Julia Cartwright’s translation, starting on page 357. The letter dated 2 December makes a very practical division of labour. Isabella will see to the dimensions and the direction of the light. Bembo has seen the pictures already in the room. He can think of a fresh subject that will go well with them. Bellini might like to spend the intervening weeks finishing his other jobs.
+^vBembo
+Bembo’s reply at New Year is worth reading for what it tells us about the painter’s independence. Giovanni dislikes having every detail of an invention prescribed for him. There is an equally interesting difficulty for the person carrying the message. Bembo has just been asked to invent something. How can he perform this service for a distinguished friend without diminishing the prospects of her getting a good painting? His answer is to try to find a subject that will suit the painter. We know what Bembo thought it useful to tell Isabella about Bellini’s working habits. We have no transcript of their conversation in Venice.
+Turn the page and the messenger wants something in return. A friend of his is having trouble getting work from Mantegna at the price he understood they had agreed. Could Isabella help? The friend might in turn be able to put in a good word with Bellini. The painters had family ties. Their customers were perfectly capable of organising a network of their own.
+^vBembo
+At the end of January Isabella still intended to send the measurements, information about the lighting and an advance. In May she explained that the outbreak of plague had driven her out of the castle before she could get the figures to Bembo. Consider how the reputation of a slow painter might grow. A correspondent counting the months since the first approach could arrive at a perfectly accurate figure and charge the whole interval to the wrong person.
+What could be changed to make an order easier to fill? In May 1504 Isabella had been willing to accept from Leonardo a picture of Christ at the age of twelve in place of her own portrait. Angelo del Tovaglia’s report from Florence put her request in competition with a public commission for which Leonardo had to find time first. In October she asked again for the young Christ. In Venice the painter had a say in the choice of subject. In Florence the customer could change the subject altogether and still have to wait.
+^vMantua
+There is no need to find either of these requests fulfilled in a familiar museum picture. To identify the Holy Allegory with the work under discussion would require some independent means of getting from the letters to that particular panel. The very information that might have given us a start, the size of the space and the direction of the light, was what the painter was waiting for.
+^r6Allegory
+^vBembo`)
 })()

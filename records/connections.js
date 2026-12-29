@@ -32,6 +32,7 @@ const ConnectionPaths = (() => {
     room:['National Gallery · NG186','https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait']
   }
   const reviews=[
+    ["a18","a22","teaching-comparison","documented","Isabella d’Este employed different intermediaries. Angelo del Tovaglia reported on Leonardo’s commitments in Florence. Pietro Bembo discussed a subject for Bellini in Venice. The letters document her efforts to obtain work from both painters. They do not establish a meeting between the artists.",["vBembo","vMantua"]],
     ["a64","a49","teaching-comparison","observed","The flight continues among the trees in David’s picture. Try to connect the chase by the water to the kill on the cliff in Carpaccio. Repeated creatures on opposite sides of the throne need not be the same animals at successive moments.",["cat64_1","vHunt","restDavid"]],
     ["a43","a18","documented-contact","documented","Dürer reports a personal visit and an offer to pay. The story of a special brush comes from Camerarius, introduced in an editorial note. Neither the engraving nor the Francis is named in the passage about the visit.",["vDurer","vAdam","vFrancis"]],
     ["a18","a32","influence","inferred","London sees Bellini’s influence on Lotto’s early paintings. Madrid allows both Alvise Vivarini and Bellini as possible teachers. The judgement about style has more support here than a choice between those two workshops.",["ng32","lotto"]],

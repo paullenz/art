@@ -382,7 +382,7 @@ Extended · Find the shield, the hanging ring and the sword on the London man. R
 Scholarly · Write two catalogue entries for 1548. In the first assume that the woman against green represents Catharina. In the second require independent evidence for every identification. Return to the Basel panel below and isolate the words that make its case different.
 ^cat68_0`)
 extend(61,{
-  "r8JacLeaf": ["Louvre Département des arts graphiques · Flagellation formerly in the Paris album", "https://arts-graphiques.louvre.fr/detail/oeuvres/0/111973-La-Flagellation"],
+  "r8JacLeaf": ["Louvre Département des arts graphiques · Flagellation, RF 427, formerly in the Paris album", "https://collections.louvre.fr/en/ark:/53355/cl020111973"],
   "jacLife": [
     "Treccani · Iacopo Bellini",
     "https://www.treccani.it/enciclopedia/iacopo-bellini/"
