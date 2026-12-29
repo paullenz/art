@@ -708,6 +708,31 @@ Independent of the teaching sequence. Review the artist index, names with extern
 
 Paul approved a consolidation of Western European coverage through 1600 before further chronology. Read the new pre-1600 programme and queue in COURSE-PLAN.md; it supersedes the former two-batches/one-new-week cycle until explicitly reviewed. Preserve existing later material and stable keys. All new independent catalogue research and reading revisions should strengthen the pre-1600 corpus and fill the regional and medium coverage gaps, regardless of current syllabus choices. Deepen existing major profiles and add verified works and accessible source links before treating a batch as complete. Retain old C-package IDs as historical or deferred; use P1600 package IDs in the shared ledger.
 
+## Editorial voice across the catalogue
+
+**29 December 2026 · First editorial priority for new and revised work.** A reader can enjoy a single essay and tire of the same narrator by the fourth. Judge a chapter in company. Apply this during the current catalogue work and revisit older material in connected groups. Keep the approved research queue moving.
+
+### A first pass through Florence
+
+Read [Brunelleschi](https://paullenz.github.io/art/#a7), [Ghiberti](https://paullenz.github.io/art/#a8), [Donatello](https://paullenz.github.io/art/#a9) and [Michelozzo](https://paullenz.github.io/art/#a171) in succession, then follow the links into [the competition](https://paullenz.github.io/art/#t9) and [Week 11](https://paullenz.github.io/art/#course/11). Record what a reader has already seen, which turns of phrase recur and where the argument ceases to advance. Check a second group from another region before generalising.
+
+The same competition can be a career turning point in one life, a problem of retrospective testimony in another, and a decision for a student to defend in a tutorial. Give the fullest account a clear home. Elsewhere give enough context for a reader arriving directly and link to the detail. A biographer need not set the reader a task every time two objects come into view.
+
+### Editing for sustained reading
+
+- Let the material determine the form. Follow a life through time when the sequence matters. Stay with a single object when its physical history tells the story. Allow an argument, a scene supported by records or a passage of straightforward explanation to run for several paragraphs. These are possibilities, never a rotation of house styles.
+- Listen for the recurring sequence of arresting detail, rhetorical question, qualification and invitation to look again. Watch for strings of short verdicts, repeated contrasts and headings that make every paragraph a puzzle. A different opening verb rarely cures a repeated structure.
+- Keep the wit, precision and occasional surprise. Let the reader reach some conclusions unaided. Give a question space when the answer matters. Put instructions that ask for real work in a study or tutorial, preserving saved responses. Close a chapter where its story or argument ends.
+- Make uncertainty local and precise. If the attribution is disputed, name the parties and the evidence where it changes the reading. A well-established fact can stand in a plain sentence. Never invent dialogue, motives or a scene to make an account livelier.
+
+**Example of a light edit.** In the [Susanna Horenbout chapter](https://paullenz.github.io/art/#a149), the instruction to go back one sentence could give way to the sequence in Dürer’s journal. “Dürer drew an English nobleman in charcoal and the man gave him a florin. In the next sentence the money flows the other way. Dürer gives Susanna a florin for a little picture of the Saviour.” The discussion of why the two payments are difficult to compare can then carry the argument. Check the journal and retain the citation before changing the live passage.
+
+### Review and follow-through
+
+During each substantial batch, read neighbouring openings, at least one uninterrupted stretch of prose and the endings together. Read one route as a student would. Flag habits that accumulate even when the wording differs. Edit the weakest passages first and reread in sequence. Repetition counts may help locate candidates. They cannot decide whether a sentence earns its place.
+
+Keep a short record in the handover of the route, the editorial decision and any remaining passage to revisit. Rotate through older groups over successive batches. Count cuts and rewrites separately from new prose. A shorter, more distinctive chapter is a successful outcome. Protect citations, substantive detail, saved work and stable links. See the [course quality programme](COURSE-PLAN.md#quality-programme-for-sustained-study).
+
 ## Editorial order
 
 Western Europe only for all new research, makers, comparisons and teaching. Retain existing material. Include imported goods only as direct context for Western European works. This scope supersedes earlier queue suggestions.

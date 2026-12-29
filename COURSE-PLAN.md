@@ -807,6 +807,29 @@ Choose the first twenty extended studies by teaching need. Start with the Arnolf
 
 Track distinct, evidenced relationships alongside words, artists and works. Count a reciprocal pair once. Report coverage by region and relationship type, missing return links and a sample review of whether the explanation helps a student interpret the work. Fix misleading or unhelpful links before expanding coverage.
 
+## Quality programme for sustained study
+
+**29 December 2026 · Applies alongside the existing research queue.** The immediate priority is the [catalogue voice review](CATALOGUE-PLAN.md#editorial-voice-across-the-catalogue). Judge the experience of reading several connected pages in a sitting. Keep the current Western European 1250–1600 scope and publication safeguards.
+
+### Now · Give each page a purpose
+
+Read a lesson, its assigned chapter, an object study and the return to the lesson in order. Check where the reader meets the same story, prompt or conclusion twice. Let a biography carry a life, a historical essay develop an argument and a tutorial ask the student to make a decision. Preserve worthwhile overlap for readers entering through different doors.
+
+In [Week One](https://paullenz.github.io/art/#course/1), the word “proudly” gives the student a specific claim to test against a portrait. Preserve that kind of question. A reader following several biographies should also be able to spend time absorbed in a story without constant direction from a tutor. Begin with the Florence route in the catalogue plan. The evening review should identify a concrete example of cumulative fatigue when present and a passage worth protecting.
+
+### During the next subject reviews
+
+1. **Interpretation and disagreement.** Where the literature genuinely divides, introduce identifiable scholars, date their arguments, compare the evidence they use and explain what turns on the disagreement. Trace a change in reputation or attribution where the record permits. Give students room to reject the course’s preferred reading with reasons. Avoid manufacturing a second position for balance.
+2. **History in its own right.** Develop connected accounts of credit and banking, labour and materials, disease, worship, literacy, domestic life and trade. Start with the financing and organisation of a Florentine commission. Follow the evidence from an object into the larger history, then show what that history changes about the object. Extend an existing account before commissioning a parallel one.
+3. **Routes through a growing site.** Trial a short guided path from Week 11 through the two reliefs, a workshop or patronage connection and a return to the original decision. Indicate the reason for each stop, the essential reading, likely time, optional detours and a stopping point. Test on a narrow phone as well as desktop. Check long lists, clipped comparison labels, image visibility and whether a reader can return without losing their place. Use the findings to prioritise curated routes, maps of relationships and optional next-reading suggestions.
+
+### Later programme work
+
+- At the [future curriculum review](https://github.com/paullenz/art/issues/1), organise nine eight-week terms and review progression, workload and assessment across their boundaries. Preserve the existing 24 Year One weeks, links, notes and marks. Leave current term numbering in place until that review.
+- Prepare an independent specialist review sample spanning a contested attribution, a historical essay, a biography and an assessed lesson. Include object records, claim-level sources and open questions. Record corrections, reasoned disagreements and outstanding checks. Distinguish internal verification from external review. Obtain approval before approaching anyone or sharing work.
+
+**How to judge progress.** In the evening review, rotate the reading route, cite the pages sampled and report the most useful change. At the next broader review, revisit an edited route and ask whether each stop adds something, whether different authors’ arguments can be distinguished and whether a student can find the way back. Track improvements in reading and learning alongside the inventory. No style quotas or new publication gate.
+
 ## Development month and long-term targets
 
 From 28 December 2026 to 28 January 2027, test how far sustained research and publication can take the three-year programme. **Three million distinct words** gives a rough sense of scale for the eventual Western European programme, 1250–1950. The figures below are illustrative. There is no quota, deadline for that volume or ceiling. Keep the active 1250–1600 queue and the existing approval point for later periods. Never enlarge an early period simply to hit the whole programme’s target.
