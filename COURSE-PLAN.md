@@ -12,10 +12,6 @@ Run 28860c14-2590-8332-acca-41b23da5bfad, actual start 2026-12-29T19:47:25.37268
 
 **Next route: Package 6.** Read the existing civic, domestic, courtly and devotional routes for access, gender, labour and exclusion. Start with the first unfinished connected group in the approved sequence; keep F001–F003, Falkenburg timings and Budapest pagination open. Do not begin BIG29 or expansion before Packages 6–10, with Package 10’s recommendation to Paul, are complete.
 
-## ACTIVE · AR29 Packages 5–8 · 29 December 2026 · run 28860c14-2590-8332-acca-41b23da5bfad
-
-Started 2026-12-29T19:47:25.372681Z on bfc6ce5c4950649ae188ca6921dfa08f7cd87821. First package: Package 5 object survival and modern display, beginning a10/10_7 Holy Trinity → a2/2_10 Ognissanti Madonna → a51/51_1 Strozzi Adoration. Continue only through verified checkpoints; Package 4's a170 cat170_19 label correction (1514, not 1515) is included before Package 5. Packages 6–8 remain queued and no completion is implied.
-
 ## AR29 · Package 4 substantive review published · 29 December 2026 · released
 
 Manual run `manual-20261229T190745175Z`, actual start 19:07:19 UTC, claim 19:07:45 UTC, from 6da528f. [Final staged assets](https://github.com/paullenz/art/commit/73c517ee205ac3166762faddd4646ab9c9ba639e) · [activation](https://github.com/paullenz/art/commit/5f555fcc8f1a8819d4153cc82922a34c94c00876) · [academic audit](ACADEMIC-AUDIT.md) · [findings register](RESEARCH-FINDINGS.md).
