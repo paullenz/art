@@ -1,8 +1,12 @@
 # The History of Looking\n
 
-## ACTIVE · AR29 Package 2 · 903e4a91-ef48-8332-a599-7fd5add1ca02
+## ACTIVE · AR29 Package 3 · 903e4a91-ef48-8332-a599-7fd5add1ca02
 
-Started 2026-12-29T18:44:58.892925Z on a992f9cb16b4ac8a7af78a4e455b5e4a37f0e237. Weeks 17–21 Bosch, Week 23 timed visual judgement, Week 24 notebook and portfolio calibration. Skip overlapping development.
+Started 2026-12-29T18:44:58.892925Z on a992f9cb16b4ac8a7af78a4e455b5e4a37f0e237. Package 2 complete. Checking research leads F001–F003. Skip overlapping development.
+
+## AR29 · Package 2 complete · 29 December 2026
+
+[Stage](https://github.com/paullenz/art/commit/009cd1b4a81c91b8a74fab1538518f474618d4fc) and [activation](https://github.com/paullenz/art/commit/54dce2f56a9e512ef47db8a4041d3a31bc4d2342). Weeks 17–24 followed through to the submission copy. Revised the Week 21 text route, the Week 23 timed instructions and Week 24 closing evidence requirement. Full synthetic trials of 2,500, 604 and 5,000 words including the five notebook stages. Reverse reading changed one borderline judgement from 59 to 60. All six illustrative marks weighted together give 72.20, with the final separate at 78. Same writer and marker. See [internal audit](ACADEMIC-AUDIT.md) for limitations and source locators. All six previews, notebook, downloads, timed transfer and exam checks passed at 320 and 1280 pixels. Verified versioned script and activated index on Pages. Reading total 415,107, unchanged. Follow Package 3 before any expansion.
 
 ## AR29 · Package 1 complete · Package 2 next · 29 December 2026
 
