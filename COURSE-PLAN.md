@@ -1,5 +1,15 @@
 # The History of Looking\n
 
+## Standing editorial guidance · 29 December 2026
+
+Apply these principles to light edits and future writing across the course and catalogue.
+
+- Keep questions that invite a fresh look or open an interpretation, even if the wording is slightly mannered. Rephrase sparingly. For example, preserve the puzzle of how opening the Ghent Altarpiece changes our sense of who seems alive.
+- Let an observation end a paragraph when the reader can draw the inference. Read neighbouring endings together and vary the rhythm. Keep conclusions that add an argument or explain a difficult step.
+- Give an explicit methodological warning only when a reader could plausibly misunderstand the evidence. Preserve material uncertainty, disputed claims and source qualifications. Often a precise attribution does the work.
+
+Before saving, compare changed questions and endings with the originals. Restore any insight lost in smoothing the prose. Carry these principles into subsequent handovers.
+
 ## AR29-D · From the Pisani to Jorge Afonso · 29 December 2026
 
 Manual run manual-light-20261229-165022-UTC, started 16:50:22 UTC on 26035c5. Claim 0f3f487. [Staged changes](https://github.com/paullenz/art/commit/b08d8b6f25f1630d33448941081b047adcf5d6ec) and [activation](https://github.com/paullenz/art/commit/8dca92a0d1b83b13a9483fea7dd040609dbc1440). This handover releases the claim.
