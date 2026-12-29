@@ -94,21 +94,21 @@ extend(62,{
   ],
   "vSalis": ["Catalogo delle R.R. Gallerie di Venezia (1914), p. 165, no. 567 · the merchant and his son (Italian, PDF, 18 MB)", "https://upload.wikimedia.org/wikipedia/commons/e/e7/Catalogo_delle_R.R._Gallerie_di_Venezia_%28IA_catalogodellerrg00serr%29.pdf#page=197"],
   "study14_62_1": [
-    "Smarthistory · Gentile Bellini, Procession in Piazza San Marco, the miracle story",
-    "https://smarthistory.org/gentile-bellini-procession-piazza-san-marco/"
+    "Miracoli della Croce Santissima, Venice, 1590 · the boy from Brescia and Bellini’s painting, leaf D2 recto (Italian, Austrian National Library, scan 31)",
+    "https://api.onb.ac.at/iiif/image/v3/102EEC7F/uk4nGb4kRnHa1MA9/full/max/0/default.jpg"
   ]
 },`#A miracle a painter could not have seen
-The act of healing described in the story took place at Brescia, while the father made his appeal in Venice. On the canvas more than seven metres wide the procession, architecture and assembled people fill the available space. In the Accademia’s account of the cycle, dates on the canvases and a printed history of the miracles from 1590 help establish the narrative and group of painters. That later text supplied information about the institution’s memory; it cannot by itself verify the healing. A present viewer of catalogue 567 has access to the painted public occasion, not to everything a member of the confraternity might have learnt about what had happened elsewhere.
+The boy was in Brescia. His father was in Venice. The procession through Piazza San Marco occupies a canvas more than seven metres wide. To work out which miracle goes with which painting, the Accademia draws on the dates on the canvases and a history of the miracles printed in 1590. The book tells us how the confraternity remembered a healing. It cannot establish that the healing took place.
 ^r8GentileHall
-Gentile left him out. The child’s father is down on one knee a little to the right of the canopy. Look for a break in the file of men, a bare head and a patch of red. The position gives us some idea of how long the father has in which to make his appeal. The relic will be past him in a few steps.
+Where would you put the boy in a picture of the procession? Gentile left him out. Look a little to the right of the canopy for the kneeling father, whom the 1914 catalogue identifies as the Brescian merchant Jacopo Salis. A bare head and a patch of red interrupt the file of white robes. The position gives us some idea of how long the father has in which to make his appeal. The relic will be past him in a few steps.
 ^study14_62_0
 ^vSalis
-The account discussed by Smarthistory supplies what a visitor to the meeting house could have learnt from a member. Jacopo de’ Salis was a merchant from Brescia. News reached him in Venice that his son had been badly hurt in a fall. Before setting off for home Jacopo stopped to reverence the fragment of the True Cross. Only on reaching Brescia did he learn that the boy had recovered on the very day of the procession.
-#A merchant writes back
-The story still needed to get back to the people who had carried the relic past him. Jacopo wrote to the confraternity and promised to return with his son. The promised visit would have given the brothers an opportunity to see the one person whose presence in the square on the day of the miracle would have made nonsense of the story.
-Here was a particularly good subject for a Venetian painter accustomed to representing public occasions. The people who employed him possessed information that a superb view of their city could never yield to a stranger. A brother showing a guest round the room could start by pointing out landmarks, then lay a finger on the one place where local knowledge of the buildings ceased to be much help. The guest needed the story of the merchant’s letter.
-Try moving the father into the foreground and doubling his height. The picture would make its protagonist much easier to find. It would also surrender a little of the pleasure and authority that Gentile left in the hands of his employers.
-^study14_62_1`)
+Open the little book of miracles printed in Venice in 1590. At the foot of the page marked D 2, three lines in italics name Gentile Bellini, give the year 1496 and tell the reader where to find the painting. Now look at how much of the story above those lines takes place out of sight of everyone in the square.
+^study14_62_1
+#Who saw the wound?
+In this telling, the boy had struck his head while running across a square in Brescia. News of the injury reached his father, here called Iacomo de Sali, on the eve of Saint Mark’s feast in 1444. The following day he knelt as the relic passed. The story then takes us back to Brescia. When the doctors lifted the cloth from the boy’s head the next day, they found the wound healed. The writer credits the Cross. The text gives us the moment of discovery. It leaves open how word of it reached the brothers in Venice.
+Gentile could have shown us a doctor lifting a dressing. Imagine how difficult it would then have been to identify the occasion. A child with an unmarked forehead might never have been hurt. By painting the square in Venice, Gentile gives us something that the brothers could identify down to the order of the men in the procession. A guest who recognised every building would still need someone to explain why one man was on his knees.
+Try moving the father into the foreground and doubling his height. The picture would make its protagonist much easier to find. It would also surrender a little of the pleasure and authority that Gentile left in the hands of his employers.`)
 extend(72,{
   "study14_72_0": [
     "Łańcut Castle Museum · Sofonisba, tools and pigments",

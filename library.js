@@ -919,6 +919,7 @@ const library={
     "Gentile Bellini signed and dated the Procession in Piazza San Marco in 1496. The Accademia places it among the canvases made by several painters over roughly a decade for a room of the Scuola Grande di San Giovanni Evangelista. The relic of the True Cross had been given to the confraternity by Philippe de Mézières in 1369. The painted procession belongs to a much later act of remembering the relic and its miracles.",
     "^r5Process",
     "Instead there are long files of white-robed men, candles, canopies, spectators, patterned paving and an almost indecent amount of information about the façade of the basilica. Find the reliquary under its canopy. Close to it a man has fallen to his knees. This is Jacopo de’ Salis, a merchant from Brescia, appealing for help for his seriously injured son. The boy whose recovery gives the painting its subject is somewhere else.",
+    "^t18study0",
     "Imagine standing in the room that held the relic while looking at the canvas. The painting sets it moving under a canopy. Its then location in the building would supply a stationary reference for the object in the picture. A member of the Scuola could also identify who had the right to carry it. A modern visitor who tries to find the kneeling father has a different sort of help, a catalogue that has to turn collective memory into instructions for looking.",
     "^r5Process",
     "#A wilderness within reach of a town",
@@ -2060,8 +2061,8 @@ const library={
    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
   ],
   "t18study0": [
-   "Smarthistory – Gentile Bellini, Procession in Piazza San Marco",
-   "https://smarthistory.org/gentile-bellini-procession-piazza-san-marco/"
+   "Catalogo delle R.R. Gallerie di Venezia (1914), p. 165, no. 567 · Jacopo Salis and the vow (Italian, PDF, 19 MB)",
+   "https://upload.wikimedia.org/wikipedia/commons/e/e7/Catalogo_delle_R.R._Gallerie_di_Venezia_%28IA_catalogodellerrg00serr%29.pdf#page=197"
   ],
   "t18study1": [
    "Smarthistory – Giovanni Bellini, St. Francis in the Desert (or St. Francis in Ecstasy)",
