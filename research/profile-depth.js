@@ -619,14 +619,10 @@ Extended · Compare the locations of the donor mosaic and the Last Judgement. Dr
 Scholarly · Read the opening documentary paragraphs of Tomei’s Italian entry. Make two chronologies, one accepting the identification of the witness in 1273 and one beginning with the securely named painter in 1308. Which claims about his priority over Giotto survive both?
 ^cavTomei`)
 extend(53,{
-  "r8DomPerspective": ["Fitzwilliam Museum · The pinprick, perspective and the Annunciation", "https://schools.fitzmuseum.cam.ac.uk/modules/inspire-nature-viewpoints-and-perspectives/"],
+  "r8DomPerspective": ["Fitzwilliam Museum · The Annunciation, the five predella panels, the pinprick and the bolted door", "https://schools.fitzmuseum.cam.ac.uk/modules/inspire-nature-viewpoints-and-perspectives/"],
   "domWohl": [
     "Hellmut Wohl · Domenico di Bartolomeo da Venezia, Dizionario Biografico (Italian)",
     "https://www.treccani.it/enciclopedia/domenico-di-bartolomeo-da-venezia_%28Dizionario-Biografico%29/"
-  ],
-  "domFitz": [
-    "Fitzwilliam Museum · The Annunciation and the predella",
-    "https://fitzmuseum.cam.ac.uk/explore-our-collection/highlights/1106"
   ]
 },`#The job he failed to get
 In April 1438 a painter in Perugia wrote to Piero de’ Medici asking for the commission to paint the altarpiece of San Marco in Florence. He signed himself Domenicho da Vinesia. The job went to Fra Angelico. Within a year the unsuccessful applicant was being paid to decorate the choir of Sant’Egidio in Florence, and by September a second painter appears in the accounts as his assistant. His name was Piero della Francesca.
@@ -650,12 +646,12 @@ Vasari supplied an unforgettable explanation for the interruption of Domenico’
 #A garden with a lock on it
 For the high altar of Santa Lucia de’ Magnoli, around 1445, Domenico set Francis, John the Baptist, Zenobius and Lucy in a portico with the Virgin and Child. The main panel had lost its five small narrative paintings by the time it entered the Uffizi in 1862. To recover the effect of approaching the altar, leave the saints for a moment and open the Annunciation in Cambridge.
 ^cat53_1
-^domFitz
+^r8DomPerspective
 The Fitzwilliam Museum’s reconstruction puts this conversation between Gabriel and Mary beneath the principal group. Follow the architecture into depth. The painter has worked out how to draw the eye through a succession of intervals towards a door that is firmly bolted. The more convincing the avenue of approach becomes, the more effective the little obstacle at the end of it.
 The Fitzwilliam’s teaching resource locates a tiny pinprick at the central point of the garden door. This gives physical evidence for the construction of the space as well as the theological interpretation of the bolted entrance. In the assembled altarpiece the pointing angels and saints in the small pictures could direct attention upwards towards the child in the main panel. The geometry of one isolated picture is only part of its original relationship to the whole.
 ^r8DomPerspective
 The museum reads the closed garden as an allusion to Mary’s virginity. Look back from the door to her crossed arms. A shape made by the body now seems to answer a condition of the architecture. The angel can reach her with words across an interval that the eye has already been encouraged to measure. A historian interested only in finding a vanishing point would arrive at exactly the right place and miss much of the reason for going there.
-^domFitz
+^r8DomPerspective
 There is a rather different pleasure in the crowns of three orange trees visible above the enclosure in the main panel. The Uffizi connects them with spiritual fruitfulness and points to Medici documents concerning the movement of this sort of tree into Florence. A cultivated tree could speak of the expense and labour of obtaining something desirable as well as of the theological properties of a garden. The presence of the trees gives us no warrant to promote the Medici to patrons of this particular altar.
 ^cat53_1
 #What happened to the light?
@@ -668,7 +664,7 @@ In 1454 the terms for Benedetto Bonfigli’s chapel in Perugia named Domenico al
 ^domWohl
 #Three kinds of evidence
 Essential · Find the bolt in the Cambridge Annunciation. Explain how you got there without using the word perspective.
-^domFitz
+^r8DomPerspective
 Extended · Compare the two signatures on the steps. How much of the London throne can you reconstruct from the fragment without borrowing evidence from Florence?
 ^cat53_2
 Scholarly · Reconstruct a working year from the Parenti payments and a second from the Sant’Egidio accounts. Where might a long gap between payments mislead us about the amount of work actually done?

@@ -57,8 +57,8 @@ There is an instructive difference between that stag and the donkey in Giovanni�
 ^cat61_0`)
 extend(62,{
  "vMaze": [
-  "Daniel Wallace Maze · Giovanni Bellini: Birth, Parentage, and Independence, Renaissance Quarterly 66, an alternative genealogy",
-  "https://www.journals.uchicago.edu/doi/full/10.1086/673583"
+  "Daniel Wallace Maze · Giovanni Bellini: Birth, Parentage, and Independence · abstract outlining the disputed genealogy",
+  "https://www.journals.uchicago.edu/doi/abs/10.1086/673583"
  ],
  "vLayard": [
   "Tatiana Sizonenko · Artists as Agents, 2013, discussion of Layard’s catalogue and the Leeds exhibition, pp. 10–11",
@@ -86,7 +86,7 @@ The National Gallery catalogues the work as Gentile’s and gives the date 1480.
 extend(63,{
  "vContracts": [
   "The Met · Antonello da Messina: Sicily’s Renaissance Master, documents of 1461–62 and the letters of Colazio and Bon",
-  "https://resources.metmuseum.org/resources/metpublications/pdf/Antonello_da_Messina_Sicilys_Renaissance_Master.pdf#page=52"
+  "https://cdn.sanity.io/files/cctd4ker/production/66908a726e901356c50d4bc45c969375c27e4882.pdf#page=52"
  ],
  "vFrame": [
   "Keith Christiansen · Framing the European paintings at The Metropolitan Museum, part 4, the Antonello montage",
@@ -145,6 +145,7 @@ extend(18,{
   "Albrecht Dürer · Records of Journeys, Venice, Saturday after Candlemas 1506, including the editor’s note on Camerarius",
   "https://www.gutenberg.org/cache/epub/3226/pg3226.html"
  ],
+ "vKimbell": ["Kimbell Art Museum · Christ Blessing, detail viewer and museum commentary on Google Arts & Culture", "https://artsandculture.google.com/asset/christ-blessing-0099/zQFufI1yHMjwEw?hl=en"],
  "vAdam": [
   "The Met · Adam and Eve, 1504, comparison impression 19.73.1",
   "https://www.metmuseum.org/art/collection/search/336222"
@@ -157,6 +158,7 @@ It is possible to read that story in the middle of a letter Dürer sent home fro
 Compare the hair. In Adam and Eve a lock blown out behind Eve’s neck twists back on itself in such a way that we can see a succession of light ridges. Follow a white strand with a fingertip. The engraver had to arrange for ink to print on either side of it. Now look at the place where the hair of the risen Christ comes down to his shoulder beside the bright staff. A few strands escape against the pale band of the sky. Then hair and hillside run together in a patch of darkness and we have to wait for the light on the shoulder to give us back an edge.
 ^vAdam
 ^r6Christ
+^vKimbell
 A brush that could multiply a line at will would be a wonderful thing to own. It would still leave the painter to decide when to let the hair disappear. The story takes for granted that Bellini would have been particularly interested in how to maintain an unbroken sequence of fine marks. The picture suggests he might have been just as interested in how to interrupt one. The print, made in 1504, gives us an example of Dürer’s skill available before the encounter. Nothing in the letter identifies it as the work that caught Bellini’s eye.
 What the letter does record is something rather harder to illustrate. Dürer tells his friend Willibald Pirckheimer that Italian acquaintances have warned him against eating and drinking with local painters. He complains that some copy what he makes and then find fault with it. Against this account of professional jealousy he sets Bellini’s willingness to praise him to men of standing, visit him in person and offer good money for work. Whether or not a sale followed, here is a use for the reputation the older man had spent decades acquiring. He could make it respectable for a Venetian gentleman to admire a foreigner’s picture.
 ^vDurer`)
