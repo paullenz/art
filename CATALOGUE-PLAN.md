@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · ED29-CON + Q15f-LINK · 6949bc71-da78-8322-84d9-27b02b773720 · UTC start 2026-12-29T03:48:41.938970Z · base f22b8b375a8ae7620dd13dcd14f1754a225037bb
+
 ## ED29 · 29 December 2026 · Short biography review complete, connections and access still open
 
 Run 69439441-cab0-8322-af92-6f2380964934 started 2026-12-29T02:48:37.503753Z, 3m38s after the 02:45 UK slot. Previous run completed at 02:14:52 UK. No overlap at f94536f. Expected-head claim 1f34f1b released with this entry. R5/R6 remain closed. Editorial work only.
