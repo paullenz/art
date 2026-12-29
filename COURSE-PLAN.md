@@ -10,6 +10,10 @@ Apply these principles to light edits and future writing across the course and c
 
 Before saving, compare changed questions and endings with the originals. Restore any insight lost in smoothing the prose. Carry these principles into subsequent handovers.
 
+## ACTIVE CLAIM · AR29-D · manual-light-20261229-170754-UTC, started 17:07:54 UTC on b32e6c7
+
+Light editing of a170 a163 a164 a165 a166 a167 a168, t13 a127 a128 a129 a135 a136 a137, a138 a139 a140 a141 a143, t6 t7 t9 t10, t15 t18 t20 t22. Skip overlapping runs until release.
+
 ## AR29-D · From the Pisani to Jorge Afonso · 29 December 2026
 
 Manual run manual-light-20261229-165022-UTC, started 16:50:22 UTC on 26035c5. Claim 0f3f487. [Staged changes](https://github.com/paullenz/art/commit/b08d8b6f25f1630d33448941081b047adcf5d6ec) and [activation](https://github.com/paullenz/art/commit/8dca92a0d1b83b13a9483fea7dd040609dbc1440). This handover releases the claim.
