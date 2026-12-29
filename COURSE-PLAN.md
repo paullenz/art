@@ -1,5 +1,11 @@
 # The History of Looking
 
+# The History of Looking
+
+## ACTIVE · AR29 Package 10 · readiness recommendation · 29 December 2026 · manual-20261229T220400Z
+
+Started 2026-12-29T22:04:00Z from expected head 4637b97e. Package 9 is complete. This package audits representative catalogue-to-course routes, source access, rights, search, notes, mobile and desktop use, and the missing Term 3 bridge before delivering the recommendation. BIG29 and expansion remain deferred until this package closes.
+
 ## AR29 · Packages 9 complete · 29 December 2026 · released · manual-20261229T215600Z
 
 Package 9 is complete. The fresh sample covers claims 501–600, 20 each in biographies, objects, connections, historical essays and coursework, with 12 general and eight targeted checks per category. Six direct-access restrictions remain open for recheck, but no candidate finding, changed verdict or site correction emerged. Package 10 is the next priority. The run began at 2026-12-29T21:56:00Z from expected head cf1eb073 and released this handover after saving the complete sample.
