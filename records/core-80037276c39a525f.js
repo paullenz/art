@@ -1,0 +1,92 @@
+// records/editorial-repairs.js
+// Existing records only. Keep each comparison beside the passage it tests.
+;(()=>{
+ function pair(id,position,anchor,works,reading,keys){
+  const chapter=library.chapters[id]
+  const i=chapter.lines.findIndex((line,j)=>j===position && (line.startsWith(anchor)||/^§\d+§$/.test(line)))
+  if(i<0)throw Error('Missing comparison anchor in '+id)
+  chapter.refs=[...new Set([...chapter.refs,...keys])]
+  chapter.lines.splice(i+1,0,...(reading?[reading]:[]),...keys.map(k=>'^'+k),'~'+works)
+ }
+ function revise(from,to,changes){
+  const matches=library.ties.filter(t=>t.ids.join('/')===from+'/'+to)
+  if(matches.length!==1)throw Error('Ambiguous connection '+from+'/'+to)
+  Object.assign(matches[0],changes)
+ }
+ Object.assign(library.sources,{
+  "edAnn": [
+    "Pinacoteca Nazionale di Siena · Ambrogio Lorenzetti, Annunciazione, 1344, for the Gabella",
+    "https://www.pinacotecanazionalesiena.it/portfolio/dal-palazzo-pubblico-di-siena/"
+  ],
+  "edSan": [
+    "Louvre · Uccello, the counterattack at San Romano",
+    "https://collections.louvre.fr/ark%3A/53355/cl010065339"
+  ],
+  "edPaolo": [
+    "Dillian Gordon · Uccello’s early employment, National Gallery catalogue",
+    "https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2003/paolo-uccello"
+  ],
+  "edBronze": [
+    "Smarthistory · The two competition reliefs in the Bargello",
+    "https://smarthistory.org/filippo-brunelleschi-and-lorenzo-ghiberti-sacrifice-of-isaac/"
+  ]
+})
+ pair("a0",29,"Study the arch at the foot of the throne in the ","0_9/0_1","At Santa Trinita Cimabue opens up the very place where the Louvre throne presents a solid front. Under the seat there is room for four men with scrolls. At either end a prophet turns his head up towards the child.",["0.2"])
+ pair("a2",23,"Imagine the first time a junior assistant was al","2_10/1_6","Look at the lowest pair of angels in Duccio’s Rucellai Madonna. Their knees find no purchase in the gold. Giotto brings his two flower bearers down on to the same strip of ground and lets us measure the rise of the steps against their bodies.",["1.2","r7Ognissanti"])
+ pair("a3",52,"There is still room to argue, as many scholars h","3_1/11_1","In Simone and Lippo’s painting the angel’s greeting crosses the gold towards a woman drawing back. At San Marco Fra Angelico makes you look across a column to discover Mary returning Gabriel’s gesture of crossed arms.",["comm8_p3","sanMarcoStairs"])
+ pair("a4",25,"In the Annunciation of 1344 the pavement seems t","4_5/3_1","The two Sienese Annunciations had quite different audiences. Simone and Lippo painted for a cathedral altar. Ambrogio made his for the city’s tax office, the Gabella. Where Gabriel’s words span the gap in the cathedral picture, a slender column now stands on the axis of the floor.",["edAnn","3.3"])
+ pair("a7",25,"The competition panel gives an unusually close v","7_4/8_8","Find the donkey in each relief. Brunelleschi stretches its back below the altar. With a servant at either end, it fills the bottom lobe. Ghiberti packs all three to one side of a sloping ridge.",["edBronze"])
+ pair("a8",22,"The two trial reliefs in the Bargello fit the sa","8_8/7_4","",["edBronze"])
+ pair("a10",15,"Ask what Masaccio might have contributed in retu","10_7/15_1","Try looking up twice. In the Trinity you can see deep into the coffers above the cross. Uccello lets you see under Hawkwood’s pedestal, then gives you a remarkably level view of the horse. How much of the rider would disappear if the second view obeyed the first?",["r7Trinity","r6Acuto"])
+ pair("a11",13,"^sanMarcoStairs","11_1/10_7","Look through the arches here and in Masaccio’s Trinity. Masaccio draws the eye to a cross on the centre line of a vault. Angelico puts a column almost exactly where a visitor seeking that central figure would look. The action has to be assembled across two openings.",["r7Trinity"])
+ pair("a15",33,"London, Florence and Paris now have one panel ea","15_4/15_6","In London a fallen man lies among broken shafts on a conspicuously open stretch of ground. In Paris the horses press almost to the bottom edge. To see how the troops are deploying you have to look above their heads, where the lances fan out.",["r6Gordon","edSan"])
+ revise("a0","a1",{"type":"Commission and attribution","text":"A turned throne and ranks of angels connect these pictures visually. The Florentine commission for the Rucellai Madonna names a Sienese painter."})
+ revise("a3","a4",{"type":"Cathedral programme","text":"Simone Martini and Lippo Memmi’s Annunciation of 1333 and Ambrogio Lorenzetti’s Presentation of 1342 belonged to the Marian altarpieces in Siena Cathedral."})
+ revise("a7","a8",{"type":"Rivals and colleagues","text":"The Bargello preserves their rival trials for the Baptistery doors. The two men later held office together on the cathedral dome.","pics":["7_4","8_8"]})
+ revise("a10","a11",{"type":"Painted openings","text":"Look at the space a visitor might imagine entering in Masaccio’s Trinity and Angelico’s Annunciation."})
+ revise("a10","a14",{"type":"A vertical axis","text":"The dove of the Holy Spirit offers a precise way to compare the central axes of the Trinity and the Baptism."})
+ Object.assign(library.sources,{
+  "edLady": [
+    "NGA · Portrait of a Lady, provenance and dimensions",
+    "https://www.nga.gov/artworks/51-portrait-lady"
+  ],
+  "edVich": [
+    "Fernando Benito Doménech · Prado bulletin, Vich provenance and the 1656 will",
+    "https://boletin.museodelprado.es/index.php/bmp/en/article/download/1339/1339/1339"
+  ],
+  "edHospice": [
+    "Hospices Civils de Beaune · The closed wings and the commission",
+    "https://musee.hospices-de-beaune.com/le-musee"
+  ]
+})
+ pair("a12",22,"There are other pleasures in the frame. It is pa","12_3/13_5","The photograph here stops inside the frame. Compare the two headdresses instead. Margareta’s pleated linen falls in dense white strips beside her cheeks. In Rogier’s Portrait of a Lady the dark ground shows through the transparent wings of the veil.",["mar","edLady"])
+ pair("a13",33,"There is a harder problem in the portraits of Ha","13_5/19_8","The hands change the terms of the comparison. Rogier’s sitter lays one hand across the other at the bottom of the panel. Maria Portinari raises both towards someone beyond the left edge. Her gesture gives the absent neighbour a place.",["edLady","45.0"])
+ pair("a14",28,"Federico da Montefeltro generally offered painte","14_4/14_7","In the Baptism the dove hovers above Christ’s head. In the altarpiece the egg hangs above Mary’s. Cover the top of each painting and the joined hands below still mark the centre. The geometry survives a change of subject more readily than the meaning of a suspended white shape.",["r5Brera","r7Baptism"])
+ pair("a16",29,"In the Lamentation in Milan, the soles have come","16_8/13_1","Rogier van der Weyden takes us along the length of Christ’s body. We can follow the pull of its weight from one bearer to the next. Mantegna turns the same distance into the short, steep climb from the soles to the chin.",["r6Brera","r9DescentCanon"])
+ pair("a17",10,"Follow Gabriel’s arm in the Cestello Annunciatio","17_18/11_1","Fra Angelico gives each speaker a separate arch. Their folded arms rhyme across the column. Botticelli unfolds both gestures and brings the fingertips almost together. Now the interruption is a sliver of air.",["sanMarcoStairs"])
+ pair("a43",25,"^p1600DAdamOwn","43_1/10_5","Masaccio gives Adam another use for his hands. The man leaving Eden covers his eyes as he walks. Dürer lets us see Adam looking towards Eve, with a branch in his grasp. The difference in gesture measures the distance between temptation and its consequences. The two views of Masaccio show the same fresco before and after restoration.",["techw11"])
+ pair("a31",26,"Compare the weight carried by Christ with the we","31_28/31_27","",["edVich"])
+ pair("a34",19,"The red cloak of the central figure gives one re","34_2/34_7","Try to pick out the host at Cana. The central place belongs to Christ, a guest. At the Persian family’s reception the kneeling women direct us towards two standing men, then leave us with the same problem of rank that unsettled the queen mother.",["darius","v26Can"])
+ revise("a12","a19",{"type":"Heads and veils","text":"Compare the boundaries of cloth against darkness in Jan’s portrait of Margareta and Memling’s portrait of Maria Portinari."})
+ revise("a13","a20",{"type":"Mourning","text":"Follow the hands of the people closest to Christ in the Descent and closest to Mary in the Death of the Virgin."})
+ revise("a14","a15",{"type":"Straight lines and turning bodies","text":"How do the painters make us aware of a turn away from the picture plane in the Baptism and the Battle of San Romano?","pics":["14_7","15_4"]})
+ // Keep the underlying editorial and deferred chapter order identical.
+ function insert(id,heading,lines){
+  const chapter=library.chapters[id]
+  const at=chapter.lines.indexOf('#'+heading)
+  if(at<0)throw Error('Missing section in '+id)
+  chapter.lines.splice(at,0,...lines)
+ }
+ insert('a82','Reading across the three rooms',[
+  '§35§',
+  '^cat82_2'
+ ])
+ insert('a31','A banker recruits in Venice',[
+  '§5§',
+  '^seal','^ng31'
+ ])
+ insert('a31','The journey to France',[
+  '§19§',
+  '^lazarus'
+ ])
+})()

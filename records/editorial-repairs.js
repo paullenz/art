@@ -2,7 +2,7 @@
 ;(()=>{
  function pair(id,position,anchor,works,reading,keys){
   const chapter=library.chapters[id]
-  const i=chapter.lines.findIndex((line,j)=>j===position && (line.startsWith(anchor)||line==="§"+position+"§"))
+  const i=chapter.lines.findIndex((line,j)=>j===position && (line.startsWith(anchor)||/^§\d+§$/.test(line)))
   if(i<0)throw Error('Missing comparison anchor in '+id)
   chapter.refs=[...new Set([...chapter.refs,...keys])]
   chapter.lines.splice(i+1,0,...(reading?[reading]:[]),...keys.map(k=>'^'+k),'~'+works)
@@ -69,4 +69,23 @@
  revise("a12","a19",{"type":"Heads and veils","text":"Compare the boundaries of cloth against darkness in Jan’s portrait of Margareta and Memling’s portrait of Maria Portinari."})
  revise("a13","a20",{"type":"Mourning","text":"Follow the hands of the people closest to Christ in the Descent and closest to Mary in the Death of the Virgin."})
  revise("a14","a15",{"type":"Straight lines and turning bodies","text":"How do the painters make us aware of a turn away from the picture plane in the Baptism and the Battle of San Romano?","pics":["14_7","15_4"]})
+ // Keep the underlying editorial and deferred chapter order identical.
+ function insert(id,heading,lines){
+  const chapter=library.chapters[id]
+  const at=chapter.lines.indexOf('#'+heading)
+  if(at<0)throw Error('Missing section in '+id)
+  chapter.lines.splice(at,0,...lines)
+ }
+ insert('a82','Reading across the three rooms',[
+  'The first surviving notice of his son Agnolo at work takes us away from Florence again. In 1369, three years after Taddeo’s death, Agnolo was assisting his brother Giovanni at the Vatican. A family tree drawn downwards from Giotto through Taddeo to Agnolo misses that sideways relationship. At the moment we can first put Agnolo on a particular job, the other painter we can put beside him is his brother. Agnolo would return to Santa Croce to paint the story of the True Cross. The family’s association with the church survived an interval in which its painters found employment together elsewhere.',
+  '^cat82_2'
+ ])
+ insert('a31','A banker recruits in Venice',[
+  'Vasari names Giovanni Bellini as Sebastiano’s teacher, a tradition reported by the Thyssen. The National Gallery allows for training with Giorgione. There is a difference between recognising a painter’s example and knowing who made room for a young man in his shop. A spectator who could see a Venetian altarpiece could learn a great deal about placing a figure above a flight of steps. To find out how the painter arrived at that arrangement beneath the finished surface would ordinarily take much closer access.',
+  '^seal','^ng31'
+ ])
+ insert('a31','The journey to France',[
+  'The National Gallery records another event around the unveiling at the Vatican in December 1519. Sebastiano’s first son was born and Michelangelo became his godfather. The relationship that survives for us in the form of drawings and requests for help had acquired obligations in the household too. The date matters. The painter had already shown Lazarus in his studio in May. The choice of godfather tells us how close the two men had become by the end of the undertaking. It cannot explain who devised the figure at its beginning.',
+  '^lazarus'
+ ])
 })()
