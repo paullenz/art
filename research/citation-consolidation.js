@@ -78,3 +78,22 @@
      .filter((l,i,lines)=>!l.startsWith('^')||i===0||l!==lines[i-1])
  }
 })()
+
+// Keep the passage-specific labels in the text. The bibliography needs one
+// entry per destination, including distinct page fragments of the same book.
+;(()=>{
+ for(const id of ['a6','a9','a10','a12','a15','a19','a159','a166','a167','study-a0','study-a10','study-a19']){
+  const chapter=library.chapters[id]
+  const destinations=new Map()
+  for(const key of chapter.refs){
+   const url=library.sources[key][1]
+   if(!destinations.has(url))destinations.set(url,key)
+  }
+  for(const line of chapter.lines){
+   if(!line.startsWith('^'))continue
+   const key=line.slice(1),url=library.sources[key][1]
+   if(!destinations.has(url))destinations.set(url,key)
+  }
+  chapter.refs=[...destinations.values()]
+ }
+})()

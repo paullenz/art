@@ -40,6 +40,22 @@ with sync_playwright() as pw:
         })""")
         assert not failed,failed
         assert not errors,errors
+        # Compare URLs including their fragments. Two labels may legitimately
+        # point at the same page in different parts of a chapter.
+        citations = page.evaluate("""()=>Object.keys(readingFiles.chapters).flatMap(id=>{
+            const {lines,refs}=essays[id]
+            const url=key=>library.sources[key]?.[1]
+            const listed=new Set(refs.map(url))
+            const issues=[]
+            if(listed.size!==refs.length)issues.push([id,'duplicate bibliography URL'])
+            if(listed.has(undefined))issues.push([id,'unresolved source'])
+            for(const line of lines.filter(l=>l.startsWith('^'))){
+                const target=url(line.slice(1))
+                if(!target||!listed.has(target))issues.push([id,line])
+            }
+            return issues
+        })""")
+        assert not citations,citations
         print(width,page.evaluate('Object.keys(readingFiles.chapters).length'),'chapters rendered')
         page.close()
     browser.close()
