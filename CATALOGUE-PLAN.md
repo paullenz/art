@@ -1,5 +1,9 @@
 # Artist catalogue\n
 
+## ACTIVE CLAIM · AR29-D · manual-light-20261229-165022-UTC, started 16:50:22 UTC on 26035c5
+
+Light editing of 42,100 words in a79 a80 a52 a53 a54, a45 a55 a56, a153 a154 a155 a156 a157, a158 a159 a160 a161 a162. Skip overlapping runs until released.
+
 ## AR29-D · Northern workshops, patrons and print · 29 December 2026
 
 Manual run manual-light-20261229-163849-UTC, started 16:38:49 UTC on 3113b55. Claim a5e9e7e. [Stage](https://github.com/paullenz/art/commit/062a3c06884ab6295244cdf8db917bf8935a8bd8) and [activation](https://github.com/paullenz/art/commit/c6f974fdccfcd88a8cda310bc86fd62d9f2aea27). This handover releases the claim. The scheduled run for 16:45 UTC was recorded complete during this reservation without an intervening change on main.
