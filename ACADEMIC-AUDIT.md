@@ -6,6 +6,10 @@ This is an internal source check conducted with ChatGPT. It records how far indi
 
 [Research findings and assessments of originality](RESEARCH-FINDINGS.md) · [Approved review sequence](ACADEMIC-PACKAGES.md)
 
+## BIG29 package 1 · Bernardo and Desiderio · 29 December 2026
+
+Two new catalogue biographies were published from the recorded BIG29 continuation after Luca della Robbia. Bernardo Rossellino (2,175 chapter words) is grounded in the Santa Croce Leonardo Bruni record, Treccani, the Met chronology and the Pienza/IMSS urban route. Desiderio da Settignano (2,376 chapter words) is grounded in the paired Marsuppini record, Treccani, the Met chronology, the National Gallery of Art biography and the Dayton Art Institute account. The Bruni and Marsuppini tombs are compared as facing civic memorials; resemblance is described as visual dialogue rather than proof of personal contact. The Berlin “Marietta Strozzi” bust is retained as a disputed attribution and sitter, and the source-only policy is recorded in RIGHTS-AUDIT.md. No fresh candidate finding changes the AR29 verdicts. Next check: Antonio Rossellino’s Chellini bust and the family/workshop distinction.
+
 ## Sampling and revision history
 
 Use [the fixed edition](https://github.com/paullenz/art/tree/1a27b3c9f5dfaee5cfc33a8f94313820b15f1b3e) for all 500 claims. Preserve each baseline reading and record subsequent repairs separately. Each row identifies one proposition, its page and the relevant passage in the linked source key. G means general coverage. T marks a deliberately selected difficulty. Avoid recounting the same proposition in different views. Classify the original as supported, qualified, contradicted or unverifiable. Record access failures separately. A reader can reproduce a batch by searching the named page and source for the words or figures in the row.

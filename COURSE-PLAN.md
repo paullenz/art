@@ -1,6 +1,11 @@
-## ACTIVE · BIG29 · 29 December 2026 · manual-20261229T224613Z
+## BIG29 · Package 1 complete · 29 December 2026 · released · manual-20261229T224613Z
 
-Started 2026-12-29T22:46:13Z UTC from expected main head 327bff7 after the released AR29 Package 10 recommendation. BIG29 is now eligible. This run begins at the recorded continuation after Luca della Robbia and plans three linked packages: (1) Andrea della Robbia’s Innocenti roundels and the Met workshop tondo; (2) the paired Santa Croce monuments of Bernardo Rossellino and Desiderio da Settignano; (3) Antonio Rossellino’s Chellini bust and the family/workshop connections. Existing Della Robbia material is preserved; new claims will distinguish documented family or workshop evidence from inference, observation and dispute. No image is being embedded without a fresh rights decision. Save a tested checkpoint and record exact package progress before release.
+The first connected BIG29 package is complete. It adds standalone, source-backed biographies of Bernardo Rossellino (2,175 original chapter words) and Desiderio da Settignano (2,376 original chapter words), with the paired Leonardo Bruni and Carlo Marsuppini tombs as the organising comparison. The pages distinguish documented commission, workshop possibility, stylistic observation and disputed attribution. Palazzo Piccolomini and the contested “Marietta Strozzi” identification are treated as related evidence, not as settled authorship.
+
+- **Evidence and works.** Santa Croce’s paired records supply dates, dimensions and the tombs’ facing placement; Treccani and the Met chronology provide biographical and workshop context; Pienza and IMSS provide the urban-project route. The Berlin bust remains source-only because sitter and maker are disputed.
+- **Rights.** Four new object records are source-only. No reproduction files or image permissions were added, and the rights audit records the decision explicitly.
+- **Verification.** The new script passed syntax and record-stub checks. Local Chromium at 320 and 1280 px passed the routes for both biographies, their comparison, connections and search with no page errors or horizontal overflow.
+- **Counts and continuation.** The established 1250–1600 reading total remains 415,525 before this release’s new chapter prose; the net increase is 4,551 words. Continue BIG29 with Antonio Rossellino’s Chellini bust and the family/workshop route, then return to the Andrea della Robbia / Innocenti tondo package. Six AR29 source-access restrictions remain open.
 
 # The History of Looking
 

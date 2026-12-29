@@ -3,6 +3,11 @@
 
 [Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
 
+
+## BIG29 package 1 · source-only additions · 29 December 2026
+
+The package added source-only records for the Monumental Tomb of Leonardo Bruni (Bernardo Rossellino), Palazzo Piccolomini and the Pienza urban project, the Monumental Tomb of Carlo Marsuppini (Desiderio da Settignano), and the disputed Berlin “Marietta Strozzi” bust. No local image, reproduction permission or credit-register row was added. Institutional photographs remain at the cited Santa Croce, IMSS/Pienza and Bode-Museum routes. The absence of an embedded image is intentional while rights and attribution remain separate questions.
+
 ## Findings
 
 All 264 curated image records and 4,444 entries in the 35 accompanying Commons archives were checked against online rights metadata. The archive includes undated works, later copies and items outside the teaching period. Those were included for image safety only. The inventory excludes later galleries, unreferenced repository files and images held only by external reading sites.
