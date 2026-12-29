@@ -1,5 +1,7 @@
 # The History of Looking
 
+### ACTIVE CLAIM · ED29 Q15f-LINK-V · f03fba5f-de38-8322-842f-c0e8be31f3ff · UTC start 2026-12-29T05:48:54.928368Z · base d6a4e0eaa648649b13a38c47e1083732a4fb3b1c
+
 ## ED29 · 29 December 2026 · Source review · 31 of 34 checks resolved, three direct access checks open
 
 Run 6949bc71-da78-8322-84d9-27b02b773720, continuation start 2026-12-29T04:21:01.221983Z. The task record shows the same ID and 03:45 UK slot as the 03:48:41 pass, now with a start 36m01s after the slot. No separate missed slot inferred. Previous listed completion 03:15:34 UK. Checked both plans and release 8cee2ea before taking expected-head claim a451e2c, released by this entry. No overlap or repeated connection work.
