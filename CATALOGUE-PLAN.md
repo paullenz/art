@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · venice-20261229T004247Z-764fa9d · UTC start 2026-12-29T00:42:47Z · Q15f Bellini, Antonello, Carpaccio · local run ID (scheduler ID unavailable) · base 764fa9d
+
 ## Q15f · Ghent, the English court and the workshops of Dijon and Tournai · 28–29 December 2026
 
 Run 8f77ca13-ca98-8322-b358-af6788ccfce3 · UTC start 2026-12-28T23:41:37.596270Z, ahead of the 23:45 UK slot. Previous run completed 23:13 UK after its recorded 3m08s delay. No overlap at 139c724. Claim 5349a53 released with this entry. R5 and R6 remain verified closed. No new artists, studies, weeks or image permissions.
