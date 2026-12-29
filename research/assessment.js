@@ -1,16 +1,17 @@
 const assessmentTools=(()=>{
  const pool='10_5 13_5 14_7 15_2 18_2 29_7 29_1 29_4 29_11 30_9 30_20 30_16 31_10 31_1 31_27 31_28 32_3 32_10 32_5 33_3 33_5 33_4 33_2 34_7 34_2 34_4'.split(' ')
  const stages=[
- [8,'Object and location','Record the title, collection, accession number and one detail worth a second visit.'],
+ [8,'Object and location','Record the work, collection and accession number or site. Note one detail, a possible question and where to find the object record.'],
  [12,'Question','Which two explanations could account for that detail? What observation would favour one?'],
- [16,'Evidence','Record a primary source and two scholarly positions. Include page numbers, links and a point of disagreement.'],
- [21,'Draft argument','Give the thesis, the strongest contrary evidence and the paragraph that needs revision.'],
- [24,'Final judgement','What changed your mind? Identify one claim you can defend and one the evidence cannot settle.']
+ [16,'Evidence','Give page or folio and source for a primary record. Locate two scholarly claims about the same question. What evidence might settle their disagreement?'],
+ [21,'Draft argument','Keep the full draft in your own document. Copy the sentence most vulnerable to an objection here, with the evidence against it.'],
+ [24,'Final judgement','Place the revised sentence beside its earlier wording. What now seems certain, and what could a better view or a new record change?']
  ]
  function project(n,state,save){
   const panel=$('#projectPlan')
   if(!panel)return
-  panel.innerHTML='<summary>Independent project · research notebook</summary><p>The same notes follow you through weeks 8, 12, 16, 21 and 24. Your download includes them. Only text you put in the submission form goes into the marking preview.</p>'+stages.map(([week,title,hint])=>`<label class="courseNote">Week ${week} · ${title}${week===n?' · current stage':''}<textarea data-stage="${week}" placeholder="${hint}"></textarea></label>`).join('')
+  const focus=stages.find(([week])=>week>=n)[0]
+  panel.innerHTML='<summary>Independent project · research notebook · '+(focus===n?'Week '+n:'next step in Week '+focus)+'</summary><p>Use these notes for the 5,000-word project. They follow you from Week 8 to Week 24 and appear in your download. Only text you put in the submission form goes into the marking preview.</p>'+stages.map(([week,title,hint])=>`<label class="courseNote">Week ${week} · ${title}${week===focus?(week===n?' · due now':' · next'):''}<small style="display:block">${hint}</small><textarea data-stage="${week}"></textarea></label>`).join('')
   panel.querySelectorAll('textarea').forEach(el=>{
    const d=state(+el.dataset.stage)
    el.value=d.research||''

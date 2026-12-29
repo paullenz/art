@@ -1,0 +1,99 @@
+"""Offline Year One checks using disposable contexts and synthetic text only.
+Run from the repository root. Set CHROMIUM to a browser executable if needed.
+"""
+import os
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+base = 'https://localhost/art/'
+root = Path.cwd()
+def serve(route):
+    url = route.request.url.split('?')[0]
+    path = (root / (url[len(base):] or 'index.html')).resolve()
+    if url.startswith(base) and root in path.parents and path.is_file():
+        route.fulfill(path=path)
+    else:
+        route.abort()
+
+def check(browser, width):
+    page = browser.new_page(viewport={'width':width, 'height':850})
+    page.set_default_timeout(8000)
+    errors = []
+    page.on('pageerror', lambda e:errors.append(str(e)))
+    page.route('**/*',serve)
+    page.goto(base+'#course')
+    one = page.locator
+    due = [6,12,16,21,23,24]
+    weights = [10,15,15,20,15,25]
+    notes = [8,12,16,21,24]
+    assert len(page.evaluate(Path('tools/check-ar29-weeks.js').read_text())['checked'])==17
+    for n in range(1,25):
+        if n%6==0: print(width,"checking week",n,flush=True)
+        page.evaluate('n=>location.hash="course/"+n',n)
+        page.wait_for_function('n=>document.querySelector("main h1")?.textContent===syllabus[n-1].title',arg=n)
+        route = one('.portfolioRoute')
+        assert 'undefined' not in route.inner_text()
+        if n not in due:
+            assert route.locator('a').get_attribute('href')=='#course/'+str(next(i for i in due if i>n))
+        assert one('#projectPlan').count()==int(n>=8)
+        if n>=8:
+            one('#projectPlan summary').click()
+            for i in notes:
+                field=one('[data-stage="'+str(i)+'"]')
+                if i==n:
+                    field.fill('Private project note '+str(i))
+                if i<=n:
+                    assert field.input_value()=='Private project note '+str(i)
+        if n in due:
+            one('.handin summary').click()
+            one('#draft').fill('Weekly text')
+            assert 'Weekly text' in one('#markPreview').input_value()
+            one('#workType').select_option('portfolio')
+            one('#portfolio').fill('Synthetic essay '+str(n))
+            text=one('#markPreview').input_value()
+            assert str(weights[due.index(n)])+'% of the portfolio' in text
+            assert 'Synthetic essay '+str(n) in text
+            assert not any(x in text for x in ['Weekly text','Private project note','undefined'])
+            assert page.evaluate('n=>syllabus[n-1].question',n) not in text
+            assert ('See timed response' if n==23 else 'See the works identified') in text
+            one('#workType').select_option('exercise')
+            assert 'Synthetic essay' not in one('#markPreview').input_value()
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,n)
+    page.reload()
+    one('#projectPlan summary').click()
+    assert one('[data-stage="8"]').input_value()=='Private project note 8'
+    with page.expect_download() as download:
+        one('#courseDownload').click()
+    body=download.value.path().read_text()
+    assert body.count('Portfolio reminder ·')==24 and body.count('Private project note')==5
+    assert all('Synthetic essay '+str(n) in body for n in due)
+    page.evaluate('location.hash="course/23"')
+    page.evaluate("Math.random = () => 0")
+    one('#paperBody button').first.click()
+    one('#paperBody .paperControls button').first.click()
+    one('#paperBody textarea').fill('Separate timed answer')
+    one('#paperBody .paperControls button').first.click()
+    one('#paperBody .early button').first.click()
+    one('.transfer').click()
+    assert one('#portfolio').input_value()=='Synthetic essay 23'
+    one('.handin summary').click()
+    one('#workType').select_option('portfolio')
+    one('#portfolio').fill('')
+    one('.transfer').click()
+    assert 'Separate timed answer' in one('#markPreview').input_value()
+    page.evaluate('location.hash="course/final"')
+    one('#practice').click()
+    assert one('#responses textarea').count()==3
+    one('#finishExam').click()
+    one('#lockExam').click()
+    one('#afterPaper').fill('Separate revision')
+    assert '12.5%' in one('main').inner_text()
+    assert not errors,errors
+    print(width,'24 weeks, 6 portfolios, 5 project stages, export, timed handover and separate final passed')
+    page.close()
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM'))
+    for width in (320,1280):
+        check(browser,width)
+    browser.close()

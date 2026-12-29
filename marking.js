@@ -10,7 +10,7 @@ const marking=(()=>{
  return `<details class="courseBox handin"><summary>Submit for marking</summary>
  <p>Prepare one response for your tutor. Your other weeks, study notes and first impressions stay in this browser.</p>
  <label>Work to submit<select id="workType"><option value="exercise">Weekly response</option>${n<=foundations.cases.length?'<option value="tutorial">Selected tutorial defence</option>':''}${due?`<option value="portfolio">Portfolio · ${due[1]}</option>`:''}</select></label>
- ${due?'<div id="longWork" hidden><label>Portfolio essay, including references<textarea id="portfolio" placeholder="Paste your separate essay here"></textarea></label><p class="hint">This essay is saved in this browser and included in your course download.</p></div>':''}
+ ${due?'<div id="longWork" hidden><label>Portfolio response · identify the works you discuss and include references where appropriate<textarea id="portfolio" placeholder="Paste your separate essay here"></textarea></label><p class="hint">This essay is saved in this browser and included in your course download.</p></div>':''}
  <label>Earlier issue number for a revision (optional)<textarea rows="1" id="priorNumber" inputmode="numeric" placeholder="e.g. 12"></textarea></label>
  <label>Exact copy for submission<textarea id="markPreview" readonly spellcheck="false"></textarea></label>
  <div class="hint" id="markCount"></div>
@@ -35,11 +35,14 @@ const marking=(()=>{
  response=d['claim'+d.choice]
  if(pair)brief=pair.join('\nObjection · ')
  }
- if(type==='portfolio'){response=d.portfolio;brief=due[1]+' · '+due[2]+'\n'+due[4]}
+ const portfolio=type==='portfolio'
+ const question=portfolio?(n===23?'How does the work direct the spectator’s attention?':due[4]):w.question
+ const works=portfolio?(n===23?'See timed response below':'See the works identified in the portfolio response'):w.pair.map(k=>W[k].title).join(' / ')
+ if(portfolio){response=d.portfolio;brief=due[1]+' · '+due[2]+' · '+due[3]+'% of the portfolio'+(n===23?'\n'+due[4]:'')}
  response=(response||'').trim()
  const title=`[Looking] Week ${String(n).padStart(2,'0')} · ${type}`+(prior?` · revision of #${prior}`:'')
  const issue=repo+'/issues/new?title='+encodeURIComponent(title)
- const body=['The History of Looking · submission v1',`Week ${n} · ${w.title}`,`Type · ${type}`,prior?'Revision of #'+prior:'First attempt',n===23&&type==='portfolio'?'Question · How does the work direct the spectator’s attention?':`Question · ${w.question}`,`Brief · ${brief}`,n===23&&type==='portfolio'?'Work · See timed response below':`Works · ${w.pair.map(k=>W[k].title).join(' / ')}`,`Lesson · https://paullenz.github.io/art/#course/${n}`,'## Response',response.split(/\r?\n/).map(s=>'    '+s).join('\n')].join('\n\n')
+ const body=['The History of Looking · submission v1',`Week ${n} · ${w.title}`,`Type · ${type}`,prior?'Revision of #'+prior:'First attempt',`Question · ${question}`,`Brief · ${brief}`,`Works · ${works}`,`Lesson · https://paullenz.github.io/art/#course/${n}`,'## Response',response.split(/\r?\n/).map(s=>'    '+s).join('\n')].join('\n\n')
  const problem=!response?(type==='tutorial'?'Choose a claim and write your defence first.':type==='portfolio'?'Paste your portfolio essay above.':'Write your response above first.'):prior&&!/^[1-9][0-9]{0,8}$/.test(prior)?'Use only the earlier issue number.':body.length>64000?'Too long for this form. Download your notes and share the essay directly in ChatGPT.':''
  preview.value=problem?'':body
  copy.disabled=!!problem

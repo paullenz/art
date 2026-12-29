@@ -74,6 +74,38 @@ const assessment=[
 [23,'Timed visual analysis','90 minutes',15,'Choose a work you have not studied from the wider collection. Cover the caption. Spend 15 minutes recording observations, 55 building an argument and 20 challenging it. Reveal the catalogue afterwards. Assess the reasoning even if the attribution was wrong.'],
 [24,'Independent research','5,000 words',25,'Choose one object by week 8. Frame a question by week 12. Gather an object record, primary evidence and two conflicting scholarly accounts by week 16. Draft by week 21. Revise in response to the strongest objection. Explain the limits of studying a reproduction if you cannot visit.']
 ]
+// Each prompt revisits existing work. The next deadline comes from the portfolio itself.
+const portfolioPrompts=[
+ "Keep your description of the gesture. In Week 6, try replacing a word about feeling with a description of where the hand bears weight.",
+ "Take the adjective that did most to make Cimabue seem early. Would you use it if you saw his Madonna last?",
+ "Save the two heights from which you imagined seeing the cross. Try each with a throne. Which parts of the seat disappear first?",
+ "Note what the photograph lets you see from above. Before using a step as evidence, ask whether someone standing below could see its upper face.",
+ "Carry one observation about gold into the Madonna essay. What could a moving spectator see that your photograph holds still?",
+ "Read the essay without the adjectives. Can someone still find the three details and explain which surface carries which weight?",
+ "Keep the imagined worker’s objection for Week 16. Label the words you supplied yourself before you set them beside surviving testimony.",
+ "Keep a date that puts pressure on a causal argument. In the source commentary, explain how much would change if that date moved by a decade.",
+ "Choose a pair in different media now. For each, draw the route by which a visitor might come close enough to see your chosen detail.",
+ "Use the network to check one noun in your comparison. Have you called the patron a spectator without establishing who had access?",
+ "Try your comparison on the two reliefs. What can a difference between them establish about a viewer, even if the jury’s reasons remain unknown?",
+ "Swap the sites in your comparison. If the whole argument survives, give the original setting a more precise role or limit your claim about it.",
+ "Return to the testimony you chose from Week 7 or 8. Put the claim that a material examination could test next to one it could never decide.",
+ "Track a claim in each label back to its source. If both routes lead to the same catalogue, find another witness for the commentary.",
+ "Take one verb such as “mourned” from the draft. Does it describe a figure in the work, a response the maker invited or a response somebody recorded?",
+ "Circle the sentence where your second source changes your reading of the first. If you could lose it without altering the argument, explain what it corroborates.",
+ "Save one inference about a household audience. When you reach Bosch, ask what would count as evidence that the proposed audience actually saw the picture.",
+ "Apply the test without names to a single feature of the Garden. Decide what you need from an author once you have described it yourself.",
+ "Keep the strongest objection intact when you revise. In the Bosch essay a reader should be able to reconstruct the case you eventually reject.",
+ "Write the question each of your two scholars could answer from the evidence they use. Underline the words the two questions have in common.",
+ "Could both scholars be right about your chosen detail? Write down the observation that would force them to give incompatible answers, or explain why none would.",
+ "Hide the technical report and keep just the observation that led you to consult it. That is the point at which to ask for a check in the timed paper.",
+ "Leave the timed answer as you wrote it. In the separate reflection, mark the first sentence the catalogue made you want to change and say why.",
+ "Read your first description from Week 8 alongside the conclusion. Which detail did you once think incidental? Give it a place in the argument or explain why you dropped it."
+]
+function portfolioLink(n){
+ const [week,title]=assessment.find(row=>row[0]>=n)
+ const label=week===n?title+' · final check':'<a href="#course/'+week+'">'+title+' · Week '+week+'</a>'
+ return '<p class="portfolioRoute"><b>'+label+'</b><br>'+portfolioPrompts[n-1]+'</p>'
+}
 const sources={
   7:['s7'],8:['p1','t7-ref-3'],11:['t9-ref-0'],17:['t19-ref-2'],18:['t19-ref-1'],19:['debc50','debc51'],21:['debd30','debb32'],22:['xray'],23:['lev']
 }
@@ -306,7 +338,7 @@ function galleryTask(n){
 function exportCourse(){
  const lessons=syllabus.map((w,i)=>{
  const d=state(i+1)
- return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, ...assessmentTools.extras(d), ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
+ return [`Week ${i+1} · ${w.title}`,d.done?'Complete':'Open',w.question, w.task, 'Portfolio reminder · '+portfolioPrompts[i], ...assessment.filter(([n])=>n===i+1).map(([,title,length,weight,task])=>title+' · '+length+' · '+weight+'%\n'+task), ...assessmentTools.extras(d), ...(foundations.cases[i]||[]).flatMap(([claim,challenge],j)=>d['claim'+j]||j===d.choice?['Claim · '+claim,'Objection · '+challenge,d['claim'+j]||'No reply yet']:[]), ...['initial','notes','reply','draft','portfolio'].filter(k=>d[k]).map(k=>({initial:'First impressions',notes:'Study notes',reply:'Tutorial response',draft:'Response',portfolio:'Portfolio essay'}[k])+'\n'+d[k])].join('\n\n')
  }).join('\n\n———\n\n')
  const visitsText=visits.exportNotes()
  const body=lessons+giottoSeminar.notes(progress.giotto)+perspectiveSeminar.notes(progress.perspective)+seminars.notes(progress)+papers.notes(progress)+yearTwo.notes(progress)+(visitsText?'\n\nGallery visits\n\n'+visitsText:'')
@@ -449,13 +481,13 @@ function board(){
  <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
  <p>The current review covers Western Europe from 1250 to 1600. This first syllabus concentrates on Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work. Start the shared project notebook in week 8.</p>
  <p>The <a href="#course/23">90-minute visual analysis in week 23</a> is one of six portfolio assignments. The <a href="#course/final">three-hour Year One final</a> has its own mark.</p>
- <p>Choose a research object you can visit twice if possible. Keep your first account so you can compare it with your revised argument.</p></div></div>
+ <p>Choose a research object you can visit twice if possible. Keep your first account so you can compare it with your revised argument. You can open the same research notebook in any lesson from Week 8 onwards.</p></div></div>
  ${academicPractice.progression(assessment)}
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
  ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
  <h3>Reviewing your work</h3><p>Allocate 30 marks to precise visual evidence, 25 to the strength of the argument, 20 to critical use of appropriate sources, 15 to engaging a serious alternative and 10 to clarity and attribution. In the timed paper use the 20 source marks for identifying what would need checking and why.</p>
- <p>For each judgement, quote the sentence that earned it. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p></details>
+ <p>Give credit for making a serious rival case under the alternative reading. Under argument, identify the sentence that explains why one account works better, where each applies or why a choice remains open. Listing two possibilities earns no extra credit for deciding between them. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p></details>
  <p class="fieldBack"><a href="#course/giotto">Year One debate · Giotto and the banker →</a></p>
  <p class="fieldBack"><a href="#course/perspective">Year One debate · Brunelleschi and the mirror →</a></p>
  ${seminars.links()}
@@ -530,8 +562,9 @@ function week(n){
  ${n<=foundations.cases.length?challenge(n,d):''}
  ${methods(n)}${academicPractice.reading(n)}
  <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
+ ${portfolioLink(n)}
  ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
- ${[8,12,16,21,24].includes(n)?'<details class="courseBox" id="projectPlan"></details>':''}
+ ${n>=8&&n<=24?'<details class="courseBox" id="projectPlan"></details>':''}
  ${n===23?assessmentTools.examPanel:''}
  ${input('draft','Your response')}
  ${marking.panel(n,due)}

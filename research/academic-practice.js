@@ -118,9 +118,9 @@ const academicPractice=(()=>{
    'Begin with the two reproductions. Keep a separate list of observations and inferences.',
    'Bring three located details from Week 6. Add a place, a historical audience and a record that bears on how each work was used.',
    'Bring your comparison and one claim about its audience. Test that claim against the interests of a named witness or patron.',
-   'Bring a source commentary. Find two scholars who disagree and check whether they are answering the same question.',
+   'Bring a source commentary. Find two accounts that appear to disagree. Test whether they answer the same question.',
    'Bring an objection to your draft. Try the same test on unfamiliar work before revealing the caption.',
-   'Bring the draft and your timed analysis. Rewrite the paragraph that depends most heavily on an untested identification.'
+   'Bring the independent project draft and your timed analysis. Rewrite the paragraph that depends most heavily on an untested identification.'
   ]
   let start=1
   const map=tasks.map(([end,title,length,weight],i)=>{
