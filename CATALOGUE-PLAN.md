@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · run 69439441-cab0-8322-af92-6f2380964934 · UTC start 2026-12-29T02:48:37.503753Z · ED29 early Italian connections, short biographies and source checks · base f94536fff7349785e1b4fe06e6a13dfde3a5863b
+
 ## ED29 · Editorial repairs only · 29 December 2026
 
 Run 8d4a30d4-9a4c-8322-821f-6436a1b5e019 began 2026-12-29T01:48:25.103373Z (01:45 slot, 3m25s late UK). The preceding 00:45 run completed at 01:07 UK. Both plans clear at c061816. Claim 91ba954 released with this record. R5/R6 stay closed. Expansion remains paused.
