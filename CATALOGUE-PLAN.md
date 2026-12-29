@@ -1,5 +1,16 @@
 # Artist catalogue
 
+## Editorial fixes only · 29 December 2026
+
+Paul has paused expansion until the flagged issues are fixed. This overrides the Tuscany expansion queue and older growth instructions. R5 and R6 remain closed. Continue the existing Western Europe 1250–1600 review. Use the newest verified counts and outstanding IDs in both plans. The baseline below is for reconciliation, not a queue to repeat.
+
+- Review the remaining 113 of 166 artist connections against evidence. Distinguish documented contact, inference, observation and dispute. Correct or remove unsupported claims and preserve uncertainty.
+- Address the 17 biographies without a direct comparison using relevant existing works. Verify the pairing and links. Review the 13 biographies under 2,000 words excluding exercises for substantive omissions. Fix specific gaps with sourced edits and record justified exceptions. No padding or arbitrary pairings.
+- Reconcile the 14 earlier and 20 Venice source-access checks (Q15f-LINK-53, -55, -GH and -V). Deduplicate URLs, check the intended evidence, repair broken destinations and supply reliable alternatives where needed. Distinguish access restrictions from dead links. Keep unresolved checks visible.
+- Fix any other explicitly flagged editorial errors. Use the minimum changes needed to existing material. No general expansion, new artists, works, standalone essays, weeks, guides or image acquisitions. Do not turn inventory counts or long-term ambitions into new blockers.
+
+Track each issue or identifiable group, evidence, correction, verification, exceptions, blockers and remaining counts in both plans. Work through other fixes when one is blocked. Report issue closures first. Verify the affected pages and run the final audit against both plans before resuming the saved queue in a subsequent block. A blocked issue is not a verified fix.
+
 ## Q15f · Venice, family workshops and the time of a commission · 29 December 2026
 
 Run venice-20261229T004247Z-764fa9d (local ID, no per-run ID exposed) · UTC start 2026-12-29T00:42:47Z. Previous run completed at 00:07 UK, both plans clear on 764fa9d. No delayed dispatch or overlap. R5 and R6 verified closed in both plans. Claim 327af76 released with this entry.
