@@ -608,3 +608,42 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [italy10_j18 · www.nga.gov](https://www.nga.gov/stories/articles/layers-power-feast-gods)
 - [cat149_0 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady)
 - [cat137_4 · www.metmuseum.org](https://www.metmuseum.org/art/collection/search/336203)
+
+## 326–350 · Five familiar pictures and their settings · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+326|G|[12_1](https://paullenz.github.io/art/#12_1)|Painted in 1434|12_1 date|Supported
+327|G|[12_1](https://paullenz.github.io/art/#12_1)|Oil on oak|12_1 medium|Supported
+328|G|[12_1](https://paullenz.github.io/art/#12_1)|NG186|12_1 inventory|Supported
+329|T|[12_1](https://paullenz.github.io/art/#12_1)|82.2 × 60 cm|12_1 dimensions|Supported
+330|T|[12_1](https://paullenz.github.io/art/#12_1)|Date above mirror|12_1 signature paragraph|Supported
+331|G|[17_13](https://paullenz.github.io/art/#17_13)|About 1485|17_13 dating|Supported
+332|G|[17_13](https://paullenz.github.io/art/#17_13)|Tempera|17_13 technique|Supported
+333|G|[17_13](https://paullenz.github.io/art/#17_13)|Canvas support|17_13 comparison with Spring|Supported
+334|T|[17_13](https://paullenz.github.io/art/#17_13)|Arrival on shore|17_13 opening|Supported
+335|T|[17_13](https://paullenz.github.io/art/#17_13)|Figure offers cloak|17_13 account of the Hora|Supported
+336|G|[22_10](https://paullenz.github.io/art/#22_10)|Leonardo’s Louvre version|22_10 artist|Supported
+337|G|[22_10](https://paullenz.github.io/art/#22_10)|1483–94|22_10 date|Supported
+338|G|[22_10](https://paullenz.github.io/art/#22_10)|INV 777|22_10 inventory|Supported
+339|T|[22_10](https://paullenz.github.io/art/#22_10)|199.5 × 122 cm|22_10 dimensions without accessories|Supported
+340|T|[22_10](https://paullenz.github.io/art/#22_10)|Transfer from wood to canvas|22_10 technique|Supported
+341|G|[28_1](https://paullenz.github.io/art/#28_1)|Raphael fresco|libraryRoom opening|Supported
+342|G|[28_1](https://paullenz.github.io/art/#28_1)|In Stanza della Segnatura|libraryRoom philosophy|Supported
+343|G|[28_1](https://paullenz.github.io/art/#28_1)|Julius II used it as library|libraryRoom original function|Supported
+344|T|[28_1](https://paullenz.github.io/art/#28_1)|Also his private office|libraryRoom original function|Supported
+345|T|[28_1](https://paullenz.github.io/art/#28_1)|Room named for a later use|libraryRoom court meetings mid-sixteenth century|Supported
+346|G|[30_9](https://paullenz.github.io/art/#30_9)|Date range 1520–23|30_9 date field, prose also allows 1522 start|Supported
+347|G|[30_9](https://paullenz.github.io/art/#30_9)|Oil on canvas|30_9 medium|Supported
+348|G|[30_9](https://paullenz.github.io/art/#30_9)|176.5 × 191 cm|30_9 dimensions|Supported
+349|T|[30_9](https://paullenz.github.io/art/#30_9)|Sent to Rome 1598|30_9 provenance|Supported
+350|T|[30_9](https://paullenz.github.io/art/#30_9)|Purchased by gallery in 1826|30_9 acquisition|Supported
+
+
+- [12_1 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait)
+- [17_13 · uffizi.it](https://www.uffizi.it/en/artworks/birth-of-venus)
+- [22_10 · collections.louvre.fr](https://collections.louvre.fr/en/ark%3A/53355/cl010062373)
+- [athens · museivaticani.va](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html)
+- [libraryRoom · museivaticani.va](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html)
+- [30_9 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne)
+
