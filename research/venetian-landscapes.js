@@ -106,7 +106,7 @@ In Venice a customer in danger of losing his painter took the remarkable step of
 ^vContracts
 #What has happened to the bottom of the portrait?
 ~63_1/62_1
-Start with a fastening the size of a seed. Under the young man’s chin a little metal hook seems to have drawn the two sides of his clothes together. Above it a sliver of white marks the turn of the neck. Below it the two dark edges of the cloth are beginning to part again when the painting ends. Compare the room Gentile Bellini has found below the sultan’s shoulders for a whole spread of embroidered cloth. Should we conclude that Antonello wanted his young man to come closer?
+A fastening the size of a seed anchors the young man’s collar. Under the young man’s chin a little metal hook seems to have drawn the two sides of his clothes together. Above it a sliver of white marks the turn of the neck. Below it the two dark edges of the cloth are beginning to part again when the painting ends. Compare the room Gentile Bellini has found below the sultan’s shoulders for a whole spread of embroidered cloth. Should we conclude that Antonello wanted his young man to come closer?
 ^cat63_1
 A difficulty with that conclusion is the history of the wood. Keith Christiansen reports that the New York portrait has been trimmed. The frame in which he saw it at the Met was made up from old pieces. In a wonderfully literal experiment he illustrates the portrait fitted into the surround of a different picture, Antonello’s suffering Christ in Genoa. The moulding that belongs to the Genoa panel gives the New York sitter a place to stand behind. The experiment also makes clear how easily we can accept as original an arrangement that somebody has just made for us.
 ^vFrame

@@ -126,7 +126,7 @@ Set that little range of colours beside the transition from the pink in the pain
 #How a crying boy reached Florence
 The apparent composure of the woman at the easel makes an entertaining companion to one of the most mobile pieces of paper in her early career. In his life of the sculptor Properzia de’ Rossi, Vasari describes a girl laughing at a boy whose finger has been caught by a crayfish. The drawing is generally associated with Sofonisba’s brother Asdrubale. Vasari’s account gives the two children their parts in the comedy without troubling to give them names.
 He is much more precise about the adults. Tommaso de’ Cavalieri sent the sheet to Duke Cosimo along with a drawing of Cleopatra by Michelangelo. Vasari says he put Sofonisba’s drawing in his own collection as a record of her accomplishment, explaining that her residence in Spain had made examples of her work scarce in Italy.
-Think of the change of audience involved. In Cremona somebody who knew the boy might have been delighted by the accuracy of the likeness. At the end of the journey a Florentine collector could open his book to demonstrate that a woman working far away knew just how much sooner a child’s face registers pain than his companion’s registers sympathy.
+In Cremona somebody who knew the boy might have been delighted by the accuracy of the likeness. At the end of the journey a Florentine collector could open his book to demonstrate that a woman working far away knew just how much sooner a child’s face registers pain than his companion’s registers sympathy.
 ^study14_72_1`)
 extend(79,{
   "study14_79_0": [
