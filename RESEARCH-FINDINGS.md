@@ -69,3 +69,8 @@ Applied the existing F001–F003 decisions to the live-reading source files. F00
 ## 29 December · Package 5 application
 
 Package 5 made no new candidate finding. The Ognissanti date disagreement is now explicit at object-page and exhibition-account level; the Trinity display history is qualified by the Santa Maria Novella conservation record; the Strozzi predella correction uses the Louvre’s separated-panel record. These are ordinary corrections to the site’s evidence trail. The 1514 Gaspar Vaz label correction is likewise a local locator repair. No originality claim or change to F001–F003.
+
+
+## 29 December · Package 8 source-route audit
+
+Package 8 produced no new candidate finding and no changed historical verdict. It audited the source route rather than the underlying 500-claim sample. The route has 1,025 cited placements across 24 weeks, with no missing URL destinations. A 582-target access snapshot returned 418 HTTP 200 responses, one 202, one 203 and 162 HTTP errors. Representative HTTP retries identified protected or rate-limited hosts, including Smarthistory, Met, Opera del Duomo and the Art Institute archive. These are access restrictions, not evidence that a citation is false or absent. Metadata and locator checks remain the next source-reconstruction task.

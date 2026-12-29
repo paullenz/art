@@ -483,6 +483,7 @@ function board(){
  <p>The current review covers Western Europe from 1250 to 1600. This first syllabus concentrates on Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work. Start the shared project notebook in week 8.</p>
  <p>The <a href="#course/23">90-minute visual analysis in week 23</a> is one of six portfolio assignments. The <a href="#course/final">three-hour Year One final</a> has its own mark.</p>
  <p>Choose a research object you can visit twice if possible. Keep your first account so you can compare it with your revised argument. You can open the same research notebook in any lesson from Week 8 onwards.</p></div></div>
+ ${sourceAuditPanel()}
  ${academicPractice.progression(assessment)}
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
