@@ -1,5 +1,9 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · manual 451-20261229-123057 · 2026-12-29T12:30:57Z · base b47fb30ae90e34e12724ca53f80360a499b91e4d
+
+Complete checks 451–500 on the preselection below, reconcile the sample and progress AR29-B–E in the existing material. No expansion.
+
 ## AR29-A/B/D/E · Claims 251–450 · 29 December 2026
 
 Manual 251-20261229-121157 began at 12:11:57 UTC, base 2aa0e48. Claim 1559f90 released here. Paul requested 200 for this run. All eight groups were checkpointed on main (4b0105d, 2f00cd5, 2f14b06, e0d24dc, 8bb0a70, 8930c95, 607a082, ccb8cc2). The previous scheduled job at 11:45 was recorded completed after skipping overlap. No schedule change.
