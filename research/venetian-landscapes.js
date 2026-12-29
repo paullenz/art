@@ -112,4 +112,50 @@ Go to the Louvre and find the man known as Le Condottiere. There is the narrow w
 ^vCorner
 The Paris picture makes a lost lower strip in New York especially tempting to invent. We could put back the ledge, add the painter’s name and supply a year precise enough to decide whether a young man with red hair sat to him before or after he reached Venice. Trimming gives us grounds to doubt the present ending of the portrait. No amount of looking at the man in Paris will tell us what was on the missing wood.
 ^vFrame`)
+extend(64,{
+ "vHunt": [
+  "Elfriede R. Knauer · A Venetian Vignette One Hundred Years after Marco Polo, Metropolitan Museum Journal 44 (2009), fig. 11 and discussion",
+  "https://resources.metmuseum.org/resources/metpublications/pdf/The_Metropolitan_Museum_Journal_v_44_2009.pdf#page=55"
+ ],
+ "vRest": [
+  "The Met · Gerard David, The Rest on the Flight into Egypt, 49.7.21, continuous narrative",
+  "https://www.metmuseum.org/art/collection/search/436101"
+ ]
+},`#A hand that can no longer hold anything
+~64_2/64_1
+Look at the heel of the foot suspended in the blue to the right of Carpaccio’s armoured youth. A little star pricks the paper behind it. Once you have found the rowel of that spur, go back to the longer leg and see how little room the draughtsman has left himself for the other one. The point of the shoe all but runs off the sheet.
+There is a temptation to complete the drawing by running a pencil up the detached shin to an imaginary knee. Try the experiment in the opposite direction. Let the empty blue between the legs stand for the breadth of a horse. It immediately becomes easier to explain why one shoe hangs so much higher up the paper than the other. It becomes harder to explain what the horse is doing. The disposition of those feet would survive a considerable change of pace in the animal carrying them.
+^cat64_2
+There is another way of finding out what interested the painter in this sitting. Work out which questions he asked the young man twice. How far does the helmet come down over the eye? Where does its edge give way to a flexible protection for the neck? The second head is large enough for each raised stud to take a separate gleam of white. The rest of the body can be dispensed with. A painter having to dress another figure in similar equipment might have more use for that second head than for the splendid initial pose. The Met allows for a possible application to a painting. There is still a gap between recognising a plausible Saint George and finding a particular dragon for him to kill.
+Now compare the hand high in the air with the hand hanging down over the carved arm of Christ’s throne. The mailed fist needs only a short piece of shaft protruding on either side to give the impression that a weapon of considerable length could be held steady there. Beside the throne the wrist lies across a support. The fingers fall almost as far as the middle of the ornament below. One of the most convincing things about the weight of the dead man is that a few inches of carved stone have had to take over the work of his forearm.
+^cat64_1
+#Two hunts in one landscape
+Look just beyond that slack hand. Almost level with it, below the bridge, a spotted cat runs after a deer. The distance between the pursuer and its quarry is about the width of a tree trunk. If you were waiting for the end of the chase you would have to reckon with the great mass of the seated man’s white hair. In another second the deer should be out of sight.
+Elfriede Knauer draws attention to a dreadful possibility on the opposite side. On a ledge near the top of the cliff a second cat has already brought down a stag. One ledge below, another animal is still grazing. For a spectator moving from right to left the picture seems to supply the outcome of the chase. Look back and the deer by the bridge is still just ahead.
+^vHunt
+The Met describes a contrast between a barren and a luxuriant landscape. Take the little scenes seriously and each half becomes a rather unreliable guide to the safety of the other. On the green side an animal is in immediate danger. In the place of death there is enough to eat. Knauer reads the leopards in relation to the trials of Job. Whatever weight we give that interpretation, the painted evidence makes it difficult to divide the world tidily between destruction on the left and recovery on the right.
+^cat64_1
+^vHunt
+The difference from Gerard David’s Rest on the Flight into Egypt is worth a return to the pair above. A patch of blue in David’s wood lets us follow the same mother at two moments on her journey. The temptation to give Carpaccio’s animals the same continuous history is strong. We would have to demonstrate that a deer could get from the water to the ledge and that we could recognise it when it got there. Repetition can make us anticipate an event without telling us it ever happened.
+^vRest`)
+extend(18,{
+ "vDurer": [
+  "Albrecht Dürer · Records of Journeys, Venice, Saturday after Candlemas 1506, including the editor’s note on Camerarius",
+  "https://www.gutenberg.org/cache/epub/3226/pg3226.html"
+ ],
+ "vAdam": [
+  "The Met · Adam and Eve, 1504, comparison impression 19.73.1",
+  "https://www.metmuseum.org/art/collection/search/336222"
+ ]
+},`#The brush that came in an editor’s note
+~18_3/43_1
+There is a delightful story in which Giovanni Bellini comes to see Dürer and tries to get him to part with a brush. He particularly wants the kind that will paint several hairs at once. The visitor from Nuremberg produces some perfectly ordinary brushes. When Bellini objects, Dürer proceeds to draw a series of long, parallel locks to show him just what an ordinary brush can do.
+It is possible to read that story in the middle of a letter Dürer sent home from Venice in February 1506. Try removing it. The letter reads perfectly well without it. In the English edition linked here the encounter over the brushes is an editorial insertion, explicitly credited to Joachim Camerarius. The moment of discovery, the offer of a choice of brushes and the courteous refusal are all missing from Dürer’s own account. How did a piece of writing get to be such a convincing picture of two men working together?
+^vDurer
+Compare the hair. In Adam and Eve a lock blown out behind Eve’s neck twists back on itself in such a way that we can see a succession of light ridges. Follow a white strand with a fingertip. The engraver had to arrange for ink to print on either side of it. Now look at the place where the hair of the risen Christ comes down to his shoulder beside the bright staff. A few strands escape against the pale band of the sky. Then hair and hillside run together in a patch of darkness and we have to wait for the light on the shoulder to give us back an edge.
+^vAdam
+^r6Christ
+A brush that could multiply a line at will would be a wonderful thing to own. It would still leave the painter to decide when to let the hair disappear. The story takes for granted that Bellini would have been particularly interested in how to maintain an unbroken sequence of fine marks. The picture suggests he might have been just as interested in how to interrupt one. The print, made in 1504, gives us an example of Dürer’s skill available before the encounter. Nothing in the letter identifies it as the work that caught Bellini’s eye.
+What the letter does record is something rather harder to illustrate. Dürer tells his friend Willibald Pirckheimer that Italian acquaintances have warned him against eating and drinking with local painters. He complains that some copy what he makes and then find fault with it. Against this account of professional jealousy he sets Bellini’s willingness to praise him to men of standing, visit him in person and offer good money for work. Whether or not a sale followed, here is a use for the reputation the older man had spent decades acquiring. He could make it respectable for a Venetian gentleman to admire a foreigner’s picture.
+^vDurer`)
 })()
