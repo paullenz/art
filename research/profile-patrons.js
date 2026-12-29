@@ -195,6 +195,7 @@ Scholarly · Reconstruct the Quaratesi altar from the three collection records. 
 ^fabTomb`)
 extend(79,{
   "r9SienaState": ["Archivio di Stato di Siena · Pulpit contract, relocation and restoration", "https://archiviodistatosiena.cultura.gov.it/archivio-notizie/notizia?cHash=960ac033919c3df495182d6088019405&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=253"],
+  "edNic": ["Dizionario Biografico degli Italiani · Nicola Pisano, the two readings of the pay clause and the 1267–68 accounts", "https://www.treccani.it/enciclopedia/nicola-pisano_%28Dizionario-Biografico%29/"],
   "r9SienaPulpit": ["Opera del Duomo · Siena pulpit catalogue and 1265 contract", "https://archivi.operaduomo.siena.it/opere/scheda/?id=590"],
   "nicWundram": [
     "M. Wundram · Nicola Pisano, Enciclopedia dell’Arte Medievale (Italian)",
@@ -228,9 +229,11 @@ A figure seated in a crowded reception has to command space without the advantag
 A second classical encounter takes place down by the arches. The lion skin and the creature at the shoulder suggest Hercules. In this company the figure can stand for Fortitude. Unlike a borrowed arrangement of knees and drapery, the point of this borrowing depends on somebody recognising at least part of the earlier story. The strength of an ancient hero makes a Christian virtue visible.
 ^cat79_0
 #Eight, six and four
-The Siena agreement gives us a rare view of how the work of a family was valued alongside that of other trained carvers. In Wundram’s reading Giovanni was to receive four soldi a day. This was two thirds of the rate for Arnolfo and Lapo and half his father’s allowance. The corresponding daily rates were therefore six soldi for each of the other assistants and eight for Nicola.
+The Siena agreement provides a small test of a historian’s arithmetic. Nicola was to get eight soldi a day and Giovanni four. Then come two names, Arnolfo and Lapo, and a sum of six soldi. In Wundram’s account each earned six. That puts Giovanni on two thirds of the rate of his fellow assistants. Wundram takes the difference as a possible indication that Giovanni was still a minor.
 ^nicWundram
-What could account for the difference? Wundram takes the lower rate as a reason to think Giovanni may still have been a minor. We should also consider differences in experience, responsibility and bargaining position. A wage tells us what the contracting parties agreed to pay for a day. It cannot tell us that a head carved by Nicola was twice as good as one carved by his son. It does tell us that being the master’s son did not put Giovanni at the top of the group of assistants.
+There is a problem with the word “each”. The Dizionario Biografico records an alternative reading proposed by Max Seidel. The six soldi could have been for the two men together. If they divided the money equally, each would have had three. The master’s son would now rank first among the three assistants instead of last. Equal division is itself a supposition. The one comparison that survives either reading is between father and son.
+A second set of documents changes the question. The contract left it to Nicola to decide whether to bring Giovanni. The sequence of payments from July 1267 to November 1268 puts him at work alongside the other assistants. For a history of how Giovanni learnt his trade, the difference between being eligible for a place and actually working on the pulpit matters more than his rank on a conjectural pay scale.
+^edNic
 The reliefs occupied the space to the right under the cathedral dome. The State Archive points to a Biccherna panel in which the pulpit can be seen draped. The object was dismantled in 1506 and its installation in the present position was complete by 1543. When conservators examined the surfaces under the accumulated soot, they found traces of colour and gilding. These belong to the history of how the sculpture looked and should be read alongside the strong shadows of high relief. The reddish or golden hues still visible under magnification cannot supply the full original colour scheme. Neither a modern photograph of plain-looking marble nor the evidence of scattered pigment is sufficient by itself to reconstruct the thirteenth-century effect.
 ^r9SienaState
 ^cat79_1

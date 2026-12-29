@@ -729,6 +729,7 @@ Scholarly · Write a proposed caption for the letter in Annibale’s hand under 
 ^lavFamily`)
 extend(80,{
   "r9Fontana": ["Musei di Perugia · Fontana Maggiore and the lower basin", "https://www.museiapperugia.it/it/fontana-maggiore"],
+  "edGio": ["Dizionario Biografico degli Italiani · Giovanni Pisano, Siena tax privilege and the 1319 register", "https://www.treccani.it/enciclopedia/giovanni-pisano_%28Dizionario-Biografico%29/"],
   "pisCareer": [
     "Treccani · Giovanni Pisano (Italian)",
     "https://www.treccani.it/enciclopedia/giovanni-pisano/"
@@ -770,6 +771,10 @@ There is an instructive exchange of advantages between the museum visitor and th
 ^pisSirach
 Giovanni left Siena abruptly in 1297 with the work unfinished. The cathedral archive suggests disagreements with the administration. The departure is easier to establish than the subject of any quarrel. Resist the temptation to make every uneasy turn of a sculpted body an illustration of an artist’s difficult temperament.
 ^pisSirach
+A book of municipal revenue tells us how much of that relationship survived the departure. Siena had granted Giovanni an exemption from taxation during his work on the façade. The city kept his name on its books as a man excused payment. A sculptor could leave a job without losing a privilege he had gained by taking it.
+The date at which his name came off the register has a second use. The Dizionario Biografico places Giovanni’s death late in 1318 and records the cancellation in 1319. Treccani’s shorter account leaves the date open after 1314 and suggests 1320 as a possibility. A clerk removing a name had a different task from someone recording a burial. The entry lends weight to the earlier dating without giving us a day of death.
+^edGio
+^pisCareer
 #White marble on porphyry
 At Sant’Andrea in Pistoia the white marble reliefs stand above columns of porphyry. The local guide dates the pulpit to 1298–1301. Two painted wooden crucifixes in the church are also attributed to Giovanni. Keep the word attributed in place. The opportunity to compare a body cut out of wood with one emerging from a block of stone remains valuable even if we cannot guarantee the identity of the carver.
 ^pisPistoia

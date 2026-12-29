@@ -88,4 +88,43 @@
   'The National Gallery records another event around the unveiling at the Vatican in December 1519. Sebastiano’s first son was born and Michelangelo became his godfather. The relationship that survives for us in the form of drawings and requests for help had acquired obligations in the household too. The date matters. The painter had already shown Lazarus in his studio in May. The choice of godfather tells us how close the two men had become by the end of the undertaking. It cannot explain who devised the figure at its beginning.',
   '^lazarus'
  ])
+ Object.assign(library.sources,{
+  "edCroce": [
+    "Opera di Santa Croce · conservation history",
+    "https://www.santacroceopera.it/en/catalogue-of-works/cimabue-crucifix/"
+  ],
+  "edDep": [
+    "Web Gallery of Art · colour and the Deposition",
+    "https://www.wga.hu/html/l/lorenzet/pietro/1/3arch/3deposit.html"
+  ],
+  "edMassa": [
+    "Musei di Maremma · Ambrogio’s Maestà in Massa Marittima",
+    "https://www.museidimaremma.it/en/museums/museum-complex-of-san-pietro-allorto/"
+  ],
+  "edBirth": [
+    "Web Gallery of Art · chapel, dimensions and signature",
+    "https://www.wga.hu/html_m/l/lorenzet/pietro/2/15birth.html"
+  ],
+  "edNat": [
+    "Washington · Nativity, dimensions and procession",
+    "https://www.nga.gov/artworks/10-nativity-prophets-isaiah-and-ezekiel"
+  ],
+  "edNap": [
+    "Treccani · Giotto at Robert’s court, documents of 1328–33",
+    "https://www.treccani.it/enciclopedia/giotto-la-nascita-del-linguaggio-figurativo-moderno-dell-occidente_%28I-classici-della-pittura%29/"
+  ],
+  "edLouis": [
+    "Capodimonte · Louis, Robert and the Angevin succession",
+    "https://capodimonte.cultura.gov.it/litalia-chiamo-capodimonte-oggi-racconta-il-san-ludovico-di-tolosa-che-incorona-roberto-dangio-di-simone-martini/"
+  ]
+})
+
+ revise("a0","a5",{"type":"The weight of the cross","text":"What supports the body in the Santa Croce Crucifix and in the Deposition in the lower church at Assisi?"})
+ revise("a1","a3",{"type":"Two audiences for Mary","text":"Start at the outer edge of the gathering in the Rucellai Madonna and the civic Maestà. How far is it from the nearest figure to the throne?"})
+ revise("a1","a4",{"type":"The foot of the throne","text":"Compare the Rucellai Madonna with Ambrogio’s Maestà in Massa Marittima. Neither picture is Duccio’s high altarpiece for Siena Cathedral."})
+ revise("a1","a5",{"type":"Two births","text":"How does the painter open the front of a building while keeping the room inside it legible?"})
+ revise("a2","a3",{"type":"The king as employer and subject","text":"Robert of Anjou appears in two different kinds of evidence, a record of employment and a painted argument about succession."})
+ revise("a2","a5",{"type":"Lowering and mourning","text":"Follow the hands nearest Christ’s head in Giotto’s Lamentation and Pietro’s Deposition. How much of the body still needs supporting?"})
+ revise("a3","a5",{"type":"Siena Cathedral altars","text":"Compare the separation of the flanking saints from the Annunciation with the view across three adjoining fields in Pietro’s interior."})
+ revise("a4","a5",{"type":"Family","text":"Ambrogio and Pietro Lorenzetti were brothers. Kinship alone cannot tell us which employees or premises they shared."})
 })()
