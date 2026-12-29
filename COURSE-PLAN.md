@@ -1,6 +1,8 @@
 # The History of Looking
 
 ### ACTIVE CLAIM · Q15f Luca della Robbia, the cathedral and the glazed workshop · 0c932d46-42d0-8332-af4f-36c293b9c00d · UTC start 2026-12-29T10:40:47.064994Z · base c0461fcc2948e3b0fabd1042629a1f2d301ea13a
+ 
+**Checkpoint · Q15f-172/173** · Planning-only change bba49ac retained, including the reading priorities. [Stage 924795e](https://github.com/paullenz/art/commit/924795e2b70266016eda14077745936f64eb5aa7) on main, all 31 file hashes matched. The public index is unchanged. Tested candidate reader b6042765449f0a9d locally at 320 and 1280 px including notes through upgrade, Week 11 download, links, studies, credits, scale, search, evidence and noindex. Luca 2,700 words, Andrea 2,473, ten studies 2,239. Candidate 426,233 (+7,412), 107 artists, 358 early views (343 embedded), 274 studies. Seven Met CC0 JPEGs, three external records. Next read the Florence sequence, refine overlap, rerun changed checks and verify all staged assets on Pages before activating the final index. If recovering, regenerate index with tools/build-readings.py from latest verified sources. No active page change yet.
 
 ## Q15f · Florence, the trial and the cost of carrying out a commission · 29 December 2026
 
