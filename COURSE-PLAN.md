@@ -1,5 +1,9 @@
 # The History of Looking
 
+### ACTIVE CLAIM · AR29 manual 1ddb8e29-d2b3-4bcb-8578-5300555222d1 · UTC start 2026-12-29T11:51:24Z · base 77666774f143f50cb22a64b2a099ade95b09191c
+
+Paul requests 150 checks this run. Preselection 101–125 coursework 3/4/5/7/9. 126–150 essays t1/t2/t3/t6/t7. 151–175 connections tie.a25.a27, tie.a43.a67, tie.a137.a135, tie.a140.a44, tie.a141.a44, tie.a4.a5, tie.a80.a79, tie.a27.a31, tie.a7.a8, tie.a8.a15, tie.a43.a18, tie.a144.a47, tie.a45.a17, tie.a173.a172, tie.a169.a42, tie.a30.a33, tie.a0.a2, tie.a148.a44, tie.a55.a45, tie.a172.a8, tie.a159.a156, tie.a150.a146, tie.a147.a149, tie.a151.a152, tie.a16.a18. 176–200 object records 150_1/153_1/164_1/166_1/169_1. 201–225 biographies a17/a22/a27/a28/a30. 226–250 objects 42_1/43_1/44_1/139_2/157_1.
+
 ## AR29-A/B/D · Claims 026–100 · 29 December 2026
 
 Manual c9015faf-3502-4e15-b96a-4f352d2f46bd began 11:39:00 UTC at d3f874f. Claim facee71 released with this entry. The 11:45 scheduled run 13efdff0 correctly skipped the overlap at 11:47 UK. Expanded blocks aim at 50 checks and reach 75 where feasible. Keep the 25-claim checkpoints and allow time for safe activation. All three planned groups finished.
