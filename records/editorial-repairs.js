@@ -363,4 +363,17 @@
  revise("a165","a164",{"type":"A church screen and a palace","text":"Compare the shallow space available for figures on a church screen with the reliefs above the windows of a palace. Which gestures could still be read from across a courtyard?"})
  revise("a168","a167",{"type":"Two halls at Hardwick","text":"Compare the stag inside Hardwick Old Hall with the tiers of windows in the New Hall. Use the room descriptions to locate the forest scenes in the second house."})
  library.chapters.a144.refs.push('edJoubert')
+ // Read the pre-flood plate against the church's two later views.
+ library.sources.croceTreatment=["Opera di Santa Croce · the flood and Umberto Baldini’s treatment of losses (Italian)","https://www.santacroceopera.it/60-anni-di-alluvione/il-crocifisso-di-cimabue-oltre-lalluvione-prima-del-1288/"]
+ const cross=library.chapters.a0
+ const floor=cross.lines.indexOf('#A cross seen from the floor')
+ if(floor<0 || cross.lines[floor+3]!=='#The cost of being somebody’s predecessor')throw Error('Check Cimabue cross sequence')
+ cross.refs.push('edCroce','croceTreatment','edDep')
+ cross.lines.splice(floor+3,0,
+  '^edCroce',
+  'Look at John on the right end of the cross in the church’s detail. The red of his mantle is interrupted by patches of a quieter colour. About sixty per cent of the paint on the cross was lost. Umberto Baldini’s method, called astrazione cromatica, used strokes of colour related to the surviving paint around a loss. From the floor the eye can carry the red across the gap. Close up, the strokes stop well short of inventing the path of a fold through it. A garment can become legible again while the drawing of it remains lost.',
+  '^croceTreatment',
+  '~0_4/5_4',
+  'In the earlier photograph Christ’s fingertips almost touch the little compartments occupied by Mary and John. John rests his head in his hand. What looks at first like another hand against his cheek belongs to Christ, separated from him by the narrow gold border. Now find the bare beam in Pietro Lorenzetti’s Deposition at Assisi. Below it on the left a mourner bends to press a face against the hand hanging down. A small interval that the Florentine painter kept open has closed.',
+  '^edDep')
 })()
