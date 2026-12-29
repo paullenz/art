@@ -11,8 +11,6 @@ UTC start: 2026-12-29T23:46:51Z. Claim began from c62d528, corrected its Week 14
 **Next route.** Continue Package 8 at Week 15, “The emotional spectator” (`a13`, `a20`, `a19`; objects `13_1`, `20_2`), then proceed through the remaining 24-week inventory in sequence. Package 8 remains partial; Package 9, Package 10 reassessment and BIG29 remain deferred.
 
 **Verification.** Live `#course/14`, `#t14` and `#a12` loaded in the cloud browser after the checkpoint; the published runtime is unchanged. Keep the source-only policy and record every later required use with exact locator, access result and learner alternative.
-UTC start: 2026-12-29T23:46:51Z. Claim correction from 3b11e1e: Week 14 is **The problem of symbols**. This run begins with the required readings `t14` and `a12`, paired objects `12_1` (Arnolfini Portrait) and `12_10` (mirror/signature detail), the Week 14 seminar and exercise. It will record exact passages, source identity/locators, access and learner-reconstructable alternatives; Package 8 remains partial until all 24 weeks are checked. Package 9 and BIG29 remain deferred. Save a verified checkpoint and exact continuation route before release.
-
 ## AR29 · Audit correction takes priority · 29 December 2026
 
 **Next work is Package 8.** This overrides earlier BIG29 continuation and completion notices below. [Read the revised method](AUDIT-METHOD.md) before selecting work. Keep the two published packages. Defer Andrea della Robbia and further expansion until a fresh Package 10 decision is recorded in both plans. Preserve the existing coordination and rights rules.
