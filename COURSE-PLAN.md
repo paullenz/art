@@ -1,5 +1,9 @@
 # The History of Looking
 
+### ACTIVE CLAIM · manual voice-20261229-134729-UTC · 2026-12-29T13:47:29Z · base e6290a10c500ba3f3d9d204643a75d67c26e8e54
+
+Northern Renaissance route t58 → a12/a13 → t14 → Arnolfini/Descent and Weeks 14–15, then perspective t11/t17 and companion early Tuscan biographies if time permits. AR29 tone and reading flow first; no expansion. Local preparation waited for the previous manual claim to release.
+
 ## AR29-D first · Voice across a long read · 29 December 2026
 
 Paul has asked that the next work concentrate on tone and make the writing feel less AI-generated. **Make the sustained prose edit the first job of every free block for now.** Preserve AR29’s evidence standards, teaching aims and authorship disclosure. Correct consequential errors as they surface. All expansion including BIG29 and the missing Term 3 bridge stays deferred.
