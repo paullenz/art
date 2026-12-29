@@ -44,4 +44,29 @@
  revise("a7","a8",{"type":"Rivals and colleagues","text":"The Bargello preserves their rival trials for the Baptistery doors. The two men later held office together on the cathedral dome.","pics":["7_4","8_8"]})
  revise("a10","a11",{"type":"Painted openings","text":"Look at the space a visitor might imagine entering in Masaccio’s Trinity and Angelico’s Annunciation."})
  revise("a10","a14",{"type":"A vertical axis","text":"The dove of the Holy Spirit offers a precise way to compare the central axes of the Trinity and the Baptism."})
+ Object.assign(library.sources,{
+  "edLady": [
+    "NGA · Portrait of a Lady, provenance and dimensions",
+    "https://www.nga.gov/artworks/51-portrait-lady"
+  ],
+  "edVich": [
+    "Fernando Benito Doménech · Prado bulletin, Vich provenance and the 1656 will",
+    "https://boletin.museodelprado.es/index.php/bmp/en/article/download/1339/1339/1339"
+  ],
+  "edHospice": [
+    "Hospices Civils de Beaune · The closed wings and the commission",
+    "https://musee.hospices-de-beaune.com/le-musee"
+  ]
+})
+ pair("a12",22,"There are other pleasures in the frame. It is pa","12_3/13_5","The photograph here stops inside the frame. Compare the two headdresses instead. Margareta’s pleated linen falls in dense white strips beside her cheeks. In Rogier’s Portrait of a Lady the dark ground shows through the transparent wings of the veil.",["mar","edLady"])
+ pair("a13",33,"There is a harder problem in the portraits of Ha","13_5/19_8","The hands change the terms of the comparison. Rogier’s sitter lays one hand across the other at the bottom of the panel. Maria Portinari raises both towards someone beyond the left edge. Her gesture gives the absent neighbour a place.",["edLady","45.0"])
+ pair("a14",28,"Federico da Montefeltro generally offered painte","14_4/14_7","In the Baptism the dove hovers above Christ’s head. In the altarpiece the egg hangs above Mary’s. Cover the top of each painting and the joined hands below still mark the centre. The geometry survives a change of subject more readily than the meaning of a suspended white shape.",["r5Brera","r7Baptism"])
+ pair("a16",29,"In the Lamentation in Milan, the soles have come","16_8/13_1","Rogier van der Weyden takes us along the length of Christ’s body. We can follow the pull of its weight from one bearer to the next. Mantegna turns the same distance into the short, steep climb from the soles to the chin.",["r6Brera","r9DescentCanon"])
+ pair("a17",10,"Follow Gabriel’s arm in the Cestello Annunciatio","17_18/11_1","Fra Angelico gives each speaker a separate arch. Their folded arms rhyme across the column. Botticelli unfolds both gestures and brings the fingertips almost together. Now the interruption is a sliver of air.",["sanMarcoStairs"])
+ pair("a43",25,"^p1600DAdamOwn","43_1/10_5","Masaccio gives Adam another use for his hands. The man leaving Eden covers his eyes as he walks. Dürer lets us see Adam looking towards Eve, with a branch in his grasp. The difference in gesture measures the distance between temptation and its consequences. The two views of Masaccio show the same fresco before and after restoration.",["techw11"])
+ pair("a31",26,"Compare the weight carried by Christ with the we","31_28/31_27","",["edVich"])
+ pair("a34",19,"The red cloak of the central figure gives one re","34_2/34_7","Try to pick out the host at Cana. The central place belongs to Christ, a guest. At the Persian family’s reception the kneeling women direct us towards two standing men, then leave us with the same problem of rank that unsettled the queen mother.",["darius","v26Can"])
+ revise("a12","a19",{"type":"Heads and veils","text":"Compare the boundaries of cloth against darkness in Jan’s portrait of Margareta and Memling’s portrait of Maria Portinari."})
+ revise("a13","a20",{"type":"Mourning","text":"Follow the hands of the people closest to Christ in the Descent and closest to Mary in the Death of the Virgin."})
+ revise("a14","a15",{"type":"Straight lines and turning bodies","text":"How do the painters make us aware of a turn away from the picture plane in the Baptism and the Battle of San Romano?","pics":["14_7","15_4"]})
 })()
