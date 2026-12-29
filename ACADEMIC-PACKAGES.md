@@ -4,7 +4,7 @@
 
 Approved 29 December 2026. Follow this sequence in manual and scheduled runs, checking both plans for the latest checkpoint and active claim. Aim for 30–45 minutes of productive work per substantial package where feasible. Use evidence and tested improvements to judge completion. Stay within Western Europe, 1250–1600. Use large connected groups and save tested work progressively. A package may span runs. Where evidence is inaccessible, leave a precise lead and continue the accessible work.
 
-**Progress · 29 December 2026.** [Package 1 published](https://github.com/paullenz/art/commit/88838a0c24174d93056f9ce781dfce61347f51c6). [Package 2 published](https://github.com/paullenz/art/commit/54dce2f56a9e512ef47db8a4041d3a31bc4d2342). Package 3 in progress. For current claims and exceptions, consult both plans.
+**Progress · 29 December 2026.** [Package 1 published](https://github.com/paullenz/art/commit/88838a0c24174d93056f9ce781dfce61347f51c6). [Package 2 published](https://github.com/paullenz/art/commit/54dce2f56a9e512ef47db8a4041d3a31bc4d2342). [Package 3 decisions recorded](RESEARCH-FINDINGS.md) with manuscript checks outstanding. Package 4 is next. For current claims and exceptions, consult both plans.
 
 ## 1 · From looking to using a document
 
