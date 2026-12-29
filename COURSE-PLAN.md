@@ -1,5 +1,7 @@
 # The History of Looking
 
+### ACTIVE CLAIM · Q15f Cimabue a0 and linked comparisons a5/a2/a1 · 2019ccd5-8e54-8322-b8ac-d1b07ff2869a · UTC start 2026-12-29T08:49:33.380221Z · base 2ef4c179aba597e78a2e91315e5d8ae74dc58998
+
 ## Q15f · Assisi, Rome and the Pisano pulpits · 29 December 2026
 
 Run aa9f87aa-3820-8322-89dc-598dd971436e, UTC start 2026-12-29T07:43:23.176195Z for 07:45 London. Previous 06:45 began 06:48:40 UK (+3m40s) and completed 07:13:29. No intervening missed slot or overlap. Checked both plans and rights records on 735b404. Expected-head claim 899bc4a released with this entry.
