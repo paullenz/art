@@ -3,7 +3,7 @@
 'use strict'
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const cp=require('node:child_process')
-const guideNames='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing women-workshop q15-gaspar-vaz gaspar-vaz-studies q15-michelozzo michelozzo-studies q15-robbia robbia-studies'.split(' ')
+const guideNames='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing women-workshop q15-gaspar-vaz gaspar-vaz-studies q15-michelozzo michelozzo-studies q15-robbia robbia-studies siena-font'.split(' ')
 const manifest=()=>JSON.parse(fs.readFileSync('tools/reading-sources.json','utf8'))
 function editorial(generated=false){
  const scripts=manifest()
@@ -40,7 +40,7 @@ const count=c=>read(c,`(()=>{
  const a=snapshot(canonical),b=snapshot(built)
  for(const k of Object.keys(a))assert.deepEqual(b[k],a[k],k)
  const inv=count(built);assert.deepEqual(inv,count(canonical))
- assert.equal(inv.artists,107);assert.equal(inv.views,358);assert.equal(inv.embedded,343);assert.equal(inv.sitewide,489);assert.equal(inv.studies,274);assert.equal(inv.edges,175);assert.equal(inv.reviewed,175)
+ assert.equal(inv.artists,107);assert.equal(inv.views,361);assert.equal(inv.embedded,343);assert.equal(inv.sitewide,492);assert.equal(inv.studies,277);assert.equal(inv.edges,175);assert.equal(inv.reviewed,175)
  assert.ok(inv.newBiography>=2000)
  const gallery=fs.readFileSync('rights/gallery.tsv','utf8').split('\n')
  for(const [n,refs,views] of [[172,16,4],[173,9,6]]){
@@ -67,7 +67,7 @@ const count=c=>read(c,`(()=>{
   ties:[...ConnectionPaths.reviewed.values()].filter(x=>x.from==='a171').map(x=>x.status).sort(),
   links:A[171].keys.map(k=>[k,W[k].external,!!W[k].path,W[k].rights,guidedWorks[k].pair,figure(k)])
  })`)
- assert.ok(mi.words>=2000);assert.equal(mi.refs,12)
+ assert.ok(mi.words>=2000);assert.equal(mi.refs,14)
  assert.deepEqual(mi.ties,['documented','documented','observed','observed'])
  assert.deepEqual(mi.links.map(row=>row[4]),['11_1','7_6'])
  for(const [id,external,path,url,,figure] of mi.links){

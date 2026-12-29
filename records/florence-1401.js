@@ -124,7 +124,7 @@ passage('a7','#An experiment you had to stand inside',0,`
 The most flattering story about Filippo’s failure gives him the last word. In the account associated with Manetti the judges find so little to choose between the entries, and so much work waiting to be done, that they propose a partnership. Filippo would rather forgo the whole undertaking than accept half of it. A spectator arriving at the Baptistery twenty years later could see that Lorenzo had got the job. It took a biographer to make the absence of Filippo’s name from the doors into evidence of his independence.
 There is a subtler compliment in the account of the year the two men spent preparing their entries. Filippo finishes early. Lorenzo seeks the opinions of other craftsmen and tries to discover how his rival is getting on. To an admirer of Filippo the contrast might suggest that only one of them knew his own mind. To a merchant wondering which man to put in charge of a shop full of specialists, the habit of consulting other people might have looked distinctly attractive. We have the biographer’s distribution of virtues. We have no report from such a merchant.
 ^fAccounts
-There is a particularly good reason to look at Filippo’s relief after reading about his reported distaste for sharing the work. Start at the far right, where Abraham’s trailing foot comes down so close to the bent back of a servant that it almost seems to rest on him. The two figures pitch forward towards the left. One has the length of a narrow ledge to brace himself for the blow. The other could almost have been asked to get down on all fours to give his master a leg up. The joke works across a boundary which is meant to separate the two men by a considerable distance up a mountain.
+In the bronze itself the independence of the principal figure is a rather delicate business. At the far right Abraham’s trailing foot comes down so close to the bent back of a servant that it almost seems to rest on him. The two figures pitch forward towards the left. One has the length of a narrow ledge to brace himself for the blow. The other could almost have been asked to get down on all fours to give his master a leg up. The joke works across a boundary which is meant to separate the two men by a considerable distance up a mountain.
 A sculptor could prepare figures separately and still make them depend on one another down to the last fraction of an inch. That distinction matters for Filippo. The freedom to move a figure about before fixing it to the ground gives the designer an opportunity to adjust a relationship like this one. We cannot see an earlier position for the servant. What we can see is how little room for manoeuvre the finished composition has left him.
 ^r8BrunBargello
 ^fSize
@@ -152,16 +152,16 @@ There is an appealing version of the story in which the great inventor lost his 
 passage('a8','#The education of a workshop',0,`
 #Counting the men in the room
 For a moment in the second of Ghiberti’s Commentaries it is possible to catch the author in the act of making history. The summons reaches him in Pesaro. He asks leave of both the ruler and the painter with whom he has been working. The ruler lets him go at once. It has just taken Lorenzo several lines to explain how attached he had become to painting and what hopes he had of further work. For his employer it was a moment’s decision. For Lorenzo it meant putting a promising career at risk.
-On the next page, in Julius von Schlosser’s edition, the sculptor gives his readers the names of his competitors. Filippo comes first. Five names follow, ending with Niccolò Lamberti. The author immediately adds that there were six of us. Count the names again. If they all designate different men, the writer himself makes seven. Modern lists of seven entrants can look like a straightforward transcription of a statement which the winner took the trouble to put on record. They are already an interpretation of it.
+On the next page, in Julius von Schlosser’s edition, the sculptor gives his readers the names of his competitors. Filippo comes first. Five names follow, ending with Niccolò Lamberti. The author immediately adds that there were six of us. If they all designate different men, the writer himself makes seven. Modern lists of seven entrants can look like a straightforward transcription of a statement which the winner took the trouble to put on record. They are already an interpretation of it.
 ^fMemoir
 ^ghi
-Ghiberti has a much clearer memory of the form of the judgement. Thirty-four men from Florence and elsewhere, drawn from several trades, gave their verdict in writing. He wants us to know that the verdict carried the assent even of the men who had competed with him. What would it have meant to lose to a man you considered your inferior and then to have him tell posterity that you agreed with the decision? It is an extraordinary claim to make on behalf of Filippo.
+Ghiberti has a much clearer memory of the form of the judgement. Thirty-four men from Florence and elsewhere, drawn from several trades, gave their verdict in writing. He wants us to know that the verdict carried the assent even of the men who had competed with him. Filippo thus comes into the story twice, first as a rival and then as a witness called in support of the winner.
 There are two kinds of professional recognition here. Fellow craftsmen could be asked to approve the quality of a demonstration piece. A body of merchants had to agree to put the resources of their guild behind the man who made it. Ghiberti gathers both constituencies into his account of a single triumph. To check it we should like to read the individual opinions he describes. The document we can follow much more closely is the agreement about what should happen next.
 ^fMemoir
 ^fAccounts
 
 #Three reliefs a year
-On 23 November 1403 Lorenzo and Bartolo di Michele took on the commission together. Look at the distribution of responsibility. The younger man, who had yet to enrol in a guild, had the benefit of the older man’s standing. The obligation to execute the reliefs fell specifically on Lorenzo. For assistance he might employ his father. In the space of a few lines the goldsmith who had taught him his trade became somebody whose services his pupil could call on.
+On 23 November 1403 Lorenzo and Bartolo di Michele took on the commission together. The younger man, who had yet to enrol in a guild, had the benefit of the older man’s standing. The obligation to execute the reliefs fell specifically on Lorenzo. For assistance he might employ his father. In the space of a few lines the goldsmith who had taught him his trade became somebody whose services his pupil could call on.
 Much of what we know of the commission has passed through the hands of a remarkably helpful late reader. In the seventeenth century Carlo Strozzi made extracts from the Calimala records. The originals on which those extracts depended were subsequently lost. It makes a difference to the sort of questions we can put to them. A reader interested in the terms of an agreement might take down a rate of production very carefully without copying the names of everybody who witnessed it.
 ^ghi
 Three reliefs a year for twenty-eight compartments. Even if the shop had to finish the last one in a year of its own, it should have been possible to see the whole cycle in ten years. Over twenty elapsed before the doors went up. The figures look damning until one asks what was due at the end of a year and what else had to be ready before the first person could walk through the opening.
@@ -248,6 +248,132 @@ There is no need to imagine him conceding defeat after all those years. In the e
 ~8_8/8_5
 `)
 
+// Keep each chapter independently intelligible. The terms and settlement are read together in t9.
+function opening(id,prefix){
+ const lines=library.chapters[id].lines.filter(s=>s.startsWith(prefix))
+ if(lines.length!==1)throw Error('Check Florence reading '+id+' '+prefix)
+ return lines[0]
+}
+passage('a7',opening('a7','Find the donkey in each relief.'),1,`
+The animal under Brunelleschi’s altar stretches almost the full width of the lower group. Ghiberti gets the donkey and both servants on to one side of a ridge. Filippo needs the far end of the animal to lead us to the servant immediately below Abraham.
+`)
+passage('a8',opening('a8','What has happened to Adam and Eve'),1,`
+Adam and Eve have made the journey round the corner. On the east they are the subject of the first square. Eve comes out of Adam’s side. By the right edge of the field the two are leaving the garden. The Opera locates them on the south side low down on the jambs, bearing the vessels out of which the great garlands grow. They have acquired children. People who have lost the use of one garden are made to support a prodigious flowering on the outside of another door.
+`)
+passage('a8',opening('a8','There is an occupational advantage'),1,`
+A visitor who approached from the south would know that the two people about to lose everything had a family ahead of them. We have no word from Vittorio on whether he counted on that walk. He had grown up in perhaps the best possible position to know what a stranger coming round the corner would have seen a minute earlier.
+`)
+passage('a8','#The man on the other side of the glass',0,`
+#The letters Lorenzo wrote while the work was late
+There is another Lorenzo besides the writer of the Commentaries. He survives in the letters which had to get an answer from a customer. In the spring of 1425 the cathedral administration at Siena had been waiting nearly eight years for two scenes from the life of John the Baptist. The officials had been sufficiently impressed by the Florentine goldsmith to give him a third of the narrative surface of their new font. Now one of them wanted the advances back.
+^siTerms
+^ghi
+In March Lorenzo wrote to Bartolomeo di Giovanni, the official in charge. The work was nearly finished. The epidemic had driven him to Venice and scattered the men. He expected to have everything done by the end of June. A month later he wrote to a fellow goldsmith in Siena, Giovanni di Turino. Giovanni had offered to help finish one of the bronzes. Lorenzo thanked him warmly. The work was nearly finished. He had one of the reliefs himself and Giuliano di ser Andrea had the other. This time he had some bitter things to say about the ingratitude of former associates.
+^siLetters
+One can easily believe that bad relations in the shop and a general flight from Florence both played a part in the delay. The difference between the letters becomes more interesting towards the end of the second one. Lorenzo wanted some sheets with birds on them back. He had lent them to Goro. He had heard that a woodcarver called Domenico now had them, along with the rest of the things that had been in Goro’s possession. Would Giovanni ask him? The help one craftsman could offer another included the recovery of a few sheets of paper in another city. The letter leaves us tantalisingly little idea of what the birds were for.
+^siLetters
+!8_9
+On 26 June Lorenzo wrote to Bartolomeo about a report that nobody was working on the commission. Giovanni had been to see him. Lorenzo was quite prepared to leave the reporting to Giovanni. One relief could go to Siena for examination, provided it came back quickly. For the gilding he would much prefer Florence, where he had everything to hand for work on this scale. By August he was being pressed by the customs authorities. He had undertaken to bring the Baptism back within three weeks. Failure to get it back might cost him duty on his own unfinished sculpture.
+^siLetters
+The Baptist has climbed onto a bank. Christ stands below him in the water. The difference in height allows the Baptist to bring his hand directly over the crown of Christ’s head with very little disturbance of the long upright of his body. A narrow bridge of cloth and arm keeps the eye travelling across the sky between them. Below, a succession of little broken ridges carries the stream in quite a different direction, out over the edge towards a real basin of water. The hems of the angels’ robes on the opposite bank almost trail into the current.
+^siViews
+!8_10
+~8_9/8_10
+The same man who needs such care over the placing of a hand in the Baptism is now almost lost in a crowd. Herod reaches out from the left. A soldier takes a stride across the front of the throne and reaches in from the other side of the divide. The arm of one man seems to continue in the other. In this commission Lorenzo had to show first what it meant to entrust your body to somebody else and then what it was to have all say in the matter taken away.
+^siViews
+By May 1427 the name of the impediment had changed again. It was gold. Siena had supplied enough for one scene. Lorenzo said he could not afford to supply the rest himself. The letter which makes this admission, written on the last day of May, still allows him the confidence to promise that the remaining gilding could be done in a day. In the autumn Siena finally took delivery. The author who tells us how completely he once satisfied a panel of judges could spend years trying to satisfy the customers of his maturity.
+^siGold
+^siTerms
+`)
+passage('a9','#A school without a register',0,`
+#An empty place at dinner
+!9_9
+The two partners had a particularly revealing exchange with a customer in May 1427. They had already written to Siena about the payment for a relief. By agreement the money was all to go to Antonio d’Esaù, who had accommodated them. They were most surprised to find that fifty florins had yet to arrive. That business disposed of, they would be glad to know which figures were still wanted. They had time at the moment to get on with them.
+^siPartners
+There is a peculiar urgency to that last request. A delay in naming a saint or a virtue could waste an interval between jobs in a workshop a long way from the officials responsible for deciding the programme. Nothing in the letter assigns a figure to a particular pair of hands. The signatures of Donato and Michele hold good both for the request for money and for the offer of time.
+The account for 8 October 1427 is quite specific about the maker to whom credit was due for the story. Donatello had delivered the scene in which John the Baptist’s head came to the king’s table. An earlier arrangement would have given Jacopo della Quercia two of the six reliefs round the basin. This was the one which passed to Donatello. The clerk credited him with 720 lire at four lire to the florin.
+^siPartners
+~9_9/8_10
+In Ghiberti’s scene of the arrest, a man on a raised seat stretches out an arm and a group of men does his bidding. In Donatello’s sequel a kneeling man has come back with the result. At the left of the table Herod’s hands go up. The palms make a little wall between his face and what he has ordered. The bearer has gone down on one knee as carefully as if he were presenting an especially desirable dish. The ceremony proper to a good dinner continues for a moment after the appetite of the principal guest has gone.
+^siViews
+The middle of the floor has cleared. A strip of paving runs straight out from under the bright cloth into the unoccupied foreground. Beyond the table there is another interval, a wall above which a player is visible. Further into the building, through openings so shallow that the edges of their arches almost disappear, there are people going about the business of carrying a dish. Whether we see the same errand at an earlier stage or the ordinary traffic of the house, the room has a past. It takes time for news to travel through it.
+The great architectural surprise is the amount of this palace that Donatello was prepared to let us see over the diners’ heads. The table, near enough to touch, occupies only a strip across the lower half. Above it is a considerable reserve of inhabited space in which the music might go on. A spectator looking down at the actual font would have to reckon with the real water and the small extent of a face of the basin. A spectator looking into the king’s dining room could lose all sense of the thickness of the metal between the two.
+^siFont
+^siViews
+`)
+passage('a9',opening('a9','Try the same discipline on the two Davids.'),1,`
+In the photographs of the two Davids a dark background closes round the marble, while an arch behind the bronze gives the eye a way past the boy. The little opening between a bent arm and a waist admits the room in which a statue stands. It is a part of the sculpture which the owner of the building can change.
+`)
+passage('a171','#An agreement about missing books',0,`
+#Two men called Antonio
+On 9 May 1427 a letter went from Florence to the cathedral administration at Siena with the names of both partners at the foot. Twenty-two days later Ghiberti wrote to the same customer with a request for gold for the second of his reliefs. All three sculptors had been engaged on the same six-sided font. In the meantime they had acquired obligations to two different men called Antonio.
+^siPartners
+^siGold
+The partners directed their payment to Antonio d’Esaù. Lorenzo named Antonio di Jacopo Pini as his banker. There is no reason to transfer the second man’s job to the first. The useful point of likeness is that the customer had to know about both men before the business could be settled. A history of the font compiled from the names of the sculptors alone would have a good deal of trouble explaining where the money went.
+^siPartners
+That summer Michelozzo had to translate arrangements of this sort into a picture of the assets of a Florentine household. A sum owed to the shop might have been promised away already. The partners’ declaration of the money advanced for marble and the fraction of a tomb still to be completed belongs to the same effort to distinguish what looked like wealth from what would eventually be theirs to spend.
+^cat171_1
+`)
+
+passage('t9',opening('t9','Imagine that the judges have made'),1,`
+The useful thing about a competition for a pair of bronze doors was that a guild could inspect a piece of the work before it chose the man. The awkward thing was that the most expensive parts of the undertaking had hardly begun. A panel the size of a serving dish gave very little indication of a young goldsmith’s ability to keep a foundry at work through a bad year.
+`)
+passage('t9',opening('t9','Begin with the donkey.'),1,`
+A person buying twenty-eight scenes in the same shape had good reason to take an interest in the least important corner of a trial piece. The curved back of a servant absorbed in his foot fills out the lower left lobe of Brunelleschi’s bronze. The famous quotation of the ancient thorn puller earns its keep. With the donkey and the other servant it gives the lowest part of the design a completeness which would stand up to repetition along a row of panels.
+`)
+passage('t9',opening('t9','Follow Abraham’s arm instead.'),2,`
+The knot of arms above has scarcely more room than the head of the donkey below. Ghiberti’s sloping rock frees the torso of Isaac from that pressure. The Italian national catalogue compares ancient sculptural types including the Gaddi Torso, now in the Uffizi, and tentatively suggests that Ghiberti may have owned it. Its availability to him in 1401 remains uncertain. What a patron could judge immediately was the variety of scale a sculptor could obtain within a field of fixed dimensions.
+`)
+passage('t9',opening('t9','The Italian heritage records for the two'),1,`
+Ghiberti cast his scene substantially in one piece. Brunelleschi assembled separately cast elements on a ground. That distinction in the Italian catalogue records introduces a difficulty into any comparison of cost. A join could take hours to finish to the satisfaction of a goldsmith. A flaw in the casting of a figure could be cheaper to put right if the founder had only that figure to cast again. The bronze on the scales at the end of the job would give an imperfect account of the labour and metal which had gone into it.
+`)
+passage('t9',opening('t9','There are two surviving entries.'),1,`
+Only two trials survive. Ghiberti’s list of names and his own count of the competitors are difficult to reconcile, as the discussion of his Commentaries in the Ghiberti chapter shows. Manetti’s much later concentration on the two protagonists leaves the field looking very like the display in the Bargello. We cannot assume that a merchant present at the judging had so few possibilities to consider.
+`)
+passage('t9',opening('t9','The contract of 1403 involved'),1,`
+Lorenzo and Bartolo di Michele took on the job in November 1403. By August 1405 Lorenzo had gathered eleven collaborators, Donatello among them. Carlo La Bella puts the workforce at twenty-five after the guild tightened its supervision in 1407. Paolo Uccello appears as a shop boy. Numbers give us some idea of the cost of an interruption in such a business. If metal or fuel failed to arrive on time, the person at the furnace was unlikely to be the only one who had to find something else to do.
+^ghi
+The public got the use of the doors in 1424. The change of subject from the Old Testament to the life of Christ had made the sample redundant.
+`)
+passage('t9',opening('t9','There is a final trap here.'),1,`
+The gilded square with Abraham belongs to the subsequent doors. A sacrifice which occupied almost all the available space in the competition has become an episode high up in a much longer life.
+`)
+passage('t9','#How to put four beginnings in a square',0,`
+#Where the money went
+On the side of the baptismal font in Siena the water in the Jordan comes down an uneven slope of metal and appears to run out over the edge. When a priest held a child over the basin there were two baptisms going on within inches of one another. The cathedral administration had commissioned a baptism for a place where baptisms would continue to take place. In June 1425 it paid a carrier forty-five soldi to bring a relief from Florence so that someone could look at the work in progress.
+!8_9
+^siViews
+^siTerms
+There was a reason to go to the expense of moving a bronze between cities before it was ready for use. The agreement made on 21 May 1417 reserved two opportunities to examine the first relief. The sculptor, Ghiberti, had to show it before gilding and again afterwards. The official responsible for the works and his advisers would have a chance to make enquiries. They were then to fix the price of both panels. Time for the second would run from the making, inspection and valuation of the first. The ten months allowed for each only begin to describe this bargain.
+^siTerms
+This was a most economical use of a sample. If the arrangement worked, the trial itself could be installed. But the test involved the making of an entire piece of sculpture before the sculptor knew what it would fetch. The contract required an advance of a hundred gold florins. It also allowed for further advances by agreement. A merchant could recognise the advantage of having money to buy materials at the beginning of an enterprise, even if he was unwilling to value the result until he could see it. To the sculptor, credit from a customer had one serious drawback. A customer kept waiting could demand the money back. In 1425 that is what Bartolomeo di Giovanni tried to do.
+^siTerms
+^ghi
+#The value of a day
+On 31 May 1427 Ghiberti told Bartolomeo that the remaining relief could be gilded in a day. In the same letter he explained why he could do nothing of the kind just then. Siena had sent enough gold for one. He had used it. Given the means he would gladly have supplied the rest. He had already borrowed close to two hundred florins from Antonio di Jacopo Pini, his banker, for his own needs and to get the work finished. The balance due from Siena had somewhere to go as soon as it arrived.
+^siGold
+This was an argument designed to move a customer to pay him. A set of accounts would need to distinguish several things Lorenzo had every reason to run together. There is no division of the borrowing between the needs of the man and those of the commission. An earlier request, tentatively dated by the editor to 1427, estimates the gold for the pair at about eighty florins or more and asks for a hundred. A later undated letter mentions an instruction to the banker to provide twenty-five for the second. An estimate, a request, an instruction to pay and an acknowledgement of a debt could all refer to the same operation. A historian who added them up could make the font very expensive indeed.
+^siGold
+That May Donatello and Michelozzo had also been writing to Bartolomeo. They were astonished at the failure of fifty florins to arrive. The money for their relief was to go to a third party. The men were prepared to take on fresh work. Across the six sides of a single font, the institution had acquired several creditors who had creditors of their own.
+^siPartners
+~8_10/9_9
+#An entry in two currencies
+The entry of 8 October credits Donatello with 720 lire for the Feast of Herod. The account gives the conversion, four lire to the florin. For Ghiberti’s two histories a later entry gives 1,680 lire, 210 florins apiece at the same rate. The difference between the work of two famous rivals comes to thirty florins a panel. There is no reason to think that the figures tell us how much more highly one artist was esteemed than the other. We would need comparable accounts of the provision of the metal, assistance, finishing, transport and any payments made outside those entries even to begin to compare their returns.
+^siPartners
+^siTerms
+Ghiberti recalled an offer of 220 for a scene and his own demand for 240. The price actually recorded was lower than either figure. His appeal to the officials’ memory of a conversation and to a particular long account book belongs to a negotiation. The record of the settlement names the official who agreed it with him in Florence, Berto d’Antonio. It also records ratification on Berto’s return. Delivery took place in Florence on 30 October. La Bella dates the arrival of the reliefs at the Opera in Siena to 15 November. There was time for a fortnight of history between handing over an object and getting it to the building.
+^siGold
+^siTerms
+^ghi
+One reason we can detect so little of this trouble in the faces of the angels is the success with which the different shops made their work belong together. Another is the history of the surfaces. The recent conservation campaign found wear in the gold on the most prominent parts of the modelling and deposits including oils and waxes from past care. Cleaning recovered a contrast between gold and matt blue enamel in the inscribed bands. The gold for which Ghiberti was so anxiously waiting would have had an effect beyond his two squares. It gave people walking round the font a recurring glint to follow across the successive changes of hand.
+^siCare
+^siFont
+`)
+passage('t9','#A jury of your own',4,`
+#What a competition could buy
+It is easy to give the jury the benefit of a piece of information which cost the Florentines another generation to acquire. One of the two competitors would spend much of his working life making doors. The other would bring the cathedral dome to a close. In 1401 the merchants had no obligation to find the loser an interesting job. They had a means of getting several solutions to a problem in sculpture. They were about to discover how much more work it would take to turn even the most promising of them into a door.
+`)
+
 const lesson=foundations.lessons[9]
 if(lesson[0]!=='The tender and the verdict')throw Error('Check week 11')
 const place=lesson.indexOf('#File two reports')
@@ -263,13 +389,23 @@ lesson.splice(place,0,
 for(const key of ['cat172_3','cat172_9','cat172_0','cat173_6'])foundations.sources[key]=library.sources[key]
 lesson.splice(lesson.indexOf('#File two reports'),0,
  '#What could the judges keep?',
+ 'Optional archive visit · 10 minutes. The bronze door in this exercise is at the cathedral. Keep it separate from the doors at the Baptistery. Go straight to File two reports if you have made your decision.',
  'A generation later the cathedral officers had an unusually good way to check what they were buying. As a clerk, draw the face of the proposed sacristy door from the specification on printed page 197. Allow two leaves and five squares on each. Put a head at each corner. How can the answer come to twenty-four?',
  '@cat172_3',
  '?Where have the other sixteen heads gone?|Each pair of adjacent squares on a leaf shares two corners. There are four such boundaries per leaf. Check one finished square against the detail of Augustine. The contract also specifies a shrine for the seated figure. Is it there?',
  '@cat172_9',
- 'The officers kept a model, and the agreement distinguishes some ornament visible on it from the work covered by the price. Write a single sentence explaining what a model could settle. Write another about what it left for negotiation. Would you change either sentence for the earlier Baptistery trial, where the work submitted was itself being judged?',
+ 'The agreement requires the officers to keep a model and distinguishes some ornament visible on it from the work covered by the price. Write a single sentence explaining what a model could settle. Write another about what it left for negotiation. Would you change either sentence for the earlier Baptistery trial, where the work submitted was itself being judged?',
  '?Why does February 1445 follow July 1445 here?|The Florentine year began on 25 March. Look for the modern equivalent in the heading on page 196. Gentilini dates the invitation to July 1445 and the agreement to February 1446. This is one commission with three contractors.',
  '@cat172_0',
  'Optional follow-up. In the Opificio photographs find the infant numbered 6 with the pieces apart. As the person receiving the shipment, what information would you want written on the pieces themselves? Find out what the workshop actually did before firing.',
  '@cat173_6')
+// A return to the same input must not depend on the back button restoring the scroll position.
+lesson.splice(2,0,
+ '#A short route through the evidence',
+ 'Allow 15 minutes of the laboratory for this route. The three links open beside your notes. Close each tab to come back to the vote above.',
+ '1 · Four minutes. <a href="#compare/7_4/8_8" target="_blank" rel="noopener">Put the two trial bronzes together</a>. Brunelleschi comes first, Ghiberti second. On a small screen scroll past the controls to the two photographs. Decide which sculptor gives the angel the harder job. Keep one visible reason.',
+ '2 · Six minutes. <a href="#a8" target="_blank" rel="noopener">Read Three reliefs a year in Ghiberti’s life</a>. Stop when the doors go up. Pick one term of the agreement which the sculptor of your choice could have found difficult to meet.',
+ '3 · Three minutes. <a href="#connections/a8" target="_blank" rel="noopener">Find Michelozzo among Ghiberti’s connections</a>. What did a collaborator have to wait for? That later bronze was for another customer. Use it to frame a question for your bidder.',
+ '4 · Two minutes. Return to your first vote and add the question you would ask before committing the guild’s money. Stop here for the short route. The longer investigation below tests the witnesses and ends with two reports.')
+
 })()

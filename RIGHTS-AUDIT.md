@@ -271,3 +271,7 @@ Three new objects are represented by direct holding-institution records only (17
 The seven Met object pages and corresponding Collection API records for 172_1, 172_4, 173_1, 173_2 and 173_4–6 identify public domain objects with downloadable Open Access photographs. Checked each primary image against the object, maker qualification and accession number. The Met releases these images under [CC0](https://www.metmuseum.org/hubs/open-access). The display JPEGs retain the full composition with the longer edge reduced to 1,450 pixels. Individual sources, credit lines and use appear in [gallery.tsv](rights/gallery.tsv). 173_5 shows a later frame in monochrome. 173_6 shows the unframed roundel and belongs to the workshop category.
 
 The Opera photographs and conservation plates for 172_2, 172_3 and 173_3 remain external. Other photographs used for details of the organ gallery and bronze door are links only. No photographic clearance inferred from the age of the sculptures. The table above remains a historical snapshot.
+
+### Q15f · Siena font · 29 December 2026
+
+8_9, 8_10 and 9_9 link to the [photographs of the font](https://homepages.bluffton.edu/~sullivanm/italy/siena/baptistryfont/font.html) by Mary Ann Sullivan. The photographer limits use and excludes commercial use. Retain as labelled links, with no local reproductions, remote image embeds or photographic scaling. These are earlier views, before the recent [conservation campaign](https://operaduomo.siena.it/il-fonte-battesimale-di-siena-il-restauro/).
