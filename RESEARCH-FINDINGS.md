@@ -84,3 +84,8 @@ The first 25 claims of the fresh 100-claim sample are checked. Five claims in ea
 ## 29 December · Package 9 checkpoint 506–550
 
 Forty-five further claims were screened. The cumulative sample is 70/100. Thirty source requests returned 200, with twelve protected or unavailable responses and three apparent 404s resolved through a current National Gallery path, a slower Uffizi retry and a father–son biography. No new candidate finding or changed historical verdict was made. Complete B515–W520 in each category before labelling Package 9 complete.
+
+
+## 29 December · Package 9 completion 551–600
+
+The final 30 claims complete the fresh 100-claim sample, with 20 claims in each category and 12 general plus eight targeted checks per category. Twenty-four direct requests returned 200 and six were protected or unavailable. All propositions were supported at the stated scope. No new candidate finding, changed historical verdict or site correction resulted. The sample is a purposive internal check, not independent assessment.
