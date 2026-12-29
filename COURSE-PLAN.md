@@ -1,5 +1,9 @@
 # The History of Looking\n
 
+## ACTIVE CLAIM · cron-light-20261229-154955-UTC · 2026-12-29T15:49:55Z · base 06639ec6f2aecaecb7b83a3088da27feec64b2a3
+
+AR29-D light stylistic editing run. Three connected groups are reserved from the latest handover: t23, a28, t24; a63, t25, a29, a30, a31, t26; and a32, a33, a34. Review in sequence, preserve substantive content and record original reading words reviewed, materially edited passage words, net change and exact continuation route before release.
+
 ## AR29-D · From Ghiberti’s bronze reliefs to Michelangelo · 29 December 2026
 
 Manual run manual-light-20261229-152331-UTC, started 15:23:31 UTC on 10e8fa4. Claim 09a978f. [Staged files](https://github.com/paullenz/art/commit/61f1d45a471d18b10b21974f9c723c44aeb38de4) and [activation](https://github.com/paullenz/art/commit/20c3c4396b641b98da50befef8494938717f2df0). This handover releases the claim.
