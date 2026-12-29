@@ -962,7 +962,7 @@ Of 300 general checks, 300 were supported. Of 200 targeted checks, 192 were supp
 - Made competing dates visible (055, 065), limited the interpretation of an agreement (060), narrowed a biographical interval (069) and separated discovery from reinstallation (365).
 - Distinguished chests from account covers (059) and corrected the burnisher reading against the assigned edition (114).
 
-### Chapter coverage · 29 December 2026
+### Chapter coverage at the end of the 500 · 29 December 2026
 
 The rebuilt edition contains 146 early chapters. The table counts links placed within the chapter text and keys in the reading list. Links can repeat. These are structural counts only. A populated bibliography leaves the question of support for individual paragraphs open. A dash means that the 500 did not sample this chapter directly. Course and connection checks are tracked on their own pages above.
 
@@ -1141,9 +1141,9 @@ E | 25 + 19 + 15 + 11 + 7 = 77 | 25 + 18 + 15 + 10 + 7 = 75 | −2
 
 Only C crossed an illustrative boundary. The difference is whether a clearly expressed pair of possibilities earns credit for adjudicating them. Revised guidance for the next pass follows. Award alternative-reading marks for the force of the rival case. Award judgement within argument only when a reason favours, limits or reconciles the rival accounts. Require the marker to identify that sentence. C earns credit for the rival and leaves adjudication unfinished. Retain 59 as the worked example and 59–60 as the observed spread. D keeps its total despite component changes. No student work was accessed. Full-length synthetic portfolio pieces and the separate final rubric still need testing.
 
-## 29 December 2026 · Year One follow-up outside the sample · prepared for testing
+## 29 December 2026 · Year One follow-up outside the sample · published at 887d2f8
 
-[Proposed changes](tools/ar29-year-one.patch) against 5bef1d1. The entries below describe the candidate, not the current public lessons. All nine weeks outside the sample received a focused source and teaching check. This does not certify every sentence of those lessons or add any verdicts to the 500.
+[Original patch](https://github.com/paullenz/art/blob/0a5080b6b57c5de8d021fb062a4ec1842221bc89/tools/ar29-year-one.patch) against 5bef1d1. The later release is recorded below. All nine weeks outside the sample received a focused source and teaching check. This does not certify every sentence of those lessons or add any verdicts to the 500.
 
 | Week | Evidence used | Decision in the candidate |
 | --- | --- | --- |
@@ -1159,4 +1159,46 @@ Only C crossed an illustrative boundary. The difference is whether a clearly exp
 
 **Week 21 access and limits.** The former lesson required a timestamp despite the optional film guidance. The Prado recording is a short film (5 min 31 sec). Its title and length were checked. The caption tracks returned no usable passage text. No passage timing or attributed speech has been assumed. Only a student who chooses the film supplies times. Eric De Bruyn’s review dated 21 August 2022 concerns the Budapest essay. Its page ranges conflict (22–43 and 76–95). Check the printed volume before using either. Do not treat the review as a transcript. The text alternative uses the archived Prado entry already in the course.
 
-**Verification status.** Reconstructed four files from the proposed patch in memory against the GitHub sources. Matched each candidate exactly, checked syntax, executed the four final lessons with test dependencies, checked 24 three-part exercises, rendered the first and last four lesson fragments and checked the seminar markup at nine weeks and six linked readings. The phone and desktop checks, actual git application, build and publication are outstanding. No live changes in this checkpoint.
+**At the earlier checkpoint.** Reconstructed four files from the proposed patch in memory against the GitHub sources. Matched each candidate exactly, checked syntax, executed the four final lessons with test dependencies, checked 24 three-part exercises, rendered the first and last four lesson fragments and checked the seminar markup at nine weeks and six linked readings. Phone and desktop checks, actual git application, build and publication followed in the next block.
+
+## 29 December 2026 · Reading across chapters
+
+These are follow-up edits outside the 500. All nine Year One revisions recorded above are now published. No timings have been supplied for Falkenburg’s film. The printed pagination of his Budapest essay still needs checking.
+
+### The eight shared essays
+
+| Reading | Evidence and editorial decision |
+| --- | --- |
+| [Three painters](https://paullenz.github.io/art/#study-a0) | Uffizi entries on the prophets under Cimabue’s throne, Duccio’s Laudesi commission and the flowers in Giotto. Cennini, Herringham translation, ch. 104, p. 87 (scan 131) gives a proposed training timetable. It is later than the painters. Keep the joke about the carpenter and the turn to poetry in Purgatorio XI.94–99. |
+| [The Sienese altars](https://paullenz.github.io/art/#study-a3) | National Gallery NG1113, predella and legend. Uffizi, joint inscription of 1333 and the 1342 Presentation. Boskovits on Fei, notes 22–25. Distinguish his reconstruction of a lost model from an assumed contractual requirement. |
+| [Burgundy](https://paullenz.github.io/art/#study-a6) | Goodgal-Salem, pp. 263, 274 and n. 13, on the workshop succession, canopies and eight missing folios. Silva Maroto on the embassy and silence over Juan II’s orders. Louvre INV 1271. Hospices Civils de Beaune, restoration dossier pp. 2–3, gives the founders, missing commission document, 1501 inventory, shutters and audience. |
+| [Cathedral square](https://paullenz.github.io/art/#study-a7) | Opera record 3618 distinguishes the signatories of the two contracts. The tree clause occurs in both. The order of 28 June 1436, II 2 1, fol. 255v, concerns the destruction of Uccello’s horse and rider. The clerk gives no precise reason. The museum’s two viewpoints refer to the surviving monument. The Padua update comes from the Basilica’s notice of 10 October 2025. |
+| [Three Florentine classrooms](https://paullenz.github.io/art/#study-a10) | National Gallery artist entries distinguish Masolino’s collaboration and Piero’s work with Domenico by 1439. Allow uncertainty around Masaccio’s death in his biography too. NG665 gives the Baptism’s setting. San Marco stairs at 0:04 in the Smarthistory transcript. Lapaccini via Mozzo, p. 21, names spaces and a painter, without naming that Annunciation in the passage. Retain the experiment with the dove. |
+| [The Bellinis](https://paullenz.github.io/art/#study-a16) | Berlin exhibition text, first PDF page, distinguishes its proposed portraits and tracing from two unidentified figures. Querini Stampalia supplies the burial reading. National Gallery Annual Review 2018–19, Mantegna and Bellini, on the marriage. The Gallery’s Agony entry introduces Jacopo’s drawing as a common model. |
+| [Two crowds and a waiting congregation](https://paullenz.github.io/art/#study-a17) | Parenti’s Uffizi entries for Botticelli, Leonardo and Filippino, 1890 nos. 882, 1594 and 1566. Keep July and September 1481 separate. Filippino’s 29 March 1496 inscription cannot tell us that the altar stood vacant. The new title removes that implication. Augustine, Sermon 200 §1.1, supplies a comparison for the spectators, with no claim that Leonardo was instructed to illustrate the sermon. |
+| [Journeys](https://paullenz.github.io/art/#study-a19) | Gdańsk museum on the capture and donation. Lane, Art Bulletin 73.4 (1991), pp. 623–640, abstract only, on a possible visit in 1465. Uffizi on arrival via Pisa and the Portinari exhibition, especially section 19 on jewellery. The ring now links to that passage and the portrait to the Met. Silva Maroto treats de Beatis’s personal sight of the triptych as probable. |
+
+Some direct downloads were inaccessible. The indexed passages for Lane, the opening of the Padua notice and the San Marco transcript supplied the limited details used here. Check complete texts before extending the claims. The pre-existing sample figures above are historical.
+
+### Voice across the reading route
+
+The second publication covers [Reading several moments at once](https://paullenz.github.io/art/#t15), [At the edge of the garden](https://paullenz.github.io/art/#t22) and [The High Renaissance](https://paullenz.github.io/art/#t23). The tax collector’s experience of the miracle carries the first comparison. The Bosch discussion keeps the memory exercise and the objection to Belting. It identifies De Bruyn as the intermediary for the account of Falkenburg. The Sistine Chapel opens with the tapestries and returns to their portability. The focus of this second pass was prose. The source checks on the shared studies do not extend automatically to all the historical claims in these essays.
+
+Across the eleven edited readings, 14,344 prose words became 9,944. The shorter passage in the Masaccio biography accounts for a further word. All image, comparison and interactive guide markers were preserved. The following diagnostic uses the full chapter text, excluding headings and directives. Question marks fell from 45 to 12. Paragraphs opening with one of the following words fell from 57 to 9, counting a capital followed by a space and including ambiguous cases such as “Now”. The list is Now, Try, Compare, Look, Take, Start, Begin, Imagine, Find, Ask, Return, Follow, Give, Choose, Put, Cover, Read, Draw and Turn. Use this to find clusters that deserve a second reading. There is no desired count, word reduction or ban on any of these openings.
+
+### Publication checks
+
+The patch applied cleanly at 37441ed. Shared readings and Year One staged at 3f986ba and activated at 887d2f8. The dedicated prose pass staged at 6b2968f and activated at f0792b6. Source and build parity, search and retry checks passed. All 146 chapters rendered at 320, 390 and 1280 pixels. All 2,779 in-text reference placements and 2,087 bibliography entries resolve to local records in the updated build. Compared with the historical coverage table, the shared chapters have the following counts.
+
+| Chapter | In text | In reading list |
+| --- | ---: | ---: |
+| study-a0 | 5 | 25 |
+| study-a3 | 5 | 26 |
+| study-a6 | 5 | 25 |
+| study-a7 | 4 | 31 |
+| study-a10 | 6 | 35 |
+| study-a16 | 5 | 23 |
+| study-a17 | 6 | 30 |
+| study-a19 | 7 | 31 |
+
+Linked biography bibliographies also inherit references. These figures measure placement only. The current reading total for 1250–1600 is 424,622 words, excluding the teaching additions. The original audit and its outcomes remain unchanged.
