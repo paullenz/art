@@ -1,5 +1,9 @@
 # Artist catalogue\n
 
+## ACTIVE CLAIM · cron-light-20261229-154955-UTC-correction · 2026-12-29T15:56:20Z · base 2acef69887d373a08d0cc3826a8777111d4eb8e1
+
+Correction pass on the just-published AR29-D route: remove one duplicated phrase found in the live Antonello reading while preserving the intended evidence; then re-stage the affected chapter bundle, verify the reader mapping and release the claim.
+
 ## AR29-D · Rome to Venice light stylistic editing · 29 December 2026
 
 Run `cron-light-20261229-154955-UTC`, started 15:49:55 UTC. Publication commit [`f55d75e5e598`](https://github.com/paullenz/art/commit/f55d75e5e598cdb1a3744c690565ca2d84cb4b19) completed the reserved route and releases the claim.

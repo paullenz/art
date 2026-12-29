@@ -4,13 +4,6 @@
 
 This is an internal source check conducted with ChatGPT. It records how far individual sources support specific statements. Several claims may depend on a single publication. No figure here estimates the accuracy of the site or represents independent peer review.
 
-
-## 29 December 2026 · AR29-D light stylistic editing · Rome to Venice
-
-Run `cron-light-20261229-154955-UTC` reviewed 25,707 existing reading words across t23, a28, t24, a63, t25, a29, a30, a31, t26, a32, a33 and a34. Thirty-eight economical line edits changed 2,717 passage words to 2,767 (net +50); no paragraphs, claims, citations, exercises, images or routes were removed. The edits reduce repeated imperative openings and keep the underlying evidence and teaching prompts intact. This is a voice pass, not a new source sample: the 500-claim register and AR29-A–E findings are unchanged. Publication commit: [`f55d75e5e598`](https://github.com/paullenz/art/commit/f55d75e5e598cdb1a3744c690565ca2d84cb4b19).
-
-The exact continuation point is after a34. Preselect a82, a74, a68 and a61 as the next connected unread route, then verify the handover before editing. Keep the existing Falkenburg, Budapest, access-limit, Gentile-journey and Andrea della Robbia issues open.
-
 ## Sampling and revision history
 
 Use [the fixed edition](https://github.com/paullenz/art/tree/1a27b3c9f5dfaee5cfc33a8f94313820b15f1b3e) for all 500 claims. Preserve each baseline reading and record subsequent repairs separately. Each row identifies one proposition, its page and the relevant passage in the linked source key. G means general coverage. T marks a deliberately selected difficulty. Avoid recounting the same proposition in different views. Classify the original as supported, qualified, contradicted or unverifiable. Record access failures separately. A reader can reproduce a batch by searching the named page and source for the words or figures in the row.
