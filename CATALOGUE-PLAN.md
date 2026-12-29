@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · run 8d4a30d4-9a4c-8322-821f-6436a1b5e019 · UTC start 2026-12-29T01:48:25.103373Z · editorial comparisons, connections and source checks · base c0618169ebbd78118d42fe56bd08bcf526b2c8ae
+
 ## Editorial fixes only · 29 December 2026
 
 Paul has paused expansion until the flagged issues are fixed. This overrides the Tuscany expansion queue and older growth instructions. R5 and R6 remain closed. Continue the existing Western Europe 1250–1600 review. Use the newest verified counts and outstanding IDs in both plans. The baseline below is for reconciliation, not a queue to repeat.
