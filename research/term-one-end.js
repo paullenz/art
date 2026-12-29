@@ -67,7 +67,7 @@ foundations.lessons.push(...[
   "The duke could leave behind at Champmol an impressive assembly of witnesses who would remain in place when he went away. Yet David has travelled perfectly well to your screen. Make a list of what has accompanied him and what has remained in Dijon. Include at least one physical relationship, one religious association and one restriction on access.",
   "#A trial run for the comparative essay",
   "Imagine the two photographs printed at exactly the same height, with neither caption nor frame. Write a plausible claim about the Burgundian court that a reader might make from that double page. Restore the frame to one work and the neighbouring prophets to the other. Where does your claim break first?",
-  "Save the sentence that needed most repair. In week 12 you will encounter another pair of objects whose present surroundings make a beguiling historical argument almost too easy to write."
+  "Save the sentence that needed most repair. Whose view did you assume? Could that person get close enough to see the fold or the change in white? Keep this pair for the Week 12 essay if the answer interests you."
  ],
  [
   "The baby who almost disappears",
@@ -93,7 +93,7 @@ foundations.lessons.push(...[
   "Compare the strict profile with the face of one of the visitors. What changes when the head is cut free of all the competing glances in the bedroom? Follow the contour from forehead to chin. Then follow the line of the shelf behind her to the little inscribed paper. What can a written tribute claim about a person that even the most exact likeness might struggle to establish?",
   "#An audit of the family business",
   "Draw four circles for Giovanni, the Ricci, Ghirlandaio and Giovanna. Add a rectangle for each work, a third for the Visitation and a fourth for the chapel itself. Connect only the relationships your two sources support. Put a verb on each line. “Paid”, “portrayed”, “retained rights” and “identified” are different kinds of claim. Use a dotted line for a possibility.",
-  "Finally add a fifth circle for the person who carried water after a birth. Can you give that person a name? Consider why the art historian who can recover the identity of a woman from a medal may find it much harder to recover the identity of a woman doing something."
+  "Draw a route into the chapel for a person outside this family. Where would you need permission to go further? Leave a gap if the terms you have read cannot tell you. Finally add a fifth circle for the person who carried water after a birth. Can you give that person a name? Consider why the art historian who can recover the identity of a woman from a medal may find it much harder to recover the identity of a woman doing something."
  ],
  [
   "The tender and the verdict",
@@ -118,7 +118,7 @@ foundations.lessons.push(...[
   "#Two incompatible victories",
   "@witnesses",
   "Read the account of the competition down to the disagreement between Ghiberti and Antonio Manetti. Ghiberti’s retrospective account presents an emphatic victory. In the later biography of Brunelleschi the prospect of a joint appointment gives its hero the opportunity to refuse it. Ask what sort of man each story leaves standing at the end.",
-  "Distinguish the date of the event from the date of each account. Manetti was born after the competition. Ghiberti had been there and had a career to explain. Which of those difficulties matters more for the particular question of how the judges voted? Consult the account of the subsequent contract in the course essay. Winning a job and winning every vote are separate propositions.",
+  "Distinguish the date of the event from the date of each account. Manetti was born after the competition. Ghiberti had been there and had a career to explain. Which of those difficulties matters more for the particular question of how the judges voted? Consult the account of the subsequent contract in the course essay. Winning a job and winning every vote are separate propositions. Carry the same distinction into the palace courtyard next week. An account that places an object there may have nothing to say about who first ordered it.",
   "#File two reports",
   "In the first, explain who ought to have won under the criteria you chose. In the second, state what you can establish about the historical decision. Strike out every sentence in the second report that depends entirely on your taste. Then return to the vote you cast at the beginning. Did you change your choice, or did you discover that you had been answering two different questions?"
  ],
@@ -126,12 +126,13 @@ foundations.lessons.push(...[
   "From the pavement to the tomb",
   "Choose a spot from which you think each work would make most sense. Give your position in relation to a feature of the object, such as the brim of a hat or a painted ledge.",
   "#A privilege of the camera",
+  "The David and the Trinity are a worked pair. You can use them, return to Champmol and Margareta from Week 9, or choose another pair in different media. A question about access travels well between these cases.",
   "Start at David’s feet. Locate the head of the defeated Goliath, then follow the sword back to the hand. How far do you have to raise your eyes to meet David’s face? You may find you can take in the whole journey with one small movement. The photographer has already negotiated admission to the building, walked up to the bronze and chosen a place to stop.",
   "@bronze",
   "Read the V&A’s account of the courtyard of the Medici palace. By 1469 the bronze stood high on a column. A passer-by could glimpse it through the entrance. Draw two little plans, one for somebody continuing along the pavement, the other for a guest crossing the courtyard. Give the passer-by just the width of the doorway through which to see the figure. When does the sword become distinguishable from the leg?",
   "Try this with a real doorway and a chair beyond it. Walk past once at your ordinary pace. Then return and stop wherever the outline of the chair is clearest. You have changed the time available to look and the angle from which you can look. Which change could a patron control by choosing where to stand a sculpture?",
   "@davidRecord",
-  "The chronology is awkward. The first secure evidence for the bronze in the palace comes considerably later than some proposed dates of manufacture. Write “visible there by 1469” in your notes. Now try replacing it with “designed for that spot”. Identify the extra evidence the second formulation would require.",
+  "The chronology is awkward. The V&A places the bronze in the palace by 1469, considerably later than some proposed dates of manufacture. Write “visible there by 1469” in your notes. Now try replacing it with “designed for that spot”. Identify the extra evidence the second formulation would require.",
   "#Where the floor meets the wall",
   "%",
   "Masaccio has supplied something the photographer of David was free to choose. Look along the receding edges of the coffers in the barrel vault. Lay a straight edge against two of the lines in turn and extend each towards the central axis. Estimate where they converge. Which pair of knees in the picture lies closest to that level?",
@@ -145,7 +146,8 @@ foundations.lessons.push(...[
   "Vasari’s altar covered the fresco in 1570. For the modern restoration, compare the two accounts above. Santa Maria Novella places the discovery of the skeleton in 1952. Francesca Interguglielmi dates its discovery to 1951 and the return of the upper fresco to 1952. Imagine writing an account with the upper portion visible and the lower register concealed. Which parts of your argument about perspective would survive? Which claims about a visitor’s eventual destination would you have to surrender?",
   "#Build the 1,500-word comparison",
   "Start with one shared problem. A guest in a palace and a worshipper in a church can both stop and look. Who has the power to determine where they stop? Give a provisional answer in 150 words. Devote three passages of about 350 words each to access, height and the direction of a gaze. Bring both works into each passage. Use the remaining 300 words for the strongest objection and the conclusion it forces you to draw.",
-  "A useful objection would reverse the apparent contrast. The gateway can frame a sculpture as strictly as a painting. A fresco can invite movement as a visitor looks from a tomb to a vault. Find the exact point where that reversal ceases to work. Your best sentence may begin there.",
+  "A useful objection would reverse the apparent contrast. The gateway can frame a sculpture as strictly as a painting. A fresco can invite movement as a visitor looks from a tomb to a vault. Try the reversal twice. Keep your passer-by on the pavement for the first attempt. Admit the same person to the courtyard for the second. Which of your conclusions about sculpture depended on an invitation?",
+  "?A reader objects that I have moved the visitor halfway through my paragraph. How can I tell?|Underline every verb that implies movement. Put a small mark beside the first one that takes the visitor through a door. If you have no evidence that the person could enter, you can still compare what would be visible on either side. Explain which conclusion applies to each position.",
   "#Before leaving the term",
   "Return to your first notes on the two Venetian portraits in week 1. Choose a sentence about the person on the other side of the picture. Can you now distinguish an imagined spectator from a documented visitor? Rewrite that sentence and keep both versions. Then set down your independent research question, the object it concerns and one discovery that would make you change your mind."
  ]

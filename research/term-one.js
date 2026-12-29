@@ -111,7 +111,11 @@ foundations.lessons.push(...[
   "Read Quentin Skinner’s chapter summary. Why might the dancers pose a problem of identification? Pay attention to the apparently simple business of identifying the people in the group. Write down one thing costume can tell you and one thing you would need a contemporary text to establish. If the dancers stand for a civic quality, what becomes of your evidence for ordinary life in the streets?",
   "#Turn the chair round",
   "We have been looking from the road towards the gate. Now imagine looking from a seat in the council chamber towards the wall. The officials who helped determine what happened on these roads could see an ordered account of the consequences of rule. Does that make this a picture of congratulation? Turn towards the consequences of bad government in the accompanying essay. A man who needs warning is still capable of getting things badly wrong.",
-  "Write the council member’s defence in three sentences. Make the worker reply using exactly the same three details. Neither speaker may use the word “propaganda”. End in your own voice by identifying the point at which the two accounts cease to disagree about what is visible and begin to disagree about what counts as justice."
+  "Write the council member’s defence in three sentences. Make the worker reply using exactly the same three details. Neither speaker may use the word “propaganda”. End in your own voice by identifying the point at which the two accounts cease to disagree about what is visible and begin to disagree about what counts as justice.",
+  "#What did the Nine actually ask for?",
+  "Set your imaginary councillor aside for a moment. In Dillian Gordon’s discussion of Duccio’s Maestà, find 28 November 1310, on printed page 177. The Nine were pressing for speed and care. Read on to see what they proposed doing about the cost. What would a reduction in the cathedral workforce tell you about the painter’s assistants?",
+  "@contract",
+  "This is a different commission, nearly a generation before Lorenzetti painted the room. It gives us a rare chance to compare the government we have just imagined with one particular request its predecessors made. Keep the date beside your notes. In Week 16 you can put that request beside the terms Duccio agreed with the cathedral authorities in 1308."
  ],
  [
   "A catastrophe in search of a picture",
@@ -138,7 +142,10 @@ foundations.lessons.push(...[
   "Open Giottino’s Lamentation from San Remigio in Florence. Find the two small kneeling women at the left and the hands above them. Compare the size of their heads with those of the holy figures. Then study the different ways the mourners attend to Christ. Could you make a case for a return to hierarchy and for exceptionally acute observation of grief using the very same panel?",
   "This is a deliberately awkward comparison. You have changed city and subject. A Lamentation comes with reasons for weeping built into the commission. In your notes, separate what the picture can contribute to a history of picturing grief from what it can contribute to a history of the plague.",
   "#Design the test you actually need",
-  "Read the Sienese testimony below. Identify an action the writer describes and a mental state you are tempted to infer. Between that action and an altarpiece lie decisions about money, patrons, workshops and subjects. Choose one link and name the document that could establish it.",
+  "Read the two versions of the Sienese account. On Brown’s page draw a line between the estimate for the city and the words attributed directly to Agnolo. In the Naples extract find the numeral 5 beside his name. How many witnesses have you heard?",
+  "@plague",
+  "@chronicle",
+  "Identify an action the writer describes and a mental state you are tempted to infer. Between that action and an altarpiece lie decisions about money, patrons, workshops and subjects. Choose one link and name the document that could establish it.",
   "Finish by specifying a small group of pictures you would seek on either side of 1348. Decide in advance how to treat an uncertain date spanning the epidemic. Say what result would weaken your preferred account. Keep this paragraph with your choice of research object. You have just written the beginnings of a research method."
  ]
 ])

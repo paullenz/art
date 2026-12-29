@@ -31,6 +31,13 @@ def check(browser, width):
         if n%6==0: print(width,"checking week",n,flush=True)
         page.evaluate('n=>location.hash="course/"+n',n)
         page.wait_for_function('n=>document.querySelector("main h1")?.textContent===syllabus[n-1].title',arg=n)
+        if n in [7,8,12,16]:
+            html=one('main').text_content()
+            assert 'undefined' not in html
+            for phrase in {7:['28 November 1310','1308'],8:['numeral 5','Brown'],12:['an invitation','Champmol'],16:['Siena in June','1310','two links']}[n]:
+                assert phrase in html,(n,phrase)
+            for part in {7:['maesta-predella-panels','#course/16'],8:['XVII_2.htm','death_toll.php','#course/16'],12:['donatellos-david','masaccios-holy-trinity'],16:['#course/7','#course/8','PMC2630035','duccio-the-annunciation']}[n]:
+                assert one('main a[href*="'+part+'"]').count(),(n,part)
         route = one('.portfolioRoute')
         assert 'undefined' not in route.inner_text()
         if n not in due:
@@ -53,6 +60,8 @@ def check(browser, width):
             text=one('#markPreview').input_value()
             assert str(weights[due.index(n)])+'% of the portfolio' in text
             assert 'Synthetic essay '+str(n) in text
+            if n==12: assert 'attested display' in text
+            if n==16: assert 'one independent source' in text and 'Agnolo' in text
             assert not any(x in text for x in ['Weekly text','Private project note','undefined'])
             assert page.evaluate('n=>syllabus[n-1].question',n) not in text
             assert ('See timed response' if n==23 else 'See the works identified') in text

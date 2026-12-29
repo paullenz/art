@@ -46,6 +46,7 @@ function accessNote(n){
   9:'For a second view of the well without the film, use the Chartreuse link under the sculpture. Check the height of the figures relative to a visitor before comparing them with the scale of Margareta’s portrait.',
   11:'If the discussion of the trial panels is inaccessible, use the Opera del Duomo entry for the commission. Work out the positions of the two knives from the photographs. The later door cannot tell us how the judges reached their decision.',
   12:'The Art Bulletin link may show only a citation. For the altar and skeleton use Santa Maria Novella’s account. For the bronze use the V&A text. Distinguish an interpretation you can check there from one you know only by its title.',
+  16:'If the Naples extract fails, use Brown for the attributed words and Cohn for the limits of the burial records. Leave the omitted passage open. If Gordon’s catalogue fails, use the chronicler route, or a cited edition of the agreement you can consult. A museum caption alone cannot establish the payment clause.',
   15:'If the Prado PDF is unavailable, Kemperdick’s CODART entry identifies the guild and explains the painted shrine. The American Friends of the Prado trace the panel’s journey. Neither source reproduces the infrared evidence. Cite the technical study as reported in the course if you have not examined its figures.',
   21:'For a text-only essay, compare Gibson, pp. 16–18, with Silva Maroto, Prado catalogue no. 46, on the horizon and the two fountains. Alternatively pair Gibson with a passage you can locate in Falkenburg’s film. Either route can earn full credit. A summary of the 2022 essay is a separate source.',
   23:'If the films are unavailable, compare the account of the hearing linked under Veronese with the Web Gallery of Art view of San Giorgio. Mark where you change from reporting a witness’s words to describing a space.'
@@ -68,8 +69,8 @@ const key='history-of-looking.course.v1'
 const titles=['Looking, belief and the city','Objects in motion, arguments in paint']
 const assessment=[
 [6,'Close looking','750 words',10,'Where does a Madonna’s weight rest? Argue from three details in one picture. Distinguish the represented body, its support and the real panel.'],
-[12,'Comparative essay','1,500 words',15,'How do two works place a spectator? Compare works from different media. Explain the consequences of an original site and address one rival reading.'],
-[16,'Source commentary','1,500 words',15,'Use the plague testimony in week 8 or the commissioning evidence in week 7. Who is speaking, with what interests and at what distance from events? Check the account against one object and one independent source.'],
+[12,'Comparative essay','1,500 words',15,'How do two works in different media place a spectator? Compare what a particular viewer could see at each site. Distinguish an attested display from a proposed original setting. Test a rival reading and say where your comparison holds.'],
+[16,'Source commentary','1,500 words',15,'Choose Duccio’s agreement of 9 October 1308 (Week 7 route) or Agnolo’s plague account (Week 8 route). Who is speaking, with what interests and at what distance from events? Test a specific claim against one object and one independent source. Identify the edition or intermediary you used and explain what the second source changes.'],
 [21,'Historiography','2,500 words',20,'Do two readings of Bosch actually contradict one another? Identify the question each scholar asks, compare the evidence and test both against the same detail. Consult the arguments in full where available. Distinguish an author’s words from a reviewer’s summary.'],
 [23,'Timed visual analysis','90 minutes',15,'Choose a work you have not studied from the wider collection. Cover the caption. Spend 15 minutes recording observations, 55 building an argument and 20 challenging it. Reveal the catalogue afterwards. Assess the reasoning even if the attribution was wrong.'],
 [24,'Independent research','5,000 words',25,'Choose one object by week 8. Frame a question by week 12. Gather an object record, primary evidence and two conflicting scholarly accounts by week 16. Draft by week 21. Revise in response to the strongest objection. Explain the limits of studying a reproduction if you cannot visit.']
@@ -82,7 +83,7 @@ const portfolioPrompts=[
  "Note what the photograph lets you see from above. Before using a step as evidence, ask whether someone standing below could see its upper face.",
  "Carry one observation about gold into the Madonna essay. What could a moving spectator see that your photograph holds still?",
  "Read the essay without the adjectives. Can someone still find the three details and explain which surface carries which weight?",
- "Keep the imagined worker’s objection for Week 16. Label the words you supplied yourself before you set them beside surviving testimony.",
+ "Keep the Nine’s 1310 request with the Week 16 material. Can you locate a decision in the record that your imagined councillor would have found awkward?",
  "Keep a date that puts pressure on a causal argument. In the source commentary, explain how much would change if that date moved by a decade.",
  "Choose a pair in different media now. For each, draw the route by which a visitor might come close enough to see your chosen detail.",
  "Use the network to check one noun in your comparison. Have you called the patron a spectator without establishing who had access?",
@@ -487,7 +488,8 @@ function board(){
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
  ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
  <h3>Reviewing your work</h3><p>Allocate 30 marks to precise visual evidence, 25 to the strength of the argument, 20 to critical use of appropriate sources, 15 to engaging a serious alternative and 10 to clarity and attribution. In the timed paper use the 20 source marks for identifying what would need checking and why.</p>
- <p>Give credit for making a serious rival case under the alternative reading. Under argument, identify the sentence that explains why one account works better, where each applies or why a choice remains open. Listing two possibilities earns no extra credit for deciding between them. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p></details>
+ <p>Give credit for making a serious rival case under the alternative reading. Under argument, identify the sentence that explains why one account works better, where each applies or why a choice remains open. Listing two possibilities earns no extra credit for deciding between them. Choose the weakest paragraph and rewrite it. A strong answer makes a claim another viewer could dispute, locates the relevant evidence and explains what could change the conclusion.</p>
+ <p>In Week 12, give credit for showing how a viewer’s position changes the comparison. A well-placed doubt about access can make a stronger case than a confident account of a visit. In Week 16, follow the evidence back to its makers. Award source marks for explaining the independence and limits of the records, and argument marks for the use made of them.</p></details>
  <p class="fieldBack"><a href="#course/giotto">Year One debate · Giotto and the banker →</a></p>
  <p class="fieldBack"><a href="#course/perspective">Year One debate · Brunelleschi and the mirror →</a></p>
  ${seminars.links()}
@@ -552,6 +554,7 @@ function week(n){
  <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
  <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
  ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
+ ${[7,8,16].includes(n)?`<p class="hint">${n===16?'<a href="#course/7">Week 7 · the Nine</a> · <a href="#course/8">Week 8 · Agnolo</a>':'<a href="#course/16">Week 16 commentary · '+(n===7?'Duccio’s agreement and the Nine':'Agnolo and the burial records')+'</a>'}</p>`:''}
  ${n===1?`<p>Read “An elbow at the window” and “The collector receives a visitor” in particular. The two painters have made very different uses of a sleeve. What is each able to tell you about the space beyond the frame? Give one reason to distrust the answer you have just given.</p>`:''}
  ${[2,10].includes(n)?'<p><a href="#course/giotto">Research seminar · What did the banker buy? →</a></p>':''}
  ${[11,12].includes(n)?'<p><a href="#course/perspective">Research seminar · The hole in the evidence →</a></p>':''}
