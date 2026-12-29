@@ -51,6 +51,9 @@ def check(browser, width):
                     field.fill('Private project note '+str(i))
                 if i<=n:
                     assert field.input_value()=='Private project note '+str(i)
+        if n==23:
+            assert 'Finish and lock your timed answer' in one('main').inner_text()
+            assert 'Complete this longer task in your own time' not in one('main').inner_text()
         if n in due:
             one('.handin summary').click()
             one('#draft').fill('Weekly text')
@@ -62,6 +65,10 @@ def check(browser, width):
             assert 'Synthetic essay '+str(n) in text
             if n==12: assert 'attested display' in text
             if n==16: assert 'one independent source' in text and 'Agnolo' in text
+            for phrase in {21:['Silva Maroto','printed page','passage by time'],
+                           23:['three precise details','rival reading','catalogue','Attribution is optional'],
+                           24:['strongest objection','changed your mind','where to find it']}.get(n,[]):
+                assert phrase in text,(n,phrase)
             assert not any(x in text for x in ['Weekly text','Private project note','undefined'])
             assert page.evaluate('n=>syllabus[n-1].question',n) not in text
             assert ('See timed response' if n==23 else 'See the works identified') in text

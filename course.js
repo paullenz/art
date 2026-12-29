@@ -71,9 +71,9 @@ const assessment=[
 [6,'Close looking','750 words',10,'Where does a Madonna’s weight rest? Argue from three details in one picture. Distinguish the represented body, its support and the real panel.'],
 [12,'Comparative essay','1,500 words',15,'How do two works in different media place a spectator? Compare what a particular viewer could see at each site. Distinguish an attested display from a proposed original setting. Test a rival reading and say where your comparison holds.'],
 [16,'Source commentary','1,500 words',15,'Choose Duccio’s agreement of 9 October 1308 (Week 7 route) or Agnolo’s plague account (Week 8 route). Who is speaking, with what interests and at what distance from events? Test a specific claim against one object and one independent source. Identify the edition or intermediary you used and explain what the second source changes.'],
-[21,'Historiography','2,500 words',20,'Do two readings of Bosch actually contradict one another? Identify the question each scholar asks, compare the evidence and test both against the same detail. Consult the arguments in full where available. Distinguish an author’s words from a reviewer’s summary.'],
-[23,'Timed visual analysis','90 minutes',15,'Choose a work you have not studied from the wider collection. Cover the caption. Spend 15 minutes recording observations, 55 building an argument and 20 challenging it. Reveal the catalogue afterwards. Assess the reasoning even if the attribution was wrong.'],
-[24,'Independent research','5,000 words',25,'Choose one object by week 8. Frame a question by week 12. Gather an object record, primary evidence and two conflicting scholarly accounts by week 16. Draft by week 21. Revise in response to the strongest objection. Explain the limits of studying a reproduction if you cannot visit.']
+[21,'Historiography','2,500 words',20,'Do two readings of Bosch actually contradict one another? Identify the question each scholar asks, compare the evidence and test both against the same detail. Gibson and Silva Maroto can earn full credit. Cite the printed page and the catalogue entry with its paragraph. If you pair Gibson with the film instead, locate the passage by time. Consult the arguments in full where available. Distinguish an author’s words from a reviewer’s summary.'],
+[23,'Timed visual analysis','90 minutes',15,'Choose an unfamiliar work in the timed paper. Spend 15 minutes locating three precise details, 55 building an argument and 20 testing a rival reading. Say what you would check in the catalogue and how it might change your case. The caption appears after you finish. Attribution is optional.'],
+[24,'Independent research','5,000 words',25,'Choose one object by week 8. Frame a question by week 12. Gather an object record, primary evidence and two conflicting scholarly accounts by week 16. Draft by week 21. Revise in response to the strongest objection. End with a separate paragraph identifying the evidence that changed your mind most and where to find it. Explain the limits of studying a reproduction if you cannot visit.']
 ]
 // Each prompt revisits existing work. The next deadline comes from the portfolio itself.
 const portfolioPrompts=[
@@ -566,7 +566,7 @@ function week(n){
  ${methods(n)}${academicPractice.reading(n)}
  <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
  ${portfolioLink(n)}
- ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
+ ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">${n===23?'Finish and lock your timed answer before consulting the catalogue. Keep the weekly exercise separate.':'Complete this longer task in your own time.'} Use the marking guide on the course overview.</p></div>`:''}
  ${n>=8&&n<=24?'<details class="courseBox" id="projectPlan"></details>':''}
  ${n===23?assessmentTools.examPanel:''}
  ${input('draft','Your response')}
