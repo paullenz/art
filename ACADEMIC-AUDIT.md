@@ -1285,3 +1285,8 @@ Local and public Chromium checks at 320 and 1280 px covered all eleven readings,
 AR29 remains open. No new source checks counted. Keep the earlier issues on Falkenburg film timings, Budapest pagination, access limits and the wording of Gentile’s journey in a51 for evidence follow-up. Andrea della Robbia’s June 1524 revocation date still requires manuscript verification. Continue to defer expansion.
 
 Next light editing route, 26,052 words across three groups. Read t23, a28, t24 for Rome, then a63, t25, a29, a30, a31, t26 for the move to Venice, then a32, a33, a34 for Lotto, Tintoretto and Veronese. Treat prior Bellini material as context only.
+
+
+## 29 December 2026 · AR29-D correction
+
+The live read-through caught two local repetitions introduced by the light pass. Commit [`3d2e27fc1ed3`](https://github.com/paullenz/art/commit/3d2e27fc1ed3e8c1ddb49feb0bcc131f1b13ee63) replaces them without changing claims, citations, exercises, images or word totals. AR29 source-check counts remain unchanged.

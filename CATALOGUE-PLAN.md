@@ -1,8 +1,9 @@
 # Artist catalogue\n
 
-## ACTIVE CLAIM · cron-light-20261229-154955-UTC-correction · 2026-12-29T15:56:20Z · base 2acef69887d373a08d0cc3826a8777111d4eb8e1
+## AR29-D correction · 29 December 2026
 
-Correction pass on the just-published AR29-D route: remove one duplicated phrase found in the live Antonello reading while preserving the intended evidence; then re-stage the affected chapter bundle, verify the reader mapping and release the claim.
+A live read-through found a duplicated phrase in the Antonello passage and a nearby repeated qualifier in the Giorgione passage. The correction publication [`3d2e27fc1ed3`](https://github.com/paullenz/art/commit/3d2e27fc1ed3e8c1ddb49feb0bcc131f1b13ee63) replaces those two sentences only, preserving the evidence and all counts. It releases the correction claim. The final route remains 25,707 words reviewed, 38 light edits and net +50 words; the correction is wording-only within that pass. The next continuation point remains after a34: preselect a82, a74, a68 and a61, then a81/a73 only if still unread.
+
 
 ## AR29-D · Rome to Venice light stylistic editing · 29 December 2026
 
