@@ -3,7 +3,7 @@
 'use strict'
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const cp=require('node:child_process')
-const guideNames='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing women-workshop q15-gaspar-vaz gaspar-vaz-studies'.split(' ')
+const guideNames='early-italy gallery-routes bruges florence italy workshops scale succession sites arras miniatures limning iberia workshops-iberia buildings women-publishing women-workshop q15-gaspar-vaz gaspar-vaz-studies q15-michelozzo michelozzo-studies'.split(' ')
 const manifest=()=>JSON.parse(fs.readFileSync('tools/reading-sources.json','utf8'))
 function editorial(generated=false){
  const scripts=manifest()
@@ -40,8 +40,22 @@ const count=c=>read(c,`(()=>{
  const a=snapshot(canonical),b=snapshot(built)
  for(const k of Object.keys(a))assert.deepEqual(b[k],a[k],k)
  const inv=count(built);assert.deepEqual(inv,count(canonical))
- assert.equal(inv.artists,104);assert.equal(inv.views,346);assert.equal(inv.embedded,336);assert.equal(inv.sitewide,477);assert.equal(inv.studies,262);assert.equal(inv.edges,166);assert.equal(inv.reviewed,166)
+ assert.equal(inv.artists,105);assert.equal(inv.views,348);assert.equal(inv.embedded,336);assert.equal(inv.sitewide,479);assert.equal(inv.studies,264);assert.equal(inv.edges,170);assert.equal(inv.reviewed,170)
  assert.ok(inv.newBiography>=2000)
+ const mi=read(built,`({
+  words:essays.a171.lines.filter(x=>!/^([!#^%~])/.test(x)).join(' ').trim().split(/\\s+/).length,
+  refs:new Set(essays.a171.refs.map(k=>library.sources[k][1])).size,
+  ties:[...ConnectionPaths.reviewed.values()].filter(x=>x.from==='a171').map(x=>x.status).sort(),
+  links:A[171].keys.map(k=>[k,W[k].external,!!W[k].path,W[k].rights,guidedWorks[k].pair,figure(k)])
+ })`)
+ assert.ok(mi.words>=2000);assert.equal(mi.refs,12)
+ assert.deepEqual(mi.ties,['documented','documented','observed','observed'])
+ assert.deepEqual(mi.links.map(row=>row[4]),['11_1','7_6'])
+ for(const [id,external,path,url,,figure] of mi.links){
+  assert.ok(external&&!path&&!figure.includes('<img')&&figure.includes(url))
+  assert.ok(fs.readFileSync('rights/gallery.tsv','utf8').includes(id+'\t'+url+'\t'))
+ }
+ console.log('Michelozzo chapter words',mi.words)
  const checks=read(built,`(()=>{
  const ids=['170_1','170_2','170_3'],rows=[...ConnectionPaths.reviewed.values()],links=rows.map(e=>e.id)
  const missing=rows.flatMap(e=>e.sources.filter(k=>!k))
