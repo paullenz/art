@@ -275,4 +275,77 @@
  revise("a29","a31",{"type":"An early collector’s testimony","text":"A Venetian visitor credited more than one artist with The Three Philosophers. How far can we follow his account when looking at the surface?"})
  revise("a30","a33",{"type":"A very short apprenticeship?","text":"Compare Titian’s Assumption with Tintoretto’s Miracle of the Slave. Could the younger painter have studied the public example without working as an apprentice?"})
  revise("a31","a33",{"type":"A crowd witnesses a miracle","text":"Follow Christ’s pointing hand in Sebastiano’s Raising of Lazarus and the gestures of the onlookers in Tintoretto’s Miracle of the Slave. Who understands the event first?"})
+ Object.assign(library.sources,{
+  "edMet435580": [
+    "Met · Christ Crowned with Thorns (32.100.82) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/435580"
+  ],
+  "edMet435851": [
+    "Met · The Meditation on the Passion (11.118) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/435851"
+  ],
+  "edMet435581": [
+    "Met · Portrait of a Young Man (14.40.645) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/435581"
+  ],
+  "edMet338399": [
+    "Met · Studies of a Seated Youth in Armor (54.119) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/338399"
+  ],
+  "edMet467594": [
+    "Met · Virgin and Child (33.23) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/467594"
+  ],
+  "edMet470304": [
+    "Met · Annunciation Triptych (Merode Altarpiece) (56.70a–c) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/470304"
+  ],
+  "edMet436892": [
+    "Met · Madonna and Child (49.7.10) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/436892"
+  ],
+  "edMet436101": [
+    "Met · The Rest on the Flight into Egypt (49.7.21) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/436101"
+  ],
+  "edMet336222": [
+    "Met · Adam and Eve (19.73.1) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/336222"
+  ],
+  "edMet435641": [
+    "Met · Madonna and Child (08.183.1) · object data only (JSON)",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/435641"
+  ]
+})
+ revise("a129","a127",{"type":"Between paper and loom","text":"What survives of a design when the column changes position and the king still has to kneel? Compare the two Met records before assigning a hand to either object."})
+ revise("a66","a43",{"type":"One altarpiece, different responsibilities","text":"Jakob Heller’s Frankfurt altarpiece brought work by both artists into one ensemble. A shared destination does not demonstrate an apprenticeship or a shared workshop."})
+ revise("a66","a65",{"type":"A saint in armour","text":"Compare the space allotted to Saint Maurice in Grünewald’s panel and in the painting the Met gives to Cranach and his workshop."})
+ revise("a66","a21",{"type":"Finding a creature","text":"Look for the moment when a contour resolves into an animal. Compare the branches of The Owls’ Nest with the attack at Isenheim."})
+ revise("a144","a140",{"type":"An abbot and an order","text":"Compare one abbot in the painted Visitation with the ranks of Dominicans on Holbein’s shutters. How do we know where each figure belongs?"})
+ revise("a49","a136",{"type":"Making a second version","text":"In Bruges, what could be carried from one painting into another? Compare the outlines with those that a printer could repeat by inking a block again."})
+ // Supplemental Met object metadata. Preserve the order of existing numbered references.
+ for (const [chapter,keys] of Object.entries({
+  "a142": [
+    "edMet467594"
+  ],
+  "a47": [
+    "edMet470304"
+  ],
+  "a55": [
+    "edMet436892"
+  ],
+  "a18": [
+    "edMet435641",
+    "edMet336222"
+  ],
+  "a63": [
+    "edMet435581",
+    "edMet435580"
+  ],
+  "a64": [
+    "edMet435851",
+    "edMet338399",
+    "edMet436101"
+  ]
+})) library.chapters[chapter].refs.push(...keys)
 })()
