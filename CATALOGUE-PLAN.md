@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · AR29-A/B Florence · manual f8c64aeb-4e62-4558-95d0-6817dce28976 · UTC start 2026-12-29T11:22:56Z · base 1a27b3c9f5dfaee5cfc33a8f94313820b15f1b3e
+
 ## Q15f · The Della Robbia workshop and the credit behind a bronze · 29 December 2026
 
 **Next free block · AR29-A and B, as specified below.** Finish the Florence handover here. Keep BIG29 and further expansion deferred. R1–R6 and ED29 remain closed. Work within Western Europe 1250–1600. Preserved the two concurrent planning commits bba49ac and 54aa17e, each confined to the plans. No second development claim.
