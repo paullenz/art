@@ -1,5 +1,9 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · manual light-voice-20261229-142009-UTC · 2026-12-29T14:20:09Z · base 91fa47e261f332dd578d2ed670b49dfddb2c78b8
+
+AR29-D light stylistic editing, user-approved: first review t19, a61, a18 and the Bellini/shared route; then t1, t16, t21, a64, a83 and related chapters if time permits. Aim for 25,000–30,000 words read, not rewritten; preserve all useful detail, leave ambiguous or fluent passages alone; no target for shortening. Three resumable groups. No expansion.
+
 ## AR29-D · Northern Renaissance and spatial techniques · 29 December 2026
 
 Manual run voice-20261229-134729-UTC began at 13:47:29 UTC; claim ed609390 taken against e6290a1 after the preceding manual release. [Northern stage](https://github.com/paullenz/art/commit/5ecfc3badca821328a624c7911c422b61e5eef69), [second stage](https://github.com/paullenz/art/commit/bd50d0efad1b781085a99c7aea1868e54875dad5), [activation](https://github.com/paullenz/art/commit/d5c80cfbab23aabffff813a067cd09d6d95e4d03). 
