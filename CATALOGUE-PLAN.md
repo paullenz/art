@@ -1,10 +1,18 @@
 # Artist catalogue
 
-## ACTIVE · AR29 · manual-20261229T202219Z · started 2026-12-29T20:22:19Z on 56b3d8a
+## AR29 · Packages 6 and 7 · 29 December 2026 · released
 
-Paul requests two packages, 6 and 7. Next four unfinished are 6–9. Preserve the sequence and carry remaining work forward. No expansion.
+Manual run manual-20261229T202219Z, UTC start 2026-12-29T20:22:19Z. Expected-head claim 5096c3c from 56b3d8a, released here. Previous scheduled run 28860c14 started 19:47:25 UK and recorded complete 20:12:32. No overlap. Continue planning the next four unfinished packages or all remaining. Paul requested two in this block, from the initial 6–9 group.
 
-Packages 6 and 7 locally verified. Combined asset staged under research/viewers-methods-29.js?v=7. Check staged Pages bytes before switching index.html, then verify all six weeks and release. Next is Package 8.
+**Completed.** [Package 6 checkpoint](https://github.com/paullenz/art/commit/c496a13770889f77e0dc645f852c997e4930d502) · [combined stage](https://github.com/paullenz/art/commit/8693218212e8f1fdfe3d40b3c1037168105a82ef) · [activation](https://github.com/paullenz/art/commit/f74c8ba0017b8a58e253acdfd419e97a85ec7170) · [academic audit](ACADEMIC-AUDIT.md). Weeks 10 → 11 → 13 → 14 → 19 connect Toledo appraisal, Florentine civic oversight, Bruges hospital labour, court ownership and domestic circulation from a convent. Week 14 separates a visitor’s response from a painted gesture. Weeks 11, 14 and 21 compare named arguments about the angels, witness and visitor, and the scale and continuity of Bosch’s garden. Three internal synthetic trials with names withheld. No change to authorship, assignments or marks.
+
+**Scope.** Added 779 + 667 = 1,446 instructional words in seminar paragraphs including folded replies, counted once by whitespace at both widths. No rewritten or cut reading prose. The established 1250–1600 reading arrays remain at 415,525 (+0). 107 artists, 277 guided studies, ten portrait studies, 361 catalogue views including 343 embeds and 18 source-only. No new images, rights or routes. No new finding or verdict. Keep F001–F003, original Toledo protocol date, Falkenburg timings and Budapest pagination open. Preserve useful questions, varying endings and material qualifications. No repeat of the voice sweep or 500 claims.
+
+**Verification.** Pages runs 52607425587 and 52607742377 succeeded. Verified the combined script against the staged bytes before activation, then checked the live index byte for byte. Local and live Chromium at 320 and 1280 px opened all eight panels, three replies, six weeks and 13 destinations, including two comparisons. No script errors or overflow. Noindex retained. Image and font requests excluded. Nine of eleven source URLs returned 200. The Opera and Smarthistory returned 403 to automated requests. The Opera description and the indexed transcript were readable. Treat these as access limits.
+
+**P5-OG delivery repair** · [76d962f](https://github.com/paullenz/art/commit/76d962fb2f0fb91e79798d1fb06f9b3785616a3d). A live loading check found that Package 5 omitted records/study-595838b9d5dc7344.json (404 on main and Pages). The previous homepage check missed this. Restored exactly the tested file, SHA-256 prefix matches the reader filename. Only 2_10 differs from study-80310f95b8118150.json. The +25 guided words and +7 biography words are already included in the previous +32. No double counting. Pages run 52608170906 succeeded at 20:35:12 UK. Live file matched byte for byte. At both widths locally and live all 18 studies rendered with the expected opening, complete paragraph arrays and no overflow or script errors.
+
+**Next** · Package 8, then 9 and 10. Start a 24-week source table at Week 1 (30_4 and 32_7, a30 and a32, linked studies and source seminar). Test what can be reconstructed without payment. Revisit direct access to the Opera reverse record and Smarthistory transcript in Week 11. Count access gaps separately from missing author, edition, translator and passage details. Freeze after Package 8 for the separate 100-claim sample. Keep expansion and BIG29 deferred through the recommendation to Paul.
 
 ## AR29 · Package 5 published · 29 December 2026 · released
 
