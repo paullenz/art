@@ -1,5 +1,9 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · AR29 manual c9015faf-3502-4e15-b96a-4f352d2f46bd · 2026-12-29T11:39:00Z · base d3f874fd4c8a263856f2b30385e7441f513b29b3
+
+Expanded runs aim for 50 checks and a third 25 if feasible. Preselection before verification · 026–050 northern objects 47_1, 47_2, 48_1, 49_1, 139_1. 051–075 biographies Cimabue, Duccio, Giotto, Fra Angelico, Piero della Francesca. 076–100 biographies Jan van Eyck, Rogier, Petrus Christus, Gerard David, Massys. Each page three general and two targeted.
+
 ## AR29-A/B · Florence pilot · 29 December 2026
 
 Manual f8c64aeb-4e62-4558-95d0-6817dce28976 began 11:22:56 UTC at 1a27b3c. Claim 5d7b890 released with this entry. The scheduler marked the previous 10:45 run failed at 11:10:51, yet the 11:19:30 handover and preceding deployment on main show publication. Cause unknown. No content replay. The scheduler now calls for an early checkpoint and a precautionary 25-minute handover window. Keep overlap protection.
