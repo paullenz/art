@@ -1,3 +1,7 @@
+## ACTIVE · AR29 · Package 8 · manual-20261229T234651Z
+
+UTC start: 2026-12-29T23:46:51Z. Expected main head: c62d528bb5751492a477eff950f842373da9610c. This run follows the corrected audit method, beginning with Week 14 and the three required readings (a13, a20, a19), paired objects 13_1 and 20_2, and the Week 14 seminar/exercise. It will record exact passages, source identity/locators, access and learner-reconstructable alternatives; Package 8 remains partial until all 24 weeks are checked. Package 9 and BIG29 remain deferred. Save a verified checkpoint and exact continuation route before release.
+
 ## AR29 · Audit correction takes priority · 29 December 2026
 
 **Next work is Package 8.** This overrides earlier BIG29 continuation and completion notices below. [Read the revised method](AUDIT-METHOD.md) before selecting work. Keep the two published packages. Defer Andrea della Robbia and further expansion until a fresh Package 10 decision is recorded in both plans. Preserve the existing coordination and rights rules.
