@@ -62,8 +62,8 @@ extend(62,{
  ],
  "vLeeds": ["Leeds · National Exhibition of Works of Art, official catalogue (1868), p. 16, no. 75 · scan (PDF, 20 MB)", "https://upload.wikimedia.org/wikipedia/commons/0/0b/National_Exhibition_of_Works_of_Art%2C_at_Leeds%2C_1868_-_official_catalogue_%28IA_nationalexhibiti00nati_0%29.pdf#page=28"],
  "vLayard": [
-  "Tatiana Sizonenko · Artists as Agents, 2013, discussion of Layard’s catalogue and the Leeds exhibition, pp. 10–11",
-  "https://escholarship.org/uc/item/41f3k4p0"
+  "Austen Henry Layard · Handbook of Painting, The Italian Schools, 5th edition (1887), part I, pp. 304–305 · the owner’s reading of the inscription (PDF, 38 MB)",
+  "https://upload.wikimedia.org/wikipedia/commons/0/00/Handbook_of_painting._The_Italian_schools._Based_on_the_handbook_of_Kugler_%28IA_handbookofpainti01east%29.pdf#page=538"
  ],
  "vTransfer": [
   "Jill Dunkerton · National Gallery Technical Bulletin 31, note 20 on NG3099 and Molteni",
@@ -80,7 +80,7 @@ The two dark rectangles to either side of the hanging invite us to read. The Nat
 ^cat62_0
 In 1865 Austen Henry Layard acquired the painting. The seller’s story took it back a little further. His father had apparently obtained it in settlement of a debt. By the time the portrait went on show at Leeds in 1868 it had been restored. Find number 75 in the exhibition catalogue. The little marks in the lender’s column repeat Layard’s name from the line above. Inside the quotation below the title, a different set of marks interrupts the Latin. The dots leave gaps in the transcription. They cannot tell us how much paint was missing.
 ^vLeeds
-As Tatiana Sizonenko shows, Layard took a particular interest in the inscription as evidence of a sitting. The Leeds catalogue lets us check what a visitor could read in print. Whether the sultan actually sat for Gentile is a separate question.
+On page 304 of his handbook Layard tells us that the sultan “actually sat for it”. Look back a few words. His authority for this is the inscription. On the next page he judges the likeness by looking at the painted head. How could the owner of the picture have tested that judgement? We can check what visitors to Leeds were able to read in print. Whether the sultan sat for Gentile remains a separate question.
 ^vLayard
 ^cat62_0
 The National Gallery catalogues the work as Gentile’s and gives the date 1480. A conservation specialist writing in the same institution’s Technical Bulletin uses the more cautious formula of attribution and treats Giuseppe Molteni’s involvement in the restoration as probable. The paint has been transferred from wood to canvas and parts of the picture were repainted in the nineteenth century. The two descriptions tell us how much can depend on the question being put to a picture. For the distribution of honours between a person, an inscription and a display of riches we still have an exceptionally articulate witness. For the last touches of a portrait painter working in front of a living face, we have a difficult one.
@@ -171,8 +171,8 @@ extend(18,{
   "https://upload.wikimedia.org/wikipedia/commons/0/07/Isabella_d%27Este%2C_marchioness_of_Mantua%2C_1474-1539_-_a_study_of_the_renaissance_%28IA_cu31924082155171%29.pdf#page=401"
  ],
  "vMantua": [
-  "Archivio di Stato di Mantova · Leonardo da Vinci nei documenti dell’Archivio di Stato di Mantova, Il «Cristo giovinetto», May and October 1504",
-  "https://archiviodistatomantova.cultura.gov.it/fileadmin/risorse/Pubblicazioni/Leonardo_Archivio_di_Stato.pdf#page=92"
+  "Ettore Verga · Regesti vinciani, Raccolta Vinciana II (1906), pp. 51 and 53, nos. 74–75 and 81 · Isabella’s requests and Tovaglia’s reply, May and October 1504 (Italian summaries and extracts, PDF, 15 MB)",
+  "https://upload.wikimedia.org/wikipedia/commons/b/b3/Raccolta_vinciana_%28IA_gri_33125001111299%29.pdf#page=133"
  ]
 },`#The measurements that never arrived in time
 By the first day of 1506 Giovanni Bellini had apparently cleared the most formidable obstacle between himself and a painting for Isabella d’Este. He had agreed to do it. Now somebody had to measure the space.
