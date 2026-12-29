@@ -4,6 +4,8 @@
 
 AR29-D light stylistic editing, user-approved: first review t19, a61, a18 and the Bellini/shared route; then t1, t16, t21, a64, a83 and related chapters if time permits. Aim for 25,000–30,000 words read, not rewritten; preserve all useful detail, leave ambiguous or fluent passages alone; no target for shortening. Three resumable groups. No expansion.
 
+**Checkpoint · light stylistic pass prepared and locally verified.** Read 28,287 words across 12 readings (11 edited, study-a16 read and retained unchanged). 100 paragraphs comprising 7,562 original words → 7,334 revised, net −228. Kept 210 in-text citation markers, 185 bibliography counts, 30 image and 19 comparison markers, all headers and the interactive directive on these routes. Source/public parity check caught four previously published a12/a13 paragraphs not staged in library.js; restored their exact published wording in that source without changing northern public readings. All 146 chapter arrays matched the expected published text plus only this block’s revisions. Local phone/desktop tests passed for all 12 readings, two guided works, seven comparisons, and Weeks 16, 18 and 19. Sources/generated assets staged; public edition still 421,733 until safe activation.
+
 ## AR29-D · Northern Renaissance and spatial techniques · 29 December 2026
 
 Manual run voice-20261229-134729-UTC began at 13:47:29 UTC; claim ed609390 taken against e6290a1 after the preceding manual release. [Northern stage](https://github.com/paullenz/art/commit/5ecfc3badca821328a624c7911c422b61e5eef69), [second stage](https://github.com/paullenz/art/commit/bd50d0efad1b781085a99c7aea1868e54875dad5), [activation](https://github.com/paullenz/art/commit/d5c80cfbab23aabffff813a067cd09d6d95e4d03). 
