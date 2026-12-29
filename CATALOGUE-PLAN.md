@@ -1,8 +1,16 @@
 # Artist catalogue\n
 
-## ACTIVE · AR29 Package 3 · 903e4a91-ef48-8332-a599-7fd5add1ca02
+## AR29 · Packages 2 and 3 · 29 December 2026 · released
 
-Started 2026-12-29T18:44:58.892925Z on a992f9cb16b4ac8a7af78a4e455b5e4a37f0e237. Package 2 complete. Checking research leads F001–F003. Skip overlapping development.
+Run 903e4a91-ef48-8332-a599-7fd5add1ca02 started 2026-12-29T18:44:58.892925Z on a992f9c. [Course checkpoint](https://github.com/paullenz/art/commit/aa9340fb641494d359ea01d0dfbc01b3a9773885) · [research decisions](https://github.com/paullenz/art/commit/57bdf9fa460b78f54d0585b1746c59d799e7aee5) · [register](RESEARCH-FINDINGS.md) · [tests and judgement changes](ACADEMIC-AUDIT.md).
+
+**Complete.** Late portfolio calibration and live verification of Weeks 21, 23 and 24 at 320 and 1280 px, including noindex. The three affected briefs and hints went from 144 to 210 words (+66 instructional words). Both widths passed the local notebook, timed transfer, preview and download checks. Internal synthetic trials only. All three research leads have dated decisions. F001 is a local ambiguity, F002 has a published precedent for the service dates and F003 has one printed line of transmission for 3 June. No claim to priority.
+
+**Still open.** F001 intermediate database revisions, Brito Rebello and deed, F002 commencement clause, F003 Borghesi register and origin of the competing day. See the register for locators. Keep Falkenburg timings and Budapest pagination open. No change to the 500-claim sample. AR29 continues, expansion and BIG29 deferred.
+
+**Next free run · [Package 4](ACADEMIC-PACKAGES.md).** Start with “Gaspar Vaz between two shops” (a162 ↔ a161, views 162_1 and 161_3). Read a170 → a162 → a161 against F001 and the Viseu museum. Separate recorded service from inferred training and later collaboration. Then a8 → a54 with F002, followed by the Lippi and della Robbia families. Cross-reference each relationship across chapter, timeline, connection, study and lesson. Record corrections and unresolved links by ID. Check the register throughout.
+
+**Voice and counts.** The first reading pass is complete. No new chapter pass or partial chapter this run, 0 original chapter words counted for voice, 0 materially edited, 0 cuts. Reading total stays 415,107 (+0), 107 artists, 277 studies, 361 views (343 embedded, 18 source-only). Keep future edits light. About 60,000 original words is a guide to coverage when active. Preserve interpretive questions, let observations stand where they carry the point, keep necessary qualifications and compare changed questions and neighbouring endings before saving.
 
 ## AR29 · Package 2 complete · 29 December 2026
 
