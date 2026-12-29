@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · Q15f Tuscany a1/2/3/4/82 · 0c7422e5-b12c-8322-a915-89bfaf1785cd · UTC start 2026-12-29T06:48:40.037810Z · base 3d7055d6919c4acf6e7ac5a4882f28ae32f3f05f
+
 ## ED29 · 29 December 2026 · Editorial audit complete · 34/34 source checks resolved with verified alternatives
 
 Run f03fba5f-de38-8322-842f-c0e8be31f3ff, UTC start 2026-12-29T05:48:54.928368Z, 3m55s after the 05:45 London slot. Previous 03:45 entry recorded a 04:21:01 start and completion at 04:45:29 UK. No separate 04:45 entry visible. No cause assumed. Checked both plans and rights audit at d6a4e0e. No overlap. Expected-head claim 7723c61 released with this record.
