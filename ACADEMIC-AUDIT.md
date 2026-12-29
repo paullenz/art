@@ -140,3 +140,44 @@ Pages in reading order are [Brunelleschi](https://paullenz.github.io/art/#a7), [
 - [b4 · National Gallery, Piero](https://www.nationalgallery.org.uk/artists/piero-della-francesca)
 - [c5 · University of St Andrews, Piero](https://mathshistory.st-andrews.ac.uk/Biographies/Francesca/)
 - [b6 · National Gallery, Baptism](https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ)
+
+## 076–100 · Netherlandish biographies · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+076|G|[a12](https://paullenz.github.io/art/#a12)|Ducal service in 1425|d2 19 May|Supported
+077|G|[a12](https://paullenz.github.io/art/#a12)|Portuguese journey in 1428|d2 1428 delegation|Supported
+078|G|[a12](https://paullenz.github.io/art/#a12)|Arnolfini dated 1434|e2 dated works|Supported
+079|T|[a12](https://paullenz.github.io/art/#a12)|Portrait of prospective bride|d2 1429, two portraits|Supported
+080|T|[a12](https://paullenz.github.io/art/#a12)|Ghent Altarpiece finished in 1432|d2 6 May|Supported for presentation, not a precise finishing day
+081|G|[a13](https://paullenz.github.io/art/#a13)|Marriage to Elisabeth Goffaert in 1426|d3 1426, Liesbeth|Supported by this chronology
+082|G|[a13](https://paullenz.github.io/art/#a13)|Campin workshop entry 1427|d9 apprenticeship and d3 register|Supported
+083|G|[a13](https://paullenz.github.io/art/#a13)|Independent master in 1432|d3 1 August|Supported
+084|T|[a13](https://paullenz.github.io/art/#a13)|Documented as city painter in 1436|d3 1436 city record and d9 appointment|Supported. Appointment and subsequent reference differ
+085|T|[a13](https://paullenz.github.io/art/#a13)|Descent now in Madrid|d9 Prado paragraph|Supported
+086|G|[a48](https://paullenz.github.io/art/#a48)|Bruges citizenship 6 July 1444|d4 opening register|Supported
+087|G|[a48](https://paullenz.github.io/art/#a48)|Recorded birthplace Baerle|d4 quoted register|Supported
+088|G|[a48](https://paullenz.github.io/art/#a48)|Carthusian portrait dated 1446|d4 49.7.19|Supported
+089|T|[a48](https://paullenz.github.io/art/#a48)|Citizenship required for guild|d4 guild rules|Supported
+090|T|[a48](https://paullenz.github.io/art/#a48)|Teacher remains unknown|d4 early training|Supported as state of evidence
+091|G|[a49](https://paullenz.github.io/art/#a49)|Bruges guild entry 1484|d5 second paragraph|Supported
+092|G|[a49](https://paullenz.github.io/art/#a49)|Memling died in 1494|d5 ten years after entry|Supported
+093|G|[a49](https://paullenz.github.io/art/#a49)|Virgin and Child c. 1520|e0 date|Supported
+094|T|[a49](https://paullenz.github.io/art/#a49)|Possible instruction by his father|d5 second paragraph|Supported as possibility
+095|T|[a49](https://paullenz.github.io/art/#a49)|Landscape probably by Bening|e0 opening description|Supported as attribution
+096|G|[a50](https://paullenz.github.io/art/#a50)|Born in Leuven|d6 opening, Louvain|Supported
+097|G|[a50](https://paullenz.github.io/art/#a50)|Joined Antwerp guild in 1491|d6 second paragraph|Supported
+098|G|[a50](https://paullenz.github.io/art/#a50)|Saint Anne altarpiece completed 1509|d6 second paragraph|Supported
+099|T|[a50](https://paullenz.github.io/art/#a50)|An Old Woman c. 1513|d7 date|Supported as estimate
+100|T|[a50](https://paullenz.github.io/art/#a50)|Moneylender and his Wife dated 1514|d8 date of creation|Supported
+
+- [d2 · Flemish Art Collection, Jan van Eyck](https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/biography/jan-van-eyck/)
+- [e2 · National Gallery, Jan van Eyck](https://www.nationalgallery.org.uk/artists/jan-van-eyck)
+- [d3 · Flemish Art Collection, Van der Weyden](https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/biography/rogier-van-der-weyden/)
+- [d9 · National Gallery, Van der Weyden](https://www.nationalgallery.org.uk/artists/rogier-van-der-weyden)
+- [d4 · Met, Petrus Christus](https://www.metmuseum.org/essays/petrus-christus-active-by-1444-died-147576)
+- [d5 · National Gallery, David](https://www.nationalgallery.org.uk/artists/gerard-david)
+- [e0 · Met, Virgin and Child, 32.100.53](https://www.metmuseum.org/art/collection/search/436103)
+- [d6 · National Gallery, Massys](https://www.nationalgallery.org.uk/artists/quinten-massys)
+- [d7 · National Gallery, An Old Woman](https://www.nationalgallery.org.uk/paintings/quinten-massys-an-old-woman-the-ugly-duchess)
+- [d8 · Louvre, Le prêteur et sa femme](https://collections.louvre.fr/ark%3A/53355/cl010061690)
