@@ -310,15 +310,15 @@ A different map of Renaissance invention begins here. Mark the places in which a
 ^cat156_1`)
  extend('t28',`#What did two judges have to agree on?
 ~157_2/157_1
-In Toledo in 1597 the artist and the man ordering three altarpieces agreed in advance about something very important. They agreed how to find out what the finished work was worth. The price itself could wait.
+In Toledo in 1597 the painter and the man commissioning three altarpieces agreed how to value the finished work. The price itself could wait.
 Open document 14 in the collection published by the city of Toledo. Look for the word tasado, valued. Each party could nominate a person to make an estimate once the retablos were complete. What if the estimates differed? The parties would have to appoint a third person. A future disagreement has acquired a place in the document before the painter has delivered a canvas.
 ^cat157_5
 The terms distribute the risk over time. The text acknowledges money already received, records a further payment and provides for the outstanding balance to be divided into thirds at intervals of four months after valuation. The painter’s workshop might have finished with this job and begun to spend heavily on the next before collecting the last payment. A list of the dates of commissions will give only the faintest idea of how many customers a painter was dealing with on a particular day.
 Try making an estimate yourself. You have the heights and widths of the two side paintings. What other measurements would you require to price the gilding? How would you allow for the cost of erecting the structures inside a finished chapel? Who had paid for the timber? Even a persuasive argument about the difficulty of painting the white horse gets you only a little way towards an answer.
 ^cat157_3
-The Athens catalogue reports a valuation of 2,848 ducats by December 1599 and a dispute. A valuation is a different piece of evidence from a receipt. Nor should the completion recorded there quietly take the place of the proposed deadline, the August feast of the Virgin in 1598. A deadline and a valuation mark different stages. To calculate the precise duration of a delay we would need evidence of the actual installation.
+The proposed deadline was the August feast of the Virgin in 1598. The Athens catalogue reports completion, a valuation of 2,848 ducats by December 1599 and a dispute. The valuation tells us neither how much the painter received nor when the altarpieces went up. We would need the installation date to calculate the delay.
 ^cat157_6
-Now give one of the judges a bishop’s question. Might a worshipper mistake the identity of the woman beside the lion? Give the other a joiner’s question. Will the ornament stay securely above a worshipper’s head? Both have a bearing on the fitness of the work for a church. We have just seen documentary evidence of a mechanism for settling a question of value. We have yet to see a record of either of these particular objections being made. Even in the generation after Trent, the survival of evidence for supervision does not identify every supervisor as an agent of the council.
+Now give one of the judges a bishop’s question. Might a worshipper mistake the identity of the woman beside the lion? Give the other a joiner’s question. Will the ornament stay securely above a worshipper’s head? Both questions matter in a church. The agreement tells us how to settle a price, but gives no indication that either objection was raised or that the judges were acting for the council.
 ^cat157_5`)
  extend('t58',`#The geography of a hat
 ~158_2/155_1
