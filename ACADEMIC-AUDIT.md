@@ -336,3 +336,42 @@ The preselected connections are in claim order. The first fifteen cover the ordi
 - [70.2 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/giovanni-bellini-the-agony-in-the-garden)
 
 Access note · PARES and the Lehman catalogue checked in indexed extracts. The latter places the daughter reference at PDF 132. The testament begins on PDF 41 and continues on 42. Add both precise locators to the connection notes.
+
+## 176–200 · Portraits, court architecture and print · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+176|G|[150_1](https://paullenz.github.io/art/#150_1)|Elizabeth I miniature RCIN 420944|150_1 title and record|Supported
+177|G|[150_1](https://paullenz.github.io/art/#150_1)|c.1560–65|150_1 dating|Supported
+178|G|[150_1](https://paullenz.github.io/art/#150_1)|British School|150_1 artist|Supported
+179|T|[150_1](https://paullenz.github.io/art/#150_1)|Previously given to Teerlinc|150_1 previous attributions|Supported
+180|T|[150_1](https://paullenz.github.io/art/#150_1)|Hilliard also formerly proposed|150_1 same list|Supported
+181|G|[153_1](https://paullenz.github.io/art/#153_1)|Francis I INV 3256 by Jean Clouet|153_1 artiste|Supported
+182|G|[153_1](https://paullenz.github.io/art/#153_1)|Second quarter XVI|153_1 datation|Supported
+183|G|[153_1](https://paullenz.github.io/art/#153_1)|Oil on oak|153_1 matériaux|Supported
+184|T|[153_1](https://paullenz.github.io/art/#153_1)|96 × 74 cm|153_1 dimensions without frame|Supported
+185|T|[153_1](https://paullenz.github.io/art/#153_1)|Possible involvement of François|153_1 historique, collaboration hypothesis only|Supported
+186|G|[164_1](https://paullenz.github.io/art/#164_1)|Campaign began 1546|164_1 p.11|Supported
+187|G|[164_1](https://paullenz.github.io/art/#164_1)|Architect Pierre Lescot|164_1 p.11|Supported
+188|G|[164_1](https://paullenz.github.io/art/#164_1)|West side of courtyard|164_1 p.11 medieval wing replaced|Supported
+189|T|[164_1](https://paullenz.github.io/art/#164_1)|Completion by 1555|164_1 p.11 1553–55|Supported
+190|T|[164_1](https://paullenz.github.io/art/#164_1)|Sculptural work by Goujon|164_1 p.11 décor|Supported
+191|G|[166_1](https://paullenz.github.io/art/#166_1)|Du Cerceau publication|vol creator|Supported
+192|G|[166_1](https://paullenz.github.io/art/#166_1)|Volume I first appeared in 1576|vol title and date|Supported
+193|G|[166_1](https://paullenz.github.io/art/#166_1)|Engravings and etchings in volume|vol medium|Supported
+194|T|[166_1](https://paullenz.github.io/art/#166_1)|Lescot façade represented|print description|Supported
+195|T|[166_1](https://paullenz.github.io/art/#166_1)|Reduced 1972 Gregg reproduction|print source, reproduction only|Supported
+196|G|[169_1](https://paullenz.github.io/art/#169_1)|1553 publication|169_1 date|Supported
+197|G|[169_1](https://paullenz.github.io/art/#169_1)|Woodcut|169_1 medium|Supported
+198|G|[169_1](https://paullenz.github.io/art/#169_1)|28.85.7a,b|169_1 accession|Supported
+199|T|[169_1](https://paullenz.github.io/art/#169_1)|35.2 × 87.3 cm|169_1 dimensions|Supported
+200|T|[169_1](https://paullenz.github.io/art/#169_1)|Verhulst published after Coecke|169_1 roles|Supported
+
+
+- [150_1 · rct.uk](https://www.rct.uk/collection/420944/elizabeth-i-1533-1603)
+- [153_1 · collections.louvre.fr](https://collections.louvre.fr/ark:/53355/cl010062204)
+- [164_1 · api-www.louvre.fr](https://api-www.louvre.fr/sites/default/files/2022-07/1_Du%20Palais%20au%20mus%C3%A9e-OK.pdf#page=11)
+- [vol · metmuseum.org](https://www.metmuseum.org/art/collection/search/348953)
+- [print · commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Bastiments_v1_%28Gregg_1972_p20%29_-_Louvre_west_wing_court_facade.jpg)
+- [169_1 · metmuseum.org](https://www.metmuseum.org/art/collection/search/375772)
+
