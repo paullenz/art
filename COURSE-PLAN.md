@@ -10,9 +10,28 @@ Apply these principles to light edits and future writing across the course and c
 
 Before saving, compare changed questions and endings with the originals. Restore any insight lost in smoothing the prose. Carry these principles into subsequent handovers.
 
-## ACTIVE · AR29-D · manual-light-20261229-173832-UTC
+## AR29-D · Final essay and individual studies · 29 December 2026
 
-Started 17:38:32 UTC from c58c5a4. Paul requests one extended pass over t59, all 277 guided studies and the ten portrait studies. Skip concurrent development while this claim is active. No expansion.
+Manual run manual-light-20261229-173832-UTC started 17:38:32 UTC from c58c5a4. Claim 90cf0f4. [Staged work](https://github.com/paullenz/art/commit/f101f02457ab9dc2b05be910f52ebd648af26ece) and [activation](https://github.com/paullenz/art/commit/341bd6e8982a28d599bb7c52b5269800a48bca7b). This entry releases the claim.
+
+Paul asked to finish the remaining editorial queue in one extended pass. All 288 entries covered, none partial. Full text screened for repetition, wording and paragraph patterns, with close editing of selected passages, openings and endings. This is a light editorial pass, not a fresh verification of each historical claim. All 107 biographies, 31 themes, eight shared study chapters, 277 guided artwork studies and ten separate portrait studies now have coverage in the voice programme. No assumption that every paragraph needs revision.
+
+| Reading group | Prose covered | Entries changed | Paragraphs changed | Passage words | Net |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| t59 | 5,411 | 1 | 27 | 2,745 → 2,250 | −495 |
+| Guided studies 1–90 | 29,465 | 28 | 31 | 2,221 → 1,956 | −265 |
+| Guided studies 91–171 | 24,893 | 29 | 29 | 1,994 → 1,759 | −235 |
+| Guided studies 172–277 | 26,611 | 40 | 52 | 3,701 → 3,195 | −506 |
+| Portraits | 2,882 | 7 | 8 | 574 → 467 | −107 |
+| Total | 89,262 | 105 | 147 | 11,235 → 9,627 | −1,608 |
+
+Study order follows tools/build-study-index.cjs. The earlier 89,998 estimate included 736 whitespace-separated reference tokens. Stripping bracketed reference numbers before splitting leaves 89,262 words. Some tokens contain adjacent citations. The same reduction of 1,608 holds under either convention. The site reading count is **414,960** excluding headings, directives, numbered reference markers and teaching prompts, reconciled by recounting the published reading arrays. 183 entries retained without edits. No paragraphs removed.
+
+Print economics now opens with the audience of a hundred impressions. The exchange between the two prophets starts with a column in the way. Keep the question about lifting Memling’s painted frame without catching Tommaso’s fingers, the blank in the royal miniature and the observer who has to step aside for a donkey. Keep evidence limits such as the two incompatible sets of dimensions for the Descent. Existing external image routes retained for Nelli and the parish panel. No permissions, assets, rights or credits changed.
+
+Verified the 19 editorial files and script manifest against the baseline. Checked all 54 staged paths on main and 34 generated assets plus the versioned portrait script on Pages before activation. Verified the activated homepage. Chromium locally and live at 320 and 1280 px compared all 146 chapter arrays, all study texts, all 287 study routes and their comparison links, all 747 inline study citations and the print essay. Checked three comparison pages, three searches, page widths and noindex. Browser tests excluded images and fonts. Recount by section gives 258,968 biography words, 68,662 thematic, 4,592 shared, 79,963 guided and 2,775 portrait.
+
+**Next available block** · Resume the open AR29 academic work before any expansion. Do not restart the completed reading queue or repeat the original 500-claim sample. Begin with unresolved evidence for the Week 21 Gibson and Falkenburg comparison, in particular the video passages and Budapest pagination. Preserve the text route. If primary access is still blocked, record the limitation and move on to the 1515 Lisbon deed, the two Ghiberti agreement dates, the Lucrezia Buti accounts, Gentile’s journey and Andrea della Robbia’s revocation. Continue the methods, citation coverage and course progression work. Apply the standing voice guidance to those revisions and future writing. Defer BIG29 and new terms.
 
 ## AR29-D · All artist biographies covered · 29 December 2026
 
