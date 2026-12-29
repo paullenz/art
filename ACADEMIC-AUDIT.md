@@ -1790,3 +1790,30 @@ Package 10 read representative routes from catalogue to study, comparison, essay
 **Access and uncertainty.** No required Week 14 destination was dead, paywalled or inaccessible in this check. The optional Smarthistory link remains a supporting destination and was not counted as required evidence. The decisive unresolved issue is interpretive: the sources support the existence of the inscription, mirror and figures, but do not establish the occasion as a wedding. This is a qualified route, not an error. No new research finding or rights change was opened.
 
 **Continuation.** Next required route is Week 15 (“The emotional spectator”: `a13`, `a20`, `a19`; objects `13_1`, `20_2`). Package 8 remains partial and the inventory must still cover Weeks 1–13 and 15–24, including further-study and assessment links, exact locators and learner-access alternatives.
+
+## AR29 Package 8 · Week 15 source-route checkpoint · manual-20261229T234651Z
+
+**Run and scope.** Run ID `manual-20261229T234651Z`, UTC start `2026-12-29T23:46:51Z`. Claim `cf862bb4f3c4ae92f50786f1ea725121093cde84` followed the expected-head update from `57a9584e9ad87ced5400dd71934efe233002967a`; it was released after this checkpoint. Package 8 is a learner-access and source-route audit, not a new content or image package.
+
+**Course route.** `course/15`, “The emotional spectator”; question “How is a spectator taught to grieve?”; outcome compares represented emotion without assuming every viewer felt it. Objects: `13_1`, Rogier van der Weyden, *Descent from the Cross*, about 1435–40 (CODART); `20_2`, Hugo van der Goes, *Death of the Virgin*, after 1475, by 1482. Verified route controls: guided-looking exercise, three detail prompts, curtain/conservation prompt, witness-for-the-prosecution confidence exercise, comparison link `compare/13_1/20_2`, optional floor-level comparison, gallery seminar, set reading, notes, tutorial positions, download/export, completion box and Week 16 handoff.
+
+**Exact reading locators.** Set reading: `a13` (Rogier van der Weyden), `t13` (Early Netherlandish painting), `t31` (Bruges between court and counting house). Reading seminar: `a13`, `a20` (Hugo van der Goes), `a19` (Hans Memling). First essay sections checked: `a13` “Roger of Tournai” (name translation, cutler father and Brussels marriage connection); `a20` “Two ways of reaching Italy” (Joos/Justus and Portinari’s route to Florence); `a19` “How Hans became Jan” (30 January 1465 citizenship entry, Seligenstadt origin and unresolved journey). The route’s prompts move from observable hands, bodies, gazes and curtain fragments to the methodological distinction between an invited response and documented reception.
+
+**Required source/access register.**
+
+| Key | Intended evidence | Access result / learner alternative |
+|---|---|---|
+| 13.0 | Rogier career and works | National Gallery HTML opened |
+| 13.1 | Rogier materials, workshop and technical method | Public PDF route indexed with substantive text; direct fetch error retained as an access caveat; National Gallery Technical Bulletin HTML is an alternative |
+| 13.3 | Robert Campin career/context | National Gallery HTML opened |
+| 20.0 | Hugo career and works | National Gallery HTML opened |
+| 20.1 | Portinari commission, patronage and visual method | Smarthistory public route indexed with substantive preview |
+| 20.5 | Portinari Triptych route and arrival context | Uffizi online exhibition opened |
+| 19.0 | Memling career/context | National Gallery HTML opened |
+| 19.1 | Saint Ursula shrine and hospital commission | Smarthistory public route indexed with substantive preview |
+| 19.2 | Saint John Triptych and hospital setting | Smarthistory public route indexed with substantive preview |
+| 45.0 | Portinari portrait sitters and lost centre | Met object page opened; identifies Tommaso and Maria, ca. 1470, and original central devotional image |
+
+**Evidence and unresolved access.** The route can be completed without a paid subscription from the directly opened institutional pages and the public indexed alternatives. The direct fetch error for the PDF/Smarthistory destinations is not treated as a dead link; retain it as a source-access caveat and recheck the live destinations if the learner reports failure. The evidence establishes depicted gestures, patrons, objects and institutional interpretations; it does not establish that every historical viewer cried, that all apostles shared one vision, or that a formal body/bow resemblance records intention. No rights, image, word-count or source correction was opened.
+
+**Continuation.** Week 16 is next, followed by Weeks 17–24 and then Weeks 1–13. Package 8 remains partial; Package 9 and Package 10 reassessment remain ahead. No fresh research finding was added.
