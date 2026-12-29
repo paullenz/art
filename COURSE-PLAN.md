@@ -1,9 +1,15 @@
-# The History of Looking
+# The History of Looking\n
 
+## AR29-D · Light stylistic edit · Early Italian route · 29 December 2026
 
-### ACTIVE CLAIM · cron-light-20261229-144319-UTC · 2026-12-29T14:43:19Z · base 2e548dd526b8d66647e05d6e66cc53a045103f89
+Scheduled run cron-light-20261229-144319-UTC, started 14:43:19 UTC. Claim base 2e548dd; claim commit afc458f; staged publication 21767ed; activation 5f3d66c.
 
-AR29-D light stylistic editing, user-approved. Next connected route: t2, a0, a1, a81, a2, a82, t5, t4, t3, a3, a4, a5, with study-a0 and study-a3 continuity checks. Aim to review 25,000–30,000 existing reading words, not rewrite or cut a quota. Work in three resumable groups; preserve useful detail, citations, exercises, comparisons, images, routes and uncertainty. No expansion while AR29 remains open.
+- **Coverage:** reviewed 27,469 existing reading words in sequence across t2, a0, a1, a81, a2, a82, t5, t4, t3, a3, a4 and a5. The already revised study-a0 and study-a3 were read for continuity and left intact. All three connected groups completed; no partial chapter.
+- **Light edits:** 67 selective paragraph edits, 5,023 → 4,966 words in edited passages (net −57). No paragraph was removed. Replaced formulaic commands or repeated transitions with economical observations only where the factual or teaching content remained unchanged; retained exercises, comparisons, citations, uncertainty, concrete detail and distinctive passages. Overall reading total is now **421,448** (421,505 − 57).
+- **AR29 academic status:** style-only pass; no new source claims or independent-review claims. A–E source-check totals and unresolved access/evidence items remain unchanged. No new artists, works, images, routes, assessments or exports.
+- **Verification:** local and live Chromium at 320 and 1280 px passed all 12 readings, study-a0/study-a3, four comparison routes, page-width checks and search. Changed runtime assets matched Pages before activation; the activated index was then confirmed live. Rights, image counts and noindex directives are unchanged.
+- **Next route:** t0/t8 and a51, then the next connected unread Italian group. Do not repeat this route unless a factual or cross-page defect appears. Keep AR29 open and expansion deferred.
+
 
 ## AR29-D · Light stylistic edit · Bellini and connected routes · 29 December 2026
 

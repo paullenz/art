@@ -1237,3 +1237,8 @@ Three packages reviewed 28,287 prose words in 12 readings; 100 paragraphs in ele
 
 Next route: t2, a0, a1, a81, a2, a82, t5, t4, t3, a3, a4, a5 with study-a0 and study-a3 as continuity checks. Preserve evidence, images and teaching questions. Unresolved prior evidence (film passage timings, Budapest pagination and access limits) remains open. No change to authorship or independent review claims.
 
+
+
+## 29 December 2026 · AR29-D light stylistic editing · early Italian route
+
+This was a conservative language pass, not a new source sample. The run read 27,469 existing words across t2, a0, a1, a81, a2, a82, t5, t4, t3, a3, a4 and a5, with study-a0 and study-a3 read as continuity checks. Sixty-seven paragraphs were lightly edited (5,023 → 4,966 words, net −57); no paragraph was deleted and no historical proposition, citation, exercise, comparison or uncertainty was removed. Formulaic imperatives and repeated transitions were reduced only where the wording could become more direct without changing the teaching point. AR29-A–E claim counts and source-access findings are unchanged. Next style route: t0/t8 and a51.
