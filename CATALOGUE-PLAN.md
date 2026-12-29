@@ -1,5 +1,9 @@
 # Artist catalogue\n
 
+## ACTIVE CLAIM · AR29-D · manual-light-20261229-163849-UTC, started 16:38:49 UTC on 3113b55
+
+Manual run in progress. Skip overlapping scheduled runs. Extended target 40,000–45,000 words reviewed, same light editing. a6 a142 a144 a47 / a48 a19 a20 a49 / a50 a21 a42 / a43 a65 a66 / a67 a145 a44. No expansion.
+
 ## AR29-D · Women’s workshops, illumination and court miniatures · 29 December 2026
 
 Manual run manual-light-20261229-160606-UTC, started 16:06:06 UTC, base 90679f4 after the previous release. Previous scheduled run f95ea482-b510-8332-85c9-9fec97a62ce1 recorded complete at 16:06:07 UTC. No active claim at reservation. Claim 543b787. [Stage](https://github.com/paullenz/art/commit/0db517135cf89448094920263078108a856e6144) and [activation](https://github.com/paullenz/art/commit/a2e64e3c94a013245ac0ac5ff8afbdcd5271738e). This handover releases the claim.
