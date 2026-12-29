@@ -348,4 +348,19 @@
     "edMet436101"
   ]
 })) library.chapters[chapter].refs.push(...keys)
+ Object.assign(library.sources,{
+  "edJoubert": [
+    "Persée · Fabienne Joubert, Revue de l’Art 88 (1990), pp. 39–47 · journal record and preview",
+    "https://www.persee.fr/doc/rvart_0035-1326_1990_num_88_1_347834"
+  ]
+})
+ revise("a153","a150",{"type":"Dressing two rulers","text":"Compare the space allowed to two rulers’ clothes. The miniature belongs here because of its attribution history. It cannot stand as a secure sample of Teerlinc’s handling."})
+ revise("a154","a153",{"type":"Books at work","text":"The royal librarian and the apothecary both sit near an open book. Which details invite a visitor to look over the sitter’s shoulder?"})
+ revise("a153","a154",{"type":"Father and son in royal service","text":"Father and son both used the name Janet. Follow the hands in the portraits of the king and the apothecary. How far can a gesture identify the painter?"})
+ revise("a155","a153",{"type":"How wide should a king be?","text":"Compare the gap between the curtains around Charles VII with the span of the sleeves of Francis I."})
+ revise("a157","a156",{"type":"Reconstructing a viewpoint","text":"How far to one side could you move before losing the gesture? Compare a carved figure finished on three sides with a horse turning on a flat panel."})
+ revise("a158","a155",{"type":"Who belongs to the picture?","text":"Compare a single head set apart on the frame at Melun with the faces that press together in the Saint Vincent Panels. Where does a viewer find a possible identity?"})
+ revise("a165","a164",{"type":"A church screen and a palace","text":"Compare the shallow space available for figures on a church screen with the reliefs above the windows of a palace. Which gestures could still be read from across a courtyard?"})
+ revise("a168","a167",{"type":"Two halls at Hardwick","text":"Compare the stag inside Hardwick Old Hall with the tiers of windows in the New Hall. Use the room descriptions to locate the forest scenes in the second house."})
+ library.chapters.a144.refs.push('edJoubert')
 })()
