@@ -200,7 +200,7 @@ Across 026–100 the original readings included 69 supported statements, four re
 101|G|[course/3](https://paullenz.github.io/art/#course/3)|Cimabue cross at Santa Croce|croce heading|Supported
 102|G|[course/3](https://paullenz.github.io/art/#course/3)|433 by 390 cm|croce dimensions|Supported
 103|G|[course/3](https://paullenz.github.io/art/#course/3)|Mary and John in mourning|croce iconography|Supported
-104|T|[course/3](https://paullenz.github.io/art/#course/3)|Screen above congregation proposed as setting|croce original location|Supported as probable placement on screen
+104|T|[course/3](https://paullenz.github.io/art/#course/3)|Cross probably above the screen separating friars and laity|croce original location|Supported as probable placement on screen
 105|T|[course/3](https://paullenz.github.io/art/#course/3)|About 60% of paint lost|croce 1966 flood|Supported
 106|G|[course/4](https://paullenz.github.io/art/#course/4)|Philip the Bold as patron|nash p. 997|Supported
 107|G|[course/4](https://paullenz.github.io/art/#course/4)|Carthusian cloister|nash p. 997|Supported
@@ -296,7 +296,7 @@ The preselected connections are in claim order. The first fifteen cover the ordi
 161|G|[tie.a43.a18](https://paullenz.github.io/art/#connections/a43)|Bellini offered payment in person according to Dürer|vDurer Giambellin letter|Supported
 162|G|[tie.a144.a47](https://paullenz.github.io/art/#connections/a144)|Daret lived in Campin household from 1418|cat144_0 biography|Supported
 163|G|[tie.a45.a17](https://paullenz.github.io/art/#connections/a45)|Filippo Lippi taught Botticelli|17.0 early career|Supported
-164|G|[tie.a173.a172](https://paullenz.github.io/art/#connections/a173)|Luca’s testament specifically claims instruction of Andrea|cat173_1 document 14, PDF 42, docuit artem. Documentary wording distinct from 018|Supported
+164|G|[tie.a173.a172](https://paullenz.github.io/art/#connections/a173)|Luca’s testament specifically claims instruction of Andrea|cat173_1 PDF 42, docuit artem. Documentary wording distinct from 018|Supported
 165|G|[tie.a169.a42](https://paullenz.github.io/art/#connections/a169)|Verhulst was Bruegel’s mother-in-law|cat169_0 biography|Supported
 166|T|[tie.a30.a33](https://paullenz.github.io/art/#connections/a30)|Short Titian pupilship presented as tradition|robe opening biography|Supported at stated scope
 167|T|[tie.a0.a2](https://paullenz.github.io/art/#connections/a0)|Uffizi calls Giotto a pupil of Cimabue|0.2 final paragraph. Checks wording only|Supported at stated scope
@@ -415,4 +415,44 @@ Access note · PARES and the Lehman catalogue checked in indexed extracts. The l
 - [david · galleriaaccademiafirenze.it](https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/)
 - [artist3 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/raphael)
 - [artist4 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/titian)
+
+
+## 226–250 · Panels, impressions, carving and provenance · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+226|G|[42_1](https://paullenz.github.io/art/#42_1)|Dated 1565|42_1 date|Supported
+227|G|[42_1](https://paullenz.github.io/art/#42_1)|Oil on oak|42_1 medium|Supported
+228|G|[42_1](https://paullenz.github.io/art/#42_1)|Met 19.164|42_1 object number|Supported
+229|T|[42_1](https://paullenz.github.io/art/#42_1)|One of six seasonal panels|42_1 overview|Supported
+230|T|[42_1](https://paullenz.github.io/art/#42_1)|Image marked public domain|42_1 image credit|Supported
+231|G|[43_1](https://paullenz.github.io/art/#43_1)|Dürer made the print|imp artist|Supported
+232|G|[43_1](https://paullenz.github.io/art/#43_1)|Dated 1504|imp date|Supported
+233|G|[43_1](https://paullenz.github.io/art/#43_1)|Engraving|imp medium|Supported
+234|T|[43_1](https://paullenz.github.io/art/#43_1)|Image represents 68.793.16|filed accession and imp object number|Supported
+235|T|[43_1](https://paullenz.github.io/art/#43_1)|Discussion applies to the design across impressions|43_1 overview on proportion and number 19.73.1, compare imp|Supported
+236|G|[44_1](https://paullenz.github.io/art/#44_1)|Dated 1533|44_1 key facts|Supported
+237|G|[44_1](https://paullenz.github.io/art/#44_1)|Oil on oak|44_1 medium|Supported
+238|G|[44_1](https://paullenz.github.io/art/#44_1)|NG1314|44_1 inventory|Supported
+239|T|[44_1](https://paullenz.github.io/art/#44_1)|Distorted shape is a skull|44_1 final discussion|Supported
+240|T|[44_1](https://paullenz.github.io/art/#44_1)|View from the right|44_1 final discussion, direction only|Supported
+241|G|[139_2](https://paullenz.github.io/art/#139_2)|About 1505|139_2 date|Supported
+242|G|[139_2](https://paullenz.github.io/art/#139_2)|Limewood|139_2 medium|Supported
+243|G|[139_2](https://paullenz.github.io/art/#139_2)|Workshop attribution|139_2 maker|Supported
+244|T|[139_2](https://paullenz.github.io/art/#139_2)|117 × 34 × 24.1 cm|139_2 dimensions|Supported
+245|T|[139_2](https://paullenz.github.io/art/#139_2)|Transparent layer pre-dates paint|139_2 surface discussion|Supported
+246|G|[157_1](https://paullenz.github.io/art/#157_1)|1597–99|157_1 date|Supported
+247|G|[157_1](https://paullenz.github.io/art/#157_1)|Oil on canvas|157_1 medium|Supported
+248|G|[157_1](https://paullenz.github.io/art/#157_1)|1942.9.25|157_1 accession|Supported
+249|T|[157_1](https://paullenz.github.io/art/#157_1)|193.5 × 103 cm|157_1 dimensions|Supported
+250|T|[157_1](https://paullenz.github.io/art/#157_1)|Chapel sale in 1906|157_1 provenance, first transaction|Supported
+
+
+- [42_1 · metmuseum.org](https://www.metmuseum.org/art/collection/search/435809)
+- [imp · metmuseum.org](https://www.metmuseum.org/art/collection/search/360385)
+- [filed · commons.wikimedia.org](https://commons.wikimedia.org/wiki/File%3AAdam_and_Eve_MET_DP815431.jpg)
+- [43_1 · metmuseum.org](https://www.metmuseum.org/art/collection/search/336222)
+- [44_1 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors)
+- [139_2 · metmuseum.org](https://www.metmuseum.org/art/collection/search/471993)
+- [157_1 · nga.gov](https://www.nga.gov/artworks/1164-saint-martin-and-beggar)
 
