@@ -64,7 +64,8 @@
   [
     "Yair Haklai · Photograph of the reconstructed organ gallery",
     "https://commons.wikimedia.org/wiki/File%3ACantoria_by_Luca_della_Robbia-Museo_dell%27Opera_del_Duomo_%28Florence%29.jpg"
-  ]
+  ],
+  ["Margaret Haines · Documentation on the Gates of Paradise (2007), p. 84 and n. 15, the 1427 tax declaration","https://www.academia.edu/40188535/Documentation_on_the_Gates_of_Paradise_Through_a_Glass_Darkly"]
 ]
  const andrea=[
   [
@@ -103,10 +104,10 @@
     "Allan Marquand · Andrea della Robbia and his atelier, vol. I, documents 67–69, division and revocation (Latin, doc. 69 starts on PDF 68)",
     "https://upload.wikimedia.org/wikipedia/commons/f/ff/Andrea_della_Robbia_and_his_atelier_%28IA_andreadellarobbi01marq%29.pdf#page=64"
   ],
-  ["Frank Jewett Mather Jr. · Review of Marquand, American Journal of Archaeology 24 (1920), p. 145 (PDF 31)","https://archive.org/download/sim_american-journal-of-archaeology_1920_24_2/sim_american-journal-of-archaeology_1920_24_2.pdf#page=31"]
+  ["Rufus G. Mather · Unpublished Documents Relating to the Will of Andrea Della Robbia, American Journal of Archaeology 24 (1920), p. 145, doc. 4 (PDF 31)","https://archive.org/download/sim_american-journal-of-archaeology_1920_24_2/sim_american-journal-of-archaeology_1920_24_2.pdf#page=31"]
 ]
  registerArtist(172,'Luca della Robbia','1399/1400–1482','Florence','Italy','Luca_della_Robbia',
- [['1427','Works with Ghiberti at the Baptistery.'],['1431–38','From buying marble to installing the organ gallery.'],['1442','The Opera orders a glazed Resurrection.'],['1446','Contracts for the sacristy door with Michelozzo and Maso. Buys a house with his brother Marco.'],['1464','Takes responsibility for the bronze reliefs.'],['1471','Accounts for the value of teaching Andrea in his will.'],['1482','Dies in Florence.']],
+ [['1427','A goldsmith’s tax declaration describes him as working on the Baptistery doors.'],['1431–38','From buying marble to installing the organ gallery.'],['1442','The Opera orders a glazed Resurrection.'],['1446','Contracts for the sacristy door with Michelozzo and Maso. Buys a house with his brother Marco.'],['1464','Takes responsibility for the bronze reliefs.'],['1471','Accounts for the value of teaching Andrea in his will.'],['1482','Dies in Florence.']],
  [
   [
     "Madonna and Child in a niche (Bliss Madonna)",
@@ -179,8 +180,9 @@ A model could perform quite a different service in Luca’s working life. It cou
 #A sculptor before registration
 Luca was the third son of Simone di Marco and Margherita. He was probably born in Florence, between July 1399 and July 1400. Near the hospital of Santa Maria Nuova his father had shared a house with two brothers. A tempting explanation of the family name takes us to the dyers. Robbia is madder, the source of a red dye. The trade connection is easier to establish than the derivation. Two of Luca’s uncles belonged to the wool guild. In 1427 he and his brothers belonged to it too. Marco kept a wool business. Giovanni was a notary.
 ^cat172_0
-Luca was already working as a sculptor when he began to figure in the records of his profession. On 10 September 1432 he enrolled as one in the guild of masters of stone and wood. He had already been buying marble for a major independent undertaking in October of the previous year. And in 1427 he turns up among the people working with Lorenzo Ghiberti on the east doors of the Baptistery. Take registration as the beginning of his career and we lose the better part of what we actually know of his formation.
+Luca was already working as a sculptor when he began to figure in the records of his profession. On 10 September 1432 he enrolled as one in the guild of masters of stone and wood. He had already been buying marble for a major independent undertaking in October of the previous year. And a goldsmith’s tax declaration from 1427 identifies him as working on the Baptistery doors. Haines notes that the credits in the cited shop account may refer to earlier work, although she considers the early years of the east doors most likely. Take registration as the beginning of his career and we lose the better part of what we actually know of his formation.
 ^cat172_0
+^cat172_16
 Moving the beginning of Luca’s career back another decade on the strength of a supposed apprenticeship raises problems of its own. Vasari gives him a named goldsmith as master, Leonardo di ser Giovanni, and an adventure in Rimini at about fifteen, making reliefs for Sigismondo Malatesta. The lives of the people concerned do not fit that timetable. A later writer can have a very good idea of the skills useful to a young relief sculptor without knowing where this particular boy acquired them. Even the reference to Ghiberti attests collaboration more readily than instruction. We cannot go round the east doors picking out passages to illustrate Luca’s youth with any confidence.
 ^cat172_0
 #What a singer does between notes
@@ -409,7 +411,7 @@ Two of Andrea’s sons, Marco Giovanni and Francesco Iacopo, received the Domini
 ^cat173_0
 When Andrea came to divide the enlarged house in Via Guelfa between Giovanni Antonio, Luca Bartolomeo and Girolamo Domenico in 1522, an awkward question arose about a room by the kitchen. It contained a kiln and troughs. The arrangement would give Girolamo the room but require Giovanni to build a wall to make a passage two and a half braccia wide to the garden. In February 1523 Andrea changed his mind. Giovanni was to have the room intact, with a door through to the garden. Girolamo was to have a small room elsewhere. Even the position of a brick column by a path mattered to the settlement.
 ^cat173_8
-In June 1524 Andrea revoked the will. Look at the opening line of document 69 in Marquand. The number twelve belongs to the indiction, a cycle used in dating documents. The day follows in words, die tertio, the third. Gentilini gives 12 June; Frank Jewett Mather’s 1920 review of Marquand also gives that date, showing that it is not a recent transcription error unique to the biographical dictionary. To settle the discrepancy we would need to check the notary’s register against the printed Latin. He died in Florence on 4 August 1525 and his funeral took place at San Marco. We cannot use those beautifully detailed provisions as a plan of the workshop the sons actually inherited. They tell us something almost as valuable. The family had learnt to break up an altarpiece six metres high and put it together again on a mountain. Yet even a second attempt to settle the use of a single room at home proved provisional.
+In June 1524 Andrea revoked the will. Look at the opening line of document 69 in Marquand. The number twelve belongs to the indiction, a cycle used in dating documents. The day follows in words, die tertio, the third. Gentilini gives 12 June. Rufus G. Mather’s 1920 publication of the document gives 3 June, and Marquand cites that very page; the printed transcriptions are a single line of transmission rather than two independent witnesses. To settle the discrepancy we would need to check the notary’s register against the printed Latin. He died in Florence on 4 August 1525 and his funeral took place at San Marco. We cannot use those beautifully detailed provisions as a plan of the workshop the sons actually inherited. They tell us something almost as valuable. The family had learnt to break up an altarpiece six metres high and put it together again on a mountain. Yet even a second attempt to settle the use of a single room at home proved provisional.
 ^cat173_9
 ^cat173_8
 ^cat173_0`.split('\n'),

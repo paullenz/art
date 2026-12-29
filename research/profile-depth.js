@@ -141,7 +141,7 @@ Scholarly · Compare the two museums’ accounts of the London inscription. Writ
 extend(54,{
   "benDate": ["Enrico Brockhaus · Ricerche sopra alcuni capolavori d’arte fiorentina (1902), chronology under 1444 and note 1, PDF 79", "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ricerche_sopra_alcuni_capolavori_d%27arte_fiorentina_%28IA_gri_33125015573351%29.pdf#page=79"],
   "r8BenGate": ["BeGo · Ghiberti contract, wages and proposed bronze passages", "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-works/benozzo-in-the-international-scene/visit-of-the-queen-of-sheba-to-king-solomon-and-the-stories-of-saul-and-david/"],
-  "benGateDocs": ["Margaret Haines and Francesco Caglioti · Documentation on the Gates of Paradise, in The Gates of Paradise (2007), p. 94, nn. 10 and 38", "https://www.academia.edu/40188535/Documentation_on_the_Gates_of_Paradise_Through_a_Glass_Darkly"],
+  "benGateDocs": ["Margaret Haines and Francesco Caglioti · Documentation on the Gates of Paradise, in The Gates of Paradise (2007), pp. 83–85 and 94, nn. 10 and 38", "https://www.academia.edu/40188535/Documentation_on_the_Gates_of_Paradise_Through_a_Glass_Darkly"],
   "benEarly": [
     "BeGo · Early training and documents, 1430–47",
     "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzos-biography/artistic-development/"
@@ -486,7 +486,7 @@ The National Gallery describes an elopement in its account of Filippino and an a
 ^cat55_0
 The accounts of the Spoleto commission place Filippino there from 1467 to 1469. In September 1467 he received a payment on his father’s behalf, and after Filippo’s death payments continued, some alongside Fra Diamante, the older painter’s collaborator. Diamante alone received the final payment in February 1470. A dispute followed in 1477; the precise division of brushwork between the men cannot be recovered from those accounts.
 ^filFamily
-In 1472 the painters’ confraternity register records Filippino with Botticelli, as a painter paying dues in his own name. Horne prints the entry and discusses the following year's receipt. Parlato considers the relationship more substantial than simple apprenticeship, whereas the National Gallery describes Filippino as Botticelli’s pupil. The register fixes their association without specifying a contract of instruction or deciding who painted a given figure.
+In 1472 the painters’ confraternity register records Filippino with Botticelli, as a painter liable for dues in his own name. Horne prints the entry and discusses the following year's receipt. Parlato considers the relationship more substantial than simple apprenticeship, whereas the National Gallery describes Filippino as Botticelli’s pupil. The register fixes their association without specifying a contract of instruction or deciding who painted a given figure.
 ^filRegistro
 ^filFamily
 ^cat55_0
