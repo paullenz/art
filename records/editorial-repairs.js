@@ -127,4 +127,50 @@
  revise("a2","a5",{"type":"Lowering and mourning","text":"Follow the hands nearest Christ’s head in Giotto’s Lamentation and Pietro’s Deposition. How much of the body still needs supporting?"})
  revise("a3","a5",{"type":"Siena Cathedral altars","text":"Compare the separation of the flanking saints from the Annunciation with the view across three adjoining fields in Pietro’s interior."})
  revise("a4","a5",{"type":"Family","text":"Ambrogio and Pietro Lorenzetti were brothers. Kinship alone cannot tell us which employees or premises they shared."})
+ Object.assign(library.sources,{
+  "edDuomoDon": [
+    "Florence Cathedral · Donatello on Ghiberti’s North Door",
+    "https://duomo.firenze.it/it/opera-magazine/post/6760/donatello-e-l-opera-del-duomo"
+  ],
+  "edGoz": [
+    "Museo Benozzo Gozzoli · The Gates of Paradise",
+    "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-works/benozzo-in-the-international-scene/visit-of-the-queen-of-sheba-to-king-solomon-and-the-stories-of-saul-and-david/"
+  ],
+  "edMarco": [
+    "Museo di San Marco · Cosimo, Michelozzo and Angelico’s frescoes",
+    "https://museitoscana.cultura.gov.it/news/firenze-museo-di-san-marco-il-museo-festeggia-i-150-anni-con-il-ritorno-della-pala-di-san-marco-del-beato-angelico-restaurata-dallu2019opificio-delle-pietre-dure/"
+  ],
+  "edMichel": [
+    "Treccani · Michelozzo’s sculptural collaborations",
+    "https://www.treccani.it/enciclopedia/michelozzo/"
+  ],
+  "edBiondi": [
+    "Museo di San Marco · Lucia Biondi on the limits of reconstructing the Strozzi Deposition",
+    "https://museodisanmarco.blog/2026/09/25/il-restauro-pittorico-come-traduzione-intervista-a-lucia-biondi-restauratrice-di-tre-opere-di-beato-angelico/"
+  ],
+  "edOld": [
+    "Web Gallery of Art · Donatello’s stuccoes and doors in the Old Sacristy",
+    "https://www.wga.hu/html/d/donatell/2_mature/sacristy/index.html"
+  ],
+  "edBos": [
+    "Museum Boijmans Van Beuningen · Bosch, advance payment of September 1504",
+    "https://www.boijmans.nl/index.php/collectie/kunstenaars/3077/jheronimus-bosch"
+  ]
+})
+ insert('a83','Reading by the leaf',[
+  'An interruption in a calendar can outlast everyone who planned it. By 1416 the brothers and the duke were dead. The Nijmegen researchers suggest plague as the probable cause for the brothers. The manuscript cannot diagnose an illness. What it preserves is the awkward practical legacy of a court appointment. A new owner could obtain the painted leaves and a stock of drawings still awaiting colour. The duke could no longer be consulted about what should happen on the next leaf.',
+  '^limHome','^limMet'
+ ])
+ insert('a51','Reading a dispersed altarpiece',[
+  'The Roman job continued after Gentile died. Pisanello took it up and left it unfinished in turn. What survives of the paint is a scrap of architectural decoration. For the figures we have to change witnesses. The humanist Bartolomeo Facio singled out the busts of prophets for their resemblance to marble. The drawing by Borromini discussed in the Dizionario Biografico offers evidence about the disposition of the scheme. An indication of how to read the wall and a judgement about the illusion of stone come down to us separately. Neither tells us exactly where the second painter took over.',
+  '^r8GentileLife'
+ ])
+
+ revise("a6","a12",{"type":"Ducal employment","text":"Two dukes of Burgundy employed these artists a generation apart. The repetition of the name Philip can conceal the change of employer."})
+ revise("a6","a13",{"type":"Gestures of grief","text":"Compare an angel on the surviving pedestal of the Great Cross with a human mourner in Rogier’s Descent. The Champmol figure shown here belongs to a Calvary, distinct from the procession around the duke’s tomb."})
+ revise("a7","a9",{"type":"One room, two commissions","text":"Brunelleschi designed the Old Sacristy at San Lorenzo. Donatello worked on its bronze doors and coloured stuccoes."})
+ revise("a8","a9",{"type":"The Baptistery workshop","text":"Donatello worked on Ghiberti’s first set of bronze doors for the Florentine Baptistery."})
+ revise("a7","a11",{"type":"Arches in use","text":"Compare Brunelleschi’s Foundling Hospital arcade with the painted arches of Angelico’s San Marco Annunciation. Similar forms alone cannot establish a shared patron."})
+ revise("a12","a21",{"type":"Two court records","text":"Philip the Good’s employment of Jan and Philip the Handsome’s order from Bosch belong to different generations of Burgundian patronage."})
+ revise("a83","a51",{"type":"Courtly crowds","text":"Locate the duke at his New Year feast and the first king arriving before the child. What makes a high-ranking person recognisable among so many richly dressed companions?","pics":["83_2","51_1"]})
 })()
