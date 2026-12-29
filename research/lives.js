@@ -437,6 +437,8 @@ const lives={
   "The frame, omitted in the reproduction here, also admits two presences the painter has kept out of the room. The arms identify the patron, the moneychanger Benedetto Guardi, who ordered the work in 1489 for his family chapel. An image of Christ suffering makes the outcome of the conversation available to the worshipper. Imagine teaching a young painter where to put each part of this story. A visitor can pass from the beginning to the end simply by lowering the eyes.",
   "#The teacher’s child at the door",
   "Filippo died at Spoleto in 1469. His son Filippino, born to the painter and Lucrezia Buti, was still a boy. The painters’ confraternity register places him with Botticelli in 1472. The direction in which a design travelled on such an occasion is not easy to establish. The boy might recognise something of his father’s in the work his new master put in front of him. The master might have an excellent reason to preserve a sheet the boy brought from home.",
+  "^filFamily",
+  "^filRegistro",
   "The connection has caused a great deal of work for cataloguers. The early pictures of Filippino once accumulated under invented names as people tried to distinguish a particularly lively intelligence among the works associated with Botticelli. Behind a modern attribution lies a rather affecting social fact. A man in his twenties had acquired some responsibility for the professional future of the son of the person who had helped to form him.",
   "Filippino would later complete the Brancacci cycle left unfinished in Masaccio’s lifetime. The boy educated in the company of Botticelli had learnt how to bring his own hand into an enterprise begun before his father had made his name. There were few more practical examinations in the history of Florentine painting.",
   "^bot",
@@ -789,6 +791,8 @@ const studies={
  ]
 }
 Object.assign(library.sources,{
+  "filFamily": ["Enrico Parlato · Filippino Lippi, Dizionario Biografico degli Italiani 65 (2005), early documents and family", "https://www.treccani.it/enciclopedia/filippino-lippi_(Dizionario-Biografico)/"],
+  "filRegistro": ["Herbert P. Horne · Alessandro Filipepi (1908), p. 31, painters’ confraternity register, Libro Rosso f. 56v (PDF 77)", "https://upload.wikimedia.org/wikipedia/commons/9/9b/Alessandro_Filipepi%2C_commonly_called_Sandro_Botticelli%2C_painter_of_Florence_%28IA_alessandrofilipe00horn%29.pdf#page=77"],
  arCim:["Uffizi · Cimabue, Santa Trinita Maestà, paragraph identifying the four figures beneath the throne", "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-and-prophets-santa-trinita-maesta"],
  arChampmol:["Dana Goodgal-Salem, Sluter et la transformation du portail à Champmol, pp. 263 and 274, especially note 13 · Dijon municipal library", "https://bm.dijon.fr/documents/MEMOIRES%20CACO/1832-2001/1987-1989-035-28-263-284-1393136.pdf#page=12"],
  arStair:["Steven Zucker and Beth Harris, Fra Angelico, The Annunciation · Smarthistory, transcript at 0:04, approach from the cloister", "https://smarthistory.org/fra-angelico-the-annunciation-c-1438-47/"],

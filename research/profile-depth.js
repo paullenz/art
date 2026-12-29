@@ -814,8 +814,6 @@ Scholarly · Reconstruct Giovanni’s early career twice, first accepting and th
 for(const id of ['a17','a45']){
  const ch=library.chapters[id]
  ch.refs=[...new Set([...ch.refs,'filFamily','filRegistro'])]
- const idx=ch.lines.findIndex(l=>l.includes('confraternity register places him')||l.includes('1472 confraternity record places Filippino'))
- if(idx>=0)ch.lines.splice(idx+1,0,'^filFamily','^filRegistro')
 }
 
 })()
