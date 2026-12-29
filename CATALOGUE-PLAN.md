@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · manual AR29-weeks-124909 · 29 December 2026 12:49:09 UTC · base 5bef1d1 · previous claim released before edits. Week 21, remaining eight weeks, methods and shared readings. No expansion.
+
 ## AR29-A–E · Sample complete, wider review open · 29 December 2026
 
 Manual 451-20261229-123057 began 12:30:57 UTC, base b47fb30. Claim 2320c43 released with this entry. Checkpoints c9a54bb and 0fa4a16. No schedule, author, rights, private work or content expansion changes.
