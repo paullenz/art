@@ -1,5 +1,9 @@
 # Artist catalogue\n
 
+## ACTIVE CLAIM · AR29-D · manual-light-20261229-160606-UTC, started 16:06:06 UTC, base 90679f4 after the previous release
+
+Verify the previous live publication and source parity. Continue the unread route from a74, a68, a73 and connected biographies. No expansion.
+
 ## AR29-D correction · 29 December 2026
 
 A live read-through found a duplicated phrase in the Antonello passage and a nearby repeated qualifier in the Giorgione passage. The correction publication [`3d2e27fc1ed3`](https://github.com/paullenz/art/commit/3d2e27fc1ed3e8c1ddb49feb0bcc131f1b13ee63) replaces those two sentences only, preserving the evidence and all counts. It releases the correction claim. The final route remains 25,707 words reviewed, 38 light edits and net +50 words; the correction is wording-only within that pass. The next continuation point remains after a34: preselect a82, a74, a68 and a61, then a81/a73 only if still unread.
