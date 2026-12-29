@@ -204,4 +204,18 @@
  revise("a44","a43",{"type":"Two ways of cutting a line","text":"Follow the lines inside a skeleton’s chest and across a living torso. What must be cut away to leave a white rib or a dark shadow?"})
  revise("a138","a137",{"type":"Architecture and authority","text":"Judge the distance to the next opening in each building. How much of the route does the figure in front allow you to see?"})
  revise("a143","a137",{"type":"Designer and block cutter","text":"Compare The Three Christian Heroines with Lovers Surprised by Death. What distinguishes the hands of a designer and a cutter when both names belong to both sheets?"})
+ Object.assign(library.sources,{
+  "edFish": [
+    "Vatican Museums · The Miraculous Draught of Fishes",
+    "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/mostre/2024/33_raffaello_pesca_miracolosa_en.pdf#page=1"
+  ],
+  "edSist": [
+    "Vatican Museums · Sistine chronology, 27 October 1481, PDF p. 36",
+    "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/eventi/2014/convegno_sistina_guida_en.pdf#page=36"
+  ]
+})
+
+ revise("a17","a20",{"type":"Ghirlandaio between two commissions","text":"Ghirlandaio connects a Florentine colleague with a painter whose work travelled from Bruges. How do the grounds for the two connections differ?"})
+ revise("a24","a25",{"type":"A contract in Rome","text":"Ghirlandaio and Perugino shared a contract for the Sistine walls. Compare the bystanders in the square with the visitors approaching a bed in Ghirlandaio’s Florentine Birth of the Virgin."})
+ revise("a17","a24",{"type":"A Roman commission","text":"Botticelli and Perugino contracted for the Sistine wall paintings in 1481. Compare the intervals between heads in a grove and in a public square."})
 })()
