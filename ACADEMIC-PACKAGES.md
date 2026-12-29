@@ -1,0 +1,49 @@
+# Ten proposed academic work packages
+
+29 December 2026 · [Course plan](COURSE-PLAN.md) · [Catalogue plan](CATALOGUE-PLAN.md) · [Research findings](RESEARCH-FINDINGS.md)
+
+This is a proposed order for the existing AR29 review. The current handover governs scheduled work. The first package develops its next assignment. Stay within Western Europe, 1250–1600. Use large connected groups and save tested work progressively. A package may span runs. Where evidence is inaccessible, leave a precise lead and continue the accessible work.
+
+## 1 · From looking to using a document
+
+Follow Weeks 7–12 and 16 through the source exercises, objects, original settings and two 1,500-word briefs. Compare a cross-media essay with an answer that assumes the spectator could stand anywhere. Test a commentary that cites two accounts derived from a single source, then replace one with independent evidence. Record the effect on marks. Fix the affected readings and instructions.
+
+## 2 · The remaining three portfolio assignments
+
+Follow Weeks 17–24 back to the project notebook. Test the 2,500-word Bosch essay through the accessible text route, the timed analysis on an unfamiliar image, and a 5,000-word project carrying one question from Week 8 to its conclusion. Repeat borderline judgements in a different order. Check the six weights, downloads and separation of the final. Record any material changes of judgement.
+
+## 3 · Challenge the first three research leads
+
+Trace F001 through Portuguese scholarship and the database history. Seek the commencement clause for F002 and the relevant notarial text for F003. Search for prior explanations in the relevant languages. Give each a dated decision, including a reason to downgrade or close it. Record an archival locator wherever direct inspection remains outstanding. Do not infer priority from silence.
+
+## 4 · Who taught whom?
+
+Review the existing Lisbon and Viseu workshop network alongside the Ghiberti, Lippi and della Robbia families. Follow each consequential relationship through biographies, timelines, connections, studies and lessons. Distinguish employment, service, kinship, collaboration and documented instruction. Produce a cross-referenced list of corrected or qualified links.
+
+## 5 · What survives of the object?
+
+Trace evidence for date, material, dimensions, original setting, separated panels, frames and restoration across a connected selection of Italian and northern works. Start with the Trinity, Ognissanti Madonna and Strozzi Adoration. Check caption, study, comparison and course versions against collection and conservation records. Show exactly which conclusions depend on the modern display.
+
+## 6 · Who was able to look?
+
+Read civic, domestic, courtly and devotional material together. Examine the evidence for access, gender, labour, patronage and exclusion in Florence, Bruges and at least one Iberian setting. Separate a documented response from one inferred from composition. Revise a connected route through each setting and use contemporary testimony where available.
+
+## 7 · When methods change an answer
+
+Build three comparisons within existing lessons, starting with the Arnolfini Portrait, the Garden of Earthly Delights and a Florentine commission. Pair named scholars at passage level. Identify a specific feature on which the methods produce different conclusions, or explain why both accounts can hold. Test whether a learner can defend a choice of method without relying on a list of names.
+
+## 8 · Can a reader reconstruct the argument?
+
+Audit required readings across all 24 weeks and their linked studies. Use the first seven packages to prioritise passages where access or attribution matters most. Check author, edition, translator, locator and accessible alternatives. Record where a summary changes the question students can answer. Test the core route without paid access. Count unresolved items separately.
+
+## 9 · A fresh test of the revised site
+
+Freeze the revised edition before sampling. Select 100 previously untested claims across the five original content categories, with 12 general and eight targeted checks per category. Include less studied makers and regions. Keep the new results separate from the first 500. Recheck earlier repairs as a distinct exercise, follow recurrent problems into neighbouring material and publish the limitations.
+
+## 10 · Decide what is ready to expand
+
+Read representative routes end to end, from catalogue to essay, exercise, marking and next lesson. Check mobile and desktop use, source access, rights, search, saved notes and public release. Map the missing Term 3 bridge and later prerequisites without writing new weeks. Deliver a reasoned recommendation on expansion, with remaining risks, priority repairs and the next catalogue-led group.
+
+## Evidence to retain at each handover
+
+Log the baseline, pages examined, source locators, changes, unresolved questions, checks and next action in the existing audit and plans. Record any candidate finding or changed verdict in the separate register. Avoid a discovery quota. Leave strong prose intact. Measure success by the arguments a reader can now check and the tasks a learner can complete.

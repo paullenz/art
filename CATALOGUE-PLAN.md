@@ -1,5 +1,11 @@
 # Artist catalogue\n
 
+## Standing practice · Research findings · 29 December 2026
+
+Maintain the [research findings register](RESEARCH-FINDINGS.md) in every substantive review. Check for existing entries before adding a lead. Record the evidence, alternative explanation, prior scholarship, novelty assessment and next check. Update the same entry as evidence changes. Routine internal corrections stay in the [academic audit](ACADEMIC-AUDIT.md). A package may yield no new finding.
+
+[Ten proposed work packages](ACADEMIC-PACKAGES.md) develop the AR29 priorities. The current handover below remains in force. Begin with the Week 12 comparison and Week 16 source commentary.
+
 ## AR29 · Year One and documentary checks · 29 December 2026
 
 Manual run started at 18:00 UTC on cd14ec2. Claim a842c02 is released here. [Reading revisions](https://github.com/paullenz/art/commit/db24194a75622943079b39c7bb09e2f6c55694cb) · [course and marking](https://github.com/paullenz/art/commit/fd5519dc9cb93d0c21538944847f6605a4ee0b04) · [bibliographies](https://github.com/paullenz/art/commit/9f7336d4b147934e6cb4edf107d1d9f65790e7d3) · [release](https://github.com/paullenz/art/commit/fd6e503b6c5c8c4401b066590fc07b19a90d8bf3) · [evidence and assessment notes](ACADEMIC-AUDIT.md).

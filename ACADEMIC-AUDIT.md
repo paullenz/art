@@ -4,6 +4,8 @@
 
 This is an internal source check conducted with ChatGPT. It records how far individual sources support specific statements. Several claims may depend on a single publication. No figure here estimates the accuracy of the site or represents independent peer review.
 
+[Research findings and assessments of originality](RESEARCH-FINDINGS.md) · [Proposed review sequence](ACADEMIC-PACKAGES.md)
+
 ## Sampling and revision history
 
 Use [the fixed edition](https://github.com/paullenz/art/tree/1a27b3c9f5dfaee5cfc33a8f94313820b15f1b3e) for all 500 claims. Preserve each baseline reading and record subsequent repairs separately. Each row identifies one proposition, its page and the relevant passage in the linked source key. G means general coverage. T marks a deliberately selected difficulty. Avoid recounting the same proposition in different views. Classify the original as supported, qualified, contradicted or unverifiable. Record access failures separately. A reader can reproduce a batch by searching the named page and source for the words or figures in the row.
