@@ -1,3 +1,7 @@
+## ACTIVE · BIG29 · 29 December 2026 · manual-20261229T224613Z
+
+Started 2026-12-29T22:46:13Z UTC from expected main head 327bff7 after the released AR29 Package 10 recommendation. BIG29 is now eligible. This run begins at the recorded continuation after Luca della Robbia and plans three linked packages: (1) Andrea della Robbia’s Innocenti roundels and the Met workshop tondo; (2) the paired Santa Croce monuments of Bernardo Rossellino and Desiderio da Settignano; (3) Antonio Rossellino’s Chellini bust and the family/workshop connections. Existing Della Robbia material is preserved; new claims will distinguish documented family or workshop evidence from inference, observation and dispute. No image is being embedded without a fresh rights decision. Save a tested checkpoint and record exact package progress before release.
+
 # Artist catalogue
 
 ## AR29 · Package 10 complete · 29 December 2026 · released · manual-20261229T220400Z
