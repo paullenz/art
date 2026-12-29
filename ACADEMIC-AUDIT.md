@@ -576,7 +576,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 318|T|[tie.a9.a11](https://paullenz.github.io/art/#connections/a9)|Michelozzo collaborated with Donatello on Prato pulpit|edMichel pergamo|Supported
 319|T|[tie.a11.a14](https://paullenz.github.io/art/#connections/a11)|Lorenzo Monaco responsible for Strozzi predella|edBiondi passaggio di consegne|Supported
 320|T|[tie.a17.a22](https://paullenz.github.io/art/#connections/a17)|Filippino replaced Leonardo’s unfinished Adoration|39.1 opening|Supported
-321|T|[tie.a12.a21](https://paullenz.github.io/art/#connections/a12)|Van Eyck sent to Portugal in 1428|12.0 diplomatic journey|Supported
+321|T|[tie.a12.a21](https://paullenz.github.io/art/#connections/a12)|Bosch received an advance for a Last Judgement in 1504|edBos September payment|Supported
 322|T|[tie.a15.a17](https://paullenz.github.io/art/#connections/a15)|San Romano series in Palazzo Medici in 1492|r6Gordon section on 1492|Supported
 323|T|[tie.a12.a13](https://paullenz.github.io/art/#connections/a12)|Rolin kneels opposite Virgin|q3rlx description|Supported
 324|T|[tie.a18.a30](https://paullenz.github.io/art/#connections/a18)|NGA credits both Titian and Bellini|italy10_j18 accession 1942.9.1|Supported
@@ -613,7 +613,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 
 | ID | Set | Page | Baseline claim | Source and locator | Finding |
 |---|---|---|---|---|---|
-326|G|[12_1](https://paullenz.github.io/art/#12_1)|Painted in 1434|12_1 date|Supported
+326|G|[12_1](https://paullenz.github.io/art/#12_1)|Position of the man’s feet changed|camp451 technical examination, three versions of each foot|Supported
 327|G|[12_1](https://paullenz.github.io/art/#12_1)|Oil on oak|12_1 medium|Supported
 328|G|[12_1](https://paullenz.github.io/art/#12_1)|NG186|12_1 inventory|Supported
 329|T|[12_1](https://paullenz.github.io/art/#12_1)|82.2 × 60 cm|12_1 dimensions|Supported
@@ -835,7 +835,7 @@ Eight groups of 25, each with 15 general and ten targeted checks. The pages were
 
 | ID | Set | Page | Baseline claim | Source and locator | Finding |
 |---|---|---|---|---|---|
-451|G|[tie.a165.a164](https://paullenz.github.io/art/#connections/a165)|Larousse links Goujon and Lescot at the Louvre|cat165_0 nouveau Louvre|Supported
+451|G|[tie.a165.a164](https://paullenz.github.io/art/#connections/a165)|Goujon relief came from Saint-Germain-l’Auxerrois|cat165_1 place of origin|Supported
 452|G|[tie.a29.a30](https://paullenz.github.io/art/#connections/a29)|Giorgione disputed payment for canal façade in 1508|night 8 November|Supported
 453|G|[tie.a26.a22](https://paullenz.github.io/art/#connections/a26)|Bramante and Leonardo both active in Milan|renx3_2 chronology, Castello Sforzesco|Supported
 454|G|[tie.a24.a25](https://paullenz.github.io/art/#connections/a24)|Four painters contracted for ten frescoes|edSist PDF 36, 27 October 1481|Supported
@@ -844,7 +844,7 @@ Eight groups of 25, each with 15 general and ten targeted checks. The pages were
 457|G|[tie.a2.a3](https://paullenz.github.io/art/#connections/a2)|Robert kneels as Louis crowns him|edLouis Roberto inginocchiato|Supported
 458|G|[tie.a19.a20](https://paullenz.github.io/art/#connections/a19)|Met identifies the Portinari couple|45.0 title and sitter names|Supported
 459|G|[tie.a28.a31](https://paullenz.github.io/art/#connections/a28)|Sebastiano’s picture went to Narbonne|lazarus paragraph on 1520|Supported
-460|G|[tie.a0.a1](https://paullenz.github.io/art/#connections/a0)|Laudesi commissioned Duccio’s panel in 1285|1.2 commission paragraph|Supported
+460|G|[tie.a0.a1](https://paullenz.github.io/art/#connections/a0)|Uffizi considers early work alongside Cimabue likely|1.2 early 1280s paragraph|Supported
 461|G|[tie.a3.a4](https://paullenz.github.io/art/#connections/a3)|Presentation for San Crescenzio chapel|comm8_p4 first paragraph|Supported
 462|G|[tie.a172.a171](https://paullenz.github.io/art/#connections/a172)|Agreement names Luca, Michelozzo and Maso|cat172_3 PDF 240, document 5|Supported
 463|G|[tie.a171.a8](https://paullenz.github.io/art/#connections/a171)|Michelozzo working on Matthew by January 1422|cat171_2 nettatura and Catasto|Supported
@@ -930,3 +930,34 @@ Eight groups of 25, each with 15 general and ten targeted checks. The pages were
 - [roc · scuolagrandesanrocco.org](https://www.scuolagrandesanrocco.org/en/tintoretto/sala-dellalbergo/)
 - [v26Can · collections.louvre.fr](https://collections.louvre.fr/en/ark:/53355/cl010064382)
 
+
+## Reconciliation · 29 December 2026
+
+Four general or targeted checks overlapped earlier propositions. The revision retains the original pages, strata and identifiers. The previous readings remain in [the checkpoint](https://github.com/paullenz/art/blob/0fa4a166d961bf279cff8fa73340479a62f7a79b/ACADEMIC-AUDIT.md). Replaced the Portugal journey (321, see 077), portrait date (326, see 078), Louvre collaboration (451, see 187 and 190) and Rucellai commission (460, see 056–057). The substitutions were deliberate after inspection. The following sources support the revised rows.
+
+- [edBos · Museum Boijmans Van Beuningen, September 1504](https://www.boijmans.nl/index.php/collectie/kunstenaars/3077/jheronimus-bosch)
+- [camp451 · Lorne Campbell, NG186, technical notes and figs. 12–13](https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait)
+- [cat165_1 · Louvre, Déploration du Christ, place of origin](https://collections.louvre.fr/en/ark%3A/53355/cl010091940)
+- [1.2 · Uffizi, Rucellai Madonna, proposed association](https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-known-as-the-rucellai-madonna)
+
+### Finding outside the sample
+
+The [Arnolfini study](https://paullenz.github.io/art/#12_1) reversed the direction of the change in the woman’s gaze. Her eyes were lower in the drawing. In the painted state her gaze moved towards the man. Revised the viewing experiment and its inference. See [Billinge and Campbell, National Gallery Technical Bulletin 16, fig. 6 and plate 3](https://www.nationalgallery.org.uk/media/15730/billinge_campbell1995.pdf#page=3) and Campbell above. This is an additional correction outside the 500.
+
+### Scope of the result
+
+Area | Claims | Units sampled | Units outside this sample
+---|---:|---:|---:
+Artists including pilot | 150 | 29 of 107 | 78
+Object pages | 100 | 20 of 361 | 341
+Connections | 75 | 75 of 175 | 100
+Historical topics | 100 | 20 of 31 | 11
+Year One weeks | 75 | 15 of 24 | 9
+
+Units count page identifiers or individual relationships. Object pages can show different views. Sampling one statement does not clear a whole page. Shared material, guides, image rights, the final paper and later weeks have no separate claim allocation. Year One weeks 1, 2, 6, 8, 15, 18, 21, 23 and 24 remain outside this sample. Prioritise those weeks, technical descriptions of changes during painting and uncited narrative passages in future checks.
+
+Of 300 general checks, 300 were supported. Of 200 targeted checks, 192 were supported, five qualified, two contradicted and one unverifiable. The pilot, purposive selection, shared authorities and repeated subjects preclude a site-wide accuracy estimate. The original judgements remain visible after correction.
+
+- Removed an unsupported frame date (030).
+- Made competing dates visible (055, 065), limited the interpretation of an agreement (060), narrowed a biographical interval (069) and separated discovery from reinstallation (365).
+- Distinguished chests from account covers (059) and corrected the burnisher reading against the assigned edition (114).

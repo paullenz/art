@@ -97,7 +97,7 @@ const papers=(()=>{
  $('#lockExam').onclick=finish
  interval=setInterval(tick,500);tick();return
  }
- end.innerHTML=`<h2>After the reveal</h2><p>${f.review}</p><p>${link('compare/'+f.images.join('/'),'Reopen the pair with shared zoom →')}</p>
+ end.innerHTML=`<h2>After the reveal</h2>${id==='final'?'<p>Save a claim from your answer that changed when you saw the caption. In <a href="#course/y2w01">Year Two’s opening lesson</a>, try the same experiment before reading the names. Carry the revised claim into your first comparison. The draft resumes at Term 4.</p>':''}<p>${f.review}</p><p>${link('compare/'+f.images.join('/'),'Reopen the pair with shared zoom →')}</p>
  <label class="courseNote">Revision · kept separate from the locked script<textarea id="afterPaper" style="width:100%"></textarea></label>
  <p>Download this attempt for marking in chat. The full course download keeps every attempt. No submission is automatic.</p>
  <button id="singlePaper">Download this attempt</button>

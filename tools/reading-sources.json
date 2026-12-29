@@ -1,6 +1,6 @@
 [
   "data.js?v=8291",
-  "library.js?v=31",
+  "library.js?v=451",
   "research/history.js?v=8",
   "research/lives.js?v=251",
   "research/techniques.js?v=6",
@@ -27,7 +27,7 @@
   "research/botticelli.js?v=1",
   "research/leonardo.js?v=1",
   "research/technical.js?v=1",
-  "research/unseen.js?v=2",
+  "research/unseen.js?v=451",
   "research/year-one.js?v=1",
   "research/year-two.js?v=4",
   "research/y2w01.js?v=1",
@@ -87,7 +87,8 @@
   "research/profile-sitters.js?v=2",
   "research/profile-evidence.js?v=4",
   "research/profile-patrons-ii.js?v=4",
-  "course.js?v=251",
+  "research/academic-practice.js?v=451",
+  "course.js?v=451",
   "research/portrait-studies.js?v=1",
   "records/study-text.js?v=2",
   "research/q15-verhulst.js?v=1",
@@ -101,10 +102,10 @@
   "research/citation-consolidation.js?v=1",
   "research/object-repairs.js?v=5",
   "records/schema-v1.js?v=1",
-  "records/bruges-v1.js?v=2",
+  "records/bruges-v1.js?v=451",
   "records/relative-scale.js?v=1",
   "records/compare.js?v=4",
   "records/mirrors.js?v=1",
-  "records/connections.js?v=2",
-  "app.js?v=59251"
+  "records/connections.js?v=451",
+  "app.js?v=59451"
 ]

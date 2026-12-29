@@ -441,6 +441,7 @@ function board(){
  <p>The current review covers Western Europe from 1250 to 1600. This first syllabus concentrates on Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work. Start the shared project notebook in week 8.</p>
  <p>The <a href="#course/23">90-minute visual analysis in week 23</a> is one of six portfolio assignments. The <a href="#course/final">three-hour Year One final</a> has its own mark.</p>
  <p>Choose a research object you can visit twice if possible. Keep your first account so you can compare it with your revised argument.</p></div></div>
+ ${academicPractice.progression(assessment)}
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
  <p>Use the weights for self-assessment. Keep long essays in your own documents and use the weekly notebook for arguments and working notes. This is independent study. Optional tutor feedback carries no academic credit.</p>
  ${assessment.map(([n,t,length,weight,task])=>`<h3>${link('course/'+n,t)}</h3><small>Week ${n} · ${length} · ${weight}%</small><p>${task}</p>`).join('')}
@@ -460,7 +461,7 @@ function board(){
  return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=foundations.cases.length?'Full lesson':'Study guide'} →</small></a>`
  }).join('')}</div>`).join('')}
  <div class="courseBox"><h2>After Week 24</h2>
- <p>Year One ends here. When you’re ready, open the ${link('course/final','Year One final examination')}. Year Two is a working draft. Its lessons begin with Term 4. The numbering skips Term 3, so you can go straight from Week 24 to ${link('course/y2w01','the first week of Year Two')}.</p>
+ <p>Bring your Week 23 reading of the tribunal and your Week 24 thesis to a final revision session. Separate the painter’s reported words from your own view of his picture. Then put your notes away for the ${link('course/final','Year One final examination')}. Year Two is a working draft. Its lessons begin with Term 4. The numbering skips Term 3, so you can go straight from Week 24 to ${link('course/y2w01','the first week of Year Two')}.</p>
  <p id="laterProgress">${[...yearTwo.weeks.keys()].filter(id=>progress[id]?.done).length} of ${yearTwo.weeks.size} Year Two weeks complete</p></div>
  ${yearTwo.board(progress)}
  </section></div>`
@@ -517,7 +518,7 @@ function week(n){
  ${visits.lesson(n)}
  ${input('notes','Study notes · details, sources and objections')}
  ${n<=foundations.cases.length?challenge(n,d):''}
- ${methods(n)}
+ ${methods(n)}${academicPractice.reading(n)}
  <h2>Make your case</h2><small>Independent writing · 35 minutes</small><p>${w.task}</p>
  ${due?`<div class="courseBox"><small>Portfolio ${assessment.indexOf(due)+1} · ${due[2]} · ${due[3]}%</small><h3>${due[1]}</h3><p>${due[4]}</p><p class="hint">Complete this longer task in your own time. Use the marking guide on the course overview.</p></div>`:''}
  ${[8,12,16,21,24].includes(n)?'<details class="courseBox" id="projectPlan"></details>':''}

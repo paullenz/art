@@ -278,6 +278,73 @@ for(let o of topics){
 }
 
 const checkedPassages={
+
+ "t0": [
+  "476–480",
+  "Who paid for the glass?",
+  "At Chartres the shoemakers at work below the Good Samaritan belong to window 44. Their presence gives the trade a place in the story of charity. To reconstruct the finances we would also need to know who ordered the work, what was promised and how the money changed hands. Williams questions the inference from an occupational image to collective sponsorship.",
+  [
+   "https://www.therosewindow.com/pilot/Chartres/donors.htm",
+   "The Rose Window · Chartres, window 44"
+  ],
+  [
+   "https://press.uchicago.edu/ucp/books/book/chicago/B/bo3634804.html",
+   "Jane Welch Williams · Bread, Wine, and Money, publisher’s synopsis"
+  ]
+ ],
+ "t4": [
+  "481–485",
+  "Two different maps of a wall",
+  "A sinopia records decisions about the design on the rough arriccio. The edges of successive patches of intonaco can preserve a different sequence, the order in which fresh plaster went on. Follow a contour across a join. The line can continue where the day’s work stopped.",
+  [
+   "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-artistic-techniques/fresco/",
+   "Museo Benozzo Gozzoli · fresco, stages of preparation"
+  ],
+  [
+   "https://www.nationalgallery.org.uk/paintings/glossary/fresco",
+   "National Gallery · Fresco, giornata and dry additions"
+  ]
+ ],
+ "t8": [
+  "486–490",
+  "A badge changes company",
+  "Close the Wilton Diptych and the white hart rests alone. Open it and count the eleven angels, then look just below their shoulders. The repetition of Richard’s badge makes heaven look startlingly like a royal household. That last comparison is our reading of the distribution of an identifiable device.",
+  [
+   "https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/the-wilton-diptych",
+   "National Gallery · The Wilton Diptych, exterior and badges"
+  ]
+ ],
+ "t12": [
+  "491–495",
+  "Which doors did you see?",
+  "Six of the ten narrative panels came loose in the flood of 1966. A copy took the place of the doors in 1990. A photograph taken at the Baptistery today is good evidence for the height at which a visitor encounters Abraham. For the worked surface of the bronze, turn to the museum’s original.",
+  [
+   "https://duomo.firenze.it/en/opera-magazine/post/4434/ghiberti-s-golden-door-one-of-the-greatest-masterpieces-from-the-renaissance",
+   "Opera del Duomo · flood and replacement"
+  ],
+  [
+   "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8622/lorenzo-ghiberti-porta-del-paradiso-del-battistero-1425-1452",
+   "Opera del Duomo · Gates of Paradise, 1425–52"
+  ]
+ ],
+ "t26": [
+  "496–500",
+  "A picture in a collection",
+  "When Marcantonio Michiel recorded the Tempest in 1530, Gabriele Vendramin owned it. The gap between that sighting and the making of the picture leaves room for a purchase or gift. Compare the Louvre’s evidence for where the Wedding at Cana was meant to hang. A refectory gives the interpreter a specific audience to consider.",
+  [
+   "https://www.gallerieaccademia.it/opera/la-tempesta/",
+   "Gallerie dell’Accademia · La tempesta, opening and Vendramin"
+  ],
+  [
+   "https://collections.louvre.fr/en/ark:/53355/cl010064382",
+   "Louvre · Les Noces de Cana, historique"
+  ],
+  [
+   "https://www.scuolagrandesanrocco.org/en/tintoretto/sala-dellalbergo/",
+   "Scuola Grande di San Rocco · the ceiling competition"
+  ]
+ ]
+,
  "t13": [
   "251–255",
   "A date borrowed from a copy",
@@ -403,7 +470,7 @@ const checkedPassages={
   [
    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
    "National Gallery · NG186, signature and dimensions"
-  ]
+  ],["https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait","Campbell · changes to the feet and gaze, figs. 12–13"]
  ],
  "17_13": [
   "331–335",
@@ -960,7 +1027,7 @@ function detail(o){
  let narrative=guided?StudyText.show(id,guided):study?`<h2>${study.heading}</h2>${study.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<p class="links">${study.refs.map(([name,url])=>outside(url,name)).join('<br>')}</p>`:o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${owner.title} · ${objectFiles[id]?.[0]||"c. "+w.year}</p><p>${id===owner.im?owner.p:owner.keys[1]===id?owner.r:w.specificPrompt||'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
  main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||(!o.kind&&objectFiles[id]?.[0])||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1>${essayLinks(o)}${o.kind?"":visits.work(id)}<div class="split">${figure(id)}<article>${narrative}
  ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
- ${reviewNote(o.id)}
+ ${reviewNote(o.id)}${academicPractice.reading(o.id)}
  <div class="row"><a class="more" href="#compare/${id}/${study?.pair||second||others[0].im}">Compare${study?" with "+W[study.pair].title:""} ↗</a>${o!==owner?link(owner.id,'Read about '+owner.title):''}</div>
  <div class="links hint">Further reading &nbsp; <a href="${a.link}" target="_blank" rel="noopener">${new URL(a.link,location.href).hostname.replace(/^www\./,"")} ↗</a> · <a href="${owner.reference||'https://en.wikipedia.org/wiki/'+owner.wiki}" target="_blank" rel="noopener">Artist reference ↗</a></div><hr>${notebook(o.id)}</article></div>
  ${essays[o.id]?(typeof ChapterText==='undefined'?chapters(o):ChapterText.display(o)):'<h2>Connections</h2>'+grid([...related,...others].slice(0,4))}
@@ -1035,7 +1102,7 @@ function render(){
  else if(['gallery','artists','search','ideas'].includes(page)){
  if(!entry(window.previous)){query='';region='All regions'}
  category=({gallery:'Gallery',artists:'Artist',ideas:'Ideas',search:'Everything'})[page];catalogue(page)}
- else if(page==='about')main.innerHTML=`<section class="links" style="overflow-wrap:anywhere"><h1>About this edition</h1><p>The current editorial review covers Western Europe from 1250 to 1600. The wider collection remains available.</p><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>Selected studies of European, Mughal and New Spanish art. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline extends into the eighteenth century. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><div class="auditNote"><h2>How this edition is made</h2><p>ChatGPT researches, drafts and revises the text under the project owner’s direction. It can misread a document or carry a mistake from one account into another. This edition has no independent academic peer review.</p><p>Where a passage has a Sources disclosure, open it to see which claim a document, object record or technical examination supports. A reading list gives wider context. For assessed work, consult and cite the original publication, recording the page or catalogue number you used.</p><p>The <a href="https://github.com/paullenz/art/blob/main/ACADEMIC-AUDIT.md">audit and corrections register</a> identifies the passages checked, dates and unresolved questions. A check covers only the claim listed. Automated tests check that the site works. They cannot verify an interpretation.</p><p>To <a href="https://github.com/paullenz/art/issues/new">report a correction on GitHub</a>, include the page link, the sentence in question and the evidence for a change. Issues are public. Please leave out personal details and coursework.</p></div><h2>Images</h2><p>A photograph can have its own licence even when the artwork is in the public domain. Check the original file for attribution, modification and reuse terms. A separate notice marks Italian cultural heritage restrictions reported by Commons. See the <a href="https://github.com/paullenz/art/blob/main/RIGHTS-AUDIT.md">rights audit and evidence tables</a>.</p>${imageRegister()}<p>Open any image’s page for its source and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The register covers embedded images. Where reuse is uncertain, the study links to the source without displaying the image. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. The course cover crops Lorenzo Lotto’s ${link('32_7','Andrea Odoni')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
+ else if(page==='about')main.innerHTML=`<section class="links" style="overflow-wrap:anywhere"><h1>About this edition</h1><p>The current editorial review covers Western Europe from 1250 to 1600. The wider collection remains available.</p><p><a href="#connections">Explore connections between artists</a>. Each extended essay includes its own reading list. Underlined names open another profile or an external reference. A comparison indicates a visual parallel. It is not evidence of a meeting.</p><p>Selected studies of European, Mughal and New Spanish art. Timeline years mark an episode in an artist’s career or a convenient point to study an idea. They do not necessarily mark its origin. Gallery dates are approximate sorting dates. The timeline extends into the eighteenth century. Artist biographies and galleries follow careers beyond that date.</p><p>Regional filters follow the artist’s main setting in this edition. “Active in” uses the first listed event through the end of the life dates and is approximate. Search also accepts “before” and “after”.</p><div class="auditNote"><h2>How this edition is made</h2><p><strong>29 December 2026 · 500 selected claims checked.</strong> The sources supported 492 at the stated scope. Five needed qualification, two were contradicted and one could not be verified. All eight came from the 200 checks deliberately aimed at difficult questions. The register preserves the original judgements and subsequent changes. The sample cannot tell us what proportion of the whole site is correct.</p><p>Dates on notes apply to the passage described. Treat all other claims as unchecked unless the register records a check. Further reading and links to related works do not imply verification.</p><p>ChatGPT researches, drafts and revises the text under the project owner’s direction. It can misread a document or carry a mistake from one account into another. This edition has no independent academic peer review.</p><p>Where a passage has a Sources disclosure, open it to see which claim a document, object record or technical examination supports. A reading list gives wider context. For assessed work, consult and cite the original publication, recording the page or catalogue number you used.</p><p>The <a href="https://github.com/paullenz/art/blob/main/ACADEMIC-AUDIT.md">audit and corrections register</a> identifies the passages checked, dates and unresolved questions. A check covers only the claim listed. Automated tests check that the site works. They cannot verify an interpretation.</p><p>To <a href="https://github.com/paullenz/art/issues/new">report a correction on GitHub</a>, include the page link, the sentence in question and the evidence for a change. Issues are public. Please leave out personal details and coursework.</p></div><h2>Images</h2><p>A photograph can have its own licence even when the artwork is in the public domain. Check the original file for attribution, modification and reuse terms. A separate notice marks Italian cultural heritage restrictions reported by Commons. See the <a href="https://github.com/paullenz/art/blob/main/RIGHTS-AUDIT.md">rights audit and evidence tables</a>.</p>${imageRegister()}<p>Open any image’s page for its source and licence. The main gallery is a selection. The <a href="#commons">extended collection</a> draws on Wikidata, Commons artist galleries and the <a href="https://en.wikipedia.org/wiki/List_of_works_by_Titian">list of works by Titian</a> on English Wikipedia. These records may include workshop material, alternate views and later works outside the timeline. Each reproduction retains the terms on its file page. The register covers embedded images. Where reuse is uncertain, the study links to the source without displaying the image. The following applies to the selected gallery. Reproductions are resized and served as WebP or JPEG images. The opening banner uses a cropped detail of ${link('17_12','Primavera')}. The course cover crops Lorenzo Lotto’s ${link('32_7','Andrea Odoni')}. Creative Commons photographs retain the licences linked beneath them.</p><h2>Further reading</h2><ul>${topics.map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${x.title} · ${new URL(x.link).hostname.replace(/^www\./,"")} ↗</a></li>`).join('')}</ul></section>`
  else home()
  course.back(page,l,r)
  MirrorRoute.connect(location.hash.slice(1),window.previous)

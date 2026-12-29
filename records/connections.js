@@ -198,7 +198,7 @@ const ConnectionPaths = (() => {
     ['a73','a68','visual-analogy','observed','In Hemessen’s picture the brush almost touches the face taking shape on the easel. In Fontana’s the fingers nearest us are at the keyboard. The empty easel behind her leaves us to supply a second activity for those hands.',['fontanaKeys','hemessenEasel']],
     ['a74','a73','teaching-comparison','observed','Nelli’s canvas is roughly seven metres across. Fontana’s self-portrait is less than a foot high. Use the linked museum view for Nelli. Which gestures at the supper table could still be read from the far side of a refectory?',['nelliHall','fontanaKeys']],
     ['a169','a42','family','documented','Pieter Bruegel the Elder married Mayken Verhulst’s daughter, also called Mayken. The comparison of landscape labour tests a visual affinity; it does not establish tuition.',['cat169_0','cat169_14']],
-    ['a9','a10','documented-contact','documented','The payment record places Donatello there as a witness. The two works below are examples of each artist’s practice. Neither is the payment document.',['10.1']],
+    ['a9','a10','documented-contact','documented','On 24 July 1426 Donatello accompanied Masaccio as he collected a payment for the Pisa altarpiece. On 18 December he witnessed a payment to Masaccio. These two encounters put the artists in each other’s company. How much the sculptor contributed to the design remains open. See Gordon, NG3046, notes 117–19.',['10.1']],
     ['a9','a16','possible-access','inferred','The Met describes Mantegna studying sculpture in Padua. The marble David shown here is a Florentine comparison. The opportunity in Padua concerns different sculptures.',['padua']],
     ['a2','a10','influence','inferred','The National Gallery traces the use of light to model bodies back to Giotto. The resemblance concerns a way of painting, across a gap of several generations.',['10.0']],
     ['a7','a10','influence','disputed','Santa Maria Novella presents a traditional attribution of the perspective. The Max Planck project offers a different construction. Reconstructing a method cannot by itself identify who supplied it.',['r7Trinity','perspective']],
@@ -214,6 +214,83 @@ const ConnectionPaths = (() => {
     if(matches.length!==1||sources.some(k=>!(extra[k]||library.sources[k])))continue
     reviewed.set(matches[0],{id:'tie.'+from+'.'+to+(tieType?'.'+tieType.toLowerCase().replace(/[^a-z0-9]+/g,'-'):''),from,to,kind,status,statement,sources})
   }
+  const sampled={
+ "tie.a25.a27": "151",
+ "tie.a43.a67": "152",
+ "tie.a137.a135": "153",
+ "tie.a140.a44": "154",
+ "tie.a141.a44": "155",
+ "tie.a4.a5": "156",
+ "tie.a80.a79": "157",
+ "tie.a27.a31": "158",
+ "tie.a7.a8": "159",
+ "tie.a8.a15": "160",
+ "tie.a43.a18": "161",
+ "tie.a144.a47": "162",
+ "tie.a45.a17": "163",
+ "tie.a173.a172": "164",
+ "tie.a169.a42": "165",
+ "tie.a30.a33": "166",
+ "tie.a0.a2": "167",
+ "tie.a148.a44": "168",
+ "tie.a55.a45": "169",
+ "tie.a172.a8": "170",
+ "tie.a159.a156": "171",
+ "tie.a150.a146": "172",
+ "tie.a147.a149": "173",
+ "tie.a151.a152": "174",
+ "tie.a16.a18": "175",
+ "tie.a153.a154": "301",
+ "tie.a168.a167": "302",
+ "tie.a65.a129": "303",
+ "tie.a66.a43": "304",
+ "tie.a145.a21": "305",
+ "tie.a30.a34": "306",
+ "tie.a16.a22": "307",
+ "tie.a26.a28": "308",
+ "tie.a27.a28.julius-ii": "309",
+ "tie.a22.a27": "310",
+ "tie.a9.a23": "311",
+ "tie.a17.a24": "312",
+ "tie.a27.a28.sharing-the-chapel": "313",
+ "tie.a44.a43": "314",
+ "tie.a141.a140": "315",
+ "tie.a143.a137": "316",
+ "tie.a8.a11": "317",
+ "tie.a9.a11": "318",
+ "tie.a11.a14": "319",
+ "tie.a17.a22": "320",
+ "tie.a12.a21": "321",
+ "tie.a15.a17": "322",
+ "tie.a12.a13": "323",
+ "tie.a18.a30": "324",
+ "tie.a149.a148": "325",
+ "tie.a165.a164": "451",
+ "tie.a29.a30": "452",
+ "tie.a26.a22": "453",
+ "tie.a24.a25": "454",
+ "tie.a7.a9": "455",
+ "tie.a8.a9": "456",
+ "tie.a2.a3": "457",
+ "tie.a19.a20": "458",
+ "tie.a28.a31": "459",
+ "tie.a0.a1": "460",
+ "tie.a3.a4": "461",
+ "tie.a172.a171": "462",
+ "tie.a171.a8": "463",
+ "tie.a170.a162": "464",
+ "tie.a9.a10": "465",
+ "tie.a18.a29": "466",
+ "tie.a29.a31": "467",
+ "tie.a33.a34.competing-for-san-rocco": "468",
+ "tie.a23.a22": "469",
+ "tie.a128.a127": "470",
+ "tie.a142.a6": "471",
+ "tie.a162.a161.gaspar-vaz-between-two-shops": "472",
+ "tie.a163.a162": "473",
+ "tie.a151.a150": "474",
+ "tie.a13.a19": "475"
+}
   function note(tie) {
     const edge=reviewed.get(tie)
     if(!edge)return ''
@@ -223,7 +300,7 @@ const ConnectionPaths = (() => {
     })
     const onward=tie.ids.map(id=>link('connections/'+id,'Follow '+entry(id).title)).join(' · ')
     return `<div class="tieEvidence"><strong>${kinds[edge.kind]} · ${evidence[edge.status]}</strong><p>${edge.statement}</p>
-      <p>${citations.join(' · ')}</p><p>${onward}</p></div>`
+      <p>${citations.join(' · ')}</p>${sampled[edge.id]?'<small>One claim checked 29 December 2026 · '+sourceLink('https://github.com/paullenz/art/blob/main/ACADEMIC-AUDIT.md','Audit '+sampled[edge.id])+'</small>':''}<p>${onward}</p></div>`
   }
   function select(id,label,choices,active) {
     return `<label>${label}<select id="${id}">${Object.entries(choices).map(([key,text])=>`<option value="${key}" ${key===active?'selected':''}>${text}</option>`).join('')}</select></label>`

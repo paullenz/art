@@ -15,8 +15,8 @@ const BrugesPilot = (() => {
     claim('observation','observed','Two small figures appear in the mirror at the doorway behind the couple.',['ng']),
     claim('interpretation','inferred','The signature just above the glass invites us to consider the painter as a visitor. It does not label either reflection.',['ng','campbell'])
   ]
-  const view=(id,kind,photo,second)=>({
-    id,kind,work,sources:['ng',second],rights:{use:'local',path:id+'.webp',licence:'Public domain',
+  const view=(id,kind,photo,...additional)=>({
+    id,kind,work,sources:['ng',...additional],rights:{use:'local',path:id+'.webp',licence:'Public domain',
       credit:'Public-domain artwork • Wikimedia Commons',changes:'WebP display copy',evidence:'https://commons.wikimedia.org/?curid='+photo}
   })
   const data={
@@ -29,9 +29,9 @@ const BrugesPilot = (() => {
     sources:[
       {id:'ng',label:'National Gallery · The Arnolfini Portrait, NG186',url:'https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait'},
       {id:'campbell',label:'Lorne Campbell · NG186, catalogue and technical notes',url:'https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait'},
-      {id:'infra',label:'Billinge and Campbell · Infrared reflectograms (PDF)',url:'https://www.nationalgallery.org.uk/media/15730/billinge_campbell1995.pdf#page=6'}
+      {id:'infra',label:'Billinge and Campbell · Infrared reflectograms (PDF)',url:'https://www.nationalgallery.org.uk/media/15730/billinge_campbell1995.pdf#page=3'}
     ],
-    claims,views:[view('12_1','whole',11343084,'infra'),view('12_10','detail',17401152,'campbell')],
+    claims,views:[view('12_1','whole',11343084,'infra','campbell'),view('12_10','detail',17401152,'campbell')],
     relationships:[{id:'ng186.collection',kind:'held-by',from:work,to:'institution.ng',status:'documented',statement:'The National Gallery lists the panel as NG186.',sources:['ng']}],
     teaching:[{id:'week.14.mirror',route:'#course/14',label:'Study the two views in Week 14',views:['12_1','12_10'],claims:['ng186.observation','ng186.interpretation']}]
   }
