@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · Q15f-LINK · 6949bc71-da78-8322-84d9-27b02b773720 · continuation UTC start 2026-12-29T04:21:01.221983Z · base 8cee2ea
+
 ## ED29 · 29 December 2026 · Connections reviewed in full, original source access still open
 
 Run 6949bc71-da78-8322-84d9-27b02b773720 began 2026-12-29T03:48:41.938970Z, 3m42s after the 03:45 UK slot. Previous run completed at 03:15:34 UK. Both plans clear at f22b8b3. Expected-head claim 8f1d110 released by this entry. R5 and R6 stay closed. Editorial work only.
