@@ -3,14 +3,14 @@ const library={
   "a0": {
    "lines": [
     "#A man in a Roman document",
-    "The National Gallery’s catalogue places Cenni in Rome in 1272 as witness to a legal transaction. This sets a lower limit on what we can say about his movements. It gives us neither an earlier date of arrival nor a list of Roman workshops he visited. A painted feature common to Roman and Tuscan work could have come to him by more than one route. Read the document alongside the Pisa evidence of a named fellow contractor and you can see how much more definite the record becomes when the reason for mentioning him is a commission.",
+    "In 1272 a Florentine painter called Cimabue witnessed a notarial act in Rome. The document puts him in the city on a particular day. How long had he been there? A painted feature common to Roman and Tuscan work could have come to him by more than one route. Compare the reason for recording his name here with the hospital’s reason for naming two painters in Pisa. In Rome the business that brought him there remains unknown.",
     "^0.0",
     "Between that Roman appearance and the late Pisan records, historians have assembled an artistic personality by comparing the way heads are constructed, the distribution of lights across a nose and the peculiar habits of the hand that draws a fold. A date under a picture in this part of a museum often represents the conclusion of a long argument.",
     "#A cross seen from the floor",
     "Where would you have stood to see this cross? The painting is older than the present church of Santa Croce. The Franciscans used it here again, probably high on the screen facing the congregation. The Opera di Santa Croce proposes the earlier church on this site as its first home. From the floor the curve of the body would have been visible long before you could make out the brushstrokes. Follow the upright down from the head. By the time you reach the hip the body has swung well clear of its centre.",
     "The photograph earlier in this chapter shows the cross before the flood of 4 November 1966. Open the church catalogue below for two later views. In the black and white photograph taken after the flood, the gaps across the chest catch the eye almost before the figure does. In the colour photograph of the cross hanging in the sacristy the interruption is much less abrupt. Has the missing paint been recovered?",
     "#The cost of being somebody’s predecessor",
-    "Dante put Cimabue into a poem about pride. In Purgatory an illuminator explains how quickly artistic fame changes hands. Cimabue once seemed to hold the field in painting, and now everybody talks about Giotto. It is wonderful evidence for a change in reputation. It tells us remarkably little about a workshop. The more picturesque tale of a shepherd boy discovered drawing a sheep belongs to the later biography of Giotto. Remember the difference when looking at the two enormous Madonnas now together in the Uffizi."
+    "In Purgatory an illuminator tells Dante how quickly a name can lose its lustre. Listen for the word grido in line 95. What Giotto has acquired is the cry of public acclaim. The sound of one painter’s name has almost drowned out the other. We learn nothing here about how the younger man learnt his trade."
    ],
    "refs": [
     "0.0",

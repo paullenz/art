@@ -363,6 +363,41 @@
  revise("a165","a164",{"type":"A church screen and a palace","text":"Compare the shallow space available for figures on a church screen with the reliefs above the windows of a palace. Which gestures could still be read from across a courtyard?"})
  revise("a168","a167",{"type":"Two halls at Hardwick","text":"Compare the stag inside Hardwick Old Hall with the tiers of windows in the New Hall. Use the room descriptions to locate the forest scenes in the second house."})
  library.chapters.a144.refs.push('edJoubert')
+ Object.assign(library.sources,{
+  "cimContract": [
+    "Silvia Marcheselli · Santa Chiara, pp. 102–03 and documents 1a–b, ASPi 12, fols. 29–30 (Italian and Latin)",
+    "https://server.predella.it/Archivio-numeri/56/Mono/5_Marcheselli.pdf#page=15"
+  ],
+  "cimRecords": [
+    "Treccani · Cimabue, the Roman act, Pisa payments and uncertain fate of the panel",
+    "https://www.treccani.it/enciclopedia/cenni-di-pepo-detto-cimabue/"
+  ],
+  "cimTeacher": [
+    "National Gallery · glossary, the tradition of teaching Giotto",
+    "https://www.nationalgallery.org.uk/paintings/glossary/cimabue"
+  ],
+  "giottoLife": [
+    "Schwarz and Theis · Giottos Leben, pp. 14, 43, 50–53 and documents I a 117–18, pp. 208–12 (German and Latin)",
+    "https://e-book.fwf.ac.at/api/object/o%3A148/download#page=16"
+  ]
+})
+ const giottoLife=library.chapters.a2
+ const cenni=library.chapters.a0
+ function insertAt(ch,title,...lines){
+  const i=ch.lines.indexOf(title)
+  if(i<0)throw Error('Check passage '+title)
+  ch.lines.splice(i,0,...lines)
+  for(const line of lines)if(line.startsWith('^')&&!ch.refs.includes(line.slice(1)))ch.refs.push(line.slice(1))
+ }
+ insertAt(cenni,'^cen','^cimContract',
+  'In the apse of Pisa Cathedral the difficulty is almost reversed. There is a figure of Saint John the Evangelist to look at and there are payments to Cenni for the mosaic. From the pavement John’s face has to make sense beside the figure of Christ. The records narrow the distance between an artist’s name and a surviving figure. They cannot guide the eye to the last piece of glass he set himself.',
+  '^cimRecords')
+ insertAt(cenni,'^0.0','^cimRecords')
+ insertAt(cenni,'#The painter at the choir screen','^r7Dante',
+  'The Uffizi calls Giotto Cimabue’s pupil. The National Gallery glossary presents the relationship as a tradition. The difference is worth keeping in mind when comparing the two great Madonnas. Both painters let us look through the furniture. In Cimabue’s picture the openings give four men room beneath the Virgin. In Giotto’s, two bearded faces appear through the sides of the throne, almost level with the child’s face. Follow the slender shafts that cut across their halos. How much of that change would require access to a master’s drawings? A visitor to a church could have seen what a painted opening made possible.',
+  '^0.2','^cimTeacher','^r7Ognissanti','~0_1/2_10')
+ insertAt(giottoLife,'#Ciuta’s side of the business','^giottoLife','^26.0')
+ insertAt(giottoLife,'^gio','^giottoLife')
  // Read the pre-flood plate against the church's two later views.
  library.sources.croceTreatment=["Opera di Santa Croce · the flood and Umberto Baldini’s treatment of losses (Italian)","https://www.santacroceopera.it/60-anni-di-alluvione/il-crocifisso-di-cimabue-oltre-lalluvione-prima-del-1288/"]
  const cross=library.chapters.a0
