@@ -1,3 +1,9 @@
+## AR29 · Package 8 active claim · Week 15 · manual-20261229T234651Z · ACTIVE
+
+Run ID: manual-20261229T234651Z. UTC start: 2026-12-29T23:46:51Z. Expected main head: 57a9584e9ad87ced5400dd71934efe233002967a.
+
+**Protected scope.** Verify Package 8 at Week 15, “The emotional spectator”: live route `course/15`, objects `13_1` and `20_2`, required set reading `a13`, `t13`, `t31`, and reading-seminar pages `a13`, `a20`, `a19`. Record exact passages, required-source locators, access outcomes and learner alternatives. Preserve the distinction between observed representation, invited response and documented historical reception. Do not begin Package 9 or BIG29.
+
 ## AR29 · Package 8 checkpoint · Week 14 verified · released · manual-20261229T234651Z
 
 UTC start: 2026-12-29T23:46:51Z. Claim began from c62d528, corrected its Week 14 scope at 257d4b2, and is released from this checkpoint.
