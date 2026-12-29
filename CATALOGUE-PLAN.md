@@ -1,5 +1,9 @@
 # Artist catalogue\n
 
+## ACTIVE CLAIM · AR29-D · manual-light-20261229-151258-UTC, started 15:12:58 UTC on d4ac3ac
+
+Light editing in three connected groups beginning with t0, t8 and a51, then related unread Italian readings. Preserve evidence and exercises. No expansion.
+
 ## AR29-D · Light stylistic edit · Early Italian route · 29 December 2026
 
 Scheduled run cron-light-20261229-144319-UTC, started 14:43:19 UTC. Claim base 2e548dd; claim commit afc458f; staged publication 21767ed; activation 5f3d66c.
