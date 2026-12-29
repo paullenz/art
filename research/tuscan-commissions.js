@@ -25,12 +25,69 @@ extend(2,{
     "https://opificiodellepietredure.cultura.gov.it/attivita/giotto-croce-1315-1320-ca-chiesa-di-ognissanti-firenze/"
   ]
 },`#Five iron rings
-A saint has just enough room to get an eye to the opening in the right side of the throne. The little arch cuts across his head. Further out, a gold halo takes a bite out of somebody else’s face. In the Ognissanti Madonna the privilege of seeing the child comes in degrees. The two angels in green who have got nearest with their presents have beautifully clear profiles. We can see what each carries, down to the points of the crown on the left and the lid of the little vessel on the right.
+One angel at the side of the Ognissanti throne can carry a crown in two open hands. The one opposite presents a little vessel with a lid. Across the interval between the presents, the child already has his right hand up to bless. His other hand closes round a rolled parchment. Try accounting for all three objects in the time of a single encounter.
 The vessel is a pyx, a container for the consecrated host. Daniela Parenti suggests that it anticipates the Passion. Her reading gives the offerings an unexpected order in time. One angel brings the insignia of the rank Mary already enjoys on her throne. The other brings an object whose use depends on the death of the boy sitting so securely on her knee.
 ^r7Ognissanti
-The painting poses a practical question for the history of Giotto’s business. How much could a painter count on knowing about the people who would stand in front of his work when he went back to a church he knew? The Uffizi dates the Madonna to about 1300–05 and allows two very different possibilities for its first home. A side altar would have allowed someone to turn aside and approach it. On the screen between the laity and the choir of the Humiliati it could have faced people looking down the length of the nave. Neither arrangement can be recovered from the angle of the painted steps.
-^r7Ognissanti
-A second job for Ognissanti brings us unusually close to the business of putting a picture in position. The painted cross that Giotto and his workshop made for this church weighs over four hundred kilos. Five iron rings survive on the back structure. Chains from the roof took the load. Even the backs of the carved leaves of the frame received a coat of red ochre and glue. A friar looking from behind would have seen a finished surface. The proposal that the cross hung centrally over the screen has a good deal to recommend it. The rings alone could never tell us what hung beside it.
-The restorers found a much smaller adjustment inside this enormous construction. An X-ray showed that the projecting support for Christ’s halo had been larger and higher up. Someone reduced and lowered it after the cloth went on and before the ground of gesso and glue was laid. We can place a change of mind within the sequence of work in a Florentine shop with more confidence than we can place its most famous panel in the church.
+Giotto came back to work for the same church. Lorenzo Ghiberti, writing about a century after the painter’s death, credited him with a chapel, a large crucifix and four panels there. The restorers at the Opificio delle Pietre Dure can put names to just two of those panels, the Madonna now in Florence and the Dormition in Berlin. We have a valuable early estimate of the amount of work one institution could give an artist. We still lack an account of who commissioned what, how many times the shop went back or which pictures were meant to be seen together.
+^tuscCross
+One of those commissions brings us unusually close to the business of putting a picture in position. The painted cross that Giotto and his workshop made for this church weighs over four hundred kilos. Five iron rings survive on the back structure. Chains from the roof took the load. Even the backs of the carved leaves of the frame received a coat of red ochre and glue. A friar looking from behind would have seen a finished surface. The proposal that the cross hung centrally over the screen separating the friars from the laity has a good deal to recommend it. The rings alone could never tell us what hung beside it.
+The restorers found a much smaller adjustment inside this enormous construction. An X-ray showed that the projecting support for Christ’s halo had been larger and higher up. Someone reduced and lowered it after the cloth went on and before the ground of gesso and glue was laid. The little pieces of coloured glass that would sparkle around the head had to go into that ground before the application of gold leaf. A revision that would eventually have involved taking apart a piece of jewellery could still be made with woodworking tools. The decision came just in time.
 ^tuscCross`)
+extend(3,{
+  "tuscIt": [
+    "Uffizi · Simone Martini and Lippo Memmi, Italian record for 1890 nos. 451–453",
+    "https://www.uffizi.it/opere/annunciazione-e-i-santi-ansano-e-massima"
+  ],
+  "tuscMav": [
+    "Yale, MAVCOR · Annunciation, object 240014, dimensions and inventory",
+    "https://mavcor.yale.edu/material-objects/annunciation-1"
+  ],
+  "edAnn": [
+    "Pinacoteca Nazionale di Siena · Ambrogio Lorenzetti, Annunciazione, 1344, for the Gabella",
+    "https://www.pinacotecanazionalesiena.it/portfolio/dal-palazzo-pubblico-di-siena/"
+  ]
+},`#Keeping the page
+Mary has found a precarious place for her book. It rests against the arm of the chair, almost over the edge, with the red cover turned out towards us. Her fingers hang down over it. A narrow strip of pale pages shows above her hand. If she were to use both hands to pull her cloak about her, what would become of the book?
+^comm8_p3
+~3_1/4_5
+Eleven years later Ambrogio Lorenzetti gave Mary the use of both hands. The book lies open across her knees. It would take very little to send it sliding down the blue cloth, but for the moment the bend of her legs supplies a perfectly adequate reading desk. She has crossed her hands high on her breast. She can look up and answer.
+^edAnn
+The Pinacoteca in Siena understands Ambrogio to have chosen the moment of assent. On that reading the two paintings offer a lovely experiment in the amount of time a painter can put into the interruption of a reader. Simone and Lippo let Mary attend to two things at once. The hand that keeps hold of the red binding belongs to the occupation of a moment ago. The other, raised to her throat, registers the news. In Ambrogio’s version only the open pages remain to tell us what she was doing. Look away from the faces and the difference between surprise and composure survives.
+The life of a painter in Siena can look deceptively tidy when the works are arranged by date. First an Annunciation by two brothers-in-law, then another by a competitor. Did the cathedral authorities want a second opinion on the subject? The work they obtained from Ambrogio for the chapel of San Crescenzio was a Presentation in the Temple, dated 1342. His Annunciation of 1344 belonged to the municipal tax office. The paintings that make the closest pair for a reader interested in Mary’s gestures part company in the history of the commissions.
+^r3Pres
+^edAnn
+Even a comparison of their size calls for care. The Italian Uffizi entry and Yale’s record give the signed work a width of 210 centimetres. The English Uffizi entry gives 168. All three list the same inventory numbers and a height of 184 centimetres. It would be convenient if we could assign the difference to the frame. None of these entries gives us the two sets of measuring points that would establish that explanation.
+^tuscIt
+^tuscMav
+^comm8_p3`)
+extend(4,{
+  "tuscCity": [
+    "Museo Civico, Siena · the trades and cathedral on the east wall",
+    "https://museocivico.comune.siena.it/opere/effetti-del-buon-governo-in-citta"
+  ],
+  "tuscFields": [
+    "Museo Civico, Siena · olives, vines and grain in the contado",
+    "https://museocivico.comune.siena.it/opere/effetti-del-buon-governo-in-campagna"
+  ],
+  "tuscHook": [
+    "Judith Hook · Siena, pp. 88–89, Security and the mechanical arts (NJIT, The Siena Reader II, PDF)",
+    "https://archlib.njit.edu/sites/archlib/files/lcms/docs/2004-summer-soa-siena-reader-partII.pdf#page=46"
+  ],
+  "tuscDance": [
+    "Desmond Manderson · The Dancer from the Dance, pp. 22–23 and fig. 2, including Skinner’s interpretation (PDF)",
+    "https://www.index-journal.org/media/pages/issues/law/part-1-lawscapes/the-dancer-from-the-dance-by-desmond-manderson/ea86420f3b-1727496902/desmond-manderson.pdf#page=6"
+  ]
+},`#Does a dancer count as a worker?
+The tailor has an unfair advantage over the dancer. Give the tailor a bench, a length of material and a customer and we can name a trade. Give the dancer a hand to hold and a place in the street and we are quite likely to conclude that the working day is over.
+~4_10/4_11
+Ambrogio painted these two stretches of the same east wall for a room in which the Nine conducted government. The red battlements occur in both photographs. On the town side the Museo Civico identifies the premises of a tailor, a goldsmith and a shoemaker. Outside, it distinguishes a belt of olive trees and vines close to the walls from the grain grown on flatter land further off. A very small change to the order of the shops would probably escape us. A reversal of the bands of cultivation would alter the character of the whole approach to the city.
+^tuscCity
+^tuscFields
+Judith Hook proposed a way of sorting this abundance that would have made sense to a learned observer in Siena. She grouped the occupations under the medieval mechanical arts. The manufacture of cloth, for instance, could include people whose places of work were quite separate. Agriculture could embrace the tending of a garden as well as ploughing. And one of the arts, theatrica, made room for music and dancing. On her account the company in the street supplies something a functioning city needs as surely as a customer needs shoes.
+^tuscHook
+There is a second difficulty about describing that company. Hook saw girls. Desmond Manderson, following Quentin Skinner, reads the dancers as young men performing a ceremonial expression of joy. He counts nine dancers and leaves the singer with the tambourine out of the total. Nine is an enticing number in this room. To get there we have to decide that the person who makes the music stands apart from the people whose movements depend on it.
+^tuscDance
+Look just to the left of the instrument. Two arms make an arch and a head ducks beneath it. Further along, dancers with their backs to us turn the line out into the street again. A linked hand that restrained the next person for a moment too long could bring the whole business to a halt. That seems to me the strongest part of Manderson’s political reading. Ambrogio has found an activity in which the freedom to move depends on the constant attention of other people. The argument still works if we disagree about who is wearing the dresses.
+Over the fields Security holds out a written promise. In Hook’s translation the two liberties singled out are travelling without fear and sowing. The second takes much longer to test. Someone who puts grain into the ground today has to count on getting back to the field months hence. A government prepared to take credit for the spectacle of a safe road has made a commitment extending well beyond the day’s journey.
+^tuscHook`)
 })()
