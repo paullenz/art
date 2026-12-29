@@ -363,6 +363,11 @@
  revise("a165","a164",{"type":"A church screen and a palace","text":"Compare the shallow space available for figures on a church screen with the reliefs above the windows of a palace. Which gestures could still be read from across a courtyard?"})
  revise("a168","a167",{"type":"Two halls at Hardwick","text":"Compare the stag inside Hardwick Old Hall with the tiers of windows in the New Hall. Use the room descriptions to locate the forest scenes in the second house."})
  library.chapters.a144.refs.push('edJoubert')
+ library.sources.ducBohl=["Thomas Bohl · Louvre exhibition catalogue, pp. 29–30, ornament and the proposed sequence (French)","https://api-www.louvre.fr/sites/default/files/2026-06/Cimabue_Francese_doppia-1-32%20extrait%20pour%20site.pdf#page=15"]
+ library.chapters.a1.refs.push('ducBohl')
+ const ducPair=library.chapters.a1.lines.indexOf('~1_6/0_9')
+ if(ducPair<0)throw Error('Check Rucellai comparison')
+ library.chapters.a1.lines.splice(ducPair,0,'^ducBohl')
  Object.assign(library.sources,{
   "cimContract": [
     "Silvia Marcheselli · Santa Chiara, pp. 102–03 and documents 1a–b, ASPi 12, fols. 29–30 (Italian and Latin)",
