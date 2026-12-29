@@ -1,5 +1,9 @@
 # Artist catalogue\n
 
+## ACTIVE CLAIM · AR29-D · manual-light-20261229-152331-UTC, started 15:23:31 UTC on 10e8fa4
+
+Three light editing groups t12 a171 a172 a173 / a14 a23 a25 a24 / a22 a26 a27. Preserve content and teaching material.
+
 ## AR29-D · Gothic and Florentine readings · 29 December 2026
 
 Manual run manual-light-20261229-151258-UTC, started 15:12:58 UTC on d4ac3ac. Claim f11d039, [stage eb3693e](https://github.com/paullenz/art/commit/eb3693ec604d7ffc03d229ef376fd0a18bb50a4d), [activation a6f30f4](https://github.com/paullenz/art/commit/a6f30f43f8aa5c6289a5d8cacca242241a1d4317). Claim released with this handover.
