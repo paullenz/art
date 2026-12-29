@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · manual AR29-release-132825 · 29 December 2026 13:28:25 UTC · base 37441ed · test and publish Year One revisions, then shared chapter checks. No expansion.
+
 ## AR29 · Nine Year One weeks checked · candidate pending browser tests · 29 December 2026
 
 Manual AR29-weeks-124909 began 12:49:09 UTC. Base 5bef1d1, claim 7724074 released here. Checkpoint [0a5080b](https://github.com/paullenz/art/commit/0a5080b6b57c5de8d021fb062a4ec1842221bc89) and [dated evidence notes](ACADEMIC-AUDIT.md). **The public site is unchanged.** The completed 500-claim sample is unchanged. AR29 stays ahead of BIG29, Term 3 and all expansion.
