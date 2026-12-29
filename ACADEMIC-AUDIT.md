@@ -1290,3 +1290,27 @@ Next light editing route, 26,052 words across three groups. Read t23, a28, t24 f
 ## 29 December 2026 · AR29-D correction
 
 The live read-through caught two local repetitions introduced by the light pass. Commit [`3d2e27fc1ed3`](https://github.com/paullenz/art/commit/3d2e27fc1ed3e8c1ddb49feb0bcc131f1b13ee63) replaces them without changing claims, citations, exercises, images or word totals. AR29 source-check counts remain unchanged.
+
+
+## AR29-D · Women’s workshops, illumination and court miniatures · 29 December 2026
+
+Manual run manual-light-20261229-160606-UTC, started 16:06:06 UTC, base 90679f4 after the previous release. Previous scheduled run f95ea482-b510-8332-85c9-9fec97a62ce1 recorded complete at 16:06:07 UTC. No active claim at reservation. Claim 543b787. [Stage](https://github.com/paullenz/art/commit/0db517135cf89448094920263078108a856e6144) and [activation](https://github.com/paullenz/art/commit/a2e64e3c94a013245ac0ac5ff8afbdcd5271738e). This handover releases the claim.
+
+Continue Paul’s light editing instruction in three linked groups where practical. Read about 25,000–30,000 existing words, preserve concrete detail, anecdotes, evidence, qualifications and exercises, and leave fluent writing alone. No cutting quota. The earlier Italian and Bellini passes already covered a82, a81 and a61, so this run took the unread leads a74, a68 and a73 with their connected readings.
+
+| Complete groups | Original words reviewed | Paragraphs lightly edited | Passage words | Net |
+| --- | ---: | ---: | ---: | ---: |
+| a74, a68, a72, a73 | 8,455 | 26 | 2,373 → 2,266 | −107 |
+| a169, a146, a147, a148 | 10,551 | 28 | 2,925 → 2,715 | −210 |
+| a149, a150, a151, a152 | 9,490 | 22 | 1,972 → 1,805 | −167 |
+| Total | 28,496 | 76 | 7,270 → 6,786 | −484 |
+
+All twelve complete, no partial readings or paragraph deletions. Clarified the dating of the altered Catherine inscription, distinguished Mayken Verhulst’s documented publishing from proposed attributions and kept the uncertainties over the Horenbout hands, Teerlinc’s payments and Oliver’s materials. All 104 headings, 16 image markers, 286 citation markers and 14 comparison markers retained. In a68 the second portrait’s “same year” now explicitly repeats 1548.
+
+**Previous publication reconciled.** The Rome and Venice edits had been saved only in generated records. Restored all 38 published differences to ten editable sources before rebuilding. No additional wording changes to the twelve earlier readings. Regenerated the search index. Under the established whitespace count excluding structural lines the earlier twelve went from 26,052 to 26,105 after correction, +53 rather than the reported +50. The corrected prior total was 420,779. The reading total now stands at **420,295**. Inventory unchanged at 107 artists, 361 views (343 embedded, 18 source-only), 277 studies and 175 connections.
+
+**Checks.** Verified 32 staged files against main and all 16 runtime assets against Pages before switching the index. Verified the activated index. Local and public Chromium at 320 and 1280 px covered all 24 readings across both releases, 35 comparisons, four searches, noindex and page widths. Compared all 146 chapter arrays with the earlier edition plus the intended edits. Public paragraph checks disregarded only the external-link arrow. Image downloads excluded. No changes to rights, assessments or exports.
+
+AR29 stays open, with no new source checks counted. Carry forward Falkenburg film timings, Budapest pagination, earlier access limits, Gentile’s journey wording in a51 and the date of Andrea della Robbia’s June 1524 revocation. Keep expansion deferred.
+
+**Next route** · 27,526 words. Take a6, a142, a144, a47 together, then a48, a19, a20, a49, then a50, a21, a42. Use the revised Verhulst chapter for context when reading Bruegel.
