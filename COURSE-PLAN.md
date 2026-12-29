@@ -1,5 +1,17 @@
 # The History of Looking
 
+## AR29 · Package 5 published · 29 December 2026 · released
+
+Run 28860c14-2590-8332-acca-41b23da5bfad, actual start 2026-12-29T19:47:25.372681Z UTC, claim from bfc6ce5c. Publication 7bab9f0 (https://github.com/paullenz/art/commit/7bab9f0aac5744126c5e551d9027fb25302d4f4a) and Pages workflow 52602568526 succeeded at 20:04:35 UTC. This entry releases the claim.
+
+**Package 5 complete.** Corrected the remaining a170 locator from “1515 record” to “1514 service record”; clarified the Trinity’s 1425–26 date and 1952 reunion after concealment; made the Ognissanti catalogue disagreement visible (Uffizi object page c. 1300–05, Uffizi exhibition c. 1310–11, WGA 1310) while preserving 325 × 204 cm and the disputed original settings; and linked the Louvre’s separated Presentation predella record to Gentile’s Strozzi Adoration while retaining the Uffizi’s 300 × 282 cm measurement. No image acquisition, rights change, new artist, work, route, assessment or research finding.
+
+**Counts.** Reading total **415,525** by the established reading-array method (**+32** ordinary reading words from 415,493); no new cuts. 107 artists, 277 guided studies, ten portrait studies, 361 catalogue views (343 embedded, 18 source-only). The original 500-claim sample and F001–F003 remain unchanged; no new candidate finding. Existing questions, display caveats and teaching value were preserved.
+
+**Verification.** Local Chromium at 320 and 1280 px passed the changed a2, a10, a51, a170 and a172 routes, Week 12, noindex, no script errors and no horizontal overflow. Pages workflow 52602568526 completed successfully; the live index returned HTTP 200 and now references the published reader asset records/reader-0b238a24b1c9a9e4.js. Direct live Chromium retries still returned a transient ERR_EMPTY_RESPONSE, so that browser-specific check remains a blocker rather than a claimed pass. No private coursework access, schedule change or overlap detected.
+
+**Next route: Package 6.** Read the existing civic, domestic, courtly and devotional routes for access, gender, labour and exclusion. Start with the first unfinished connected group in the approved sequence; keep F001–F003, Falkenburg timings and Budapest pagination open. Do not begin BIG29 or expansion before Packages 6–10, with Package 10’s recommendation to Paul, are complete.
+
 ## ACTIVE · AR29 Packages 5–8 · 29 December 2026 · run 28860c14-2590-8332-acca-41b23da5bfad
 
 Started 2026-12-29T19:47:25.372681Z on bfc6ce5c4950649ae188ca6921dfa08f7cd87821. First package: Package 5 object survival and modern display, beginning a10/10_7 Holy Trinity → a2/2_10 Ognissanti Madonna → a51/51_1 Strozzi Adoration. Continue only through verified checkpoints; Package 4's a170 cat170_19 label correction (1514, not 1515) is included before Package 5. Packages 6–8 remain queued and no completion is implied.
