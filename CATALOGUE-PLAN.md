@@ -1,5 +1,9 @@
 # Artist catalogue
 
+## ACTIVE · AR29 · manual-20261229T202219Z · started 2026-12-29T20:22:19Z on 56b3d8a
+
+Paul requests two packages, 6 and 7. Next four unfinished are 6–9. Preserve the sequence and carry remaining work forward. No expansion.
+
 ## AR29 · Package 5 published · 29 December 2026 · released
 
 Run 28860c14-2590-8332-acca-41b23da5bfad, actual start 2026-12-29T19:47:25.372681Z UTC, claim from bfc6ce5c. Publication 7bab9f0 (https://github.com/paullenz/art/commit/7bab9f0aac5744126c5e551d9027fb25302d4f4a) and Pages workflow 52602568526 succeeded at 20:04:35 UTC. This entry releases the claim.
