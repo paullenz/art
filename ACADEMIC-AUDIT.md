@@ -647,3 +647,45 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [libraryRoom · museivaticani.va](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html)
 - [30_9 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne)
 
+
+## 351–375 · Coursework on patrons, contests, conservation and portraits · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+351|G|[course/10](https://paullenz.github.io/art/#course/10)|Ghirlandaio painted chapel cycle|chapel present frescoes|Supported
+352|G|[course/10](https://paullenz.github.io/art/#course/10)|Giovanni Tornabuoni acquired patronage|chapel 1485 paragraph|Supported
+353|G|[course/10](https://paullenz.github.io/art/#course/10)|Giovanna in Visitation|madrid full-length figure|Supported
+354|T|[course/10](https://paullenz.github.io/art/#course/10)|Ricci arms to remain|chapel patronage condition|Supported
+355|T|[course/10](https://paullenz.github.io/art/#course/10)|A medal identifies Madrid sitter|madrid medallion with name|Supported
+356|G|[course/11](https://paullenz.github.io/art/#course/11)|Trial by Brunelleschi|witnesses comparison|Supported
+357|G|[course/11](https://paullenz.github.io/art/#course/11)|Ghiberti also competed|witnesses comparison|Supported
+358|G|[course/11](https://paullenz.github.io/art/#course/11)|Angel physically blocks Brunelleschi’s Abraham|witnesses discussion of arm|Supported
+359|T|[course/11](https://paullenz.github.io/art/#course/11)|Ghiberti claimed decisive victory|witnesses Commentari passage|Supported
+360|T|[course/11](https://paullenz.github.io/art/#course/11)|Manetti reports shared award declined by Brunelleschi|witnesses final decision|Supported
+361|G|[course/12](https://paullenz.github.io/art/#course/12)|David high on column|bronze courtyard|Supported
+362|G|[course/12](https://paullenz.github.io/art/#course/12)|Visible to passers-by|bronze courtyard|Supported
+363|G|[course/12](https://paullenz.github.io/art/#course/12)|Inscription anticipates viewer’s death|trinitySite skeleton text|Supported
+364|T|[course/12](https://paullenz.github.io/art/#course/12)|Fresco covered 1570|trinitySite Vasari|Supported
+365|T|[course/12](https://paullenz.github.io/art/#course/12)|Skeleton recovered 1952|trinitySite restoration|Supported
+366|G|[course/13](https://paullenz.github.io/art/#course/13)|Earlier ears uncovered|lamb fig.1|Supported
+367|G|[course/13](https://paullenz.github.io/art/#course/13)|Later face initially retained|lamb fig.1 comparison|Supported
+368|G|[course/13](https://paullenz.github.io/art/#course/13)|Four ears visible|lamb fig.1 caption and previous paragraph|Supported
+369|T|[course/13](https://paullenz.github.io/art/#course/13)|Treatment in 1951|ear2 p.4, more precise than lamb|Supported
+370|T|[course/13](https://paullenz.github.io/art/#course/13)|Chemical imaging predicted hidden features|lamb fig.2 nostrils|Supported
+371|G|[course/14](https://paullenz.github.io/art/#course/14)|Mirror convex|londonRoom back wall|Supported
+372|G|[course/14](https://paullenz.github.io/art/#course/14)|Includes two visitors|londonRoom reflection|Supported
+373|G|[course/14](https://paullenz.github.io/art/#course/14)|Beads hang on wall|londonRoom late additions|Supported
+374|T|[course/14](https://paullenz.github.io/art/#course/14)|Latin reads fuit hic|campbell Inscription|Supported
+375|T|[course/14](https://paullenz.github.io/art/#course/14)|Oranges read as costly goods|londonRoom wealth paragraph, museum interpretation|Supported
+
+
+- [chapel · smn.it](https://www.smn.it/en/artworks/the-tornabuoni-chapel-maggiore-chapel/)
+- [madrid · museothyssen.org](https://www.museothyssen.org/en/collection/artists/ghirlandaio-domenico/portrait-giovanna-degli-albizzi-tornabuoni)
+- [witnesses · finestresullarte.info](https://www.finestresullarte.info/en/works-and-artists/the-1401-competition-that-changed-art-history-the-challenge-between-ghiberti-and-brunelleschi)
+- [bronze · vam.ac.uk](https://www.vam.ac.uk/articles/donatellos-david)
+- [trinitySite · smn.it](https://www.smn.it/en/artworks/masaccios-holy-trinity/)
+- [ear2 · visit.gent.be](https://visit.gent.be/sites/default/files/content/brochure/files/2020.01.27%20Restoration%20Ghent%20Altarpiece%20Synthesis.pdf#page=4)
+- [lamb · kikirpa.be](https://www.kikirpa.be/files/Pers/Dossier-Het-Lam-Gods/2020.07.29-Lamb-of-God-Chemical-Imaging.pdf#page=1)
+- [londonRoom · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait)
+- [campbell · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait)
+
