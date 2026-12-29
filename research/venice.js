@@ -653,7 +653,7 @@ Object.assign(library.sources,{
 
  "r7Costanzo": ["Italian Ministry of Culture · Matteo Costanzo’s tomb slab, 0500058565-1", "https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/0500058565-1"],
  "r7Pala": ["Lorenzo Finocchi Ghersi · The Castelfranco altarpiece and a proposed earlier commission", "https://bollettinodarte.cultura.gov.it/?page_id=8719"],
- "r7Laura": ["Kunsthistorisches Museum · Laura, its reverse and the disputed Petrarchan reading, exhibition guide", "https://press.khm.at/fileadmin/content/KHM/Presse/2021/Tizian/Tizian_Booklet_DE_f.pdf#page=12"],
+ "r7Laura": ["Kunsthistorisches Museum Vienna · Laura, inscription on the reverse (Google Arts & Culture)","https://artsandculture.google.com/asset/young-woman-%E2%80%9Claura%E2%80%9D-giorgione/2AHcYc7WLAap-g?hl=en"],
  "r7Philosophers": ["Kunsthistorisches Museum · Three Philosophers, Contarini and Michiel’s 1525 description", "https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/"],
  "r7Sleeve": ["Dunkerton and Spring · Titian’s early technique, NG 1944, figures 99–103", "https://www.nationalgallery.org.uk/upload/pdf/vol-34-cat-1-to-7-2013.pdf#page=24"],
  "r7Feast": ["National Gallery of Art · The Feast of the Gods and the layers of paint", "https://www.nga.gov/stories/articles/layers-power-feast-gods"],
@@ -808,7 +808,7 @@ Object.assign(library.chapters,{
    "#A name and a branch of laurel",
    "!29_1",
    "An inscription on the back of the portrait called Laura supplies a date in June 1506, names Giorgio of Castelfranco and describes him in relation to Vincenzo Catena. The word usually translated as colleague has had to carry a considerable weight of speculation about workshop arrangements. It is at least contemporary evidence that someone thought the association worth recording.",
-   "On the front a woman draws open a fur-lined garment. Behind her head individual laurel leaves catch the light. The Vienna exhibition guide describes both the appeal of connecting the branch to Petrarch’s Laura and the uncertain identity of the woman. The dated note and the painter’s name on the reverse offer another kind of evidence. We can place the picture in the working life of the painter without deciding what a Venetian viewer would have called the sitter.",
+   "On the front a woman draws open a fur-lined garment. Behind her head individual laurel leaves catch the light. The Vienna museum offers several readings of the laurel. It could play on her name, stand for poetry or recall the transformation of Daphne into a tree. Turn the picture over and the precision is startling. A note names Giorgio da Castelfranco and gives the day, 1 June 1506. We can place the picture in the working life of the painter without deciding what a Venetian viewer would have called the sitter.",
    "^r7Laura",
    "Try covering the leaves. A very precise piece of information survives. You can tell which surface of the fur would be warm against the skin. Now cover the hand. It becomes decidedly harder to decide whether the woman is in the act of uncovering herself or drawing the garment round her.",
    "#A public painter in a trading city",

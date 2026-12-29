@@ -40,7 +40,7 @@ const count=c=>read(c,`(()=>{
  const a=snapshot(canonical),b=snapshot(built)
  for(const k of Object.keys(a))assert.deepEqual(b[k],a[k],k)
  const inv=count(built);assert.deepEqual(inv,count(canonical))
- assert.equal(inv.artists,104);assert.equal(inv.views,346);assert.equal(inv.embedded,336);assert.equal(inv.sitewide,477);assert.equal(inv.studies,262);assert.equal(inv.edges,166);assert.equal(inv.reviewed,130)
+ assert.equal(inv.artists,104);assert.equal(inv.views,346);assert.equal(inv.embedded,336);assert.equal(inv.sitewide,477);assert.equal(inv.studies,262);assert.equal(inv.edges,166);assert.equal(inv.reviewed,140)
  assert.ok(inv.newBiography>=2000)
  const checks=read(built,`(()=>{
  const ids=['170_1','170_2','170_3'],rows=[...ConnectionPaths.reviewed.values()],links=rows.map(e=>e.id)

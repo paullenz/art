@@ -261,4 +261,18 @@
  revise("a26","a22",{"type":"From Milan to Rome","text":"A Roman shrine and a Milanese refectory present different problems of finding the centre. Which one fixes a spectator’s position more firmly?"})
  revise("a26","a27",{"type":"A church and a tomb","text":"Julius II ordered a tomb from Michelangelo before he laid the first stone of the new Saint Peter’s. The monument that eventually housed Moses stands at San Pietro in Vincoli."})
  revise("a22","a27",{"type":"Battle pictures for Florence","text":"For Florence’s council hall the artists planned two battle scenes. Compare the tension before a fight in David with the reaction to an announcement at supper."})
+ Object.assign(library.sources,{
+  "ecMich": [
+    "Treccani · Sebastiano, Michiel’s report and Solomon",
+    "https://www.treccani.it/enciclopedia/sebastiano-del-piombo/"
+  ],
+  "ecSleeve": [
+    "National Gallery · Titian, the quilted sleeve and the Fondaco",
+    "https://www.nationalgallery.org.uk/paintings/titian-portrait-of-gerolamo-barbarigo"
+  ]
+})
+ revise("a18","a29",{"type":"A tradition about training","text":"The porphyry sarcophagus below the throne at Castelfranco adds height to the separation between the Virgin and the two saints. Does a familiar arrangement of figures tell us who trained its painter?"})
+ revise("a29","a31",{"type":"An early collector’s testimony","text":"A Venetian visitor credited more than one artist with The Three Philosophers. How far can we follow his account when looking at the surface?"})
+ revise("a30","a33",{"type":"A very short apprenticeship?","text":"Compare Titian’s Assumption with Tintoretto’s Miracle of the Slave. Could the younger painter have studied the public example without working as an apprentice?"})
+ revise("a31","a33",{"type":"A crowd witnesses a miracle","text":"Follow Christ’s pointing hand in Sebastiano’s Raising of Lazarus and the gestures of the onlookers in Tintoretto’s Miracle of the Slave. Who understands the event first?"})
 })()
