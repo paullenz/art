@@ -19,7 +19,9 @@
   ['Getty Research Institute · Gaspar Vaz, ULAN 500084038','https://www.getty.edu/vow/ULANFullDisplay?subjectid=500084038'],
   ['eViterbo · Vasco Fernandes, 1515 witness (compare the description of Vaz with the printed deed on p. 66)','https://eviterbo.fcsh.unl.pt/wiki/Vasco_Fernandes'],
   ['Sousa Viterbo · Notícia de alguns pintores (1903), pp. 65–66, deed of 3 March 1515, final witness clause and note 1 (PDF 100)','https://resources.warburg.sas.ac.uk/pdf/clh1500b2915060.pdf#page=100'],
-  ['Sousa Viterbo · Notícia de alguns pintores (1903), Gregório Lopes, pp. 104–105, witnesses in Afonso’s house (PDF 139)','https://resources.warburg.sas.ac.uk/pdf/clh1500b2915060.pdf#page=139']
+  ['Sousa Viterbo · Notícia de alguns pintores (1903), Gregório Lopes, pp. 104–105, witnesses in Afonso’s house (PDF 139)','https://resources.warburg.sas.ac.uk/pdf/clh1500b2915060.pdf#page=139'],
+  ['eViterbo · Jorge Afonso, Lisbon workshop and 1515 record','https://eviterbo.fcsh.unl.pt/wiki/Jorge_Afonso_%281%29'],
+  ['eViterbo · Gaspar Vaz, 1515 record','https://eviterbo.fcsh.unl.pt/wiki/Gaspar_Vaz']
  ]
  const place='Museu Nacional Grão Vasco, Viseu'
  const note='Reproduction not embedded: the holding institution’s page provides the image and record; independent permission for reuse has not been established.'
@@ -45,9 +47,11 @@ We can follow Vaz over many years and rarely catch him painting. His name usuall
 In 1514 Vaz witnessed a transaction involving Gregório Lopes. On 3 March 1515 Jorge Afonso gave up a plot held from the Lisbon monastery of São Domingos. There are two lists of witnesses on page 66 of Sousa Viterbo’s edition. If you stop at the first, you will miss both painters.
 ^cat170_17
 ^cat170_16
-Later that day the notary read the deed to Maria Lopes in her husband’s house. She gave her assent. Among the witnesses the notary names Vasco Fernandes, a painter living in Viseu, and Gaspar Vaz. One line ends with the word describing Vaz’s service. The next begins with the name of the man he served, Jorge Afonso. The modern eViterbo entry on Fernandes attaches Vaz to Fernandes instead. The printed deed is unusually explicit about this relationship and silent about any lessons that passed between the men.
+Later that day the notary read the deed to Maria Lopes in her husband’s house. She gave her assent. Among the witnesses the notary names Vasco Fernandes, a painter living in Viseu, and Gaspar Vaz. One line ends with the word describing Vaz’s service. The next begins with the name of the man he served, Jorge Afonso. The wording in eViterbo’s entry on Fernandes leaves the master ambiguous; its entries on Afonso and Vaz name Afonso. The printed deed is unusually explicit about this relationship and silent about any lessons that passed between the men.
 ^cat170_16
 ^cat170_15
+^cat170_18
+^cat170_19
 In the earlier transaction, on 7 July 1514, the rent was 150 reais and a hen each year. The historian of painting might hurry past the hen to the names of the three witnesses. Pêro Vaz, Garcia Fernandes and Gaspar Vaz all worked in Jorge Afonso’s house, according to Viterbo’s account on page 105. The hen helps explain why we have their names at all. The monastery had an interest in keeping track of obligations as property changed hands.
 ^cat170_17
 The Viseu museum places Vaz’s training in Afonso’s Lisbon workshop. The two property transactions give us a place of work and a relationship of service. A contract of apprenticeship might have told us how long Vaz was expected to stay and what Afonso undertook to teach him.
@@ -136,12 +140,14 @@ Vaz’s achievements emerge in a different light once he is treated as an artist
  }
  append('a162',[
   '#Three painters in a single transaction',
-  'The deed moves from the chapter house of São Domingos to Jorge Afonso’s house. Only when the notary reads the terms to Maria Lopes do the painters Vasco Fernandes and Gaspar Vaz appear as witnesses. The document brings both men to the house on the same day. What they might have done together in a workshop the day before remains a question for the paintings.',
+  'The deed moves from the chapter house of São Domingos to Jorge Afonso’s house. Only when the notary reads the terms to Maria Lopes do the painters Vasco Fernandes and Gaspar Vaz appear as witnesses. The document brings both men to the house on the same day and describes Vaz as serving Afonso. It does not describe Fernandes as Afonso’s apprentice. What the two Viseu painters might have done together in a workshop the day before remains a question for the paintings.',
   '^q15vdeed'
  ],['q15vdeed'])
  append('a161',[
   '#A record of the whole Saint Peter',
+  'The witness clause of the 1515 deed places Vaz in Afonso’s service; the Viseu museum identifies his earlier Lisbon training and his participation in the later Viseu commissions. The deed does not describe the terms of that training.',
+  '^q15vdeed',
   'The church sequence and Vaz’s role become more comprehensible if we distinguish the central panel from the three low pieces listed separately in the museum’s catalogue. Its full ensemble record also names Gaspar Vaz as a collaborator in those predella paintings. The dimensions of the central panel cannot be assigned to our cropped digital view; likewise, a detail alone gives insufficient evidence to assess the organisation of the lower group. Follow the linked complete museum record, then compare the saint in the parish panel from Cassurrães. What part of the design could survive an entirely different setting without requiring a new solution?',
   '^q15vaspet','~161_3/170_2'
- ],['q15vaspet'])
+ ],['q15vaspet','q15vdeed'])
 })()

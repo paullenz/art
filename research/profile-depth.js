@@ -141,6 +141,7 @@ Scholarly · Compare the two museums’ accounts of the London inscription. Writ
 extend(54,{
   "benDate": ["Enrico Brockhaus · Ricerche sopra alcuni capolavori d’arte fiorentina (1902), chronology under 1444 and note 1, PDF 79", "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ricerche_sopra_alcuni_capolavori_d%27arte_fiorentina_%28IA_gri_33125015573351%29.pdf#page=79"],
   "r8BenGate": ["BeGo · Ghiberti contract, wages and proposed bronze passages", "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-works/benozzo-in-the-international-scene/visit-of-the-queen-of-sheba-to-king-solomon-and-the-stories-of-saul-and-david/"],
+  "benGateDocs": ["Margaret Haines and Francesco Caglioti · Documentation on the Gates of Paradise, in The Gates of Paradise (2007), p. 94, nn. 10 and 38", "https://www.academia.edu/40188535/Documentation_on_the_Gates_of_Paradise_Through_a_Glass_Darkly"],
   "benEarly": [
     "BeGo · Early training and documents, 1430–47",
     "https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzos-biography/artistic-development/"
@@ -172,11 +173,14 @@ At San Marco the museum identifies Benozzo as a collaborator on Fra Angelico’s
 #What a wage can tell us about a bronze door
 Vittorio Ghiberti contracted on his father’s behalf with a man described as a painter. The BeGo museum gives Benozzo’s pay as sixty gold florins in the first year, seventy in the second and eighty in the third. Even before we know which piece of the door he touched, we have good reason to question the picture of a beginner learning a trade.
 ^r8BenGate
-The museum gives two dates for the agreement, 24 January 1444 on the page about the door and 1 March 1444 in the biography. Enrico Brockhaus dates the agreement to 24 January, still 1443 by the Florentine calendar, and takes the three years up to 1 March 1447. Count back three years. March would make sense as the start of paid service. That is an inference from the term, and the change of calendar explains only the year.
+The museum gives two dates for the agreement, 24 January 1444 on the page about the door and 1 March 1444 in the biography. Enrico Brockhaus dates the agreement to 24 January, still 1443 by the Florentine calendar. Margaret Haines likewise dates the resolution to January, while Francesco Caglioti distinguishes that decision from a term of service running from 1 March 1444 to 28 February 1447. The difference between January and March is therefore one of stage, not merely of calendar. The original commencement clause has not been collated here.
+^benGateDocs
 ^benDate
 ^r8BenGate
 ^benEarly
-How far can we get from a rate of pay to a particular patch of bronze? Passages in the stories of Saul and David and the meeting of Solomon and the Queen of Sheba have been associated with Benozzo through comparison with his paintings. Put those attributions in pencil. The contract establishes a relationship. It cannot guide a finger to the exact point on a crowded door where one artist took over from another.
+How far can we get from a rate of pay to a particular patch of bronze? The BeGo museum proposes passages in the stories of Saul and David and the meeting of Solomon and the Queen of Sheba through comparison with Benozzo’s paintings. Caglioti challenges such creative attributions: four panels had been cast at least seven years before the contract, and chasing of the Sheba relief was already under way five years earlier. He regards work on the late stages of cleaning and chasing as a more plausible role. The wage establishes a professional relationship; it cannot locate Benozzo’s hand in a particular patch of bronze.
+^r8BenGate
+^benGateDocs
 The meeting of a monarch and a visiting dignitary posed a problem Benozzo would face again. Two people can conduct the whole exchange. Yet the more onlookers an artist admits, the easier it becomes to measure the significance of the occasion. In a relief the space available for these witnesses diminishes rapidly towards the back. Rank can be conveyed by a small privilege, an unobstructed view of what is happening at the front.
 ^benEarly
 #Two ways into the Medici chapel
@@ -452,7 +456,8 @@ Scholarly · Compare the language of probability in the Louvre accounts of the d
 ^jacBook`)
 extend(55,{
   "lippiFather": ["National Gallery · Fra Filippo Lippi, account of the departure from Prato’s convent", "https://www.nationalgallery.org.uk/artists/fra-filippo-lippi"],
-  "filFamily": ["Dizionario Biografico degli Italiani · Lippi, Filippino (2004), opening paragraphs on the complaint of 1461 and the will of 1488", "https://www.treccani.it/enciclopedia/filippino-lippi_(Dizionario-Biografico)/"],
+  "filFamily": ["Enrico Parlato · Filippino Lippi, Dizionario Biografico degli Italiani 65 (2005), early documents and family", "https://www.treccani.it/enciclopedia/filippino-lippi_(Dizionario-Biografico)/"],
+  "filRegistro": ["Herbert P. Horne · Alessandro Filipepi (1908), p. 31, painters’ confraternity register, Libro Rosso f. 56v (PDF 77)", "https://upload.wikimedia.org/wikipedia/commons/9/9b/Alessandro_Filipepi%2C_commonly_called_Sandro_Botticelli%2C_painter_of_Florence_%28IA_alessandrofilipe00horn%29.pdf#page=77"],
   "filPair": [
     "National Gallery · Botticelli and Filippino, Adoration of the Kings",
     "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-and-filippino-lippi-adoration-of-the-kings"
@@ -478,6 +483,12 @@ Filippino was probably born in Prato in 1457. An anonymous complaint of 8 May 14
 ^filFamily
 The National Gallery describes an elopement in its account of Filippino and an abduction in its account of his father. The son’s will settles a question of kinship. It tells us nothing about Lucrezia’s wishes when she left the convent. Filippino was about twelve when his father died in 1469.
 ^lippiFather
+^cat55_0
+The accounts of the Spoleto commission place Filippino there from 1467 to 1469. In September 1467 he received a payment on his father’s behalf, and after Filippo’s death payments continued, some alongside Fra Diamante, the older painter’s collaborator. Diamante alone received the final payment in February 1470. A dispute followed in 1477; the precise division of brushwork between the men cannot be recovered from those accounts.
+^filFamily
+In 1472 the painters’ confraternity register records Filippino with Botticelli, as a painter paying dues in his own name. Horne prints the entry and discusses the following year's receipt. Parlato considers the relationship more substantial than simple apprenticeship, whereas the National Gallery describes Filippino as Botticelli’s pupil. The register fixes their association without specifying a contract of instruction or deciding who painted a given figure.
+^filRegistro
+^filFamily
 ^cat55_0
 What would Sandro Botticelli have recognised in the younger Lippi? A modern viewer can line up three Madonnas and trace a resemblance between the faces. The more revealing evidence of what Botticelli was prepared to entrust to his colleague may be a line of backs and shoulders in a very crowded painting in London.
 #The man rolling up his sleeve
@@ -799,4 +810,12 @@ Extended · Compare the supports below the Pistoia relief with the angels in Gen
 ^pisGenoa
 Scholarly · Reconstruct Giovanni’s early career twice, first accepting and then suspending the attribution at the Pisa Baptistery. Identify every date in your account that changes because of a judgement about style.
 ^pisCareer`)
+// Shared evidence locators for the workshop chapters.
+for(const id of ['a17','a45']){
+ const ch=library.chapters[id]
+ ch.refs=[...new Set([...ch.refs,'filFamily','filRegistro'])]
+ const idx=ch.lines.findIndex(l=>l.includes('confraternity register places him')||l.includes('1472 confraternity record places Filippino'))
+ if(idx>=0)ch.lines.splice(idx+1,0,'^filFamily','^filRegistro')
+}
+
 })()

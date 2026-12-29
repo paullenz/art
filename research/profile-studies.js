@@ -89,7 +89,7 @@ for(const [header,{members,lines}] of groups){
  '^cat45_0',
  '^lippiSon',
  '^lippiReturn',
- 'Their son Filippino was probably born in Prato in 1457. He would have been about twelve when Filippo died in Spoleto in 1469, during another great fresco commission. Filippino later trained with his father’s pupil Botticelli. A resemblance between father and son might therefore have passed through the practice of a third artist.',
+ 'Their son Filippino was probably born in Prato in 1457. He would have been about twelve when Filippo died in Spoleto in 1469, during another great fresco commission. The 1472 confraternity record places Filippino with Botticelli, his father’s former pupil. The National Gallery describes Botticelli as Filippino’s teacher. A resemblance between father and son might therefore have passed through the practice of a third artist.',
  '^lippiSon',
  '#The halo and the family likeness',
  "The earliest location given by the Uffizi for the Madonna with Two Angels is the Medici Villa of Poggio Imperiale in the late eighteenth century. A Medici location then cannot settle the identity of the original patron. The fine halo leaves the hills visible through it, and little of the throne survives beyond a cushion and one arm. Parenti compares the compressed group within its painted stone surround to contemporary Florentine reliefs. A painter can open a long view behind the figures while keeping the child’s reach as near to us as a carving on a shallow slab. The familiarity of the pose has encouraged an identification with Lucrezia Buti, for which the museum finds no confirmation.",

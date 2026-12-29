@@ -171,6 +171,9 @@ The guild did have a problem with the pace of work. On 1 June 1407 it tightened 
 Expenditure on materials suggests that a great deal of the casting of the individual reliefs may have been accomplished by 1415. A purchase can date the acquisition of metal in a workshop much more securely than it can date the emergence of a particular angel from a mould. The later stages of the enterprise included casting the great framework itself. Go round to the back of the doors in the cathedral museum. The division into twenty-eight compartments persists on the inside, where a congregation leaving the Baptistery faced a succession of lions’ heads. Every visitor admitted through the finished doors had reason to see the side which the competition had done so little to test.
 ^fBack
 ^ghi
+The young Uccello was an assistant on the North Doors, probably between 1412 and 1416 according to Dillian Gordon. A generation later the January 1444 resolution for Benozzo Gozzoli specified a rising wage for a man already described as a painter. Caglioti argues that his term began in March and that the late work was more probably cleaning and chasing than designing the reliefs. Contracts and accounts help reconstruct the workshop, but the time at which a painter joined it matters for any proposed attribution.
+^edPaolo
+^benGateDocs
 On 30 March 1423 the consuls authorised the gilding of the reliefs. On 19 April 1424 the doors were hung on the east side, facing the cathedral. Both dates are worth carrying into the museum. They explain how a bronze might spend years in a shop before acquiring some of its most conspicuous features and how a man standing due east of the Baptistery in 1424 could be looking straight at what we call the North Doors.
 ^ghi
 `)

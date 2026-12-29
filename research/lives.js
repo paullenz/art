@@ -436,7 +436,7 @@ const lives={
   "^r6Cest",
   "The frame, omitted in the reproduction here, also admits two presences the painter has kept out of the room. The arms identify the patron, the moneychanger Benedetto Guardi, who ordered the work in 1489 for his family chapel. An image of Christ suffering makes the outcome of the conversation available to the worshipper. Imagine teaching a young painter where to put each part of this story. A visitor can pass from the beginning to the end simply by lowering the eyes.",
   "#The teacher’s child at the door",
-  "Filippo died at Spoleto in 1469. His son Filippino, born to the painter and Lucrezia Buti, was still a boy. Within a few years we find him in the orbit of Botticelli’s shop. The direction in which a design travelled on such an occasion is not easy to establish. The boy might recognise something of his father’s in the work his new master put in front of him. The master might have an excellent reason to preserve a sheet the boy brought from home.",
+  "Filippo died at Spoleto in 1469. His son Filippino, born to the painter and Lucrezia Buti, was still a boy. The painters’ confraternity register places him with Botticelli in 1472. The direction in which a design travelled on such an occasion is not easy to establish. The boy might recognise something of his father’s in the work his new master put in front of him. The master might have an excellent reason to preserve a sheet the boy brought from home.",
   "The connection has caused a great deal of work for cataloguers. The early pictures of Filippino once accumulated under invented names as people tried to distinguish a particularly lively intelligence among the works associated with Botticelli. Behind a modern attribution lies a rather affecting social fact. A man in his twenties had acquired some responsibility for the professional future of the son of the person who had helped to form him.",
   "Filippino would later complete the Brancacci cycle left unfinished in Masaccio’s lifetime. The boy educated in the company of Botticelli had learnt how to bring his own hand into an enterprise begun before his father had made his name. There were few more practical examinations in the history of Florentine painting.",
   "^bot",
@@ -1361,8 +1361,8 @@ for(const [id,life] of Object.entries(lives)){
    "Listed as a schoolboy in his father’s tax return"
   ],
   [
-   "1470s",
-   "Takes his former teacher’s son Filippino into his workshop"
+   "1472",
+   "Filippino is recorded working with him in the painters’ confraternity accounts"
   ],
   [
    "1510",
