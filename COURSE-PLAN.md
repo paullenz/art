@@ -1,8 +1,16 @@
 # The History of Looking\n
 
-## AR29 · Active manual run · 29 December 2026
+## AR29 · Year One and documentary checks · 29 December 2026
 
-Manual evidence and progression review started 18:00 UTC at cd14ec2. Week 21, outstanding biography evidence, shared readings, assessment and progression. Please skip overlapping work until release. No expansion.
+Manual run started at 18:00 UTC on cd14ec2. Claim a842c02 is released here. [Reading revisions](https://github.com/paullenz/art/commit/db24194a75622943079b39c7bb09e2f6c55694cb) · [course and marking](https://github.com/paullenz/art/commit/fd5519dc9cb93d0c21538944847f6605a4ee0b04) · [bibliographies](https://github.com/paullenz/art/commit/9f7336d4b147934e6cb4edf107d1d9f65790e7d3) · [release](https://github.com/paullenz/art/commit/fd6e503b6c5c8c4401b066590fc07b19a90d8bf3) · [evidence and assessment notes](ACADEMIC-AUDIT.md).
+
+Seven biographies and t8 revised. The 1515 witness clause in Viterbo p. 66 identifies Afonso. Brockhaus separates the January contract from the March end of service. Preserve qualifications concerning the start date, Lucrezia’s wishes, the two readings of Gentile’s route and the day of Andrea’s revocation. Gibson and Silva Maroto remain the full-credit text route in Week 21. No unverified film timing or Budapest pagination. No changes to the 500-claim sample, image rights, teaching scope, private work, assessment weights or schedules.
+
+All 24 weeks now connect to their portfolio deadline. The shared project fields remain available from Week 8. Corrected the assignment context supplied for marking. Test scripts cover 146 chapters, 2,788 citation placements, 2,092 bibliography entries, the 24 lessons, six previews, five notebook stages, downloads, timed transfer and the separate final. Five placements had lacked a corresponding bibliography URL. Four additions and six duplicate removals close that discrepancy. Reading count **415,107** (+147). All original reading queues remain covered.
+
+The public index and 100 linked scripts and generated chapter and search files matched the built copies byte for byte. Replayed the fetched homepage with the checked local assets at 320 and 1280 pixels on the eight revised readings and Weeks 9, 21 and 24. Both widths passed. Browser checks used fresh local contexts. No network-wide verification of external references is implied.
+
+**Next available block** · Continue AR29 before BIG29, Term 3 or expansion. Use the current ledger, without repeating the 500 claims or the first voice pass. Test the other five portfolio briefs with synthetic work, beginning with Weeks 12 and 16, including a borderline answer and the effect of replacing a derivative source with independent evidence. Review continuity from the Week 7 and 8 sources into Week 16 and the handling of method in the Week 12 pair. Carry forward primary document collation and the film and catalogue uncertainties in the audit only when new access is available. Keep the final mark separate. No private coursework needed.
 
 ## Standing editorial guidance · 29 December 2026
 
