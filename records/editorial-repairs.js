@@ -218,4 +218,47 @@
  revise("a17","a20",{"type":"Ghirlandaio between two commissions","text":"Ghirlandaio connects a Florentine colleague with a painter whose work travelled from Bruges. How do the grounds for the two connections differ?"})
  revise("a24","a25",{"type":"A contract in Rome","text":"Ghirlandaio and Perugino shared a contract for the Sistine walls. Compare the bystanders in the square with the visitors approaching a bed in Ghirlandaio’s Florentine Birth of the Virgin."})
  revise("a17","a24",{"type":"A Roman commission","text":"Botticelli and Perugino contracted for the Sistine wall paintings in 1481. Compare the intervals between heads in a grove and in a public square."})
+ Object.assign(library.sources,{
+  "ecLeo": [
+    "Louvre · Isabella d’Este, portrait drawing",
+    "https://collections.louvre.fr/ark:/53355/cl020111146"
+  ],
+  "ecPar": [
+    "Louvre · Mantegna, Parnassus",
+    "https://collections.louvre.fr/ark:/53355/cl010059312"
+  ],
+  "ecApp": [
+    "Gerald S. Davies · Ghirlandaio, Household and Workshop, memorandum of 1 April 1488 (PDF p. 161)",
+    "https://resources.warburg.sas.ac.uk/pdf/cna750b2242783.pdf#page=161"
+  ],
+  "ecSan": [
+    "National Gallery · Giuliano da Sangallo and the joint appointment",
+    "https://www.nationalgallery.org.uk/paintings/glossary/giuliano-da-sangallo"
+  ],
+  "ecTomb": [
+    "Turismo Roma · Michelangelo, Julius II’s monument",
+    "https://turismoroma.it/en/itineraries/michelangelo"
+  ],
+  "ecTemp": [
+    "Turismo Roma · Tempietto at San Pietro in Montorio",
+    "https://www.turismoroma.it/en/node/1528"
+  ],
+  "ecDon": [
+    "Italian national catalogue · Donatello’s bronze David",
+    "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900007363"
+  ],
+  "ecVer": [
+    "Italian national catalogue · Verrocchio’s bronze David",
+    "https://www.catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900006745"
+  ],
+  "ecOgn": [
+    "Finestre sull’Arte · Ognissanti, the position of Judas",
+    "https://www.finestresullarte.info/operadelgiorno/2012/31-domenico-ghirlandaio-ultima-cena.php"
+  ]
+})
+ revise("a16","a22",{"type":"Gonzaga court","text":"Isabella d’Este received a painting for her study from Mantegna and sat for Leonardo. What can we recover of her wishes from the objects alone?"})
+ revise("a26","a28",{"type":"Architectural succession","text":"After Bramante died in 1514, Raphael shared responsibility for the new Saint Peter’s. Compare the painted architecture in his earlier fresco with the building as it stands."})
+ revise("a26","a22",{"type":"From Milan to Rome","text":"A Roman shrine and a Milanese refectory present different problems of finding the centre. Which one fixes a spectator’s position more firmly?"})
+ revise("a26","a27",{"type":"A church and a tomb","text":"Julius II ordered a tomb from Michelangelo before he laid the first stone of the new Saint Peter’s. The monument that eventually housed Moses stands at San Pietro in Vincoli."})
+ revise("a22","a27",{"type":"Battle pictures for Florence","text":"For Florence’s council hall the artists planned two battle scenes. Compare the tension before a fight in David with the reaction to an announcement at supper."})
 })()
