@@ -1,5 +1,9 @@
 # Artist catalogue\n
 
+## ACTIVE · AR29 Package 4 · manual-20261229T190745175Z
+
+Started 2026-12-29T19:07:45Z on 6da528fecab14e7ea4101a4bb498464d34291d24. Review workshop relationships: Portugal, Ghiberti and Lippi, della Robbia. Skip overlapping development.
+
 ## AR29 · Packages 2 and 3 · 29 December 2026 · released
 
 Run 903e4a91-ef48-8332-a599-7fd5add1ca02 started 2026-12-29T18:44:58.892925Z on a992f9c. [Course checkpoint](https://github.com/paullenz/art/commit/aa9340fb641494d359ea01d0dfbc01b3a9773885) · [research decisions](https://github.com/paullenz/art/commit/57bdf9fa460b78f54d0585b1746c59d799e7aee5) · [register](RESEARCH-FINDINGS.md) · [tests and judgement changes](ACADEMIC-AUDIT.md).
