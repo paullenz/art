@@ -97,8 +97,8 @@ Object.assign(library.chapters, {
 
       "#The Nassau household",
       "!21_3",
-      "The Prado’s catalogue of inventory P002823, preserved in the university archive linked below, records oil and grisaille on oak, dates it to 1490–1500 and distinguishes a panel height of 185.8 centimetres, a central width of 172.5 and the width of each wing at 76.5. Other publications give substantially larger overall measurements; do not combine the two sets of numbers without establishing what is being measured. The American Friends of the Prado presentation dates it to 1500–05. A comparison of scholarly arguments about the likely patron should retain that chronological uncertainty rather than treating the beginning of the earlier range as a documented commission date. Allow room on either side for a person to stand back from the open wings. The hinges made the transformation of that room an action available to the owner.",
-      "The reconstruction favoured in the Prado catalogue takes the work back to Engelbert II of Nassau, who died in 1504, and then to his heir Henry III, the owner associated with the Brussels visit. Notice the difference in the evidence. The visitor supplies a place and an occasion on which the work could be seen. He supplies no contract telling Bosch what Engelbert wanted painted.",
+      "The Prado’s catalogue entry for P002823, preserved in the university archive linked below, describes oil and grisaille on oak. The panels are 185.8 centimetres high, the centre 172.5 centimetres wide and each wing 76.5. Other publications give much larger overall dimensions, so check what each author includes. The catalogue dates the triptych to 1490–1500, the American Friends of the Prado to 1500–05. Who might have commissioned the painting depends in part on which dates we accept. Neither estimate amounts to a documented commission date. Allow room on either side for a person to stand back from the open wings. The hinges made the transformation of that room an action available to the owner.",
+      "The reconstruction favoured in the Prado catalogue takes the work back to Engelbert II of Nassau, who died in 1504, and then to his heir Henry III, the owner associated with the Brussels visit. De Beatis tells us where and when he saw the paintings. He supplies no contract telling Bosch what Engelbert wanted painted.",
       "The triptych passed to William of Orange. The Duke of Alba confiscated it in Brussels in 1568. Philip II bought it in 1591 and sent it to El Escorial two years later. A picture we first hear of in the company of an Italian cardinal and his party had found a home in a Spanish monastery.",
       "^debc30",
 
@@ -109,7 +109,7 @@ Object.assign(library.chapters, {
       "#The procession",
       "In the reading offered by the American Friends of the Prado, the meeting of the first couple in Eden leads to the pleasures of their descendants in the garden. Hell, on the right, presents the bill.",
       "^debd20",
-      "This explanation has economy on its side. You can follow its broad direction without identifying a single species of bird. In the middle, men ride round and round a pool containing women. The procession has the energy of an expedition and no prospect of arriving anywhere. Food is passed from one mouth to the next. The scale of a berry bears a remarkably close relation to the amount of attention it receives.",
+      "You can follow that story without identifying a single species of bird. In the middle, men ride round and round a pool containing women. The procession has the energy of an expedition and no prospect of arriving anywhere. Food is passed from one mouth to the next. The scale of a berry bears a remarkably close relation to the amount of attention it receives.",
       "Towards the left of the foreground a couple have got themselves inside a translucent globe. The usual explanation invokes a saying about the fragility of happiness.",
       "I wonder how they got in. The skin around them could be glass or the film of a soap bubble. Down at the base, where it meets its curious support, it begins to look as though it might have grown. To let them out we should have to break it, burst it or peel it.",
       "#Where did the Fall go?",
@@ -141,7 +141,7 @@ Object.assign(library.chapters, {
       "For all the precision of the punishments I have yet to find a concert in the garden that would account for the extraordinary amount of trouble the musicians are in.",
       "#A face looking out of a ruin",
       "Between the burning town and the musical instruments stands the figure generally called the Tree Man. Its supports end in boats. A pale, broken shell contains a company sitting at a table. Above it a head turns out towards our side of the picture. Try to work out where the neck would have to go.",
-      "The Tree Man looks out at us. It is tempting to give him the face of the man who invented him. The difficulty with calling this a self-portrait is finding a reliable likeness of Bosch to put beside it.",
+      "It is tempting to give the Tree Man the face of the man who invented him. The difficulty with calling this a self-portrait is finding a reliable likeness of Bosch to put beside it.",
       "!21_1",
       "The owl drawing offers a different comparison. As the branches cross, some of the spaces between them begin to look habitable. In Hell the whole interior of a broken body has become a place of business.",
       "~21_1/21_5",

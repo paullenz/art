@@ -230,11 +230,11 @@ There are two surviving entries. The number submitted is a separate question. Gh
 ^fMemoir
 ^fAccounts
 #A competition for the surface
-There was a second use for a trial panel. The men in charge of the Baptistery wanted the story of Abraham gilded so that they could test several masters and choose the best. The instruction survives in a few words of Italian quoted in note 16 of Alison Wright’s study of gilded statues. It has considerable consequences for anybody wishing to pronounce on the relative merits of the two goldsmiths.
+There was a second use for a trial panel. The men in charge of the Baptistery wanted the story of Abraham gilded so that they could test several masters and choose the best. The instruction survives in a few words of Italian quoted in note 16 of Alison Wright’s study of gilded statues.
 Suppose the distinction that had settled the matter for you was the way the gold catches the light on Isaac’s chest. You might reasonably have credited the sculptor with turning the boy’s body towards the light. You would have had a much harder time establishing who decided how far down his flank the gilding should extend, who prepared the surface there and who made the metal shine. We are so used to thinking of gilding as the last stage of making a relief that it takes some effort to see the relief as the first piece of equipment needed to choose a gilder.
 ^fWright
 How much of the test survives? Wright leaves two possibilities open. Several craftsmen might have been given different parts of one surface. More than one of the submitted bronzes might have been used. We know that both surviving entries carry gold. We do not have a map allocating the gilding of either of them to individual hands. Nor does an instruction to arrange a trial prove that the trial took place exactly as intended.
-There is a second interval to consider. For the great doors the guild returned to the expense of gilding in 1423. The records as Wright reads them give civic reputation a place in the argument for spending the money. It is a useful correction to an imaginary meeting in which merchants always choose the cheapest object and craftsmen always demand the costliest. A merchant could have an excellent commercial reason for wanting the city in which he traded to have a reputation for magnificence.
+In 1423 the guild returned to the expense of gilding the great doors. Wright finds in the records an argument for spending the money on grounds of civic reputation. It is a useful correction to an imaginary meeting in which merchants always choose the cheapest object and craftsmen always demand the costliest. A merchant could have an excellent commercial reason for wanting the city in which he traded to have a reputation for magnificence.
 ^fWright
 ^ghi
 `)
@@ -316,7 +316,7 @@ That summer Michelozzo had to translate arrangements of this sort into a picture
 `)
 
 passage('t9',opening('t9','Imagine that the judges have made'),1,`
-The useful thing about a competition for a pair of bronze doors was that a guild could inspect a piece of the work before it chose the man. The awkward thing was that the most expensive parts of the undertaking had hardly begun. A panel the size of a serving dish gave very little indication of a young goldsmith’s ability to keep a foundry at work through a bad year.
+A competition for a pair of bronze doors let a guild inspect a piece of the work before it chose the man. Most of the expense still lay ahead. A panel the size of a serving dish gave very little indication of a young goldsmith’s ability to keep a foundry at work through a bad year.
 `)
 passage('t9',opening('t9','Begin with the donkey.'),1,`
 A person buying twenty-eight scenes in the same shape had good reason to take an interest in the least important corner of a trial piece. The curved back of a servant absorbed in his foot fills out the lower left lobe of Brunelleschi’s bronze. The famous quotation of the ancient thorn puller earns its keep. With the donkey and the other servant it gives the lowest part of the design a completeness which would stand up to repetition along a row of panels.
@@ -325,7 +325,7 @@ passage('t9',opening('t9','Follow Abraham’s arm instead.'),2,`
 The knot of arms above has scarcely more room than the head of the donkey below. Ghiberti’s sloping rock frees the torso of Isaac from that pressure. The Italian national catalogue compares ancient sculptural types including the Gaddi Torso, now in the Uffizi, and tentatively suggests that Ghiberti may have owned it. Its availability to him in 1401 remains uncertain. What a patron could judge immediately was the variety of scale a sculptor could obtain within a field of fixed dimensions.
 `)
 passage('t9',opening('t9','The Italian heritage records for the two'),1,`
-Ghiberti cast his scene substantially in one piece. Brunelleschi assembled separately cast elements on a ground. That distinction in the Italian catalogue records introduces a difficulty into any comparison of cost. A join could take hours to finish to the satisfaction of a goldsmith. A flaw in the casting of a figure could be cheaper to put right if the founder had only that figure to cast again. The bronze on the scales at the end of the job would give an imperfect account of the labour and metal which had gone into it.
+The Italian catalogue records describe how Ghiberti cast his scene substantially in one piece while Brunelleschi assembled separately cast elements on a ground. Which cost more to make? A join could take hours to finish to the satisfaction of a goldsmith. A flaw in the casting of a figure could be cheaper to put right if the founder had only that figure to cast again. The bronze on the scales at the end of the job would give an imperfect account of the labour and metal which had gone into it.
 `)
 passage('t9',opening('t9','There are two surviving entries.'),1,`
 Only two trials survive. Ghiberti’s list of names and his own count of the competitors are difficult to reconcile, as the discussion of his Commentaries in the Ghiberti chapter shows. Manetti’s much later concentration on the two protagonists leaves the field looking very like the display in the Bargello. We cannot assume that a merchant present at the judging had so few possibilities to consider.
@@ -340,7 +340,7 @@ The gilded square with Abraham belongs to the subsequent doors. A sacrifice whic
 `)
 passage('t9','#How to put four beginnings in a square',0,`
 #Where the money went
-On the side of the baptismal font in Siena the water in the Jordan comes down an uneven slope of metal and appears to run out over the edge. When a priest held a child over the basin there were two baptisms going on within inches of one another. The cathedral administration had commissioned a baptism for a place where baptisms would continue to take place. In June 1425 it paid a carrier forty-five soldi to bring a relief from Florence so that someone could look at the work in progress.
+On the side of the baptismal font in Siena the water in the Jordan comes down an uneven slope of metal and appears to run out over the edge. When a priest held a child over the basin there were two baptisms going on within inches of one another. In June 1425 it paid a carrier forty-five soldi to bring a relief from Florence so that someone could look at the work in progress.
 !8_9
 ^siViews
 ^siTerms
@@ -352,7 +352,7 @@ This was a most economical use of a sample. If the arrangement worked, the trial
 #The value of a day
 On 31 May 1427 Ghiberti told Bartolomeo that the remaining relief could be gilded in a day. In the same letter he explained why he could do nothing of the kind just then. Siena had sent enough gold for one. He had used it. Given the means he would gladly have supplied the rest. He had already borrowed close to two hundred florins from Antonio di Jacopo Pini, his banker, for his own needs and to get the work finished. The balance due from Siena had somewhere to go as soon as it arrived.
 ^siGold
-This was an argument designed to move a customer to pay him. A set of accounts would need to distinguish several things Lorenzo had every reason to run together. There is no division of the borrowing between the needs of the man and those of the commission. An earlier request, tentatively dated by the editor to 1427, estimates the gold for the pair at about eighty florins or more and asks for a hundred. A later undated letter mentions an instruction to the banker to provide twenty-five for the second. An estimate, a request, an instruction to pay and an acknowledgement of a debt could all refer to the same operation. A historian who added them up could make the font very expensive indeed.
+Lorenzo wanted his customer to pay up. His letter leaves us to guess how much he borrowed for himself and how much for the commission. An earlier request, tentatively dated by the editor to 1427, estimates the gold for the pair at about eighty florins or more and asks for a hundred. A later undated letter mentions an instruction to the banker to provide twenty-five for the second. An estimate, a request, an instruction to pay and an acknowledgement of a debt could all refer to the same operation. A historian who added them up could make the font very expensive indeed.
 ^siGold
 That May Donatello and Michelozzo had also been writing to Bartolomeo. They were astonished at the failure of fifty florins to arrive. The money for their relief was to go to a third party. The men were prepared to take on fresh work. Across the six sides of a single font, the institution had acquired several creditors who had creditors of their own.
 ^siPartners
