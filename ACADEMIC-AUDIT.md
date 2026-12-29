@@ -737,3 +737,44 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [council25 · history.hanover.edu](https://history.hanover.edu/texts/trent/CT25IM.html)
 - [v26Kap · warwick.ac.uk](https://warwick.ac.uk/fac/arts/ren/jhu/summerschool2019/reading/day_2-paul_kaplan_veronese_and_the_inquisition._the_geopolitcal_context.pdf)
 
+
+## 401–425 · Artists in Spain and Portugal · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+401|G|[a156](https://paullenz.github.io/art/#a156)|Italy about 1506|cat156_0 Italian career|Supported
+402|G|[a156](https://paullenz.github.io/art/#a156)|Encountered Michelangelo in Rome|cat156_0 Italian career|Supported
+403|G|[a156](https://paullenz.github.io/art/#a156)|Died in 1561|cat156_0 final commissions|Supported
+404|T|[a156](https://paullenz.github.io/art/#a156)|Tavera patron in Toledo|cat156_0 choir|Supported
+405|T|[a156](https://paullenz.github.io/art/#a156)|Marble tomb still in progress at death|cat156_0 Tavera tomb|Supported
+406|G|[a157](https://paullenz.github.io/art/#a157)|Born in 1541|cat157_0 opening|Supported
+407|G|[a157](https://paullenz.github.io/art/#a157)|In Venice by August 1568|cat157_6 PDF p.9|Supported
+408|G|[a157](https://paullenz.github.io/art/#a157)|Recorded as master by 1566|cat157_0 Candia, compare cat157_6 PDF p.8 for 1563|Supported
+409|T|[a157](https://paullenz.github.io/art/#a157)|Clovio wrote on his behalf in 1570|cat157_6 PDF pp.9–11|Supported
+410|T|[a157](https://paullenz.github.io/art/#a157)|Saint Luke admission as miniaturist in 1572|cat157_0 Rome|Supported
+411|G|[a158](https://paullenz.github.io/art/#a158)|Royal appointment 20 July 1450|cat158_1 first record|Supported
+412|G|[a158](https://paullenz.github.io/art/#a158)|Allowance raised 1452|cat158_1 tença|Supported
+413|G|[a158](https://paullenz.github.io/art/#a158)|Housing deed in 1463|cat158_1 aforamento|Supported
+414|T|[a158](https://paullenz.github.io/art/#a158)|Sintra receipt names him knight in 1470|cat158_1 carta de quitação|Supported
+415|T|[a158](https://paullenz.github.io/art/#a158)|Succeeded João Eanes in 1471|cat158_1 12 April|Supported
+416|G|[a159](https://paullenz.github.io/art/#a159)|Banco places Pedro with Justus in Urbino|cat159_0 1477, attribution of account only|Supported
+417|G|[a159](https://paullenz.github.io/art/#a159)|Perus document dated 15 April 1477|cat159_6 Perus Spagnuolus|Supported
+418|G|[a159](https://paullenz.github.io/art/#a159)|Ceán reports work with Antonio in 1483|cat159_6 Ceán 1800|Supported
+419|T|[a159](https://paullenz.github.io/art/#a159)|1483 record no longer located|cat159_6 Toledo paragraph|Supported
+420|T|[a159](https://paullenz.github.io/art/#a159)|Marías questioned return date|cat159_6 Marías 1989|Supported
+421|G|[a160](https://paullenz.github.io/art/#a160)|Working in León in early 1530s|cat160_4 1533|Supported
+422|G|[a160](https://paullenz.github.io/art/#a160)|Rioseco patron Fadrique Enríquez|cat160_5 PDF p.111|Supported
+423|G|[a160](https://paullenz.github.io/art/#a160)|Two groups in clay ordered 1537|cat160_5 PDF p.111|Supported
+424|T|[a160](https://paullenz.github.io/art/#a160)|Will made in Salamanca in October 1540|cat160_5 PDF pp.112–13|Supported
+425|T|[a160](https://paullenz.github.io/art/#a160)|Guevara burial group contracted by 1540|cat160_5 PDF p.114, contract distinct from installation|Supported
+
+
+- [cat156_0 · nga.gov](https://www.nga.gov/press/alonso-berruguetes-expressive-renaissance-sculptures-focus-first-major-exhibition-outside-spain)
+- [cat157_0 · nga.gov](https://www.nga.gov/artists/1356-el-greco)
+- [cat157_6 · nationalgallery.gr](https://www.nationalgallery.gr/wp-content/uploads/2021/10/theotokopoulos_both.pdf#page=90)
+- [cat158_1 · infopedia.pt](https://www.infopedia.pt/artigos/%24nuno-goncalves)
+- [cat159_0 · coleccion.bde.es](https://coleccion.bde.es/wca/en/secciones/coleccion/artistas/pedro-berruguete-136.html)
+- [cat159_6 · biografias.tellotellez.com](https://biografias.tellotellez.com/biografias/berruguete-pedro/)
+- [cat160_4 · larousse.fr](https://www.larousse.fr/encyclopedie/personnage/Juan_de_Juni/126211)
+- [cat160_5 · realacademiaconcepcion.net](https://www.realacademiaconcepcion.net/index_files/publicaciones/ConocerValladolidII.pdf#page=109)
+
