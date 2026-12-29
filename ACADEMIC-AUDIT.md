@@ -192,3 +192,47 @@ Across 026–100 the original readings included 69 supported statements, four re
 - **060** · Replaced the assertion of a new commission in 1308 with what the document establishes about work already in progress.
 - **069** · Replaced the 1420s alone with the Met’s 1418–22 interval for Fra Angelico entering San Domenico.
 - Compared the revised entries with the cited records. Checked the 15 expandable notes in the rebuilt reading edition at 320 and 1280 pixels. These dates describe the selected checks only.
+
+## 101–125 · First-year looking laboratories · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+101|G|[course/3](https://paullenz.github.io/art/#course/3)|Cimabue cross at Santa Croce|croce heading|Supported
+102|G|[course/3](https://paullenz.github.io/art/#course/3)|433 by 390 cm|croce dimensions|Supported
+103|G|[course/3](https://paullenz.github.io/art/#course/3)|Mary and John in mourning|croce iconography|Supported
+104|T|[course/3](https://paullenz.github.io/art/#course/3)|Screen above congregation proposed as setting|croce original location|Supported as probable placement on screen
+105|T|[course/3](https://paullenz.github.io/art/#course/3)|About 60% of paint lost|croce 1966 flood|Supported
+106|G|[course/4](https://paullenz.github.io/art/#course/4)|Philip the Bold as patron|nash p. 997|Supported
+107|G|[course/4](https://paullenz.github.io/art/#course/4)|Carthusian cloister|nash p. 997|Supported
+108|G|[course/4](https://paullenz.github.io/art/#course/4)|Sluter and workshop around 1400|nash p. 997|Supported
+109|T|[course/4](https://paullenz.github.io/art/#course/4)|Colour and gilding|nash opening description|Supported
+110|T|[course/4](https://paullenz.github.io/art/#course/4)|Nash links the monument to Nicopolis|nash pp. 997–998|Supported as hypothesis
+111|G|[course/5](https://paullenz.github.io/art/#course/5)|Feathers sweep the panel|workshop PDF 54|Supported
+112|G|[course/5](https://paullenz.github.io/art/#course/5)|Linen smooths bole|workshop PDF 54|Supported
+113|G|[course/5](https://paullenz.github.io/art/#course/5)|Knife cuts leaf on cushion|workshop PDF 56|Supported
+114|T|[course/5](https://paullenz.github.io/art/#course/5)|Amethyst recommended|workshop PDF 56 n. 1|Contradicted by assigned edition. Its note identifies haematite
+115|T|[course/5](https://paullenz.github.io/art/#course/5)|Candle burns on small Duccio frame|smallPanel overview|Supported
+116|G|[course/7](https://paullenz.github.io/art/#course/7)|East wall, Sala della Pace|city description|Supported
+117|G|[course/7](https://paullenz.github.io/art/#course/7)|Nine governed in this room|r7Pace opening|Supported
+118|G|[course/7](https://paullenz.github.io/art/#course/7)|Dancers in town|dance chapter summary|Supported
+119|T|[course/7](https://paullenz.github.io/art/#course/7)|Security holds a scroll|siena PDF 21|Supported
+120|T|[course/7](https://paullenz.github.io/art/#course/7)|Gallows with a hanged figure|siena PDF 21|Supported
+121|G|[course/9](https://paullenz.github.io/art/#course/9)|Margareta named by museum|marg catalogue|Supported
+122|G|[course/9](https://paullenz.github.io/art/#course/9)|Inscription identifies husband|marg inscription|Supported
+123|G|[course/9](https://paullenz.github.io/art/#course/9)|Frame gives sitter’s age|marg inscription|Supported
+124|T|[course/9](https://paullenz.github.io/art/#course/9)|First-person voice|marg Dutch transcription|Supported
+125|T|[course/9](https://paullenz.github.io/art/#course/9)|Marbling extends to reverse|bruges English description|Supported in indexed museum text, direct access inconsistent
+
+
+- [croce · santacroceopera.it](https://www.santacroceopera.it/en/catalogue-of-works/cimabue-crucifix/)
+- [nash · pure.courtauld.ac.uk](https://pure.courtauld.ac.uk/ws/portalfiles/portal/74141771/Nash_Burlington_166_October_2024.pdf#page=1)
+- [workshop · warwick.ac.uk](https://warwick.ac.uk/fac/arts/ren/ugstudy/syllabus-t1-2022-23/term1/cennino_cennini_extracts.pdf#page=54)
+- [smallPanel · metmuseum.org](https://www.metmuseum.org/art/collection/search/438754)
+- [city · museocivico.comune.siena.it](https://museocivico.comune.siena.it/opere/effetti-del-buon-governo-in-citta)
+- [r7Pace · museocivico.comune.siena.it](https://museocivico.comune.siena.it/sale/sala-della-pace)
+- [dance · cambridge.org](https://www.cambridge.org/core/books/abs/visions-of-politics/ambrogio-lorenzetti-on-the-power-and-glory-of-republics/51EE09F3B4D3B778224CC677FEB5466E)
+- [siena · moodle.unifr.ch](https://moodle.unifr.ch/pluginfile.php/1292250/mod_folder/content/0/Italian%20Renaissance%20Art_Part1.pdf?forcedownload=1#page=21)
+- [marg · museabrugge.be](https://www.museabrugge.be/collection/work/id/0000_gro0162_i)
+- [bruges · museabrugge.be](https://www.museabrugge.be/en/collection/work/id/0000_GRO0162_I)
+
+Week 5 checked against the scanned Warwick extract, printed page 111, chapter 135, note 1. A [second copy of the same translation](https://www.paduan.dk/Kunsthistorie%202008/Tekster/Cennino%20Cennini%20-%20On%20Painting.pdf#page=151) confirms the note. These are not independent witnesses.
