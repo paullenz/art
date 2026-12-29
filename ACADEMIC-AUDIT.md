@@ -1738,3 +1738,15 @@ The final 30 propositions complete the planned fresh sample. The five categories
 **Result.** Twenty-four requests returned HTTP 200, three 429, two 403 and one 503. The six restricted or unavailable responses remain access qualifications. All 30 propositions are supported at the stated scope by the cited source records or the course’s explicit source route. No candidate finding or changed historical verdict emerged. The sample does not establish accuracy beyond these 100 checks and is not independent review.
 
 **Reconciliation.** Package 9 is complete. The next audit should carry the six access restrictions as open rechecks and inspect any metadata locator that remains difficult to reconstruct. Package 10 now begins with representative route and publication checks, without expansion or BIG29.
+
+
+## AR29 · Package 10 · readiness recommendation · 29 December 2026
+
+Package 10 read representative routes from catalogue to study, comparison, essay, exercise, marking and next lesson. It is a final programme audit, not a new content package.
+
+- **Routes.** Local Chromium opened an artist biography, guided study, comparison, course Week 14, gallery visits, connections, collection search and the about/audit page at 320 and 1280 pixels. The routes rendered substantive content without horizontal overflow or page errors.
+- **Shared functions.** Connections search filtered the Rolin results. A Week 14 note was saved to browser storage and the course-note download action was exercised. Existing notes, exports, noindex directives, image routes and saved reading paths were not changed.
+- **Sources and rights.** The Package 8 source panel remains visible and states the 1,025-placement route rule. Package 9’s six restricted or unavailable direct requests remain open rechecks. The rights audit remains the governing record for embedded images. No new image or reproduction was added.
+- **Progression.** The current Year One route reaches Week 24 and the existing Year Two draft. The missing Term 3 bridge and later prerequisites are mapped in the plans but no new week was written. The course can be used as a connected 1250–1600 programme, with the bridge remaining a teaching-design risk.
+
+**Recommendation to Paul.** AR29’s ten-package conditions are met for the current edition. Resume controlled catalogue-led expansion with the deferred BIG29 block in Western Europe, 1250–1600, while carrying the six source-access rechecks and the missing Term 3 bridge as open work. Do not treat this recommendation as independent assessment or as permission to expand beyond the approved period. Keep the light editorial approach and mandatory rights/source checks during BIG29. Expansion remains a reversible next step, not a quota.

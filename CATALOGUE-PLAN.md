@@ -1,10 +1,8 @@
 # Artist catalogue
 
-# Artist catalogue
+## AR29 · Package 10 complete · 29 December 2026 · released · manual-20261229T220400Z
 
-## ACTIVE · AR29 Package 10 · readiness recommendation · 29 December 2026 · manual-20261229T220400Z
-
-Started 2026-12-29T22:04:00Z from expected head 4637b97e. Package 9 is complete. This package audits representative catalogue-to-course routes, source access, rights, search, notes, mobile and desktop use, and the missing Term 3 bridge before delivering the recommendation. BIG29 and expansion remain deferred until this package closes.
+The ten-package AR29 programme is complete. Package 10 passed representative catalogue, course, comparison, source, rights, search, notes, export and responsive checks locally. The recommendation is to resume the deferred BIG29 block within Western Europe 1250–1600, carrying six source-access rechecks and the missing Term 3 bridge as open risks. The run began at 2026-12-29T22:04:00Z from expected head 4637b97e and released this handover after recording the recommendation.
 
 ## AR29 · Packages 9 complete · 29 December 2026 · released · manual-20261229T215600Z
 

@@ -89,3 +89,8 @@ Forty-five further claims were screened. The cumulative sample is 70/100. Thirty
 ## 29 December · Package 9 completion 551–600
 
 The final 30 claims complete the fresh 100-claim sample, with 20 claims in each category and 12 general plus eight targeted checks per category. Twenty-four direct requests returned 200 and six were protected or unavailable. All propositions were supported at the stated scope. No new candidate finding, changed historical verdict or site correction resulted. The sample is a purposive internal check, not independent assessment.
+
+
+## 29 December · Package 10 recommendation
+
+Package 10 found no new candidate finding or changed historical verdict. Representative routes, shared notes, search, export, mobile and desktop behavior passed locally. The recommendation is to resume controlled BIG29 catalogue-led expansion within Western Europe 1250–1600, while retaining six direct-access rechecks and the missing Term 3 bridge as open risks. This is an internal recommendation, not independent assessment.
