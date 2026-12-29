@@ -1,5 +1,9 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · AR29 manual 251-20261229-121157 · UTC start 2026-12-29T12:11:57Z · base 2aa0e48bf72441ecc945591d61608ae6bd9d7fec
+
+Requested 200. Preselection in order, 25 per group. 251 essays t13 t14 t16 t31 t59. 276 biographies a147 a148 a149 a151 a152. 301 connections tie.a153.a154 tie.a168.a167 tie.a65.a129 tie.a66.a43 tie.a145.a21 tie.a30.a34 tie.a16.a22 tie.a26.a28 tie.a27.a28.julius-ii tie.a22.a27 tie.a9.a23 tie.a17.a24 tie.a27.a28.sharing-the-chapel tie.a44.a43 tie.a141.a140 tie.a143.a137 tie.a8.a11 tie.a9.a11 tie.a11.a14 tie.a17.a22 tie.a12.a21 tie.a15.a17 tie.a12.a13 tie.a18.a30 tie.a149.a148. 326 objects 12_1 17_13 22_10 28_1 30_9. 351 course weeks 10 11 12 13 14. 376 essays t11 t18 t20 t24 t28. 401 biographies a156 a157 a158 a159 a160. 426 course weeks 16 17 19 20 22.
+
 ## AR29-A/B/D/E · Claims 101–250 · 29 December 2026
 
 Manual 1ddb8e29-d2b3-4bcb-8578-5300555222d1 began 11:51:24 UTC at 7766677. Claim 7fe0d53 released with this handover. Paul requested 150 for this run. All six 25-claim groups completed and saved separately. Keep the recurring expanded scope of two batches plus a third where feasible, with a checkpoint every 25. No change to the hourly schedule.
