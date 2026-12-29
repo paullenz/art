@@ -375,3 +375,44 @@ Access note · PARES and the Lehman catalogue checked in indexed extracts. The l
 - [print · commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Bastiments_v1_%28Gregg_1972_p20%29_-_Louvre_west_wing_court_facade.jpg)
 - [169_1 · metmuseum.org](https://www.metmuseum.org/art/collection/search/375772)
 
+
+## 201–225 · Italian biographies · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+201|G|[a17](https://paullenz.github.io/art/#a17)|Born c.1445|bott artist line|Supported
+202|G|[a17](https://paullenz.github.io/art/#a17)|Died 1510|bott artist line|Supported
+203|G|[a17](https://paullenz.github.io/art/#a17)|Alessandro di Mariano Filipepi|artist0 opening|Supported
+204|T|[a17](https://paullenz.github.io/art/#a17)|Father a tanner|artist0 family|Supported
+205|T|[a17](https://paullenz.github.io/art/#a17)|Fortitude dated 1470|bott date|Supported
+206|G|[a22](https://paullenz.github.io/art/#a22)|Born 1452|artist1 heading|Supported
+207|G|[a22](https://paullenz.github.io/art/#a22)|Died 1519|artist1 will|Supported
+208|G|[a22](https://paullenz.github.io/art/#a22)|Left Milan in 1499|artist1 French invasion|Supported
+209|T|[a22](https://paullenz.github.io/art/#a22)|Adoration commission recorded 1481|leo July document|Supported
+210|T|[a22](https://paullenz.github.io/art/#a22)|Rome in 1513|artist1 second Milan period ends|Supported
+211|G|[a27](https://paullenz.github.io/art/#a27)|Born in Caprese|artist2 early life|Supported
+212|G|[a27](https://paullenz.github.io/art/#a27)|Went to Rome in 1496|artist2 first Roman visit|Supported
+213|G|[a27](https://paullenz.github.io/art/#a27)|Sistine vault 1508–12|artist2 ceiling|Supported
+214|T|[a27](https://paullenz.github.io/art/#a27)|David assigned in 1501|david 16 August|Supported
+215|T|[a27](https://paullenz.github.io/art/#a27)|Julius II tomb project 1505|artist2 summons|Supported
+216|G|[a28](https://paullenz.github.io/art/#a28)|Born in Urbino|artist3 opening|Supported
+217|G|[a28](https://paullenz.github.io/art/#a28)|Died 1520|artist3 heading|Supported
+218|G|[a28](https://paullenz.github.io/art/#a28)|Vatican call in 1508|artist3 papal apartments|Supported
+219|T|[a28](https://paullenz.github.io/art/#a28)|Giovanni Santi a court painter|artist3 father|Supported
+220|T|[a28](https://paullenz.github.io/art/#a28)|Succeeded Bramante in 1514|artist3 St Peter’s|Supported
+221|G|[a30](https://paullenz.github.io/art/#a30)|From Pieve di Cadore|artist4 Youth and debut|Supported
+222|G|[a30](https://paullenz.github.io/art/#a30)|Died 1576|artist4 heading|Supported
+223|G|[a30](https://paullenz.github.io/art/#a30)|Assumption on view 1518|artist4 Frari|Supported
+224|T|[a30](https://paullenz.github.io/art/#a30)|Worked with Giorgione at Fondaco around 1508|artist4 1508–09|Supported
+225|T|[a30](https://paullenz.github.io/art/#a30)|Called works for Philip II poesie|artist4 Spanish patronage|Supported
+
+
+- [artist0 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/sandro-botticelli)
+- [bott · uffizi.it](https://www.uffizi.it/en/artworks/fortitude)
+- [artist1 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/leonardo-da-vinci)
+- [leo · uffizi.it](https://www.uffizi.it/en/artworks/leonardo-adoration-of-the-magi)
+- [artist2 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/michelangelo)
+- [david · galleriaaccademiafirenze.it](https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/)
+- [artist3 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/raphael)
+- [artist4 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/titian)
+
