@@ -1,5 +1,7 @@
 # The History of Looking
 
+### ACTIVE CLAIM · Q15f a5, a79/80, a81 · aa9f87aa-3820-8322-89dc-598dd971436e · UTC start 2026-12-29T07:43:23.176195Z · base 735b4048be213a93fb09f6904c7922b056d9e9e0
+
 ## Q15f · Tuscan commissions and workshops · 29 December 2026
 
 Run 0c7422e5-b12c-8322-a915-89bfaf1785cd, UTC start 2026-12-29T06:48:40.037810Z, 3m40s after 06:45 UK. The 05:45 run began 05:48:54 and finished 06:12:58 UK. No overlap. As previously noted, no separate 04:45 record visible. Both plans and rights records checked at 3d7055d. Expected-head claim c3e9a96 released with this entry.
