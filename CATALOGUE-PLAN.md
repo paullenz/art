@@ -1,8 +1,15 @@
 # Artist catalogue\n
 
-## ACTIVE CLAIM · cron-light-20261229-154955-UTC · 2026-12-29T15:49:55Z · base 06639ec6f2aecaecb7b83a3088da27feec64b2a3
+## AR29-D · Rome to Venice light stylistic editing · 29 December 2026
 
-AR29-D light stylistic editing run. Three connected groups are reserved from the latest handover: t23, a28, t24; a63, t25, a29, a30, a31, t26; and a32, a33, a34. Review in sequence, preserve substantive content and record original reading words reviewed, materially edited passage words, net change and exact continuation route before release.
+Run `cron-light-20261229-154955-UTC`, started 15:49:55 UTC. Publication commit [`f55d75e5e598`](https://github.com/paullenz/art/commit/f55d75e5e598cdb1a3744c690565ca2d84cb4b19) completed the reserved route and releases the claim.
+
+Reviewed the connected route t23, a28, t24; a63, t25, a29, a30, a31, t26; and a32, a33, a34 in sequence: **25,707 original reading words**. Made 38 selective paragraph-level light edits in existing prose, primarily converting repeated imperative openings into direct descriptions while preserving all facts, qualifications, citations, teaching questions and exercises. Edited passage words: **2,717 → 2,767**; net **+50**. No paragraphs or images were removed; all twelve readings completed.
+
+AR29 remains open and no new source claims were counted. Public reading total is **420,776** (420,726 + 50). Inventory remains 107 artists, 361 views (343 embedded, 18 source-only), 277 guided studies and 175 connections. Unresolved evidence issues remain the Falkenburg film timings, Budapest pagination, access limits, Gentile’s journey wording in a51 and Andrea della Robbia’s June 1524 revocation date.
+
+Verification: new chapter records and reader mapping parse successfully; changed chapter arrays retain their headings, image markers, citation markers and numerals. The next handover should check the live Pages deployment at 320 and 1280 px, the twelve edited readings, connected links, search and noindex. Continuation point: after a34; preselect the next unread connected route as **a82, a74, a68, a61**, then a81/a73 only if still unread. Expansion and BIG29 remain deferred.
+
 
 ## AR29-D · From Ghiberti’s bronze reliefs to Michelangelo · 29 December 2026
 
