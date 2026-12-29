@@ -507,3 +507,47 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [p1600EGut · loc.gov](https://loc.gov/exhibits/bibles/interactives/gutenberg/index.html)
 - [p1600EChron · metmuseum.org](https://www.metmuseum.org/art/collection/search/369268)
 
+
+## 276–300 · Artists in the Tudor household · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+276|G|[a147](https://paullenz.github.io/art/#a147)|Ghent master in 1487|cat147_3 n.30|Supported
+277|G|[a147](https://paullenz.github.io/art/#a147)|Margaret appointed Gerard in 1515|cat147_3 n.31|Supported
+278|G|[a147](https://paullenz.github.io/art/#a147)|De Lale engaged in 1517|cat147_0 Sforza Hours, replacement text|Supported
+279|T|[a147](https://paullenz.github.io/art/#a147)|Miniature commission 1519–21|cat147_0 replacement leaves|Supported
+280|T|[a147](https://paullenz.github.io/art/#a147)|Gerard hired another Brussels scribe|cat147_0 same paragraph|Supported
+281|G|[a148](https://paullenz.github.io/art/#a148)|Henry FitzRoy was Elizabeth Blount’s son|cat148_1 sitter|Supported
+282|G|[a148](https://paullenz.github.io/art/#a148)|Dukedom conferred 1525|cat148_1 titles|Supported
+283|G|[a148](https://paullenz.github.io/art/#a148)|Lucas paid in privy chamber accounts in 1525|cat148_0 pictor maker|Supported
+284|T|[a148](https://paullenz.github.io/art/#a148)|Monthly 55s 6d|cat148_0 privy chamber|Supported
+285|T|[a148](https://paullenz.github.io/art/#a148)|400 quarters of barley licensed each year 1531 and 1532|cat148_0 export licences|Supported
+286|G|[a149](https://paullenz.github.io/art/#a149)|Susanna’s mother Margaret Svanders|cat149_3 Gerard’s family|Supported
+287|G|[a149](https://paullenz.github.io/art/#a149)|Married John Parker|cat149_0 royal gifts|Supported
+288|G|[a149](https://paullenz.github.io/art/#a149)|Served Katherine Parr|cat149_0 later attendance|Supported
+289|T|[a149](https://paullenz.github.io/art/#a149)|New Year gifts 1532 and 1533|cat149_0 Parker paragraph|Supported
+290|T|[a149](https://paullenz.github.io/art/#a149)|Black satin from Mary in 1544|cat149_0 later attendance|Supported
+291|G|[a151](https://paullenz.github.io/art/#a151)|Father Richard a goldsmith|cat151_1 family|Supported
+292|G|[a151](https://paullenz.github.io/art/#a151)|France in 1576|cat151_1 French court|Supported
+293|G|[a151](https://paullenz.github.io/art/#a151)|Alice sat in 1578|cat151_1 portrait of Alice|Supported
+294|T|[a151](https://paullenz.github.io/art/#a151)|Apprenticeship entered 13 November 1562|cat151_0 enrolment|Supported
+295|T|[a151](https://paullenz.github.io/art/#a151)|Free by July 1569|cat151_0 freedom on 29 July|Supported
+296|G|[a152](https://paullenz.github.io/art/#a152)|Born in Rouen|cat152_1 opening|Supported
+297|G|[a152](https://paullenz.github.io/art/#a152)|Birth about 1565|cat152_1 heading|Supported
+298|G|[a152](https://paullenz.github.io/art/#a152)|Came to England as a Huguenot refugee|cat152_1 opening|Supported
+299|T|[a152](https://paullenz.github.io/art/#a152)|Father Pierre|cat152_6 Isaac Oliver, opening and n.1|Supported
+300|T|[a152](https://paullenz.github.io/art/#a152)|Garden derived from Vredeman de Vries print of 1568|cat152_3 rejection of Sidney identification|Supported
+
+
+- [cat147_0 · searcharchives.bl.uk](https://searcharchives.bl.uk/catalog/032-002025331)
+- [cat147_3 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady)
+- [cat148_0 · academic.oup.com](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580695848)
+- [cat148_1 · rct.uk](https://www.rct.uk/collection/420019/henry-fitzroy-duke-of-richmond-and-somerset-1519-1536)
+- [cat149_0 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady)
+- [cat149_3 · academic.oup.com](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580693340)
+- [cat151_0 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/hilliard-and-the-painters-of-1560s-london/)
+- [cat151_1 · vam.ac.uk](https://www.vam.ac.uk/articles/nicholas-hilliard-an-introduction)
+- [cat152_1 · npg.org.uk](https://www.npg.org.uk/collections/search/person/mp03361/isaac-oliver?role=art)
+- [cat152_3 · artsandculture.google.com](https://artsandculture.google.com/asset/KAHUsW9tQO3WpQ)
+- [cat152_6 · nelson-atkins.org](https://www.nelson-atkins.org/starr/contents/Volume-4/biographies/)
+
