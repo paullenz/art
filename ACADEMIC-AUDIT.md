@@ -961,3 +961,182 @@ Of 300 general checks, 300 were supported. Of 200 targeted checks, 192 were supp
 - Removed an unsupported frame date (030).
 - Made competing dates visible (055, 065), limited the interpretation of an agreement (060), narrowed a biographical interval (069) and separated discovery from reinstallation (365).
 - Distinguished chests from account covers (059) and corrected the burnisher reading against the assigned edition (114).
+
+### Chapter coverage · 29 December 2026
+
+The rebuilt edition contains 146 early chapters. The table counts links placed within the chapter text and keys in the reading list. Links can repeat. These are structural counts only. A populated bibliography leaves the question of support for individual paragraphs open. A dash means that the 500 did not sample this chapter directly. Course and connection checks are tracked on their own pages above.
+
+Chapter | Within text | Reading list | Sample IDs
+---|---:|---:|---
+[Gothic Europe](https://paullenz.github.io/art/#t0) | 4 | 9 | 476–480
+[Gold ground and egg tempera](https://paullenz.github.io/art/#t1) | 10 | 10 | 126–130
+[Nicola Pisano](https://paullenz.github.io/art/#a79) | 23 | 9 | —
+[The Italo-Byzantine tradition](https://paullenz.github.io/art/#t2) | 9 | 10 | 131–135
+[Cimabue](https://paullenz.github.io/art/#a0) | 22 | 20 | 051–055
+[Duccio](https://paullenz.github.io/art/#a1) | 17 | 15 | 056–060
+[Pietro Cavallini](https://paullenz.github.io/art/#a81) | 26 | 10 | —
+[The Sienese school](https://paullenz.github.io/art/#t3) | 11 | 9 | 136–140
+[Giovanni Pisano](https://paullenz.github.io/art/#a80) | 27 | 14 | —
+[Painting into wet plaster](https://paullenz.github.io/art/#t4) | 8 | 8 | 481–485
+[Three painters put a woman on a throne](https://paullenz.github.io/art/#study-a0) | 4 | 24 | —
+[Giotto](https://paullenz.github.io/art/#a2) | 20 | 20 | 061–065
+[The Proto-Renaissance](https://paullenz.github.io/art/#t5) | 5 | 9 | —
+[Simone Martini](https://paullenz.github.io/art/#a3) | 22 | 20 | —
+[Ambrogio Lorenzetti](https://paullenz.github.io/art/#a4) | 16 | 17 | —
+[A daughter, a mother and three Sienese painters](https://paullenz.github.io/art/#study-a3) | 4 | 26 | —
+[Pietro Lorenzetti](https://paullenz.github.io/art/#a5) | 15 | 14 | —
+[Taddeo Gaddi](https://paullenz.github.io/art/#a82) | 29 | 12 | —
+[Who paid for a painted city?](https://paullenz.github.io/art/#t6) | 17 | 20 | 141–145
+[After the Black Death](https://paullenz.github.io/art/#t7) | 11 | 15 | 146–150
+[International Gothic](https://paullenz.github.io/art/#t8) | 10 | 12 | 486–490
+[Claus Sluter](https://paullenz.github.io/art/#a6) | 11 | 11 | —
+[The Baptistery competition](https://paullenz.github.io/art/#t9) | 36 | 26 | —
+[Filippo Brunelleschi](https://paullenz.github.io/art/#a7) | 28 | 29 | 001–005
+[Lorenzo Ghiberti](https://paullenz.github.io/art/#a8) | 44 | 32 | 006–009
+[Paolo Uccello](https://paullenz.github.io/art/#a15) | 20 | 17 | —
+[Claus de Werve](https://paullenz.github.io/art/#a142) | 25 | 11 | —
+[A school in the cathedral square](https://paullenz.github.io/art/#study-a7) | 4 | 31 | —
+[Donatello](https://paullenz.github.io/art/#a9) | 27 | 22 | —
+[The Limbourg brothers](https://paullenz.github.io/art/#a83) | 19 | 10 | —
+[The early Italian Renaissance](https://paullenz.github.io/art/#t10) | 6 | 10 | —
+[Linear perspective](https://paullenz.github.io/art/#t11) | 14 | 13 | 376–380
+[Fra Angelico](https://paullenz.github.io/art/#a11) | 22 | 20 | 066–070
+[Masaccio](https://paullenz.github.io/art/#a10) | 16 | 16 | —
+[Gentile da Fabriano](https://paullenz.github.io/art/#a51) | 23 | 10 | —
+[Relief and lost-wax casting](https://paullenz.github.io/art/#t12) | 11 | 11 | 491–495
+[Jan van Eyck](https://paullenz.github.io/art/#a12) | 22 | 17 | 076–080
+[Masolino](https://paullenz.github.io/art/#a52) | 20 | 12 | —
+[Early Netherlandish painting](https://paullenz.github.io/art/#t13) | 16 | 19 | 251–255
+[Bruges between court and counting house](https://paullenz.github.io/art/#t31) | 19 | 10 | 266–270
+[Three jobs in the service of Burgundy](https://paullenz.github.io/art/#study-a6) | 3 | 24 | —
+[Rogier van der Weyden](https://paullenz.github.io/art/#a13) | 18 | 18 | 081–085
+[Oil, light and reflection](https://paullenz.github.io/art/#t14) | 9 | 11 | 256–260
+[Robert Campin](https://paullenz.github.io/art/#a47) | 22 | 12 | —
+[Jacques Daret](https://paullenz.github.io/art/#a144) | 34 | 11 | —
+[Three Florentine classrooms without a teacher](https://paullenz.github.io/art/#study-a10) | 3 | 32 | —
+[Piero della Francesca](https://paullenz.github.io/art/#a14) | 14 | 18 | 071–075
+[Reading several moments at once](https://paullenz.github.io/art/#t15) | 9 | 9 | —
+[Jacopo Bellini](https://paullenz.github.io/art/#a61) | 26 | 14 | —
+[Michelozzo](https://paullenz.github.io/art/#a171) | 32 | 14 | —
+[Domenico Veneziano](https://paullenz.github.io/art/#a53) | 23 | 8 | —
+[Andrea Mantegna](https://paullenz.github.io/art/#a16) | 14 | 18 | —
+[Jean Fouquet](https://paullenz.github.io/art/#a155) | 24 | 8 | —
+[Petrus Christus](https://paullenz.github.io/art/#a48) | 19 | 11 | 086–090
+[The printed image](https://paullenz.github.io/art/#t16) | 11 | 11 | 261–265
+[Luca della Robbia](https://paullenz.github.io/art/#a172) | 37 | 16 | 010–013
+[Fra Filippo Lippi](https://paullenz.github.io/art/#a45) | 20 | 10 | —
+[Foreshortening](https://paullenz.github.io/art/#t17) | 7 | 7 | —
+[Hans Memling](https://paullenz.github.io/art/#a19) | 16 | 22 | —
+[Benozzo Gozzoli](https://paullenz.github.io/art/#a54) | 20 | 8 | —
+[Hugo van der Goes](https://paullenz.github.io/art/#a20) | 21 | 19 | —
+[Sandro Botticelli](https://paullenz.github.io/art/#a17) | 13 | 15 | 201–205
+[Antonello da Messina](https://paullenz.github.io/art/#a63) | 29 | 14 | —
+[Nuno Gonçalves](https://paullenz.github.io/art/#a158) | 20 | 5 | 411–415
+[Andrea della Robbia](https://paullenz.github.io/art/#a173) | 24 | 9 | 014–025
+[Two crowds and a vacant altar](https://paullenz.github.io/art/#study-a17) | 3 | 29 | —
+[Leonardo da Vinci](https://paullenz.github.io/art/#a22) | 15 | 20 | 206–210
+[Martin Schongauer](https://paullenz.github.io/art/#a135) | 15 | 13 | —
+[Painting in Venice](https://paullenz.github.io/art/#t18) | 7 | 12 | 381–385
+[Andrea del Verrocchio](https://paullenz.github.io/art/#a23) | 17 | 13 | —
+[The Bellini family picture exchange](https://paullenz.github.io/art/#study-a16) | 4 | 22 | —
+[Giovanni Bellini](https://paullenz.github.io/art/#a18) | 35 | 26 | —
+[Gentile Bellini](https://paullenz.github.io/art/#a62) | 32 | 15 | —
+[Classical stories in the home](https://paullenz.github.io/art/#t19) | 11 | 14 | —
+[Pietro Perugino](https://paullenz.github.io/art/#a24) | 18 | 15 | —
+[Agnes van den Bossche](https://paullenz.github.io/art/#a145) | 27 | 9 | —
+[Filippino Lippi](https://paullenz.github.io/art/#a55) | 21 | 9 | —
+[Who could get a picture out of town?](https://paullenz.github.io/art/#study-a19) | 6 | 30 | —
+[Hieronymus Bosch](https://paullenz.github.io/art/#a21) | 16 | 20 | —
+[Domenico Ghirlandaio](https://paullenz.github.io/art/#a25) | 22 | 16 | —
+[Sfumato](https://paullenz.github.io/art/#t20) | 10 | 10 | 386–390
+[Vittore Carpaccio](https://paullenz.github.io/art/#a64) | 24 | 16 | —
+[Tilman Riemenschneider](https://paullenz.github.io/art/#a139) | 9 | 8 | —
+[Pedro Berruguete](https://paullenz.github.io/art/#a159) | 24 | 9 | 416–420
+[A betrayal at supper](https://paullenz.github.io/art/#t21) | 10 | 10 | —
+[At the edge of the garden](https://paullenz.github.io/art/#t22) | 11 | 11 | —
+[The Northern Renaissance: images across borders](https://paullenz.github.io/art/#t58) | 54 | 49 | —
+[Donato Bramante](https://paullenz.github.io/art/#a26) | 20 | 18 | —
+[Michelangelo](https://paullenz.github.io/art/#a27) | 17 | 19 | 211–215
+[Albrecht Dürer](https://paullenz.github.io/art/#a43) | 18 | 18 | —
+[Vasco Fernandes · Grão Vasco](https://paullenz.github.io/art/#a161) | 21 | 14 | —
+[Luca Signorelli](https://paullenz.github.io/art/#a56) | 20 | 9 | —
+[The High Renaissance](https://paullenz.github.io/art/#t23) | 15 | 17 | —
+[Giorgione](https://paullenz.github.io/art/#a29) | 12 | 12 | —
+[Lucas van Leyden](https://paullenz.github.io/art/#a67) | 16 | 8 | —
+[Hans Baldung Grien](https://paullenz.github.io/art/#a136) | 12 | 10 | —
+[Hans Burgkmair the Elder](https://paullenz.github.io/art/#a137) | 15 | 13 | —
+[Francisco Henriques](https://paullenz.github.io/art/#a163) | 22 | 8 | —
+[Raphael](https://paullenz.github.io/art/#a28) | 20 | 20 | 216–220
+[Hans Holbein the Elder](https://paullenz.github.io/art/#a140) | 17 | 13 | —
+[Quinten Massys](https://paullenz.github.io/art/#a50) | 29 | 14 | 096–100
+[Gerard David](https://paullenz.github.io/art/#a49) | 21 | 12 | 091–095
+[Matthias Grünewald](https://paullenz.github.io/art/#a66) | 22 | 18 | —
+[Ambrosius Holbein](https://paullenz.github.io/art/#a141) | 13 | 13 | —
+[Jost de Negker](https://paullenz.github.io/art/#a143) | 30 | 10 | —
+[Print, trade and religious change, 1450–1600](https://paullenz.github.io/art/#t59) | 34 | 29 | 271–275
+[Titian](https://paullenz.github.io/art/#a30) | 13 | 12 | 221–225
+[Bernard van Orley](https://paullenz.github.io/art/#a129) | 22 | 14 | —
+[Sebastiano del Piombo](https://paullenz.github.io/art/#a31) | 14 | 10 | —
+[Albrecht Altdorfer](https://paullenz.github.io/art/#a138) | 12 | 10 | —
+[Lucas Cranach the Elder](https://paullenz.github.io/art/#a65) | 28 | 20 | —
+[Gerard Horenbout](https://paullenz.github.io/art/#a147) | 27 | 10 | 276–280
+[Jorge Afonso](https://paullenz.github.io/art/#a162) | 27 | 14 | —
+[Alonso Berruguete](https://paullenz.github.io/art/#a156) | 32 | 14 | 401–405
+[The Sack of Rome](https://paullenz.github.io/art/#t24) | 17 | 14 | 391–395
+[Lorenzo Lotto](https://paullenz.github.io/art/#a32) | 13 | 12 | —
+[Pieter and Willem de Pannemaker](https://paullenz.github.io/art/#a128) | 17 | 7 | —
+[Pieter van Aelst the Younger · workshop](https://paullenz.github.io/art/#a127) | 26 | 12 | —
+[Hans Holbein the Younger](https://paullenz.github.io/art/#a44) | 26 | 19 | —
+[Lucas Horenbout](https://paullenz.github.io/art/#a148) | 32 | 6 | 281–285
+[Susanna Horenbout](https://paullenz.github.io/art/#a149) | 31 | 7 | 286–290
+[Jean Clouet](https://paullenz.github.io/art/#a153) | 24 | 7 | —
+[Gaspar Vaz](https://paullenz.github.io/art/#a170) | 30 | 16 | —
+[Juan de Juni](https://paullenz.github.io/art/#a160) | 28 | 10 | 421–425
+[Jean Goujon](https://paullenz.github.io/art/#a165) | 20 | 10 | —
+[Tintoretto](https://paullenz.github.io/art/#a33) | 13 | 11 | —
+[Catharina van Hemessen](https://paullenz.github.io/art/#a68) | 20 | 9 | —
+[Mayken Verhulst](https://paullenz.github.io/art/#a169) | 19 | 16 | —
+[Pierre Lescot](https://paullenz.github.io/art/#a164) | 17 | 7 | —
+[Venice and the art of colour](https://paullenz.github.io/art/#t25) | 14 | 11 | —
+[Simon Bening](https://paullenz.github.io/art/#a146) | 20 | 13 | —
+[François Clouet](https://paullenz.github.io/art/#a154) | 24 | 7 | —
+[Who judged a religious picture?](https://paullenz.github.io/art/#t28) | 13 | 9 | 396–400
+[Levina Teerlinc](https://paullenz.github.io/art/#a150) | 25 | 10 | —
+[Pieter Bruegel the Elder](https://paullenz.github.io/art/#a42) | 14 | 12 | —
+[Sofonisba Anguissola](https://paullenz.github.io/art/#a72) | 19 | 11 | —
+[Plautilla Nelli](https://paullenz.github.io/art/#a74) | 19 | 13 | —
+[Paolo Veronese](https://paullenz.github.io/art/#a34) | 16 | 12 | —
+[Who paid for Venice’s pictures?](https://paullenz.github.io/art/#t26) | 11 | 9 | 496–500
+[Jacques Androuet du Cerceau the Elder](https://paullenz.github.io/art/#a166) | 18 | 7 | —
+[Lavinia Fontana](https://paullenz.github.io/art/#a73) | 18 | 9 | —
+[Robert Smythson](https://paullenz.github.io/art/#a167) | 23 | 12 | —
+[Nicholas Hilliard](https://paullenz.github.io/art/#a151) | 26 | 8 | 291–295
+[Abraham Smith](https://paullenz.github.io/art/#a168) | 17 | 9 | —
+[Isaac Oliver](https://paullenz.github.io/art/#a152) | 30 | 10 | 296–300
+[El Greco](https://paullenz.github.io/art/#a157) | 25 | 10 | 406–410
+
+All 2,766 chapter link placements and 2,064 bibliography keys resolved to records in the local source catalogue. These counts include repetitions. This test checks the internal reference, not access to a website, scholarly independence or support for the text.
+
+### Access and corrections outside the 500 · 29 December 2026
+
+- [Week 21](https://paullenz.github.io/art/#course/21). The [Gibson PDF](https://www.uvm.edu/~hag/bosch/gibson-bosch-iconography.pdf) opened, including the cover and pp. 1–26. The persistent identifier is [JSTOR 24706821](https://www.jstor.org/stable/24706821).
+- [Dürer](https://paullenz.github.io/art/#a43) and [Year One final, B](https://paullenz.github.io/art/#course/final). Direct retrieval of [Cristina Neagu’s translation](https://emlo-edit.bodleian.ox.ac.uk/culturesofknowledge/transcripts/durer/1049401_Durer_Heller_24071509_Neagu_transl_v3.pdf) still returned HTTP 503. Its indexed text confirms the initial 130 florins and more than 25 for ultramarine. The autograph is lost. The translation cites Friedrich Campe (1828), pp. 45–47.
+- Corrected the alternate reference previously labelled Conway 1904. The linked book is [T. Sturge Moore, Albert Dürer (1905)](https://www.gutenberg.org/files/9837/9837-h/9837-h.htm). Its acknowledgements mention Conway. Search for “July 24, 1509”. The passage retains the 100-florin difference and appeal to friendship. It omits the initial price and pigment cost. Revised the biography and post-exam reading advice. Keep the supplied précis available to all candidates. Moore cannot substantiate every number in the question.
+
+### Access notes for the teaching additions
+
+Direct retrieval succeeded for 18 of the 20 distinct external links in the five new topic notes and four seminars. Both Florence Opera pages for 491–495 returned HTTP 403 to the automated client. This does not establish that a reader’s browser will be blocked. The indexed museum accounts were available. For a comparison see the [Art Institute of Chicago exhibition, conservation section](https://archive.artic.edu/ghiberti/themes.html) and [Smithsonian, The Gates of Paradise](https://www.smithsonianmag.com/arts-culture/the-gates-of-paradise-174431341/). Both texts were readable through web search, though their servers also declined direct automated requests. Chicago describes six affected reliefs. Smithsonian distinguishes five knocked off and a sixth left hanging. The wording “came loose” in 494 and in the teaching note covers both accounts. The replacement date is 1990 in both.
+
+### Internal marking exercise · 29 December 2026
+
+The [Year One overview](https://paullenz.github.io/art/#course) contains five synthetic extracts. Pass one reads A to E, pass two E to A. Both used the portfolio criteria in order (30, 25, 20, 15, 10). The same system wrote and assessed the exercises, with access to the first scores. This is a sensitivity check. It cannot establish inter-marker reliability or validate grades for complete scripts.
+
+Example | First judgement | Reverse reading | Change
+---|---|---|---
+A | 15 + 9 + 6 + 2 + 6 = 38 | 14 + 9 + 5 + 1 + 6 = 35 | −3
+B | 18 + 13 + 7 + 5 + 6 = 49 | 17 + 13 + 6 + 4 + 6 = 46 | −3
+C | 20 + 15 + 10 + 8 + 6 = 59 | 20 + 14 + 10 + 9 + 7 = 60 | +1
+D | 23 + 17 + 13 + 10 + 6 = 69 | 23 + 16 + 14 + 9 + 7 = 69 | 0
+E | 25 + 19 + 15 + 11 + 7 = 77 | 25 + 18 + 15 + 10 + 7 = 75 | −2
+
+Only C crossed an illustrative boundary. The difference is whether a clearly expressed pair of possibilities earns credit for adjudicating them. Revised guidance for the next pass follows. Award alternative-reading marks for the force of the rival case. Award judgement within argument only when a reason favours, limits or reconciles the rival accounts. Require the marker to identify that sentence. C earns credit for the rival and leaves adjudication unfinished. Retain 59 as the worked example and 59–60 as the observed spread. D keeps its total despite component changes. No student work was accessed. Full-length synthetic portfolio pieces and the separate final rubric still need testing.
