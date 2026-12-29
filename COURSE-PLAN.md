@@ -1,5 +1,9 @@
 # The History of Looking\n
 
+## ACTIVE · AR29 Package 2 · 903e4a91-ef48-8332-a599-7fd5add1ca02
+
+Started 2026-12-29T18:44:58.892925Z on a992f9cb16b4ac8a7af78a4e455b5e4a37f0e237. Weeks 17–21 Bosch, Week 23 timed visual judgement, Week 24 notebook and portfolio calibration. Skip overlapping development.
+
 ## AR29 · Package 1 complete · Package 2 next · 29 December 2026
 
 Manual run from c4b1e24, claim eec282f released here. [Approved ten packages](ACADEMIC-PACKAGES.md) · [staged teaching](https://github.com/paullenz/art/commit/ebd683658d9620d710f32ee0dc7334b6a04b0456) · [published revision](https://github.com/paullenz/art/commit/88838a0c24174d93056f9ce781dfce61347f51c6) · [evidence and marks](ACADEMIC-AUDIT.md).
