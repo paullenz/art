@@ -1,8 +1,25 @@
 # The History of Looking\n
 
-## ACTIVE CLAIM · AR29-D · manual-light-20261229-152331-UTC, started 15:23:31 UTC on 10e8fa4
+## AR29-D · From Ghiberti’s bronze reliefs to Michelangelo · 29 December 2026
 
-Three light editing groups t12 a171 a172 a173 / a14 a23 a25 a24 / a22 a26 a27. Preserve content and teaching material.
+Manual run manual-light-20261229-152331-UTC, started 15:23:31 UTC on 10e8fa4. Claim 09a978f. [Staged files](https://github.com/paullenz/art/commit/61f1d45a471d18b10b21974f9c723c44aeb38de4) and [activation](https://github.com/paullenz/art/commit/20c3c4396b641b98da50befef8494938717f2df0). This handover releases the claim.
+
+Continue Paul’s light stylistic pass in three connected groups per run, aiming to read 25,000–30,000 words. Keep the distinctive writing, teaching questions, concrete detail and qualifications. There is no target for cuts.
+
+| Completed groups | Words reviewed before editing | Paragraphs edited | Original → revised passage words | Net change |
+| --- | ---: | ---: | ---: | ---: |
+| t12, a171, a172, a173 | 10,374 | 26 | 2,337 → 2,213 | −124 |
+| a14, a23, a25, a24 | 9,756 | 33 | 2,401 → 2,236 | −165 |
+| a22, a26, a27 | 6,966 | 27 | 1,874 → 1,746 | −128 |
+| Total | 27,096 | 86 | 6,612 → 6,195 | −417 |
+
+All eleven readings completed. No partial readings or deleted paragraphs. Smoothed repeated directions and explanatory introductions. Retained the distinction between the casting and the later surface finish, the Florentine calendar problem in the sacristy agreement, the missing centre of Piero’s altarpiece, the limits of workshop attribution and the evidence for Michelangelo’s family relationships. Reading total 420,726 (421,143 − 417). Inventory unchanged at 107 artists, 361 views (343 embedded, 18 source-only), 277 guided studies and 175 connections.
+
+Local and public Chromium checks at 320 and 1280 px covered all eleven readings, 22 comparison links, width and four searches. All 146 chapter arrays matched the previous version plus intended edits. The eleven retain 113 headings, 53 image markers and 227 citation markers. Numerals unchanged across edited paragraphs. All 29 staged files verified against main and all 17 generated runtime files matched Pages before activation. Activated index confirmed. No changes to rights, image files, noindex, course assessment or exports. Browser checks excluded image downloads.
+
+AR29 remains open. No new source checks counted. Keep the earlier issues on Falkenburg film timings, Budapest pagination, access limits and the wording of Gentile’s journey in a51 for evidence follow-up. Andrea della Robbia’s June 1524 revocation date still requires manuscript verification. Continue to defer expansion.
+
+Next light editing route, 26,052 words across three groups. Read t23, a28, t24 for Rome, then a63, t25, a29, a30, a31, t26 for the move to Venice, then a32, a33, a34 for Lotto, Tintoretto and Veronese. Treat prior Bellini material as context only.
 
 ## AR29-D · Gothic and Florentine readings · 29 December 2026
 
