@@ -95,4 +95,16 @@ In the book the women have exchanged sides. The gap between their bodies runs ri
 The suggestion that Elizabeth bears the features of Margaret of Austria makes this a useful test of what Daret achieved for his own customer. Imagine losing the name of the abbot. There would still be a third person to identify, with arms displayed beside him and a mitre at his feet. Lose the tradition of a likeness on the manuscript page and the story would account perfectly well for both the women. A portrait could disappear from the history of a painting without the loss of a flake of paint.
 ^q15Margaret
 ^cat144_2`)
+extend(144,{
+ "q15Merode":["The Met Cloisters · Workshop of Robert Campin, Annunciation Triptych, 56.70a–c, sequence of alterations","https://www.metmuseum.org/art/collection/search/470304"]
+},`#Room for one more at the door
+~144_1/47_2
+How do you make a picture bigger when the people who want the extra space are the ones paying for it? Consider an example from the workshop where Daret trained. In the Mérode Altarpiece a visitor kneels so close to the door that the brim of the hat in his hands almost meets the lock. Try opening the door a little further and you will quickly come up against the edge of the panel. The painter has managed to leave just enough space to show us a step, the threshold and even a little of the paving on the other side.
+^cat144_0
+^q15Merode
+At the visitor’s back a woman has knelt down. Her hands come so close to his sleeve that it takes the fall of a long string of beads to give them much of an outline. According to the Met’s reconstruction the painter who had to get her in was working with a very particular constraint. The man was already there. And when the man had himself been fitted into this scene, on a new wing, the angel in the middle panel was very likely already on his knees.
+Now return to the apparently more generous provision for the abbot at Arras. Keep his outline intact and try adding a second kneeling person behind him. The first casualty would be the shield on the tree. Try the other side and his neighbour would have to kneel on the mitre. A solution for a single worshipper can be surprisingly hard to adapt to the needs of a family.
+The Met suggests a marriage to explain the second portrait. The sequence rests on an examination of the painting. The occasion is a plausible piece of family history inferred from that sequence. As for the painter, the mere presence in Campin’s workshop of a man who could so deftly accommodate an abbot on a shutter supplies no means of identifying the person who made room for the wife.
+^q15Merode
+^cat144_1`)
 })()
