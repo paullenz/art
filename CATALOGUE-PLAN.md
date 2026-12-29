@@ -1,5 +1,8 @@
 # Artist catalogue
 
+## ACTIVE · AR29 Packages 8–10 · 29 December 2026 · manual-20261229T204913Z
+
+Started 2026-12-29T20:49:13Z from expected head bb02c924. Next four unfinished packages are 8, 9 and 10. Package 8 starts the 24-week source and access audit. Package 9 follows with the separate 100-claim sample. Package 10 delivers the recommendation before BIG29 or expansion.
 ## AR29 · Packages 6 and 7 · 29 December 2026 · released
 
 Manual run manual-20261229T202219Z, UTC start 2026-12-29T20:22:19Z. Expected-head claim 5096c3c from 56b3d8a, released here. Previous scheduled run 28860c14 started 19:47:25 UK and recorded complete 20:12:32. No overlap. Continue planning the next four unfinished packages or all remaining. Paul requested two in this block, from the initial 6–9 group.
