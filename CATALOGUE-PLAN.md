@@ -1,3 +1,11 @@
+## AR29 · Audit correction takes priority · 29 December 2026
+
+**Next work is Package 8.** This overrides earlier BIG29 continuation and completion notices below. [Read the revised method](AUDIT-METHOD.md) before selecting work. Keep the two published packages. Defer Andrea della Robbia and further expansion until a fresh Package 10 decision is recorded in both plans. Preserve the existing coordination and rights rules.
+
+1. Freeze the released edition and generate the [reading inventory](tools/audit_ar29.py). Start with Week 14, then complete all 24 weeks. Record actual passages, precise locators, alternatives and what a learner can establish without paid access. Track unresolved uses and destinations separately.
+2. Package 9 is reopened. Keep the historical 500 separate. The old 100 rows are withdrawn from the fresh count. The [diagnostic ledger](audit/ar29.json) has five controls and zero fresh checks. Reconcile all three batches and their 24 initial non-200 outcomes. After Package 8, commit the new selection before checking sources. Retain exceptions and report verdicts separately from access.
+3. Reassess Package 10 using the corrected evidence and release tests. Preserve the original technical results as history. Keep R1–R6 and ED29 closed. Log individual regressions as repairs.
+
 ## BIG29 · Package 2 complete · 29 December 2026 · released · manual-20261229T230143Z
 
 The second connected BIG29 package is complete. It adds Antonio Rossellino as a standalone, source-backed biography with 2,289 original chapter words, centred on the signed and dated Bust of Giovanni Chellini and compared with the Met Madonna and Child with Angels, the National Gallery Young Saint John the Baptist and the NGA Madonna and Child. The account keeps the Rossellino family, Bernardo’s workshop and Antonio’s authorship at distinct levels of confidence.

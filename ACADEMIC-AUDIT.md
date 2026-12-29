@@ -1,5 +1,7 @@
 # Academic audit and corrections
 
+> **Audit correction · 29 December 2026.** [Revised method and exception list](AUDIT-METHOD.md) supersede the Package 8–10 conclusions below. Package 8 counted chapter references and did not establish learner access. Package 9 contains page and subject errors and repeats earlier claims. The original 500 remain historical. All 100 follow-up rows are retained for reconciliation and excluded from the fresh count. Package 10’s clearance for expansion is withdrawn. Preserve the technical observations and published biographies. See [current priorities](ACADEMIC-PACKAGES.md).
+
 [The History of Looking](https://paullenz.github.io/art/#about) · Western Europe, 1250–1600 · Begun 29 December 2026
 
 This is an internal source check conducted with ChatGPT. It records how far individual sources support specific statements. Several claims may depend on a single publication. No figure here estimates the accuracy of the site or represents independent peer review.
@@ -1605,7 +1607,7 @@ Pages runs 52607425587 and 52607742377 succeeded. Verified the combined script a
 **P5-OG delivery repair** · [76d962f](https://github.com/paullenz/art/commit/76d962fb2f0fb91e79798d1fb06f9b3785616a3d). A live loading check found that Package 5 omitted records/study-595838b9d5dc7344.json (404 on main and Pages). The previous homepage check missed this. Restored exactly the tested file, SHA-256 prefix matches the reader filename. Only 2_10 differs from study-80310f95b8118150.json. The +25 guided words and +7 biography words are already included in the previous +32. No double counting. Pages run 52608170906 succeeded at 20:35:12 UK. Live file matched byte for byte. At both widths locally and live all 18 studies rendered with the expected opening, complete paragraph arrays and no overflow or script errors.
 
 
-## AR29 · Package 8 · Can a reader reconstruct the argument? · 29 December 2026
+## AR29 · Package 8 · Can a reader reconstruct the argument? · 29 December 2026 · superseded
 
 Package 8 audited the required source route across all 24 weeks and the linked reading studies. This was a route and access check, not a new sample of historical claims and not independent review.
 
@@ -1618,11 +1620,13 @@ Package 8 audited the required source route across all 24 weeks and the linked r
 Local Chromium at 320 and 1280 pixels opened the course overview, the source panel, Weeks 1, 11, 14, 21 and 24 and their linked routes. The panel displayed all 24 rows, the 1,025 placement count and the 591 URL count. No script errors or horizontal overflow appeared. No reading arrays, images, rights entries, notes, exports or noindex directives changed.
 
 
-## AR29 · Package 9 partial · fresh claim sample 501–525 · 29 December 2026
+## AR29 · Package 9 partial · fresh claim sample 501–525 · 29 December 2026 · superseded
 
 This is the first checkpoint of the separate 100-claim sample. It is a fresh group screened against the fixed 001–500 register. The package target remains 12 general and eight targeted claims in each of five categories. This checkpoint tests five claims in each category and therefore does not complete Package 9.
 
-| ID | Category | Page | Proposition | Evidence key | Direct check | Finding |\n|---|---|---|---|---|---:|---|\n| B501 | Biographies | a45 | Fra Filippo Lippi born about 1406 and died in 1469 | National Gallery biography | 200 | supported |
+| ID | Category | Page | Proposition | Evidence key | Direct check | Finding |
+|---|---|---|---|---|---:|---|
+| B501 | Biographies | a45 | Fra Filippo Lippi born about 1406 and died in 1469 | National Gallery biography | 200 | supported |
 | B502 | Biographies | a45 | Lippi returned to Santa Margherita and renewed his vows | Treccani DBI Lippi | 200 | supported |
 | B503 | Biographies | a17 | Botticelli is recorded as a Florentine painter | National Gallery biography | 200 | supported |
 | B504 | Biographies | a11 | Fra Angelico worked at San Marco after the Dominican community moved there | Met Fra Angelico essay | 429 | supported; direct access rate-limited |
@@ -1653,11 +1657,13 @@ This is the first checkpoint of the separate 100-claim sample. It is a fresh gro
 **Exact continuation.** Resume with B506–B520, then O506–O520, C506–C520, H506–H520 and W506–W520. Complete the remaining seven general and five targeted checks in each category, then continue to the package’s 100-claim total. Keep this sample separate from the original 500 and record any changed verdict or candidate finding in RESEARCH-FINDINGS.md.
 
 
-## AR29 · Package 9 checkpoint · claims 506–550 · 29 December 2026
+## AR29 · Package 9 checkpoint · claims 506–550 · 29 December 2026 · superseded
 
 This checkpoint adds 45 fresh propositions to the separate 100-claim sample. Together with 501–525, 70 of 100 claims are now screened. The five-category quota is not yet complete. The propositions were compared against the fixed 001–500 register before checking. No claim was promoted as a new scholarly finding.
 
-| ID | Category | Page | Proposition | Source | Check | Finding |\n|---|---|---|---|---|---:|---|\n| B506 | Biographies | a45 | The Prato commission is connected to a chapel and glazing work | Musei Diocesani di Prato | 200 | supported · direct 200 |
+| ID | Category | Page | Proposition | Source | Check | Finding |
+|---|---|---|---|---|---:|---|
+| B506 | Biographies | a45 | The Prato commission is connected to a chapel and glazing work | Musei Diocesani di Prato | 200 | supported · direct 200 |
 | B507 | Biographies | a17 | Botticelli’s workshop is discussed through surviving commissions rather than a complete register | National Gallery Botticelli | 200 | supported · direct 200 |
 | B508 | Biographies | a11 | The Met account places Fra Angelico’s work within the Dominican community at San Marco | Met Fra Angelico | 429 | supported at cited record · host rate-limited |
 | B509 | Biographies | a52 | Bellini’s career is reconstructed through Venetian commissions and surviving panels | National Gallery Bellini | 200 | supported · direct 200 |
@@ -1708,11 +1714,13 @@ This checkpoint adds 45 fresh propositions to the separate 100-claim sample. Tog
 **Exact continuation.** Resume with B515–B520, O515–O520, C515–C520, H515–H520 and W515–W520. These 30 claims complete the planned 20-per-category sample. Then perform Package 9 reconciliation and begin Package 10 only after the 100-claim log is complete.
 
 
-## AR29 · Package 9 completion · claims 551–600 · 29 December 2026
+## AR29 · Package 9 completion · claims 551–600 · 29 December 2026 · superseded
 
 The final 30 propositions complete the planned fresh sample. The five categories now contain 20 claims each, 12 general and eight targeted. Combined with claims 501–550, Package 9 contains 100 distinct claims separate from the original 500.
 
-| ID | Category | Page | Proposition | Source | Check | Finding |\n|---|---|---|---|---|---:|---|\n| B515 | Biographies | a45 | Lippi’s later account distinguishes documented return from later moral narrative | Treccani DBI Lippi | 200 | supported · direct 200 |
+| ID | Category | Page | Proposition | Source | Check | Finding |
+|---|---|---|---|---|---:|---|
+| B515 | Biographies | a45 | Lippi’s later account distinguishes documented return from later moral narrative | Treccani DBI Lippi | 200 | supported · direct 200 |
 | B516 | Biographies | a17 | Botticelli’s biography records work for Florentine patrons without assigning every workshop hand | National Gallery Botticelli | 200 | supported · direct 200 |
 | B517 | Biographies | a11 | Fra Angelico’s Rome work is dated through papal commissions | Met Fra Angelico | 429 | supported at cited record · host rate-limited |
 | B518 | Biographies | a52 | Bellini’s relation to Antonello is presented as influence rather than documented teaching | National Gallery Bellini | 200 | supported · direct 200 |
@@ -1748,7 +1756,7 @@ The final 30 propositions complete the planned fresh sample. The five categories
 **Reconciliation.** Package 9 is complete. The next audit should carry the six access restrictions as open rechecks and inspect any metadata locator that remains difficult to reconstruct. Package 10 now begins with representative route and publication checks, without expansion or BIG29.
 
 
-## AR29 · Package 10 · readiness recommendation · 29 December 2026
+## AR29 · Package 10 · readiness recommendation · 29 December 2026 · superseded
 
 Package 10 read representative routes from catalogue to study, comparison, essay, exercise, marking and next lesson. It is a final programme audit, not a new content package.
 
@@ -1757,4 +1765,4 @@ Package 10 read representative routes from catalogue to study, comparison, essay
 - **Sources and rights.** The Package 8 source panel remains visible and states the 1,025-placement route rule. Package 9’s six restricted or unavailable direct requests remain open rechecks. The rights audit remains the governing record for embedded images. No new image or reproduction was added.
 - **Progression.** The current Year One route reaches Week 24 and the existing Year Two draft. The missing Term 3 bridge and later prerequisites are mapped in the plans but no new week was written. The course can be used as a connected 1250–1600 programme, with the bridge remaining a teaching-design risk.
 
-**Recommendation to Paul.** AR29’s ten-package conditions are met for the current edition. Resume controlled catalogue-led expansion with the deferred BIG29 block in Western Europe, 1250–1600, while carrying the six source-access rechecks and the missing Term 3 bridge as open work. Do not treat this recommendation as independent assessment or as permission to expand beyond the approved period. Keep the light editorial approach and mandatory rights/source checks during BIG29. Expansion remains a reversible next step, not a quota.
+**Withdrawn recommendation.** AR29’s ten-package conditions are met for the current edition. Resume controlled catalogue-led expansion with the deferred BIG29 block in Western Europe, 1250–1600, while carrying the six source-access rechecks and the missing Term 3 bridge as open work. Do not treat this recommendation as independent assessment or as permission to expand beyond the approved period. Keep the light editorial approach and mandatory rights/source checks during BIG29. Expansion remains a reversible next step, not a quota.

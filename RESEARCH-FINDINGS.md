@@ -1,5 +1,7 @@
 # Research findings · The History of Looking
 
+> **Audit correction · 29 December 2026.** [Revised method and exception list](AUDIT-METHOD.md) supersede the Package 8–10 conclusions below. Package 8 counted chapter references and did not establish learner access. Package 9 contains page and subject errors and repeats earlier claims. The original 500 remain historical. All 100 follow-up rows are retained for reconciliation and excluded from the fresh count. Package 10’s clearance for expansion is withdrawn. Preserve the technical observations and published biographies. See [current priorities](ACADEMIC-PACKAGES.md).
+
 [Academic audit](ACADEMIC-AUDIT.md) · [Course plan](COURSE-PLAN.md) · [Catalogue plan](CATALOGUE-PLAN.md)
 
 This register tracks potential contributions to scholarship and corrections to published resources. A strong reading of a document and a claim to have been first to make it need different evidence. Entries are internal assessments made with AI assistance. None has independent endorsement.
@@ -71,26 +73,26 @@ Applied the existing F001–F003 decisions to the live-reading source files. F00
 Package 5 made no new candidate finding. The Ognissanti date disagreement is now explicit at object-page and exhibition-account level; the Trinity display history is qualified by the Santa Maria Novella conservation record; the Strozzi predella correction uses the Louvre’s separated-panel record. These are ordinary corrections to the site’s evidence trail. The 1514 Gaspar Vaz label correction is likewise a local locator repair. No originality claim or change to F001–F003.
 
 
-## 29 December · Package 8 source-route audit
+## 29 December · Package 8 source-route audit · superseded
 
 Package 8 produced no new candidate finding and no changed historical verdict. It audited the source route rather than the underlying 500-claim sample. The route has 1,025 cited placements across 24 weeks, with no missing URL destinations. A 582-target access snapshot returned 418 HTTP 200 responses, one 202, one 203 and 162 HTTP errors. Representative HTTP retries identified protected or rate-limited hosts, including Smarthistory, Met, Opera del Duomo and the Art Institute archive. These are access restrictions, not evidence that a citation is false or absent. Metadata and locator checks remain the next source-reconstruction task.
 
 
-## 29 December · Package 9 partial sample 501–525
+## 29 December · Package 9 partial sample 501–525 · superseded
 
 The first 25 claims of the fresh 100-claim sample are checked. Five claims in each of the five categories were screened against the fixed 001–500 register and their cited source records. All 25 are supported at the stated scope. Three direct requests were restricted or rate-limited, so the evidence is retained with an access qualification. No new candidate finding, changed historical verdict or repair was made. Continue with B506–W520, then the remaining category groups, before Package 9 can be labelled complete.
 
 
-## 29 December · Package 9 checkpoint 506–550
+## 29 December · Package 9 checkpoint 506–550 · superseded
 
 Forty-five further claims were screened. The cumulative sample is 70/100. Thirty source requests returned 200, with twelve protected or unavailable responses and three apparent 404s resolved through a current National Gallery path, a slower Uffizi retry and a father–son biography. No new candidate finding or changed historical verdict was made. Complete B515–W520 in each category before labelling Package 9 complete.
 
 
-## 29 December · Package 9 completion 551–600
+## 29 December · Package 9 completion 551–600 · superseded
 
 The final 30 claims complete the fresh 100-claim sample, with 20 claims in each category and 12 general plus eight targeted checks per category. Twenty-four direct requests returned 200 and six were protected or unavailable. All propositions were supported at the stated scope. No new candidate finding, changed historical verdict or site correction resulted. The sample is a purposive internal check, not independent assessment.
 
 
-## 29 December · Package 10 recommendation
+## 29 December · Package 10 recommendation · superseded
 
 Package 10 found no new candidate finding or changed historical verdict. Representative routes, shared notes, search, export, mobile and desktop behavior passed locally. The recommendation is to resume controlled BIG29 catalogue-led expansion within Western Europe 1250–1600, while retaining six direct-access rechecks and the missing Term 3 bridge as open risks. This is an internal recommendation, not independent assessment.
