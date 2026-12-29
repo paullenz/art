@@ -1,8 +1,13 @@
 # The History of Looking
 
+
 ## AR29 · Packages 8–9 checkpoint · 29 December 2026 · released · manual-20261229T214553Z
 
 Package 8 is complete. Package 9 now has 70 of 100 fresh claims screened, IDs 501–550. The next run resumes at B515–W520, six claims in each category, then reconciles the full sample before Package 10. The run began at 2026-12-29T21:45:53Z from expected head 8c74b4a7 and released this handover after saving the verified group.
+
+## ACTIVE · AR29 Package 9 final group · claims 551–600 · 29 December 2026 · manual-20261229T215600Z
+
+Started 2026-12-29T21:56:00Z from expected head cf1eb073. Package 9 has 70 of 100 claims screened. This final group checks B515–W520, six propositions in each category, then reconciles Package 9 before Package 10.
 
 ## AR29 · Packages 6 and 7 · 29 December 2026 · released
 
