@@ -551,3 +551,60 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [cat152_3 · artsandculture.google.com](https://artsandculture.google.com/asset/KAHUsW9tQO3WpQ)
 - [cat152_6 · nelson-atkins.org](https://www.nelson-atkins.org/starr/contents/Volume-4/biographies/)
 
+
+## 301–325 · Connections · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+301|G|[tie.a153.a154](https://paullenz.github.io/art/#connections/a153)|François succeeded Jean in 1541|cat154_0 opening|Supported
+302|G|[tie.a168.a167](https://paullenz.github.io/art/#connections/a168)|Stag was a Hardwick emblem|cat168_0 plasterwork|Supported
+303|G|[tie.a65.a129](https://paullenz.github.io/art/#connections/a65)|Cranach court painter to Saxon elector|cat65_0 opening|Supported
+304|G|[tie.a66.a43](https://paullenz.github.io/art/#connections/a66)|Lawrence on fixed Heller wings|grLaw title|Supported
+305|G|[tie.a145.a21](https://paullenz.github.io/art/#connections/a145)|Ghent standard painted similarly on both sides|cat145_0 description|Supported
+306|G|[tie.a30.a34](https://paullenz.github.io/art/#connections/a30)|Veronese replaced a canvas lost to fire|lev251 opening, indexed museum description|Supported
+307|G|[tie.a16.a22](https://paullenz.github.io/art/#connections/a16)|Isabella commissioned Parnassus in winter 1496–97|ecPar historique|Supported
+308|G|[tie.a26.a28](https://paullenz.github.io/art/#connections/a26)|Raphael appointed with Giuliano in 1514|ecSan architectural career|Supported
+309|G|[tie.a27.a28.julius-ii](https://paullenz.github.io/art/#connections/a27)|Beard growth in 1510 helps date Julius portrait|renq5_2 dating|Supported
+310|G|[tie.a22.a27](https://paullenz.github.io/art/#connections/a22)|Michelangelo assigned Cascina for council hall|r7Cascina commission|Supported
+311|G|[tie.a9.a23](https://paullenz.github.io/art/#connections/a9)|Bronze David in Medici courtyard by 1469|don251 Notizie storico critiche, indexed|Supported
+312|G|[tie.a17.a24](https://paullenz.github.io/art/#connections/a17)|Vatican lists Rosselli among Sistine team|sist Pontiffs, authors|Supported
+313|G|[tie.a27.a28.sharing-the-chapel](https://paullenz.github.io/art/#connections/a27)|Kneeling fisherman identified as Peter|edFish p. 1|Supported
+314|G|[tie.a44.a43](https://paullenz.github.io/art/#connections/a44)|Lützelburger credited as printmaker of The Countess|holObj6 maker roles|Supported
+315|G|[tie.a141.a140](https://paullenz.github.io/art/#connections/a141)|Ambrosius identified at left|holBook Berlin description|Supported
+316|T|[tie.a143.a137](https://paullenz.github.io/art/#connections/a143)|De Negker cut both blocks|cat143_3 and cat137_4 Block cut by|Supported
+317|T|[tie.a8.a11](https://paullenz.github.io/art/#connections/a8)|Gozzoli assisted Ghiberti on east doors|edGoz Gates of Paradise|Supported
+318|T|[tie.a9.a11](https://paullenz.github.io/art/#connections/a9)|Michelozzo collaborated with Donatello on Prato pulpit|edMichel pergamo|Supported
+319|T|[tie.a11.a14](https://paullenz.github.io/art/#connections/a11)|Lorenzo Monaco responsible for Strozzi predella|edBiondi passaggio di consegne|Supported
+320|T|[tie.a17.a22](https://paullenz.github.io/art/#connections/a17)|Filippino replaced Leonardo’s unfinished Adoration|39.1 opening|Supported
+321|T|[tie.a12.a21](https://paullenz.github.io/art/#connections/a12)|Van Eyck sent to Portugal in 1428|12.0 diplomatic journey|Supported
+322|T|[tie.a15.a17](https://paullenz.github.io/art/#connections/a15)|San Romano series in Palazzo Medici in 1492|r6Gordon section on 1492|Supported
+323|T|[tie.a12.a13](https://paullenz.github.io/art/#connections/a12)|Rolin kneels opposite Virgin|q3rlx description|Supported
+324|T|[tie.a18.a30](https://paullenz.github.io/art/#connections/a18)|NGA credits both Titian and Bellini|italy10_j18 accession 1942.9.1|Supported
+325|T|[tie.a149.a148](https://paullenz.github.io/art/#connections/a149)|Saltmarsh caption names Lucas on Yale miniature|cat149_0 opening caption B1974.2.59, caption only|Supported
+
+- [cat154_0 · www.larousse.fr](https://www.larousse.fr/encyclopedie/peinture/Fran%C3%A7ois_dit_Janet_Clouet/151625)
+- [cat168_0 · historicengland.org.uk](https://historicengland.org.uk/listing/the-list/list-entry/1015889)
+- [cat65_0 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/lucas-cranach-the-elder)
+- [grLaw · sammlung.staedelmuseum.de](https://sammlung.staedelmuseum.de/en/work/saint-lawrence)
+- [cat145_0 · stamgent.be](https://stamgent.be/en/collection/artworks/00787)
+- [lev251 · www.gallerieaccademia.it](https://www.gallerieaccademia.it/opera/convito-in-casa-di-levi/)
+- [ecPar · collections.louvre.fr](https://collections.louvre.fr/ark:/53355/cl010059312)
+- [ecSan · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/glossary/giuliano-da-sangallo)
+- [renq5_2 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/raphael-pope-julius-ii)
+- [r7Cascina · www.holkham.co.uk](https://www.holkham.co.uk/journal/the-battle-of-cascina/)
+- [don251 · catalogo.beniculturali.it](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900007363)
+- [sist · www.museivaticani.va](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/parete-nord/pontefici.html)
+- [edFish · www.museivaticani.va](https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/mostre/2024/33_raffaello_pesca_miracolosa_en.pdf#page=1)
+- [holObj6 · www.metmuseum.org](https://www.metmuseum.org/art/collection/search/365207)
+- [holBook · artsandculture.google.com](https://artsandculture.google.com/asset/ambrosius-and-hans-the-sons-of-the-artist-0104/CgEJxcllxGC6fA)
+- [cat143_3 · www.metmuseum.org](https://www.metmuseum.org/art/collection/search/430728)
+- [edGoz · www.museobenozzogozzoli.it](https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-works/benozzo-in-the-international-scene/visit-of-the-queen-of-sheba-to-king-solomon-and-the-stories-of-saul-and-david/)
+- [edMichel · www.treccani.it](https://www.treccani.it/enciclopedia/michelozzo/)
+- [edBiondi · museodisanmarco.blog](https://museodisanmarco.blog/2026/09/25/il-restauro-pittorico-come-traduzione-intervista-a-lucia-biondi-restauratrice-di-tre-opere-di-beato-angelico/)
+- [39.1 · www.uffizi.it](https://www.uffizi.it/en/artworks/adoration-of-the-magi-filippino-lippi)
+- [12.0 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/jan-van-eyck)
+- [r6Gordon · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2003/the-battle-of-san-romano)
+- [q3rlx · collections.louvre.fr](https://collections.louvre.fr/en/ark:/53355/cl010061856)
+- [italy10_j18 · www.nga.gov](https://www.nga.gov/stories/articles/layers-power-feast-gods)
+- [cat149_0 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady)
+- [cat137_4 · www.metmuseum.org](https://www.metmuseum.org/art/collection/search/336203)
