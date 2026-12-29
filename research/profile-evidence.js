@@ -16,7 +16,7 @@ extend(49,{
   ]
 },`#How old is a self-portrait?
 A surprising amount of Gerard David’s early biography hangs on a judgement about how old a man looks. The Washington catalogue of early Netherlandish painting explains the calculation. The Virgin among Virgins was made for the Carmelite house of Sion in Bruges. There is documentary evidence for 1509. Accept the identification of one of the people in the picture as David, estimate his age at about fifty and you have a working date for his birth.
-Now try dating a second event in his life from that estimate. How old was he when he arrived in Bruges? The difference between judging the man in the portrait to be forty and judging him to be fifty could make the difference between a promising newcomer and an established painter bringing years of independent experience to the city. A question about the appearance of a face has quietly turned into a question about where to look for a decade of missing work.
+How old, then, was David when he arrived in Bruges? If the man in the portrait looks forty, we might imagine a promising newcomer. If he looks fifty, he could have brought years of independent experience to the city. A question about the appearance of a face has quietly turned into a question about where to look for a decade of missing work.
 A useful precaution is to read the arithmetic in one direction only. Once we have written down an approximate birth year on the evidence of this portrait, the painter’s age in 1509 cannot confirm that the portrait is his. Both propositions depend on the same face.
 ^study13_49_0
 #A place among the saints
