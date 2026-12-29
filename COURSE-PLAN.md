@@ -1,5 +1,9 @@
 # The History of Looking\n
 
+## AR29 · Active manual run · 29 December 2026
+
+Manual evidence and progression review started 18:00 UTC at cd14ec2. Week 21, outstanding biography evidence, shared readings, assessment and progression. Please skip overlapping work until release. No expansion.
+
 ## Standing editorial guidance · 29 December 2026
 
 Apply these principles to light edits and future writing across the course and catalogue.
