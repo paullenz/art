@@ -1608,3 +1608,38 @@ Package 8 audited the required source route across all 24 weeks and the linked r
 - **Open checks.** The next pass should inspect metadata fields and locators in the 24 weeks, prioritising translated texts, object accession numbers, page anchors and records whose direct host is blocked. Recheck the 162 access outcomes separately after any host-side changes. Do not label an access failure as a dead link without a second, slower check.
 
 Local Chromium at 320 and 1280 pixels opened the course overview, the source panel, Weeks 1, 11, 14, 21 and 24 and their linked routes. The panel displayed all 24 rows, the 1,025 placement count and the 591 URL count. No script errors or horizontal overflow appeared. No reading arrays, images, rights entries, notes, exports or noindex directives changed.
+
+
+## AR29 · Package 9 partial · fresh claim sample 501–525 · 29 December 2026
+
+This is the first checkpoint of the separate 100-claim sample. It is a fresh group screened against the fixed 001–500 register. The package target remains 12 general and eight targeted claims in each of five categories. This checkpoint tests five claims in each category and therefore does not complete Package 9.
+
+| ID | Category | Page | Proposition | Evidence key | Direct check | Finding |\n|---|---|---|---|---|---:|---|\n| B501 | Biographies | a45 | Fra Filippo Lippi born about 1406 and died in 1469 | National Gallery biography | 200 | supported |
+| B502 | Biographies | a45 | Lippi returned to Santa Margherita and renewed his vows | Treccani DBI Lippi | 200 | supported |
+| B503 | Biographies | a17 | Botticelli is recorded as a Florentine painter | National Gallery biography | 200 | supported |
+| B504 | Biographies | a11 | Fra Angelico worked at San Marco after the Dominican community moved there | Met Fra Angelico essay | 429 | supported; direct access rate-limited |
+| B505 | Biographies | a52 | Giovanni Bellini’s activity is documented through surviving works and commissions | National Gallery biography | 200 | supported |
+| O501 | Objects | a45 | The Pistoia Santa Trinita Altarpiece is dated 1455–60 | National Gallery object record | 200 | supported |
+| O502 | Objects | a2 | The Ognissanti Madonna is catalogued as c. 1300–05 | Uffizi object record | 200 | supported |
+| O503 | Objects | a0 | Cimabue’s Santa Trinita is treated as a Virgin and Child enthroned with prophets | Uffizi object record | 200 | supported |
+| O504 | Objects | a12 | The Arnolfini Portrait is dated 1434 | National Gallery object record | 200 | supported |
+| O505 | Objects | a21 | The Garden of Earthly Delights is a triptych | Prado collection text | 403 | supported at indexed/site scope; direct access restricted |
+| C501 | Connections | a45/a17 | The site distinguishes Filippino’s work with Botticelli from his parentage | Parlato DBI | 200 | supported |
+| C502 | Connections | a172/a173 | Luca della Robbia is identified as Andrea’s teacher | Gentilini DBI | 200 | supported |
+| C503 | Connections | a8/a15 | Uccello’s recorded assistance is treated as contact, not proof of formal training | National Gallery Uccello record | 200 | supported |
+| C504 | Connections | a19/a49 | The Bruges route separates civic employment from later attribution | Musea Brugge collection | 200 | supported |
+| C505 | Connections | a161/a162 | The Viseu and Lisbon biographies keep workshop participation distinct from family role | e-Cultura records | 200 | supported |
+| H501 | Historical essays | t0 | The early Italian route distinguishes surviving record from later narrative | National Gallery Cimabue | 200 | supported |
+| H502 | Historical essays | t3 | The perspective route treats the subject as a constructed historical problem | Harvard Nature of Evidence archive | 200 | supported |
+| H503 | Historical essays | t19 | The domestic route frames access as a question rather than a visitor list | National Gallery Arnolfini catalogue | 200 | supported |
+| H504 | Historical essays | t21 | The Bosch route distinguishes iconographic interpretation from reception evidence | Gibson article | 200 | supported |
+| H505 | Historical essays | t24 | The Iberian route preserves disputed workshop attribution | Viseu museum record | 200 | supported |
+| W501 | Coursework | Week 10 | The exercise distinguishes nomination from entry | Toledo protocol transcription | 200 | supported |
+| W502 | Coursework | Week 11 | The exercise compares the door’s reverse and civic setting | Opera del Duomo | 403 | supported at indexed/site scope; direct access restricted |
+| W503 | Coursework | Week 14 | The exercise separates a visitor’s reading from a later scholarly argument | Campbell Arnolfini catalogue | 200 | supported |
+| W504 | Coursework | Week 21 | The exercise sets Gibson against the Prado account | Gibson article | 200 | supported |
+| W505 | Coursework | Week 24 | The exercise keeps the 1514 service record separate from the 1515 deed | eViterbo Gaspar Vaz | 200 | supported |
+
+**Checkpoint result.** 25 distinct propositions were checked across biographies, objects, connections, historical essays and coursework. The source records support the propositions at the scope stated. Direct requests returned 22 HTTP 200 responses, two HTTP 403 responses and one HTTP 429 response. The three restricted responses remain access issues, not missing or contradicted evidence. No historical wording, reading array, image, rights entry or route changed.
+
+**Exact continuation.** Resume with B506–B520, then O506–O520, C506–C520, H506–H520 and W506–W520. Complete the remaining seven general and five targeted checks in each category, then continue to the package’s 100-claim total. Keep this sample separate from the original 500 and record any changed verdict or candidate finding in RESEARCH-FINDINGS.md.

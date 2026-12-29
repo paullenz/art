@@ -1,4 +1,6 @@
-# The History of Looking
+## AR29 · Packages 8–9 checkpoint · 29 December 2026 · released · manual-20261229T204913Z
+
+Package 8 is complete. Package 9 has a verified first group of 25 fresh claims, IDs 501–525, with the 100-claim target still open. The next run must resume at B506–W520, then complete the remaining category quotas before Package 10. The run began at 2026-12-29T20:49:13Z from expected head bb02c924 and released this handover after saving commits.\n# The History of Looking
 
 ## ACTIVE · AR29 Packages 8–10 · 29 December 2026 · manual-20261229T204913Z
 

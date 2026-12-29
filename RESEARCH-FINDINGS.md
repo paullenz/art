@@ -74,3 +74,8 @@ Package 5 made no new candidate finding. The Ognissanti date disagreement is now
 ## 29 December · Package 8 source-route audit
 
 Package 8 produced no new candidate finding and no changed historical verdict. It audited the source route rather than the underlying 500-claim sample. The route has 1,025 cited placements across 24 weeks, with no missing URL destinations. A 582-target access snapshot returned 418 HTTP 200 responses, one 202, one 203 and 162 HTTP errors. Representative HTTP retries identified protected or rate-limited hosts, including Smarthistory, Met, Opera del Duomo and the Art Institute archive. These are access restrictions, not evidence that a citation is false or absent. Metadata and locator checks remain the next source-reconstruction task.
+
+
+## 29 December · Package 9 partial sample 501–525
+
+The first 25 claims of the fresh 100-claim sample are checked. Five claims in each of the five categories were screened against the fixed 001–500 register and their cited source records. All 25 are supported at the stated scope. Three direct requests were restricted or rate-limited, so the evidence is retained with an access qualification. No new candidate finding, changed historical verdict or repair was made. Continue with B506–W520, then the remaining category groups, before Package 9 can be labelled complete.
