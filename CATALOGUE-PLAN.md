@@ -4,7 +4,7 @@
 
 Paul requests two packages, 6 and 7. Next four unfinished are 6–9. Preserve the sequence and carry remaining work forward. No expansion.
 
-Package 6 checked locally and staged. Continue at Package 7, then verify the combined deployment before activation. The four-package planning scope continues across runs. Preserve interpretive questions and local qualifications.
+Packages 6 and 7 locally verified. Combined asset staged under research/viewers-methods-29.js?v=7. Check staged Pages bytes before switching index.html, then verify all six weeks and release. Next is Package 8.
 
 ## AR29 · Package 5 published · 29 December 2026 · released
 
