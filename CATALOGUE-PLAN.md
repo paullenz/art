@@ -1,6 +1,13 @@
 # Artist catalogue
 
-### ACTIVE CLAIM · AR29-A/B Florence · manual f8c64aeb-4e62-4558-95d0-6817dce28976 · UTC start 2026-12-29T11:22:56Z · base 1a27b3c9f5dfaee5cfc33a8f94313820b15f1b3e
+## AR29-A/B · Florence pilot · 29 December 2026
+
+Manual f8c64aeb-4e62-4558-95d0-6817dce28976 began 11:22:56 UTC at 1a27b3c. Claim 5d7b890 released with this entry. The scheduler marked the previous 10:45 run failed at 11:10:51, yet the 11:19:30 handover and preceding deployment on main show publication. Cause unknown. No content replay. The scheduler now calls for an early checkpoint and a precautionary 25-minute handover window. Keep overlap protection.
+
+- [Academic audit](ACADEMIC-AUDIT.md) · 25/500 distinct claims, 15 general and 10 targeted, all supported at the stated scope, no historical wording changed. Seven expandable notes across a7, a8, a172 and a173. Distinguish commission from installation at the Innocenti, observed glaze from reconstructed firing and casting evidence from workshop hypotheses. Gibson PDF recovered. Neagu direct HTTP 503, indexed text available, alternative translation located in Moore. Preserve version distinctions.
+- [About](https://paullenz.github.io/art/#about) now explains AI authorship, limits, source checks, corrections and review status. [Stage](https://github.com/paullenz/art/commit/383c0aefea507b436d565f429690759856924d38) matches main, Pages app.js?v=59001 byte checked before [activation](https://github.com/paullenz/art/commit/8d0e5c356e15a77d8991e97d5d79a1528d531591). No changes to counted reading prose or images, carry forward 428,946 words, 361 early views (343 embedded), 107 artists, 277 studies. No marks, private data, rights or later content touched.
+- Checks · Node syntax, candidate and deployed files in Chromium via local replay of Pages responses at 320 and 1280 px. Verified five routes, seven notes opening, mobile width and noindex. No renderer exceptions. Images and fonts omitted in replay. No broad suite this run.
+- Next free block · AR29-A 026–050. Preselected northern objects in order 47_1, 47_2, 48_1, 49_1, 139_1. Use three general checks and two targeted checks per object on the fixed baseline, prioritising attribution, dating, losses, provenance or workshop evidence. Extend shared register, test publication and keep C–E open. AR29-B pending page-specific revision dates and status across templates. Do not infer a chapter review from isolated checks. Keep BIG29 deferred.
 
 ## Q15f · The Della Robbia workshop and the credit behind a bronze · 29 December 2026
 
