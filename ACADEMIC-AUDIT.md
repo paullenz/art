@@ -95,7 +95,7 @@ Pages in reading order are [Brunelleschi](https://paullenz.github.io/art/#a7), [
 - [o3 · Met, The Rest on the Flight into Egypt](https://www.metmuseum.org/art/collection/search/436101)
 - [o4 · Met, Seated Bishop](https://www.metmuseum.org/art/collection/search/470315)
 
-**Checkpoint** · 24 supported, one unverified. The catalogue discusses the lost frames through colour traces at the edges. That evidence cannot date the replacement. Narrow 47_1 accordingly at publication. No claim of independent review. The three general checks per object cover date, material and inventory identification. The targeted checks address interpretation, attribution, alteration or measurements.
+**Checkpoint** · 24 supported, one unverified. The catalogue discusses the lost frames through colour traces at the edges. That evidence cannot date the replacement. The revised record describes that loss and the green traces. No claim of independent review. The three general checks per object cover date, material and inventory identification. The targeted checks address interpretation, attribution, alteration or measurements.
 
 ## 051–075 · Italian biographies and timelines · 29 December 2026
 
@@ -181,3 +181,14 @@ Pages in reading order are [Brunelleschi](https://paullenz.github.io/art/#a7), [
 - [d6 · National Gallery, Massys](https://www.nationalgallery.org.uk/artists/quinten-massys)
 - [d7 · National Gallery, An Old Woman](https://www.nationalgallery.org.uk/paintings/quinten-massys-an-old-woman-the-ugly-duchess)
 - [d8 · Louvre, Le prêteur et sa femme](https://collections.louvre.fr/ark%3A/53355/cl010061690)
+
+### Revisions and recheck · 29 December 2026
+
+Across 026–100 the original readings included 69 supported statements, four requiring qualification, one contradiction and one unverified assertion. The pilot and these three groups together cover 100 claims. The evidence is clustered by institution and by object. These figures do not measure the site’s overall reliability.
+
+- **030** · Replaced the unverified date of the Campin frame with the physical traces described in Campbell’s Technical Notes. The original was lost.
+- **055 and 065** · The Cimabue and Giotto timelines now name the competing dates and authorities. Changing the order of the paintings changes which arguments about influence remain possible.
+- **059** · Corrected the timeline and essay. Bologna records forty soldi for twelve chests in November 1278, then ten for book covers in July–August 1279. The NGA independently lists the first payment in its biography.
+- **060** · Replaced the assertion of a new commission in 1308 with what the document establishes about work already in progress.
+- **069** · Replaced the 1420s alone with the Met’s 1418–22 interval for Fra Angelico entering San Domenico.
+- Compared the revised entries with the cited records. Checked the 15 expandable notes in the rebuilt reading edition at 320 and 1280 pixels. These dates describe the selected checks only.

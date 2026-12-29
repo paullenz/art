@@ -11,8 +11,8 @@ const [A,W,T]=[
      "Assisi frescoes, approximate"
     ],
     [
-     "1290",
-     "Santa Trinita panel, approximate"
+     "1290–1300",
+     "Santa Trinita panel, approximately (Uffizi). The National Gallery suggests about 1280."
     ],
     [
      "1301",
@@ -45,7 +45,7 @@ const [A,W,T]=[
     ],
     [
      "1308",
-     "Cathedral altarpiece commissioned"
+     "Document of 9 October records work on the cathedral altarpiece"
     ],
     [
      "1311",
@@ -80,8 +80,8 @@ const [A,W,T]=[
      "Arena Chapel consecrated"
     ],
     [
-     "1310",
-     "Ognissanti Madonna, approximate"
+     "1300–05",
+     "Ognissanti Madonna, approximately (Uffizi). The Web Gallery of Art suggests about 1310."
     ],
     [
      "1334",
@@ -399,8 +399,8 @@ const [A,W,T]=[
    "city": "Florence",
    "ev": [
     [
-     "1420s",
-     "Joins the Dominicans at Fiesole"
+     "1418–22",
+     "Joins the Dominicans at Fiesole, within the range proposed by the Met"
     ],
     [
      "1440",

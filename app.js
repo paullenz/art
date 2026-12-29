@@ -277,6 +277,178 @@ for(let o of topics){
  o.extra=[...e.lines,e.shop,...tiesFor(o.id).map(c=>c.type+' '+c.text+' '+c.ids.map(i=>entry(i).title).join(' ')),...relatedTo(o).map(x=>x.title)].join(' ')
 }
 
+const checkedPassages={
+ "47_1": [
+  "026–030",
+  "The original frames",
+  "Campbell found traces of green along the edges of both portraits. He suggests the lost frames once imitated marble. The evidence leaves the age of the replacement frame open.",
+  [
+   "https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/a-man-and-a-woman",
+   "Campbell, Technical Notes · edges of the panels"
+  ]
+ ],
+ "47_2": [
+  "031–035",
+  "A triptych in stages",
+  "The Met places the male donor’s order for the wings after the central panel. It proposes a later intervention for the wife and messenger. The sequence is a reconstruction from technical and stylistic evidence.",
+  [
+   "https://www.metmuseum.org/art/collection/search/470304",
+   "Met · final paragraph before Object Information"
+  ]
+ ],
+ "48_1": [
+  "036–040",
+  "How a saint acquired a halo",
+  "A later painter gave the seated figure a halo. Removing it weakened the traditional identification as Saint Eligius. The goldsmith’s own name remains an open question.",
+  [
+   "https://www.metmuseum.org/art/collection/search/459052",
+   "Met · opening account and audio transcript"
+  ]
+ ],
+ "49_1": [
+  "041–045",
+  "Two moments on one panel",
+  "The Met reads the group at the forest edge as the same family seen resting in front. The town on the left supplies a plausible destination for the travellers.",
+  [
+   "https://www.metmuseum.org/art/collection/search/436101",
+   "Met · opening description"
+  ]
+ ],
+ "139_1": [
+  "046–050",
+  "A bishop without a name",
+  "The museum measures the relief at 14.9 cm deep. The seated pose suggests Augustine or Ambrose to its curators. Neither candidate has a surviving attribute to settle the question.",
+  [
+   "https://www.metmuseum.org/art/collection/search/470315",
+   "Met · description and dimensions"
+  ]
+ ],
+ "a0": [
+  "051–055",
+  "When was the Santa Trinita painted?",
+  "The Uffizi gives about 1290–1300. London suggests about 1280. The difference matters if we place this throne beside Duccio’s Rucellai Madonna, commissioned in 1285. The order of the two pictures reverses.",
+  [
+   "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-and-prophets-santa-trinita-maesta",
+   "Uffizi · date and prophets"
+  ],
+  [
+   "https://www.nationalgallery.org.uk/artists/cimabue",
+   "National Gallery · Cimabue, first paragraph"
+  ]
+ ],
+ "a1": [
+  "056–060",
+  "Chests, covers and a cathedral commission",
+  "The November 1278 payment concerns twelve document chests. Bologna records book covers the following summer. He also flags a debate about the document of 9 October 1308. By then Duccio was working on the Maestà. When the parties first reached agreement is a separate question.",
+  [
+   "https://www.treccani.it/enciclopedia/duccio-di-buoninsegna_%28Dizionario-Biografico%29/",
+   "Ferdinando Bologna · search for “dodici casse” and “9 ott.”"
+  ],
+  [
+   "https://www.nga.gov/artists/1249-duccio-di-buoninsegna",
+   "National Gallery of Art · opening biography"
+  ]
+ ],
+ "a2": [
+  "061–065",
+  "Dating the Ognissanti Madonna",
+  "The Uffizi places the panel around 1300–05, close to the Padua frescoes. The Web Gallery of Art suggests about 1310. Any argument that one project taught Giotto how to tackle the other depends on this chronology.",
+  [
+   "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-and-saints-ognissanti-maesta",
+   "Uffizi · Date"
+  ],
+  [
+   "https://www.wga.hu/html_m/g/giotto/z_panel/2panel/44maesta.html",
+   "Web Gallery of Art · detail, heading"
+  ]
+ ],
+ "a11": [
+  "066–070",
+  "A painter enters the convent",
+  "The Met places Guido’s entry at Fiesole between 1418 and 1422. Its point of departure is a payment for a lost painting in 1418, evidence that he already had an independent career.",
+  [
+   "https://www.metmuseum.org/essays/fra-angelico-guido-di-pietro-ca-1395-1455",
+   "Met · paragraph beginning “A document of 1418”"
+  ]
+ ],
+ "a14": [
+  "071–075",
+  "A date with different kinds of support",
+  "Piero’s Rimini fresco carries a date. For the Baptism the National Gallery offers a range and marks even that as probable. These two dates carry different weight in a chronology.",
+  [
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Francesca/",
+   "MacTutor · search for “Rimini in 1451”"
+  ],
+  [
+   "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ",
+   "National Gallery · Key facts, date made"
+  ]
+ ],
+ "a12": [
+  "076–080",
+  "The journey and the portraits",
+  "Van Eyck set out in 1428. The next entry records two portraits of Isabella sent to Philip by separate routes in February 1429. The diplomatic mission and the dispatch of the likenesses belong to different calendar years.",
+  [
+   "https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/biography/jan-van-eyck/",
+   "Flemish Art Collection · 1428 and 1429"
+  ]
+ ],
+ "a13": [
+  "081–085",
+  "Two dates for a civic office",
+  "London gives 1435 for Rogier’s appointment. The Brussels record of 1436 looks ahead to what the city would do after him. A reference to a post can be later than the appointment itself.",
+  [
+   "https://www.nationalgallery.org.uk/artists/rogier-van-der-weyden",
+   "National Gallery · apprenticeship and office"
+  ],
+  [
+   "https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/biography/rogier-van-der-weyden/",
+   "Flemish Art Collection · 1435 and 1436"
+  ]
+ ],
+ "a48": [
+  "086–090",
+  "What the clerk needed to know",
+  "The Bruges entry names Pieter’s father and birthplace and explains why he paid. The guild required citizenship. The record leaves his training and age unresolved.",
+  [
+   "https://www.metmuseum.org/essays/petrus-christus-active-by-1444-died-147576",
+   "Met · register entry for 6 July 1444"
+  ]
+ ],
+ "a49": [
+  "091–095",
+  "Different degrees of confidence",
+  "The Bruges guild provides a date. David’s early training is harder to reconstruct. The Met also qualifies the attribution of the landscape behind the Virgin and Child to Simon Bening.",
+  [
+   "https://www.nationalgallery.org.uk/artists/gerard-david",
+   "National Gallery · second paragraph"
+  ],
+  [
+   "https://www.metmuseum.org/art/collection/search/436103",
+   "Met · landscape attribution"
+  ]
+ ],
+ "a50": [
+  "096–100",
+  "Reading dates in a catalogue",
+  "The London date for An Old Woman is approximate. The Louvre gives 1514 for the couple with the scales. A comparison of these two paintings cannot establish their precise order.",
+  [
+   "https://www.nationalgallery.org.uk/paintings/quinten-massys-an-old-woman-the-ugly-duchess",
+   "National Gallery · date made"
+  ],
+  [
+   "https://collections.louvre.fr/ark%3A/53355/cl010061690",
+   "Louvre · date de création"
+  ]
+ ]
+}
+function reviewNote(id){
+ const row=checkedPassages[id]
+ if(!row)return ''
+ const [range,title,body,...sources]=row
+ const links=sources.map(([url,label])=>'<div class="reading-link">'+outside(url,label)+'</div>').join('')
+ return '<details class="auditNote" style="overflow-wrap:anywhere"><summary>Sources · '+title+'</summary><p>'+body+'</p>'+links+'<p class="hint">Selected claims checked 29 December 2026 · '+outside('https://github.com/paullenz/art/blob/main/ACADEMIC-AUDIT.md','Audit '+range)+' · '+link('about','Editorial method')+'</p></details>'
+}
 function detail(o){
  let a=o.kind?o:A[o.a],id=o.im||o.id,w=W[id],owner=artist(w),second=o.keys?.[1],n=topics.indexOf(o)
  let related=topics.filter(x=>x!==o&&W[x.im].a===w.a)
@@ -287,6 +459,7 @@ function detail(o){
  let narrative=guided?StudyText.show(id,guided):study?`<h2>${study.heading}</h2>${study.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<p class="links">${study.refs.map(([name,url])=>outside(url,name)).join('<br>')}</p>`:o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${owner.title} · ${objectFiles[id]?.[0]||"c. "+w.year}</p><p>${id===owner.im?owner.p:owner.keys[1]===id?owner.r:w.specificPrompt||'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
  main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||(!o.kind&&objectFiles[id]?.[0])||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1>${essayLinks(o)}${o.kind?"":visits.work(id)}<div class="split">${figure(id)}<article>${narrative}
  ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
+ ${reviewNote(o.id)}
  <div class="row"><a class="more" href="#compare/${id}/${study?.pair||second||others[0].im}">Compare${study?" with "+W[study.pair].title:""} ↗</a>${o!==owner?link(owner.id,'Read about '+owner.title):''}</div>
  <div class="links hint">Further reading &nbsp; <a href="${a.link}" target="_blank" rel="noopener">${new URL(a.link,location.href).hostname.replace(/^www\./,"")} ↗</a> · <a href="${owner.reference||'https://en.wikipedia.org/wiki/'+owner.wiki}" target="_blank" rel="noopener">Artist reference ↗</a></div><hr>${notebook(o.id)}</article></div>
  ${essays[o.id]?(typeof ChapterText==='undefined'?chapters(o):ChapterText.display(o)):'<h2>Connections</h2>'+grid([...related,...others].slice(0,4))}

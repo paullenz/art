@@ -28,7 +28,7 @@ const lives={
   "#The evidence against his character",
   "Duccio turns up repeatedly in the records of fines imposed by the commune. Failure to meet civic or military obligations provides the sort of biographical detail that makes a medieval painter seem suddenly familiar. It is hard to resist the picture of a gifted, exasperating man who would much prefer to be left at home with his brushes.",
   "Do a small experiment with that idea. Imagine the only surviving records of a modern tradesman were a handful of parking tickets, a summons, a house purchase and the contract for the finest piece of work he ever did. An extremely vivid personality could be assembled from those documents. His neighbours might scarcely recognise it. Siena had a particular interest in keeping track of a man who owed it money. Nobody had an equivalent duty to record the mornings he arrived on time.",
-  "The small payments, including one in 1278 for painting a cover for a Sienese account book, give the fines some context. An administration kept calling on the man whose name also appears among those who owed it money. A book cover may look like a minor job beside an altarpiece. Repeated contact with officers responsible for public business was an asset in a city where painters later competed for large institutional commissions.",
+  "In November 1278 Siena paid Duccio forty soldi for painting twelve chests in which the commune kept its documents. The following summer he received ten soldi for decorating the covers of civic account books. The city that fined Duccio also kept hiring him.",
   "^duc",
   "#An education across the city boundary",
   "!1_6",
@@ -809,7 +809,7 @@ Object.assign(library.sources,{
   "https://presse.louvre.fr/a-new-look-at-cimabue/?lang=en"
  ],
  "duc": [
-  "Treccani · Duccio and his children",
+  "Ferdinando Bologna · Duccio, DBI 41 (1992), November 1278 and July–August 1279 payments and family records",
   "https://www.treccani.it/enciclopedia/duccio-di-buoninsegna_%28Dizionario-Biografico%29/"
  ],
  "duc2": [
@@ -1125,7 +1125,11 @@ for(const [id,life] of Object.entries(lives)){
  [
   [
    "1278",
-   "Paid for a Sienese financial register cover"
+   "Paid for painting twelve document chests for Siena"
+  ],
+  [
+   "1279",
+   "Paid for decorating covers of civic account books"
   ],
   [
    "1319",
