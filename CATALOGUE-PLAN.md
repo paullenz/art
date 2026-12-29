@@ -1,5 +1,16 @@
-## ACTIVE · AR29 · Package 8 · manual-20261229T234651Z
+## AR29 · Package 8 checkpoint · Week 14 verified · released · manual-20261229T234651Z
 
+UTC start: 2026-12-29T23:46:51Z. Claim began from c62d528, corrected its Week 14 scope at 257d4b2, and is released from this checkpoint.
+
+**Verified coverage.** Week 14 is **The problem of symbols**. The live course route `course/14` presents the question “How many things can a mirror prove?”, the aim to distinguish identification, symbolic interpretation and documentary proof, paired objects `12_1` (The Arnolfini Portrait) and `12_10` (Arnolfini mirror and signature, detail), required readings `t14` (Oil, light and reflection) and `a12` (Jan van Eyck), the reading seminar and the exercise asking for competing labels and a specific vulnerability. The route, both object links, the comparison, notes/export controls and the return links were present.
+
+**Source/access.** Required sources `12.0` (National Gallery, Jan van Eyck), `12.1` (Metropolitan Museum, Jan van Eyck essay) and `12.2` (National Gallery, “Five ways Jan van Eyck transformed painting”) opened without payment. The National Gallery NG186 object page and Campbell catalogue entry also opened. They support the oil medium and layered-glaze account, the mirror/signature description, the probable Arnolfini identification and the warning that the marriage theory is interpretive rather than certified by the painting. The course’s optional Smarthistory link is a supporting route and was not used as a required-evidence substitute.
+
+**Evidence and access limit.** The inspected passages establish what is visible and what the institutions argue; they do not turn the signature or mirror into documentary proof of a wedding. Learners can reconstruct the Week 14 argument without a paid subscription from the National Gallery and Met pages. No source correction, new candidate, rights change, word-count change or image-count change was made. The mistaken initial scope (a13/a20/a19) was corrected before any audit result was recorded.
+
+**Next route.** Continue Package 8 at Week 15, “The emotional spectator” (`a13`, `a20`, `a19`; objects `13_1`, `20_2`), then proceed through the remaining 24-week inventory in sequence. Package 8 remains partial; Package 9, Package 10 reassessment and BIG29 remain deferred.
+
+**Verification.** Live `#course/14`, `#t14` and `#a12` loaded in the cloud browser after the checkpoint; the published runtime is unchanged. Keep the source-only policy and record every later required use with exact locator, access result and learner alternative.
 UTC start: 2026-12-29T23:46:51Z. Claim correction from 3b11e1e: Week 14 is **The problem of symbols**. This run begins with the required readings `t14` and `a12`, paired objects `12_1` (Arnolfini Portrait) and `12_10` (mirror/signature detail), the Week 14 seminar and exercise. It will record exact passages, source identity/locators, access and learner-reconstructable alternatives; Package 8 remains partial until all 24 weeks are checked. Package 9 and BIG29 remain deferred. Save a verified checkpoint and exact continuation route before release.
 
 ## AR29 · Audit correction takes priority · 29 December 2026

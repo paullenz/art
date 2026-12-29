@@ -1766,3 +1766,27 @@ Package 10 read representative routes from catalogue to study, comparison, essay
 - **Progression.** The current Year One route reaches Week 24 and the existing Year Two draft. The missing Term 3 bridge and later prerequisites are mapped in the plans but no new week was written. The course can be used as a connected 1250–1600 programme, with the bridge remaining a teaching-design risk.
 
 **Withdrawn recommendation.** AR29’s ten-package conditions are met for the current edition. Resume controlled catalogue-led expansion with the deferred BIG29 block in Western Europe, 1250–1600, while carrying the six source-access rechecks and the missing Term 3 bridge as open work. Do not treat this recommendation as independent assessment or as permission to expand beyond the approved period. Keep the light editorial approach and mandatory rights/source checks during BIG29. Expansion remains a reversible next step, not a quota.
+
+## AR29 Package 8 · Week 14 source-route checkpoint · manual-20261229T234651Z
+
+**Scope and route.** Checked the released edition’s Week 14 route (`course/14`) against the rendered course and its required pages. The route title is “The problem of symbols”; its question is “How many things can a mirror prove?”; its stated outcome is to distinguish identification, symbolic interpretation and documentary proof. The paired objects are `12_1` (The Arnolfini Portrait, 1434) and `12_10` (Arnolfini mirror and signature, detail, 1434), both credited in the page to public-domain Wikimedia Commons records. Required readings are `t14` (Oil, light and reflection) and `a12` (Jan van Eyck). The seminar tells the learner to read each opening and first essay section, save one detail, and challenge a first impression; the independent exercise asks for two labels of the same room, one about prosperity and one about ceremony, each with a vulnerability.
+
+**Passages inspected.**
+
+- `course/14`: the page asks the learner to count the figures in the mirror, locate the inscription and state what would have to be true for it to certify an event. Its “Stand where the painter stood” section separates recovering a position from recovering a name. “A name above a door” asks the learner to distinguish “was here”, “saw what happened” and “formally certified” by naming the evidence each verb would require. The closing writing task requires competing labels and a specific vulnerability.
+- `t14`: “Jan van Eyck did not invent oil painting. He made it exceptionally hard to ignore.” The chapter explains drying oils, translucent layers and opaque highlights, then asks what can be reconstructed from reflected light on fur and brass. This is a visual/technical claim, not a claim that oil was invented by Van Eyck.
+- `a12`: “There are two people facing us. Now count the people in the mirror.” The page states that the writing announces Jan was here and that neither the mirror nor the writing settles whether the image records a wedding, commemoration or another double portrait. This wording preserves the unresolved historical question.
+
+**Required source checks.**
+
+| Key | Source and locator | Access | Evidence inspected | Learner route |
+| --- | --- | --- | --- | --- |
+| 12.0 | National Gallery, “Jan van Eyck”, lines 95–100 of the live HTML page | full | oil medium, court employment, dated surviving works and Arnolfini as signed/dated 1434 | open HTML; no subscription |
+| 12.1 | Metropolitan Museum, “Jan van Eyck (ca. 1390–1441)”, lines 44–53 | full | oil medium and light effects; convex mirror and two reflected figures; signature wording is presented as interpretation, not proof of a wedding | open HTML; no subscription |
+| 12.2 | National Gallery, “Five ways Jan van Eyck transformed painting”, lines 96–131 | full | oil glazes, realistic detail and the distinction between pictorial presence and technical method | open HTML; no subscription |
+
+**Supporting checks.** The National Gallery NG186 object page was open at lines 103–109: it describes the probable Arnolfini couple, raised hand, convex mirror and two men, while noting that the room’s apparent realism contains inconsistencies. Lorne Campbell’s catalogue entry was open at lines 133–152 and exposes the identity, signature, marriage-theory and interpretation sections. These are useful alternatives for the exercise’s source commentary, not a new verdict that the image certifies an event.
+
+**Access and uncertainty.** No required Week 14 destination was dead, paywalled or inaccessible in this check. The optional Smarthistory link remains a supporting destination and was not counted as required evidence. The decisive unresolved issue is interpretive: the sources support the existence of the inscription, mirror and figures, but do not establish the occasion as a wedding. This is a qualified route, not an error. No new research finding or rights change was opened.
+
+**Continuation.** Next required route is Week 15 (“The emotional spectator”: `a13`, `a20`, `a19`; objects `13_1`, `20_2`). Package 8 remains partial and the inventory must still cover Weeks 1–13 and 15–24, including further-study and assessment links, exact locators and learner-access alternatives.

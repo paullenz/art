@@ -1,3 +1,5 @@
+> **AR29 Package 8 checkpoint (manual-20261229T234651Z).** Week 14 (“The problem of symbols”) was checked from the live course route through `t14`, `a12`, `12_1` and `12_10`. Required source keys 12.0, 12.1 and 12.2 were openly accessible; the mirror/signature question remains interpretive, not documentary proof of a wedding. Package 8 is partial. Next route: Week 15, then the remaining weeks in sequence. See the detailed checkpoint in [ACADEMIC-AUDIT.md](ACADEMIC-AUDIT.md).
+
 # Ten approved academic work packages
 
 29 December 2026 · [Course plan](COURSE-PLAN.md) · [Catalogue plan](CATALOGUE-PLAN.md) · [Research findings](RESEARCH-FINDINGS.md)
