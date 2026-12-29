@@ -108,14 +108,16 @@ Start with a fastening the size of a seed. Under the young man’s chin a little
 ^cat63_1
 A difficulty with that conclusion is the history of the wood. Keith Christiansen reports that the New York portrait has been trimmed. The frame in which he saw it at the Met was made up from old pieces. In a wonderfully literal experiment he illustrates the portrait fitted into the surround of a different picture, Antonello’s suffering Christ in Genoa. The moulding that belongs to the Genoa panel gives the New York sitter a place to stand behind. The experiment also makes clear how easily we can accept as original an arrangement that somebody has just made for us.
 ^vFrame
+The panel has lost something within its edges too. Andrea Bayer notes abrasion in the shadows of the flesh and in the hair on the right. Where the hair merges with the background, wear complicates any judgement about how softly Antonello painted that boundary.
+^r8AntonelloCatalogue
 Go to the Louvre and find the man known as Le Condottiere. There is the narrow white collar again and a little bright fastening in the dark. This time we can follow the opening much further down the chest. A ledge cuts it off. A little to the right of the catch, a folded piece of paper on the front of the ledge gives us the date 1475 and the name of the painter from Messina. The name we most want for a portrait is missing. The Louvre registers a recent proposal that the sitter was Giorgio Corner, brother of the queen of Cyprus, with a question mark.
 ^vCorner
 The Paris picture makes a lost lower strip in New York especially tempting to invent. We could put back the ledge, add the painter’s name and supply a year precise enough to decide whether a young man with red hair sat to him before or after he reached Venice. Trimming gives us grounds to doubt the present ending of the portrait. No amount of looking at the man in Paris will tell us what was on the missing wood.
 ^vFrame`)
 extend(64,{
  "vHunt": [
-  "Elfriede R. Knauer · A Venetian Vignette One Hundred Years after Marco Polo, Metropolitan Museum Journal 44 (2009), fig. 11 and discussion",
-  "https://resources.metmuseum.org/resources/metpublications/pdf/The_Metropolitan_Museum_Journal_v_44_2009.pdf#page=55"
+  "Elfriede R. Knauer · A Venetian Vignette One Hundred Years after Marco Polo, Metropolitan Museum Journal 44 (2009), p. 54, fig. 11 (PDF)",
+  "https://cdn.sanity.io/files/cctd4ker/production/13d83cb5aafab39e2f6c4ed64dd9c3e0255eaaef.pdf#page=8"
  ],
  "vRest": [
   "The Met · Gerard David, The Rest on the Flight into Egypt, 49.7.21, continuous narrative",

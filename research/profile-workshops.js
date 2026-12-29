@@ -69,7 +69,7 @@ Extended · Put September beside January below. Draw a boundary on a sketch wher
 Scholarly · Reconstruct the careers of the three brothers in separate columns. Enter an apprenticeship, employment or gift only where your source supplies a name or explicitly identifies all three. Which brother’s early career would be most distorted by treating the workshop as a single person?
 ^limHome`)
 extend(64,{
-  "r8CarpOlder": ["Met · Masterpieces of the Metropolitan Museum of Art (2006), earlier catalogue description", "https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_of_the_Metropolitan_Museum_of_Art_2006.pdf#page=107"],
+  "r8CarpOlder": ["The Met · Masterpieces (2006), p. 106 · the earlier reading of Job’s inscription (PDF, 93 MB)", "https://cdn.sanity.io/files/cctd4ker/production/0a2acb9fd192f947e1055b92b7806b36dd5b6015.pdf#page=107"],
   "carWill": [
     "Franco R. Pesenti · Vittore Carpaccio, Dizionario Biografico (Italian)",
     "https://www.treccani.it/enciclopedia/vittore-carpaccio_%28Dizionario-Biografico%29/"

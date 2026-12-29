@@ -68,7 +68,7 @@ Extended · Follow the Rijksmuseum sequence from the emperor to the feast. Choos
 Scholarly · Put the Thyssen biography beside the account of the memorial in Leiden. Draw up a chronology with separate entries for the date of an event and the date of its witness. Which claim about Lucas’s social or artistic education becomes hardest to sustain when you insist on filling both columns?
 ^lucLeiden`)
 extend(63,{
-  "r8AntonelloCatalogue": ["Met exhibition catalogue · Antonello da Messina: Sicily’s Renaissance Master, entries 4–5", "https://resources.metmuseum.org/resources/metpublications/pdf/Antonello_da_Messina_Sicilys_Renaissance_Master.pdf#page=43"],
+  "r8AntonelloCatalogue": ["The Met · Antonello da Messina, entries 4–5, pp. 42–45 · Christ and the portrait (PDF)", "https://cdn.sanity.io/files/cctd4ker/production/66908a726e901356c50d4bc45c969375c27e4882.pdf#page=43"],
   "r8AntonelloDesk": ["National Gallery · Building the Picture, Saint Jerome in his Study", "https://www.nationalgallery.org.uk/research/publications/exhibition-catalogues/building-the-picture/entering-the-picture/antonello-da-messina-saint-jerome"],
   "r8AntonelloMet": ["Keith Christiansen · Antonello da Messina, Met essay, 2010", "https://www.metmuseum.org/essays/antonello-da-messina-ca-1430-1479"],
   "antBless": [
@@ -396,8 +396,8 @@ extend(61,{
     "https://collections.louvre.fr/en/ark%3A/53355/cl020113230"
   ],
   "jacMet": [
-    "The Met · Italian Paintings, Venetian School, Bellini entry (PDF)",
-    "https://resources.metmuseum.org/resources/metpublications/pdf/Italian_Paintings_A_Catalogue_of_the_Collection_of_The_Metropolitan_Museum_of_Art_Vol_2_Venetian_School.pdf#page=21"
+    "The Met · Venetian School, p. 10 · Bragadin and the Ferrara contest (PDF)",
+    "https://cdn.sanity.io/files/cctd4ker/production/2522e5a1d1cc808baaec7268ac4a72db4fc34ac3.pdf#page=21"
   ],
   "jacBrera": [
     "Pinacoteca di Brera · Madonna and Child, 1448",
