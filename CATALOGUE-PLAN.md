@@ -1,15 +1,8 @@
+# Artist catalogue
+
 ## AR29 · Packages 8–9 checkpoint · 29 December 2026 · released · manual-20261229T204913Z
 
-Package 8 is complete. Package 9 has a verified first group of 25 fresh claims, IDs 501–525, with the 100-claim target still open. The next run must resume at B506–W520, then complete the remaining category quotas before Package 10. The run began at 2026-12-29T20:49:13Z from expected head bb02c924 and released this handover after saving commits.\n# Artist catalogue
-
-## ACTIVE · AR29 Packages 8–10 · 29 December 2026 · manual-20261229T204913Z
-
-Started 2026-12-29T20:49:13Z from expected head bb02c924. Next four unfinished packages are 8, 9 and 10. Package 8 starts the 24-week source and access audit. Package 9 follows with the separate 100-claim sample. Package 10 delivers the recommendation before BIG29 or expansion.
-
-
-## AR29 · Package 8 checkpoint · 29 December 2026
-
-The 24-week source-route audit is complete. It covered 1,025 cited placements, 623 distinct source records and 591 unique URLs, with no placement lacking a destination. A normalised direct-access snapshot covered 582 targets, returning 418 HTTP 200 responses, one 202, one 203 and 162 HTTP errors. Protected or throttled hosts are recorded as access restrictions, not broken or absent evidence. The next package is 9, the separate 100-claim sample. This run retains the light editorial approach and preserves the existing route, images, notes and exports.
+Package 8 is complete. Package 9 has a verified first group of 25 fresh claims, IDs 501–525, with the 100-claim target still open. The next run must resume at B506–W520, then complete the remaining category quotas before Package 10. The run began at 2026-12-29T20:49:13Z from expected head bb02c924 and released this handover after saving commits.
 
 ## AR29 · Packages 6 and 7 · 29 December 2026 · released
 
