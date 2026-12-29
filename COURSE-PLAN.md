@@ -1,8 +1,25 @@
 # The History of Looking\n
 
-## ACTIVE CLAIM · AR29-D · manual-light-20261229-151258-UTC, started 15:12:58 UTC on d4ac3ac
+## AR29-D · Gothic and Florentine readings · 29 December 2026
 
-Light editing in three connected groups beginning with t0, t8 and a51, then related unread Italian readings. Preserve evidence and exercises. No expansion.
+Manual run manual-light-20261229-151258-UTC, started 15:12:58 UTC on d4ac3ac. Claim f11d039, [stage eb3693e](https://github.com/paullenz/art/commit/eb3693ec604d7ffc03d229ef376fd0a18bb50a4d), [activation a6f30f4](https://github.com/paullenz/art/commit/a6f30f43f8aa5c6289a5d8cacca242241a1d4317). Claim released with this handover.
+
+Paul’s light editing instruction remains in force. Read 25,000–30,000 existing words across three linked groups where practical. Keep fluent passages, detail, exercises and uncertainties. No cutting quota.
+
+| Completed readings | Original words reviewed | Paragraphs edited | Words in those paragraphs | Net |
+| --- | ---: | ---: | ---: | ---: |
+| t0, t8, a51 | 4,866 | 18 | 1,314 → 1,251 | −63 |
+| a7, a8, a9 | 12,539 | 29 | 2,351 → 2,198 | −153 |
+| a10, a11, a15 | 8,157 | 22 | 1,649 → 1,560 | −89 |
+| Total | 25,562 | 69 | 5,314 → 5,009 | −305 |
+
+All nine complete. No partial readings or deleted paragraphs. Reduced repeated instructions, clarified the shift of viewpoint at Hawkwood and linked the two accounts of the hoist. Retained the Dijon exchange, the cathedral accounts, the qualifications on the Berlin tray and the discussion of the anti-Jewish accusation in Urbino. The Masaccio comparison depends on the opening words of paragraph 15, so the original line was kept. 
+
+Verification passed locally and on Pages at 320 and 1280 px. Compared all 146 chapter arrays against the original plus the intended edits, opened all nine readings and six comparison routes, checked comparison links, page widths and search for “oxen hoist”. Verified all 22 staged files on main, all 12 changed runtime files on Pages before activation and the activated index afterwards. Image downloads excluded from browser checks.
+
+Reading total 421,143 (421,448 − 305). Unchanged 107 artists, 361 views (343 embedded, 18 source-only), 277 guided studies and 175 connections. No changes to rights, noindex, coursework, assessments or citations. No new source checks counted. AR29 remains open. Falkenburg film timings, Budapest pagination and earlier source-access issues remain unresolved. Check the wording of a51’s “journey home” against the upper scenes of the Strozzi Adoration and t8 before any factual revision.
+
+Next light edit in three groups, approximately 27,096 words. Take t12, a171, a172, a173 together, then a14, a23, a25, a24, then a22, a26, a27. Continue to defer expansion.
 
 ## AR29-D · Light stylistic edit · Early Italian route · 29 December 2026
 
