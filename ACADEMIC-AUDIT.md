@@ -276,3 +276,63 @@ Week 5 checked against the scanned Warwick extract, printed page 111, chapter 13
 - [r7Pace · museocivico.comune.siena.it](https://museocivico.comune.siena.it/sale/sala-della-pace)
 - [r8OrsanBent · florenceasitwas.wlu.edu](https://florenceasitwas.wlu.edu/art/orsanmichele-tabernacle)
 
+
+## 151–175 · Artist connections · 29 December 2026
+
+The preselected connections are in claim order. The first fifteen cover the ordinary series and the remaining ten target statements about training, family and reported traditions. A source reporting a tradition can establish that the tradition exists. It cannot demonstrate that a lesson took place.
+
+| ID | Set | Page and connection | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+151|G|[tie.a25.a27](https://paullenz.github.io/art/#connections/a25)|Ghirlandaio agreement sets 6, 8 and 10 florins|ecApp PDF 161|Supported
+152|G|[tie.a43.a67](https://paullenz.github.io/art/#connections/a43)|Lucas and Dürer exchanged prints|lucThyssen Antwerp, 1521|Supported
+153|G|[tie.a137.a135](https://paullenz.github.io/art/#connections/a137)|Burgkmair apprenticed about 1489–90|cat137_0 Colmar|Supported
+154|G|[tie.a140.a44](https://paullenz.github.io/art/#connections/a140)|Hans the Younger at right|holBook Berlin description|Supported
+155|G|[tie.a141.a44](https://paullenz.github.io/art/#connections/a141)|Brothers arrived in Basel in 1515|cat141_1 opening chronology|Supported
+156|G|[tie.a4.a5](https://paullenz.github.io/art/#connections/a4)|Ambrogio probably the younger brother|4.0 opening|Supported
+157|G|[tie.a80.a79](https://paullenz.github.io/art/#connections/a80)|Giovanni assisted Nicola on the Siena pulpit|r9SienaState 1265 contract overview|Supported
+158|G|[tie.a27.a31](https://paullenz.github.io/art/#connections/a27)|Michelangelo supplied designs for Lazarus|lazarus introductory account|Supported
+159|G|[tie.a7.a8](https://paullenz.github.io/art/#connections/a7)|Battista also named among dome supervisors|q7beans 16 April 1420, personnel|Supported
+160|G|[tie.a8.a15](https://paullenz.github.io/art/#connections/a8)|Uccello assisted Ghiberti probably 1412–16|edPaolo introductory biography, n. 1|Supported
+161|G|[tie.a43.a18](https://paullenz.github.io/art/#connections/a43)|Bellini offered payment in person according to Dürer|vDurer Giambellin letter|Supported
+162|G|[tie.a144.a47](https://paullenz.github.io/art/#connections/a144)|Daret lived in Campin household from 1418|cat144_0 biography|Supported
+163|G|[tie.a45.a17](https://paullenz.github.io/art/#connections/a45)|Filippo Lippi taught Botticelli|17.0 early career|Supported
+164|G|[tie.a173.a172](https://paullenz.github.io/art/#connections/a173)|Luca’s testament specifically claims instruction of Andrea|cat173_1 document 14, PDF 42, docuit artem. Documentary wording distinct from 018|Supported
+165|G|[tie.a169.a42](https://paullenz.github.io/art/#connections/a169)|Verhulst was Bruegel’s mother-in-law|cat169_0 biography|Supported
+166|T|[tie.a30.a33](https://paullenz.github.io/art/#connections/a30)|Short Titian pupilship presented as tradition|robe opening biography|Supported at stated scope
+167|T|[tie.a0.a2](https://paullenz.github.io/art/#connections/a0)|Uffizi calls Giotto a pupil of Cimabue|0.2 final paragraph. Checks wording only|Supported at stated scope
+168|T|[tie.a148.a44](https://paullenz.github.io/art/#connections/a148)|Master Lucas named in Van Mander as reported by Saltmarsh|cat148_4 after n. 40|Supported at stated scope
+169|T|[tie.a55.a45](https://paullenz.github.io/art/#connections/a55)|Milanese report calls Filippino pupil of Botticelli|cat55_0 report c. 1490|Supported at stated scope
+170|T|[tie.a172.a8](https://paullenz.github.io/art/#connections/a172)|Luca recorded as Ghiberti collaborator 1427|cat172_0 first documentary trace|Supported at stated scope
+171|T|[tie.a159.a156](https://paullenz.github.io/art/#connections/a159)|Pedro and Elvira named as parents of Alonso|ber PARES family entry|Supported at stated scope
+172|T|[tie.a150.a146](https://paullenz.github.io/art/#connections/a150)|Levina identified as Simon’s daughter|teer2 Lehman catalogue PDF 132|Supported at stated scope
+173|T|[tie.a147.a149](https://paullenz.github.io/art/#connections/a147)|Payment to Susanna for miniature of the Saviour|cat149_5 diary, Master Gerhardt, one florin|Supported at stated scope
+174|T|[tie.a151.a152](https://paullenz.github.io/art/#connections/a151)|Oliver learnt miniature painting from Hilliard|cat152_1 biography|Supported at stated scope
+175|T|[tie.a16.a18](https://paullenz.github.io/art/#connections/a16)|Bellini and Mantegna were brothers-in-law|70.2 opening comparison|Supported at stated scope
+
+- [ecApp · resources.warburg.sas.ac.uk](https://resources.warburg.sas.ac.uk/pdf/cna750b2242783.pdf#page=161)
+- [lucThyssen · www.museothyssen.org](https://www.museothyssen.org/en/collection/artists/leyden-lucas-van)
+- [cat137_0 · sammlung.staedelmuseum.de](https://sammlung.staedelmuseum.de/en/person/burgkmair-hans)
+- [holBook · artsandculture.google.com](https://artsandculture.google.com/asset/ambrosius-and-hans-the-sons-of-the-artist-0104/CgEJxcllxGC6fA)
+- [cat141_1 · kunstmuseumbasel.ch](https://kunstmuseumbasel.ch/en/exhibitions/2006/hans-holbein-the-younger)
+- [4.0 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/ambrogio-lorenzetti)
+- [r9SienaState · archiviodistatosiena.cultura.gov.it](https://archiviodistatosiena.cultura.gov.it/archivio-notizie/notizia?cHash=960ac033919c3df495182d6088019405&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=253)
+- [lazarus · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/sebastiano-del-piombo-incorporating-designs-by-michelangelo-the-raising-of-lazarus)
+- [q7beans · duomo.mpiwg-berlin.mpg.de](https://duomo.mpiwg-berlin.mpg.de/ENG/HTML/S011/C064/T001/TBLOCK00.HTM)
+- [edPaolo · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2003/paolo-uccello)
+- [vDurer · www.gutenberg.org](https://www.gutenberg.org/cache/epub/3226/pg3226.html)
+- [cat144_0 · www.museothyssen.org](https://www.museothyssen.org/en/collection/artists/daret-jacques)
+- [17.0 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/sandro-botticelli)
+- [cat173_1 · upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/f/f7/Luca_della_Robbia_%28IA_lucadellarobbia00marq_0%29.pdf#page=42)
+- [cat169_0 · space.artmuseum.indiana.edu](https://space.artmuseum.indiana.edu/artists/44)
+- [robe · www.scuolagrandesanrocco.org](https://www.scuolagrandesanrocco.org/en/tintoretto/)
+- [0.2 · www.uffizi.it](https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-and-prophets-santa-trinita-maesta)
+- [cat148_4 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady)
+- [cat55_0 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/filippino-lippi)
+- [cat172_0 · www.treccani.it](https://www.treccani.it/enciclopedia/luca-della-robbia_%28Dizionario-Biografico%29/)
+- [ber · pares.cultura.gob.es](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/64389)
+- [teer2 · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/The_Robert_Lehman_Collection_Vol_4_Illuminations.pdf#page=132)
+- [cat149_5 · www.gutenberg.org](https://www.gutenberg.org/cache/epub/3226/pg3226-images.html)
+- [cat152_1 · www.npg.org.uk](https://www.npg.org.uk/collections/search/person/mp03361/isaac-oliver?role=art)
+- [70.2 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/giovanni-bellini-the-agony-in-the-garden)
+
+Access note · PARES and the Lehman catalogue checked in indexed extracts. The latter places the daughter reference at PDF 132. The testament begins on PDF 41 and continues on 42. Add both precise locators to the connection notes.
