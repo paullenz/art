@@ -1,6 +1,11 @@
-## ACTIVE · BIG29 · 29 December 2026 · manual-20261229T230143Z
+## BIG29 · Package 2 complete · 29 December 2026 · released · manual-20261229T230143Z
 
-Started 2026-12-29T23:01:43Z UTC from expected main head c473ea5 after the released Package 1 handover. This run takes the next connected package: Antonio Rossellino’s Chellini bust, followed by the family/workshop distinction and the Andrea della Robbia / Innocenti tondo route if the first checkpoint is secure. Preserve source-only treatment unless a fresh rights decision supports an image. Distinguish documented family connection, workshop attribution, sitter identification and inference. Save a tested checkpoint before release and record exact continuation.
+The second connected BIG29 package is complete. It adds Antonio Rossellino as a standalone, source-backed biography with 2,289 original chapter words, centred on the signed and dated Bust of Giovanni Chellini and compared with the Met Madonna and Child with Angels, the National Gallery Young Saint John the Baptist and the NGA Madonna and Child. The account keeps the Rossellino family, Bernardo’s workshop and Antonio’s authorship at distinct levels of confidence.
+
+- **Evidence and works.** The V&A inscription supplies the unusually secure sitter, maker and 1456 date; the Met records a long-accepted but historically reconstructed attribution for the Madonna relief; the NGA provides the later devotional comparisons; the Met chronology supplies the Cardinal of Portugal tomb as a development marker. The life-mask explanation remains a technical possibility, not a documented studio transcript.
+- **Rights.** Four new object records are source-only. No local image or reproduction permission was added. NGA open-access availability is recorded as an evidence route, not silently treated as a local publication licence.
+- **Verification.** The new script is included in the main build, which completed successfully. After propagation, the live search index loaded 741 results and exposed the new Antonio artist record and all four work records; no page-load error was observed. The four changed works remain source-only, so the embedded image count is unchanged at 343.
+- **Counts and continuation.** The established 1250–1600 reading total is now 422,365 (420,076 after Package 1 plus 2,289 net words). Continue BIG29 with the Andrea della Robbia / Innocenti roundels and the Met workshop tondo, preserving the family-business and authorship distinction. Six AR29 source-access restrictions remain open.
 
 ## BIG29 · Package 1 complete · 29 December 2026 · released · manual-20261229T224613Z
 
