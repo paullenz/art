@@ -666,7 +666,7 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 362|G|[course/12](https://paullenz.github.io/art/#course/12)|Visible to passers-by|bronze courtyard|Supported
 363|G|[course/12](https://paullenz.github.io/art/#course/12)|Inscription anticipates viewer’s death|trinitySite skeleton text|Supported
 364|T|[course/12](https://paullenz.github.io/art/#course/12)|Fresco covered 1570|trinitySite Vasari|Supported
-365|T|[course/12](https://paullenz.github.io/art/#course/12)|Skeleton recovered 1952|trinitySite restoration|Supported
+365|T|[course/12](https://paullenz.github.io/art/#course/12)|Skeleton recovered 1952|trinitySite restoration, compare r9TrinityRepair below|Qualified. Church groups recovery with reinstallation. Baratta separates discovery in 1951 from return in 1952
 366|G|[course/13](https://paullenz.github.io/art/#course/13)|Earlier ears uncovered|lamb fig.1|Supported
 367|G|[course/13](https://paullenz.github.io/art/#course/13)|Later face initially retained|lamb fig.1 comparison|Supported
 368|G|[course/13](https://paullenz.github.io/art/#course/13)|Four ears visible|lamb fig.1 caption and previous paragraph|Supported
@@ -688,4 +688,52 @@ Six groups of 25, each with 15 general and ten targeted checks. Of these 150 ori
 - [lamb · kikirpa.be](https://www.kikirpa.be/files/Pers/Dossier-Het-Lam-Gods/2020.07.29-Lamb-of-God-Chemical-Imaging.pdf#page=1)
 - [londonRoom · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait)
 - [campbell · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait)
+
+
+## 376–400 · Historical essays and technical evidence · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+376|G|[t11](https://paullenz.github.io/art/#t11)|Camilla Capponi sponsored altar|trinitySite Vasari paragraph|Supported
+377|G|[t11](https://paullenz.github.io/art/#t11)|Upper mural moved to inner façade|r9TrinityItalian restoration|Supported
+378|G|[t11](https://paullenz.github.io/art/#t11)|Upper section rediscovered in 1861|r9TrinityRepair Bianchi paragraph|Supported
+379|T|[t11](https://paullenz.github.io/art/#t11)|English text gives eighteenth century|trinitySite restoration, wording only|Supported
+380|T|[t11](https://paullenz.github.io/art/#t11)|Tintori identified plaster workdays|r9TrinityRepair discussion of 27 days|Supported
+381|G|[t18](https://paullenz.github.io/art/#t18)|Gentile painted Procession|bell cat. 567|Supported
+382|G|[t18](https://paullenz.github.io/art/#t18)|Dated 1496|proc251 image caption|Supported
+383|G|[t18](https://paullenz.github.io/art/#t18)|Scuola di San Giovanni Evangelista paid for it|proc251 patronage|Supported
+384|T|[t18](https://paullenz.github.io/art/#t18)|San Giobbe dated between 1478 and late 1480s|san disputed chronology|Supported
+385|T|[t18](https://paullenz.github.io/art/#t18)|Mézières gave relic in 1369|relic cycle history|Supported
+386|G|[t20](https://paullenz.github.io/art/#t20)|De Viguerie paper in 2010|lookb40 publication date|Supported
+387|G|[t20](https://paullenz.github.io/art/#t20)|Seven Louvre paintings|lookb41 research summary|Supported
+388|G|[t20](https://paullenz.github.io/art/#t20)|Earlier London design found in 2005|looka70 discovery|Supported
+389|T|[t20](https://paullenz.github.io/art/#t20)|Study examined nine faces|lookb41 face count|Supported
+390|T|[t20](https://paullenz.github.io/art/#t20)|Zinc map revealed angel and child|looka70 macro XRF caption|Supported
+391|G|[t24](https://paullenz.github.io/art/#t24)|Clement allied against imperial power|renq6_1 timeline 1527|Supported
+392|G|[t24](https://paullenz.github.io/art/#t24)|Attack on 6 May 1527|sack assault|Supported
+393|G|[t24](https://paullenz.github.io/art/#t24)|Duke of Bourbon led attack|sack assault|Supported
+394|T|[t24](https://paullenz.github.io/art/#t24)|Bourbon killed during attack|sack white cloak, shooter left open|Supported
+395|T|[t24](https://paullenz.github.io/art/#t24)|Clement escaped to fortress|guard paragraph on 42 guards|Supported
+396|G|[t28](https://paullenz.github.io/art/#t28)|Trent assigns teaching to bishops|council25 opening|Supported
+397|G|[t28](https://paullenz.github.io/art/#t28)|Pictures can instruct|council25 histories of Redemption|Supported
+398|G|[t28](https://paullenz.github.io/art/#t28)|Veronese questioned in Venice|v26Kap PDF p.4|Supported
+399|T|[t28](https://paullenz.github.io/art/#t28)|Hearing 18 July 1573|v26Kap PDF p.4|Supported
+400|T|[t28](https://paullenz.github.io/art/#t28)|Painter reported Magdalene for dog proposal|v26Kap PDF p.13, mediated testimony|Supported
+
+
+- [trinitySite · smn.it](https://www.smn.it/en/artworks/masaccios-holy-trinity/)
+- [r9TrinityItalian · smn.it](https://www.smn.it/it/opere/la-trinita-del-masaccio/)
+- [r9TrinityRepair · finestresullarte.info](https://www.finestresullarte.info/en/works-and-artists/a-new-painting-masaccio-s-trinity)
+- [bell · gallerieaccademia.it](https://www.gallerieaccademia.it/opera/processione-in-piazza-san-marco/)
+- [san · gallerieaccademia.it](https://www.gallerieaccademia.it/opera/madonna-col-bambino-in-trono-angeli-musicanti-e-i-santi-francesco-giovanni-battista-giobbe-domenico-sebastiano-e-ludovico-da-tolosa-pala-di-san-giobbe/)
+- [proc251 · smarthistory.org](https://smarthistory.org/renaissance-patrons/)
+- [relic · gallerieaccademia.it](https://www.gallerieaccademia.it/opera/miracolo-della-reliquia-della-croce-al-ponte-di-rialto/)
+- [lookb40 · onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1002/anie.201001116)
+- [lookb41 · sciencedaily.com](https://www.sciencedaily.com/releases/2010/07/100715090917.htm)
+- [looka70 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/exhibitions/past/leonardo-experience-a-masterpiece/unlocking-leonardo)
+- [renq6_1 · metmuseum.org](https://www.metmuseum.org/ko/toah/ht/08/eusts)
+- [sack · smarthistory.org](https://smarthistory.org/sack-of-rome/)
+- [guard · vatican.va](https://www.vatican.va/content/benedict-xvi/en/homilies/2006/documents/hf_ben-xvi_hom_20060506_swiss-guard.html)
+- [council25 · history.hanover.edu](https://history.hanover.edu/texts/trent/CT25IM.html)
+- [v26Kap · warwick.ac.uk](https://warwick.ac.uk/fac/arts/ren/jhu/summerschool2019/reading/day_2-paul_kaplan_veronese_and_the_inquisition._the_geopolitcal_context.pdf)
 
