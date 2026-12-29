@@ -173,4 +173,35 @@
  revise("a7","a11",{"type":"Arches in use","text":"Compare Brunelleschi’s Foundling Hospital arcade with the painted arches of Angelico’s San Marco Annunciation. Similar forms alone cannot establish a shared patron."})
  revise("a12","a21",{"type":"Two court records","text":"Philip the Good’s employment of Jan and Philip the Handsome’s order from Bosch belong to different generations of Burgundian patronage."})
  revise("a83","a51",{"type":"Courtly crowds","text":"Locate the duke at his New Year feast and the first king arriving before the child. What makes a high-ranking person recognisable among so many richly dressed companions?","pics":["83_2","51_1"]})
+ Object.assign(library.sources,{
+  "edAnna": [
+    "Stadt Regensburg · Bei uns 219, September 2020, p. 16, the purchases with Anna",
+    "https://www.regensburg.de/sixcms/media.php/464/bei-uns-219-September-2020.pdf#page=16"
+  ]
+})
+ insert('a56','An employer with a fifty-year memory',[
+  'The family in Cortona complicates any attempt to trace Luca’s education to a single master elsewhere. According to the Dizionario Biografico, his father Gilio and successive generations before him had practised painting there. Luca was the only child of Gilio and Bartolomea. Even the modest processional banners that occupied some of his early working years belong in an account of how a local trade sustained a family.',
+  'Luca and Gallizia Carnesecchi had four children. We know more about his obligations to his neighbours than about how the household fitted around his absences. Between 1480 and 1523 he served twelve times as one of Cortona’s priors. A list of distant commissions makes him seem perpetually on the road. The elections give us a reason to keep looking for him at home.',
+  '^r8SigLife'
+ ])
+ insert('a67','A borrower with a very particular interest',[
+  'There is a gap in that account of his education. The sequence of lessons with Hugo and then Cornelis comes down through Van Mander, as the Thyssen biography explains. Even if we accept both names, who taught Lucas to cut a copper plate? A painter could show him how to distribute figures along a road. How hard to push the burin as the road narrows to a hairline is a different lesson. The surviving impressions show how early he had learnt it. They leave the teacher unnamed.',
+  '^lucThyssen'
+ ])
+ insert('a141','Letters on a necklace',[
+  'How much can a family portrait tell us about a workshop? The Kunstmuseum Basel places both sons in their father’s Augsburg workshop for their first instruction. Hans Reinhardt, writing about Ambrosius in the Neue Deutsche Biographie, treats that training as probable. The drawing establishes the father’s scrutiny of his sons. It tells us little about what they saw him do.',
+  'A better indication of how early Ambrosius could work for someone outside the family comes from Lake Constance. Reinhardt accepts a Madonna dated 1514 for Johannes von Botzheim, a canon of Constance Cathedral. The patron’s name puts a churchman in the story before the Basel printers enter it.',
+  '^cat141_1','^cat141_0'
+ ])
+ library.chapters.a138.refs.push('edAnna')
+ insert('a138','A view with an address',[
+  'One person disappears when we use the house as a measure of the painter’s earnings. The city of Regensburg names his wife Anna as a joint buyer in 1513 and distinguishes a dwelling in the Bachgasse from a garden house on the western outskirts. Both purchases belong to the history of the couple. To calculate how much Albrecht could afford to risk on a print we would first need to know what each brought to the transaction and how much of their wealth remained available in cash.',
+  '^edAnna'
+ ])
+ revise("a67","a42",{"type":"Delay","text":"How does a stretch of pale hide or yellow wheat slow the search for people at work?"})
+ revise("a128","a127",{"type":"Who directed the workshop?","text":"Compare the Met’s degree of confidence about the weaving of the Last Supper with the alternatives it gives for the Crucifixion. Does identifying the designer settle either question?"})
+ revise("a43","a67",{"type":"An exchange in Antwerp","text":"Lucas and Dürer met after both these engravings were made. The record of their exchange does not identify these sheets as the gifts."})
+ revise("a44","a43",{"type":"Two ways of cutting a line","text":"Follow the lines inside a skeleton’s chest and across a living torso. What must be cut away to leave a white rib or a dark shadow?"})
+ revise("a138","a137",{"type":"Architecture and authority","text":"Judge the distance to the next opening in each building. How much of the route does the figure in front allow you to see?"})
+ revise("a143","a137",{"type":"Designer and block cutter","text":"Compare The Three Christian Heroines with Lovers Surprised by Death. What distinguishes the hands of a designer and a cutter when both names belong to both sheets?"})
 })()
