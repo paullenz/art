@@ -95,7 +95,7 @@ Look at the selection of stories. John the Evangelist, Peter and Andrew and the 
 ^study13_81_0
 #A name that arrived by argument
 There is a reason to keep the confident chapel label beside the more cautious language of a biographical dictionary. The entry in the Dizionario Biografico degli Italiani specifically credits Ferdinando Bologna with proposing the Brancaccio frescoes for Cavallini in 1969. It places that proposal among a number of attempts to recover the painter’s work in Naples. A visitor can read a name and a date together so often that they begin to look like a signature.
-Try making the argument from Rome. Choose one apostle in the Last Judgement at Santa Cecilia and follow the way a cheekbone takes the light before the face turns into shadow. Then look for an equivalent turn in Naples. A resemblance might identify an artist. It might equally show that somebody had watched a distinguished visitor work and understood the lesson. In the second case we would have lost a little of the painter’s personal output and recovered something of the reason it mattered to have him in the city.
+The argument can be made from Rome. Choose one apostle in the Last Judgement at Santa Cecilia and follow the way a cheekbone takes the light before the face turns into shadow. Then look for an equivalent turn in Naples. A resemblance might identify an artist. It might equally show that somebody had watched a distinguished visitor work and understood the lesson. In the second case we would have lost a little of the painter’s personal output and recovered something of the reason it mattered to have him in the city.
 ^study13_81_1`)
 extend(82,{
   "study13_82_0": [

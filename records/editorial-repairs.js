@@ -31,7 +31,7 @@
   ]
 })
  pair("a0",29,"Study the arch at the foot of the throne in the ","0_9/0_1","At Santa Trinita Cimabue opens up the very place where the Louvre throne presents a solid front. Under the seat there is room for four men with scrolls. At either end a prophet turns his head up towards the child.",["0.2"])
- pair("a2",23,"Imagine the first time a junior assistant was al","2_10/1_6","Look at the lowest pair of angels in Duccio’s Rucellai Madonna. Their knees find no purchase in the gold. Giotto brings his two flower bearers down on to the same strip of ground and lets us measure the rise of the steps against their bodies.",["1.2","r7Ognissanti"])
+ pair("a2",23,"Imagine the first time a junior assistant was al","2_10/1_6","The lowest pair of angels in Duccio’s Rucellai Madonna provides a useful comparison. Their knees find no purchase in the gold. Giotto brings his two flower bearers down on to the same strip of ground and lets us measure the rise of the steps against their bodies.",["1.2","r7Ognissanti"])
  pair("a3",52,"There is still room to argue, as many scholars h","3_1/11_1","In Simone and Lippo’s painting the angel’s greeting crosses the gold towards a woman drawing back. At San Marco Fra Angelico makes you look across a column to discover Mary returning Gabriel’s gesture of crossed arms.",["comm8_p3","sanMarcoStairs"])
  pair("a4",25,"In the Annunciation of 1344 the pavement seems t","4_5/3_1","The two Sienese Annunciations had quite different audiences. Simone and Lippo painted for a cathedral altar. Ambrogio made his for the city’s tax office, the Gabella. Where Gabriel’s words span the gap in the cathedral picture, a slender column now stands on the axis of the floor.",["edAnn","3.3"])
  pair("a7",25,"The competition panel gives an unusually close v","7_4/8_8","Find the donkey in each relief. Brunelleschi stretches its back below the altar. With a servant at either end, it fills the bottom lobe. Ghiberti packs all three to one side of a sloping ridge.",["edBronze"])
@@ -395,11 +395,11 @@
   for(const line of lines)if(line.startsWith('^')&&!ch.refs.includes(line.slice(1)))ch.refs.push(line.slice(1))
  }
  insertAt(cenni,'^cen','^cimContract',
-  'In the apse of Pisa Cathedral the difficulty is almost reversed. There is a figure of Saint John the Evangelist to look at and there are payments to Cenni for the mosaic. From the pavement John’s face has to make sense beside the figure of Christ. The records narrow the distance between an artist’s name and a surviving figure. They cannot guide the eye to the last piece of glass he set himself.',
+  'In the apse of Pisa Cathedral the difficulty is almost reversed. Saint John the Evangelist survives beside payments to Cenni for the mosaic. From the pavement John’s face has to make sense beside the figure of Christ. The records narrow the distance between an artist’s name and a surviving figure. They cannot guide the eye to the last piece of glass he set himself.',
   '^cimRecords')
  insertAt(cenni,'^0.0','^cimRecords')
  insertAt(cenni,'#The painter at the choir screen','^r7Dante',
-  'The Uffizi calls Giotto Cimabue’s pupil. The National Gallery glossary presents the relationship as a tradition. The difference is worth keeping in mind when comparing the two great Madonnas. Both painters let us look through the furniture. In Cimabue’s picture the openings give four men room beneath the Virgin. In Giotto’s, two bearded faces appear through the sides of the throne, almost level with the child’s face. Follow the slender shafts that cut across their halos. How much of that change would require access to a master’s drawings? A visitor to a church could have seen what a painted opening made possible.',
+  'The Uffizi calls Giotto Cimabue’s pupil. The National Gallery glossary presents the relationship as a tradition. The difference is worth keeping in mind when comparing the two great Madonnas. Both painters let us look through the furniture. In Cimabue’s picture the openings give four men room beneath the Virgin. In Giotto’s, two bearded faces appear through the sides of the throne, almost level with the child’s face. The slender shafts cut across their halos. How much of that change would require access to a master’s drawings? A visitor to a church could have seen what a painted opening made possible.',
   '^0.2','^cimTeacher','^r7Ognissanti','~0_1/2_10')
  insertAt(giottoLife,'#Ciuta’s side of the business','^giottoLife','^26.0')
  insertAt(giottoLife,'^gio','^giottoLife')
@@ -411,9 +411,9 @@
  cross.refs.push('edCroce','croceTreatment','edDep')
  cross.lines.splice(floor+3,0,
   '^edCroce',
-  'Look at John on the right end of the cross in the church’s detail. The red of his mantle is interrupted by patches of a quieter colour. About sixty per cent of the paint on the cross was lost. Umberto Baldini’s method, called astrazione cromatica, used strokes of colour related to the surviving paint around a loss. From the floor the eye can carry the red across the gap. Close up, the strokes stop well short of inventing the path of a fold through it. A garment can become legible again while the drawing of it remains lost.',
+  'John at the right end of the cross, in the church’s detail, The red of his mantle is interrupted by patches of a quieter colour. About sixty per cent of the paint on the cross was lost. Umberto Baldini’s method, called astrazione cromatica, used strokes of colour related to the surviving paint around a loss. From the floor the eye can carry the red across the gap. Close up, the strokes stop well short of inventing the path of a fold through it. A garment can become legible again while the drawing of it remains lost.',
   '^croceTreatment',
   '~0_4/5_4',
-  'In the earlier photograph Christ’s fingertips almost touch the little compartments occupied by Mary and John. John rests his head in his hand. What looks at first like another hand against his cheek belongs to Christ, separated from him by the narrow gold border. Now find the bare beam in Pietro Lorenzetti’s Deposition at Assisi. Below it on the left a mourner bends to press a face against the hand hanging down. A small interval that the Florentine painter kept open has closed.',
+  'In the earlier photograph Christ’s fingertips almost touch the little compartments occupied by Mary and John. John rests his head in his hand. What looks at first like another hand against his cheek belongs to Christ, separated from him by the narrow gold border. The bare beam in Pietro Lorenzetti’s Deposition at Assisi offers a comparison. Below it on the left a mourner bends to press a face against the hand hanging down. A small interval that the Florentine painter kept open has closed.',
   '^edDep')
 })()
