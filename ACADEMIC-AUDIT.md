@@ -1202,3 +1202,21 @@ The patch applied cleanly at 37441ed. Shared readings and Year One staged at 3f9
 | study-a19 | 7 | 31 |
 
 Linked biography bibliographies also inherit references. These figures measure placement only. The current reading total for 1250–1600 is 424,622 words, excluding the teaching additions. The original audit and its outcomes remain unchanged.
+
+
+## 29 December 2026 · Northern and spatial reading routes · AR29-D
+
+The voice pass continues outside the original 500-claim sample. The focus is the reader’s experience of connected chapters. The edited propositions are drawn from existing readings and their cited records; source placement and inherited bibliography IDs are unchanged. These are not new source verdicts.
+
+| Route | Editorial decision and evidence boundary |
+| --- | --- |
+| [Northern Renaissance](https://paullenz.github.io/art/#t58) | Move from panels to printed sheets, tapestries and portable likenesses through the circumstances of making, transport and viewing. Retain the qualified reconstruction of the Pavia tapestry sequence and the distinct records of patronage and workshop movement; similarity of surfaces is not evidence of direct influence. |
+| [Jan van Eyck](https://paullenz.github.io/art/#a12) | Margareta’s dress, the inscribed frame and van der Paele’s spectacles give the eye something to examine before the next piece of evidence. Keep the inscription distinct from the reconstructed early stages of the Ghent panel and Martens’s radiographic explanation of the lower frame. Preserve the house-record uncertainties and the distinction between documentary and possible workshop relationships. |
+| [Rogier van der Weyden](https://paullenz.github.io/art/#a13) | Keep the families, dated records, commission and lost Justice pictures in view. The revised head in the Descent provides a specific example of the painter’s decisions rather than repeatedly directing attention to the same painting. Retain the boundary between observation and the workshop inference. |
+| [Oil, light and reflection](https://paullenz.github.io/art/#t14) | Concentrate on the hair, metal, mirror and glazing. Keep Billinge and Campbell’s account of infrared examination, distinguishing no detected drawing from proof that drawing never existed. |
+| [Linear perspective](https://paullenz.github.io/art/#t11) | Keep Manetti’s retrospective account of Brunelleschi’s experiment separate from Alberti’s described procedure. Keep the construction, ruler exercise and physical relief comparison. Concentrate on why matching architectural lines matters rather than giving repeated directions. |
+| [Foreshortening](https://paullenz.github.io/art/#t17) | Retain the disc-distance calculation and the limits of calculating corrections to Mantegna’s figure without a specified viewpoint. The shoe exercise stays, along with Uccello’s fallen man and the occlusion in the Mantua ceiling. |
+
+The two packages contain 127 changed paragraphs. Their 9,321 original words became 6,432. The whole six-chapter diagnostic (241 prose paragraphs) fell from 47 question marks to 8; openings using the same screening list as above fell from 39 to 10. The remaining questions are not a defect to eliminate. The 124 citation placements, 117 bibliography counts and 18 comparison markers remained intact. The local browser and the public asset comparison passed as recorded in both plans. **Published and verified.** All 13 changed public runtime assets matched before activation; public index matched the local candidate at 14:07:26 UTC. A direct browser connection was blocked (ERR_EMPTY_RESPONSE); Chromium using the configured network proxy then passed both 320 and 1280 px checks on the public release with exact revision, citation, chapter array and route checks. Reading total 421,733 (424,622 − 2,889). Unchanged inventory: 107 artists, 361 views (343 embedded, 18 source-only), 277 guided studies, 175 connections. No acquisition or image changes.
+
+Next language route: t19, a61, a18, Bellini pairs and study-a16. Preserve differences in literary voice; the domestic material need not read like a technical manual, and the numbered album records need not read like a conversation. No change to the historical claim register, rights audit or authorship. The unresolved prior film timings, pagination and access issues are unchanged.
