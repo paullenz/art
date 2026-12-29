@@ -1,14 +1,18 @@
 # The History of Looking\n
 
-## ACTIVE · AR29 package 1 · manual run 29 December 2026, 18:34 UTC
+## AR29 · Package 1 complete · Package 2 next · 29 December 2026
 
-Base c4b1e24. Reviewing Weeks 7–12 and 16 with linked Weeks 13–15 and synthetic marking. Skip concurrent development until release.
+Manual run from c4b1e24, claim eec282f released here. [Approved ten packages](ACADEMIC-PACKAGES.md) · [staged teaching](https://github.com/paullenz/art/commit/ebd683658d9620d710f32ee0dc7334b6a04b0456) · [published revision](https://github.com/paullenz/art/commit/88838a0c24174d93056f9ce781dfce61347f51c6) · [evidence and marks](ACADEMIC-AUDIT.md).
+
+Weeks 7–12 and 16 revised. Checked the progression through 13–15. Week 12 tests who can reach each viewpoint. Week 16 now links to distinct evidence on both routes and separates documentary independence from the number of websites consulted. Four full scripts across the two tasks passed preview and export. The fictional comparison went from 59 to 69 and the commentary from 60 to 68. The same system wrote and assessed the work. No new register candidate. All reading arrays unchanged at 415,107 words. No change to rights, schedules or the original 500-claim sample.
+
+**Next free run · Package 2.** Start at Week 17 and work through the remaining three portfolio assignments. Test the 2,500-word Week 21 Bosch essay through Gibson and Silva Maroto, the single-work Week 23 visual analysis and a full 5,000-word Week 24 independent project carried from the original notebook stages. Use only labelled synthetic scripts, include borderline cases, repeat judgements and record differences. Verify the six portfolio weights and separate final. The 26 timed images and simulated expiry have already passed mechanical tests. These do not substitute for judging an actual answer. Continue to package 3 after verification. Maintain the register throughout and keep expansion deferred.
 
 ## Standing practice · Research findings · 29 December 2026
 
 Maintain the [research findings register](RESEARCH-FINDINGS.md) in every substantive review. Check for existing entries before adding a lead. Record the evidence, alternative explanation, prior scholarship, novelty assessment and next check. Update the same entry as evidence changes. Routine internal corrections stay in the [academic audit](ACADEMIC-AUDIT.md). A package may yield no new finding.
 
-[Approved ten-package sequence](ACADEMIC-PACKAGES.md) governs AR29 from 29 December. Follow the latest handover and continue at the first unfinished package. Keep BIG29 and expansion deferred until the final review.
+[Approved ten-package sequence](ACADEMIC-PACKAGES.md) governs AR29 from 29 December. Follow the latest dated handover and continue at the first unfinished package. Keep BIG29 and expansion deferred until the final review.
 
 ## AR29 · Year One and documentary checks · 29 December 2026
 

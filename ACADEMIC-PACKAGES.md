@@ -2,7 +2,9 @@
 
 29 December 2026 · [Course plan](COURSE-PLAN.md) · [Catalogue plan](CATALOGUE-PLAN.md) · [Research findings](RESEARCH-FINDINGS.md)
 
-Approved 29 December 2026. Follow this sequence in manual and scheduled runs, checking both plans for the latest checkpoint and active claim. Aim for 30–45 minutes of productive work per substantial package where feasible. Use evidence and tested improvements to judge completion. The first package develops its next assignment. Stay within Western Europe, 1250–1600. Use large connected groups and save tested work progressively. A package may span runs. Where evidence is inaccessible, leave a precise lead and continue the accessible work.
+Approved 29 December 2026. Follow this sequence in manual and scheduled runs, checking both plans for the latest checkpoint and active claim. Aim for 30–45 minutes of productive work per substantial package where feasible. Use evidence and tested improvements to judge completion. Stay within Western Europe, 1250–1600. Use large connected groups and save tested work progressively. A package may span runs. Where evidence is inaccessible, leave a precise lead and continue the accessible work.
+
+**Progress · 29 December 2026.** [Package 1 published](https://github.com/paullenz/art/commit/88838a0c24174d93056f9ce781dfce61347f51c6). Package 2 is next. For current claims and exceptions, consult both plans.
 
 ## 1 · From looking to using a document
 

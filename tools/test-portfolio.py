@@ -101,8 +101,42 @@ def check(browser, width):
     print(width,'24 weeks, 6 portfolios, 5 project stages, export, timed handover and separate final passed')
     page.close()
 
+def check_timed_pool(browser):
+    # Simulate expiry in a fresh page, leaving the early-finish test separate.
+    p=browser.new_page(viewport={'width':390,'height':844})
+    p.route('**/*',serve)
+    p.set_default_timeout(8000)
+    p.goto(base+'#course/23')
+    ids=Path('research/assessment.js').read_text().split("const pool='")[1].split("'")[0].split()
+    assert ids and len(ids)==len(set(ids))
+    failures=p.evaluate("""async ids=>{
+     let result=[]
+     for(const k of ids){
+       const path=W[k].path||k+".webp"
+       const img=new Image()
+       img.src=path
+       try{await img.decode()}catch(e){result.push(k)}
+       if(!img.naturalWidth||!img.naturalHeight)result.push(k)
+     }
+     return result
+    }""",ids)
+    print(len(ids),'images checked',failures,flush=True)
+    assert not failures
+    p.evaluate('Math.random=()=>0')
+    p.locator('#paperBody button').first.click()
+    p.locator('#paperBody .paperControls button').first.click()
+    p.locator('#paperBody textarea').fill('Saved before the time limit')
+    p.evaluate('''()=>{const now=Date.now();Date.now=()=>now+5401000}''')
+    p.locator('.transfer').wait_for()
+    assert p.locator('#paperBody textarea').get_attribute('readonly') is not None
+    assert 'Saved before the time limit' in p.locator('#paperBody textarea').input_value()
+    assert '90 minutes' in p.locator('#paperBody textarea').input_value()
+    print('90 minute clock simulated. Answer locked and retained.',flush=True)
+    p.close()
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM'))
     for width in (320,1280):
         check(browser,width)
+    check_timed_pool(browser)
     browser.close()
