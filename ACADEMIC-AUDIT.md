@@ -96,3 +96,47 @@ Pages in reading order are [Brunelleschi](https://paullenz.github.io/art/#a7), [
 - [o4 · Met, Seated Bishop](https://www.metmuseum.org/art/collection/search/470315)
 
 **Checkpoint** · 24 supported, one unverified. The catalogue discusses the lost frames through colour traces at the edges. That evidence cannot date the replacement. Narrow 47_1 accordingly at publication. No claim of independent review. The three general checks per object cover date, material and inventory identification. The targeted checks address interpretation, attribution, alteration or measurements.
+
+## 051–075 · Italian biographies and timelines · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+051|G|[a0](https://paullenz.github.io/art/#a0)|Florentine painter recorded in Rome in 1272|b0 first paragraph|Supported
+052|G|[a0](https://paullenz.github.io/art/#a0)|Pisa cathedral mosaic in 1301|b0 first paragraph|Supported
+053|G|[a0](https://paullenz.github.io/art/#a0)|Four figures below the throne|c1 description, named figures|Supported
+054|T|[a0](https://paullenz.github.io/art/#a0)|Prophets from the Old Testament|c1 description|Supported as Uffizi interpretation
+055|T|[a0](https://paullenz.github.io/art/#a0)|Santa Trinita around 1290|c1 date and b0 biography|Qualified. Uffizi c. 1290–1300, London c. 1280
+056|G|[a1](https://paullenz.github.io/art/#a1)|Rucellai commission in 1285|b1 first documented panel|Supported
+057|G|[a1](https://paullenz.github.io/art/#a1)|Florentine confraternity as patron|b1 Compagnia dei Laudesi|Supported
+058|G|[a1](https://paullenz.github.io/art/#a1)|Maestà carried to cathedral in 1311|c4 June procession|Supported
+059|T|[a1](https://paullenz.github.io/art/#a1)|Account book cover paid for in 1278|c4 November 1278 and b1 opening|Contradicted. Chests in 1278, book covers in 1279. Same error in timeline and essay counted once
+060|T|[a1](https://paullenz.github.io/art/#a1)|Maestà commission in 1308|c4 9 October 1308|Qualified. Document establishes engagement by then, its precise function is debated
+061|G|[a2](https://paullenz.github.io/art/#a2)|Scrovegni as patron|d0 commission paragraph|Supported
+062|G|[a2](https://paullenz.github.io/art/#a2)|Naples activity late in 1320s|b2 paragraph on 1328|Supported
+063|G|[a2](https://paullenz.github.io/art/#a2)|Death in Florence in 1337|b2 end of biography|Supported
+064|T|[a2](https://paullenz.github.io/art/#a2)|Cathedral works appointment in 1334|c3 construction history and b2 Florence return|Supported for role as master builder and tower design
+065|T|[a2](https://paullenz.github.io/art/#a2)|Ognissanti c. 1310|c2 date and e3 detail|Qualified. WGA c. 1310, Uffizi c. 1300–05
+066|G|[a11](https://paullenz.github.io/art/#a11)|Guido di Pietro from Mugello|b3 early life|Supported
+067|G|[a11](https://paullenz.github.io/art/#a11)|Religious name Fra Giovanni|b3 opening|Supported
+068|G|[a11](https://paullenz.github.io/art/#a11)|San Marco campaign around 1440|b3 1438–43|Supported
+069|T|[a11](https://paullenz.github.io/art/#a11)|Joined convent in 1420s|b3 1418 payment paragraph|Qualified. Entry between 1418 and 1422
+070|T|[a11](https://paullenz.github.io/art/#a11)|Papal work in Rome in 1447|b3 Niccolina, 1447–48|Supported
+071|G|[a14](https://paullenz.github.io/art/#a14)|Florence work with Domenico Veneziano by 1439|b4 Florence|Supported
+072|G|[a14](https://paullenz.github.io/art/#a14)|Misericordia commission in 1445|c5 Compagnia|Supported
+073|G|[a14](https://paullenz.github.io/art/#a14)|Rimini in 1451|c5 signed fresco|Supported
+074|T|[a14](https://paullenz.github.io/art/#a14)|Baptism probably c. 1437–45|b6 object details|Supported as London dating
+075|T|[a14](https://paullenz.github.io/art/#a14)|Arithmetic treatise|c5 Abacus treatise, fractions and algebra|Supported
+
+- [b0 · National Gallery, Cimabue](https://www.nationalgallery.org.uk/artists/cimabue)
+- [c1 · Uffizi, Santa Trinita](https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-and-prophets-santa-trinita-maesta)
+- [b1 · NGA, Duccio](https://www.nga.gov/artists/1249-duccio-di-buoninsegna)
+- [c4 · Ferdinando Bologna, Duccio, DBI 41 (1992)](https://www.treccani.it/enciclopedia/duccio-di-buoninsegna_%28Dizionario-Biografico%29/)
+- [d0 · Padova Urbs Picta, Scrovegni](https://www.padovaurbspicta.org/home-page-2/scrovegni-ed-eremitani/)
+- [b2 · NGA, Giotto](https://www.nga.gov/artists/1342-giotto)
+- [c3 · Opera del Duomo, campanile](https://duomo.firenze.it/en/58/giotto-s-bell-tower)
+- [c2 · Uffizi, Ognissanti](https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-and-saints-ognissanti-maesta)
+- [e3 · Web Gallery of Art, Ognissanti detail](https://www.wga.hu/html_m/g/giotto/z_panel/2panel/44maesta.html)
+- [b3 · Met, Fra Angelico](https://www.metmuseum.org/essays/fra-angelico-guido-di-pietro-ca-1395-1455)
+- [b4 · National Gallery, Piero](https://www.nationalgallery.org.uk/artists/piero-della-francesca)
+- [c5 · University of St Andrews, Piero](https://mathshistory.st-andrews.ac.uk/Biographies/Francesca/)
+- [b6 · National Gallery, Baptism](https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ)
