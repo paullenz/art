@@ -884,3 +884,49 @@ Eight groups of 25, each with 15 general and ten targeted checks. The pages were
 - [henriquesMarriage · eviterbo.fcsh.unl.pt](https://eviterbo.fcsh.unl.pt/wiki/Francisco_Henriques)
 - [cat151_0 · britishartstudies.ac.uk](https://britishartstudies.ac.uk/issues/17/hilliard-and-the-painters-of-1560s-london/)
 - [19.0 · www.nationalgallery.org.uk](https://www.nationalgallery.org.uk/artists/hans-memling)
+
+## 476–500 · Gothic architecture, fresco, court art, bronze and patronage · 29 December 2026
+
+| ID | Set | Page | Baseline claim | Source and locator | Finding |
+|---|---|---|---|---|---|
+476|G|[t0](https://paullenz.github.io/art/#t0)|Suger sponsored the east end at Saint-Denis|23.0 ambulatory, 1140–44|Supported
+477|G|[t0](https://paullenz.github.io/art/#t0)|Chartres fire in 1194|ch451 press dossier PDF p.10|Supported
+478|G|[t0](https://paullenz.github.io/art/#t0)|Shoemakers at Good Samaritan window|char451 no.44, depiction only|Supported
+479|T|[t0](https://paullenz.github.io/art/#t0)|Great reliquary displayed on tribune|par451 guide p.2, la grande châsse|Supported
+480|T|[t0](https://paullenz.github.io/art/#t0)|Reliquary destroyed during Revolution|par451 same entry, fondue|Supported
+481|G|[t4](https://paullenz.github.io/art/#t4)|Rough coat called arriccio|techz00 first layer|Supported
+482|G|[t4](https://paullenz.github.io/art/#t4)|Smooth finishing coat intonaco|techx31 glossary|Supported
+483|G|[t4](https://paullenz.github.io/art/#t4)|A secco applied dry|techx31 second method|Supported
+484|T|[t4](https://paullenz.github.io/art/#t4)|Sinopia names a preparatory drawing|techz00 paragraph after charcoal and ochre|Supported
+485|T|[t4](https://paullenz.github.io/art/#t4)|Giornata denotes a session of fresh plaster|techx31 daily application|Supported
+486|G|[t8](https://paullenz.github.io/art/#t8)|Exterior shows a resting white hart|27.2 exterior of left wing|Supported
+487|G|[t8](https://paullenz.github.io/art/#t8)|Eleven angels inside|27.2 right wing|Supported
+488|G|[t8](https://paullenz.github.io/art/#t8)|Edmund carries an arrow|27.2 left interior|Supported
+489|T|[t8](https://paullenz.github.io/art/#t8)|Edward identified by ring|27.2 left interior|Supported
+490|T|[t8](https://paullenz.github.io/art/#t8)|Angels wear hart badges|27.2 technical examination of badges|Supported
+491|G|[t12](https://paullenz.github.io/art/#t12)|Gates of Paradise in gilded bronze|techz40 description|Supported
+492|G|[t12](https://paullenz.github.io/art/#t12)|Three angels face Abraham|r9AbrahamOpera Abramo si prostra|Supported
+493|G|[t12](https://paullenz.github.io/art/#t12)|Ten narrative panels|techz40 commission|Supported
+494|T|[t12](https://paullenz.github.io/art/#t12)|Six came loose in the 1966 flood|techz41 restoration history|Supported
+495|T|[t12](https://paullenz.github.io/art/#t12)|Copy replaced doors in 1990|techz41 flood paragraph|Supported
+496|G|[t26](https://paullenz.github.io/art/#t26)|Michiel recorded Tempest in 1530|st451 opening, indexed catalogue|Supported
+497|G|[t26](https://paullenz.github.io/art/#t26)|Tintoretto completed ceiling without charge|roc after 22 June|Supported
+498|G|[t26](https://paullenz.github.io/art/#t26)|Cana for Benedictine refectory|v26Can historique|Supported
+499|T|[t26](https://paullenz.github.io/art/#t26)|Vendramin owned Tempest at recording|st451 study of Vendramin, ownership not commission|Supported
+500|T|[t26](https://paullenz.github.io/art/#t26)|Scuola tells of a finished picture instead of drawings|roc Saint Roch in Glory, account as reported|Supported
+
+
+- [23.0 · metmuseum.org](https://www.metmuseum.org/essays/gothic-art)
+- [ch451 · cathedrale-chartres.org](https://www.cathedrale-chartres.org/wp-content/uploads/2024/06/Dossier-de-presse-Millenaire.pdf#page=10)
+- [char451 · therosewindow.com](https://www.therosewindow.com/pilot/Chartres/donors.htm)
+- [par451 · sainte-chapelle.fr](https://www.sainte-chapelle.fr/content/download/9827901/file/Document%20de%20visite%20Sainte%20Chapelle%20fr.pdf?inLanguage=fre-FR&version=37#page=2)
+- [techz00 · museobenozzogozzoli.it](https://www.museobenozzogozzoli.it/en/discover-benozzo-and-his-museum/benozzo-artistic-techniques/fresco/)
+- [techx31 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/glossary/fresco)
+- [27.2 · nationalgallery.org.uk](https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/the-wilton-diptych)
+- [techz40 · duomo.firenze.it](https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8622/lorenzo-ghiberti-porta-del-paradiso-del-battistero-1425-1452)
+- [r9AbrahamOpera · catalogo.duomo.firenze.it](https://catalogo.duomo.firenze.it/operedarte/1324)
+- [techz41 · duomo.firenze.it](https://duomo.firenze.it/en/opera-magazine/post/4434/ghiberti-s-golden-door-one-of-the-greatest-masterpieces-from-the-renaissance)
+- [st451 · gallerieaccademia.it](https://www.gallerieaccademia.it/opera/la-tempesta/)
+- [roc · scuolagrandesanrocco.org](https://www.scuolagrandesanrocco.org/en/tintoretto/sala-dellalbergo/)
+- [v26Can · collections.louvre.fr](https://collections.louvre.fr/en/ark:/53355/cl010064382)
+
