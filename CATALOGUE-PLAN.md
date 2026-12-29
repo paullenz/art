@@ -1,5 +1,9 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · Q15f Brunelleschi and Ghiberti, Florentine commissions and teaching · 0340c651-6b10-8322-8b8f-a77177f26b24 · UTC start 2026-12-29T09:48:28.159489Z · base e43f4d020fd63e0c6195f9764011d74e9763d35a
+
+Paul has authorised substantive, catalogue-led development again within Western Europe 1250–1600. R1–R6 and ED29 closed. Targeted checks here, broad regression in evening review.
+
 ## Q15f · Cimabue, Duccio and Giotto · 29 December 2026
 
 Run 2019ccd5-8e54-8322-b8ac-d1b07ff2869a, UTC start 2026-12-29T08:49:33.380221Z for 08:45 London (+4m33s). Previous 07:45 began 07:43:23 and completed 08:08:55 UK. No intervening missed slot or overlap. Checked both plans and rights records on 2ef4c17. Expected-head claim 1c6a4ff released with this entry.
