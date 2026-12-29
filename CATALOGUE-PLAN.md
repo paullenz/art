@@ -1,5 +1,7 @@
 # Artist catalogue
 
+### ACTIVE CLAIM · Q15f Luca della Robbia, the cathedral and the glazed workshop · 0c932d46-42d0-8332-af4f-36c293b9c00d · UTC start 2026-12-29T10:40:47.064994Z · base c0461fcc2948e3b0fabd1042629a1f2d301ea13a
+
 ## Q15f · Florence, the trial and the cost of carrying out a commission · 29 December 2026
 
 **Priority revised by Paul.** Substantive catalogue-led development resumes in Western Europe 1250–1600. This supersedes the earlier editorial-only limits. R1–R6 and ED29 remain closed. Focus publication checks on changed material and dependencies. Reserve broad regression for the evening review.
