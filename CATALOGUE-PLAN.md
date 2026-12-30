@@ -1,6 +1,10 @@
-## ACTIVE · AR29 Package 9 final evidence continuation · scheduled-20261230T144940Z · start 2026-12-30T15:20:30Z
+## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
-Continuation claim against expected main head `3900929087d287c67fedaddb3cd0cb2ef0c13945` to close the B006 direct-PDF check. Save one recoverable evidence update, then release; no runtime or public-content change.
+Final evidence continuation started 15:20:30 UTC against expected head `3900929087d287c67fedaddb3cd0cb2ef0c13945`; checkpoint `dad23ef894da058ac11c0336a3a4ee3845f6cba7`.
+
+**Verified.** The official Beaune Hospices PDF was directly opened: it places the retable in the Salle des Pôvres, states that the closed work presented the donors and Annunciation, and that the open Last Judgement was offered to the contemplation of the sick; it also states that patients could view it from their beds. B006 is now supported with the remaining qualification that “great ward” is a spatial inference, not a measured sightline. No runtime prose, image, rights, reading-array or assessment change.
+
+**Restart.** Package 9 remains partial pending the remaining fresh-100 selection. Package 10 must deliver the recommendation and clearance before BIG29. The continuation claim is released.
 
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
