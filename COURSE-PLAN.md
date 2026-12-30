@@ -1,5 +1,13 @@
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
+Continuation started 15:16:30 UTC against expected head `8ba84a61a48344043f98ef958cc776f8154f3891`; release checkpoint is `cd028a49bef1aa3bedeff731db857a4a24c71f4f`.
+
+**Verified continuation.** W021–W024 were reconciled against the current course map and saved in [package9-results-1620.jsonl](audit/package9-results-1620.jsonl). Biography checks B005–B008 were saved in [package9-results-1625.jsonl](audit/package9-results-1625.jsonl): B005 Van Eyck's annuity/payment instruction is supported with an independent Flemish Art Collection source; B006 Beaune is supported by official Hospices material but retains a direct-PDF sightline gap; B007 Bacci/Bicci/Piero succession is supported by Treccani and Arezzo records; B008 Hawkwood's later frame by Lorenzo di Credi is supported by Opera del Duomo. Questions, source qualifications and attribution limits were preserved. No runtime prose, image, rights, reading-array or assessment change.
+
+**Exact restart.** Package 9 remains partial. Next is the remaining fresh-100 selection after the B006 direct-PDF check, then Package 10’s recommendation and clearance before BIG29. The continuation claim is released.
+
+## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
+
 Started 14:49:40 UTC from `69fbcabcd2375685899a5d9b85d6db5c25edc30b`; expected-head claim was taken at `d5f919b052417cd59700939c77e8772cd79644a5`. Finished this session after four recoverable course-map groups, with the latest ledger checkpoint at `f1c94e6926c482e7d6f932dfbbef03e4ceb929fa`.
 
 **Verified this run.** Package 9 B001–B004, O001–O004, C001–C004 and H001–H004 were already saved before this continuation. This continuation added W001–W020 in [package9-results-1538.jsonl](audit/package9-results-1538.jsonl), [package9-results-1545.jsonl](audit/package9-results-1545.jsonl), [package9-results-1555.jsonl](audit/package9-results-1555.jsonl), [package9-results-1605.jsonl](audit/package9-results-1605.jsonl) and [package9-results-1615.jsonl](audit/package9-results-1615.jsonl). Weeks 1–20 were reconciled against the current `audit/course-map.jsonl`; titles, pairs, reading IDs and source-target arrays agree. Week 1 loaded live at [the course route](https://paullenz.github.io/art/#course/1). No runtime prose, image, rights, reading-array or assessment change. The prior Chromium control at 320, 390 and 1280 px and all 600 historical exclusions remain preserved.
