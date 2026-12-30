@@ -1,6 +1,6 @@
 ## AR29 · Package 8 · Week 13 source checkpoint · 30 December 2026 · released · manual-20261230T034013Z
 
-[Detailed audit](ACADEMIC-AUDIT.md) · [Week 13 audit](audit/weeks-13.md) · [Week 13](https://paullenz.github.io/art/#course/13). Desktop route and learner checks completed. Source access is explicitly split between direct institutional pages, indexed previews and partial glossary extraction; no preview is treated as full-text inspection. The bounded fallback protects the distinction between object evidence, jury documentation and casting evidence. No Package 9 credit.
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 13 audit](audit/weeks-13.md) · [Week 13](https://paullenz.github.io/art/#course/13). Release commit `48fc4a5b283a559089331f12c539f2a298736be5`. Desktop route and learner checks completed. Source access is explicitly split between direct institutional pages, indexed previews and partial glossary extraction; no preview is treated as full-text inspection. The bounded fallback protects the distinction between object evidence, jury documentation and casting evidence. No Package 9 credit.
 
 **Next route:** Week 14, then reconcile Weeks 1–13 against the earlier Weeks 14–24 records. Revisit mobile checks for Weeks 7–13 before closing Package 8.
 
