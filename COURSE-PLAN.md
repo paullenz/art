@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 8 · c7dac7a3-6688-8330-bf7c-4ac1948c9e12 · 2026-12-30T10:40:05Z
+
+Week 15 Prado, Week 22 radiography, Week 24 conservation, remaining lesson exceptions and chapter requirements. Packages 9 and 10 gated.
+
 ## AR29 · Package 8 · 30 December 2026 · released · manual-20261230T100634Z
 
 [Current reconciliation](audit/course-reconciliation.md) · [Both reading lists](audit/reading-lists.md) · [Lesson map](audit/course-map.jsonl) · [Open uses](audit/lesson-exceptions.jsonl) · [Public edition](https://github.com/paullenz/art/tree/1581a32d35406f63a4cc36f2a485404344dff16a)
