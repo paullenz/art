@@ -2379,3 +2379,8 @@ Four biography claims have been checked. B-001 is supported by the National Gall
 ## Package 9 checkpoint · object group O-001–O-004 · scheduled-20261230T144940Z
 
 Four object-study claims have been checked. O-001's 12.2 cm height is confirmed by the Met record for Cranach's double portrait. O-002's current/woodcut reading is a visual observation grounded in the Met's public-domain Saint Christopher record, with first-state comparison still required before attributing any line change. O-003 is supported as visual analysis and uses the Met's qualified account of Saint Barbara's witnesses and Rem heraldry. O-004 is supported as visual analysis while retaining the Met's Cranach-and-workshop and ‘likely model’ qualifications for Saint Maurice. Results are in [package9-results-1514.jsonl](audit/package9-results-1514.jsonl). Next queued groups: C-001–C-004, H-001–H-004, W-001–W-004. No runtime, image, rights, reading-count or assessment change.
+
+
+## Package 9 checkpoint · connection group C-001–C-004 · scheduled-20261230T144940Z
+
+Four connection claims have been checked. C-001 is directly supported by the Royal Collection's former-attribution fields, with Teerlinc remaining unproven. C-002 is supported as visual analysis by the Met's Budé record. C-003 is supported by Larousse and the Government Art Collection's 1541 succession date, while INHA adds documentary context. C-004 is supported as visual analysis against the Louvre Fouquet record and BnF framing analysis. Results are in [package9-results-1522.jsonl](audit/package9-results-1522.jsonl). Next queued groups: H-001–H-004, then W-001–W-004. No runtime, image, rights, reading-count or assessment change.
