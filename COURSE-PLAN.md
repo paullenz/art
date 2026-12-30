@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 8 · manual-20261230T000230Z
+
+Started 30 December 2026 at 00:02 UTC on 6d4d0e1. Check Week 16 source commentary, assigned passages, public access and assessment route. Keep expansion deferred.
+
 ## AR29 · Package 8 checkpoint · Week 15 verified · released · manual-20261229T234651Z
 
 UTC start: 2026-12-29T23:46:51Z. Claim commit `cf862bb` was taken from `57a9584` with an expected-head check and released from this checkpoint.
