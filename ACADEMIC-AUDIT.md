@@ -1,3 +1,7 @@
+## AR29 Package 9 continuation · claim released · 30 December 2026
+
+Continuation began at 15:16:30 UTC against expected head `8ba84a61a48344043f98ef958cc776f8154f3891`. W021–W024 were reconciled against the current course map and saved in [package9-results-1620.jsonl](audit/package9-results-1620.jsonl). No public course, image, rights, reading-array or assessment change. The continuation claim is released. **Restart:** any remaining fresh-100 selection, then Package 10 recommendation and clearance.
+
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
 This continuation started at 14:49:40 UTC from `69fbcabcd2375685899a5d9b85d6db5c25edc30b` and saved verified groups through `f1c94e6926c482e7d6f932dfbbef03e4ceb929fa`. B/O/C/H groups and W001–W020 are recorded in the Package 9 result files. The course-map integrity rule was followed: current `audit/course-map.jsonl` rows, not source-file lines, supplied the lesson authority; the live Week 1 route loaded; the 320/390/1280 Chromium control and 600 historical exclusions remain preserved. No public course, reading array, image, rights or assessment change.
