@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 9 final evidence continuation · scheduled-20261230T144940Z · start 2026-12-30T15:20:30Z
+
+Continuation claim against expected main head `3900929087d287c67fedaddb3cd0cb2ef0c13945` to close the B006 direct-PDF check. Save one recoverable evidence update, then release; no runtime or public-content change.
+
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
 Continuation started 15:16:30 UTC against expected head `8ba84a61a48344043f98ef958cc776f8154f3891`; release checkpoint is `cd028a49bef1aa3bedeff731db857a4a24c71f4f`.
