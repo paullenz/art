@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T084524Z · UTC start 2026-12-30T08:45:24Z
+
+Expected head: `fc567321c1a80db035b7c320f8625b6ef013ba6c`.
+Scope: AR29 Package 8 Week 19 source-route and learner trial, followed by Week 20 if evidence and time permit. Preserve bounded access notes, check each required source use, route composition, notes/export controls and continuation links. No Package 9 or expansion credit. Save a verified checkpoint before advancing and release this claim before handoff.
+
 ## AR29 · Package 8 · Week 18 checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 
 [Detailed audit](audit/weeks-18.md) · [Access JSONL](audit/weeks-18.jsonl) · [Week 18](https://paullenz.github.io/art/#course/18). Route composition and required source-use checks completed; a bounded Week 18 availability note now matches the Portinari–Sassetti–printed-image route. No Package 9 credit.
