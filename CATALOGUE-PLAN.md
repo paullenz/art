@@ -1896,3 +1896,8 @@ Four object-study claims have been checked. O-001's 12.2 cm height is confirmed 
 ## Package 9 checkpoint · connection group C-001–C-004 · scheduled-20261230T144940Z
 
 Four connection claims have been checked. C-001 is directly supported by the Royal Collection's former-attribution fields, with Teerlinc remaining unproven. C-002 is supported as visual analysis by the Met's Budé record. C-003 is supported by Larousse and the Government Art Collection's 1541 succession date, while INHA adds documentary context. C-004 is supported as visual analysis against the Louvre Fouquet record and BnF framing analysis. Results are in [package9-results-1522.jsonl](audit/package9-results-1522.jsonl). Next queued groups: H-001–H-004, then W-001–W-004. No runtime, image, rights, reading-count or assessment change.
+
+
+## Package 9 checkpoint · historical group H-001–H-004 · scheduled-20261230T144940Z
+
+Four historical claims have been checked. H-001 is supported by Smarthistory and independent V&A/Met structural accounts. H-002 is supported by the Met and Royal Collection Trust technical guides, with the original Smarthistory route retained as an access distinction. H-003 is kept as a qualified interpretive claim about viewing position rather than a documented workshop rule. H-004 is supported with the necessary warning that Brunelleschi's demonstrations are lost and reported through later accounts. Results are in [package9-results-1530.jsonl](audit/package9-results-1530.jsonl). Next queued group: W-001–W-004 rendered course-task checks. No runtime, image, rights, reading-count or assessment change.
