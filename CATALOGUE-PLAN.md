@@ -1,3 +1,7 @@
+## Active manual claim · Paul · 30 December 2026 · 16:30 UTC · manual-1630
+
+Scheduled art jobs paused at Paul’s request. From 3c6904c, continue Package 9 with B-113–116, B-117–120, object records and outstanding evidence checks. No expansion before Package 10 and clearance.
+
 ## Claim released · 30 December 2026 · 15:44 UTC · AR29 9 partial
 
 Run 00adbf27-dcb0-8330-9105-0f6d6aa39625 started 15:22:35 UTC for 14:45, leaving under 23 minutes before 15:45. Previous scheduled run 4756be22 completed at 14:08:33. This handover supersedes older 1455 claims. The previous development release was verified on 92b3df1. Current checkpoints at 47f717a, 5e5fe30, 8bc846c, 813304d, 3d975fb, 5d2fec4, d51ffe3, 620efb8, 19bb73c, 78dc81c and 167bd50 preserve the [selection](audit/p9-selection-1522.json), [replay](audit/p9-design-1522.md) and [results](audit/p9-1522.json). No lesson or public runtime changes. Intermediate Pages build 52783388293 cancelled after the next checkpoint. Selection build 52783086920 succeeded.
