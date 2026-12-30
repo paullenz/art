@@ -50,17 +50,20 @@ function accessNote(n){
   8:'If the Siena or Naples sources are unavailable, use the Uffizi Annunciation and Giottino records, Brown’s testimony page and the Cambridge Steinhoff excerpt. Keep those alternatives bounded: they do not replace the uninspected witness or establish a plague cause by themselves.',
   9:'For a second view of the well without the film, use the Chartreuse link under the sculpture. Check the height of the figures relative to a visitor before comparing them with the scale of Margareta’s portrait.',
   10:'If the chapel, cycle or portrait destination is unavailable, use the Santa Maria Novella chapel account and the museum record named in the exercise where available. Keep the Birth of the Virgin, the Visitation and Giovanna’s portrait distinct; a medal or repeated hairstyle does not by itself identify a fresco visitor.',
-
   11:'If the discussion of the trial panels is inaccessible, use the Opera del Duomo entry for the commission and the UCL Wright PDF for the bounded gilding question. Work out the positions of the two knives from the photographs. The later door and the gilding study cannot tell us how the judges reached their decision.',
   12:'The Art Bulletin link may show only a citation. For the altar and skeleton use Santa Maria Novella’s account. For the bronze use the V&A text. Distinguish an interpretation you can check there from one you know only by its title. The official and museum alternatives do not replace an uninspected passage.',
-  13:'If a competition, workshop or casting page is unavailable, use the Opera del Duomo account of the North Doors and the Art Institute’s Gates of Paradise conservation essay. Treat Smarthistory’s indexed summary as a pointer, not as inspected testimony. Keep the jury’s decision separate from what the reliefs make persuasive; the casting account supports process and conservation, not the motives of the judges.',
-  14:'If the perspective, attribution or Pisa account is unavailable, use the National Gallery Donatello and Masaccio records, the Getty study of the Pisa altarpiece and the Prato cathedral-museum account. Keep the National Gallery’s Masaccio catalogue distinct from the older Treccani entry, and do not treat a proposed reconstruction of the Pisa altarpiece or a later viewing position as a documented original display.',
-  16:'If the mirror, inscription or catalogue route is unavailable, use the National Gallery Arnolfini record and catalogue entry, the National Gallery Jan van Eyck page and the Metropolitan Museum essay. Keep the mirror’s two reflected figures, the inscription and the proposed marriage or memorial readings separate: none of them alone proves the event represented.',
-  17:'If the technical bulletin or Smarthistory route is unavailable, use the National Gallery Rogier and Hugo pages, the Uffizi Portinari record, the National Gallery Hans Memling page and the Metropolitan Museum Portinari portrait record. Keep the Portinari commission and arrival evidence separate from the inferred effect on Florentine painters; use the Musea Brugge Death of the Virgin record for the object’s institutional description, but do not treat an indexed preview as inspected full text.',
-  18:'If the engraving or chapel route is unavailable, use the Uffizi Portinari record, the Metropolitan Museum Sassetti portrait, the Thyssen Ghirlandaio overview and the Santa Trinita institutional account. Keep the Portinari commission and 1483 arrival separate from the inference that Ghirlandaio saw the work; the printed-image route is a prompt about circulation, not proof of a particular copy.',
-  15:'If the early Netherlandish overview or the Ghent technical route is unavailable, use the National Gallery Jan van Eyck record, the Metropolitan Museum essay and the National Gallery’s five-ways summary. Keep the Ghent Altarpiece’s inscription and workshop sequence separate from later visual comparisons. The WGA Rolin entry supports the patron and object description, not every symbolic interpretation of the landscape.',
+  13:'If the chemical imaging paper is unavailable, turn to page 4 of the Ghent conservation account. Why could a visitor once count four ears on the Lamb? Set the restorer’s intervention beside the change to the bench in the Arnolfini Portrait. Which alteration took place while the picture was being painted?',
+  14:'In the National Gallery catalogue for NG186, find the two figures in the mirror. Cover the inscription and decide whom the raised hand might address. Now put the words back. What do they add to the case for a wedding?',
+  15:'Compare the Prado’s Descent (P002825) with the Death of the Virgin at Musea Brugge (0000.GRO0204.I). Follow the line of a wrist in each picture. If the technical study is unavailable, base your argument on the painted gestures. A resemblance between two bodies can suggest how to respond. How could you tell whether a particular viewer did?',
+  16:'The Uffizi account of the journey to Florence gives you a date to work with. Set the arrival in 1483 beside Ghirlandaio’s Adoration. Which detail would be hardest to explain as a coincidence? The journey places a painting in the city. It leaves the question of who stood in front of it open.',
+  17:'Use the Met marriage chest to ask what could be opened, moved or put away. Then read the Uffizi account of where Spring hung. Which of your claims about a household audience depends on a particular piece of furniture?',
+  18:'If Kline is unavailable, read Flora’s account in John Benson Rose’s translation of Ovid’s Fasti, Book V, printed pages 148–49. Mark the change of name. Where would you put that moment in Botticelli’s group of three figures on the right?',
+  19:'Read Matthew 26:20–29 and John 13:21–30 side by side. In which account does a morsel identify the betrayer? If a commentary is unavailable, test one proposed instant against the hands on the table and identify a gesture it leaves unexplained.',
+  20:'Start with the Vatican Museums account of the ceiling contract. Compare the scheme first proposed with the nine central scenes. In the Room of the Segnatura, locate Philosophy in relation to Theology. What would a visitor have to turn away from to see the other wall?',
   21:'For a text-only essay, compare Gibson, pp. 16–18, with Silva Maroto, Prado catalogue no. 46, on the horizon and the two fountains. Alternatively pair Gibson with a passage you can locate in Falkenburg’s film. Either route can earn full credit. A summary of the 2022 essay is a separate source.',
-  23:'If the films are unavailable, compare the account of the hearing linked under Veronese with the Web Gallery of Art view of San Giorgio. Mark where you change from reporting a witness’s words to describing a space.'
+  22:'If the Commons image is unavailable, use figure 2 on page 9 of Steinhart for the earlier seated figure. For the sleeve in NG 1944, compare figures 102 and 108 in the National Gallery Technical Bulletin. Which change can you trace in outline, and which needs a paint sample?',
+  23:'If the films are unavailable, compare the account of the hearing linked under Veronese with the Web Gallery of Art view of San Giorgio. Mark where you change from reporting a witness’s words to describing a space.',
+  24:'Use Nagel and Wood, pages 53–54, to ask what a Florentine architect might have taken for an ancient model. Then use Wölfflin, pages 30–31, to regroup the same loans by the effect of light. Which object changes neighbours? If the Baptistery link fails, attribute the historical interpretation to the authors.',
  }[n]
  return text?'<details class="courseBox"><summary>If a reading is unavailable</summary><p>'+text+'</p></details>':''
 }
@@ -126,7 +129,11 @@ function portfolioLink(n){
  return '<p class="portfolioRoute"><b>'+label+'</b><br>'+portfolioPrompts[n-1]+'</p>'
 }
 const sources={
-  7:['s7'],8:['p1','t7-ref-3'],11:['t9-ref-0'],17:['t19-ref-2'],18:['t19-ref-1'],19:['t19-ref-0','t19-ref-3','t19-ref-4'],21:['debc50','debc51'],22:['vault','genesis','athens','libraryRoom'],23:['lev']
+  7:['s7'],8:['p1','t7-ref-3'],11:['t9-ref-0'],
+  13:['techz11'],14:['p1600EArn'],15:['r6Death'],16:['p1600EPort'],
+  17:['t19-ref-0','t19-ref-3','t19-ref-4'],18:['t19-ref-2','t19-ref-1'],
+  19:['debc50','debc51'],20:['reny9_0','r7Athens','reny10_0'],
+  21:['debd30','debb32'],22:['xray','v25r0'],23:['v26Lev','lev'],24:['v25r1']
 }
 let progress={}
 try{progress=JSON.parse(localStorage.getItem(key))||{}}catch{}
@@ -572,7 +579,7 @@ function week(n){
  ${galleryTask(n)}${setReading(n,n-1)}${further(n)}${accessNote(n)}
  <h2>Reading seminar</h2><p>Allow 45 minutes. Read the first essay closely, then use the remaining reading to challenge your first impression. Record one passage you could cite, including its section heading.</p>
  <ol>${w.readings.map(id=>`<li>${link(id)} <span class="hint">· ${entry(id).kind}</span></li>`).join('')}</ol>
- ${sources[n]?`<small>At the source</small><ul>${sources[n].map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
+ ${sources[n]?.some(k=>library.sources[k]?.[1])?`<small>At the source</small><ul>${sources[n].filter(k=>library.sources[k]?.[1]).map(k=>`<li>${outside(library.sources[k][1],library.sources[k][0])}</li>`).join('')}</ul>`:''}
  ${[7,8,16].includes(n)?`<p class="hint">${n===16?'<a href="#course/7">Week 7 · the Nine</a> · <a href="#course/8">Week 8 · Agnolo</a>':'<a href="#course/16">Week 16 commentary · '+(n===7?'Duccio’s agreement and the Nine':'Agnolo and the burial records')+'</a>'}</p>`:''}
  ${n===1?`<p>Read “An elbow at the window” and “The collector receives a visitor” in particular. The two painters have made very different uses of a sleeve. What is each able to tell you about the space beyond the frame? Give one reason to distrust the answer you have just given.</p>`:''}
  ${[2,10].includes(n)?'<p><a href="#course/giotto">Research seminar · What did the banker buy? →</a></p>':''}
