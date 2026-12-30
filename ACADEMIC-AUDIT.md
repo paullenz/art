@@ -2389,3 +2389,8 @@ Four connection claims have been checked. C-001 is directly supported by the Roy
 ## Package 9 checkpoint · historical group H-001–H-004 · scheduled-20261230T144940Z
 
 Four historical claims have been checked. H-001 is supported by Smarthistory and independent V&A/Met structural accounts. H-002 is supported by the Met and Royal Collection Trust technical guides, with the original Smarthistory route retained as an access distinction. H-003 is kept as a qualified interpretive claim about viewing position rather than a documented workshop rule. H-004 is supported with the necessary warning that Brunelleschi's demonstrations are lost and reported through later accounts. Results are in [package9-results-1530.jsonl](audit/package9-results-1530.jsonl). Next queued group: W-001–W-004 rendered course-task checks. No runtime, image, rights, reading-count or assessment change.
+
+
+## AR29 Package 9 · W001–W004 course-map reconciliation · 30 December 2026
+
+The four rows in [package9-results-1538.jsonl](audit/package9-results-1538.jsonl) were checked against the current `audit/course-map.jsonl`, not source-file line numbers. Each row agrees on rendered title, pair, reading IDs, source targets and alternatives. Week 1’s live route loaded in the browser; the existing multi-width Chromium control (320/390/1280) and all 600 historical exclusions remain the regression control. No lesson, reading, image, rights or assessment data changed. Continue with W005–W008 or another independent group before releasing the Package 9 claim.
