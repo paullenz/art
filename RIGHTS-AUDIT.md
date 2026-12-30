@@ -4,6 +4,12 @@
 [Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
 
 
+## E02b · 30 December 2026
+
+Twelve additional full views. The [image register](rights/gallery.tsv) and [painting records](research/e02b/objects.json) identify the actual photographic source and rights page separately from the catalogue. Retained the full image in each resized JPEG. Washington supplies both sides of a single panel and the clergyman under its public domain policy. The Met marks 14.40.633 as public domain and makes the image available through Open Access. The Munich file is Fooh2017’s CC0 photograph. Seven other reproductions use Commons public domain records of flat works. London NG1938 is after Dürer. The illustration of the Prado pair is a composite view and cannot establish the gap between the panels.
+
+The displayed 1250–1600 inventory now has 375 embedded views and 23 links to external images. The image count treats each side of the Washington panel separately.
+
 ## E02 · 30 December 2026
 
 Added 17 full photographs of Dürer prints under The Metropolitan Museum of Art’s [Open Access programme](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access), CC0. Each [object record](research/e02/objects.json) carries the Met ID, accession number, credit, public-domain flag, source image URL, local dimensions and SHA-256 of the local file. Resized JPEGs preserve the full field. The optional alignment in the print room masks edges on screen only. Open the individual record for the complete image.
