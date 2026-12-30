@@ -8,6 +8,8 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 ## Current work
 
+**Active manual claim E06 · 30 December 2026 · starting at c036541.** Books and portable luxury. Skip until released.
+
 **E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
 
 **E02a complete · manual claim released.** [Results](audit/e02.md) · [Print room](https://paullenz.github.io/art/#prints). E01 is live. E02a adds 18 studies of 16 designs, ten sections on the artist and trade, and a comparison viewer. The edition now has 438,868 reading words. Continue to aim for roughly twice E01 per manual group when the evidence warrants it. Record text, distinct works, images and reader journeys separately.
