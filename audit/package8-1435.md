@@ -35,3 +35,19 @@ This corrects an assignment and recognises a published inference. No discovery o
 ## [Week 24](https://paullenz.github.io/art/#course/24)
 
 [Save Venice, maintenance campaign](https://www.savevenice.org/project/assumption-of-the-virgin) indexed passage checked for observation during playing, local vibration tests and authorisation in 2018. Compare the vibration map with a dated map of new losses, including comparable low-vibration areas. Existing fragility could affect both. The printed question does not demand proof of a particular loss. Retain indexed access status.
+
+## [Week 17](https://paullenz.github.io/art/#course/17) · 168_2 and 168_3
+
+[National Trust 1129858](https://www.nationaltrustcollections.org.uk/object/1129858), indexed description under Plaster Frieze, locates Diana on the north side and deer in the forest. It qualifies both the modelling by Abraham Smith and assistants and the colour by John Ballechouse. The direct response was a shell. [Historic England 1051617](https://historicengland.org.uk/listing/the-list/list-entry/1051617), interior, High Great Chamber, locates the room on the west and the arms over the fireplace interrupting the forest. Use the New Hall entry for this room.
+
+For 168_2, move the imagined spectator downstairs. Diana stays at the top of the room. For 168_3, follow the animals across the wall. Rehanging a panel elsewhere leaves the plaster and its relationship to the fireplace behind. The lesson itself asks for the missing room and furniture. A comparison of possible sightlines is feasible. A numerical difference in original floor heights is unsupported. Do not derive it from object dimensions or the Old Hall.
+
+## [Week 20](https://paullenz.github.io/art/#course/20) · 26_5
+
+[Zander, opening paragraphs on 18 April 1506](https://www.basilicasanpietro.va/en/san-pietro/the-basilica) reports de Grassis’s account. Put Julius on the ladder in the 7.45 m pit, outside the old church to the left of its apse. Mark the present Veronica pier above that starting point. The vessel held twelve medals. The [NGA reverse, 44671](https://www.nga.gov/artworks/44671-view-saint-peters-reverse) gives a projected dome and towers. The [Vatican bulletin, stamp descriptions, second design](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2006/04/20/0197/00574.html) explicitly calls the proposal unrealised. No identification of this particular cast with a buried example follows.
+
+The expanded exercise asks for an early design and an account. The medal supplies the design and the narrative supplies the section’s depth. A plan comparison would need the unavailable drawing evidence. Leave that separate extension open. Neither source answers the subsequent question about the chapel in 1519.
+
+## Extent
+
+GitHub comparison from 38326ca to 310d7ab shows only lesson, seminar, visit and index changes outside documentation and audit. From there to 70d9d98 only tools and records of review changed. Carry forward the established reading arrays at 422,412. No reading additions, cuts, replacements or image changes here.
