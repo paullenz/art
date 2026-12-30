@@ -340,3 +340,9 @@ The Opera photographs and conservation plates for 172_2, 172_3 and 173_3 remain 
 ## Package 8 closure · 30 December 2026
 
 No image, credit or reproduction-rights verdict changed in the Package 8 closure. The audit is source-route and teaching-integrity work only. Existing rights qualifications remain in force before Package 9.
+
+## E04b · 30 December 2026
+
+[Sources, credits, file dimensions and SHA-256 digests](research/e04b/objects.json) · [Attribution limits](audit/e04b.md)
+
+Eight public-domain Met images under Open Access CC0, one Cleveland open-access woodcut under CC0 and one public-domain reproduction of a two-dimensional Uffizi painting via Commons (184_1). Keep the separate museum and file links. The display files were resized without cropping. The anonymous glass objects are comparative material. The Corning bead and the Roman portrait are referenced without copying their photographs.

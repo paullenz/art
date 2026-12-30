@@ -1,6 +1,6 @@
 # Breadth before further expansion of individual profiles
 
-30 December 2026 · Updated after E04a · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
+30 December 2026 · Updated after E04b · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
 
 ## Editorial decision
 
@@ -14,16 +14,16 @@ Use the larger manual session to research several people together. Give a new ar
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.
 2. **Mentioned without a profile.** Patinir appears in the northern material, Aertsen in the Hemessen chapter, Bassano in the El Greco chapter and Catena in the Venetian material. Use these references to connect the eventual profile. A name in an attribution dispute carries no presumption of authorship. The Jacopo Palma match in 30_16 concerns Palma Giovane, a different person from Palma Vecchio.
-3. **Profile without a period guided work.** Sixteen of 116 profiles dated 1250–1600 have no separate guided study. Ten predate E04a and six enter with substantial illustrated chapters. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
+3. **Profile without a period guided work.** Twenty-one of 121 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a and five in E04b. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
 
 ## Research queue
 
-Start with E04b. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
+Start with E05. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
 
 | Group | First investigations | What the new work can change |
 |---|---|---|
 | E04a · complete | [Six illustrated profiles](e04a.md) including Diana Scultori. | One joint print, two generations of engravers and two fellowships in Venice. |
-| E04b · Circulation | Investigate Marietta Barovier and Murano glass, Marietta Robusti and the Tintoretto workshop, Giovanni Battista Moroni in Bergamo, Andrea Schiavone and Jacopo de’ Barbari. Check variant names and dates first. | Distinguish a documented maker from a securely attributed object. Prefer a clearly identified workshop comparison or a different candidate to inventing an autograph work. Connect the public, domestic and ecclesiastical uses of colour. |
+| E04b · complete | [Five illustrated profiles](e04b.md) covering Murano, the Tintoretto workshop, Bergamo and the movement of prints across the Alps. | Distinguish the person named in a document from the maker of a surviving object. |
 | E05 · Buildings and sculpture | Scout an unrepresented carver and a building team before extending the familiar lives. | Compare the pulpit at standing height with what is visible from the floor. Credit unnamed contributors where the records support them. |
 | E06 · Books and textiles | [Jean Pucelle, Hours of Jeanne d’Evreux](https://www.metmuseum.org/art/collection/search/470309) and [Joris Hoefnagel, Mira calligraphiae monumenta](https://www.getty.edu/art/collection/object/103RWD). | Separate an object’s first campaign from later interventions. Compare turning a leaf with unfolding a textile. Preserve distinctions between author, designer and producer. |
 | E07 · Iberia | [Juan de Flandes, Christ appearing to the Virgin](https://www.nationalgallery.org.uk/paintings/juan-de-flandes-christ-appearing-to-the-virgin). Check an additional Portuguese or Spanish maker against the same roster. | Reconstruct the evidence for removing and rearranging panels. Distinguish a working destination from a birthplace. |
@@ -38,7 +38,7 @@ Keep the ten pre-E04a gaps visible without scheduling them ahead of new artists.
 - Sculpture · Nicola Pisano 79_1–2 and Giovanni Pisano 80_1.
 - Textiles · Pieter van Aelst workshop 127_1–2 and Pannemaker 128_1–2.
 
-E04a also introduces profiles a177–a182 without standalone studies. Keep the E05–10 ideas for later review. New artists come first.
+E04a and E04b also introduce profiles a177–a187 without standalone studies. Keep the E05–10 ideas for later review. New artists come first.
 
 ## Check after each publication
 

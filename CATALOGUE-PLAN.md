@@ -1,3 +1,9 @@
+## E04b complete · manual claim released · 30 December 2026
+
+[Glass, music and a city on paper](https://paullenz.github.io/art/#circulation) · [Results](audit/e04b.md) · [Next work](EXPANSION.md)
+
+Five new profiles, ten views and 6,238 reading words bring 1250–1600 to 121 profiles, 463 views and 500,270 words. The two goblets are anonymous context for Barovier. The Uffizi portrait is attributed. Continue manually with E05 Gothic buildings, sculpture and workshop teams. Give new artists priority. Formal course work and schedules remain paused.
+
 ## E04a complete · manual claim released · 30 December 2026
 
 [Six artists and the work they shared](https://paullenz.github.io/art/#veneto) · [Release and evidence](audit/e04a.md) · [Next catalogue work](audit/breadth.md) · [Expansion register](EXPANSION.md)
