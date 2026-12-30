@@ -1,3 +1,7 @@
+## ACTIVE CLAIM · manual-20261230T100634Z · UTC start 2026-12-30T10:06:34Z
+
+AR29 Package 8 from 8a67573. Reconcile Weeks 23–24 and earlier records against current syllabus, run mobile and desktop trials across the course and repair confirmed issues. Continue open evidence work. Preserve clearance gates.
+
 # Package 8 · Week 22 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T094317Z
