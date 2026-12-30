@@ -1,7 +1,12 @@
-## ACTIVE CLAIM · manual-20261230T084524Z · UTC start 2026-12-30T08:45:24Z
+## AR29 · Package 8 · Week 20 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 
-Expected head: `d36b680edbad2f5785f84baea3f21f0cf515be45`.
-Scope: AR29 Package 8 Week 20 source-route and learner trial. Check the Botticelli identification route, each required source use, object links, optional catalogue material, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+[Detailed audit](audit/weeks-20.md) · [Access JSONL](audit/weeks-20.jsonl) · [Week 20](https://paullenz.github.io/art/#course/20). Route composition and required source-use checks completed. No prose, image, rights, authorship or catalogue entry changed.
+
+**Verified academic progress:** “Botticelli and the limits of identification” renders *Primavera* (17_12) alongside *Birth of Venus* (17_13), readings t19 and a17, the right-to-left looking lab, the identification exercise, notes/export controls and the Week 21 handoff. The Uffizi records support the objects’ dates, supports and iconographic descriptions while retaining uncertainty around the title, the possible Aura and the likely Medici commission. The lesson keeps a motif’s identification separate from an explanation of the whole commission.
+
+**Limits:** mobile-width reruns for Weeks 7–20 remain open; the Barolsky PDF and some secondary routes remain unverified as full-text sources. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next route:** Continue at Week 21, then reconcile Weeks 1–20 against the earlier Weeks 21–24 records and finish the mobile checks before closing Package 8.
 
 ## AR29 · Package 8 · Week 19 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 

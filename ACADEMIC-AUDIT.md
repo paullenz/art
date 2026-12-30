@@ -1,3 +1,15 @@
+# Package 8 · Week 20 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T084524Z
+
+[Detailed audit](audit/weeks-20.md) · [Week 20](https://paullenz.github.io/art/#course/20). Route and required-use checks completed; the Botticelli identification route retains the Uffizi’s qualifications around title, Aura and Medici commission. No Package 9 credit.
+
+**Verified academic progress.** Week 20 preserves the *Primavera* / *Birth of Venus* comparison, two set readings, the name-removal exercise, looking lab, notes/export controls and the Week 21 handoff. No prose, image, rights, authorship or catalogue entry changed.
+
+**Limits.** Mobile-width reruns for Weeks 7–20 remain open; the Barolsky PDF and some secondary routes were not used as full-text evidence. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next.** Continue at Week 21, then reconcile Weeks 1–20 against the earlier Weeks 21–24 records and finish mobile checks before closing Package 8.
+
 # Package 8 · Week 19 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T084524Z
