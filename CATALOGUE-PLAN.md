@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 9 continuation · scheduled-20261230T144940Z · start 2026-12-30T15:21:00Z
+
+Continuation claim against expected main head `5273e8863351580ce73d5a3d873e6b9f729cc63e` for B009–B012 independent biography checks. Save one recoverable source checkpoint, then release. Preserve visual-observation limits and source qualifications.
+
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
 Final evidence continuation started 15:20:30 UTC against expected head `3900929087d287c67fedaddb3cd0cb2ef0c13945`; checkpoint `dad23ef894da058ac11c0336a3a4ee3845f6cba7`.
