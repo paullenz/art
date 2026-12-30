@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T084524Z · UTC start 2026-12-30T08:45:24Z
+
+Expected head: `920494c2574aa806a9cc73d856e6e1c7d8384a73`.
+Scope: AR29 Package 8 Week 21 source-route and learner trial. Check the Leonardo meal comparison, preparatory-study route, each required source use, object links, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+
 ## AR29 · Package 8 · Week 20 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 
 [Detailed audit](audit/weeks-20.md) · [Access JSONL](audit/weeks-20.jsonl) · [Week 20](https://paullenz.github.io/art/#course/20). Route composition and required source-use checks completed. No prose, image, rights, authorship or catalogue entry changed.
