@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Weeks 2–3 checkpoint · 30 December 2026 · released · manual-20261230T005358Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 2](https://paullenz.github.io/art/#course/2) · [Week 3](https://paullenz.github.io/art/#course/3). Two connected learner trials completed with source access distinguished from evidence use. No Package 9 credit.
+
+**Next route:** Week 4, then Weeks 5–13. Preserve the inaccessible and not-reopened source keys in the audit and reconcile each repeated destination separately.
+
 ## AR29 · Package 8 · Week 1 checkpoint · 30 December 2026 · released · manual-20261230T004454Z
 
 [Week 1 trial and access log](audit/week-1.md) · [Lesson](https://paullenz.github.io/art/#course/1). The source-route trial and light access-note repair are recorded in the course and catalogue plans. No Package 9 credit.

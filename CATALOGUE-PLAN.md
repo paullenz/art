@@ -1,4 +1,15 @@
-## ACTIVE CLAIM · manual-20261230T005358Z · UTC start 2026-12-30T00:53:58.000Z
+## AR29 · Package 8 · Weeks 2–3 checkpoint · 30 December 2026 · released · manual-20261230T005358Z
+
+[Weeks 2–3 trial and access log](audit/weeks-2-3.md) · [Access JSONL](audit/weeks-2-3.jsonl) · [Week 2](https://paullenz.github.io/art/#course/2) · [Week 3](https://paullenz.github.io/art/#course/3). Release commit to follow; source checkpoint `3892660b2c4035da967311caa882491cfaef42f9`.
+
+**Verified academic progress.** Both lessons were read in sequence. Week 2 preserves the distinction between a period label and the dated objects, routes and institutions used to construct it. Week 3 makes the devotional body a testable problem, separating visible weight, gesture and viewing height from claims about use that require historical evidence.
+
+**Evidence and access.** Institutional routes for Padova Urbs Picta, NGA Giotto, the National Gallery Siena exhibition, Dante’s Scrovegni account, the Met, Uffizi, Louvre and National Gallery opened. Smarthistory, Treccani and one NGA route were inaccessible or not reopened and remain explicit gaps; no inaccessible passage is represented as inspected. Reused destinations were checked separately for each required use.
+
+**Limits and tests.** The two routes rendered their comparisons, readings, seminar links, written tasks, notebook/export controls and next-week links at phone and desktop widths. This was a synthetic internal trial, not real coursework or independent assessment. No image, rights, authorship or route changes were made. Package 8 remains partial and receives no Package 9 credit.
+
+**Next.** Start a fresh claim at Week 4 and continue through Week 13, preserving the unresolved access and locator gaps before the final 24-week reconciliation.
+\n## ACTIVE CLAIM · manual-20261230T005358Z · UTC start 2026-12-30T00:53:58.000Z
 
 Expected head: `5f04a65a4305503d1fb3d0cd9792bd12e4fc45dd`.
 Scope: AR29 Package 8 source-route and learner trial, Weeks 2–3; reconcile access versus evidence and test connected course routes. Next handover: release this checkpoint or record exact partial IDs before taking another claim.
