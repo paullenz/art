@@ -1,0 +1,317 @@
+{
+  "200_1": {
+    "title": "The Marriage Feast at Cana",
+    "sort": 1497,
+    "date": "ca. 1497",
+    "medium": "Oil on wood",
+    "museum": "The Met, New York · 1982.60.20",
+    "dimensions": "8 1/4 x 6 1/4 in. (21 x 15.9 cm)",
+    "note": "The object record dates it earlier than the Met’s 2009 essay. The royal identifications remain suggestions.",
+    "record": "https://www.metmuseum.org/art/collection/search/436801",
+    "rights": "https://www.metmuseum.org/art/collection/search/436801",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · The Jack and Belle Linsky Collection, 1982 · 1982.60.20",
+    "src": "https://images.metmuseum.org/CRDImages/ep/original/DT1459.jpg",
+    "size": [
+      1210,
+      1580
+    ],
+    "path": "plates/200_1.jpg",
+    "sha256": "d2abc11d99e4d7d2d85f152285a8ed696e243ea32dfb3dea5226756bab54f2c9",
+    "attribution": null
+  },
+  "200_2": {
+    "title": "Christ Appearing to His Mother · after Rogier",
+    "sort": 1496,
+    "date": "ca. 1496",
+    "medium": "Oil on wood",
+    "museum": "The Met, New York · 22.60.58",
+    "dimensions": "25 x 15 in. (63.5 x 38.1 cm), painted surface 24 1/2 x 14 5/8 in. (62.2 x 37.1 cm)",
+    "note": "A separate commission from the small panels in the queen’s inventory.",
+    "record": "https://www.metmuseum.org/art/collection/search/437489",
+    "rights": "https://www.metmuseum.org/art/collection/search/437489",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · The Bequest of Michael Dreicer, 1921 · 22.60.58",
+    "src": "https://images.metmuseum.org/CRDImages/ep/original/DT2649.jpg",
+    "size": [
+      1006,
+      1580
+    ],
+    "path": "plates/200_2.jpg",
+    "sha256": "5c669a7c17df58224753fc52c140d1bc4fdf28f2ec51559b0bc661a650ea01c6",
+    "attribution": "Juan de Flandes after Rogier van der Weyden"
+  },
+  "200_3": {
+    "title": "Saints Michael and Francis",
+    "sort": 1507,
+    "date": "ca. 1505–9",
+    "medium": "Oil on wood, gold ground",
+    "museum": "The Met, New York · 58.132",
+    "dimensions": "Overall, with added strips at right and bottom, 36 7/8 x 34 1/4 in. (93.7 x 87 cm), painted surface 35 3/8 x 32 3/4 in. (89.9 x 83.2 cm)",
+    "note": "Notice the view that fits inside the shield.",
+    "record": "https://www.metmuseum.org/art/collection/search/436802",
+    "rights": "https://www.metmuseum.org/art/collection/search/436802",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Purchase, Mary Wetmore Shively Bequest, in memory of her husband, Henry L. Shively, M.D., 1958 · 58.132",
+    "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-18296-027.jpg",
+    "size": [
+      1409,
+      1580
+    ],
+    "path": "plates/200_3.jpg",
+    "sha256": "19704547e331f6ff0b2998e11c6e2255132885cb94e7e9fd197de746c8d6115d",
+    "attribution": null
+  },
+  "201_1": {
+    "title": "Annunciation · Espinheiro",
+    "sort": 1523,
+    "date": "1523",
+    "medium": "Oil on oak",
+    "museum": "Museu Nacional de Arte Antiga, Lisbon · from Espinheiro",
+    "dimensions": "Full panel 197.5 × 198 cm (e-cultura)",
+    "note": "The date appears on the little oratory. The photograph has been cropped.",
+    "record": "https://www.e-cultura.pt/artigo/10907",
+    "rights": "https://commons.wikimedia.org/wiki/File%3AFrei_carlos%2C_annunciazione%2C_1523%2C_01_%28cropped%29.jpg",
+    "license": "CC BY 3.0",
+    "credit": "Sailko via Wikimedia Commons · cropped photograph",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Frei_carlos%2C_annunciazione%2C_1523%2C_01_%28cropped%29.jpg",
+    "size": [
+      1580,
+      1567
+    ],
+    "path": "plates/201_1.jpg",
+    "sha256": "a1a8a49a6dcc9051cb82bd174fdc5a819aa5f93f26f20ac56161d60e7f4d6cdc",
+    "attribution": null
+  },
+  "201_2": {
+    "title": "Annunciation · Gabriel",
+    "sort": 1523,
+    "date": "1523",
+    "medium": "Oil on oak",
+    "museum": "Museu Nacional de Arte Antiga, Lisbon · from Espinheiro",
+    "dimensions": "Full panel 197.5 × 198 cm (e-cultura)",
+    "note": "Detail of the same panel. Look at the narrow interval between the wings.",
+    "record": "https://www.e-cultura.pt/artigo/10907",
+    "rights": "https://commons.wikimedia.org/wiki/File%3AFrei_carlos%2C_annunciazione%2C_1523%2C_03.jpg",
+    "license": "CC BY 3.0",
+    "credit": "Sailko via Wikimedia Commons · detail",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Frei_carlos%2C_annunciazione%2C_1523%2C_03.jpg",
+    "size": [
+      1053,
+      1580
+    ],
+    "path": "plates/201_2.jpg",
+    "sha256": "edaa62e33f7b27af0ad1f969f879c967c7469d82e85d2f9fb5c2b31ff8f6bb7c",
+    "attribution": null
+  },
+  "202_1": {
+    "title": "Cervera Bible · Zechariah’s vision",
+    "sort": 1300,
+    "date": "1299–1300",
+    "medium": "Ink and pigments on parchment",
+    "museum": "Biblioteca Nacional de Portugal, Lisbon · Il. 72 · fol. 316v",
+    "dimensions": "Leaf approximately 28.2 × 22 cm",
+    "note": "The branches extend into the margin.",
+    "record": "https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/4990",
+    "rights": "https://commons.wikimedia.org/wiki/File%3AFl-_316v_Biblia_de_Cervera%2C_Menora_de_Zacharias.jpg",
+    "license": "Public domain",
+    "credit": "Biblioteca Nacional de Portugal, Lisbon · Il. 72 · fol. 316v via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fl-_316v_Biblia_de_Cervera%2C_Menora_de_Zacharias.jpg",
+    "size": [
+      1142,
+      1580
+    ],
+    "path": "plates/202_1.jpg",
+    "sha256": "b8faa46b592b1627bc4cbb6530b935a6705cd934cb3dffe08909e19d0df88197",
+    "attribution": "Joseph Hazarfati and the Cervera Bible team"
+  },
+  "202_2": {
+    "title": "Cervera Bible · inhabited borders",
+    "sort": 1300,
+    "date": "1299–1300",
+    "medium": "Ink and pigments on parchment",
+    "museum": "Biblioteca Nacional de Portugal, Lisbon · Il. 72 · fols. 440v–441",
+    "dimensions": "Leaf approximately 28.2 × 22 cm",
+    "note": "The openings run from right to left.",
+    "record": "https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/4990",
+    "rights": "https://commons.wikimedia.org/wiki/File%3AFl-_440v-441_Biblia_de_Cervera.jpg",
+    "license": "Public domain",
+    "credit": "Biblioteca Nacional de Portugal, Lisbon · Il. 72 · fols. 440v–441 via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Fl-_440v-441_Biblia_de_Cervera.jpg",
+    "size": [
+      1580,
+      1185
+    ],
+    "path": "plates/202_2.jpg",
+    "sha256": "676a57864b4612809dbe53fbf8d69c313d807550533cbc72b84552a8838ab894",
+    "attribution": "Joseph Hazarfati and the Cervera Bible team"
+  },
+  "202_3": {
+    "title": "Cervera Bible · castle walls",
+    "sort": 1300,
+    "date": "1299–1300",
+    "medium": "Ink and pigments on parchment",
+    "museum": "Biblioteca Nacional de Portugal, Lisbon · Il. 72 · fols. 444v–445",
+    "dimensions": "Leaf approximately 28.2 × 22 cm",
+    "note": "The line of writing shortens below the battlements.",
+    "record": "https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/4990",
+    "rights": "https://commons.wikimedia.org/wiki/File%3AFl-_444v-445_Biblia_de_Cervera.jpg",
+    "license": "Public domain",
+    "credit": "Biblioteca Nacional de Portugal, Lisbon · Il. 72 · fols. 444v–445 via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Fl-_444v-445_Biblia_de_Cervera.jpg",
+    "size": [
+      1580,
+      1047
+    ],
+    "path": "plates/202_3.jpg",
+    "sha256": "45975c736062dee579decb5426f065bff4e8ef6c9bb5a947aa5f0f76342838b1",
+    "attribution": "Joseph Hazarfati and the Cervera Bible team"
+  },
+  "203_1": {
+    "title": "Lions and pomegranates",
+    "sort": 1490,
+    "date": "late 15th century",
+    "medium": "Silk, lampas weave",
+    "museum": "The Met, New York · 2011.480",
+    "dimensions": "Overall: 9 3/16 x 10 1/8 in. (23.3 x 25.7 cm), Framed: 13 1/4 x 14 5/16 x 1 in. (33.6 x 36.3 x 2.5 cm)",
+    "note": "The date may fall either side of 1492.",
+    "record": "https://www.metmuseum.org/art/collection/search/479581",
+    "rights": "https://www.metmuseum.org/art/collection/search/479581",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · The Cloisters Collection, 2011 · 2011.480",
+    "src": "https://images.metmuseum.org/CRDImages/cl/original/DP256958.jpg",
+    "size": [
+      1580,
+      1420
+    ],
+    "path": "plates/203_1.jpg",
+    "sha256": "32656241d11dcc466ef45e06008a9b6b89b7be1be1cc719da0571d6863944151",
+    "attribution": "Probably Granada · unidentified weavers"
+  },
+  "203_2": {
+    "title": "Interlace with a central flower",
+    "sort": 1350,
+    "date": "14th century",
+    "medium": "Silk, metal wrapped thread; lampas",
+    "museum": "The Met, New York · 15.134",
+    "dimensions": "Textile: H. 4 1/2 in. (11.4 cm),             W. 3 1/2 in. (8.9 cm)",
+    "note": "A small survival with metal-wrapped thread.",
+    "record": "https://www.metmuseum.org/art/collection/search/446832",
+    "rights": "https://www.metmuseum.org/art/collection/search/446832",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Gift of R. Meyer-Riefstahl, 1915 · 15.134",
+    "src": "https://images.metmuseum.org/CRDImages/is/original/DP17776.jpg",
+    "size": [
+      1310,
+      1580
+    ],
+    "path": "plates/203_2.jpg",
+    "sha256": "5110e72ecb82a29bb78cc1b226d022e53bcb6a40c40821e45028d0446690391f",
+    "attribution": "Attributed to Spain · unidentified weavers"
+  },
+  "203_3": {
+    "title": "Silk curtain · comparison",
+    "sort": 1450,
+    "date": "15th century",
+    "medium": "Silk; lampas",
+    "museum": "The Met, New York · 52.20.14",
+    "dimensions": "Textile: L. 120 in. (304.8 cm),             W. 47 1/2 in. (120.7 cm), Mount: H. 136 in. (345.4 cm),              W. 53 1/2 1/2 in. (135.9 cm), Weight: 178 lbs (80.7 kg)",
+    "note": "Granada is one possibility. A North African origin remains possible.",
+    "record": "https://www.metmuseum.org/art/collection/search/451094",
+    "rights": "https://www.metmuseum.org/art/collection/search/451094",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Purchase, Joseph Pulitzer Bequest, 1952 · 52.20.14",
+    "src": "https://images.metmuseum.org/CRDImages/is/original/DP217912.jpg",
+    "size": [
+      639,
+      1580
+    ],
+    "path": "plates/203_3.jpg",
+    "sha256": "eaba44583c6ea6f9bcccf82fef6ef657da68f2786f5af95007aa8e03e678a5f3",
+    "attribution": "Spain or North Africa · workshop uncertain · unidentified weavers"
+  },
+  "204_1": {
+    "title": "Plate with the arms of Blanche of Navarre",
+    "sort": 1432,
+    "date": "1427–38",
+    "medium": "Tin-glazed earthenware",
+    "museum": "The Met, New York · 56.171.148",
+    "dimensions": "Overall: 15 3/4 in. (40 cm)",
+    "note": "The arms identify a couple. No particular wedding service has been established.",
+    "record": "https://www.metmuseum.org/art/collection/search/471801",
+    "rights": "https://www.metmuseum.org/art/collection/search/471801",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · The Cloisters Collection, 1956 · 56.171.148",
+    "src": "https://images.metmuseum.org/CRDImages/cl/original/DP102877.jpg",
+    "size": [
+      1580,
+      1580
+    ],
+    "path": "plates/204_1.jpg",
+    "sha256": "90464e4b4c5f5ac350f96577d1e5fc44a853228f9dcd509f53a7507171f861dc",
+    "attribution": "Potters of Manises"
+  },
+  "204_2": {
+    "title": "Plate with interlocking star",
+    "sort": 1400,
+    "date": "late 14th–early 15th century",
+    "medium": "Tin-glazed earthenware",
+    "museum": "The Met, New York · 56.171.161",
+    "dimensions": "Overall: 2 3/4 x 17 11/16 in. (7 x 44.9 cm)",
+    "note": "The reverse carries an eagle.",
+    "record": "https://www.metmuseum.org/art/collection/search/468520",
+    "rights": "https://www.metmuseum.org/art/collection/search/468520",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · The Cloisters Collection, 1956 · 56.171.161",
+    "src": "https://images.metmuseum.org/CRDImages/cl/original/sf56-171-161s1.jpg",
+    "size": [
+      1566,
+      1580
+    ],
+    "path": "plates/204_2.jpg",
+    "sha256": "3873b36753fcf4c7e4f9f4676318a4dc783dce1b89e9412e27d2457d6a10a5c9",
+    "attribution": "Probably Manises · potters unidentified"
+  },
+  "204_3": {
+    "title": "Deep dish with palm",
+    "sort": 1430,
+    "date": "ca. 1430",
+    "medium": "Tin-glazed earthenware",
+    "museum": "The Met, New York · 56.171.162",
+    "dimensions": "Overall: 2 3/8 x 17 3/4 in. (6 x 45.1 cm)",
+    "note": "The Dazzi arms are on the reverse.",
+    "record": "https://www.metmuseum.org/art/collection/search/471813",
+    "rights": "https://www.metmuseum.org/art/collection/search/471813",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · The Cloisters Collection, 1956 · 56.171.162",
+    "src": "https://images.metmuseum.org/CRDImages/cl/original/DT5521.jpg",
+    "size": [
+      1580,
+      1271
+    ],
+    "path": "plates/204_3.jpg",
+    "sha256": "f2a8f31949c76d908f406b9cdbf555e41f341e9d6893444474e7f13204dd84a2",
+    "attribution": "Probably Manises · potters unidentified"
+  },
+  "205_1": {
+    "title": "The Lamentation",
+    "sort": 1560,
+    "date": "ca. 1560",
+    "medium": "Oil on walnut",
+    "museum": "The Met, New York · 2015.398",
+    "dimensions": "35 × 24 5/8 in. (89 × 62.5 cm)",
+    "note": "The narrow vertical of the cross is almost lost behind the central pair.",
+    "record": "https://www.metmuseum.org/art/collection/search/687513",
+    "rights": "https://www.metmuseum.org/art/collection/search/687513",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Purchase, Alejandro Santo Domingo and Annette de la Renta Gifts; Bequests of George D. Pratt and of Annette B. McFadden, and Gifts of Estate of George Quackenbush, in his memory, of Dr. and Mrs. Max A. Goldzieher, of Francis Neilson, of Dr. Foo Chu and Dr. Marguerite Hainje-Chu, of Mr. and Mrs. Harold H. Burns, and of Mr. and Mrs. Joshua Logan, and other gifts and bequests, by exchange; Victor Wilbour Fund; and Hester Diamond Gift, 2015 · 2015.398",
+    "src": "https://images.metmuseum.org/CRDImages/ep/original/DP370255.jpg",
+    "size": [
+      1145,
+      1580
+    ],
+    "path": "plates/205_1.jpg",
+    "sha256": "82c40d8a8df54383868064da2761f3582fffd2dd73ac193ee304a7ab3fdab972",
+    "attribution": null
+  }
+}
