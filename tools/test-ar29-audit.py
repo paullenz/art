@@ -25,6 +25,23 @@ class Checks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Incomplete sample'):
             audit.check_rows([self.row],self.prior,True)
 
+    def test_selection_identity(self):
+        routes = dict(B='a1', O='1_1', C='connections/a1', H='t1', W='course/1')
+        plan = [dict(self.row, id=f'{g}-{i:03}', route=route,
+                     band='G' if i <= 12 else 'T', selection_reason='fixture',
+                     **({'edge':'tie.a1.a2.test'} if g == 'C' else {}))
+                for g, route in routes.items() for i in range(1, 21)]
+        result = dict(plan[40], locator='new locator')
+        del result['selection_reason']
+        audit.check_selection(plan, [result])
+        for field in 'id band route title passage claim subject predicate value edge'.split():
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, 'altered'):
+                audit.check_selection(plan, [result | {field:'changed'}])
+        with self.assertRaisesRegex(ValueError, 'invalid selection fields'):
+            audit.check_selection([plan[0] | dict(route='t0')] + plan[1:], [])
+        with self.assertRaisesRegex(ValueError, 'Invalid selection'):
+            audit.check_selection(plan[:-1] + [plan[0]], [])
+
     def test_rejections(self):
         for change,reason in [
                 (dict(claim='ARNOLFINI dated 1434.'),'repeated claim'),

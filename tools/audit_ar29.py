@@ -170,6 +170,25 @@ def inventory(page):
     return output
 
 
+def check_selection(planned, sample):
+    # Compare both sides on the same frozen fields. Inspection can supply a
+    # more precise source or locator. Selection-only risk notes stay on file.
+    fields = 'id band route title passage claim subject predicate value'.split()
+    by_id = {r['id']: r for r in planned}
+    require(len(planned) == len(by_id) == 100 and
+            Counter((r['id'][0], r['band']) for r in planned) == TARGET, 'Invalid selection')
+    for original in planned:
+        group = original['id'][0]
+        require(all(isinstance(original.get(k), str) and original[k].strip() for k in fields)
+                and re.fullmatch(ROUTES[group], original['route'])
+                and (group != 'C' or (isinstance(original.get('edge'), str) and original['edge'].strip())),
+                f"{original['id']}: invalid selection fields or route")
+    for row in sample:
+        original = by_id.get(row['id'])
+        require(original and all(original[k] == row.get(k) for k in fields)
+                and original.get('edge') == row.get('edge'), 'Unregistered or altered selection')
+
+
 def run(args):
     from playwright.sync_api import sync_playwright
     root=args.edition.resolve()
@@ -179,12 +198,7 @@ def run(args):
     if data['sample']:
         selection=json.loads(args.selection.read_text())
         require(selection['edition']==data['edition'], 'Sample and selection edition differ')
-        fields='id band route title passage claim subject predicate value edge'.split()
-        planned=selection['rows']
-        require(len(planned)==100 and len({r['id'] for r in planned})==100 and
-                Counter((r['id'][0],r['band']) for r in planned)==TARGET, 'Invalid selection')
-        for row in data['sample']:
-            require({k:row[k] for k in fields if k in row} in planned, 'Unregistered or altered selection')
+        check_selection(selection['rows'], data['sample'])
     counts=check_rows(data['sample'],register(),args.complete)
     errors=[]
     def serve(r):
