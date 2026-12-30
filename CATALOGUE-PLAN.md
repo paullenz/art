@@ -1,6 +1,12 @@
-## ACTIVE · AR29 Package 8 · manual-20261230T000230Z
+## AR29 · Package 8 · Week 16 checkpoint · 30 December 2026 · released · manual-20261230T000230Z
 
-Started 30 December 2026 at 00:02 UTC on 6d4d0e1. Check Week 16 source commentary, assigned passages, public access and assessment route. Keep expansion deferred.
+[Week 16 trial and access log](audit/week-16.md) · [Lesson](https://paullenz.github.io/art/#course/16) · [Repair](https://github.com/paullenz/art/commit/5bfba110cf57f95eca52195f3ca7f9e37cf0794c). Frozen baseline 6d4d0e1. Both Portfolio 3 routes reconstructed. Separated the dated and undated Siena agreements, made the competing Sassetti dates visible and provided the open Cambridge text at p. 86 when PMC presented a challenge.
+
+**Coverage and limits.** All 47 assigned chapter references were requested. Twenty-five returned 200, eight 403, eleven 429 and three 502. These are initial access results. Keep full reference and locator reconciliation open, especially the print chapter. Eleven additional lesson and object requests and the Cambridge alternative are logged separately. No candidate discovery or new Package 9 credit.
+
+**Tests.** Local Chromium at 320, 390 and 1280 pixels showed the revised prompts and Cambridge link. At 320 and 1280 both comparisons, all three readings and Week 17 opened and returned to Week 16. The portfolio suite passed including export and simulated timed handover. Live index.html and research/term-two.js matched the tested files byte for byte.
+
+**Next.** Continue Package 8 at Week 17, Antiquity in the home (t19, a17, a24), then Weeks 18–24 and 1–13. Retain earlier exceptions. In particular Week 15’s ten named source checks cover only part of 60 chapter placements. Its assigned chapter IDs are a13, a20 and a19. Distinguish these from linked contextual essays. Check all remaining required uses before closing 8. Keep Package 9, Package 10 clearance and further BIG29 expansion deferred.
 
 ## AR29 · Package 8 checkpoint · Week 15 verified · released · manual-20261229T234651Z
 

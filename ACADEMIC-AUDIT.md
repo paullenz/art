@@ -1817,3 +1817,13 @@ Package 10 read representative routes from catalogue to study, comparison, essay
 **Evidence and unresolved access.** The route can be completed without a paid subscription from the directly opened institutional pages and the public indexed alternatives. The direct fetch error for the PDF/Smarthistory destinations is not treated as a dead link; retain it as a source-access caveat and recheck the live destinations if the learner reports failure. The evidence establishes depicted gestures, patrons, objects and institutional interpretations; it does not establish that every historical viewer cried, that all apostles shared one vision, or that a formal body/bow resemblance records intention. No rights, image, word-count or source correction was opened.
 
 **Continuation.** Week 16 is next, followed by Weeks 17–24 and then Weeks 1–13. Package 8 remains partial; Package 9 and Package 10 reassessment remain ahead. No fresh research finding was added.
+
+## AR29 · Package 8 · Week 16 checkpoint · 30 December 2026 · released · manual-20261230T000230Z
+
+[Week 16 trial and access log](audit/week-16.md) · [Lesson](https://paullenz.github.io/art/#course/16) · [Repair](https://github.com/paullenz/art/commit/5bfba110cf57f95eca52195f3ca7f9e37cf0794c). Frozen baseline 6d4d0e1. Both Portfolio 3 routes reconstructed. Separated the dated and undated Siena agreements, made the competing Sassetti dates visible and provided the open Cambridge text at p. 86 when PMC presented a challenge.
+
+**Coverage and limits.** All 47 assigned chapter references were requested. Twenty-five returned 200, eight 403, eleven 429 and three 502. These are initial access results. Keep full reference and locator reconciliation open, especially the print chapter. Eleven additional lesson and object requests and the Cambridge alternative are logged separately. No candidate discovery or new Package 9 credit.
+
+**Tests.** Local Chromium at 320, 390 and 1280 pixels showed the revised prompts and Cambridge link. At 320 and 1280 both comparisons, all three readings and Week 17 opened and returned to Week 16. The portfolio suite passed including export and simulated timed handover. Live index.html and research/term-two.js matched the tested files byte for byte.
+
+**Next.** Continue Package 8 at Week 17, Antiquity in the home (t19, a17, a24), then Weeks 18–24 and 1–13. Retain earlier exceptions. In particular Week 15’s ten named source checks cover only part of 60 chapter placements. Its assigned chapter IDs are a13, a20 and a19. Distinguish these from linked contextual essays. Check all remaining required uses before closing 8. Keep Package 9, Package 10 clearance and further BIG29 expansion deferred.
