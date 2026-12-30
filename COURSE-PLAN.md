@@ -1,3 +1,7 @@
+## Active manual claim · E02b · 30 December 2026
+
+From 12070e7. Dürer’s paintings, the Venetian commission and self-portraiture. No overlapping run. Schedules paused.
+
 ## E02a complete · claim released · 30 December 2026
 
 The [expansion register](EXPANSION.md) governs the queue. [Print room](https://paullenz.github.io/art/#prints) · [Results](audit/e02.md) · [Coverage](audit/coverage.jsonl). E02a adds 11,205 reading words, 18 studies and 17 museum images. Next manual work is E02b, Dürer as painter and self-portraitist. Schedules remain paused.
