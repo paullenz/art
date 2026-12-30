@@ -1,6 +1,6 @@
 ## AR29 · Package 8 · Weeks 4–6 checkpoint · 30 December 2026 · released · manual-20261230T010602Z
 
-[Weeks 4–6 trial and access log](audit/weeks-4-6.md) · [Access JSONL](audit/weeks-4-6.jsonl) · [Week 4](https://paullenz.github.io/art/#course/4) · [Week 5](https://paullenz.github.io/art/#course/5) · [Week 6](https://paullenz.github.io/art/#course/6). Release commit to follow; source checkpoint `9e08601af946fd696483a2d36eb9ee8051470fee`.
+[Weeks 4–6 trial and access log](audit/weeks-4-6.md) · [Access JSONL](audit/weeks-4-6.jsonl) · [Week 4](https://paullenz.github.io/art/#course/4) · [Week 5](https://paullenz.github.io/art/#course/5) · [Week 6](https://paullenz.github.io/art/#course/6). Release commit `28911b3ff0e74223f5f0d45c1dc437d72eac71c4`; source checkpoint `9e08601af946fd696483a2d36eb9ee8051470fee`.
 
 **Verified academic progress.** Three connected lessons were read in sequence. Week 4 separates photographic access from the original Champmol site; Week 5 treats gold as material and optical evidence; Week 6 makes the throne a test of visual construction while keeping chronology and installation distinct.
 
