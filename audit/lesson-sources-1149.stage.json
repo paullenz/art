@@ -1,0 +1,33 @@
+{
+  "target": "research/lesson-sources-30.js",
+  "after": "research/citation-consolidation.js?v=511",
+  "version": 1,
+  "script": "// Additional routes to assigned evidence, after consolidation of the chapter references.\n// Keep the original links and the frozen reading records available for comparison.\n;(()=>{\n function companion(route, original, key, label, url) {\n  const chapter=library.chapters[route]\n  const line=chapter.lines.indexOf('^'+original)\n  const ref=chapter.refs.indexOf(original)\n  if(line<0 || ref<0 || library.sources[key]) return\n  library.sources[key]=[label,url]\n  // Keep indices stable for the deferred prose. The older link remains in the bibliography.\n  chapter.lines[line]='^'+key\n  chapter.refs.splice(ref,0,key)\n }\n companion('t6','r7Biccherna','bicchernaMetScan',\n  'Zeri and Gardner · The Met’s full catalogue (25 MB). Compare the six names on pp. 100–101 (PDF 111–112) with the three men in plate 22 (PDF 155).',\n  'https://cdn.sanity.io/files/cctd4ker/production/406ec78bacef05705545d9bcaaa267510b705082.pdf#page=111')\n})()\n",
+  "appendObservations": [
+    {
+      "url": "https://cdn.sanity.io/files/cctd4ker/production/406ec78bacef05705545d9bcaaa267510b705082.pdf",
+      "final": "https://cdn.sanity.io/files/cctd4ker/production/406ec78bacef05705545d9bcaaa267510b705082.pdf",
+      "http": "200",
+      "result": "PDF received",
+      "lesson_passage": false,
+      "weeks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        19
+      ],
+      "roles": [
+        "bibliography",
+        "set-only"
+      ],
+      "keys": [
+        "bicchernaMetScan"
+      ],
+      "placements": 8
+    }
+  ]
+}
