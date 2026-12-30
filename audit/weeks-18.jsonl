@@ -1,0 +1,8 @@
+{"kind":"route","week":18,"run":"manual-20261230T074027Z","route":"course/18","status":"verified","works":["20_4","25_4"],"readings":["a20","a25","t16"],"mobile":"open"}
+{"kind":"source","week":18,"key":"20.5","status":"direct","claim":"Portinari commission and Bruges-to-Florence arrival in 1483","url":"https://www.uffizi.it/en/online-exhibitions/nativity-2018"}
+{"kind":"source","week":18,"key":"a25","status":"direct","claim":"Sassetti and Teodoro portrait; Medici-bank context and naming qualification","url":"https://www.metmuseum.org/art/collection/search/436489?searchField=All"}
+{"kind":"source","week":18,"key":"a25-context","status":"indexed-institutional","claim":"Sassetti chapel and Ghirlandaio career context","url":"https://www.museothyssen.org/en/collection/artists/ghirlandaio-domenico"}
+{"kind":"source","week":18,"key":"t16","status":"indexed-preview","claim":"Engraving route used as bounded circulation prompt; direct full text not claimed","url":"https://smarthistory.org/technique/engraving/"}
+{"kind":"repair","week":18,"run":"manual-20261230T074027Z","path":"course.js","summary":"Added bounded fallback note matching the Portinari, Sassetti and engraving route."}
+{"kind":"teaching","week":18,"run":"manual-20261230T074027Z","summary":"Chronology-before-influence task retained; no wording or content deletion."}
+{"kind":"continuation","week":18,"next":"Week 19; reconcile Weeks 1–18; mobile checks Weeks 7–18"}

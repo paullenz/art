@@ -1,7 +1,12 @@
-## ACTIVE CLAIM · manual-20261230T074027Z · UTC start 2026-12-30T07:40:27Z
+## AR29 · Package 8 · Week 18 checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 
-Expected head: `ebdb423e7c1ea5a6c14f295ca864993021eba73f`.
-Scope: AR29 Package 8 Week 18 source-route and learner trial; queue the next consecutive group while preserving Week 17’s released checkpoint and open mobile checks. Next handover: release Week 18 or record exact partial IDs before another claim.
+[Detailed audit](audit/weeks-18.md) · [Access JSONL](audit/weeks-18.jsonl) · [Week 18](https://paullenz.github.io/art/#course/18). Route composition and required source-use checks completed; a bounded Week 18 availability note now matches the Portinari–Sassetti–printed-image route. No Package 9 credit.
+
+**Verified progress:** “From Bruges to Florence” preserves the comparison of the Portinari Altarpiece with Ghirlandaio’s Sassetti material, the question about what travels with an altarpiece, the three set readings, the object-study task, notes/export controls and Week 19 handoff. Source checks support the Portinari commission and 1483 arrival, the Sassetti family portrait and chapel context, and the limited claims available from the indexed engraving route. No prose, image, rights, authorship or catalogue entry changed.
+
+**Limits:** Mobile-width reruns for Weeks 7–18 remain open. Smarthistory’s engraving page is recorded as an indexed pointer where direct retrieval was not relied upon. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next route:** Continue at Week 19, then reconcile Weeks 1–18 against the earlier Weeks 19–24 records and finish the mobile checks before closing Package 8.
 
 ## AR29 · Package 8 · Week 17 checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 

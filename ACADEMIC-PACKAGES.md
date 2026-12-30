@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Week 18 source checkpoint · 30 December 2026 · released · manual-20261230T074027Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 18 audit](audit/weeks-18.md) · [Week 18](https://paullenz.github.io/art/#course/18). Route and required-use checks completed; the bounded fallback now matches the Portinari–Sassetti–printed-image route. Access boundaries remain explicit. No Package 9 credit.
+
+**Next route:** Week 19, then reconcile Weeks 1–18 against the earlier Weeks 19–24 records. Revisit mobile checks for Weeks 7–18 before closing Package 8.
+
 ## AR29 · Package 8 · Week 17 source checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 17 audit](audit/weeks-17.md) · [Week 17](https://paullenz.github.io/art/#course/17). Route and required-use checks completed; the bounded fallback now matches the Rogier–Hugo–Memling reading set. Direct pages, indexed previews and the Musea Brugge access error remain explicit. No Package 9 credit.

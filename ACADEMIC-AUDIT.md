@@ -1,3 +1,15 @@
+# Package 8 · Week 18 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T074027Z
+
+[Detailed audit](audit/weeks-18.md) · [Access JSONL](audit/weeks-18.jsonl) · [Week 18](https://paullenz.github.io/art/#course/18). Route composition and required source-use checks completed; the bounded availability note now matches the Portinari–Sassetti–printed-image route. No Package 9 credit.
+
+**Verified academic progress.** The route preserves the Portinari/Ghirlandaio comparison, chronology-before-influence task, three readings, object lab, notes/export controls and Week 19 handoff. No prose, image, rights, authorship or catalogue entry changed.
+
+**Limits.** Mobile-width reruns for Weeks 7–18 remain open. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next.** Continue at Week 19, then reconcile Weeks 1–18 against the earlier Weeks 19–24 records and finish the mobile checks before closing Package 8.
+
 # Package 8 · Week 17 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T074027Z
