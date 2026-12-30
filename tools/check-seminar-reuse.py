@@ -1,4 +1,5 @@
 """Check seminar task reuse on the frozen 30 December edition, from the repo root."""
+import argparse
 import json
 import os
 from playwright.sync_api import sync_playwright
@@ -32,12 +33,18 @@ def read(page, route):
     }""")
 
 
-def verify(page):
+def verify(page, release=False):
     page.goto(BASE + "#course", wait_until="domcontentloaded")
     page.evaluate("async()=>{await StudyText.all(); await ChapterText.all()}")
     records = rows("weekly-seminars-30")
     lessons = rows("course-map")
     require(len(lessons) == 24 and len(records) == 44, "coverage")
+    if release:
+        extra = json.loads((HERE / 'audit' / 'reading-additions-1231.json').read_text())['seminar']
+        records.insert(extra['position'] - 1, extra)
+        # Recompute positions locally. Never change the frozen 44 records on disk.
+        for index, row in enumerate(records, 1):
+            row['position'] = index
     originals = {}
     count = 0
     copies = []
@@ -57,15 +64,18 @@ def verify(page):
         for route in routes:
             for label, url, text in read(page, route):
                 copies.append((w, route, label, url, text))
-    require(count == 44 and len(copies) == 47, "missing seminar placements")
+    require(count == len(records) and len(copies) == 47 + int(release), "missing seminar placements")
     for w, route, label, url, text in copies:
         matches = originals.get((label, url, text), [])
         require(matches, f"Different teaching text: {w}, {route}, {label}")
         print(w, route, ",".join(map(str, matches)))
-    print("44 weekly placements plus 47 copies. No additional evidence inferred from a copy.")
+    print(f"{count} weekly placements plus {len(copies)} copies. No additional evidence inferred from a copy.")
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--release-1231', action='store_true', help='Include Villani and its copy on 30_7.')
+    args = parser.parse_args()
     register()
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM"))
@@ -74,6 +84,6 @@ if __name__ == "__main__":
         page.route("**/*", serve)
         errors = []
         page.on("pageerror", lambda e: errors.append(str(e)))
-        verify(page)
+        verify(page, args.release_1231)
         browser.close()
         require(not errors, str(errors))

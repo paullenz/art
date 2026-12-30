@@ -21,11 +21,13 @@ def target(url):
     return urldefrag(url).url
 
 
-def validate(inventory):
+def validate(inventory, additions=None):
     lessons = read(AUDIT / 'course-map.jsonl')
     uses = read(AUDIT / 'lesson-passages.jsonl')
     gaps = read(AUDIT / 'lesson-exceptions.jsonl')
     access = read(AUDIT / 'reading-access.jsonl')
+    if additions:
+        access.extend(additions['access'])
     require(len(register())==600, 'Historical register incomplete')
     require([r['week'] for r in lessons]==list(range(1,25)), 'Week order changed')
     touched = Counter()
@@ -64,4 +66,7 @@ def validate(inventory):
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('inventory',type=Path)
-    validate(read(parser.parse_args().inventory))
+    parser.add_argument('--release-1231', action='store_true', help='Include the register, OKV and Villani checks.')
+    args = parser.parse_args()
+    additions = json.loads((AUDIT / 'reading-additions-1231.json').read_text()) if args.release_1231 else None
+    validate(read(args.inventory), additions)

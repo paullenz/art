@@ -1,0 +1,75 @@
+{
+  "edition": "db0504c8f32a71d29d9bed4da04d345c250f92ba",
+  "access": [
+    {
+      "url": "https://tneerhofvzw.be/Gazette2022/Nr%27247december2022.pdf",
+      "final": "https://tneerhofvzw.be/Gazette2022/Nr%27247december2022.pdf",
+      "http": "200",
+      "result": "PDF received",
+      "lesson_passage": false,
+      "weeks": [
+        15
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "memlingRegisterPhoto"
+      ],
+      "placements": 1
+    },
+    {
+      "url": "https://www.okv.be/sites/default/files/2020-10/Hans%20Memling.pdf",
+      "final": "https://www.okv.be/sites/default/files/2020-10/Hans%20Memling.pdf",
+      "http": "200",
+      "result": "PDF received",
+      "lesson_passage": false,
+      "weeks": [
+        15
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "memlingOKV"
+      ],
+      "placements": 1
+    },
+    {
+      "url": "https://www.gutenberg.org/files/33022/33022-h/33022-h.htm",
+      "final": "https://www.gutenberg.org/files/33022/33022-h/33022-h.htm",
+      "http": "200",
+      "result": "response received",
+      "lesson_passage": false,
+      "weeks": [
+        24
+      ],
+      "roles": [
+        "seminar"
+      ],
+      "keys": [],
+      "placements": 0
+    }
+  ],
+  "seminar": {
+    "date": "2026-12-30",
+    "position": 43,
+    "week": 24,
+    "lesson": "Was there a Renaissance?",
+    "pair": [
+      "1_6",
+      "30_7"
+    ],
+    "route": "course/24",
+    "url": "https://www.gutenberg.org/files/33022/33022-h/33022-h.htm#Page_41",
+    "label": "Giovanni Villani’s Chronicle, I.60, p. 41, translated by Rose E. Selfe ↗",
+    "access": "response received",
+    "final": "https://www.gutenberg.org/files/33022/33022-h/33022-h.htm",
+    "task": "Sketch the opening Villani imagined.",
+    "reading": "Giovanni Villani, Chronicle, translated by Rose E. Selfe, edited by Philip H. Wicksteed.",
+    "locator": "Book I, section 60, printed p. 41, paragraph referring to Santa Maria Ritonda.",
+    "finding": "Villani imagined a roof open at the top when the building was a temple of Mars.",
+    "limit": "This is evidence for a belief. It cannot date the roof or establish the private belief of Brunelleschi.",
+    "via": "Anonymous full text, inspected in the English translation."
+  }
+}

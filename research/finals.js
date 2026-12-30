@@ -45,6 +45,14 @@ Object.assign(foundations.sources,{
     "Smarthistory · Tintoretto’s Last Supper at San Giorgio Maggiore",
     "https://smarthistory.org/tintoretto-last-supper/"
   ],
+  "organNotice": [
+    "Santa Maria Gloriosa dei Frari · Parish notice, 8 October 2018 (one page, Italian)",
+    "https://www.basilicadeifrari.it/wp-content/uploads/2018/10/comunicato_stampa_Frari_20181008.pdf"
+  ],
+  "organReview": [
+    "Finestre sull’Arte · The completed restoration, 4 October 2022 (Italian, search for vibrazioni)",
+    "https://www.finestresullarte.info/arte-antica/concluso-restauro-assunta-tiziano-basilica-dei-frari-venezia"
+  ],
   "assunta": [
     "Save Venice · The Assunta, its frame and conservation",
     "https://www.savevenice.org/project/assumption-of-the-virgin"
@@ -140,7 +148,11 @@ foundations.lessons.push(...[
   "#Twenty-two planks",
   "In Venice an enormous painted woman is moving upwards. To keep her there, somebody had to arrange twenty-two poplar planks horizontally. Start with the oddness of the two directions. The support is an accumulation of relatively short rises, edge against edge. The event asks us to imagine that a body can clear the distance between earth and heaven.",
   "@assunta",
-  "On the Save Venice page, find “22 horizontal poplar planks” under History, then “Vibrometric tests” further down. The conservators had a reason to study the space beyond the frame. They noticed movement in the panel when the organ sounded. Measurements confirmed that parts of the painting vibrated. A photograph can preserve the relationship between the Virgin and the arch above her while leaving out a physical relationship that could endanger the paint. If the report will not open, use this account as a summary. Suppose a map of the strongest vibrations lay on your desk. What would you put on a second map to test whether the damage clustered in the same places? Even if the maps agreed, what more would you need to show that a particular flake of paint came loose because the organ played?",
+  "On the Save Venice page, find “22 horizontal poplar planks” under History, then “Vibrometric tests” further down. The conservators had a reason to study the space beyond the frame. They noticed movement in the panel when the organ sounded. Measurements confirmed that parts of the painting vibrated. A photograph can preserve the relationship between the Virgin and the arch above her while leaving out a physical relationship that could endanger the paint. If the report will not open, use this account as a summary.",
+  "@organNotice",
+  "@organReview",
+  "The parish announced that dismantling had begun on 8 October 2018. In the notice, find trattamento antitarlo, treatment against woodworm. Taking the organ away gave the restorers access to the panel. Four years later the report in Finestre sull’Arte also mentions vibrazioni, vibrations. If you had only the parish notice, how much of the story could you tell?",
+  "Suppose a map of the strongest vibrations lay on your desk. What would you put on a second map to test whether the damage clustered in the same places? Even if the maps agreed, what more would you need to show that a particular flake of paint came loose because the organ played?",
   "%",
   "Begin at the two lifted arms among the apostles. Follow their different angles into the cloud. Continue up to the hands of the Virgin, then to the figure above her. At what point does a human gesture cease to be a sufficient explanation of the movement? Reduce the image until faces are illegible. Which parts of the argument can you still make?",
   "#A much older arrangement",
