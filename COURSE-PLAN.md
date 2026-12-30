@@ -1,6 +1,11 @@
+## ACTIVE CLAIM · manual-20261230T005358Z · UTC start 2026-12-30T00:53:58.000Z
+
+Expected head: `5f04a65a4305503d1fb3d0cd9792bd12e4fc45dd`.
+Scope: AR29 Package 8 source-route and learner trial, Weeks 2–3; reconcile access versus evidence and test connected course routes. Next handover: release this checkpoint or record exact partial IDs before taking another claim.
+
 ## AR29 · Package 8 · Week 1 checkpoint · 30 December 2026 · released · manual-20261230T004454Z
 
-[Week 1 trial and access log](audit/week-1.md) · [Lesson](https://paullenz.github.io/art/#course/1). Frozen at `c099f4b93c4a98cb10d7a99776a613a8ad36efff`; release commit to follow. The lesson was reconstructed from the live route: comparison `30_4/32_7`, readings `a30`, `t25`, `t26`, seminar pages `a30` and `a32`, with the written task and browser note/export controls present. The route opened at 320, 390 and 1280 pixels in the live browser; the two-work comparison and Week 2 return link resolved.
+[Week 1 trial and access log](audit/week-1.md) · [Lesson](https://paullenz.github.io/art/#course/1). Release commit `5f04a65a4305503d1fb3d0cd9792bd12e4fc45dd`; frozen source checkpoint `c099f4b93c4a98cb10d7a99776a613a8ad36efff`. The lesson was reconstructed from the live route: comparison `30_4/32_7`, readings `a30`, `t25`, `t26`, seminar pages `a30` and `a32`, with the written task and browser note/export controls present. The route opened at 320, 390 and 1280 pixels in the live browser; the two-work comparison and Week 2 return link resolved.
 
 **Evidence and access.** The National Gallery Titian and Lotto pages, Tiziano Foundation, Bacchus and Ariadne, National Gallery of Art Feast of the Gods, Royal Collection Odoni, Thyssen Lotto, BBVA/Prado PDF, NGA Allegory, Kraków Museum, Fondazione MIA and the source mapping for the Week 1 readings were directly accessible. Smarthistory pages for the Frari, Diana and Actaeon and Titian/Palma Giovane, the National Gallery Technical Bulletin PDF, and the Met Bulletin PDF were inaccessible in this retrieval pass; those are logged as access caveats, not dead links. The lesson now supplies museum alternatives and tells a learner not to treat an inaccessible technical passage as inspected evidence.
 
