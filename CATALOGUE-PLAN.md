@@ -1,3 +1,7 @@
+## ACTIVE CLAIM · manual-20261230T004454Z · 2026-12-30T00:44:54.051Z
+
+Package 8 Week 1–3 source-route and learner-trial group. Expected head: `30d08c8b2ff3247ec3970eef32108a1bab0b9764`. Start: 2026-12-30T00:44:54.051Z UTC. I will test the connected Week 1–3 routes, named readings and source locators, record access separately from evidence, save a verified checkpoint after the first completed week, and release or checkpoint before continuing. No Package 9 credit; Package 10 and expansion remain deferred.
+
 ## AR29 · Package 8 · Weeks 17–24 · 30 December 2026 · released · manual-20261230T001230Z
 
 [Eight learner trials](audit/weeks-17-24.md) · [Access log](audit/weeks-17-24.jsonl) · [Course changes](https://github.com/paullenz/art/commit/fee41a91179a6656bd0f58e62b864aab54923504). Frozen at 5110d1e. Added an Ovid translation and a second English account of the Veronese hearing. Clarified calendar and document dates, the status of the Vatican summary, Windsor access, the Bosch text route, radiograph interpretation and the limits of organ vibration evidence.
