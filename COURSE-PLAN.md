@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 8 · manual-20261230T123116Z · UTC start 2026-12-30T12:31:16Z
+
+From 75971f3. Weeks 4 and 11 moving-view and transcript alternatives, Schlegel, Memling, technical evidence and further required routes. Preserve prior findings. No expansion.
+
 ## AR29 · Package 8 partial · claim released · 30 December 2026 · 8d13b601-7e58-8330-84bb-6a4f4c8b74ed
 
 Started 11:49:48 UTC on 4718e3e. [Evidence and precise locators](audit/lesson-routes-1149.md) · [Published edition](https://github.com/paullenz/art/tree/1641032ef651748b97eaff94589a3800182a04cf) · [Pages success](https://github.com/paullenz/art/actions/runs/52748579757) · [Controls and fingerprint](audit/reading-evidence-1149.json) · [Running course map](audit/course-map.jsonl). All stages from this run incorporated. No active claim from this run. Use the corrected syllabus, both reading lists, pairs and rendered source links over older week numbers.
