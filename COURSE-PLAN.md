@@ -1903,3 +1903,9 @@ Four historical claims have been checked. H-001 is supported by Smarthistory and
 Saved at `f87d78c347858bd48027700d95a4f5f6a67c5e1a` in [package9-results-1538.jsonl](audit/package9-results-1538.jsonl). The current `audit/course-map.jsonl` was used as the lesson authority: Weeks 1–4 rendered titles, pairs, reading IDs, source-target arrays and alternatives agree with the running syllabus. The live Week 1 route [loaded successfully](https://paullenz.github.io/art/#course/1) with the site shell and course navigation intact. Existing questions and open endings were retained; no runtime prose, reading array, image, rights or assessment change. The prior Chromium control remains recorded at 320, 390 and 1280 px with 600 historical rows preserved.
 
 **Next.** Continue with W005–W008 or another independent Package 9 group during the remaining productive window; do not treat this checkpoint as session completion.
+
+## AR29 Package 9 checkpoint · W005–W008 verified · scheduled-20261230T144940Z · 30 December 2026
+
+Saved at `0722356e2b700b975f0a34ec0eaa7e9026cd5f46` in [package9-results-1545.jsonl](audit/package9-results-1545.jsonl). Weeks 5–8 were reconciled against the current `audit/course-map.jsonl`: rendered titles, pairs, reading IDs and source-target arrays agree, including Week 7's `s7` and Week 8's separate `p1`/ `t7-ref-3` targets. Alternatives remain distinct from evidence. No runtime prose, image, rights, reading-array or assessment change; the prior 320/390/1280 Chromium control and 600-row exclusion remain in force.
+
+**Next.** Use the remaining window for W009–W012 or another independent Package 9 group, then release this run's claim with the exact next group recorded.
