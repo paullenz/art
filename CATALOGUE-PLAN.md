@@ -2,6 +2,10 @@
 
 Base 92b3df1605e809064e52a70ddd6c0f1edf4ce8ec. Reconcile frozen sample and exclusions, test syllabus and selected tasks, check Bellini and Memling sources, review Florence evidence and next eligible cases. Package 10 awaits valid results. Earlier W coverage suspended pending reconciliation.
 
+## 30 December · 15:41 UTC · Package 9 partial · 00adbf27
+
+The [new selection](audit/p9-selection-1522.json) was committed at 19bb73ce23397b12e020f26049f6057c4d2af7df before opening its sources. [Design and replay](audit/p9-design-1522.md). 138 draft cases across five frames, three exclusions and 35 reserves. All 100 selected, 12 G and eight T per category. Same assistant on both readings. [Ledger](audit/p9-1522.json) B-101–104, three supported, B-102 unresolved. Other bands unexamined. Five controls, 600 exclusions and four outcome rows passed. Next B-105 Cavallinus, B-106 Simone, B-107 Van Orley, B-108 Bening. Keep older 1455 results diagnostic. A separate check is due on the attributed duration of the Arezzo commission. The [catalogue](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900222559) indexed text gives two or three years. Treccani traces work into January 1324. Preserve both attributions pending documentary comparison. No page changed.
+
 ## AR29 9 · Correction to the 14:49 handover · 30 December 2026
 
 [All 100 navigation checks](audit/p9-preflight-1522.jsonl) on 92b3df1. The comparison with c0c7317 shows only documentation and audit changes. The 14:49 report overstated the rendered checks. Its Week 1 evidence showed only the shell. The W files copied map data, shifted W-013 through W-020 by four weeks and introduced four unselected IDs. W-021's Prado mirror path also differs from the map. Supersede those verdicts. Today’s fresh Chromium test-course-map.py passed all 24 assignments and 169 journeys per width at 320, 390 and 1280, including returns and synthetic saved notes. All 20 selected instructions were found at their actual routes (1–12, 17–24). Feasibility against evidence is a separate test.
