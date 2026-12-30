@@ -1,3 +1,7 @@
+## Active manual claim · E03a · 30 December 2026
+
+From 2694872. Bruegel, Cock and the Antwerp print trade. No overlapping run. Schedules paused.
+
 ## E02c complete · claim released · 30 December 2026
 
 The [expansion register](EXPANSION.md) governs the queue. [Drawing with a thread](https://paullenz.github.io/art/#measure) · [Results](audit/e02c.md) · [Coverage](audit/coverage.jsonl). E02c added 11,454 reading words, seventeen studies and two exercises. Next manual work is E03a, Bruegel and the Antwerp print trade. Schedules stay paused.
