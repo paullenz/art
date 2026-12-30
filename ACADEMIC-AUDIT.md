@@ -2359,3 +2359,8 @@ A current KIK-IRPA treatment summary provides a reliable alternative for Week 12
 ## AR29 Package 8 closure · scheduled-20261230T144940Z
 
 [Closure audit](audit/package8-1450-closure.md) completes the 24-week source-route review with explicit access limits. The register reconciles 24 lessons, 133 gallery/comparison placements, 16 follow-up rows and 33 historical exception rows. No runtime or image changes. Package 9 may now select a fresh 100 only from the frozen eligible register; the historical 100 remain excluded.
+
+
+## Package 9 selection checkpoint · scheduled-20261230T144940Z
+
+A fresh selection has been generated from the frozen runtime and committed in [audit/package9-selection-1455.json](audit/package9-selection-1455.json), with 12 general and eight targeted rows in each of B, O, C, H and W. The original 500, withdrawn historical 100 and five controls are excluded. The selection is committed before outcomes are recorded. Package 9 remains active.

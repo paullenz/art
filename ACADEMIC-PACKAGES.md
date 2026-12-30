@@ -267,3 +267,8 @@ A current KIK-IRPA treatment summary provides a reliable alternative for Week 12
 ## AR29 Package 8 closure · scheduled-20261230T144940Z · 30 December 2026
 
 Package 8 is complete with the [closure audit](audit/package8-1450-closure.md). The review found no new candidate finding or changed historical attribution. It records a qualified Poligny gift inference, attributes the Christus halo interpretation to Ainsworth, and keeps the Saint Peter's plan unresolved where evidence requires it. The next route is Package 9's fresh 100 checks from a frozen register, with Package 10's recommendation and clearance required before any expansion.
+
+
+## Package 9 selection checkpoint · scheduled-20261230T144940Z
+
+A fresh selection has been generated from the frozen runtime and committed in [audit/package9-selection-1455.json](audit/package9-selection-1455.json), with 12 general and eight targeted rows in each of B, O, C, H and W. The original 500, withdrawn historical 100 and five controls are excluded. The selection is committed before outcomes are recorded. Package 9 remains active.
