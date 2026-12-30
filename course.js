@@ -358,7 +358,22 @@ function galleryTask(n){
   20:[comparisonWeeks[n],'Who witnessed the exchange?', 'Follow the transfer of a key or ring. Draw the people who could actually see it. In Florence a wedding guest could dine in front of a painted pope. Explain the difference between being seen at a ceremony and being there.'],
   19:[comparisonWeeks[n],'A camera at the church door', 'Put one sentence about Bramante in each of two columns, visible from here and requiring a second view. Use the city guides to correct one sentence. Apply the same distinction to the photographed refectory in Milan.']
  }[n]
- const alternative=option?'<details class="courseBox"><summary>Optional comparison · 15 minutes · '+option[1]+'</summary><p>'+option[2]+'</p><ol>'+option[0].map(id=>'<li>'+link(id,label(W[id])+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>':''
+ // These are directions within the optional comparisons, outside the set readings.
+ const passages={
+  2:[["a164", "Lescot", "Two men named Pierre"], ["a166", "Du Cerceau", "A house with one side missing"]],
+  4:[["a139", "Riemenschneider", "The gold bishop"]],
+  7:[["t6", "Siena", "Five days to bring in the grain"]],
+  9:[["a142", "De Werve", "What the title of an article can do"]],
+  10:[["a157", "El Greco", "Two men called Martín"]],
+  13:[["a48", "Petrus Christus", "What could be added to a portrait?"]],
+  14:[["a48", "Petrus Christus", "A saint made and unmade"], ["a50", "Massys", "A sentence outside the picture"]],
+  17:[["a168", "Abraham Smith", "An edge in two trades"]],
+  18:[["a153", "Jean Clouet", "A witness who could write"], ["a154", "François Clouet", "Two signatures, two very different silences"]],
+  19:[["a26", "Bramante", "The church that ran out of land"]],
+  22:[["a148", "Lucas Horenbout", "An introduction without a journey"], ["a149", "Susanna Horenbout", "Two names in the space of a month"], ["a150", "Levina Teerlinc", "The price of going to see Elizabeth"]]
+ }[n]
+ const directions=passages?'<p class="hint">Where to read</p><ul>'+passages.map(([id,name,title])=>'<li>'+link(id,name+' · '+title)+'</li>').join('')+'</ul>':''
+ const alternative=option?'<details class="courseBox"><summary>Optional comparison · 15 minutes · '+option[1]+'</summary><p>'+option[2]+'</p><ol>'+option[0].map(id=>'<li>'+link(id,label(W[id])+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol>'+directions+'</details>':''
  return alternative+'<details class="courseBox"><summary>Gallery seminar · '+guidedWorks[ids[0]].label+'</summary><p>'+question+'</p><ol>'+ids.map(id=>'<li>'+link(id,W[id].title+' · '+guidedWorks[id].heading)+'</li>').join('')+'</ol></details>'
 }
 function exportCourse(){

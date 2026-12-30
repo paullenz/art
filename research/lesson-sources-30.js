@@ -48,4 +48,19 @@
  library.sources.memlingIndex=['Bruges City Archives · Try Mimnelinghe, then Mimmelinghe. Look for the 1465 result in Poortersboeken (130), 1454–1478, image 073.jpg. Which spelling finds Jan? What does that tell you about the indexer?',
   'https://www.archiefbankbrugge.be/nl/archiefbank']
  library.chapters.a19.refs.push('memlingFolio','memlingIndex')
+ // Gallery companions follow the numbered sources, preserving all existing citations.
+ const extra={
+  "1_2":["The Met Store · Search for “burn holes” in the account of Duccio’s picture. What can the marks tell you about use? The writer goes further in naming a kind of room.", "https://store.metmuseum.org/blog/a-golden-christmas-card-for-a-golden-moment-in-art"],
+  "5_8":["National Gallery of Art · Pietro Lorenzetti. Find Arezzo in the biography. Which event can you put in 1320 from this passage alone?", "https://www.nga.gov/artists/1492-pietro-lorenzetti"],
+  "7_1":["Kae Ransom · Engineering Rome, a student study. Search for “8 exterior ribs”. Test the account of the octagon against the photograph.", "https://engineeringrome.org/studying-domes-engineering-of-the-roman-pantheon-and-brunelleschis-duomo/"],
+  "10_7":["Opificio delle Pietre Dure · Florence, 11 April 2001 (Italian). In “La storia dell’affresco”, find XIX secolo. Which century does this team give for the upper fresco coming to light? Who moved it?", "https://press.comune.fi.it/index.php/it/comunicato/523710"],
+  "17_12":["Ovid, Fasti V · James Frazer’s translation. Search for “Chloris” and follow the change of name into the garden. Which parts of her account have you had to supply for the man on the left?", "https://www.theoi.com/Text/OvidFasti5.html"],
+  "21_1":["The Owls’ Nest · Open the original file at Wikimedia Commons and enlarge the horizon. Give yourself a landmark for finding the riders again.", "https://commons.wikimedia.org/wiki/File%3AThe_Owl%27s_Nest_Bosch.jpg"],
+  "18_8":["The Frick Collection via Google Arts & Culture · Read the first description of Francis stepping out. At which word does the writer signal doubt about the event? The technical examination is a separate reading.", "https://artsandculture.google.com/asset/st-francis-in-the-desert-giovanni-bellini/egGQB5gOZujX4g?hl=en"],
+  "18_3":["Kimbell Art Museum via Google Arts & Culture · Stop when you reach the colour of the staff. In the next few words, what does the writer add beyond the edge of the panel?", "https://artsandculture.google.com/asset/christ-blessing-0096/zQFufI1yHMjwEw"]
+ }
+ for(const [id,ref] of Object.entries(extra)){
+  const refs=guidedWorks[id].refs
+  if(!refs.some(item=>item[1]===ref[1])) refs.push(ref)
+ }
 })()
