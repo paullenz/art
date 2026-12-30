@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T074027Z · UTC start 2026-12-30T07:40:27Z
+
+Expected head: `ebdb423e7c1ea5a6c14f295ca864993021eba73f`.
+Scope: AR29 Package 8 Week 18 source-route and learner trial; queue the next consecutive group while preserving Week 17’s released checkpoint and open mobile checks. Next handover: release Week 18 or record exact partial IDs before another claim.
+
 ## AR29 · Package 8 · Week 17 checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 
 [Detailed audit](audit/weeks-17.md) · [Access JSONL](audit/weeks-17.jsonl) · [Week 17](https://paullenz.github.io/art/#course/17). Route composition and required source-use checks completed; a bounded Week 17 availability note now matches the Rogier–Hugo–Memling reading set. Direct institutional pages, indexed previews and the Musea Brugge access error remain separated. No Package 9 credit.
