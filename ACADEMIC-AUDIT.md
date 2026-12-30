@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T094317Z · UTC start 2026-12-30T09:43:17Z
+
+Expected head: `ab85b0c9717f14459dba521756d9f88f29c8ac17`.
+Scope: AR29 Package 8 Week 22 source-route and learner trial. Check “Making papal Rome,” its paired objects and readings, every required source use, source panel, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+
 # Package 8 · Week 21 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T084524Z

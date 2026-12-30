@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T094317Z · UTC start 2026-12-30T09:43:17Z
+
+Expected head: `ab85b0c9717f14459dba521756d9f88f29c8ac17`.
+Scope: AR29 Package 8 Week 22 source-route and learner trial. Check “Making papal Rome,” its paired objects and readings, every required source use, source panel, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+
 ## AR29 · Package 8 · Week 21 source checkpoint · 30 December 2026 · released · run manual-20261230T084524Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 21 audit](audit/weeks-21.md) · [Week 21](https://paullenz.github.io/art/#course/21). Route and required-use checks completed; the Week 21 source panel now points to the Leonardo references rather than the Bosch route. Access boundaries remain explicit. No Package 9 credit.
