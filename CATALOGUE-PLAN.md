@@ -2,6 +2,10 @@
 
 Week 15 Prado, Week 22 radiography, Week 24 conservation, remaining lesson exceptions and chapter requirements. Packages 9 and 10 gated.
 
+### Session checkpoint · 10:58 UTC · claim still held above
+
+[Public edition 719782c](https://github.com/paullenz/art/tree/719782ce95eb5ddd950339d284eae5491cd236d5) deployed and verified on phone and desktop. [Sixteen follow-ups](audit/lesson-followup.jsonl) cover the narrower uses in 12 weeks, including the Week 3 correction from halo to mantle. [Chapter checks](audit/assigned-passages-30.jsonl) now give one inspected argument per assignment for 38 of 97 uses, 14 of 50 chapters. They are partial coverage within Package 8. Continue with the outstanding opening sections and seminar counterarguments, then reconcile required uses and alternatives against [the method](AUDIT-METHOD.md). Keep all four or more work groups in rotation through the 35–40 minute session. Only Packages 8, 9 and 10 remain. No new sample or clearance. All 600 historical rows preserved.
+
 ## AR29 · Package 8 · 30 December 2026 · released · manual-20261230T100634Z
 
 [Current reconciliation](audit/course-reconciliation.md) · [Both reading lists](audit/reading-lists.md) · [Lesson map](audit/course-map.jsonl) · [Open uses](audit/lesson-exceptions.jsonl) · [Public edition](https://github.com/paullenz/art/tree/1581a32d35406f63a4cc36f2a485404344dff16a)
