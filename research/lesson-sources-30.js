@@ -38,9 +38,14 @@
  library.sources.stormPlate=['Steinhart · The Tempest, composite radiograph, p. 9, figure 2. For its source see the list of illustrations under Abb. 2.',
   'https://archiv.badw.de/de/041766593/041766593.pdf#page=9']
  companion('a19','r6Jan','memlingRegisterPhoto',
-  'Bruges, Poorterboek 1454–1478, f. 72v · Photograph of an extract, last entry at lower left (PDF 26). Compare Getty and the Dutch reading in the sources below.',
+  'Bruges, Poorterboek 1454–1478, f. 72v · Photograph of an extract, last entry at lower left (PDF 26). Find this entry in Koopstra’s full-page reproduction below. Which spelling would you use to search the archive?',
   'https://tneerhofvzw.be/Gazette2022/Nr%27247december2022.pdf#page=26')
  library.sources.memlingOKV=['Openbaar Kunstbezit Vlaanderen · Hans Memling (Dutch, PDF 4). Find the discussion of the Bruges index compiled by Parmentier and the two readings of the father’s name.',
   'https://www.okv.be/sites/default/files/2020-10/Hans%20Memling.pdf#page=4']
  library.chapters.a19.refs.push('memlingOKV')
+ library.sources.memlingFolio=['Anna Koopstra · Hans Memling in Bruges, translated by Ted Alkins (2023). Find the box in fig. 1 on p. 14 (PDF 13). On p. 15, under “In Bruges”, compare the printed surname with Getty’s.',
+  'https://boeken-cdn.e-activesites.nl/fragment/92/9789464666892.pdf#page=13']
+ library.sources.memlingIndex=['Bruges City Archives · Try Mimnelinghe, then Mimmelinghe. Look for the 1465 result in Poortersboeken (130), 1454–1478, image 073.jpg. Which spelling finds Jan? What does that tell you about the indexer?',
+  'https://www.archiefbankbrugge.be/nl/archiefbank']
+ library.chapters.a19.refs.push('memlingFolio','memlingIndex')
 })()
