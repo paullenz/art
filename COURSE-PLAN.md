@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 8 · run 4756be22-eb00-8330-bdc7-0d129a7d4a91 · UTC start 2026-12-30T13:49:12.402204Z
+
+From 7285663eb6ddaa2ce32b4a5f4931264c3cdf2d33. The previous Package 8 claim released after verified publication. Queue four substantive groups in sequence: Week 4 moving-view evidence, Week 11 playback and transcript alternatives, Week 12 Schlegel access and argument, and Week 15 Memling register evidence. Preserve the full 1250–1600 scope, no expansion. Expected-head claim update is protected by the current main SHA.
+
 ## AR29 · Package 8 partial · claim released · 30 December 2026 · manual-20261230T131310Z
 
 Start 13:13:10 UTC on fbdc2fa. Release prepared at 13:43:51 after 30m41s. [Published edition](https://github.com/paullenz/art/tree/310d7abdb5c288b92508080fd5502382d7bb54ae) · [successful deployment](https://github.com/paullenz/art/actions/runs/52761576304) · [passage checks](audit/reading-arguments-1313.md) · [gallery review and reproduction](audit/gallery-review-1313.md) · [133 uses](audit/gallery-uses-1313.jsonl) · [46 guides](audit/field-guides-1313.jsonl) · [edition controls](audit/reading-evidence-1313.json). No active claim from this session. No schedule change.
