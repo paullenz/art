@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T014415Z · UTC start 2026-12-30T01:44:15.860Z
+
+Expected head: `6b8e231ef1022d771584d175219a28805e019f3b`.
+Scope: AR29 Package 8 reopen Weeks 7–9; perform live route checks and named-source access/evidence checks, preserving unresolved gaps. Next handover: release or record exact partial IDs before another claim.
+
 ## AR29 · Package 8 · Weeks 7–9 route checkpoint · 30 December 2026 · partial · manual-20261230T012012Z
 
 [Weeks 7–9 checkpoint](audit/weeks-7-9.md) · [Access register](audit/weeks-7-9.jsonl) · [Week 7](https://paullenz.github.io/art/#course/7) · [Week 8](https://paullenz.github.io/art/#course/8) · [Week 9](https://paullenz.github.io/art/#course/9). Release commit `8e0ec94ea394cc659c3fac03c664e04fda2f4423`; source checkpoint `c57592e9cf4f7781b0c5f35c422f2c9294ac34b5`.
