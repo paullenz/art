@@ -2,7 +2,7 @@
   "target": "research/lesson-sources-30.js",
   "after": "research/citation-consolidation.js?v=511",
   "version": 1,
-  "script": "// Additional routes to assigned evidence, after consolidation of the chapter references.\n// Keep the original links and the frozen reading records available for comparison.\n;(()=>{\n function companion(route, original, key, label, url) {\n  const chapter=library.chapters[route]\n  const line=chapter.lines.indexOf('^'+original)\n  const ref=chapter.refs.indexOf(original)\n  if(line<0 || ref<0 || library.sources[key]) return\n  library.sources[key]=[label,url]\n  // Keep indices stable for the deferred prose. The older link remains in the bibliography.\n  chapter.lines[line]='^'+key\n  chapter.refs.splice(ref,0,key)\n }\n companion('t6','r7Biccherna','bicchernaMetScan',\n  'Zeri and Gardner · The Met’s full catalogue (25 MB). Compare the six names on pp. 100–101 (PDF 111–112) with the three men in plate 22 (PDF 155).',\n  'https://cdn.sanity.io/files/cctd4ker/production/406ec78bacef05705545d9bcaaa267510b705082.pdf#page=111')\n companion('t12','techw20','gatesBewer',\n  'Jonathan Shaw · How Francesca Bewer and her colleagues read the marks on the back of the Gates of Paradise. Compare the two ways of making a wax model. The Chicago account is in the bibliography.',\n  'https://www.harvardmagazine.com/2007/03/the-gates-of-paradise-html')\n const trial=library.chapters.t9.refs\n const casting=trial.indexOf('b4')\n if(casting>=0 && library.sources.gatesBewer) trial.splice(casting,0,'gatesBewer')\n})()\n",
+  "script": "// Additional routes to assigned evidence, after consolidation of the chapter references.\n// Keep the original links and the frozen reading records available for comparison.\n;(()=>{\n function companion(route, original, key, label, url) {\n  const chapter=library.chapters[route]\n  const line=chapter.lines.indexOf('^'+original)\n  const ref=chapter.refs.indexOf(original)\n  if(line<0 || ref<0 || library.sources[key]) return\n  library.sources[key]=[label,url]\n  // Keep indices stable for the deferred prose. The older link remains in the bibliography.\n  chapter.lines[line]='^'+key\n  chapter.refs.splice(ref,0,key)\n }\n companion('t6','r7Biccherna','bicchernaMetScan',\n  'Zeri and Gardner · The Met’s full catalogue (25 MB). Compare the six names on pp. 100–101 (PDF 111–112) with the three men in plate 22 (PDF 155).',\n  'https://cdn.sanity.io/files/cctd4ker/production/406ec78bacef05705545d9bcaaa267510b705082.pdf#page=111')\n companion('t12','techw20','gatesBewer',\n  'Jonathan Shaw · How Francesca Bewer and her colleagues read the marks on the back of the Gates of Paradise. Compare the two ways of making a wax model. The Chicago account is in the bibliography.',\n  'https://www.harvardmagazine.com/2007/03/the-gates-of-paradise-html')\n const trial=library.chapters.t9.refs\n const casting=trial.indexOf('b4')\n if(casting>=0 && library.sources.gatesBewer) trial.splice(casting,0,'gatesBewer')\n companion('t23','renh5_1','sistineDisplay',\n  'Pontifical Villas · Seven tapestries shown on 26 December 1519. Look for the paragraph on the arrival of all ten by 1521.',\n  'https://www.villepontificie.va/en/hystory/tapestries')\n companion('t24','renz7_2','portraitOpd',\n  'Opificio delle Pietre Dure · Who stands on the left? The opening description identifies both cardinals (Italian).',\n  'https://opificiodellepietredure.cultura.gov.it/attivita/raffaello-ritratto-di-papa-leone-x-con-i-due-cugini-cardinali-giulio-de-medici-e-luigi-de-rossi-1518-le-gallerie-degli-uffizi-firenze/')\n companion('t24','renz7_0','saccoTreccani',\n  'Treccani · The attack on 6 May and the pope’s refuge in Castel Sant’Angelo (Italian).',\n  'https://www.treccani.it/enciclopedia/sacco-di-roma_%28Dizionario-di-Storia%29/')\n library.sources.giulioTreccani=['Treccani · From Cardinal Giulio de’ Medici to Clement VII (Italian)',\n  'https://www.treccani.it/enciclopedia/clemente-vii-papa_%28Dizionario-di-Storia%29/']\n library.chapters.t24.refs.push('giulioTreccani')\n library.sources.borboneTreccani=['Treccani · Charles of Bourbon. Find the dawn assault on 6 May 1527 in the account of his last campaign (Italian).',\n  'https://www.treccani.it/enciclopedia/carlo-di-borbone_%28Enciclopedia-machiavelliana%29/']\n library.chapters.t24.refs.push('borboneTreccani')\n})()\n",
   "appendObservations": [
     {
       "url": "https://cdn.sanity.io/files/cctd4ker/production/406ec78bacef05705545d9bcaaa267510b705082.pdf",
@@ -47,6 +47,94 @@
         "gatesBewer"
       ],
       "placements": 3
+    },
+    {
+      "url": "https://www.villepontificie.va/en/hystory/tapestries",
+      "final": "https://www.villepontificie.va/en/hystory/tapestries",
+      "http": "200",
+      "result": "response received",
+      "lesson_passage": false,
+      "weeks": [
+        19,
+        20,
+        24
+      ],
+      "roles": [
+        "bibliography",
+        "set-only"
+      ],
+      "keys": [
+        "sistineDisplay"
+      ],
+      "placements": 3
+    },
+    {
+      "url": "https://opificiodellepietredure.cultura.gov.it/attivita/raffaello-ritratto-di-papa-leone-x-con-i-due-cugini-cardinali-giulio-de-medici-e-luigi-de-rossi-1518-le-gallerie-degli-uffizi-firenze/",
+      "final": "https://opificiodellepietredure.cultura.gov.it/attivita/raffaello-ritratto-di-papa-leone-x-con-i-due-cugini-cardinali-giulio-de-medici-e-luigi-de-rossi-1518-le-gallerie-degli-uffizi-firenze/",
+      "http": "200",
+      "result": "response received",
+      "lesson_passage": false,
+      "weeks": [
+        20
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "portraitOpd"
+      ],
+      "placements": 1
+    },
+    {
+      "url": "https://www.treccani.it/enciclopedia/sacco-di-roma_%28Dizionario-di-Storia%29/",
+      "final": "https://www.treccani.it/enciclopedia/sacco-di-roma_%28Dizionario-di-Storia%29/",
+      "http": "200",
+      "result": "response received",
+      "lesson_passage": false,
+      "weeks": [
+        20
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "saccoTreccani"
+      ],
+      "placements": 1
+    },
+    {
+      "url": "https://www.treccani.it/enciclopedia/clemente-vii-papa_%28Dizionario-di-Storia%29/",
+      "final": "https://www.treccani.it/enciclopedia/clemente-vii-papa_%28Dizionario-di-Storia%29/",
+      "http": "200",
+      "result": "response received",
+      "lesson_passage": false,
+      "weeks": [
+        20
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "giulioTreccani"
+      ],
+      "placements": 1
+    },
+    {
+      "url": "https://www.treccani.it/enciclopedia/carlo-di-borbone_%28Enciclopedia-machiavelliana%29/",
+      "final": "https://www.treccani.it/enciclopedia/carlo-di-borbone_%28Enciclopedia-machiavelliana%29/",
+      "http": "200",
+      "result": "response received",
+      "lesson_passage": false,
+      "weeks": [
+        20
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "borboneTreccani"
+      ],
+      "placements": 1
     }
   ]
 }
