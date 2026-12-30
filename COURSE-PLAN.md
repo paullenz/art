@@ -1,6 +1,10 @@
-## ACTIVE · AR29 9 · 00adbf27-dcb0-8330-9105-0f6d6aa39625 · 2026-12-30T15:22:35.579274Z
+## Claim released · 30 December 2026 · 15:44 UTC · AR29 9 partial
 
-Base 92b3df1605e809064e52a70ddd6c0f1edf4ce8ec. Reconcile frozen sample and exclusions, test syllabus and selected tasks, check Bellini and Memling sources, review Florence evidence and next eligible cases. Package 10 awaits valid results. Earlier W coverage suspended pending reconciliation.
+Run 00adbf27-dcb0-8330-9105-0f6d6aa39625 started 15:22:35 UTC for 14:45, leaving under 23 minutes before 15:45. Previous scheduled run 4756be22 completed at 14:08:33. This handover supersedes older 1455 claims. The previous development release was verified on 92b3df1. Current checkpoints at 47f717a, 5e5fe30, 8bc846c, 813304d, 3d975fb, 5d2fec4, d51ffe3, 620efb8, 19bb73c, 78dc81c and 167bd50 preserve the [selection](audit/p9-selection-1522.json), [replay](audit/p9-design-1522.md) and [results](audit/p9-1522.json). No lesson or public runtime changes. Intermediate Pages build 52783388293 cancelled after the next checkpoint. Selection build 52783086920 succeeded.
+
+**Gains.** All 12 general biography cases read twice internally, 11 supported and B-102 unverifiable. No independent assessment. 88 unexamined. All five controls, 12 results and 600 historical rows passed. Frozen course map passed 169 journeys per width at 320, 390 and 1280. Runtime recount 422,412 reading words, 369 views, 343 embedded. Added, replaced and cut zero. No new finding, rights or assessment change.
+
+**Next.** Continue 9 at B-113 Goujon, B-114 Limbourg, B-115 de Negker and B-116 de Werve, then B-117–120 including the Florence route from Domenico Veneziano to Gozzoli. Proceed to O, C, H and W in selection order. Keep the Ghent free-membership scan and separate Arezzo duration check open, with earlier repairs separately retested. Use all remaining packages in order, queue four groups and replenish throughout the available working window. 8 closed. 10 requires a recommendation to Paul and clearance before BIG29 resumes. Preserve fresh questions, compare endings with originals and keep material qualifications without repeated warnings.
 
 ## 30 December · 15:41 UTC · Package 9 partial · 00adbf27
 
