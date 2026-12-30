@@ -2,6 +2,10 @@
 
 Approved 30 December 2026. This register governs the sequence in both plans. Earlier handovers are historical. Work by manual request. Keep schedules paused. Use the latest main, check for active work, pin each starting commit, save verified groups with an expected head and release the claim. Update this page in place. Put detailed results in linked records.
 
+## Course decision · 30 December 2026
+
+**Pause formal course development while the catalogue expands across centuries.** Maintain existing study pages and preserve them for reuse. Prioritise new artists and wider coverage. The [Learning to See plan](FOUNDATION-YEAR.md) sets out a shared, self-contained foundation year followed by increasing choice through independent 8–12 week modules. Defer production and review the balance once more centuries are represented. This decision supersedes earlier course commissioning instructions.
+
 ## Current work
 
 **E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
