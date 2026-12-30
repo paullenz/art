@@ -51,3 +51,24 @@ The expanded exercise asks for an early design and an account. The medal supplie
 ## Extent
 
 GitHub comparison from 38326ca to 310d7ab shows only lesson, seminar, visit and index changes outside documentation and audit. From there to 70d9d98 only tools and records of review changed. Carry forward the established reading arrays at 422,412. No reading additions, cuts, replacements or image changes here.
+
+## Further access checks superseding the initial retrieval notes above
+
+* 13–14. Direct open of [Ainsworth, January 2008](https://www.metmuseum.org/essays/intentional-alterations-of-early-netherlandish-painting) succeeded. Read consecutive paragraphs beginning with the rarity of haloes, the three panels and preparation for the 1994 exhibition, then the paragraph on space. This is the accessible museum passage for both works. The linked [Goldsmith](https://www.metmuseum.org/art/collection/search/459052) itself identifies the later addition and removal. The [Carthusian](https://www.metmuseum.org/art/collection/search/435896) opening describes the corner and fly. Use the essay for the technical claim about that panel.
+* 20. The linked Met publication page now opened. The 52.2 MB CDN file failed. [Suzanne Boorsch, The Building of the Vatican, Bulletin 40.3, winter 1982–83, PDF 11](https://resources.metmuseum.org/resources/metpublications/pdf/The_Building_of_the_Vatican_The_Papacy_and_Architecture_The_Metropolitan_Museum_of_Art_Bulletin_v_40_no_3_Winter_1982_1983.pdf#page=11), indexed paragraphs on the first pier and Veneziano’s print, supply an additional route. The print repeats the medal and adds a date. The eight subsidiary domes depend on symmetry. Drawings suggest both cross types. Boorsch allows for the possibility that work began before agreement on a plan. That is why the medal can answer the design question without yielding an agreed plan.
+
+## Printed and expanded instructions
+
+Captured all 24 in Chromium under print media and again with details open. The latter contain all 24 object tasks and all 24 writing prompts verbatim. Both sets of gallery routes agree in order with the matrix and all 133 prompt placements match expanded text. Closed optional panels can hide prompts in print. The 33 historical exception indices agree by week and title. Eight required uses at eight destinations across seven weeks were compared against the expanded directions and [existing passage decisions](lesson-exceptions.jsonl).
+
+| Week | What survives substitution |
+|---|---|
+| 3 | Niemier’s opening prayer allows a list of petitions and a search for bodily description. Name the rendering. Translator unknown. |
+| 11 | Zanichelli 17 reverses the comparison page’s order. Follow the grip by artist. Use the summary for the critical judgement and Schlosser II §19, 45–46 for Ghiberti’s recollection. The photographs alone cannot report a vote. |
+| 16 | Cohn 86 supports a gap in burial recording. A gap cannot count deaths. Gordon’s Documents remain a separate choice. |
+| 18 | Rose 148–49 permits the change of name. Kline’s numbers cannot locate a quotation in Rose. |
+| 19 | WEB Classic Matthew 26.20–29 gives the shared dish before the bread. John 13.21–30 makes the offered morsel a sign. Keep the two hand tests distinct. |
+| 23 | Kaplan 108–111 or Crawford II 29–34 allows the dog proposal to be separated from the ruling. Cite the chosen wording. |
+| 24 | The supplied account supports the two-map test above even when the external page serves only a shell. |
+
+No new required failure in these eight. These are route decisions, not eight new direct downloads.
