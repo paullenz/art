@@ -1,5 +1,9 @@
 ## AR29 Package 9 continuation · claim released · 30 December 2026
 
+W021–W024 and B005–B008 were saved in `audit/package9-results-1620.jsonl` and `audit/package9-results-1625.jsonl`. B006 retains an exact direct-PDF sightline gap; the official Hospices alternative supports the arrangement but not a measured line of sight. B005, B007 and B008 have independent evidence. No public lesson, image, rights, reading-array or assessment change. **Restart:** repeat the B006 PDF check, then continue the remaining fresh-100 selection and Package 10 recommendation/clearance. Claim released.
+
+## AR29 Package 9 continuation · claim released · 30 December 2026
+
 Continuation began at 15:16:30 UTC against expected head `8ba84a61a48344043f98ef958cc776f8154f3891`. W021–W024 were reconciled against the current course map and saved in [package9-results-1620.jsonl](audit/package9-results-1620.jsonl). No public course, image, rights, reading-array or assessment change. The continuation claim is released. **Restart:** any remaining fresh-100 selection, then Package 10 recommendation and clearance.
 
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
