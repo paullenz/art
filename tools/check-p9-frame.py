@@ -64,6 +64,11 @@ def rendered(root, rows):
             key = row['category'] + str(row['draw_order'])
             page.goto('about:blank')
             check_page(page, dict(row, id=key))
+            if row['category']=='C':
+                links = page.locator('main .tieEvidence').evaluate_all("""(els, text) => els
+                    .filter(e => e.querySelector('p').textContent.includes(text))
+                    .map(e => [...e.querySelectorAll('p:nth-of-type(2) a')].map(a=>a.getAttribute('href')))""",row['passage'])
+                require(links == [row['targets']], f'{key} wrong edge links {links}')
             if row['category']=='W':
                 n = row['map_week']
                 expected = weeks[n-1]

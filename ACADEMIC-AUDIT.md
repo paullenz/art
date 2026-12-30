@@ -1,3 +1,7 @@
+## C · Draft ranking · 30 December · 00adbf27
+
+[28 candidates](audit/p9-frame-c.json), 25 routes. Compared the exact reviewed edge statement and its rendered citation list for each case, including supplementary connection sources outside library.sources. Three routes recur. The draw moves their second cases behind all first cases. Visual claims still require actual image inspection. The frozen Chromium passage checks and ranking replay passed. Review paraphrases, previous repairs and risks before drawing the two bands. Zero outcomes.
+
 ## H · Draft ranking · 30 December · 00adbf27
 
 [29 candidates](audit/p9-frame-h.json), 29 routes. One distinct claim per included essay. Hold t0 and t2 out of this draft because the initial leads revisit Chartres and early background outside the period. Ovid and Matthew are tested as readings used in the Renaissance discussions. The chapter route, resolved subject and degree of confidence accompany each extract. The frozen Chromium passage checks and ranking replay passed. Review paraphrases, previous repairs and risks before drawing the two bands. Zero outcomes.
