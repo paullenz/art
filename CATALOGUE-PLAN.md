@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 9 continuation · scheduled-20261230T144940Z · start 2026-12-30T15:16:30Z
+
+Continuation claim taken against expected main head `8ba84a61a48344043f98ef958cc776f8154f3891` after the first partial release. Four queued groups: W021–W024 course-map reconciliation, then B005–B008 independent biography checks, with a recoverable checkpoint before release. Preserve the course-map integrity rule, source qualifications and open questions.
+
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
 Started 14:49:40 UTC from `69fbcabcd2375685899a5d9b85d6db5c25edc30b`; expected-head claim was taken at `d5f919b052417cd59700939c77e8772cd79644a5`. Finished this session after four recoverable course-map groups, with the latest ledger checkpoint at `f1c94e6926c482e7d6f932dfbbef03e4ceb929fa`.
