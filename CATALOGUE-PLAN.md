@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T012012Z · UTC start 2026-12-30T01:20:12.000Z
+
+Expected head: `ce82e7e1f1775fe233f8f432810ecedd24714751`.
+Scope: AR29 Package 8 source-route and learner trials, Weeks 7–9; preserve access/evidence distinctions and test connected routes. Next handover: release this checkpoint or record exact partial IDs before taking another claim.
+
 ## AR29 · Package 8 · Weeks 4–6 checkpoint · 30 December 2026 · released · manual-20261230T010602Z
 
 [Weeks 4–6 trial and access log](audit/weeks-4-6.md) · [Access JSONL](audit/weeks-4-6.jsonl) · [Week 4](https://paullenz.github.io/art/#course/4) · [Week 5](https://paullenz.github.io/art/#course/5) · [Week 6](https://paullenz.github.io/art/#course/6). Release commit `28911b3ff0e74223f5f0d45c1dc437d72eac71c4`; source checkpoint `9e08601af946fd696483a2d36eb9ee8051470fee`.
