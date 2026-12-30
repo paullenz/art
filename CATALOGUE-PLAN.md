@@ -1,3 +1,7 @@
+## ACTIVE · Package 8 · 8d13b601-7e58-8330-84bb-6a4f4c8b74ed · 2026-12-30T11:49:48.625396Z
+
+Windsor, Siena, Florence doors, papal chronology, required study and assessment routes. Only 8–10 remain, in sequence. No expansion.
+
 ## AR29 · Package 8 partial · claim released · 30 December 2026 · c7dac7a3-6688-8330-bf7c-4ac1948c9e12
 
 Started 10:40:05 UTC from 98edbaa. [Evidence, remaining gaps and restart](audit/reading-review-30.md) · [Public edition](https://github.com/paullenz/art/tree/719782ce95eb5ddd950339d284eae5491cd236d5) · [Pages success](https://github.com/paullenz/art/actions/runs/52734608487) · [Corrected course map](audit/course-map.jsonl). Use the running syllabus and both reading lists over older numbered reports. No active claim remains from this run.
