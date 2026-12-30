@@ -1031,6 +1031,61 @@
         "182_1",
         "182_2"
       ]
+    },
+    {
+      "id": "a183",
+      "name": "Marietta Barovier",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "183_1",
+        "183_2"
+      ]
+    },
+    {
+      "id": "a184",
+      "name": "Marietta Robusti",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "184_1"
+      ]
+    },
+    {
+      "id": "a185",
+      "name": "Giovanni Battista Moroni",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "185_1",
+        "185_2"
+      ]
+    },
+    {
+      "id": "a186",
+      "name": "Andrea Schiavone",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "186_1",
+        "186_2"
+      ]
+    },
+    {
+      "id": "a187",
+      "name": "Jacopo de’ Barbari",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "187_1",
+        "187_2",
+        "187_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1082,6 +1137,29 @@
     ],
     "Paris Bordone": [
       "a182"
+    ],
+    "Marietta Barovier": [
+      "a183",
+      "catalogue",
+      "records"
+    ],
+    "Marietta Robusti": [
+      "a184",
+      "catalogue",
+      "records"
+    ],
+    "Giovanni Battista Moroni": [
+      "a185",
+      "catalogue"
+    ],
+    "Andrea Schiavone": [
+      "a186",
+      "catalogue"
+    ],
+    "Jacopo de’ Barbari": [
+      "a43",
+      "a187",
+      "catalogue"
     ]
   }
 }
