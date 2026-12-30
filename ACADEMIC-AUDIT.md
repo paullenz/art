@@ -2402,3 +2402,7 @@ The current running-syllabus rows for Weeks 5–8 were checked against `audit/co
 ## AR29 Package 9 · W009–W012 course-map reconciliation · 30 December 2026
 
 Weeks 9–12 were checked against the current course map. Titles, pairs, reading IDs and source targets agree; `t9-ref-0` is retained for Week 11, and the Week 12 correction remains Masaccio movement/rediscovery rather than Ghent. No public course or metadata change was made. Package 9 remains partial; next exact route is W013–W016 or another independent group before claim release.
+
+## AR29 Package 9 · W013–W016 course-map reconciliation · 30 December 2026
+
+Weeks 13–16 were checked against the current course map. Titles, pairs, reading IDs and source targets agree, with mapped source IDs preserved and alternatives kept separate from evidence. No public course or metadata change was made. Package 9 remains partial; next exact route is W017–W020 before claim release.
