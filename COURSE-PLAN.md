@@ -1,6 +1,8 @@
-## Active manual claim · E03b · 30 December 2026
+## E03b complete · claim released · 30 December 2026
 
-Base 8517911. Seasonal landscapes, evidence of climate and workshop practice. Manual run in progress. Schedules paused.
+[A year in six paintings](https://paullenz.github.io/art/#seasons) · [Results](audit/e03b.md) · [Revised breadth plan](audit/breadth.md) · [Expansion register](EXPANSION.md)
+
+Bruegel remains an explicit exception to the change in emphasis. E03b added 11,610 reading words and gave nine more period profiles a guided study. Next manual group is E04a, starting with Giulio Campagnola and Palma Vecchio alongside existing Venetian gaps. Check for name variants and references before assigning new IDs. Schedules remain paused.
 
 ## E03a complete · claim released · 30 December 2026
 

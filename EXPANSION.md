@@ -14,7 +14,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E03a complete · manual claim released.** [Results and evidence limits](audit/e03.md) · [Who drew the fish?](https://paullenz.github.io/art/#antwerp). Twenty-one studies, eight new sections and an optional Week 13 exercise. The 1250–1600 count is 472,340 reading words. The two first-state impressions count as two sheets and one design. Keep the larger manual groups while evidence permits.
 
-**Next manual work · E03b.** Begin with The Harvesters (42_1), the shelter in the Magdalene (42_11), the skaters (42_9) and the question of a room in a42. Reconstruct the seasonal cycle from the surviving works and evidence for Jongelinck’s ownership. Test the calendar against tools and labour. Compare a Patinir landscape and a documented family workshop version. Distinguish evidence for weather on a particular day from conventions for showing winter and from climate series. Verify comparative material and rights before promising a complete cycle. Preserve impression details, carry the [historical access exceptions](audit/p10-exceptions.md) and Arezzo chronology forward and leave schedules paused.
+**E03b complete · manual claim released.** [Results](audit/e03b.md) · [A year in six paintings](https://paullenz.github.io/art/#seasons). The Bruegel programme has added 22,880 reading words over two groups. The period total is 483,950. No new profile is claimed. Ten of 110 period profiles still lack a period guided study, down from nineteen.
+
+**Next manual work · E04a.** The [breadth plan and named research queue](audit/breadth.md) govern commissioning from here. Start with Giulio Campagnola and Palma Vecchio. Distinguish Palma Giovane. Pair their work with first readings for Jacopo Bellini and Antonello da Messina where evidence allows. Check the [artist register](audit/artist-coverage.json), [existing views](audit/coverage.jsonl), the live essays and course, and search aliases before commissioning an artist. Preserve larger manual packages by spreading them over several people and objects. Bruegel remains an explicit exception by request. Preserve the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology. Schedules stay paused.
 
 ## Order of work
 
@@ -25,7 +27,7 @@ The ranges in thousands of new words are planning estimates across multiple sess
 | E01 | Teaching and catalogue | Map existing studies. Fill the eight distinct paired-object gaps in Weeks 1, 10, 20, 22, 23 and 24. Connect the facing Santa Croce tombs, Pienza, Chellini and reliefs to workshop evidence. | 15–25 |
 | E02 | Dürer and the German Renaissance | Begin with Adam and Eve. Follow a printed design through impressions, sales, travel and copying. Then painting, self-portraiture, mathematics and reform. | 25–35 |
 | E03 | Bruegel and landscape | Connect The Harvesters and the calendar tradition to the market, rural labour, religious interpretation and the limits of climate evidence. Include Bosch, Cock, Patinir and the family workshop. | 20–30 |
-| E04 | Venice and colour | Reuse E01. Trace the changing demands of domestic portrait, church interior and public commission through Giorgione, Lotto, Titian, Tintoretto and Veronese. | 30–45 |
+| E04 | Venice and colour | Prioritise missing makers and first readings under the breadth plan. Reuse E01 and the existing major artists for comparisons of domestic portrait, church interior and public commission. | 30–45 |
 | E05 | Gothic Europe | Begin with a building, its glass, sculpture, materials, workforce and payments. Include English and French evidence and anonymous makers. | 35–50 |
 | E06 | Manuscripts and portable luxury | Compare page, binding, ivory and metalwork across England, France and Burgundy. Follow an object between owners. | 25–40 |
 | E07 | Iberian Peninsula | Develop Spanish and Portuguese production, Christian, Jewish and Islamic exchange and the consequences of empire. Keep the catalogue’s geographical scope explicit. | 30–45 |
@@ -35,7 +37,7 @@ The ranges in thousands of new words are planning estimates across multiple sess
 
 ## How to commission and release a group
 
-1. Read the coverage register, current route, neighbouring chapters and actual week. Join on stable IDs and verify the title, object and current task. Identify what a reader still cannot do. Count views, objects, studies and lessons separately.
+1. Check the breadth plan and rerun the artist audit. Separate absent names from passing references and profiles without guided works. Read the coverage register, current route, neighbouring chapters and actual week. Join on stable IDs and verify the title, object and current task. Identify what a reader still cannot do. Count views, objects, studies and lessons separately.
 2. Inspect images and rights first. Seek usable details and scale. Prefer an accessible alternative if it teaches the same point. Keep uncertain reproductions out. Record external-only views and a usable route to the evidence.
 3. Pin a question, primary or institutional evidence and serious disagreement. Keep the claim, locator, edition, source ID and access status together. Distinguish inspection, catalogue judgement and inference. Link artists, works, ideas, relationships, evidence and weeks by ID. Extend existing records incrementally.
 4. Write through particular circumstances. Vary openings and endings. Read adjacent pages for repetition. Put secondary qualifications in notes. Keep uncertainties that change the argument visible.

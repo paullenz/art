@@ -194,6 +194,11 @@
 {"id": "42_19", "title": "Pride (Superbia) from The Seven Deadly Sins", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_17", "weeks": []}
 {"id": "42_20", "title": "Avarice (Avaritia) from The Seven Deadly Sins", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_6", "weeks": []}
 {"id": "42_21", "title": "Anger (Ira) from The Seven Deadly Sins", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_16", "weeks": []}
+{"id": "42_22", "title": "The Gloomy Day", "artist": "a42", "year": 1565, "image": "embedded", "study": "guided", "pair": "42_24", "weeks": []}
+{"id": "42_23", "title": "Haymaking", "artist": "a42", "year": 1565, "image": "embedded", "study": "guided", "pair": "42_1", "weeks": []}
+{"id": "42_24", "title": "The Return of the Herd", "artist": "a42", "year": 1565, "image": "embedded", "study": "guided", "pair": "42_25", "weeks": []}
+{"id": "42_25", "title": "Hunters in the Snow", "artist": "a42", "year": 1565, "image": "embedded", "study": "guided", "pair": "42_9", "weeks": []}
+{"id": "42_26", "title": "The Census at Bethlehem", "artist": "a42", "year": 1566, "image": "embedded", "study": "guided", "pair": "69_1", "weeks": []}
 {"id": "43_1", "title": "Adam and Eve", "artist": "a43", "year": 1504, "image": "embedded", "study": "guided", "pair": "43_2", "weeks": []}
 {"id": "43_2", "title": "Adam and Eve · 19.73.1", "artist": "a43", "year": 1504, "image": "embedded", "study": "guided", "pair": "43_1", "weeks": []}
 {"id": "43_3", "title": "The Holy Family with Three Hares", "artist": "a43", "year": 1497, "image": "embedded", "study": "guided", "pair": "43_4", "weeks": []}
@@ -248,7 +253,7 @@
 {"id": "44_5", "title": "Derick Berck of Cologne", "artist": "a44", "year": 1536, "image": "embedded", "study": "guided", "pair": "44_3", "weeks": []}
 {"id": "44_6", "title": "The Countess, from \"The Dance of Death\"", "artist": "a44", "year": 1526, "image": "embedded", "study": "guided", "pair": "44_7", "weeks": []}
 {"id": "44_7", "title": "The Knight, from \"The Dance of Death\"", "artist": "a44", "year": 1526, "image": "embedded", "study": "guided", "pair": "44_6", "weeks": []}
-{"id": "45_1", "title": "Madonna and Child with Two Angels", "artist": "a45", "year": 1463, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "45_1", "title": "Madonna and Child with Two Angels", "artist": "a45", "year": 1463, "image": "embedded", "study": "guided", "pair": "55_1", "weeks": []}
 {"id": "47_1", "title": "A Woman", "artist": "a47", "year": 1435, "image": "embedded", "study": "guided", "pair": "50_1", "weeks": []}
 {"id": "47_2", "title": "Workshop of Robert Campin · Annunciation Triptych (Mérode Altarpiece)", "artist": "a47", "year": 1430, "image": "embedded", "study": "guided", "pair": "47_1", "weeks": []}
 {"id": "48_1", "title": "A Goldsmith in his Shop", "artist": "a48", "year": 1449, "image": "embedded", "study": "guided", "pair": "48_2", "weeks": []}
@@ -258,20 +263,20 @@
 {"id": "49_2", "title": "Virgin and Child · landscape probably by Simon Bening", "artist": "a49", "year": 1520, "image": "embedded", "study": "guided", "pair": "49_1", "weeks": []}
 {"id": "50_1", "title": "An Old Woman (The Ugly Duchess)", "artist": "a50", "year": 1513, "image": "embedded", "study": "guided", "pair": "50_2", "weeks": []}
 {"id": "50_2", "title": "The Moneylender and his Wife", "artist": "a50", "year": 1514, "image": "embedded", "study": "guided", "pair": "48_1", "weeks": []}
-{"id": "51_1", "title": "Adoration of the Magi · main field", "artist": "a51", "year": 1423, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "51_1", "title": "Adoration of the Magi · main field", "artist": "a51", "year": 1423, "image": "embedded", "study": "guided", "pair": "67_2", "weeks": []}
 {"id": "51_2", "title": "Madonna and Child with Angels", "artist": "a51", "year": 1410, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "52_1", "title": "Masolino and Masaccio · Saint Anne, Madonna and Child with five angels", "artist": "a52", "year": 1425, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "53_1", "title": "Santa Lucia de’ Magnoli altarpiece · main panel", "artist": "a53", "year": 1445, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "54_1", "title": "Saint Peter and Simon Magus", "artist": "a54", "year": 1465, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "54_2", "title": "Totila before Saint Benedict", "artist": "a54", "year": 1465, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "55_1", "title": "Madonna and Child · palace interior", "artist": "a55", "year": 1484, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "54_2", "title": "Totila before Saint Benedict", "artist": "a54", "year": 1465, "image": "embedded", "study": "guided", "pair": "51_1", "weeks": []}
+{"id": "55_1", "title": "Madonna and Child · palace interior", "artist": "a55", "year": 1484, "image": "embedded", "study": "guided", "pair": "45_1", "weeks": []}
 {"id": "56_1", "title": "Madonna and Child · imperial ornament", "artist": "a56", "year": 1506, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "61_1", "title": "The Virgin of Humility adored by an Este prince", "artist": "a61", "year": 1440, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "62_1", "title": "The Sultan Mehmet II", "artist": "a62", "year": 1480, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "62_2", "title": "Procession in Piazza San Marco", "artist": "a62", "year": 1496, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "62_2", "title": "Procession in Piazza San Marco", "artist": "a62", "year": 1496, "image": "embedded", "study": "guided", "pair": "42_26", "weeks": []}
 {"id": "63_1", "title": "Portrait of a Young Man", "artist": "a63", "year": 1470, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "63_2", "title": "Christ Crowned with Thorns", "artist": "a63", "year": 1470, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "64_1", "title": "The Meditation on the Passion", "artist": "a64", "year": 1490, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "64_1", "title": "The Meditation on the Passion", "artist": "a64", "year": 1490, "image": "embedded", "study": "guided", "pair": "18_11", "weeks": []}
 {"id": "64_2", "title": "Studies of a Seated Youth in Armor", "artist": "a64", "year": 1505, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "65_1", "title": "Martin Luther as an Augustinian Monk", "artist": "a65", "year": 1520, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "65_2", "title": "Workshop of Lucas Cranach the Elder · Martin Luther", "artist": "a65", "year": 1532, "image": "embedded", "study": "record", "pair": null, "weeks": []}
@@ -291,10 +296,10 @@
 {"id": "66_7", "title": "Isenheim Altarpiece · inner wings opened", "artist": "a66", "year": 1514, "image": "embedded", "study": "guided", "pair": "66_6", "weeks": []}
 {"id": "66_8", "title": "Stuppach Madonna", "artist": "a66", "year": 1516, "image": "embedded", "study": "guided", "pair": "66_6", "weeks": []}
 {"id": "66_9", "title": "Saint Erasmus and Saint Maurice", "artist": "a66", "year": 1522, "image": "embedded", "study": "guided", "pair": "65_7", "weeks": []}
-{"id": "67_1", "title": "The Milkmaid", "artist": "a67", "year": 1510, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "67_2", "title": "The Conversion of St Paul", "artist": "a67", "year": 1509, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "67_1", "title": "The Milkmaid", "artist": "a67", "year": 1510, "image": "embedded", "study": "guided", "pair": "42_24", "weeks": []}
+{"id": "67_2", "title": "The Conversion of St Paul", "artist": "a67", "year": 1509, "image": "embedded", "study": "guided", "pair": "51_1", "weeks": []}
 {"id": "68_1", "title": "Self-Portrait at an Easel", "artist": "a68", "year": 1548, "image": "embedded", "study": "guided", "pair": "73_1", "weeks": []}
-{"id": "70_2", "title": "View of Heidelberg", "artist": "a70", "year": 1589, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "70_2", "title": "View of Heidelberg", "artist": "a70", "year": 1589, "image": "embedded", "study": "guided", "pair": "42_11", "weeks": []}
 {"id": "72_1", "title": "Philip II", "artist": "a72", "year": 1565, "image": "embedded", "study": "guided", "pair": "32_7", "weeks": []}
 {"id": "73_1", "title": "Self-Portrait at the Spinet", "artist": "a73", "year": 1577, "image": "embedded", "study": "guided", "pair": "68_1", "weeks": []}
 {"id": "74_1", "title": "The Last Supper", "artist": "a74", "year": 1568, "image": "source", "study": "guided", "pair": "25_3", "weeks": []}
@@ -303,10 +308,10 @@
 {"id": "80_1", "title": "Nativity and supporting figures · Sant’Andrea pulpit", "artist": "a80", "year": 1301, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "81_1", "title": "Birth of the Virgin", "artist": "a81", "year": 1291, "image": "embedded", "study": "guided", "pair": "81_2", "weeks": []}
 {"id": "81_2", "title": "Presentation of Christ in the Temple", "artist": "a81", "year": 1291, "image": "embedded", "study": "guided", "pair": "81_1", "weeks": []}
-{"id": "82_1", "title": "Annunciation to the Shepherds · detail", "artist": "a82", "year": 1329, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "82_1", "title": "Annunciation to the Shepherds · detail", "artist": "a82", "year": 1329, "image": "embedded", "study": "guided", "pair": "42_25", "weeks": []}
 {"id": "82_2", "title": "Tree of Life and Last Supper · refectory wall", "artist": "a82", "year": 1348, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "83_1", "title": "Belles Heures of Jean de France · Annunciation", "artist": "a83", "year": 1408, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "83_2", "title": "January · Très Riches Heures", "artist": "a83", "year": 1413, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "83_2", "title": "January · Très Riches Heures", "artist": "a83", "year": 1413, "image": "embedded", "study": "guided", "pair": "42_25", "weeks": []}
 {"id": "127_1", "title": "Adoration of the Kings", "artist": "a127", "year": 1530, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "127_2", "title": "The Crucifixion", "artist": "a127", "year": 1525, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "128_1", "title": "The Last Supper", "artist": "a128", "year": 1527, "image": "embedded", "study": "record", "pair": null, "weeks": []}

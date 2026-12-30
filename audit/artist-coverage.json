@@ -1,0 +1,994 @@
+{
+  "profiles": [
+    {
+      "id": "a0",
+      "name": "Cimabue",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a1",
+      "name": "Duccio",
+      "views": 6,
+      "guided": 6,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a2",
+      "name": "Giotto",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a3",
+      "name": "Simone Martini",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a4",
+      "name": "Ambrogio Lorenzetti",
+      "views": 6,
+      "guided": 6,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a5",
+      "name": "Pietro Lorenzetti",
+      "views": 5,
+      "guided": 5,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a6",
+      "name": "Claus Sluter",
+      "views": 7,
+      "guided": 7,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a7",
+      "name": "Filippo Brunelleschi",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a8",
+      "name": "Lorenzo Ghiberti",
+      "views": 6,
+      "guided": 6,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a9",
+      "name": "Donatello",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a10",
+      "name": "Masaccio",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a11",
+      "name": "Fra Angelico",
+      "views": 6,
+      "guided": 6,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a12",
+      "name": "Jan van Eyck",
+      "views": 6,
+      "guided": 5,
+      "portraits": 1,
+      "records": []
+    },
+    {
+      "id": "a13",
+      "name": "Rogier van der Weyden",
+      "views": 4,
+      "guided": 3,
+      "portraits": 0,
+      "records": [
+        "13_5"
+      ]
+    },
+    {
+      "id": "a14",
+      "name": "Piero della Francesca",
+      "views": 4,
+      "guided": 3,
+      "portraits": 0,
+      "records": [
+        "14_7"
+      ]
+    },
+    {
+      "id": "a15",
+      "name": "Paolo Uccello",
+      "views": 5,
+      "guided": 4,
+      "portraits": 0,
+      "records": [
+        "15_2"
+      ]
+    },
+    {
+      "id": "a16",
+      "name": "Andrea Mantegna",
+      "views": 5,
+      "guided": 5,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a17",
+      "name": "Sandro Botticelli",
+      "views": 5,
+      "guided": 5,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a18",
+      "name": "Giovanni Bellini",
+      "views": 5,
+      "guided": 4,
+      "portraits": 0,
+      "records": [
+        "18_2"
+      ]
+    },
+    {
+      "id": "a19",
+      "name": "Hans Memling",
+      "views": 4,
+      "guided": 2,
+      "portraits": 2,
+      "records": []
+    },
+    {
+      "id": "a20",
+      "name": "Hugo van der Goes",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a21",
+      "name": "Hieronymus Bosch",
+      "views": 6,
+      "guided": 6,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a22",
+      "name": "Leonardo da Vinci",
+      "views": 8,
+      "guided": 6,
+      "portraits": 1,
+      "records": [
+        "22_10"
+      ]
+    },
+    {
+      "id": "a23",
+      "name": "Andrea del Verrocchio",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a24",
+      "name": "Pietro Perugino",
+      "views": 5,
+      "guided": 5,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a25",
+      "name": "Domenico Ghirlandaio",
+      "views": 7,
+      "guided": 5,
+      "portraits": 2,
+      "records": []
+    },
+    {
+      "id": "a26",
+      "name": "Donato Bramante",
+      "views": 5,
+      "guided": 5,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a27",
+      "name": "Michelangelo",
+      "views": 7,
+      "guided": 7,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a28",
+      "name": "Raphael",
+      "views": 6,
+      "guided": 5,
+      "portraits": 1,
+      "records": []
+    },
+    {
+      "id": "a29",
+      "name": "Giorgione",
+      "views": 6,
+      "guided": 2,
+      "portraits": 1,
+      "records": [
+        "29_7",
+        "29_4",
+        "29_11"
+      ]
+    },
+    {
+      "id": "a30",
+      "name": "Titian",
+      "views": 5,
+      "guided": 2,
+      "portraits": 0,
+      "records": [
+        "30_9",
+        "30_20",
+        "30_16"
+      ]
+    },
+    {
+      "id": "a31",
+      "name": "Sebastiano del Piombo",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "31_10",
+        "31_1",
+        "31_27",
+        "31_28"
+      ]
+    },
+    {
+      "id": "a32",
+      "name": "Lorenzo Lotto",
+      "views": 4,
+      "guided": 1,
+      "portraits": 1,
+      "records": [
+        "32_3",
+        "32_5"
+      ]
+    },
+    {
+      "id": "a33",
+      "name": "Tintoretto",
+      "views": 5,
+      "guided": 1,
+      "portraits": 1,
+      "records": [
+        "33_3",
+        "33_5",
+        "33_4"
+      ]
+    },
+    {
+      "id": "a34",
+      "name": "Paolo Veronese",
+      "views": 4,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "34_7",
+        "34_2",
+        "34_4"
+      ]
+    },
+    {
+      "id": "a42",
+      "name": "Pieter Bruegel the Elder",
+      "views": 26,
+      "guided": 26,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a43",
+      "name": "Albrecht Dürer",
+      "views": 47,
+      "guided": 47,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a44",
+      "name": "Hans Holbein the Younger",
+      "views": 7,
+      "guided": 5,
+      "portraits": 0,
+      "records": [
+        "44_1",
+        "44_2"
+      ]
+    },
+    {
+      "id": "a45",
+      "name": "Fra Filippo Lippi",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a47",
+      "name": "Robert Campin",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a48",
+      "name": "Petrus Christus",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a49",
+      "name": "Gerard David",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a50",
+      "name": "Quinten Massys",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a51",
+      "name": "Gentile da Fabriano",
+      "views": 2,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "51_2"
+      ]
+    },
+    {
+      "id": "a52",
+      "name": "Masolino",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "52_1"
+      ]
+    },
+    {
+      "id": "a53",
+      "name": "Domenico Veneziano",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "53_1"
+      ]
+    },
+    {
+      "id": "a54",
+      "name": "Benozzo Gozzoli",
+      "views": 2,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "54_1"
+      ]
+    },
+    {
+      "id": "a55",
+      "name": "Filippino Lippi",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a56",
+      "name": "Luca Signorelli",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "56_1"
+      ]
+    },
+    {
+      "id": "a61",
+      "name": "Jacopo Bellini",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "61_1"
+      ]
+    },
+    {
+      "id": "a62",
+      "name": "Gentile Bellini",
+      "views": 2,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "62_1"
+      ]
+    },
+    {
+      "id": "a63",
+      "name": "Antonello da Messina",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "63_1",
+        "63_2"
+      ]
+    },
+    {
+      "id": "a64",
+      "name": "Vittore Carpaccio",
+      "views": 2,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "64_2"
+      ]
+    },
+    {
+      "id": "a65",
+      "name": "Lucas Cranach the Elder",
+      "views": 9,
+      "guided": 7,
+      "portraits": 0,
+      "records": [
+        "65_1",
+        "65_2"
+      ]
+    },
+    {
+      "id": "a66",
+      "name": "Matthias Grünewald",
+      "views": 9,
+      "guided": 7,
+      "portraits": 0,
+      "records": [
+        "66_2",
+        "66_5"
+      ]
+    },
+    {
+      "id": "a67",
+      "name": "Lucas van Leyden",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a68",
+      "name": "Catharina van Hemessen",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a72",
+      "name": "Sofonisba Anguissola",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a73",
+      "name": "Lavinia Fontana",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a74",
+      "name": "Plautilla Nelli",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a79",
+      "name": "Nicola Pisano",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "79_1",
+        "79_2"
+      ]
+    },
+    {
+      "id": "a80",
+      "name": "Giovanni Pisano",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "80_1"
+      ]
+    },
+    {
+      "id": "a81",
+      "name": "Pietro Cavallini",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a82",
+      "name": "Taddeo Gaddi",
+      "views": 2,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "82_2"
+      ]
+    },
+    {
+      "id": "a83",
+      "name": "The Limbourg brothers",
+      "views": 2,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "83_1"
+      ]
+    },
+    {
+      "id": "a127",
+      "name": "Pieter van Aelst the Younger · workshop",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "127_1",
+        "127_2"
+      ]
+    },
+    {
+      "id": "a128",
+      "name": "Pieter and Willem de Pannemaker",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "128_1",
+        "128_2"
+      ]
+    },
+    {
+      "id": "a129",
+      "name": "Bernard van Orley",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a135",
+      "name": "Martin Schongauer",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a136",
+      "name": "Hans Baldung Grien",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a137",
+      "name": "Hans Burgkmair the Elder",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a138",
+      "name": "Albrecht Altdorfer",
+      "views": 3,
+      "guided": 1,
+      "portraits": 0,
+      "records": [
+        "138_1",
+        "138_2"
+      ]
+    },
+    {
+      "id": "a139",
+      "name": "Tilman Riemenschneider",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a140",
+      "name": "Hans Holbein the Elder",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a141",
+      "name": "Ambrosius Holbein",
+      "views": 4,
+      "guided": 2,
+      "portraits": 0,
+      "records": [
+        "141_1",
+        "141_2"
+      ]
+    },
+    {
+      "id": "a142",
+      "name": "Claus de Werve",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a143",
+      "name": "Jost de Negker",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a144",
+      "name": "Jacques Daret",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a145",
+      "name": "Agnes van den Bossche",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a146",
+      "name": "Simon Bening",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a147",
+      "name": "Gerard Horenbout",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a148",
+      "name": "Lucas Horenbout",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a149",
+      "name": "Susanna Horenbout",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a150",
+      "name": "Levina Teerlinc",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a151",
+      "name": "Nicholas Hilliard",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a152",
+      "name": "Isaac Oliver",
+      "views": 1,
+      "guided": 1,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a153",
+      "name": "Jean Clouet",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a154",
+      "name": "François Clouet",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a155",
+      "name": "Jean Fouquet",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a156",
+      "name": "Alonso Berruguete",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a157",
+      "name": "El Greco",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a158",
+      "name": "Nuno Gonçalves",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a159",
+      "name": "Pedro Berruguete",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a160",
+      "name": "Juan de Juni",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a161",
+      "name": "Vasco Fernandes · Grão Vasco",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a162",
+      "name": "Jorge Afonso",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a163",
+      "name": "Francisco Henriques",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a164",
+      "name": "Pierre Lescot",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a165",
+      "name": "Jean Goujon",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a166",
+      "name": "Jacques Androuet du Cerceau the Elder",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a167",
+      "name": "Robert Smythson",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a168",
+      "name": "Abraham Smith",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a169",
+      "name": "Mayken Verhulst",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a170",
+      "name": "Gaspar Vaz",
+      "views": 3,
+      "guided": 3,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a171",
+      "name": "Michelozzo",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a172",
+      "name": "Luca della Robbia",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a173",
+      "name": "Andrea della Robbia",
+      "views": 6,
+      "guided": 6,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a174",
+      "name": "Bernardo Rossellino",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a175",
+      "name": "Desiderio da Settignano",
+      "views": 2,
+      "guided": 2,
+      "portraits": 0,
+      "records": []
+    },
+    {
+      "id": "a176",
+      "name": "Antonio Rossellino",
+      "views": 4,
+      "guided": 4,
+      "portraits": 0,
+      "records": []
+    }
+  ],
+  "possible_mentions": {
+    "Palma Vecchio": [
+      "records"
+    ],
+    "Giulio Campagnola": [],
+    "Diana Scultori": [],
+    "Jean Pucelle": [],
+    "Joris Hoefnagel": [],
+    "Juan de Flandes": [],
+    "Joachim Beuckelaer": [],
+    "Joachim Patinir": [
+      "t13",
+      "a50",
+      "t58"
+    ],
+    "Pieter Aertsen": [
+      "a68"
+    ],
+    "Jacopo Bassano": [
+      "a157"
+    ],
+    "Vincenzo Catena": [
+      "a29",
+      "records",
+      "portraits"
+    ]
+  }
+}
