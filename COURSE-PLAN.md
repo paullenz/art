@@ -1896,3 +1896,10 @@ Four connection claims have been checked. C-001 is directly supported by the Roy
 ## Package 9 checkpoint · historical group H-001–H-004 · scheduled-20261230T144940Z
 
 Four historical claims have been checked. H-001 is supported by Smarthistory and independent V&A/Met structural accounts. H-002 is supported by the Met and Royal Collection Trust technical guides, with the original Smarthistory route retained as an access distinction. H-003 is kept as a qualified interpretive claim about viewing position rather than a documented workshop rule. H-004 is supported with the necessary warning that Brunelleschi's demonstrations are lost and reported through later accounts. Results are in [package9-results-1530.jsonl](audit/package9-results-1530.jsonl). Next queued group: W-001–W-004 rendered course-task checks. No runtime, image, rights, reading-count or assessment change.
+
+
+## AR29 Package 9 checkpoint · W001–W004 verified · scheduled-20261230T144940Z · 30 December 2026
+
+Saved at `f87d78c347858bd48027700d95a4f5f6a67c5e1a` in [package9-results-1538.jsonl](audit/package9-results-1538.jsonl). The current `audit/course-map.jsonl` was used as the lesson authority: Weeks 1–4 rendered titles, pairs, reading IDs, source-target arrays and alternatives agree with the running syllabus. The live Week 1 route [loaded successfully](https://paullenz.github.io/art/#course/1) with the site shell and course navigation intact. Existing questions and open endings were retained; no runtime prose, reading array, image, rights or assessment change. The prior Chromium control remains recorded at 320, 390 and 1280 px with 600 historical rows preserved.
+
+**Next.** Continue with W005–W008 or another independent Package 9 group during the remaining productive window; do not treat this checkpoint as session completion.
