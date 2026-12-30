@@ -1,4 +1,13 @@
-## ACTIVE CLAIM · manual-20261230T012012Z · UTC start 2026-12-30T01:20:12.000Z
+## AR29 · Package 8 · Weeks 7–9 route checkpoint · 30 December 2026 · partial · manual-20261230T012012Z
+
+[Weeks 7–9 checkpoint](audit/weeks-7-9.md) · [Access register](audit/weeks-7-9.jsonl) · [Week 7](https://paullenz.github.io/art/#course/7) · [Week 8](https://paullenz.github.io/art/#course/8) · [Week 9](https://paullenz.github.io/art/#course/9). Release commit to follow; source checkpoint `c57592e9cf4f7781b0c5f35c422f2c9294ac34b5`.
+
+**Verified progress.** The syllabus and reader manifest preserve the three comparisons, set readings, seminar routes, tasks and continuation links. The prompts distinguish civic commission from represented labour, epidemic causation from chronology, and fixed monument from portable authority.
+
+**Limits.** This is a route checkpoint, not a completed source audit. External destinations and live browser trials for Weeks 7–9 remain the next checks. Existing fallback notes are retained. No Package 9 or expansion credit.
+
+**Next.** Reopen the claim at Weeks 7–9 for live and source checks, then continue Week 10 onward. Do not count the group complete on route presence alone.
+\n## ACTIVE CLAIM · manual-20261230T012012Z · UTC start 2026-12-30T01:20:12.000Z
 
 Expected head: `ce82e7e1f1775fe233f8f432810ecedd24714751`.
 Scope: AR29 Package 8 source-route and learner trials, Weeks 7–9; preserve access/evidence distinctions and test connected routes. Next handover: release this checkpoint or record exact partial IDs before taking another claim.

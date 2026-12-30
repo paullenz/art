@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Weeks 7–9 route checkpoint · 30 December 2026 · partial · manual-20261230T012012Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · Weeks 7–9 are mapped and pedagogically checked, but their external source pass and live route trials remain open. No Package 9 credit.
+
+**Next route:** reopen Weeks 7–9 for live/source checks, then continue Week 10 onward. Do not count route presence as source verification.
+
 ## AR29 · Package 8 · Weeks 4–6 checkpoint · 30 December 2026 · released · manual-20261230T010602Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 4](https://paullenz.github.io/art/#course/4) · [Week 5](https://paullenz.github.io/art/#course/5) · [Week 6](https://paullenz.github.io/art/#course/6). Three connected route trials completed. Source access and evidence use are distinguished; the Week 5–6 fallback notes are now published. No Package 9 credit.
