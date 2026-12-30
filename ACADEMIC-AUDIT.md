@@ -2296,3 +2296,8 @@ Package 10 read representative routes from catalogue to study, comparison, essay
 **Verification.** The deployed index and three changed scripts matched local bytes. Both phone and desktop trials passed all eight weeks, 53 outward and return journeys per width, and the portfolio suite. No real coursework or submissions used.
 
 **Next.** Start Package 8 Week 1 and work in connected groups through 13. Then reconcile remaining uses across all 24 weeks, including the Weeks 14–16 scope gaps and unresolved evidence from this group. Deduplicate retrieval by destination and verify each task against its own locator. Keep Packages 9, 10 clearance and expansion deferred.
+
+
+## Package 8 checkpoint · run 4756be22 · 13:51 UTC
+
+Saved source checks for Weeks 4, 11 and 15 in [audit/package8-1349.md](audit/package8-1349.md). Week 12 remains an access gap. No prose, questions, images or reading counts changed. Continue with the exact source and route checks in the checkpoint before any Package 9 selection.

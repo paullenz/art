@@ -1799,3 +1799,7 @@ The shared expected-head claim and verification protocol still applies, now with
 - Historical handover · R1–R5 subsequently closed at 3b859aa, R6 at eaca4de. See the current entries at the top.
 - Q15a–c released. See the latest entry at the top for active work and the next priority.
 - Deferred · P1600-B15 review Raphael, Petrus Christus, Giovanni Bellini, Simone Martini, Paolo Uccello, Masaccio, Tilman Riemenschneider, Hans Memling, Jan van Eyck and Giotto. P1600-02d5 deferred.
+
+## Package 8 checkpoint · run 4756be22 · 13:51 UTC
+
+Saved source checks for Weeks 4, 11 and 15 in [audit/package8-1349.md](audit/package8-1349.md). Week 12 remains an access gap. No prose, questions, images or reading counts changed. Continue with the exact source and route checks in the checkpoint before any Package 9 selection.

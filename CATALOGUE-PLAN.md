@@ -1804,3 +1804,7 @@ Maintain two parallel research lists. One fills gaps in periods already represen
 - Build eighteenth- and nineteenth-century coverage including academies, abolition, photography, popular print, design and sculpture. Follow local institutions and maker networks as well as international movements.
 - Extend through twentieth-century and contemporary work in Western Europe, including film, installation, performance, conceptual, digital and community practices. Where reproduction is restricted, link to authorised collection views. Rights availability must not determine who merits study.
 - In every period look for women, underrepresented and displaced makers, collaborators, teachers, rivals and less prominent artists. Check names, aliases, dates, cultural contexts and variant attributions. Deepen sparse profiles and attach several rights-cleared works where possible.
+
+## Package 8 checkpoint · run 4756be22 · 13:51 UTC
+
+Saved source checks for Weeks 4, 11 and 15 in [audit/package8-1349.md](audit/package8-1349.md). Week 12 remains an access gap. No prose, questions, images or reading counts changed. Continue with the exact source and route checks in the checkpoint before any Package 9 selection.

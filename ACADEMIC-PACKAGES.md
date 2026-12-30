@@ -205,3 +205,7 @@ Read representative routes end to end, from catalogue to essay, exercise, markin
 ## Evidence to retain at each handover
 
 Log the baseline, pages examined, source locators, changes, unresolved questions, checks and next action in the existing audit and plans. Record any candidate finding or changed verdict in the separate register. Avoid a discovery quota. Leave strong prose intact. Measure success by the arguments a reader can now check and the tasks a learner can complete.
+
+## Package 8 checkpoint · run 4756be22 · 13:51 UTC
+
+Saved source checks for Weeks 4, 11 and 15 in [audit/package8-1349.md](audit/package8-1349.md). Week 12 remains an access gap. No prose, questions, images or reading counts changed. Continue with the exact source and route checks in the checkpoint before any Package 9 selection.
