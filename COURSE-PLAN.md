@@ -1921,3 +1921,9 @@ Saved at `318b8d245e734c6fcacf6355fdb0ea9310c51421` in [package9-results-1555.js
 Saved at `a0759e1ada7df5b4eae741eb90302c24b7910910` in [package9-results-1605.jsonl](audit/package9-results-1605.jsonl). Weeks 13–16 agree with the current `audit/course-map.jsonl` on titles, pairs, reading IDs and source-target arrays, including `techz11`, `p1600EArn`, `r6Death` and `p1600EPort`. Alternatives and access qualifications remain distinct. No runtime, image, rights, reading-array or assessment change.
 
 **Next.** Continue with W017–W020 or another independent Package 9 group, then release the claim with the exact restart point.
+
+## AR29 Package 9 checkpoint · W017–W020 verified · scheduled-20261230T144940Z · 30 December 2026
+
+Saved at `e642dfad185c29635e5408d12989ee14b5145aa8` in [package9-results-1615.jsonl](audit/package9-results-1615.jsonl). Weeks 17–20 agree with the current `audit/course-map.jsonl` on titles, pairs, reading IDs and source-target arrays. The mapped source IDs remain distinct from alternatives, and the Week 20 blocked-comparison qualification is preserved. No runtime, image, rights, reading-array or assessment change.
+
+**Next.** Package 9 remains partial. Release this run after recording the exact restart at W021–W024, then Package 10 must deliver the recommendation and clearance before BIG29.
