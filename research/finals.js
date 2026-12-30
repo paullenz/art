@@ -25,6 +25,10 @@ Object.assign(foundations.sources,{
     "Ca’ Foscari · Discussion of the 1939 examination, in Italian (PDF)",
     "https://unitesi.unive.it/retrieve/440dfcd2-34e4-43d1-96d8-7c97ecb2bd7c/775242-22142.pdf#page=147"
   ],
+  "hearingScan": [
+    "Library of Congress · F. Marion Crawford, Salve Venetia (1905), vol. II, pp. 29–34 (PDF 45–50)",
+    "https://tile.loc.gov/storage-services/service/gdc/gdclccn/05/04/03/67/v2/05040367v2/05040367v2.pdf#page=45"
+  ],
   "hearing": [
     "Transcript of Veronese’s hearing · English translation",
     "https://www.khanacademy.org/humanities/renaissance-reformation/renaissance-venice/late-renaissance-venice/a/transcript-of-the-trial-of-veronese"
@@ -59,7 +63,7 @@ foundations.lessons.push(...[
   "The fountain introduces a different kind of evidence. On page 18 Gibson evokes a dangerous drink in the Romance of the Rose. A reader who has never heard of that poem can still see the disproportion between a bird and a person. How much of Gibson’s argument about the water could that reader recover?",
   "#A second account of the same garden",
   "@pradoGarden",
-  "The text route pairs Gibson with Pilar Silva Maroto. Read her catalogue entry for the Prado’s 2016 Bosch exhibition, no. 46, pp. 330–346, in the linked web version. Find the paragraph on the high horizon and then the one beginning “In the background” on the five constructions in the water. A landscape can carry the eye across the hinge so smoothly that the people on the other side appear to have inherited Eden. A break in one of the fountains makes that inheritance precarious.",
+  "If the film or its review is unavailable, use this pairing for the whole argument. The text route pairs Gibson with Pilar Silva Maroto. Read her catalogue entry for the Prado’s 2016 Bosch exhibition, no. 46, pp. 330–346, in the linked web version. Find the paragraph on the high horizon and then the one beginning “In the background” on the five constructions in the water. A landscape can carry the eye across the hinge so smoothly that the people on the other side appear to have inherited Eden. A break in one of the fountains makes that inheritance precarious.",
   "Where Gibson brings a poem to the fountain, Silva Maroto brings its neighbour on the other wing. The second account has the advantage that a visitor can make the comparison on the spot. The first offers a reason why drinking might be dangerous. Look closely at the two structures before deciding which reading best explains a particular feature of the stonework. Agreement about the fate of the revellers leaves plenty of room to argue about how an image makes that fate intelligible.",
   "#An alternative route through conversation",
   "@falk",
@@ -93,6 +97,7 @@ foundations.lessons.push(...[
   "~29_3/29_12",
   "Open figure 2 from the source link. Match the bridge before comparing the left foreground. The published radiograph brings several exposures together. Identify a join before you interpret a line as part of the earlier figure. Ask how much of the riverbank could be reconstructed from this evidence.",
   "@earlier",
+  "If the thesis is inaccessible, return to Steinhart’s figure 2. Trace the seated figure on a piece of paper. Mark the stretches of outline you supplied yourself. Leave the history of the examination to one side until you can check it.",
   "@tempest",
   "The man with a staff has taken the place of a seated woman. Try giving each arrangement a title based on the relation between the two banks. How much of the painting’s mystery disappears with the man? Now read the museum’s discussion of Marcantonio Michiel’s description in 1530. What could a visitor to the collection identify that a modern investigator might be reluctant to name?",
   "#Return to week 1",
@@ -107,7 +112,8 @@ foundations.lessons.push(...[
   "Put a finger over the animal. The pavement now offers an approach to the table. Take the finger away. In one respect the dog obstructs our approach. In another it is a spectator who has already made the journey but may have found something more interesting than Christ. Give a precise account of where its head points. How far does the comparison with a spectator hold?",
   "#A report of a report",
   "@hearing",
-  "On 18 July 1573 Paolo Veronese was questioned about the painting. Read the opening of the exchange very slowly. Who, according to the painter, had told him of a proposed substitution for the dog? Draw a line from the people supposedly giving the instruction to the person carrying it and another to the painter recalling it. How many of those voices can you actually hear in the record?",
+  "@hearingScan",
+  "On 18 July 1573 Paolo Veronese was questioned about the painting. If the transcript asks for a browser check, turn to Crawford’s English account. On printed page 29 Veronese recalls a conversation with the prior. On page 34 the judges require a correction within three months at the painter’s expense. Does the closing decision specify what must replace the dog? Cite the version you read. Crawford introduces the exchange through Yriarte, another step between you and the Venetian record. Who, according to the painter, had told him of a proposed substitution for the dog? Draw a line from the people supposedly giving the instruction to the person carrying it and another to the painter recalling it. How many of those voices can you actually hear in the record?",
   "A proposal to insert Mary Magdalene is a splendid opportunity for practical criticism. Keep the position of Christ, the height of the table and the existing dog’s patch of floor. Try a standing Magdalene, a kneeling one and a figure bending forward. Which neighbour disappears first? Could a change in scale solve the problem? What new difficulty would it introduce?",
   "The exercise gives you a way to assess a defence on grounds of composition. It leaves open the question of why the painter made that particular defence to those particular men. A good answer under pressure might also be a perfectly sensible remark about painting.",
   "#Who asked the question?",
@@ -129,7 +135,7 @@ foundations.lessons.push(...[
   "#Twenty-two planks",
   "In Venice an enormous painted woman is moving upwards. To keep her there, somebody had to arrange twenty-two poplar planks horizontally. Start with the oddness of the two directions. The support is an accumulation of relatively short rises, edge against edge. The event asks us to imagine that a body can clear the distance between earth and heaven.",
   "@assunta",
-  "The conservators had a reason to study the space beyond the frame. They noticed movement in the panel when the organ sounded. Measurements confirmed that parts of the painting vibrated. A photograph can preserve the relationship between the Virgin and the arch above her while leaving out a physical relationship that could endanger the paint. The opening description of the frame and the report of the vibration tests support different degrees of certainty.",
+  "On the Save Venice page, find “22 horizontal poplar planks” under History, then “Vibrometric tests” further down. The conservators had a reason to study the space beyond the frame. They noticed movement in the panel when the organ sounded. Measurements confirmed that parts of the painting vibrated. A photograph can preserve the relationship between the Virgin and the arch above her while leaving out a physical relationship that could endanger the paint. If the report will not open, use this account as a summary. A test can locate movement. What more would you need to show that a particular flake of paint came loose because the organ played?",
   "%",
   "Begin at the two lifted arms among the apostles. Follow their different angles into the cloud. Continue up to the hands of the Virgin, then to the figure above her. At what point does a human gesture cease to be a sufficient explanation of the movement? Reduce the image until faces are illegible. Which parts of the argument can you still make?",
   "#A much older arrangement",

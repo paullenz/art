@@ -22,6 +22,10 @@ Object.assign(foundations.sources,{
     "Louvre · Le Combat de l’Amour et de la Chasteté",
     "https://collections.louvre.fr/ark%3A/53355/cl010059230"
   ],
+  "floraRose": [
+    "Ovid · Fasti V, John Benson Rose translation, printed pp. 148–49 (PDF 162–63)",
+    "https://upload.wikimedia.org/wikipedia/commons/7/76/The_Fasti_of_Ovid_%28IA_fastiofovid00ovid%29.pdf#page=162"
+  ],
   "floraVoice": [
     "Ovid · Fasti V, lines 195 onwards, translated by A. S. Kline",
     "https://www.poetryintranslation.com/PITBR/Latin/OvidFastiBkFive.php"
@@ -88,7 +92,7 @@ foundations.lessons.push(...[
   "Find the wasps at the extreme right. The Italian word <i>vespe</i> has made the Vespucci family a tempting candidate for the patronage. Give the insects a job in the comedy first. How much would remain unexplained if we never learnt the surname of the purchaser?",
   "#A purchaser who left instructions",
   "@brief",
-  "In January 1503 Francesco Malatesta acted for Isabella d’Este in commissioning Perugino. The opening of the document may look forbidding. Find the change from the Latin of the transaction to the Italian of the proposed invention. Look for four names, Pallade, Diana, Venere and Amore. Write them in two teams. Go to the Louvre picture and try to referee the contest without consulting its title.",
+  "The catalogue gives 19 January 1503. The transcription opens with 1502 and flags the Florentine calendar. In Florence the new year began on 25 March, so the two dates refer to the same January day. Francesco Malatesta acted for Isabella d’Este in commissioning Perugino. The opening of the document may look forbidding. Find the change from the Latin of the transaction to the Italian of the proposed invention. Look for four names, Pallade, Diana, Venere and Amore. Write them in two teams. Go to the Louvre picture and try to referee the contest without consulting its title.",
   "@limits",
   "In the instructions look for the phrase <i>quatro prime</i>. Isabella allows a reduction in the population of her crowded story while protecting its four principals. A small drawing accompanied the words. Make a distinction between a character the artist could omit and a decision he could still make about a character he had to retain. Which freedom would matter more to a painter?",
   "@combat",
@@ -106,7 +110,8 @@ foundations.lessons.push(...[
   "%",
   "We are so practised at giving a painted figure a name that the next operation may seem absurd. Count the people twice. First count the bodies. Then count the individuals you think the bodies represent. If you get different answers, you have already made an argument about time.",
   "@floraVoice",
-  "Ovid lets Flora speak in the fifth book of the Fasti. Find the passage beginning at line 195. In her account a difference between a Greek and a Latin name takes a little explaining. Then the business of telling a story in the first person takes over. Make a list of the verbs in the account of the pursuit. Put a mark at the point where the speaker starts to describe what she acquired afterwards.",
+  "@floraRose",
+  "Ovid lets Flora speak in the fifth book of the Fasti. Use lines 195–212 in Kline or find “Chloris I was” on printed page 148 in Rose. The verse numbers in the older translation run differently. Name the translation you use, especially when describing the pursuit. In her account a difference between a Greek and a Latin name takes a little explaining. Then the business of telling a story in the first person takes over. Make a list of the verbs in the account of the pursuit. Put a mark at the point where the speaker starts to describe what she acquired afterwards.",
   "Try reading the painted flowers as a piece of speech. What has become of the words in which the woman might tell us what happened? On the page the same speaker can remember running away and describe the privileges of her subsequent position. In the grove the spectator can look at the fleeing woman and the richly dressed figure beside her at the same time. Who gets to decide how one experience bears on the other?",
   "#Run the story in the wrong direction",
   "@spring",
@@ -135,10 +140,10 @@ foundations.lessons.push(...[
   "!22_101",
   "Here is an arrangement with a solitary diner on the near side. The upper row looks temptingly like a first attempt at the mural. Before you put it at the beginning of a sequence of designs, look at the lower right of the sheet. Do the additional figures occupy the same imaginary room? What would you have to do to the paper to fit them round the table?",
   "@twice",
-  "Find <i>Study after a Last Supper</i> in the National Gallery exhibition guide. The small word “after” is doing an extraordinary amount of work. The guide identifies two appearances of the name Filippo, one above and another below. It also distinguishes the evidence of the handwriting from judgements about the quality of the drawing.",
+  "Find <i>Study after a Last Supper</i> on PDF page 32 of the National Gallery guide, catalogue 69. The small word “after” is doing an extraordinary amount of work. The guide identifies two appearances of the name Filippo, one above and another below. It also distinguishes the evidence of the handwriting from judgements about the quality of the drawing.",
   "Think of three reasons why someone might write a name twice. He could be copying separate groups from an existing picture, trying alternative positions for one man or simply losing track of the company. What observation on the sheet would make each possibility more persuasive? The museum’s proposal is a hypothesis you can interrogate.",
   "@windsor",
-  "Open the Windsor sheet separately. The Royal Collection identifies it as the earliest surviving sketch for the composition. Isolate the small group at the upper left and then the incident on its right. Write a caption for each in which the main verb belongs to Judas. Compare those verbs with the one you would choose for the finished mural.",
+  "Open the Windsor sheet separately. If it fails to load, stay with the Venice sheet. Give one caption to the near-side diner there and another to Judas in the mural. Explain what the two positions reveal about a viewer’s access to his face. Leave the order of Leonardo’s sketches open. The Royal Collection identifies the Windsor sheet as the earliest surviving sketch for the composition. Isolate the small group at the upper left and then the incident on its right. Write a caption for each in which the main verb belongs to Judas. Compare those verbs with the one you would choose for the finished mural.",
   "?If the Venice drawing records someone else’s work, must it leave the argument?|It might tell you what arrangements Leonardo examined and which details interested him. It becomes much harder to use it to date a decision about his own mural. A record of looking and a proposal for a client answer different questions.",
   "#An interruption with more than one consequence",
   "Open Matthew 26 and John 13 below. In Matthew, mark the interval between the announcement of betrayal, the reference to the dish and the giving of bread. In John, sketch the route of a question from Peter through another disciple to Jesus. Place a small cross where you think that question is being asked in the picture.",
@@ -154,7 +159,7 @@ foundations.lessons.push(...[
   "#Start with a crack",
   "A long crack opened in the Sistine ceiling in May 1504. Bramante intervened with tie rods. A few years later Michelangelo was employed to paint the vault. The Vatican Museums suggest a connection between the structural trouble and the decision to renew the decoration. Preserve that small degree of doubt. A damaged surface can explain an opportunity for a commission without explaining why anybody should paint the creation of the world on it.",
   "@vault",
-  "Find the terms of the contract signed on 8 May 1508. Put twelve apostles on your imaginary ceiling and allow ornament to occupy the remaining space. Now identify the twelve great seated figures around the central narratives in the executed work. What can you preserve of the earlier design simply by keeping the number twelve? How much intellectual work would it take to replace an apostle with a prophet or a pagan sibyl?",
+  "Find 8 May 1508 in the Vatican account. The museum summarises the contract. Which decisions does its summary leave unassigned? Put twelve apostles on your imaginary ceiling and allow ornament to occupy the remaining space. Now identify the twelve great seated figures around the central narratives in the executed work. What can you preserve of the earlier design simply by keeping the number twelve? How much intellectual work would it take to replace an apostle with a prophet or a pagan sibyl?",
   "#Walk the ceiling twice",
   "The photograph lays the chapel on its side. The entrance is at the left of this view. The altar is at the right. The viewer below turns each central scene upright. Begin at the entrance and move towards the altar. Count the bodies you can distinguish at first sight in the Flood. Repeat the exercise for the Creation of Adam. What happens to the demand the painter makes on your eyesight?",
   "&",
