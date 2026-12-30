@@ -1,3 +1,15 @@
+# Package 8 · Week 19 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T084524Z
+
+[Detailed audit](audit/weeks-19.md) · [Week 19](https://paullenz.github.io/art/#course/19). The route and required-use checks completed, and the stale Week 19 source-commentary list was repaired from Week 21 Leonardo references to the matching Botticelli/domestic-furnishing sources. No Package 9 credit.
+
+**Verified academic progress.** Week 19 preserves the Venus and Mars / Combat of Love and Chastity comparison, the three set readings, the domestic-furnishing lab, the female-spectator exercise, notes/export controls and the Week 20 handoff. Uffizi, National Gallery and Louvre records support the bounded object and patronage claims; later interpretations remain qualified.
+
+**Limits.** Mobile-width reruns for Weeks 7–19 remain open; the Barolsky PDF and some secondary routes were not used as full-text evidence. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next.** Continue at Week 20, then reconcile Weeks 1–19 against the earlier Weeks 20–24 records and finish mobile checks before closing Package 8.
+
 # Package 8 · Week 18 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T074027Z

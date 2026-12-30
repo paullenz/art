@@ -1,7 +1,14 @@
-## ACTIVE CLAIM · manual-20261230T084524Z · UTC start 2026-12-30T08:45:24Z
+## AR29 · Package 8 · Week 19 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 
-Expected head: `fc567321c1a80db035b7c320f8625b6ef013ba6c`.
-Scope: AR29 Package 8 Week 19 source-route and learner trial, followed by Week 20 if evidence and time permit. Preserve bounded access notes, check each required source use, route composition, notes/export controls and continuation links. No Package 9 or expansion credit. Save a verified checkpoint before advancing and release this claim before handoff.
+[Detailed audit](audit/weeks-19.md) · [Access JSONL](audit/weeks-19.jsonl) · [Week 19](https://paullenz.github.io/art/#course/19). Route composition and required source-use checks completed; repaired the Week 19 source-commentary list so it points to the Botticelli/household route rather than Week 21’s Leonardo references. No prose, image, rights, authorship or catalogue entry changed.
+
+**Verified academic progress:** “Antiquity in the home” renders *Venus and Mars* (17_14) with Perugino’s *Combat of Love and Chastity* (24_4), readings t19, a17, a24, the domestic-furnishing lab, written exercise, notes/export controls and the Week 20 handoff. Uffizi and National Gallery records support the Primavera household context and Botticelli’s *Venus and Mars* format; the Louvre record supports Isabella d’Este’s 1503 commission, 1505 completion and the recorded lower-edge enlargement of Perugino’s canvas. Documentary claims remain separate from interpretations of marriage, fertility, or ancient literary sources.
+
+**Finding repaired:** the optional “At the source” panel for Week 19 had been keyed to debc50/debc51, which belong to the Week 21 Leonardo route. It now uses t19-ref-0, t19-ref-3 and t19-ref-4 (Uffizi Primavera, National Gallery Venus and Mars, and The Met marriage chest), matching the route. The Louvre object record remains attached to 24_4 in the catalogue data; no image or rights change was needed.
+
+**Limits:** mobile-width reruns for Weeks 7–19 remain open; direct access to the Barolsky PDF and some secondary routes was not relied upon in this checkpoint. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next route:** Continue at Week 20, then reconcile Weeks 1–19 against the earlier Weeks 20–24 records and finish the mobile checks before closing Package 8.
 
 ## AR29 · Package 8 · Week 18 checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 

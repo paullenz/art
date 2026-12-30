@@ -126,7 +126,7 @@ function portfolioLink(n){
  return '<p class="portfolioRoute"><b>'+label+'</b><br>'+portfolioPrompts[n-1]+'</p>'
 }
 const sources={
-  7:['s7'],8:['p1','t7-ref-3'],11:['t9-ref-0'],17:['t19-ref-2'],18:['t19-ref-1'],19:['debc50','debc51'],21:['debd30','debb32'],22:['xray'],23:['lev']
+  7:['s7'],8:['p1','t7-ref-3'],11:['t9-ref-0'],17:['t19-ref-2'],18:['t19-ref-1'],19:['t19-ref-0','t19-ref-3','t19-ref-4'],21:['debd30','debb32'],22:['xray'],23:['lev']
 }
 let progress={}
 try{progress=JSON.parse(localStorage.getItem(key))||{}}catch{}

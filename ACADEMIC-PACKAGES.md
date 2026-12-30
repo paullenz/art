@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Week 19 source checkpoint · 30 December 2026 · released · run manual-20261230T084524Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 19 audit](audit/weeks-19.md) · [Week 19](https://paullenz.github.io/art/#course/19). Route and required-use checks completed; the Week 19 source panel now points to the matching Botticelli/domestic-furnishing references rather than Week 21’s Leonardo keys. Access boundaries remain explicit. No Package 9 credit.
+
+**Next route:** Week 20, then reconcile Weeks 1–19 against the earlier Weeks 20–24 records. Revisit mobile checks for Weeks 7–19 before closing Package 8.
+
 ## AR29 · Package 8 · Week 18 source checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 18 audit](audit/weeks-18.md) · [Week 18](https://paullenz.github.io/art/#course/18). Route and required-use checks completed; the bounded fallback now matches the Portinari–Sassetti–printed-image route. Access boundaries remain explicit. No Package 9 credit.
