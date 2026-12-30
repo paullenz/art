@@ -1,3 +1,9 @@
+## E07 complete · manual claim released · 30 December 2026
+
+[From Cervera to Évora](https://paullenz.github.io/art/#iberia) · [Results and limits](audit/e07.md) · [Next work](EXPANSION.md)
+
+Six new profiles, fifteen views of twelve objects and 6,610 reading words. The period now has 139 profiles, 504 views and 520,222 reading words. E08 begins with new names in Renaissance sculpture and questions of collaboration. Scheduled runs and formal course production remain paused.
+
 ## E06 complete · manual claim released · 30 December 2026
 
 [Changing hands](https://paullenz.github.io/art/#bookarts) · [Results and limits](audit/e06.md) · [Next work](EXPANSION.md)

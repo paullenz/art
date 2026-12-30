@@ -1220,6 +1220,75 @@
         "199_2",
         "199_3"
       ]
+    },
+    {
+      "id": "a200",
+      "name": "Juan de Flandes",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "200_1",
+        "200_2",
+        "200_3"
+      ]
+    },
+    {
+      "id": "a201",
+      "name": "Frei Carlos",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "201_1",
+        "201_2"
+      ]
+    },
+    {
+      "id": "a202",
+      "name": "Joseph Hazarfati and the Cervera Bible team",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "202_1",
+        "202_2",
+        "202_3"
+      ]
+    },
+    {
+      "id": "a203",
+      "name": "The silk weavers of Granada",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "203_1",
+        "203_2",
+        "203_3"
+      ]
+    },
+    {
+      "id": "a204",
+      "name": "The potters of Manises",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "204_1",
+        "204_2",
+        "204_3"
+      ]
+    },
+    {
+      "id": "a205",
+      "name": "Luis de Morales",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "205_1"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1249,7 +1318,11 @@
       "a199",
       "catalogue"
     ],
-    "Juan de Flandes": [],
+    "Juan de Flandes": [
+      "a200",
+      "a201",
+      "catalogue"
+    ],
     "Joachim Beuckelaer": [],
     "Joachim Patinir": [
       "t13",
@@ -1347,6 +1420,26 @@
     "Georg Bocskay": [
       "a198",
       "a199",
+      "catalogue"
+    ],
+    "Frei Carlos": [
+      "a201",
+      "catalogue",
+      "records"
+    ],
+    "Joseph Hazarfati and the Cervera Bible team": [
+      "a202",
+      "catalogue"
+    ],
+    "The silk weavers of Granada": [
+      "catalogue"
+    ],
+    "The potters of Manises": [
+      "a204",
+      "catalogue"
+    ],
+    "Luis de Morales": [
+      "a205",
       "catalogue"
     ]
   }

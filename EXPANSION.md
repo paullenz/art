@@ -8,8 +8,6 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 ## Current work
 
-**Active manual claim E07 · 30 December 2026 · starting at 991f105.** Iberia. Skip until released.
-
 **E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
 
 **E02a complete · manual claim released.** [Results](audit/e02.md) · [Print room](https://paullenz.github.io/art/#prints). E01 is live. E02a adds 18 studies of 16 designs, ten sections on the artist and trade, and a comparison viewer. The edition now has 438,868 reading words. Continue to aim for roughly twice E01 per manual group when the evidence warrants it. Record text, distinct works, images and reader journeys separately.
@@ -30,7 +28,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E06 complete · manual claim released.** [Changing hands](https://paullenz.github.io/art/#bookarts) · [Results](audit/e06.md). Six new profiles, thirteen views and fourteen comparisons. The period now has 513,612 reading words, 133 profiles and 489 views. Named binders and metalworkers remain opportunities for a later pass.
 
-**Next manual work · E07.** Follow the [breadth plan](audit/breadth.md). Start with Juan de Flandes and the dispersed panels made for Isabella of Castile. Investigate further Spanish and Portuguese makers, including evidence of exchange between Jewish, Islamic and Christian communities where the objects support it. Distinguish origin, training, place of work and later ownership. Check previous mentions against the loaded catalogue. Prioritise new profiles over studies. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+**E07 complete · manual claim released.** [From Cervera to Évora](https://paullenz.github.io/art/#iberia) · [Results](audit/e07.md). Six profiles, fifteen views and sixteen comparisons. The period now has 139 profiles, 504 views and 520,222 reading words.
+
+**Next manual work · E08.** Follow the [breadth plan](audit/breadth.md). Start with Antonio and Piero del Pollaiuolo. Distinguish shared commissions, contested attributions and work for other media. Seek additional sculptors, founders or goldsmiths without profiles. Reuse existing Donatello, Verrocchio, Robbia and Michelangelo material as comparisons. Reserve Aertsen and Beuckelaer for the E09 group on labour. Check names and earlier mentions before adding profiles. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

@@ -356,3 +356,7 @@ Eight public-domain Met images under CC0 and one CC0 photograph by 14GTR of the 
 ## E06 · Books, ivory and tapestry · 30 December 2026
 
 Eight Met public-domain object records with CC0 images and five public-domain Getty manuscript reproductions from individual Wikimedia Commons file pages. [Image sources, rights pages, leaf numbers, saved dimensions and hashes](research/e06/objects.json). JPEGs reduced and metadata stripped for delivery. The manuscript link covers the complete volume. Folios 4, 45 and 124 credit both campaigns. Folios 135v and 143v belong to the added alphabet. No reproduction of the other comparative material linked from the essays.
+
+## E07 · Iberia · 30 December 2026
+
+[Image and rights records](research/e07/objects.json) for ten Met Open Access images under CC0, three public-domain pages or openings of the Cervera Bible from the Biblioteca Nacional de Portugal via Commons and two CC BY 3.0 photographs by Sailko of the Annunciation, including a crop and a detail. JPEGs resized and embedded metadata stripped. Artist credit, photographer, changes, source and licence are displayed in the records. The article measurement for the whole Annunciation differs from Commons. The curtain is comparative and its place of production is unresolved.
