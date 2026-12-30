@@ -2364,3 +2364,8 @@ A current KIK-IRPA treatment summary provides a reliable alternative for Week 12
 ## Package 9 selection checkpoint · scheduled-20261230T144940Z
 
 A fresh selection has been generated from the frozen runtime and committed in [audit/package9-selection-1455.json](audit/package9-selection-1455.json), with 12 general and eight targeted rows in each of B, O, C, H and W. The original 500, withdrawn historical 100 and five controls are excluded. The selection is committed before outcomes are recorded. Package 9 remains active.
+
+
+## Package 9 selection correction · scheduled-20261230T144940Z
+
+The frozen selection remains 100 rows with 12 general and eight targeted checks in each category. W rows are page-level assertions about what the rendered lesson asks students to do, so their predicate is recorded as `asks`, not as a historical fact. The selection commit is `6646180e35dbc920a33cd052ebe3f5c929ea3f4f`; outcomes remain unrecorded.

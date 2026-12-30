@@ -36,7 +36,7 @@
   ],
   "sample": [],
   "selection": "audit/package9-selection-1455.json",
-  "selection_commit": null,
+  "selection_commit": "6646180e35dbc920a33cd052ebe3f5c929ea3f4f",
   "selection_generated": "2026-12-30T14:49:40Z",
-  "selection_note": "Fresh Package 9 selection. Historical 500 and withdrawn 100 remain excluded."
+  "selection_note": "Fresh Package 9 selection. Historical 500 and withdrawn 100 remain excluded. W rows test the rendered lesson tasks as page-level assertions."
 }
