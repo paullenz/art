@@ -1,0 +1,326 @@
+{
+  "43_1": {
+    "objectID": 360385,
+    "accessionNumber": "68.793.16",
+    "title": "Adam and Eve",
+    "objectDate": "1504",
+    "medium": "Engraving",
+    "dimensions": "Sheet: 9 3/4 × 7 1/2 in. (24.7 × 19.1 cm)",
+    "creditLine": "The George Khuner Collection, Gift of Mrs. George Khuner, 1968",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815431.jpg",
+    "isPublicDomain": true,
+    "sort": 1504,
+    "path": "plates/adam.jpg",
+    "size": [
+      1180,
+      1550
+    ],
+    "sha256": "da3503d5b30a4a8df8f3fd70dd99df8084592fbd8c12ccdcf5be9990067ccef6"
+  },
+  "43_2": {
+    "objectID": 336222,
+    "accessionNumber": "19.73.1",
+    "title": "Adam and Eve",
+    "objectDate": "1504",
+    "medium": "Engraving",
+    "dimensions": "9 7/8 x 7 7/8in. (25.1 x 20cm)",
+    "creditLine": "Fletcher Fund, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP816026.jpg",
+    "isPublicDomain": true,
+    "sort": 1504,
+    "path": "plates/43_2.jpg",
+    "size": [
+      1225,
+      1550
+    ],
+    "sha256": "bff4c3942a1fa1670142a23a70388228e22611fbcf27ab83a8e8fabfa1bed98d"
+  },
+  "43_3": {
+    "objectID": 359765,
+    "accessionNumber": "19.73.168",
+    "title": "The Holy Family with Three Hares",
+    "objectDate": "ca. 1497–98",
+    "medium": "Woodcut, first state of nine",
+    "dimensions": "image: 15 1/8 x 11 in. (38.4 x 27.9 cm) trimmed to block line",
+    "creditLine": "Gift of Junius Spencer Morgan, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP816951.jpg",
+    "isPublicDomain": true,
+    "sort": 1497,
+    "path": "plates/43_3.jpg",
+    "size": [
+      1159,
+      1550
+    ],
+    "sha256": "7a835e719481632dee492ca3678f603afc568d3499e58b6f73bd086245422766"
+  },
+  "43_4": {
+    "objectID": 387578,
+    "accessionNumber": "19.73.211",
+    "title": "The Birth of the Virgin, from \"The Life of the Virgin\"",
+    "objectDate": "ca. 1503",
+    "medium": "Woodcut",
+    "dimensions": "sheet: 11 5/8 x 8 1/8 in. (29.5 x 20.7 cm)",
+    "creditLine": "Gift of Junius Spencer Morgan, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP816142.jpg",
+    "isPublicDomain": true,
+    "sort": 1503,
+    "path": "plates/43_4.jpg",
+    "size": [
+      1108,
+      1550
+    ],
+    "sha256": "b949725446198c4e46c71d60396da4d94af0fd7bf1862d21759d15b65c1a5ec2"
+  },
+  "43_5": {
+    "objectID": 388044,
+    "accessionNumber": "1975.653.30",
+    "title": "The Last Supper, from \"The Small Passion\"",
+    "objectDate": "ca. 1508",
+    "medium": "Woodcut",
+    "dimensions": "sheet: 5 1/16 x 3 7/8 in. (12.8 x 9.8 cm)",
+    "creditLine": "The George Khuner Collection, Gift of Mrs. George Khuner, 1975",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP820442.jpg",
+    "isPublicDomain": true,
+    "sort": 1508,
+    "path": "plates/43_5.jpg",
+    "size": [
+      1239,
+      1550
+    ],
+    "sha256": "ea8b637395e6aaa731ed3fca2d3d6c4830584b7882aa15288d47286e8cbdd59a"
+  },
+  "43_6": {
+    "objectID": 336215,
+    "accessionNumber": "19.73.209",
+    "title": "The Four Horsemen, from \"The Apocalypse\"",
+    "objectDate": "1498",
+    "medium": "Woodcut",
+    "dimensions": "Sheet: 15 1/4 x 11 7/16 in. (38.8 x 29.1 cm)\r\nImage: 15 1/4 x 11 in. (38.7 x 27.9 cm)",
+    "creditLine": "Gift of Junius Spencer Morgan, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP816773.jpg",
+    "isPublicDomain": true,
+    "sort": 1498,
+    "path": "plates/43_6.jpg",
+    "size": [
+      1141,
+      1550
+    ],
+    "sha256": "4c133726cd69d1c1d7681d620a9ca0d54bb37ff3117d0d971750298c722ff271"
+  },
+  "43_7": {
+    "objectID": 388123,
+    "accessionNumber": "1975.653.66",
+    "title": "The Four Avenging Angels, from \"The Apocalypse\"",
+    "objectDate": "1498",
+    "medium": "Woodcut",
+    "dimensions": "sheet: 17 3/8 x 11 15/16 in. (44.1 x 30.3 cm)\r\nplate: 15 1/2 x 11 1/16 in. (39.4 x 28.1 cm)",
+    "creditLine": "The George Khuner Collection, Gift of Mrs. George Khuner, 1975",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP816916.jpg",
+    "isPublicDomain": true,
+    "sort": 1498,
+    "path": "plates/43_7.jpg",
+    "size": [
+      1093,
+      1550
+    ],
+    "sha256": "37e271e1814ec54f036d7d48ffbd3d3a0f85ed27c7d6df19b7b1d191989025cd"
+  },
+  "43_8": {
+    "objectID": 356497,
+    "accessionNumber": "19.73.159",
+    "title": "The Rhinoceros",
+    "objectDate": "1515",
+    "medium": "Woodcut",
+    "dimensions": "image: 8 3/8 x 11 5/8 in. (21.3 x 29.5 cm) trimmed to block line except at top\r\nsheet: 9 3/8 x 11 3/4 in. (23.8 x 29.9 cm)",
+    "creditLine": "Gift of Junius Spencer Morgan, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DT241450.jpg",
+    "isPublicDomain": true,
+    "sort": 1515,
+    "path": "plates/43_8.jpg",
+    "size": [
+      1450,
+      1160
+    ],
+    "sha256": "c3445dd0184e12ca4437862f60062e7783033547b6203aec2ffc8697eb8bfe69"
+  },
+  "43_9": {
+    "objectID": 336232,
+    "accessionNumber": "19.73.65",
+    "title": "Saint Eustace",
+    "objectDate": "ca. 1501",
+    "medium": "Engraving",
+    "dimensions": "Sheet: 13 3/4 × 10 3/16 in. (35 × 25.9 cm)",
+    "creditLine": "Fletcher Fund, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815994.jpg",
+    "isPublicDomain": true,
+    "sort": 1501,
+    "path": "plates/43_9.jpg",
+    "size": [
+      1151,
+      1550
+    ],
+    "sha256": "e89661f25973e5db65529b12880445943949ae8d7167a9f275f33a1e0ab58910"
+  },
+  "43_10": {
+    "objectID": 336223,
+    "accessionNumber": "43.106.2",
+    "title": "Knight, Death, and the Devil",
+    "objectDate": "1513",
+    "medium": "Engraving",
+    "dimensions": "Sheet: 9 13/16 x 7 11/16 in. (25 x 19.6 cm)\r\nPlate: 9 9/16 x 7 3/8 in. (24.3 x 18.8 cm)",
+    "creditLine": "Harris Brisbane Dick Fund, 1943",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP102226.jpg",
+    "isPublicDomain": true,
+    "sort": 1513,
+    "path": "plates/43_10.jpg",
+    "size": [
+      1210,
+      1550
+    ],
+    "sha256": "a265a42f7300f0f3fe73085a015d174c47c2f1b1b2b197a82b8d77cbf922a2a5"
+  },
+  "43_11": {
+    "objectID": 336228,
+    "accessionNumber": "43.106.1",
+    "title": "Melencolia I",
+    "objectDate": "1514",
+    "medium": "Engraving",
+    "dimensions": "Sheet: 9 1/2 × 7 3/8 in. (24.1 × 18.7 cm)",
+    "creditLine": "Harris Brisbane Dick Fund, 1943",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP820348.jpg",
+    "isPublicDomain": true,
+    "sort": 1514,
+    "path": "plates/43_11.jpg",
+    "size": [
+      1227,
+      1550
+    ],
+    "sha256": "855ce1191cede63d008d22f58ee296e1ad873137611aa099f51b987a7f6f341c"
+  },
+  "43_12": {
+    "objectID": 360018,
+    "accessionNumber": "19.73.85",
+    "title": "Melencolia I",
+    "objectDate": "1514",
+    "medium": "Engraving; second state",
+    "dimensions": "Sheet: 9 1/2 × 7 7/16 in. (24.1 × 18.9 cm) trimmed to plate line",
+    "creditLine": "Fletcher Fund, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815742.jpg",
+    "isPublicDomain": true,
+    "sort": 1514,
+    "path": "plates/43_12.jpg",
+    "size": [
+      1208,
+      1550
+    ],
+    "sha256": "b5a90ba47e1d0e809d18cd51742886b142899384b3fe2d3848a2846eaf06308f"
+  },
+  "43_13": {
+    "objectID": 336229,
+    "accessionNumber": "19.73.68",
+    "title": "Saint Jerome in His Study",
+    "objectDate": "1514",
+    "medium": "Engraving",
+    "dimensions": "sheet: 9 11/16 x 7 7/16 in. (24.6 x 18.9 cm) trimmed on plate line",
+    "creditLine": "Fletcher Fund, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP820349.jpg",
+    "isPublicDomain": true,
+    "sort": 1514,
+    "path": "plates/43_13.jpg",
+    "size": [
+      1201,
+      1550
+    ],
+    "sha256": "14c435c9a09e298a2a8cb7882163bb01835963c46b98854ae7b291464c82b87b"
+  },
+  "43_14": {
+    "objectID": 336231,
+    "accessionNumber": "19.73.120",
+    "title": "Erasmus of Rotterdam",
+    "objectDate": "1526",
+    "medium": "Engraving",
+    "dimensions": "sheet: 9 3/4 x 7 1/2 in. (24.8 x 19.1 cm) trimmed within plate line at top and bottom, slight margin at sides",
+    "creditLine": "Fletcher Fund, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815934.jpg",
+    "isPublicDomain": true,
+    "sort": 1526,
+    "path": "plates/43_14.jpg",
+    "size": [
+      1233,
+      1550
+    ],
+    "sha256": "6199475af0e27ddebf66b5ed215b42990b7c2bab89d8429b05092d49610679f6"
+  },
+  "43_15": {
+    "objectID": 391285,
+    "accessionNumber": "1984.1201.22",
+    "title": "Frederick the Wise, Elector of Saxony",
+    "objectDate": "1524",
+    "medium": "Engraving",
+    "dimensions": "Sheet: 7 1/2 × 4 15/16 in. (19.1 × 12.5 cm)",
+    "creditLine": "George Khuner Collection, Bequest of Marianne Khuner, 1984",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815930.jpg",
+    "isPublicDomain": true,
+    "sort": 1524,
+    "path": "plates/43_15.jpg",
+    "size": [
+      1030,
+      1550
+    ],
+    "sha256": "adf0cb9ce6ae6f1246a07e8d24089d7db7f6971aa97676c5c3170848831d1999"
+  },
+  "43_16": {
+    "objectID": 391272,
+    "accessionNumber": "1984.1201.20",
+    "title": "The Peasant Couple at Market",
+    "objectDate": "1519",
+    "medium": "Engraving",
+    "dimensions": "Sheet: 4 5/8 × 2 15/16 in. (11.7 × 7.4 cm)",
+    "creditLine": "George Khuner Collection, Bequest of Marianne Khuner, 1984",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815910.jpg",
+    "isPublicDomain": true,
+    "sort": 1519,
+    "path": "plates/43_16.jpg",
+    "size": [
+      998,
+      1550
+    ],
+    "sha256": "7d8c6f0901190a0c3d061032082e3a0bbe542ba0c7a4b05af2cb0a8f528d4d2c"
+  },
+  "43_17": {
+    "objectID": 336220,
+    "accessionNumber": "19.73.113",
+    "title": "Coat of Arms with a Skull",
+    "objectDate": "1503",
+    "medium": "Engraving",
+    "dimensions": "Plate: 8 11/16 x 6 1/4 in. (22.1 x 15.8 cm)\r\nSheet: 9 9/16 x 7 in. (24.3 x 17.9 cm)",
+    "creditLine": "Fletcher Fund, 1919",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815407.jpg",
+    "isPublicDomain": true,
+    "sort": 1503,
+    "path": "plates/43_17.jpg",
+    "size": [
+      1160,
+      1550
+    ],
+    "sha256": "4ef769da7341701eecbf08a44c1165e4ec25e7c6376355af313b50492d29d072"
+  },
+  "43_18": {
+    "objectID": 391112,
+    "accessionNumber": "1984.1201.13",
+    "title": "Nemesis (The Great Fortune)",
+    "objectDate": "ca. 1501",
+    "medium": "Engraving",
+    "dimensions": "Sheet: 13 5/16 × 9 1/8 in. (33.8 × 23.2 cm)",
+    "creditLine": "George Khuner Collection, Bequest of Marianne Khuner, 1984",
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815419.jpg",
+    "isPublicDomain": true,
+    "sort": 1501,
+    "path": "plates/43_18.jpg",
+    "size": [
+      1080,
+      1550
+    ],
+    "sha256": "29af429ab9d8847b76c90cc770ed9f79e89afb139377096c5bac791a67a8e2ba"
+  }
+}

@@ -4,6 +4,12 @@
 [Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
 
 
+## E02 · 30 December 2026
+
+Added 17 full photographs of Dürer prints under The Metropolitan Museum of Art’s [Open Access programme](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access), CC0. Each [object record](research/e02/objects.json) carries the Met ID, accession number, credit, public-domain flag, source image URL, local dimensions and SHA-256 of the local file. Resized JPEGs preserve the full field. The optional alignment in the print room masks edges on screen only. Open the individual record for the complete image.
+
+43_1 retains its existing Commons source and CC0 credit. The photograph matches Met 68.793.16. The new 43_2 shows 19.73.1. Neither the two Adam sheets nor the two Melencolia sheets should be collapsed into a single source credit. The current 1250–1600 register has 363 embedded views and 23 source links. Those are view counts, not distinct designs.
+
 ## E01 · 30 December 2026
 
 This entry supersedes the original source-only decision for three of the four Antonio Rossellino objects. The other five recent records retain external photography. The register now covers 346 embedded views for 1250–1600, with 23 more shown at source. No cropped or recoloured files have been substituted.
