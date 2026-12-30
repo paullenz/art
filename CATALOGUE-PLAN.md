@@ -1,3 +1,7 @@
+## Active manual claim · E01 · 30 December 2026
+
+Paul approved the [revised expansion programme](EXPANSION.md). Follow that register in place of the earlier BIG29 queue. Begin with the two Week 1 portraits. Schedules remain paused.
+
 ## Claim released · Package 10 · 30 December 2026 · manual continuation
 
 **Editorial decision.** Retain the public edition. Corrective Packages 8–10 closed. Recommend resuming BIG29 in Western Europe 1250–1600 once Paul gives clearance. Await that decision. Schedules remain paused. No expansion in this run.

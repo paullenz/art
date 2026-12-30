@@ -1,0 +1,41 @@
+# The History of Looking · Expansion programme
+
+Approved 30 December 2026. This register governs the sequence in both plans. Earlier handovers are historical. Work by manual request. Keep schedules paused. Use the latest main, check for active work, pin each starting commit, save verified groups with an expected head and release the claim. Update this page in place. Put detailed results in linked records.
+
+## Current work
+
+**Active · E01 · manual continuation from 30a25b0.** Start with the Week 1 portraits. [Release review](audit/p10-release.md) · [Source limitations](audit/p10-exceptions.md). Preserve the open Arezzo chronology. The two Robbia biographies and all ten associated studies exist, including 173_3 and 173_6. Link them where useful. No duplicate commission.
+
+## Order of work
+
+The ranges in thousands of new words are planning estimates across multiple sessions. Stop when the question has been answered. Reassess priorities after each group.
+
+| ID | Programme | Reader’s route and editorial purpose | Range |
+|---|---|---|---|
+| E01 | Teaching and catalogue | Map existing studies. Fill the eight distinct paired-object gaps in Weeks 1, 10, 20, 22, 23 and 24. Connect the facing Santa Croce tombs, Pienza, Chellini and reliefs to workshop evidence. | 15–25 |
+| E02 | Dürer and the German Renaissance | Begin with Adam and Eve. Follow a printed design through impressions, sales, travel and copying. Then painting, self-portraiture, mathematics and reform. | 25–35 |
+| E03 | Bruegel and landscape | Connect The Harvesters and the calendar tradition to the market, rural labour, religious interpretation and the limits of climate evidence. Include Bosch, Cock, Patinir and the family workshop. | 20–30 |
+| E04 | Venice and colour | Reuse E01. Trace the changing demands of domestic portrait, church interior and public commission through Giorgione, Lotto, Titian, Tintoretto and Veronese. | 30–45 |
+| E05 | Gothic Europe | Begin with a building, its glass, sculpture, materials, workforce and payments. Include English and French evidence and anonymous makers. | 35–50 |
+| E06 | Manuscripts and portable luxury | Compare page, binding, ivory and metalwork across England, France and Burgundy. Follow an object between owners. | 25–40 |
+| E07 | Iberian Peninsula | Develop Spanish and Portuguese production, Christian, Jewish and Islamic exchange and the consequences of empire. Keep the catalogue’s geographical scope explicit. | 30–45 |
+| E08 | Renaissance sculpture | Test attribution and collaboration through Donatello, Verrocchio, Pollaiuolo and Michelangelo. Reuse E01 and the Robbia studies. | 25–40 |
+| E09 | The social history of making | Compare wages, contracts, apprenticeships, women’s labour, materials and trade using dated documents and objects. | 25–40 |
+| E10 | Year One and Term 3 | Bridge the Week 24 thesis and separate final to independent object selection, source criticism and defended revision before draft Year Two. Test continuity of notes and marking. | 20–35 |
+
+## How to commission and release a group
+
+1. Read the coverage register, current route, neighbouring chapters and actual week. Join on stable IDs and verify the title, object and current task. Identify what a reader still cannot do. Count views, objects, studies and lessons separately.
+2. Inspect images and rights first. Seek usable details and scale. Prefer an accessible alternative if it teaches the same point. Keep uncertain reproductions out. Record external-only views and a usable route to the evidence.
+3. Pin a question, primary or institutional evidence and serious disagreement. Keep the claim, locator, edition, source ID and access status together. Distinguish inspection, catalogue judgement and inference. Link artists, works, ideas, relationships, evidence and weeks by ID. Extend existing records incrementally.
+4. Write through particular circumstances. Vary openings and endings. Read adjacent pages for repetition. Put secondary qualifications in notes. Keep uncertainties that change the argument visible.
+5. Verify consequential claims individually. Preserve exact URLs and alternatives. Check the learner can carry out the exercise without relying on an unavailable source. Supply a comparison, a way back and a relevant course use. Avoid duplicating biography or prescribing the learner’s conclusion.
+6. Test changed pages, images, sources, search, comparisons, navigation, notes, export, mobile layout and index against the same edition. Check published bytes and routes. Record limitations separately from successful technical checks. Keep historical samples excluded and distinguish internal rereading from independent review.
+
+Review a fresh selection periodically, with general and higher-risk cases separated. Revisit the whole programme after roughly 200–250k additional words, earlier if failures recur. Keep the older authoring reconstruction separate until it can reproduce the current edition. No wholesale rebuild from stale inputs.
+
+## Scale and allocation
+
+Initial effort guide of 45% research and writing, 20% objects and images, 15% checking and editing, 10% connections and teaching, 10% technical work. Monitor quality, access and useful journeys alongside net words. Review the balance each working day.
+
+Current scope is Western Europe 1250–1600. The longer horizon to 1950 is indicative. In thousands of words allow 200 before 1400, 300 for the fifteenth century, 350 for the sixteenth, 400 for the seventeenth, 350 for the eighteenth, 300 for 1800–49, 400 each for 1850–99 and 1900–50, plus 300 for cross-period teaching and guides. Revisit the three million estimate as the project develops.
