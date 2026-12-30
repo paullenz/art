@@ -1813,3 +1813,8 @@ Checked Week 13 halo evidence and Week 20 plan/ceremony evidence. Findings are i
 ## Package 8 checkpoint · run 4756be22 · 13:57 UTC
 
 Completed the next source groups for Weeks 4, 11, 13, 15 and 20. See [audit/package8-1349c.md](audit/package8-1349c.md). The Memling folio image and full Schlegel text remain unresolved. No runtime or reading-count changes.
+
+
+## Package 8 checkpoint · run 4756be22 · 13:59 UTC
+
+The next evidence group added three usable source decisions. The Met's Ainsworth essay confirms through technical examination that the halos in Petrus Christus's *Portrait of a Carthusian* and *A Goldsmith in His Shop* were later additions and removed; the remaining identity question for the sitter stays qualified. Forsyth's open Met Journal PDF now provides the full Poligny article: it supports the sculptures' provenance, workshop comparisons and restoration limits, but does not by itself prove the optional “gift” proposition in Week 9. The Bruges archive bulletin reproduces and captions the Memling *Poortersboek* image at folio 72v and confirms the indexed spelling “Mimmelinghe”; the original archive image remains a preferred follow-up, not a reason to overstate the record. Week 20 still separates the Vatican's documented foundation ceremony and Caradosso medals from the proposed plan visible on a medal. No runtime files, images or reading counts changed. Continue with the final per-use reconciliation and release only after the remaining exceptions and the Schlegel access gap are recorded.
