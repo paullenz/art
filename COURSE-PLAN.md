@@ -1909,3 +1909,9 @@ Saved at `f87d78c347858bd48027700d95a4f5f6a67c5e1a` in [package9-results-1538.js
 Saved at `0722356e2b700b975f0a34ec0eaa7e9026cd5f46` in [package9-results-1545.jsonl](audit/package9-results-1545.jsonl). Weeks 5–8 were reconciled against the current `audit/course-map.jsonl`: rendered titles, pairs, reading IDs and source-target arrays agree, including Week 7's `s7` and Week 8's separate `p1`/ `t7-ref-3` targets. Alternatives remain distinct from evidence. No runtime prose, image, rights, reading-array or assessment change; the prior 320/390/1280 Chromium control and 600-row exclusion remain in force.
 
 **Next.** Use the remaining window for W009–W012 or another independent Package 9 group, then release this run's claim with the exact next group recorded.
+
+## AR29 Package 9 checkpoint · W009–W012 verified · scheduled-20261230T144940Z · 30 December 2026
+
+Saved at `318b8d245e734c6fcacf6355fdb0ea9310c51421` in [package9-results-1555.jsonl](audit/package9-results-1555.jsonl). Weeks 9–12 agree with the current `audit/course-map.jsonl` on rendered titles, pairs, reading IDs and source-target arrays. Week 11 retains `t9-ref-0`; Week 12 retains the corrected Masaccio movement/rediscovery finding and does not reopen the Ghent issue. No runtime, image, rights, reading-array or assessment change.
+
+**Next.** Continue with W013–W016 or another independent Package 9 group, then release the claim with the exact restart point.
