@@ -1,3 +1,15 @@
+# Package 8 · Week 13 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T034013Z
+
+[Detailed audit](audit/weeks-13.md) · [Access JSONL](audit/weeks-13.jsonl).
+
+Week 13 (“Designing for a public jury”) was checked in sequence at desktop width. It rendered the two Sacrifice of Isaac reliefs, the t9/t12/a8 readings, the comparison, jury exercise, looking lab, notes/export controls and Week 14 handoff. Direct institutional pages and indexed previews are separated; no preview is counted as full-text inspection. The bounded fallback note now directs readers to Opera del Duomo and the Art Institute while preserving the difference between object evidence, documentary jury evidence and casting evidence.
+
+**Verified academic progress.** National Gallery Brunelleschi and Ghiberti glossaries, Opera del Duomo’s Ghiberti article, the Art Institute’s Gates of Paradise conservation essay and the linked Museo Benozzo institutional route were reachable at their own scopes. The Art Institute page preserves the direct/indirect wax-modelling dispute, so the lesson does not turn “lost wax” into a single certain procedure. Smarthistory’s Brunelleschi, Old Sacristy and Sacrifice of Isaac pages supplied indexed previews but remained direct-access gaps. The National Gallery Workshop and Guilds links opened only to glossary-shell extraction; their definitions remain unclaimed.
+
+**Limits.** Mobile verification for Weeks 7–12 and Week 13 remains open. Package 8 is not complete; Package 9 and BIG29 remain deferred. Next route is Week 14, then reconciliation of Weeks 1–13 against the earlier Weeks 14–24 records.
+
 # Package 8 · Weeks 10–12 source-route and learner trials
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T024627Z
