@@ -23,7 +23,7 @@ The [frozen diagnostic edition](https://github.com/paullenz/art/tree/c473ea558b7
 
 **30 December 2026 correction.** The previous inventory covered the Reading seminar list only. Also extract the three Set reading links from each rendered lesson. Count a chapter assigned by both lists once per week, preserving both roles in [the course map](audit/course-map.jsonl). In the inventory, bibliography retains its original definition and set-only identifies the additional placements. The combined list covers 97 weekly chapter assignments, 50 distinct chapters, 1,444 reference placements, 647 keys, 611 URLs and 601 targets on [the repaired edition](audit/reading-edition.json). The rendered seminar links add 16 more targets. These are inventory counts. An assignment to read an opening section does not require every reference from later in the chapter.
 
-To repeat the checks from the current repository with a clean checkout of dc5de0b in ../edition and CHROMIUM set, run
+To repeat the checks from the current repository with a clean checkout of 1581a32 in ../edition and CHROMIUM set, run
 
 ```sh
 python tools/audit_ar29.py --edition ../edition --ledger audit/reading-edition.json --inventory /tmp/reading-inventory-new.jsonl

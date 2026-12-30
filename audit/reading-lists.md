@@ -1,6 +1,6 @@
 # Two reading lists in each lesson
 
-30 December 2026 · Internal review of [dc5de0b](https://github.com/paullenz/art/tree/dc5de0be5e41adb8dbcc491555d2bf90c37e9eb0) · [Programme](../ACADEMIC-PACKAGES.md) · [Evidence for the 24 lessons](lesson-passages.jsonl)
+30 December 2026 · Internal review of [1581a32](https://github.com/paullenz/art/tree/1581a32d35406f63a4cc36f2a485404344dff16a) · [Programme](../ACADEMIC-PACKAGES.md) · [Evidence for the 24 lessons](lesson-passages.jsonl)
 
 The 30-minute set reading asks for the opening and first essay section of three chapters. The 45-minute seminar asks for a close reading of the first chapter on a second list and a challenge from the others. A student may read the same text twice for different purposes. The [map](course-map.jsonl) preserves both lists and their order. It also identifies the paired pictures, the source panel and the alternative readings.
 
@@ -38,7 +38,9 @@ Read “Begin with an empty niche” with the [Bargello museums’ Orsanmichele 
 
 “What the council required” presents the decree as a process for making decisions. In [Trent, Session XXV, on sacred images](https://history.hanover.edu/texts/trent/CT25IM.html), consult the paragraph on the honour directed to the person represented and the final paragraph on approval of unusual images, disputed abuses and provincial councils. The extract at Hanover omits translation details on the reproduced page. Its sequence of authorities lets a student ask what an objector might refer to a bishop. It cannot establish that the Venetian judges ordered a particular change.
 
-Read [Crawford, Salve Venetia II, 1905](https://tile.loc.gov/storage-services/service/gdc/gdclccn/05/04/03/67/v2/05040367v2/05040367v2.pdf#page=45), printed pp. 29, 32 and 34, alongside the decree. Reported advice about the dog, a defence of artistic licence and the concluding order have different speakers and different authority. The time limit and responsibility for cost appear in the closing decision. The replacement figure does not. The English account supports a source commentary. A claim about the exact language of the archival record remains open.
+Read [Crawford, Salve Venetia II, 1905](https://tile.loc.gov/storage-services/service/gdc/gdclccn/05/04/03/67/v2/05040367v2/05040367v2.pdf#page=45), printed pp. 29, 32 and 34, alongside the decree. Reported advice about the dog, a defence of artistic licence and the concluding order have different speakers and different authority. The time limit and responsibility for cost appear in the closing decision. The replacement figure does not. The English account supports a source commentary.
+
+The [appendix to Paul H. D. Kaplan, “Veronese and the Inquisition”](https://warwick.ac.uk/fac/arts/ren/jhu/summerschool2019/reading/day_2-paul_kaplan_veronese_and_the_inquisition._the_geopolitcal_context.pdf#page=19), printed pp. 108–111, PDF 19–20, gives a more exact textual test already suggested in the later sections of t28. The note on p. 108 describes Kaplan’s use of Fehl’s transcription and his revisions to the earlier English translation in Holt. Compare the reported message on pp. 108–109 with the deletion in the final ruling on p. 111. The cancelled wording would have specified suitability as a Last Supper. The surviving order still requires correction at the painter’s expense within three months. The absence of that clause leaves room for an interpretation of the change of subject. It does not prove that the tribunal ordered a change of title or that Veronese complied in only one way. The newly added Week 23 link takes a student straight to the appendix. Neither English version replaces an inspection of the manuscript.
 
 ## Eight chapters missed in particular weeks
 
