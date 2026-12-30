@@ -4,6 +4,16 @@
 [Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
 
 
+## E02c · 30 December 2026
+
+Added 17 complete views. [Source files and hashes](research/e02c/objects.json) · [Image register](rights/gallery.tsv). All JPEGs resized without cropping.
+
+- 43_31–34 and 43_40–43 use eight CC0 Open Access images of four Metropolitan Museum objects. Each API record flags the item public domain. Two images of the same leaf or several views of a book count separately here.
+- 43_35–39 use five pages of ETH-Bibliothek Zürich Rar 5113 via e-rara. [Public Domain Mark and catalogue](https://www.e-rara.ch/doi/10.3931/e-rara-9108). 43_44–45 use images 43 and 51 of Bayerische Staatsbibliothek bsb00084490. [Public Domain Mark in the manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00084490/manifest).
+- 43_46 and 43_47 are the two Bayerische Staatsgemäldesammlungen photographs from the Alte Pinakothek, Munich. [Johannes and Petrus, 545](https://www.sammlung.pinakothek.de/en/artwork/apG9BRn4Zn) · [Markus and Paulus, 540](https://www.sammlung.pinakothek.de/en/artwork/Znxw0rvLXg). Both resized versions retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each has a credit and licence in its study and in the site register.
+
+The current edition has 392 embedded views and 23 source-only records.
+
 ## E02b · 30 December 2026
 
 Twelve additional full views. The [image register](rights/gallery.tsv) and [painting records](research/e02b/objects.json) identify the actual photographic source and rights page separately from the catalogue. Retained the full image in each resized JPEG. Washington supplies both sides of a single panel and the clergyman under its public domain policy. The Met marks 14.40.633 as public domain and makes the image available through Open Access. The Munich file is Fooh2017’s CC0 photograph. Seven other reproductions use Commons public domain records of flat works. London NG1938 is after Dürer. The illustration of the Prado pair is a composite view and cannot establish the gap between the panels.

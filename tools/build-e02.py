@@ -107,4 +107,4 @@ manifest=emit('e02',"""// Generated from research/e02 by tools/build-e02.py
 """.replace('OFFSET',str(offset)).replace('CHUNK',chunk).replace('POSTINGS',postings).replace('EVIDENCE',dump(sources)).replace('ENTRIES',dump(entries)).replace('CHAPTERS',dump(chapters)),'js')
 html=re.sub(r'<script src="records/e02-[a-f0-9]+.js"></script>','',html)
 assert html.count('<script src="app.js')==1
-index.write_text(re.sub(r'(?=<script src="(?:records/e02b-|app[.]js))','<script src="'+manifest+'"></script>',html,count=1))
+index.write_text(re.sub(r'(?=<script src="(?:records/e02[bc]-|app[.]js))','<script src="'+manifest+'"></script>',html,count=1))
