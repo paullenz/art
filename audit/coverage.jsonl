@@ -175,7 +175,24 @@
 {"id": "34_8", "title": "Feast in the House of Levi", "artist": "a34", "year": 1573, "image": "source", "study": "guided", "pair": "33_13", "weeks": [23]}
 {"id": "42_1", "title": "The Harvesters", "artist": "a42", "year": 1565, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "42_2", "title": "The Adoration of the Kings", "artist": "a42", "year": 1564, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "43_1", "title": "Adam and Eve", "artist": "a43", "year": 1504, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "43_1", "title": "Adam and Eve", "artist": "a43", "year": 1504, "image": "embedded", "study": "guided", "pair": "43_2", "weeks": []}
+{"id": "43_2", "title": "Adam and Eve · 19.73.1", "artist": "a43", "year": 1504, "image": "embedded", "study": "guided", "pair": "43_1", "weeks": []}
+{"id": "43_3", "title": "The Holy Family with Three Hares", "artist": "a43", "year": 1497, "image": "embedded", "study": "guided", "pair": "43_4", "weeks": []}
+{"id": "43_4", "title": "The Birth of the Virgin, from The Life of the Virgin", "artist": "a43", "year": 1503, "image": "embedded", "study": "guided", "pair": "43_3", "weeks": []}
+{"id": "43_5", "title": "The Last Supper, from The Small Passion", "artist": "a43", "year": 1508, "image": "embedded", "study": "guided", "pair": "43_4", "weeks": []}
+{"id": "43_6", "title": "The Four Horsemen, from The Apocalypse", "artist": "a43", "year": 1498, "image": "embedded", "study": "guided", "pair": "43_7", "weeks": []}
+{"id": "43_7", "title": "The Four Avenging Angels, from The Apocalypse", "artist": "a43", "year": 1498, "image": "embedded", "study": "guided", "pair": "43_6", "weeks": []}
+{"id": "43_8", "title": "The Rhinoceros", "artist": "a43", "year": 1515, "image": "embedded", "study": "guided", "pair": "43_10", "weeks": []}
+{"id": "43_9", "title": "Saint Eustace", "artist": "a43", "year": 1501, "image": "embedded", "study": "guided", "pair": "43_10", "weeks": []}
+{"id": "43_10", "title": "Knight, Death, and the Devil", "artist": "a43", "year": 1513, "image": "embedded", "study": "guided", "pair": "43_9", "weeks": []}
+{"id": "43_11", "title": "Melencolia I · 43.106.1", "artist": "a43", "year": 1514, "image": "embedded", "study": "guided", "pair": "43_12", "weeks": []}
+{"id": "43_12", "title": "Melencolia I · 19.73.85", "artist": "a43", "year": 1514, "image": "embedded", "study": "guided", "pair": "43_11", "weeks": []}
+{"id": "43_13", "title": "Saint Jerome in His Study", "artist": "a43", "year": 1514, "image": "embedded", "study": "guided", "pair": "43_14", "weeks": []}
+{"id": "43_14", "title": "Erasmus of Rotterdam", "artist": "a43", "year": 1526, "image": "embedded", "study": "guided", "pair": "43_13", "weeks": []}
+{"id": "43_15", "title": "Frederick the Wise, Elector of Saxony", "artist": "a43", "year": 1524, "image": "embedded", "study": "guided", "pair": "43_14", "weeks": []}
+{"id": "43_16", "title": "The Peasant Couple at Market", "artist": "a43", "year": 1519, "image": "embedded", "study": "guided", "pair": "43_15", "weeks": []}
+{"id": "43_17", "title": "Coat of Arms with a Skull", "artist": "a43", "year": 1503, "image": "embedded", "study": "guided", "pair": "43_15", "weeks": []}
+{"id": "43_18", "title": "Nemesis (The Great Fortune)", "artist": "a43", "year": 1501, "image": "embedded", "study": "guided", "pair": "43_9", "weeks": []}
 {"id": "44_1", "title": "The Ambassadors", "artist": "a44", "year": 1533, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "44_2", "title": "Benedikt von Hertenstein (born about 1495, died 1522)", "artist": "a44", "year": 1517, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "44_3", "title": "Erasmus of Rotterdam", "artist": "a44", "year": 1532, "image": "embedded", "study": "guided", "pair": "44_4", "weeks": []}

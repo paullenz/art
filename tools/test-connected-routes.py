@@ -71,6 +71,7 @@ def exercise(browser, width):
     go('ideas')
     page.locator('.mirrorPath a').first.click()
     links = page.locator('.mirrorStops h2 a')
+    links.first.wait_for()
     keys = links.evaluate_all('els=>els.map(el=>el.hash)')
     assert len(set(keys))==8
     for i,key in enumerate(keys):
@@ -95,6 +96,7 @@ def exercise(browser, width):
         go(key)
         page.locator('.thread a[href="#compare/'+pair+'"]').first.click()
         page.wait_for_url(base+'#compare/'+pair)
+        page.locator(".pair img").nth(1).wait_for(state="attached")
         assert page.locator('.pair img').count()==2
 
     go('course/final')

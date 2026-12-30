@@ -1,6 +1,6 @@
-## Active manual claim · E02 · 30 December 2026
+## E02a complete · claim released · 30 December 2026
 
-From e92a861. Dürer and the market for prints, with a target of roughly twice E01’s reading volume where warranted. Follow [the register](EXPANSION.md). Manual runs only.
+The [expansion register](EXPANSION.md) governs the queue. [Print room](https://paullenz.github.io/art/#prints) · [Results](audit/e02.md) · [Coverage](audit/coverage.jsonl). E02a adds 11,205 reading words, 18 studies and 17 museum images. Next manual work is E02b, Dürer as painter and self-portraitist. Schedules remain paused.
 
 ## E01 complete · claim released · 30 December 2026
 

@@ -1025,7 +1025,7 @@ function detail(o){
  const guided=!o.kind&&guidedWorks[id]
  const study=guided||(!o.kind&&portraitStudies[id])
  let narrative=guided?StudyText.show(id,guided):study?`<h2>${study.heading}</h2>${study.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<p class="links">${study.refs.map(([name,url])=>outside(url,name)).join('<br>')}</p>`:o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${owner.title} · ${objectFiles[id]?.[0]||"c. "+w.year}</p><p>${id===owner.im?owner.p:owner.keys[1]===id?owner.r:w.specificPrompt||'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
- main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||(!o.kind&&objectFiles[id]?.[0])||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1>${essayLinks(o)}${o.kind?"":visits.work(id)}<div class="split">${figure(id)}<article>${narrative}
+ main.innerHTML=`<section><small>${label(o)} &nbsp; / &nbsp; ${o.life||(!o.kind&&objectFiles[id]?.[0])||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1>${essayLinks(o)}${guided?.printStudy||['a43','t59'].includes(o.id)?'<p><a class="more" href="#prints">Dürer · Compare impressions in the print room →</a></p>':''}${o.kind?"":visits.work(id)}<div class="split">${figure(id)}<article>${narrative}
  ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
  ${guided?.weeks?.length?'<div class="row">'+guided.weeks.map(n=>link('course/'+n,'Week '+n+' · '+syllabus[n-1].title)).join(' ')+'</div>':''}
  ${guided?.weeks && guide?'<details><summary>'+link(guide.id,'Related essay · '+guide.title)+'</summary><p>'+guide.p+'</p><p>'+guide.q+'</p><p>'+guide.r+'</p></details>':''}
@@ -1047,7 +1047,7 @@ function similar(s,t){if(s.length<5||Math.abs(s.length-t.length)>1)return false
 let query='',category='Everything',region='All regions'
 function catalogue(page){
  let title={artists:'Artists',ideas:'Movements, techniques & history',gallery:'The gallery',search:'Search the collection'}[page]
- main.innerHTML=`<section><small>1250 — ${lastYear} &nbsp; / &nbsp; Index</small><h1>${title}</h1>${page==='gallery'?routeIndex():''}${page==='ideas'?'<div class="row"><a class="more" href="#t1">In the workshop · Five essays →</a><a class="more" href="#t11">Time and space · Four guided essays →</a><a class="more" href="#t21">Leonardo and Bosch · Two interpretations to test →</a><a class="more" href="#t23">The High Renaissance →</a><a class="more" href="#t24">The Sack of Rome →</a><a class="more" href="#t25">Venice and the Veneto →</a></div>':''}<div class="row"><a class="more" href="#commons">Browse the Commons catalogue →</a><a class="more" href="#connections">Explore artist connections →</a></div><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe','Mughal India',...new Set(A.map(a=>a.region).filter(r=>r&&r!=='Italy'&&r!=='Northern Europe'))],region)}</select><span id="count"></span></div><div id="results"></div></section>`
+ main.innerHTML=`<section><small>1250 — ${lastYear} &nbsp; / &nbsp; Index</small><h1>${title}</h1>${page==='gallery'?'<p><a class="more" href="#prints">Dürer · The print room →</a></p>'+routeIndex():''}${page==='ideas'?'<div class="row"><a class="more" href="#t1">In the workshop · Five essays →</a><a class="more" href="#t11">Time and space · Four guided essays →</a><a class="more" href="#t21">Leonardo and Bosch · Two interpretations to test →</a><a class="more" href="#t23">The High Renaissance →</a><a class="more" href="#t24">The Sack of Rome →</a><a class="more" href="#t25">Venice and the Veneto →</a></div>':''}<div class="row"><a class="more" href="#commons">Browse the Commons catalogue →</a><a class="more" href="#connections">Explore artist connections →</a></div><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe','Mughal India',...new Set(A.map(a=>a.region).filter(r=>r&&r!=='Italy'&&r!=='Northern Europe'))],region)}</select><span id="count"></span></div><div id="results"></div></section>`
  $('#query').value=query;find();if(page==='search')$('#query').focus()
 }
 function find(){
@@ -1107,6 +1107,7 @@ function render(){
  else if(page==='course')course.render(l)
  else if(entry(page))detail(entry(page))
  else if(page==='commons')archivePage(l)
+ else if(page==='prints')printRoom()
  else if(page==='mirrors')MirrorRoute.render(location.hash.slice(9))
  else if(page==='connections')connectionsPage(l)
  else if(page==='study')study()
@@ -1119,8 +1120,8 @@ function render(){
  course.back(page,l,r)
  MirrorRoute.connect(location.hash.slice(1),window.previous)
  if(fromVisit&&lastFieldRoute&&(page==='compare'||page==='course'||entry(page)))main.insertAdjacentHTML('afterbegin','<p class="fieldBack">'+link(lastFieldRoute,'← Return to gallery guide')+'</p>')
- document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+(page==='commons'?'gallery':page==='mirrors'?'ideas':page)))
- document.title=(['course','visits','mirrors'].includes(page)?$('main h1').textContent:entry(page)?.title||'Europe, Mughal India and New Spain')+' · The History of Looking'
+ document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('active',x.hash==='#'+(page==='commons'||page==='prints'?'gallery':page==='mirrors'?'ideas':page)))
+ document.title=(['course','visits','mirrors','prints'].includes(page)?$('main h1').textContent:entry(page)?.title||'Europe, Mughal India and New Spain')+' · The History of Looking'
  scrollTo(0,entry(window.previous)&&!entry(page)&&page!=='mirrors'?positions[page]||0:0);window.previous=page;scrollYear()
 }
 addEventListener('hashchange',render)

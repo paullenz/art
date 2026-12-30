@@ -76,7 +76,7 @@ with sync_playwright() as pw:
     eager.wait_for_load_state('networkidle')
     eager.close()
     p = open_page(False)
-    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 293
+    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 311
     p.route('**/records/study-*.json',lambda r:r.abort(),times=1)
     p.evaluate("location.hash='12_1'")
     p.get_by_role('button',name='Try again',exact=True).focus()
