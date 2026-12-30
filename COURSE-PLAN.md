@@ -1,6 +1,10 @@
-## ACTIVE · AR29 Package 9 · scheduled-20261230T144940Z · start 2026-12-30T14:49:40Z
+## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
-From `1d0387fd5414d88213282e87373c88c30f165d78` after Package 8 closure. Four queued groups: B001–B004 biography sources; O001–O004 object/source records; C001–C004 connections; H001–H004 historical essays; then W001–W004 rendered course tasks. Save verified results incrementally, preserve source qualifications and original questions/endings, and release or continue the claim only after a recoverable checkpoint.
+Started 14:49:40 UTC from `69fbcabcd2375685899a5d9b85d6db5c25edc30b`; expected-head claim was taken at `d5f919b052417cd59700939c77e8772cd79644a5`. Finished this session after four recoverable course-map groups, with the latest ledger checkpoint at `f1c94e6926c482e7d6f932dfbbef03e4ceb929fa`.
+
+**Verified this run.** Package 9 B001–B004, O001–O004, C001–C004 and H001–H004 were already saved before this continuation. This continuation added W001–W020 in [package9-results-1538.jsonl](audit/package9-results-1538.jsonl), [package9-results-1545.jsonl](audit/package9-results-1545.jsonl), [package9-results-1555.jsonl](audit/package9-results-1555.jsonl), [package9-results-1605.jsonl](audit/package9-results-1605.jsonl) and [package9-results-1615.jsonl](audit/package9-results-1615.jsonl). Weeks 1–20 were reconciled against the current `audit/course-map.jsonl`; titles, pairs, reading IDs and source-target arrays agree. Week 1 loaded live at [the course route](https://paullenz.github.io/art/#course/1). No runtime prose, image, rights, reading-array or assessment change. The prior Chromium control at 320, 390 and 1280 px and all 600 historical exclusions remain preserved.
+
+**Exact restart.** Package 9 remains partial. Next is W021–W024, then any remaining fresh-100 checks, Package 10’s recommendation to Paul, and clearance before BIG29. No active claim remains from this run.
 
 ## AR29 Package 8 complete · claim released · scheduled-20261230T144940Z · 30 December 2026
 
