@@ -1822,3 +1822,7 @@ The next evidence group added three usable source decisions. The Met's Ainsworth
 ## Package 8 checkpoint · run 4756be22 · 14:00 UTC
 
 Independent checks added the complete BAdW PDF passage for the Tempest radiograph: it dates the first x-ray discovery to 1939, notes further 1980s studies and explicitly leaves some interpretations disputed. The current lesson should keep the published figure and its caution rather than treat an indexed thesis or Commons file as the original examination. Save Venice's Assunta record confirms the 1516–18, 22-plank support, 2018 organ removal and vibration testing; it supports a risk question, not proof that a named flake came loose from a particular performance. JSTOR confirms Schlegel's article and abstract, but the full article still redirects or remains inaccessible; keep the abstract/full-text distinction. No runtime, image, rights or reading-count change.
+
+## Package 8 checkpoint · run 4756be22 · 14:06 UTC
+
+Per-use reconciliation completed for the 16 recorded follow-up rows. The report [audit/package8-1406-reconciliation.md](audit/package8-1406-reconciliation.md) separates task-supported alternatives from direct-source restrictions. Several restricted destinations have defensible alternatives, but a linked 403/429/empty shell is not counted as a completed source reading. No weekly lesson, runtime file, image, rights verdict or reading-count value changed. Package 8 remains partial pending the closure decision and exact restart note.
