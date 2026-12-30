@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T024627Z · UTC start 2026-12-30T02:46:27.167Z
+
+Expected head: `428abc2122c6249480abaa86166803e2a7203b1c`.
+Scope: AR29 Package 8 Weeks 10–12; verify live routes, source access/evidence, and the remaining Weeks 7–9 mobile check where feasible. Next handover: release or record exact partial IDs before another claim.
+
 ## AR29 · Package 8 · Weeks 7–9 checkpoint · 30 December 2026 · released · manual-20261230T014415Z
 
 [Weeks 7–9 trial and access log](audit/weeks-7-9.md) · [Access JSONL](audit/weeks-7-9.jsonl) · [Week 7](https://paullenz.github.io/art/#course/7) · [Week 8](https://paullenz.github.io/art/#course/8) · [Week 9](https://paullenz.github.io/art/#course/9). Release commit `9b520f5e70cad65eed1ae10966164f0c052c2681`; source checkpoint `390fec23f88c608e85f4ac0a737871df6fec383d`.
