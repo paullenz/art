@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 8 · manual-20261230T131310Z · UTC start 2026-12-30T13:13:10Z
+
+From fbdc2fa. Test Botticelli seminar and inventory, Memling, Tempest, Schlegel and subsidiary reading uses. No expansion.
+
 ## AR29 · Package 8 partial · claim released · 30 December 2026 · manual-20261230T123116Z
 
 Started at 12:31:16 UTC on 75971f3. [Published edition](https://github.com/paullenz/art/tree/38326ca6875c6be1d68da1400e10cd480a22af11) · [last content deployment](https://github.com/paullenz/art/actions/runs/52755711482) · [weekly evidence](audit/lesson-routes-1231.md) · [assessment paths and access decisions](audit/assessment-routes-1231.md) · [24-week matrix](audit/lesson-matrix-1231.jsonl) · [controls](audit/reading-evidence-1231.json). No active claim from this run. The 12:45 schedule, 11b138cb-7410-8330-8713-e20f81faad60, correctly skipped because the manual run was active. Hourly schedule unchanged.
