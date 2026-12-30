@@ -35,4 +35,12 @@
  library.sources.borboneTreccani=['Treccani · Charles of Bourbon. Find the dawn assault on 6 May 1527 in the account of his last campaign (Italian).',
   'https://www.treccani.it/enciclopedia/carlo-di-borbone_%28Enciclopedia-machiavelliana%29/']
  library.chapters.t24.refs.push('borboneTreccani')
+ library.sources.stormPlate=['Steinhart · The Tempest, composite radiograph, p. 9, figure 2. For its source see the list of illustrations under Abb. 2.',
+  'https://archiv.badw.de/de/041766593/041766593.pdf#page=9']
+ companion('a19','r6Jan','memlingRegisterPhoto',
+  'Bruges, Poorterboek 1454–1478, f. 72v · Photograph of an extract, last entry at lower left (PDF 26). Compare Getty and the Dutch reading in the sources below.',
+  'https://tneerhofvzw.be/Gazette2022/Nr%27247december2022.pdf#page=26')
+ library.sources.memlingOKV=['Openbaar Kunstbezit Vlaanderen · Hans Memling (Dutch, PDF 4). Find the discussion of the Bruges index compiled by Parmentier and the two readings of the father’s name.',
+  'https://www.okv.be/sites/default/files/2020-10/Hans%20Memling.pdf#page=4']
+ library.chapters.a19.refs.push('memlingOKV')
 })()

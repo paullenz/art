@@ -27,6 +27,10 @@ Object.assign(foundations.sources,{
     "V&A · Donatello’s David and the view from the street",
     "https://www.vam.ac.uk/articles/donatellos-david"
   ],
+  "bronzeSide": [
+    "Web Gallery of Art · Donatello’s bronze David, side view, Museo Nazionale del Bargello",
+    "https://www.wga.hu/html/d/donatell/1_early/david/2david2.html"
+  ],
   "davidRecord": [
     "Bargello · Exhibition archive, see the restoration of David",
     "https://www.fondazioneilbargello.it/en/exhibitions-archive/"
@@ -34,6 +38,10 @@ Object.assign(foundations.sources,{
   "trinity": [
     "Smarthistory · Masaccio’s Holy Trinity, conversation and transcript",
     "https://smarthistory.org/masaccio-holy-trinity/"
+  ],
+  "billiWitnesses": [
+    "Il libro di Antonio Billi · Carl Frey’s 1892 edition, pp. 16–17 (PDF 42–43, 32 MB, Italian)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2f/Il_libro_di_Antonio_Billi_-_esistente_in_due_copie_nella_Biblioteca_nazionale_di_Firenze_%28IA_illibrodiantonio00bill%29.pdf#page=42"
   ],
   "trinityRestoration": [
     "Francesca Interguglielmi · A new painting: Masaccio’s Trinity, Finestre sull’Arte, 5 May 2023",
@@ -107,8 +115,8 @@ foundations.lessons.push(...[
   "~7_4/8_8",
   "Open the two entries together. In Ghiberti’s relief, put a fingertip in the gap between the angel and Abraham. Is the intervention more or less powerful for requiring no physical grip? An order understood in time might be more effective than a desperate tackle. It is possible to prefer the violence of one solution and the theology of the other.",
   "@jury",
-  "The summary above the museum discussion gives Ghiberti the advantage in emotional complexity. Listen to Steven Zucker on the grip at 2:48 and Beth Harris on the angel’s flight at 3:01. How far do those observations support the summary? Would you be willing to put that assessment in your report to the guild? Give one reason a juror might dispute it.",
-  "If the discussion is unavailable, try the argument on a fellow juror. One angel catches an arm and the other leaves a gap. Suppose your colleague thinks the gap gives Abraham time to decide for himself. What can you point to in the bronze that would make you doubt that reading?",
+  "The summary above the Smarthistory conversation gives Ghiberti the advantage in emotional complexity. Read the transcript or listen to Steven Zucker on the grip at 2:48 and Beth Harris on the angel’s flight at 3:01. Which observation, if either, would persuade you to put that judgement in your report to the guild? Give one reason a juror might dispute it.",
+  "If you cannot open the discussion, use the photographs on page 17 of the Zanichelli reading. Ghiberti comes first on the page. Put a finger over each angel in turn. Which Abraham still looks capable of changing his mind? Suppose a fellow juror thinks the gap leaves Ghiberti’s Abraham time to decide for himself. What in the bronze might make you doubt it?",
   "#The men who missed the miracle",
   "Begin again at the bottom. A servant in Brunelleschi’s relief bends over a foot. Compare the angle of his back with the sweep of the animal’s neck. Then look for the border immediately beside him. How much does his body depend on the shape of the available space?",
   "There is something wonderfully inconvenient about the attention this little episode can command. The boy on the altar is in mortal danger. A man below is absorbed in his own minor discomfort. One juror might complain that the sculptor has split our attention. Another might argue that the servants’ complete ignorance of what is taking place is precisely what makes the lonely business on the mountain imaginable.",
@@ -132,6 +140,8 @@ foundations.lessons.push(...[
   "@bronze",
   "Read the V&A’s account of the courtyard of the Medici palace. By 1469 the bronze stood high on a column. A passer-by could glimpse it through the entrance. Draw two little plans, one for somebody continuing along the pavement, the other for a guest crossing the courtyard. Give the passer-by just the width of the doorway through which to see the figure. When does the sword become distinguishable from the leg?",
   "Try this with a real doorway and a chair beyond it. Walk past once at your ordinary pace. Then return and stop wherever the outline of the chair is clearest. You have changed the time available to look and the angle from which you can look. Which change could a patron control by choosing where to stand a sculpture?",
+  "@bronzeSide",
+  "Compare the side view with the photograph at the top of this lesson. Can you still see daylight inside the bend of David’s left arm? Follow the blade again. Where does its outline begin to merge with the leg? If the second photograph is unavailable, use the chair and doorway experiment above. Sketch the change you predict for the sword and mark it as a prediction.",
   "@davidRecord",
   "The chronology is awkward. The V&A places the bronze in the palace by 1469, considerably later than some proposed dates of manufacture. Write “visible there by 1469” in your notes. Now try replacing it with “designed for that spot”. Identify the extra evidence the second formulation would require.",
   "#Where the floor meets the wall",
@@ -145,6 +155,8 @@ foundations.lessons.push(...[
   "@trinitySite",
   "@trinityRestoration",
   "Vasari’s altar covered the fresco in 1570. For the modern restoration, compare the two accounts above. Santa Maria Novella places the discovery of the skeleton in 1952. Francesca Interguglielmi dates its discovery to 1951 and the return of the upper fresco to 1952. Imagine writing an account with the upper portion visible and the lower register concealed. Which parts of your argument about perspective would survive? Which claims about a visitor’s eventual destination would you have to surrender?",
+  "@billiWitnesses",
+  "Turn to the foot of the two facing pages. In the Strozzi copy, item 12 puts la morte (death) at the foot of the Trinity. In the Petrei copy, item 10 does much the same. Both mention the pulpit. Suppose you had to find the painting in the church using only those clues. Which would help you recognise it and which would help you get there? These are two copies of one text. How much could either tell a restorer about the gap between the donors and the tomb?",
   "#Build the 1,500-word comparison",
   "Start with one shared problem. A guest in a palace and a worshipper in a church can both stop and look. Who has the power to determine where they stop? Give a provisional answer in 150 words. Devote three passages of about 350 words each to access, height and the direction of a gaze. Bring both works into each passage. Use the remaining 300 words for the strongest objection and the conclusion it forces you to draw.",
   "A useful objection would reverse the apparent contrast. The gateway can frame a sculpture as strictly as a painting. A fresco can invite movement as a visitor looks from a tomb to a vault. Try the reversal twice. Keep your passer-by on the pavement for the first attempt. Admit the same person to the courtyard for the second. Which of your conclusions about sculpture depended on an invitation?",
