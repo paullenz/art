@@ -262,3 +262,8 @@ The Poligny gift question now has a stronger, still qualified source basis. Fors
 ## Package 8 checkpoint · run 4756be22 · 14:11 UTC
 
 A current KIK-IRPA treatment summary provides a reliable alternative for Week 12's display question: it reports that the upper and lower registers were adjoining and that the wings could be opened and closed separately, while the original-display reconstruction remains a matter of ongoing study. This supports the named visual task without pretending to reproduce Schlegel's inaccessible full article or collapsing a modern treatment summary into a fifteenth-century certainty. The abstract/full-text access gap remains recorded. No runtime, image, rights, reading-count or assessment change; Package 8 remains partial.
+
+
+## AR29 Package 8 closure · scheduled-20261230T144940Z · 30 December 2026
+
+Package 8 is complete with the [closure audit](audit/package8-1450-closure.md). The review found no new candidate finding or changed historical attribution. It records a qualified Poligny gift inference, attributes the Christus halo interpretation to Ainsworth, and keeps the Saint Peter's plan unresolved where evidence requires it. The next route is Package 9's fresh 100 checks from a frozen register, with Package 10's recommendation and clearance required before any expansion.

@@ -1,6 +1,8 @@
-## ACTIVE · AR29 Package 8 · scheduled-20261230T144940Z · start 2026-12-30T14:49:40Z
+## AR29 Package 8 complete · claim released · scheduled-20261230T144940Z · 30 December 2026
 
-From 69fbcabcd2375685899a5d9b85d6db5c25edc30b. Four queued groups are planned: complete Week 20's expanded chapel/tapestry route, verify the two Christus alteration uses, reconcile all remaining required exceptions and assessment routes, then make the Package 8 closure decision. Preserve the 600 exclusions, source qualifications and no-runtime-change default.
+Started 14:49:40 UTC from `69fbcabcd2375685899a5d9b85d6db5c25edc30b`; the claim was taken with an expected-head update at `7eaebdfe35da28a534f890b64176e4a394925949`. [Closure audit](audit/package8-1450-closure.md) records the four queued groups, evidence limits, alternatives, changed verdicts and verification. The documentation release is [RELEASE_SHA](https://github.com/paullenz/art/commit/RELEASE_SHA).
+
+**Package 8 is complete.** The 24-week review has a tested route or explicit approved limitation for every required exception. No runtime prose, image, rights, assessment or reading-array change was made. The 600 historical rows remain excluded. Next is Package 9's fresh 100 checks, followed by Package 10's recommendation and clearance before expansion.
 
 ## AR29 · Package 8 partial · claim released · manual-20261230T143512Z · 30 December 2026
 

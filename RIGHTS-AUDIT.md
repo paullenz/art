@@ -284,3 +284,8 @@ The Opera photographs and conservation plates for 172_2, 172_3 and 173_3 remain 
 ### Q15f · Siena font · 29 December 2026
 
 8_9, 8_10 and 9_9 link to the [photographs of the font](https://homepages.bluffton.edu/~sullivanm/italy/siena/baptistryfont/font.html) by Mary Ann Sullivan. The photographer limits use and excludes commercial use. Retain as labelled links, with no local reproductions, remote image embeds or photographic scaling. These are earlier views, before the recent [conservation campaign](https://operaduomo.siena.it/il-fonte-battesimale-di-siena-il-restauro/).
+
+
+## Package 8 closure · 30 December 2026
+
+No image, credit or reproduction-rights verdict changed in the Package 8 closure. The audit is source-route and teaching-integrity work only. Existing rights qualifications remain in force before Package 9.

@@ -102,3 +102,8 @@ The final 30 claims complete the fresh 100-claim sample, with 20 claims in each 
 ## 29 December · Package 10 recommendation · superseded
 
 Package 10 found no new candidate finding or changed historical verdict. Representative routes, shared notes, search, export, mobile and desktop behavior passed locally. The recommendation is to resume controlled BIG29 catalogue-led expansion within Western Europe 1250–1600, while retaining six direct-access rechecks and the missing Term 3 bridge as open risks. This is an internal recommendation, not independent assessment.
+
+
+## 30 December · Package 8 closure and changed verdicts
+
+The [Package 8 closure audit](audit/package8-1450-closure.md) records three changed verdicts. Forsyth's Poligny discussion supports a qualified ducal-gift inference while noting the absence of a written record. Ainsworth's Met essay supports the later-addition and removal of the Christus haloes, while her account of their effect on attention remains attributed interpretation. Boorsch's Saint Peter's discussion supports the medal and foundation evidence but keeps the design history open. No originality or priority claim is made. Alternatives and next checks are in the audit. Package 9 must use a fresh frozen selection, not the historical 100.

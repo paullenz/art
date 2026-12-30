@@ -107,3 +107,8 @@ The three batches had 3, 15 and 6 initial non-200 results respectively. These ar
 | O520 | a43 | 403 | British Museum Dürer | Recheck with exact locator |
 | H516 | t59 | 429 | Met woodcut essay | Recheck with exact locator |
 | H520 | t21 | 403 | Prado Garden | Recheck with exact locator |
+
+
+## Package 8 closure record · 30 December 2026
+
+The complete 24-week review is [recorded here](audit/package8-1450-closure.md). Closure means every required lesson task has a tested route or an explicit approved limitation. It does not mean every linked host was directly accessible. The fresh Package 9 selection must be generated from the frozen eligible register and exclude all historical sample rows.

@@ -2354,3 +2354,8 @@ The Poligny gift question now has a stronger, still qualified source basis. Fors
 ## Package 8 checkpoint · run 4756be22 · 14:11 UTC
 
 A current KIK-IRPA treatment summary provides a reliable alternative for Week 12's display question: it reports that the upper and lower registers were adjoining and that the wings could be opened and closed separately, while the original-display reconstruction remains a matter of ongoing study. This supports the named visual task without pretending to reproduce Schlegel's inaccessible full article or collapsing a modern treatment summary into a fifteenth-century certainty. The abstract/full-text access gap remains recorded. No runtime, image, rights, reading-count or assessment change; Package 8 remains partial.
+
+
+## AR29 Package 8 closure · scheduled-20261230T144940Z
+
+[Closure audit](audit/package8-1450-closure.md) completes the 24-week source-route review with explicit access limits. The register reconciles 24 lessons, 133 gallery/comparison placements, 16 follow-up rows and 33 historical exception rows. No runtime or image changes. Package 9 may now select a fresh 100 only from the frozen eligible register; the historical 100 remain excluded.
