@@ -1,6 +1,10 @@
-## ACTIVE · AR29 Package 8 · run 4756be22-eb00-8330-bdc7-0d129a7d4a91 · UTC start 2026-12-30T13:49:12.402204Z
+## AR29 Package 8 partial · claim released · run 4756be22 · 30 December 2026
 
-From 7285663eb6ddaa2ce32b4a5f4931264c3cdf2d33. The previous Package 8 claim released after verified publication. Queue four substantive groups in sequence: Week 4 moving-view evidence, Week 11 playback and transcript alternatives, Week 12 Schlegel access and argument, and Week 15 Memling register evidence. Preserve the full 1250–1600 scope, no expansion. Expected-head claim update is protected by the current main SHA.
+Started 13:49:12 UTC; finished 14:06:14 UTC (17m02s). [Final audit](audit/package8-1406-final.md), [per-use reconciliation](audit/package8-1406-reconciliation.md), and the staged source checkpoints record this run's verified work. The protected claim is released with no runtime, image, rights, author-entry, reading-count or assessment change. The Pages workflow for the final docs-only checkpoint succeeded at [run 52765933147](https://github.com/paullenz/art/actions/runs/52765933147).
+
+**Verified this run.** Four queued source groups were completed and replenished: moving-view evidence for Weeks 4 and 9; Baptistery playback, competition and reverse-door alternatives for Week 11; Schlegel/Ghent display, halo alteration, Poligny provenance/gift and St Peter's foundation/medal evidence for Weeks 12–14 and 20; Memling register and the remaining per-use reconciliation for Week 15, followed by independent Week 1, 3, 17, 22 and 24 alternatives. Changed verdicts and source qualifications are preserved in the audit. Package 8 remains partial, not complete.
+
+**Next.** Resume with the exact remaining direct-access/full-text exceptions and closure decision against the 24-week matrix; then freeze Package 8, select the fresh 100 checks for Package 9, and deliver Package 10's recommendation and clearance before any expansion or BIG29. No schedule change; no active claim remains from this run.
 
 ## AR29 · Package 8 partial · claim released · 30 December 2026 · manual-20261230T131310Z
 
