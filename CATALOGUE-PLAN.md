@@ -1,6 +1,8 @@
-## Active manual claim · Paul · 30 December 2026 · 16:30 UTC · manual-1630
+## Claim released · 30 December 2026 · 16:51 UTC · manual-1630
 
-Scheduled art jobs paused at Paul’s request. From 3c6904c, continue Package 9 with B-113–116, B-117–120, object records and outstanding evidence checks. No expansion before Package 10 and clearance.
+Paul paused all three art schedules. Continue only when prompted. The Package 9 selection is fully examined. [Results and limitations](audit/p9-manual-1630.md) · [100 outcomes](audit/p9-1522.json). 88 added in this manual run. 95 supported, three qualified and corrected live at a49f4c9, two unresolved. Internal readings only. No expansion authorised.
+
+**Next manual run.** Package 10. Reconcile the full historical directory fingerprint against 47f717a, keeping the independently checked 121 active files separate. Follow up B-102, O-120 and the earlier Arezzo duration question. Follow AUDIT-METHOD.md for the regression checks, earlier exceptions, Term 3 bridge and recommendation to Paul. BIG29 awaits clearance.
 
 ## Claim released · 30 December 2026 · 15:44 UTC · AR29 9 partial
 
