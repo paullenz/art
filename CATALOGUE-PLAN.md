@@ -1,6 +1,12 @@
-## ACTIVE CLAIM · manual-20261230T004454Z · 2026-12-30T00:44:54.051Z
+## AR29 · Package 8 · Week 1 checkpoint · 30 December 2026 · released · manual-20261230T004454Z
 
-Package 8 Week 1–3 source-route and learner-trial group. Expected head: `30d08c8b2ff3247ec3970eef32108a1bab0b9764`. Start: 2026-12-30T00:44:54.051Z UTC. I will test the connected Week 1–3 routes, named readings and source locators, record access separately from evidence, save a verified checkpoint after the first completed week, and release or checkpoint before continuing. No Package 9 credit; Package 10 and expansion remain deferred.
+[Week 1 trial and access log](audit/week-1.md) · [Lesson](https://paullenz.github.io/art/#course/1). Frozen at `c099f4b93c4a98cb10d7a99776a613a8ad36efff`; release commit to follow. The lesson was reconstructed from the live route: comparison `30_4/32_7`, readings `a30`, `t25`, `t26`, seminar pages `a30` and `a32`, with the written task and browser note/export controls present. The route opened at 320, 390 and 1280 pixels in the live browser; the two-work comparison and Week 2 return link resolved.
+
+**Evidence and access.** The National Gallery Titian and Lotto pages, Tiziano Foundation, Bacchus and Ariadne, National Gallery of Art Feast of the Gods, Royal Collection Odoni, Thyssen Lotto, BBVA/Prado PDF, NGA Allegory, Kraków Museum, Fondazione MIA and the source mapping for the Week 1 readings were directly accessible. Smarthistory pages for the Frari, Diana and Actaeon and Titian/Palma Giovane, the National Gallery Technical Bulletin PDF, and the Met Bulletin PDF were inaccessible in this retrieval pass; those are logged as access caveats, not dead links. The lesson now supplies museum alternatives and tells a learner not to treat an inaccessible technical passage as inspected evidence.
+
+**Limits.** Retrieval was checked for each required key, but only the named passages used in the lesson received substantive review. The open pages support the stated biographical, object and technical claims at their locators; inaccessible pages remain open evidence gaps. No Package 9 credit and no image or rights changes.
+
+**Next.** Start a fresh claim for Weeks 2–3, then continue Week 4 onward in connected groups. Reconcile each source use separately even where destinations recur.
 
 ## AR29 · Package 8 · Weeks 17–24 · 30 December 2026 · released · manual-20261230T001230Z
 

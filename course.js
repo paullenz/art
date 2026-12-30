@@ -40,6 +40,8 @@ const extensions={
  }
 function accessNote(n){
  const text={
+  1:'If a Smarthistory or technical PDF route is unavailable, use the National Gallery Titian and Lotto pages, the Tiziano Foundation, Save Venice’s Frari account, the National Gallery Diana research page and the Royal Collection Odoni record. These alternatives support the named object or career question at their own scope; do not claim to have inspected an inaccessible technical passage.',
+  2:'If Treccani, Smarthistory or the Dante route is unavailable, use the National Gallery Cimabue and Giotto pages, the Uffizi Santa Trinita and Ognissanti records, the Met Sienese painting essay and Padova Urbs Picta’s Scrovegni account. Keep the distinction between a readable alternative and the source originally assigned.',
   3:'If the Rimini pages are unavailable, turn to page 11 of the Coletti PDF under Giotto’s cross. Look for “corporeità”. Coletti compares the weight of Christ’s body in three crosses. Which part of that comparison can you test with the photographs here?',
   4:'If the film will not play, use the Chartreuse account for the site and the photographs of the prophets for changes of viewpoint. Keep apart what you can see in successive stills and what you imagine happens between them.',
   7:'The Museo Civico entries distinguish the city from the countryside. If the commentary is unavailable, trace a single journey across that division and identify the point where a traveller’s protection might change.',

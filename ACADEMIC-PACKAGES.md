@@ -1,3 +1,7 @@
+## AR29 · Package 8 · Week 1 checkpoint · 30 December 2026 · released · manual-20261230T004454Z
+
+[Week 1 trial and access log](audit/week-1.md) · [Lesson](https://paullenz.github.io/art/#course/1). The source-route trial and light access-note repair are recorded in the course and catalogue plans. No Package 9 credit.
+
 > **AR29 Package 8 checkpoint (manual-20261229T234651Z).** Week 15 (“The emotional spectator”) was checked from `course/15` through objects `13_1` and `20_2`, set reading `a13`, `t13`, `t31`, and seminar pages `a13`, `a20`, `a19`. Institutional sources opened directly where possible; indexed PDF/Smarthistory routes and alternatives are recorded with access caveats. Package 8 remains partial. Next route: Week 16. See [the detailed audit](ACADEMIC-AUDIT.md).
 
 > **AR29 Package 8 checkpoint (manual-20261229T234651Z).** Week 14 (“The problem of symbols”) was checked from the live course route through `t14`, `a12`, `12_1` and `12_10`. Required source keys 12.0, 12.1 and 12.2 were openly accessible; the mirror/signature question remains interpretive, not documentary proof of a wedding. Package 8 is partial. Next route: Week 15, then the remaining weeks in sequence. See the detailed checkpoint in [ACADEMIC-AUDIT.md](ACADEMIC-AUDIT.md).
