@@ -2,7 +2,7 @@
 
 [A year in six paintings](https://paullenz.github.io/art/#seasons) · [Results](audit/e03b.md) · [Revised breadth plan](audit/breadth.md) · [Expansion register](EXPANSION.md)
 
-Bruegel remains an explicit exception to the change in emphasis. E03b added 11,610 reading words and gave nine more period profiles a guided study. Next manual group is E04a, starting with Giulio Campagnola and Palma Vecchio alongside existing Venetian gaps. Check for name variants and references before assigning new IDs. Schedules remain paused.
+Bruegel remains an explicit exception to the change in emphasis. E03b added 11,610 reading words and gave nine more period profiles a guided study. **New artist profiles take priority over additional guided studies.** Start E04a with Giulio Campagnola and Palma Vecchio. If capacity remains, advance to another absent artist. Standalone readings for existing profiles are deferred. Check for name variants and references before assigning new IDs. Schedules remain paused.
 
 ## E03a complete · claim released · 30 December 2026
 
