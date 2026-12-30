@@ -173,8 +173,27 @@
 {"id": "34_4", "title": "The Conversion of Mary Magdalene", "artist": "a34", "year": 1548, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "34_7", "title": "The Wedding at Cana", "artist": "a34", "year": 1563, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "34_8", "title": "Feast in the House of Levi", "artist": "a34", "year": 1573, "image": "source", "study": "guided", "pair": "33_13", "weeks": [23]}
-{"id": "42_1", "title": "The Harvesters", "artist": "a42", "year": 1565, "image": "embedded", "study": "record", "pair": null, "weeks": []}
-{"id": "42_2", "title": "The Adoration of the Kings", "artist": "a42", "year": 1564, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "42_1", "title": "The Harvesters", "artist": "a42", "year": 1565, "image": "embedded", "study": "guided", "pair": "42_2", "weeks": []}
+{"id": "42_2", "title": "The Adoration of the Kings", "artist": "a42", "year": 1564, "image": "embedded", "study": "guided", "pair": "42_1", "weeks": []}
+{"id": "42_3", "title": "Big Fish Eat Little Fish · drawing", "artist": "a42", "year": 1556, "image": "embedded", "study": "guided", "pair": "42_4", "weeks": []}
+{"id": "42_4", "title": "Big Fish Eat Little Fish · 28.4(22)", "artist": "a42", "year": 1557, "image": "embedded", "study": "guided", "pair": "42_5", "weeks": []}
+{"id": "42_5", "title": "Big Fish Eat Little Fish · 17.3.859", "artist": "a42", "year": 1557, "image": "embedded", "study": "guided", "pair": "42_4", "weeks": []}
+{"id": "42_6", "title": "The Fat Kitchen", "artist": "a42", "year": 1563, "image": "embedded", "study": "guided", "pair": "42_7", "weeks": []}
+{"id": "42_7", "title": "The Thin Kitchen", "artist": "a42", "year": 1563, "image": "embedded", "study": "guided", "pair": "42_6", "weeks": []}
+{"id": "42_8", "title": "The Alchemist", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_7", "weeks": []}
+{"id": "42_9", "title": "Skating before the St. George's Gate, Antwerp", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_10", "weeks": []}
+{"id": "42_10", "title": "The Festival of Fools", "artist": "a42", "year": 1570, "image": "embedded", "study": "guided", "pair": "42_9", "weeks": []}
+{"id": "42_11", "title": "The Penitent Magdalene (Magdalena Poenitens), from \"The Large Landscapes\"", "artist": "a42", "year": 1555, "image": "embedded", "study": "guided", "pair": "42_1", "weeks": []}
+{"id": "42_12", "title": "Four-Master (Left) and Two Three-Masters Anchored near a Fortified Island with a Lighthouse from The Sailing Vessels", "artist": "a42", "year": 1561, "image": "embedded", "study": "guided", "pair": "42_15", "weeks": []}
+{"id": "42_13", "title": "St. James and the Magician Hermogenes", "artist": "a42", "year": 1565, "image": "embedded", "study": "guided", "pair": "42_4", "weeks": []}
+{"id": "42_14", "title": "The Parable of the Wise and Foolish Virgins", "artist": "a42", "year": 1560, "image": "embedded", "study": "guided", "pair": "42_18", "weeks": []}
+{"id": "42_15", "title": "Hope (Spes), from \"The Virtues\"", "artist": "a42", "year": 1559, "image": "embedded", "study": "guided", "pair": "42_12", "weeks": []}
+{"id": "42_16", "title": "Justice (Justicia) from The Virtues", "artist": "a42", "year": 1559, "image": "embedded", "study": "guided", "pair": "42_21", "weeks": []}
+{"id": "42_17", "title": "Temperance (Temperantia), from \"The Virtues\"", "artist": "a42", "year": 1559, "image": "embedded", "study": "guided", "pair": "42_19", "weeks": []}
+{"id": "42_18", "title": "Faith (Fides), from \"The Virtues\"", "artist": "a42", "year": 1559, "image": "embedded", "study": "guided", "pair": "42_2", "weeks": []}
+{"id": "42_19", "title": "Pride (Superbia) from The Seven Deadly Sins", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_17", "weeks": []}
+{"id": "42_20", "title": "Avarice (Avaritia) from The Seven Deadly Sins", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_6", "weeks": []}
+{"id": "42_21", "title": "Anger (Ira) from The Seven Deadly Sins", "artist": "a42", "year": 1558, "image": "embedded", "study": "guided", "pair": "42_16", "weeks": []}
 {"id": "43_1", "title": "Adam and Eve", "artist": "a43", "year": 1504, "image": "embedded", "study": "guided", "pair": "43_2", "weeks": []}
 {"id": "43_2", "title": "Adam and Eve · 19.73.1", "artist": "a43", "year": 1504, "image": "embedded", "study": "guided", "pair": "43_1", "weeks": []}
 {"id": "43_3", "title": "The Holy Family with Three Hares", "artist": "a43", "year": 1497, "image": "embedded", "study": "guided", "pair": "43_4", "weeks": []}

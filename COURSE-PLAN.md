@@ -1,6 +1,6 @@
-## Active manual claim · E03a · 30 December 2026
+## E03a complete · claim released · 30 December 2026
 
-From 2694872. Bruegel, Cock and the Antwerp print trade. No overlapping run. Schedules paused.
+The [expansion register](EXPANSION.md) governs the queue. [Who drew the fish?](https://paullenz.github.io/art/#antwerp) · [Findings and checks](audit/e03.md) · [Coverage](audit/coverage.jsonl). Added 11,270 reading words, 21 guided studies and an optional Week 13 comparison. Next manual work is E03b on landscape, seasonal labour and the family workshop. Schedules stay paused.
 
 ## E02c complete · claim released · 30 December 2026
 
