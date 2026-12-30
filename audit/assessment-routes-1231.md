@@ -59,3 +59,27 @@ The specific alternative in Week 1 now supports the task. Three other formerly n
 | 24 | 32, 33 | The parish and later report support a conservation decision and risk. Neither provides raw measurements. Villani supplies historical belief, leaving archaeological chronology to the Opera and separate literature. |
 
 These are not thirteen blocked assignments. The open question for Package 8 is whether a required use outside those 33 has been missed, especially material reached through subsidiary studies or printed instructions. Keep the limits attached to each exercise, even if a previously restricted host returns.
+
+## What the old error counts mean
+
+Twenty-four of the 97 chapter assignments originally had no ordinary 200 body or PDF in the *selected references for that assignment*. This is a property of the historical access labels, not a current failure count. The [targeted retries](targeted-access-30.jsonl) include successful Met records for the assigned passages in t2, t16, a25, t31 and t13. The other eight placements are grouped below. Do not start a new run by repeating all 24 requests.
+
+- **1 · a32.** Humfrey’s entry gives the sitter, contested statuette, cross and change in condition. The public link is in the Week 1 reveal. Claims about how the beholder felt remain speculative.
+- **11 and 12 · t9, 11 · t12.** Use the [door study and casting comparison](lesson-routes-1149.md) and the present paired-panel test. The Opera’s statement and the catalogue dimension with a suspect unit must be kept distinct. One cannot infer the jury’s valuation from the mechanics of gating bronze.
+- **19, 20 and 24 · t23, 20 · t24.** Use the Pontifical Villas for the display, the Opificio for the people in the portrait, and the separate Treccani records for the papal chronology. A new reference can answer the dated question without furnishing the argument of an inaccessible overview.
+
+### Reproduction checks
+
+From the handover commit containing [these controls](reading-evidence-1231.json), use the repository root and a disposable Playwright context. The recorded SHA identifies the content commit immediately before the handover. Set CHROMIUM to the local Chromium executable where necessary. Supply a new inventory filename each time.
+
+```sh
+python tools/audit_ar29.py --edition . --ledger audit/reading-evidence-1231.json --inventory /tmp/reading-1231.jsonl
+python tools/check-reading-evidence.py --release-1231 /tmp/reading-1231.jsonl
+python tools/check-seminar-reuse.py --release-1231
+python tools/check-assigned-passages.py
+python tools/test-course-map.py
+python tools/test-lesson-pairs.py
+python tools/test-gallery-seminars.py
+```
+
+The edition fingerprint covers the runtime, including record shards. The evidence and handover commit adds no runtime change. The two optional flags bring in [three additional reading observations](reading-additions-1231.json) and the Villani position. The earlier 44 seminar entries remain intact. Wording shared between 45 weekly seminar placements and 48 repeats was matched as text. A repeat offers no corroboration. The 53 alternative uses, 97 assigned chapter uses and 33 previous exceptions describe different units and must not be summed.
