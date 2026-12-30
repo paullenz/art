@@ -1,3 +1,7 @@
+## AR29 Package 9 continuation · claim released · 30 December 2026
+
+B009–B012 were saved in `audit/package9-results-1635.jsonl`. B009 and B010 are supported by official National Gallery/Uffizi records. B011 retains the selected Kimbell access gap but has an official Uffizi visual alternative; B012 retains the selected Leeds thesis gap but has independent NPG support for the general clientele claim. No public content, image, rights, reading-array or assessment change. **Restart:** open the B011 Kimbell and B012 Leeds sources, then continue the fresh-100 selection and Package 10 recommendation/clearance. Claim released.
+
 ## AR29 Package 9 final evidence continuation · claim released · 30 December 2026
 
 The official Beaune PDF was directly opened and checked. B006 is supported with a visible qualification: the retable's placement and patients' view from beds are documented, while “great ward” remains a spatial inference rather than a measured sightline. Evidence is saved in `audit/package9-results-1628.jsonl`. No public content, image, rights, reading-array or assessment change. **Restart:** remaining fresh-100 selection, then Package 10 recommendation and clearance.
