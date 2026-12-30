@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 8 · manual-20261230T143512Z · start 2026-12-30T14:35:12Z
+
+From cb04323. Check running map and repair source assignments, then Poligny, Christus, Hardwick and St Peter’s. Packages 8–10 remain. Preserve exclusions and deferred expansion.
+
 ## AR29 Package 8 partial · claim released · run 4756be22 · 30 December 2026
 
 Started 13:49:12 UTC; finished 14:06:14 UTC (17m02s). [Final audit](audit/package8-1406-final.md), [per-use reconciliation](audit/package8-1406-reconciliation.md), and the staged source checkpoints record this run's verified work. The protected claim is released with no runtime, image, rights, author-entry, reading-count or assessment change. The Pages workflow for the final docs-only checkpoint succeeded at [run 52765933147](https://github.com/paullenz/art/actions/runs/52765933147).
