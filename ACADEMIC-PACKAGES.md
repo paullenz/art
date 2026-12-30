@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Weeks 10–12 source checkpoint · 30 December 2026 · released · manual-20261230T024627Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Weeks 10–12 log](audit/weeks-10-12.md) · [Week 10](https://paullenz.github.io/art/#course/10) · [Week 11](https://paullenz.github.io/art/#course/11) · [Week 12](https://paullenz.github.io/art/#course/12). Three connected desktop route trials completed. Source access remains mixed: direct full pages, indexed previews and explicit gaps are separated; no preview counts as full-text inspection. No Package 9 credit.
+
+**Next route:** Week 13, then reconcile Weeks 1–13 against the earlier Weeks 14–24 records. Revisit the mobile checks for Weeks 7–12 before closing Package 8.
+
 ## AR29 · Package 8 · Weeks 7–9 source checkpoint · 30 December 2026 · released · manual-20261230T014415Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · Weeks 7–9 now have live desktop route checks and a source-by-source access log. Four destinations remain inaccessible; mobile-width verification is still open. No Package 9 credit.

@@ -1,7 +1,14 @@
-## ACTIVE CLAIM · manual-20261230T024627Z · UTC start 2026-12-30T02:46:27.167Z
+## AR29 · Package 8 · Weeks 10–12 checkpoint · 30 December 2026 · released · manual-20261230T024627Z
 
-Expected head: `428abc2122c6249480abaa86166803e2a7203b1c`.
-Scope: AR29 Package 8 Weeks 10–12; verify live routes, source access/evidence, and the remaining Weeks 7–9 mobile check where feasible. Next handover: release or record exact partial IDs before another claim.
+[Detailed audit](audit/weeks-10-12.md) · [Access JSONL](audit/weeks-10-12.jsonl) · [Week 10](https://paullenz.github.io/art/#course/10) · [Week 11](https://paullenz.github.io/art/#course/11) · [Week 12](https://paullenz.github.io/art/#course/12). Release commit `PENDING`; source checkpoint `3f661cbf525a7d680885ce1a7c05c28389caf4f5`.
+
+**Verified progress.** Three connected desktop routes were reconstructed. Week 10 separates chapel patronage, sitter identification and workshop authorship; Week 11 separates a learner’s aesthetic verdict from the evidence for the Baptistery decision; Week 12 separates a bronze’s documented display from a proposed setting and a fresco’s geometric viewpoint from a visitor’s path.
+
+**Evidence and access.** The V&A and Commons pages opened directly. UCL’s Wright PDF was fully available. Santa Maria Novella, WGA, Thyssen, Smarthistory, Finestre, Warburg, Treccani, Opificio and Bargello destinations supplied only indexed previews or remained direct-access gaps in this pass. No preview is treated as full-text inspection. Existing Week 11–12 alternatives were tightened; Week 10 now states the identification limit; no catalogue entries or images changed.
+
+**Limits.** The course-route checks are complete at desktop width; the mobile rerun for Weeks 7–12 remains open. No image, rights, authorship or route-architecture changes; no Package 9 or expansion credit.
+
+**Next.** Continue Package 8 at Week 13, then reconcile the remaining 1–13 uses with the earlier 14–24 exception records. Preserve every source-access caveat and revisit mobile checks before closing Package 8.
 
 ## AR29 · Package 8 · Weeks 7–9 checkpoint · 30 December 2026 · released · manual-20261230T014415Z
 
