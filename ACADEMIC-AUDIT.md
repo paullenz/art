@@ -1,3 +1,7 @@
+## O · Draft ranking · 30 December · 00adbf27
+
+[31 candidates](audit/p9-frame-o.json), 31 routes. Reject 0_1 and 2_10 for overlaps with 055 and O502 respectively, and connections/a51 on the oldest king for overlap with diagnostic C-019. Preserve these in the draft. Apply exclusions before the final draw. The frozen Chromium passage checks and ranking replay passed. Review paraphrases, previous repairs and risks before drawing the two bands. Zero outcomes.
+
 ## B · Draft ranking · 30 December · 00adbf27
 
 [26 candidates](audit/p9-frame-b.json), 26 routes. The initial a6, a83 and a142 extracts missed inline link arrows. Retained those characters in the rendered excerpts and reran all 26 before ranking for review. Keep the distinction between a failed literal match and missing content. The frozen Chromium passage checks and ranking replay passed. Review paraphrases, previous repairs and risks before drawing the two bands. Zero outcomes.
