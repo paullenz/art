@@ -1,3 +1,9 @@
+## E05 complete · manual claim released · 30 December 2026
+
+[From the floor to the scaffold](https://paullenz.github.io/art/#gothicwork) · [Results and limits](audit/e05.md) · [Next work](EXPANSION.md)
+
+Six new individual, joint and workshop profiles, thirteen views and 7,187 reading words. The period now has 127 profiles, 476 views and 507,457 reading words. Next investigate books and portable luxury in E06. New makers take priority. Formal course production and scheduled runs remain paused.
+
 ## E04b complete · manual claim released · 30 December 2026
 
 [Glass, music and a city on paper](https://paullenz.github.io/art/#circulation) · [Results](audit/e04b.md) · [Next work](EXPANSION.md)

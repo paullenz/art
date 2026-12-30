@@ -346,3 +346,9 @@ No image, credit or reproduction-rights verdict changed in the Package 8 closure
 [Sources, credits, file dimensions and SHA-256 digests](research/e04b/objects.json) · [Attribution limits](audit/e04b.md)
 
 Eight public-domain Met images under Open Access CC0, one Cleveland open-access woodcut under CC0 and one public-domain reproduction of a two-dimensional Uffizi painting via Commons (184_1). Keep the separate museum and file links. The display files were resized without cropping. The anonymous glass objects are comparative material. The Corning bead and the Roman portrait are referenced without copying their photographs.
+
+## E05 · 30 December 2026
+
+[Thirteen records, dimensions, source links and display hashes](research/e05/objects.json) · [Scope](audit/e05.md)
+
+Eight public-domain Met images under CC0 and one CC0 photograph by 14GTR of the V&A plaster cast. CC BY 2.0 for Jules & Jenny’s York views and mutovkin’s Westminster Hall. CC BY-SA 4.0 for Tristan Surtel’s Westminster Hall interior. Retain the source links, photographer credits and licence links with the resized photographs, including share-alike on the Surtel adaptation. No photographic rights inferred from the age of any monument.

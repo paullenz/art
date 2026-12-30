@@ -8,8 +8,6 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 ## Current work
 
-**Active manual claim E05 · 30 December 2026 · starting at 574fde0.** Gothic workshops. Skip concurrent work until released.
-
 **E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
 
 **E02a complete · manual claim released.** [Results](audit/e02.md) · [Print room](https://paullenz.github.io/art/#prints). E01 is live. E02a adds 18 studies of 16 designs, ten sections on the artist and trade, and a comparison viewer. The edition now has 438,868 reading words. Continue to aim for roughly twice E01 per manual group when the evidence warrants it. Record text, distinct works, images and reader journeys separately.
@@ -26,7 +24,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E04b complete · manual claim released.** [Glass, music and a city on paper](https://paullenz.github.io/art/#circulation) · [Results](audit/e04b.md). Five new profiles and ten distinct views. 121 profiles, 463 views and 500,270 reading words in the period. The anonymous goblets illustrate contemporary production.
 
-**Next manual work · E05.** Follow the [breadth plan](audit/breadth.md). Begin with Gothic buildings and sculpture. Investigate an unrepresented carver and a building team, including English and French evidence for glass, stone, working arrangements and payments. Compare the view from the floor with the details accessible from a pulpit or scaffold. Seek several substantive new profiles in a group. Check variant names against the loaded catalogue and earlier mentions. Do not require a new guided study. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+**E05 complete · manual claim released.** [From the floor to the scaffold](https://paullenz.github.io/art/#gothicwork) · [Results](audit/e05.md). Six new profiles including working groups. Thirteen views, eleven comparisons and 7,187 new words bring the period to 507,457 reading words, 127 profiles and 476 views.
+
+**Next manual work · E06.** Follow the [breadth plan](audit/breadth.md). Investigate manuscripts, textiles and portable luxury. Start with Jean Pucelle and Joris Hoefnagel. Distinguish the first campaign from later work and check the date of each contribution. Include makers of bindings, ivories, textiles or metalwork where evidence permits. Look for circulation between owners in England, France and Burgundy. Seek several substantive new profiles in a group. Check variant names against the loaded catalogue and earlier mentions. Do not require a new guided study. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

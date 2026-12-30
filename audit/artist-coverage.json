@@ -1086,6 +1086,73 @@
         "187_2",
         "187_3"
       ]
+    },
+    {
+      "id": "a188",
+      "name": "The glaziers of Saint-Ouen",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "188_1",
+        "188_2",
+        "188_3"
+      ]
+    },
+    {
+      "id": "a189",
+      "name": "John Thornton and workshop",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "189_1",
+        "189_2"
+      ]
+    },
+    {
+      "id": "a190",
+      "name": "Henry Yevele and Hugh Herland",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "190_1",
+        "190_2"
+      ]
+    },
+    {
+      "id": "a191",
+      "name": "Jean de Liège",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "191_1",
+        "191_2"
+      ]
+    },
+    {
+      "id": "a192",
+      "name": "The Nottingham alabaster carvers",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "192_1",
+        "192_2",
+        "192_3"
+      ]
+    },
+    {
+      "id": "a193",
+      "name": "William Torel",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "193_1"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1159,6 +1226,34 @@
     "Jacopo de’ Barbari": [
       "a43",
       "a187",
+      "catalogue"
+    ],
+    "Saint-Ouen glaziers": [
+      "a188",
+      "catalogue"
+    ],
+    "John Thornton": [
+      "a189",
+      "catalogue",
+      "records"
+    ],
+    "Yevele and Herland": [
+      "a190",
+      "catalogue",
+      "records"
+    ],
+    "Jean de Liège": [
+      "a191",
+      "catalogue"
+    ],
+    "English alabaster carvers": [
+      "a167",
+      "a192",
+      "catalogue",
+      "records"
+    ],
+    "William Torel": [
+      "a193",
       "catalogue"
     ]
   }

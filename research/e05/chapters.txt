@@ -1,0 +1,231 @@
+@188
+#The flower with the missing seam
+!188_1
+Pick a yellow flower well away from the middle of the window. Follow the outside of one of its petals. There is a fine dark line, a little uneven in places, and then a patch of light so pale that one can almost forget there is any glass there at all.
+Now try to get from the red in the middle of the window to the blue immediately around it. This time there is a quite substantial black obstacle to cross. There is a reason for the difference. A glazier making the flower could change colour in the middle of a piece of glass. At the centre of the panel it made sense to put together several pieces of different colours. The strips of lead which hold them in place have become part of the drawing.
+For a little while cover the red and blue with the end of a finger. There are enough flowers left to give some idea of how much extra cutting and joining would have been involved in giving every yellow petal a lead outline of its own.
+^188_1
+#An accident at the east end
+In 1318 the eastern end of the abbey church of Saint-Ouen in Rouen fell down. One can still see a survivor of the older building, the Tour aux Clercs, from the gardens of the town hall. The abbot who undertook the rebuilding had the splendid nickname Marc d’Argent, a mark of silver. His name was Jean Roussel and he had the resources of one of the wealthiest religious houses in Normandy to draw upon.
+By 1339 the choir was standing, vaulted and glazed. Someone looking westwards from the finished part of the church could have seen the beginnings of the nave. Anyone hoping to see the end of the undertaking would have needed an exceptionally long life. Work slowed during the Hundred Years War. The transept had to wait until the middle of the following century for completion.
+^city
+A date for a building is often a quite unsuitable date for a window. The people who made this glass had a shorter and more definite timetable. In a particular part of an enormous building somebody had to be able to get on with the business of singing the offices with a roof overhead, light enough to read and some protection against the weather coming up the Seine.
+#A design lying flat
+An account of medieval glassmaking by a monk who called himself Theophilus describes a stage in the making of a window at which it would have been perfectly possible to walk round it. The design lay on a board. The pieces of glass could be laid out over the drawing and tried against one another. Theophilus wrote well before the accident at Rouen. His description helps us understand the equipment without supplying a list of the people who used it here.
+^making
+Start on the board with a square standing on one corner. Bow two sides in towards one another and let the other two bulge out. Repeat the result across the board, allowing the bulge of one piece to fill the hollow of its neighbour. There is some satisfaction in getting the shapes to fit. The difficulty comes at the edge. A border as straight as a ruler has to meet a succession of curves, each cut off at a different point in its progress.
+!188_2
+In this example, follow a diagonal down towards the right until it reaches the border. Then come back one place and take the neighbouring route. The small pale spaces against the edge give a much better idea of the cutting problem than the handsome blue ornament in the middle does. A pattern which goes on for ever on paper needs a supply of very particular pieces to bring it to a halt.
+^188_2
+#Three sorts of yellow
+The museum records pot-metal glass, colourless glass, silver stain and vitreous paint. Pot metal takes its colour in the melt. A broken edge will still show the colour through the thickness of the glass. A painter could add fine dark details to a piece and fix them by firing. A preparation containing silver applied to glass and fired could give a transparent yellow, varying considerably in intensity. The V&A describes a range extending from lemon to a very deep orange.
+^stain
+This leaves us with a small difficulty when we consult a photograph. A yellow area might be a separate coloured piece, a stain within a piece, or simply a patch of warm light in what we took for colourless glass. We have the museum’s identification of the materials and a very good indication of where to look for the stain in the flowers. An inventory of every yellow in the photograph would demand rather more than a good eye for colour.
+#A window nobody ordered
+!188_3
+Here a little blue square sits inside a red circle. Four small discs have settled at the points of the compass. The delicacy of the flowers around them makes the square look almost comically emphatic. From the far side of the choir the square might just survive as a change in the colour of the centre. It would take good eyes to recover a single petal.
+^188_3
+~188_1/188_2
+The five panels discussed together by the Metropolitan Museum came from at least four different lancets, the tall narrow divisions of the windows. The museum distinguishes three patterns of foliage and three designs of interlacing bands, used in four combinations. The assembly brings together genuine parts of the choir in a sequence that cannot simply be read back into one medieval opening.
+That is very good news for anyone interested in how the glaziers organised their work. Put two of the sections side by side. What can be changed independently? The border can persist while the centre changes. A cluster of yellow flowers can take the place of a much quieter spray of leaves. Several different windows could grow from a fairly small stock of decisions.
+^188_1
+#The distance to the floor
+Stand back until the thinnest lines vanish. The heavy horizontal bars will be among the last things to go. Near the glass they can seem an intolerable intrusion into the pattern. From below they mark off lengths of window and help the eye find the next patch of colour. They belong to the practical problem of holding a large area of glass in the air.
+There is no individual glazier’s name attached to these panels in the collection records. The heading of this entry gathers the makers by the part of the abbey for which they worked. It leaves open how many shops supplied the glass, who drew the patterns and whether the person who painted the flowers ever saw them from the place in the choir where a monk held his book.
+@189
+#The man at the bottom
+!189_1
+In the lowest row of the Great East Window of York Minster, in the middle, is a man who did not live to see the work finished. Walter Skirlaw, Bishop of Durham, died in 1406. The glaziers had another two years to go. Above the bishop there was still the end of the world to contend with.
+The excellent navigator produced by the York Glaziers Trust allows a visitor to do something quite difficult in the building. Begin at the bishop, then move up through the figures, passing the Apocalypse on the way to the Creation. The journey runs backwards through the history of the world. At the very top God the Father presides over the company of heaven.
+^navigator
+It is a generous place to give a donor. All the wonders above his head stand between him and the highest authority in the universe. On the other hand, of all the people in the window he is among the most conveniently placed for an ordinary visitor to recognise.
+#A Coventry man takes a job in York
+In 1405 the Dean and Chapter made an agreement with John Thornton of Coventry. Five years later he became a freeman of York. He kept a residence in Coventry too. His name occurs in York as late as 1433. It is possible to plot a working life between the two places with rather more confidence than we can identify the work of his brush in any one face.
+^life
+The £56 often given as Thornton’s payment makes a good opening for a discussion of a medieval craftsman’s earnings and a remarkably bad place to end it. Was the recipient selling three years of his own time? Was he managing other people? Who had to go looking for suitable glass? The terms we know about include responsibilities for a labour force and for finding materials. Dividing the sum by the number of days between 1405 and 1408 would produce an impressive number of decimal places and a very doubtful daily wage.
+^money
+^review
+#The missing piece of paper
+The agreement has disappeared. So has the volume of Chapter Acts in which there was an entry concerning it. What survive are two seventeenth-century summaries of the entry. There is a considerable distance between the moment at which Thornton agreed to do the work and the moment at which an antiquary decided which details were worth copying out.
+Sarah Brown’s study, discussed in Vidimus, makes particularly interesting use of the distinction between two obligations. Thornton was to take personal responsibility for drawing the histories and other designs. He was also to paint on the glass himself where the Dean and Chapter required it. It would have been a curious precaution to reserve the right to specify the passages he must paint if everybody already expected him to paint every inch.
+^review
+Think of the difference between asking for a design of Noah’s ark and being handed a full-size drawing from which to cut the glass. How many animals will fit? Which side is the door on? Where can a strip of lead go without dividing a face? A small sketch agreed with the customer might settle the first two questions and leave the third to somebody who knew a great deal about cutting. Brown suggests that drawings submitted for approval may once have existed. None survives to settle the division of labour.
+#A city with glaziers of its own
+It is easy to make a story out of the journey from Coventry. York must have been short of men. The Black Death had carried off craftsmen. An exceptionally large commission was about to begin. The temptation is to put the three sentences in a row and allow the reader to do the rest.
+There is an awkward local man in the way. John Burgh, a master glazier in York, made significant contributions to the Minster’s windows. Brown’s alternative explanation for the choice of Thornton has to do with what he could do with a story. In the St William Window, which she connects with his workshop, three events around a deathbed occupy one scene. A man able to decide what to leave out and what could be made to happen in the same little room had a valuable skill to offer the Chapter.
+^review
+^brown
+#The last few feet
+!189_2
+Down below there are straight sides, horizontal bars and a regular supply of rectangles. Up here the stonework begins to close in. Follow one of the narrow upright openings until it comes to a point. Immediately beyond it there may be room for a small figure. Move across towards the edge of the arch and there is scarcely room for a head.
+Look particularly at the two enormous dark forks that rise into the picture from below. Each encloses a little company of figures. The people on either side are quite close to one another in inches of glass and very firmly separated by the stone between them. From a distance the red and blue patches seem to migrate across those divisions with ease.
+^189_2
+~189_2/188_3
+The Rouen glaziers could adjust a repeating pattern at the margin. At York the thing to be fitted into a dwindling space might have a head, a pair of shoulders and an established place in the order of heaven. A face seen from the floor can dwindle to a point of light. That point can still do its job in a row of other points, each at the height at which we have learnt to expect a face.
+#A second workforce
+In 2008 the window came out. The Minster counts 311 panels, of which 157 tell the story of the Apocalypse. The job also involved work on nearly 2,500 stones. There is a useful warning here for anyone inclined to treat the dark parts of the photograph as the background to the interesting coloured bits.
+^189_1
+At the conservation bench a painter’s line could be examined from a few inches away. A conservator had to decide what had happened to it since it left the first bench. Some of the hazards of a second exposure to the world were dealt with by installing protective glazing which filters ultraviolet light. The window returned to view in 2018 with another layer between the medieval glass and the weather.
+^189_1
+A photograph of the upper lights now gives us a view which would have been a privilege of the scaffold. The people who authorised the work could insist on the master’s personal intervention in a passage of painting. They might subsequently have had to take somebody else’s word for it that he had obliged.
+@190
+#When will the repairs be finished?
+On 18 February 1914 a member of the House of Commons asked when the repairs to the roof of Westminster Hall would be complete. Wedgwood Benn, answering for the Office of Works, had just supplied the House with a gratifying amount of detail. Eight trusses and six bays had been surveyed. In the next financial year the Office proposed to tackle two trusses and three bays. Drawings might be made available in the library.
+On the question of a completion date he was unable to help.
+^commons
+There had already been one piece of scaffolding in the hall. That was coming down. It had been put up to find out what was wrong. To do anything about it the men would need another scaffold, this time with a movable steel structure capable of taking the weight of the roof. There is an appreciable difference between getting close enough to a piece of wood to poke a hole in it and being in a position to take it away.
+#A room with a very old floor plan
+!190_1
+Richard II inherited a hall which had been standing for nearly three hundred years. William Rufus had had it built between 1097 and 1099. In 1393 Richard commissioned a roof for a space a little over twenty metres wide and seventy-three metres long. One of the great advantages of starting a new building is the freedom to put the walls at a convenient distance from one another. Richard’s men had to work with a decision made in the eleventh century.
+^tour
+^190_1
+Look down the hall at the people near the window. In the photograph it is possible to run a line along the floor from almost any of them to a point near the camera without meeting anything more substantial than another visitor. The achievement of the roof can be measured in square yards of floor on which nobody has had to put a post.
+#A mason at the Palace
+Henry Yevele already knew the ground well. In 1365–66, in the reign of Edward III, he had built the Jewel Tower at Westminster. English Heritage describes a master mason with responsibility for masonry throughout the palace. His work also took him to Canterbury and the Tower of London. It is worth pausing over the variety of demands made on somebody with that title.
+^tower
+A tower intended for the safe keeping of valuables has a good use for uninterrupted stretches of wall. In the hall the king wanted light high up on both sides, room for the display of his badges, and a long open space below. At intervals along the upper part of each wall a great mass of timber was going to come down to meet the masonry. On the outside Yevele strengthened the walls with buttresses.
+^190_1
+In the photograph start at a window and look for the next one along. The stretch of solid wall between the two has to receive the end of an elaborate piece of carpentry. The spacing of the windows is also a carpenter’s concern. By the time a mistake in that spacing became obvious to a man up on the roof there might be a considerable quantity of beautifully cut oak on its way up the Thames.
+#A carpenter in Surrey
+Hugh Herland’s side of the operation brings us to a place from which it was impossible to see the hall. The roof was framed near Farnham in Surrey. Timber prepared to fit other timber there had to come apart for a journey by wagon and barge and fit together again high above the ground in London. Parliament puts the weight of the timber at some 660 tons.
+^190_1
+Try taking one frame apart with your eye. Just above the tops of the side windows a short horizontal beam reaches into the hall from either side. These are the hammer beams. A curved brace comes up under each. Higher up a great arch crosses the space between the two sides. In the gaps there is enough fine openwork to make the solid members seem surprisingly slender.
+Now follow the slope of the roof back from the great arch towards the camera. A succession of smaller timbers runs down the slope. Other long pieces go away from us towards the window. The great arch which looks capable of standing on its own like a triumphal arch in a street has to be kept in company with its neighbours.
+The useful question for Herland’s men in Surrey was how to get the right end of the right piece of timber back to its partner. Shape alone would give some assistance. There are, however, thirteen main trusses. Anybody who has ever taken two very similar pieces of furniture apart at the same time will have some sympathy for the people unloading the barges.
+#Twenty-six angels
+!190_2
+Two angels to a truss gives us the company of twenty-six described by Parliament. They carry royal shields. The French lilies and the English lions share the space on them. Lower down, Richard’s white hart repeated along the string course made a personal claim on the building. Even the point where the beam comes to an end in clear air could be made to say who had ordered the work.
+^190_2
+The six stone kings now visible in niches were once rather easier to distinguish from the masonry. Conservators have found evidence for red and green robes and gilded crowns. Seen together with the timber angels and the repeated hart, they suggest a visitor having to negotiate a considerable audience before getting anywhere near the living king.
+~190_1/190_2
+The two photographs give a very different impression of the height of the room. Use the great steps in the darker view to keep your bearings. The darker view, taken during work in 2018, gives the artificial lights an extraordinary prominence. In the brighter view we can follow the grain of the design almost to the ridge. Any argument about how easily a petitioner in Richard’s day could read a shield would need to reckon with a third set of lighting conditions.
+#A price on coming home
+Among the expedients used to raise money for the work, Parliament records a particularly effective one. People who had gone abroad or been banished and wanted to come home had to buy permission to do so. A payment motivated by a passionate desire to see England again could end up contributing to the cost of a roof at Westminster.
+^190_1
+Work on the two lanterns at the ridge, which admitted light and let smoke out, was complete in 1397–98. The finishing of the timberwork ran on beyond Richard’s reign. Some remained to be done when work stopped in 1401. The man whose badge was everywhere had had remarkably little use of the room in its new state.
+#The part of the roof we cannot see
+The 1913 inspection found that four of the thirteen trusses were in danger of collapse. Death-watch beetle had eaten into the timber. Parliament preserves the alarming detail that there were cavities large enough to conceal a grown man. Looking up from the floor had given very little idea of how much of the roof was air.
+Frank Baines oversaw repairs between 1914 and 1923. New oak came from Wadhurst in Kent. Less than a tenth of the timber was replaced, a remarkable achievement made possible in part by the introduction of steel reinforcement concealed from view. A photograph of the roof today can tell us a great deal about Herland’s intentions and very little about the precise distribution of the load above our heads.
+^repair
+~190_1/79_2
+At Pisa a pulpit lifts a speaker above a crowd by putting a forest of supports underneath him. At Westminster the view of the speaker had to be kept clear across a much greater distance. Look at the area each team could afford to surrender at ground level. It is a useful place to begin a history of the two structures.
+@191
+#A little too late for a sitting
+!191_1
+Marie de France died in 1341. The arrangement of her hair in Jean de Liège’s marble belongs to the fashion of about 1381. There is a gap of some forty years between the girl and the person who decided how she should look.
+It is worth giving the dates a moment to sink in. Marie was in her early teens when she died. A woman of her age who had survived to advise the sculptor on the fashions of their youth would by then have been in her fifties. There were people alive who might have remembered her. Someone chose to give the princess a very up-to-date head of hair.
+^191_1
+The two plaits hang beside the face like a pair of small bolsters. Follow the lines cut obliquely into one of them and then look at the skin immediately alongside. There is hardly anything for a shadow to catch on between the cheek and the mouth. In the few millimetres at the corner of the lips the sculptor has provided almost the entire change of expression.
+#A Paris business
+Jean came from the prince-bishopric of Liège and established his workshop in Paris. In 1361 he was working on a tomb for Joan of Brittany, lady of Cassel, who lived until 1364. By the middle of the decade he was working for the Valois monarchy. The staircase of the old Louvre offered a very different opportunity to present a royal person to the public. Jean worked on images of Charles V and Jeanne de Bourbon there.
+^queen
+^stone
+For the maker of a tomb, having the future occupant available for consultation could bring a considerable advantage. It also brought a second sort of customer into the workshop. The person who ordered the monument might be dead before the last of the bills came in. Somebody else would have the pleasure of deciding whether the result was satisfactory.
+#Two sums of money
+In late 1364 or early 1365 a lady in the service of Philippa of Hainault, queen of England, received £133 13s 4d. Her name was Marie de St-Pol and she was sent to Paris on business concerning the tomb. A second payment, in 1366, went from the queen’s chancery to Jean de Liège. It amounted to £133 6s 8d. The difference between the two sums is six shillings and eightpence.
+It would be easy to see the first payment turning into the second, less a little money for expenses. The documents give us two recipients and two occasions. They leave the journey of the money between them to our imagination. Sanne Frequin considers the possibility that Marie made contact with Jean on the Continent. The direct payment to the sculptor gives much firmer ground for believing that Philippa took an active interest in her own tomb.
+^queen
+Philippa died in 1369. Seven years later Edward III was paying John Orchard, a worker in metal, for a grille and six angels for the tomb. The queen’s choice of sculptor had consequences for people who practised quite different trades and for a husband who outlived her. The addition of angels to a royal monument sounds like a matter of course until somebody asks where the six of them stood. Their original positions are uncertain.
+^queen
+#A family under the ledge
+Thirty-two small mourners once surrounded Philippa’s tomb at Westminster. The term mourner gives the figures a common occupation. The coats of arms below them gave them individual identities. The families of both the queen and her husband were represented. A person making a circuit of the monument could have seen a history of marriages, descent and political alliances.
+A single figure escaped the general loss in a particularly perverse way. When Henry V’s monument went up, part of Philippa’s was covered. During work in the nineteenth century Gilbert Scott found the figure identified as Blanche of Lancaster, Philippa’s daughter-in-law, behind the later masonry. Building over a piece of sculpture had saved it.
+^queen
+~191_1/142_2
+Look at the turn of a mourner’s head in the Burgundian example by Claus de Werve. The movement implies somebody just outside our field of vision. In a photograph we have to supply the neighbouring figure. On Philippa’s tomb a neighbour might also have had a precise relationship to the person alongside. A gesture of grief and a position on a family tree could occupy exactly the same few inches.
+#Two Blanches
+The Blanche who shared Marie’s monument at Saint-Denis was Blanche de France, her sister. Both were daughters of Charles IV of France and Jeanne d’Évreux. Their mother ordered the two effigies for the chapel of Notre-Dame-la-Blanche. She died in 1371, a decade before the date the museum assigns to Marie’s sculpture. Blanche lived until 1393. When Jean carved the effigy of the long-dead Marie he was providing for a pair of sisters one of whom still had more than a decade to live.
+^sisters
+^191_1
+Separated from the body during the French Revolution, the object in New York looks wonderfully self-sufficient. The shoulders form a low spreading base and the head rises neatly above them. Rotate the arrangement in your imagination until the back of the head rests on a stone pillow. Add a metal crown in the place suggested by the holes along the band above the forehead. Continue the shoulders into a recumbent body and make room for a second body beside it.
+In that position the braids settle along the sides of the face without obeying quite the rules one would expect of hair spread out in bed. There is something of the upright princess in the reclining figure. The isolated head has found it remarkably easy to return to the vertical.
+#How soft is too soft?
+!191_2
+The small Mary Magdalene holding a covered vessel belonged to a company of women at the tomb of Christ. There is a deep channel between the hanging folds below the jar. Higher up the edge of the cloth passes over the head and comes down beside the cheek. Compare that meeting of cloth and skin with the meeting of plait and cheek in Marie.
+~191_1/191_2
+The Met catalogues the figure with an attribution to Jean and locates its making in the Meuse valley. The accompanying text draws attention to the softness of the folds and reservations about the finish. Its date range begins before Jean’s documented career. In other words, quite a lot of the interesting information in the entry comes after the artist’s name.
+^191_2
+There is a danger of making life too easy for a famous sculptor. Give him the most refined passages in a group of related carvings, distribute the rest among his assistants and we shall eventually discover that he never had a bad day. A small standing figure and a royal effigy had different destinations, different neighbours and quite possibly very different allowances of time. The question of a second hand is worth keeping open.
+Jean died in 1381. In his last years he had helped equip the French royal dead with the appearance of a living court. The accident of survival has done something stranger still. A girl who should have been one of two people lying side by side now meets a visitor to New York face to face.
+^stone
+@192
+#The contents of a hole in the ground
+A discarded chip of alabaster in a pit in Nottingham has one considerable advantage over a beautifully preserved carving in New York. We know where somebody wanted to get rid of it.
+The pit was at Fisher Gate. Nottingham Castle’s account of the medieval industry also places a workshop in Halifax Place and one belonging to Peter the Mason in St Mary’s Gate, near the church. Put the three pieces of information together and we can begin to walk about a town in which a person carrying a block of stone, sweeping out a shop or taking a little carved figure to be painted would have been going about quite ordinary business.
+^castle
+A name on a street map is a particularly welcome find in the history of English alabaster. Museums have hundreds of opportunities to give a carving a place of origin and very few to put it in the hands of the individual who made it. The expression School of Nottingham, used in the Met’s catalogue, brings together objects with a family resemblance. It leaves a good deal of room between the family and a particular front door.
+#A very large table
+In 1367 Peter the Mason of Nottingham was engaged on a work for the high altar of St George’s Chapel at Windsor. The royal accounts call the object a table. Anyone picturing four legs and a top has encountered a small difficulty of translation. The table in question was an image or arrangement of images to go on the altar.
+The accounts make it possible to do some addition. One payment to Peter amounted to £166 13s 4d. A further fifty marks, £33 6s 8d, brought the total to £200. Fourpence and eightpence make a shilling, thirteen shillings and six make nineteen, and the extra shilling completes the pound. The effect is rather like watching the last piece of a puzzle drop into place.
+^windsor
+The tidy answer settles very little about the organisation of the work. How much stone had Peter bought? How many people were waiting for a share of the money? The Crown had a good reason to remember that it had discharged a debt of three hundred marks. It had much less occasion to preserve the name of the person who swept up the chips.
+^trade
+#The distance a block can travel
+Chellaston Hill in Derbyshire, about fifteen miles from Nottingham, supplied alabaster in quantity. Chellaston had a tomb industry of its own. The small blocks needed for reliefs could be carried into Nottingham much more easily than a piece long enough to accommodate a recumbent knight. A difference in the size of an order could help determine where a man went to work in the morning.
+^castle
+!192_2
+The panel of the Taking of Christ is a little under thirty-eight centimetres high. At its thickest it measures just over five centimetres. Try marking out those dimensions on a table. Into that allowance the carver has fitted the head of a man looking up, the face of Christ turned down to meet him and a quantity of armour which one might have thought would have required the greater part of the block.
+Look at the hand arriving above Christ’s head. Someone has reached across the top of the group where there is still a little space against the patterned ground. Lower down, a hand coming in from the right competes with Christ’s joined hands. Down at the bottom the bare feet have a surprising amount of room. The owner of the feet is going to find it very difficult to go anywhere.
+^192_2
+#A hill made out of a tomb
+!192_3
+In the Entombment two men take the weight of a body in a length of cloth. One has to bend much further than the other. The rim of the tomb runs downhill across the relief. Above it the mourners stand almost shoulder to shoulder. Under it a seated woman has enough space to lift a hand without encountering anybody else’s elbow.
+The sloping line has done the job of an entire second piece of stone. Had the maker run the tomb horizontally across the panel at the level of its lower end there would have been scarcely any room for the seated figure. Raise it to the level of the higher end and the people above would have had to perform the burial somewhere up around their chests.
+^192_3
+~192_2/192_3
+Look also at the panel of Christ carrying the cross in Cleveland. Some of the faces there have been deliberately darkened. The museum suggests a possible connection with the way performers distinguished villains on the medieval stage. Decisions about the character of a figure could still be taken after the carver had put his tools away.
+^colour
+These two panels would occupy roughly comparable amounts of wall. There is still colour on the men who come to take Christ. The burial appears much more nearly the colour of the stone. It is tempting to read the difference as a change in the mood of a single narrative. The museum records give us no warrant for hanging these two particular panels next to one another in a medieval church. Their histories since leaving the workshop have a considerable say in the effect.
+#A field of flowers
+!192_1
+In the lower corners of the little plaque of John the Baptist, gold dots have collected in groups at the ends of stems. The flowers stand out against dark green. Higher up there are more gold dots, this time so close to the edge of the dish that a few might almost have fallen off it. The head on the dish is a particularly gruesome subject for a picture of Paradise.
+A churchgoer who knew of the relic of John’s head at Amiens could see here an image of an object in another church. The painted dish has the additional convenience of making a halo. Follow the beard down over its edge. The narrow points of hair have an unusually sharp presence against the smooth band and the little meadow below.
+^192_1
+The Met suggests that the survival of so much paint might owe something to the protection of wings. Other heads of this type occupy the centres of small triptychs. Close the doors and the highly vulnerable surface disappears inside a box. Here is an occasion when a good patch of green paint may give us a clue about a missing piece of furniture.
+~192_1/188_1
+In Rouen the glass painter could make a flower yellow and let the daylight come through it. In the alabaster a point of gold has to send the light back towards us. Both flowers have to be small enough to repeat many times. One of the two makers could reasonably expect a visitor to come close enough to count the dots.
+#Which way did it go?
+English alabasters travelled widely before the Reformation. A Passion triptych from the church at Reynistaður in Iceland has been associated with Nottingham. A connection of that sort tells us about a market for carving at a remarkable distance from the quarry. It says very little about the itinerary of a particular carver. A wooden case and a succession of people prepared to carry it would have been sufficient.
+^trade
+In England the destruction of religious images, particularly under Edward VI, changed the odds of survival. A carving already overseas, one concealed at home and one left on an English high altar faced very different futures. A map of the present distribution of the survivors will reflect the decisions of sixteenth-century churchwardens as well as the enterprise of fifteenth-century merchants.
+^castle
+~192_3/79_1
+In the Pisa pulpit the preaching platform has already put the scene high above many of the people who came to hear the speaker. Put a seated figure at the very bottom of a relief there and a spectator can look up into the face. In a small relief set close to the eye the same figure might be looking straight past us. A change in the height of the support can bring a different character into the conversation.
+The three panels on this page all belong to the fifteenth century. A good deal of time separates them from Peter’s royal commission. The accounts allow us to name a man, the pit allows us to locate a trade, and the reliefs let us watch a succession of ingenious solutions to the problem of a thin block of stone. There is no reason to put Peter’s name on any of the three.
+@193
+#A workshop in a cemetery
+In 1291 William Torel had three royal bodies to make. Edward I wanted an image of his father, Henry III, at Westminster and two of his wife, Eleanor of Castile. One Eleanor would be at Westminster too. The other was for Lincoln. The London goldsmith set up a temporary workshop in the abbot’s cemetery.
+The detail about the cemetery comes from the account of Torel’s career by Paul Binski. It is worth holding on to for a moment. We tend to follow an object back from an abbey to a shop somewhere in the city, passing in imagination the carts which brought the finished article to the church. Here some of the heavy industry involved in making the objects came to the abbey.
+^life
+There were several suppliers to keep track of. William Sprot and John of Ware provided metal. Merchants from Lucca supplied gold. By 1293 Torel had finished the work. His remuneration for the commission came to nearly £140. Even with the names of suppliers and a figure for the goldsmith’s services we are some way from knowing what the temporary shop cost to run.
+#Where the queen was buried
+Eleanor died at Harby in Nottinghamshire in November 1290. Her funeral journey from Lincoln to London has left an unusually legible trail on the map of England. Edward had crosses erected at the places where the procession rested. The last was at Charing. It is possible to follow the story all the way to Westminster and still miss two of the places where Eleanor was buried.
+Her heart went to the Blackfriars in London. Her viscera were buried at Lincoln. The body came to Westminster Abbey, where Richard Crundale made the tomb in the chapel of St Edward the Confessor. Torel’s second image of the queen served the burial at Lincoln. The monument there was destroyed in 1641. The one at Blackfriars had already gone in the dissolution of the religious houses.
+^193_1
+The arrangement gave people in several places a particular claim on the memory of the queen. It gave the goldsmith a very practical problem too. How closely should the two Eleanors resemble one another? A seventeenth-century representation of the Lincoln figure suggests a close resemblance. We cannot put the two casts side by side to discover how the workshop achieved it.
+^life
+#What disappears in a casting
+Take a little piece of soft wax and push the edge of a thumbnail into it. You can make a satisfactory line for the boundary of a sleeve in a fraction of a second. To make the same line in cold bronze would take a tool considerably harder than a thumbnail and the means of controlling it.
+In lost-wax casting a model supplies the surface against which a mould is formed. The wax is removed and molten metal can take its place. For a hollow figure the distance between an inner core and the outer mould governs the thickness of the metal. A surprisingly small alteration to that distance, repeated over the whole surface of a life-size figure, would make a substantial difference to the amount of metal to be bought, melted and moved.
+^casting
+Binski remarks on the unusual thickness of the metal in the Westminster figures. He also thinks it likely that Torel made the wax models himself. That is an important qualification to the description goldsmith. The man who could take responsibility for the precious surface of a finished queen may also have been the person who first pushed a soft ridge of material into place to make the edge of her cloak.
+^life
+Gilding introduced a further transformation. The technique associated with these figures used an amalgam of gold and mercury. The heating involved in driving off mercury exposed workers to poisonous vapour. The thin gold surface could then be polished. The eye of a visitor would encounter the work of the merchants from Lucca before it got anywhere near the substantial investment in metal underneath.
+^gild
+#A hand with nothing in it
+!193_1
+The photograph is of a plaster copy made in 1858, now at the Victoria and Albert Museum. It gives us a remarkably good position from which to follow the folds across the body and a very poor basis for estimating how much gold was left at Westminster in the nineteenth century.
+Look at the two hands. One has come up to the fastening of the cloak. The other lies lower, with the fingers curled round a small dark space. Westminster Abbey records a missing sceptre. Once the shaft has gone the gesture looks almost private, as if the queen were keeping something very small out of sight.
+^193_1
+^copy
+The movement of the upper arm pulls the fabric across the body. Start at the wrist and follow the long line down towards the opposite edge of the figure. The folds below it hang in almost straight lines. If we were to stand the queen on her feet much of the clothing would continue to make excellent sense. The cushion under the head would have a problem.
+~193_1/191_1
+In the marble head of Marie de France holes remain where one might expect a crown. On Eleanor’s original the abbey points to holes along the borders of her clothes as evidence of settings for jewels. Two women on two tombs have lost some of their most expensive possessions. A drawing which tidied away the little irregularities on the surface could remove the evidence for what was once there.
+#A second copy in London
+The National Portrait Gallery acquired a rather different Eleanor. In the 1870s Elkington & Co made a series of reproductions of tomb figures for the gallery. Its version of Eleanor stops part of the way down the body. The material is copper deposited by electricity on a mould or cast. A visitor looking for a portrait was evidently thought capable of doing without the lower part of the dress.
+^gallery
+There are now three ways of getting metal into this story. A founder casts a thick bronze figure. A gilder puts a little gold over it. Centuries later a manufacturer builds up a copper skin to reproduce the surface. Each operation has a different relationship to the hand that modelled the face. The last can produce an extremely accurate likeness of a sculpture without bringing us any closer to a likeness of the woman.
+#Two rings
+Torel makes one more appearance in the records quoted by Binski. In 1303 somebody broke into the king’s treasury at Westminster Abbey. In the enquiries that followed, William Torel, goldsmith, was recorded as having bought two gold rings from one of the principal suspects. The transaction tells us neither that he took part in the burglary nor that he knew the origin of the rings.
+^life
+It does bring the maker of three royal effigies back into a recognisable London trade. A man who could obtain gold through merchants from Lucca for the king of England might also be the person to approach in London if you had two rings to sell.
