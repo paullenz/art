@@ -1,3 +1,13 @@
+# Package 8 · Week 14 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T044057Z
+
+[Detailed audit](audit/weeks-14.md) · [Access JSONL](audit/weeks-14.jsonl).
+
+Week 14’s static route and source graph are recorded. Direct institutional pages, indexed previews and dated evidence remain distinct; no preview counts as full-text inspection. The bounded fallback protects the distinction between an observed viewpoint, a proposed reconstruction and a later secondary account.
+
+**Limits.** Live desktop/mobile reruns remain open, as do mobile checks for Weeks 7–13. Package 8 is not complete; Package 9 and BIG29 remain deferred. Next route is Week 15, followed by reconciliation of Weeks 1–14 against the earlier Weeks 15–24 records.
+
 # Package 8 · Week 13 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T034013Z
