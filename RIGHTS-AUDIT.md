@@ -4,6 +4,15 @@
 [Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
 
 
+## E03b · 30 December 2026
+
+[Records and resized-file hashes](research/e03b/objects.json) · [Patinir comparison](research/e03b/comparison.json) · [Register](rights/gallery.tsv).
+
+- 42_22–25 add four complete public-domain reproductions of seasonal panels via Wikimedia Commons. The Met harvest already has its own credit at 42_1. The missing season uses no new image. The borrower of a photograph should follow the specific source link. The KHM and Lobkowicz exhibition pages are scholarly references, not sources for the files.
+- 42_26 uses the public-domain Commons reproduction of Brussels 3637. The comparison with Brussels 2903 links the existing framed later image at 69_1. Photographs have different borders and colour balances.
+- The Madrid Patinir comparison uses the public-domain Commons image of P001614. It has an image credit in the room and a separate rights record. It adds no artist profile or counted gallery view.
+- The eleven existing views with new readings retain their previous credits. All six new JPEGs are resized without cropping.
+
 ## E03a · 30 December 2026
 
 [Source records, dimensions and checksums](research/e03/objects.json) · [Gallery evidence](rights/gallery.tsv). All nineteen additions use complete images reduced for the site. The comparison viewer can enlarge a detail or temporarily reflect the drawing. Its captions flag reflection and link to full views.
