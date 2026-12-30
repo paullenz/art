@@ -4,6 +4,14 @@
 [Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
 
 
+## E03a · 30 December 2026
+
+[Source records, dimensions and checksums](research/e03/objects.json) · [Gallery evidence](rights/gallery.tsv). All nineteen additions use complete images reduced for the site. The comparison viewer can enlarge a detail or temporarily reflect the drawing. Its captions flag reflection and link to full views.
+
+- 42_1 and 42_2 retain the existing Met and Commons images and rights entries. The added studies use the Met and National Gallery dimensions.
+- 42_3 uses the public-domain reproduction of Albertina 7875 from Google Art Project via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Big_Fish_Eat_Little_Fish,_1556_-_Google_Art_Project.jpg). The Vienna engraving is a separate reference.
+- 42_4 through 42_21 use eighteen CC0 images from the Met Open Access collection. The museum API marked each object public domain. 42_4 and 42_5 are separate sheets from the first state of one plate. The later Galle issue remains an external reference.
+
 ## E02c · 30 December 2026
 
 Added 17 complete views. [Source files and hashes](research/e02c/objects.json) · [Image register](rights/gallery.tsv). All JPEGs resized without cropping.

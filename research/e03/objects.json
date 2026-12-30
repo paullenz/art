@@ -1,0 +1,417 @@
+{
+  "42_1": {
+    "title": "The Harvesters",
+    "date": "1565",
+    "sort": 1565,
+    "medium": "Oil on oak",
+    "museum": "The Metropolitan Museum of Art, New York · 19.164",
+    "dimensions": "Overall, including added strips at top, bottom, and right, 46 7/8 x 63 3/4 in. (119 x 162 cm) · original painted surface 45 7/8 x 62 7/8 in. (116.5 x 159.5 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/435809",
+    "rights": "https://www.metmuseum.org/art/collection/search/435809",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Rogers Fund, 1919 · 19.164",
+    "path": "plates/harvest.jpg",
+    "size": [
+      1650,
+      1216
+    ],
+    "sha256": "9925aa640e49a69210a9536e64269ec9f51df6dd857c5557390c8343c086006c"
+  },
+  "42_2": {
+    "title": "The Adoration of the Kings",
+    "date": "1564",
+    "sort": 1564,
+    "medium": "Oil on wood, probably oak",
+    "museum": "National Gallery, London · NG3556",
+    "dimensions": "112.1 × 83.9 cm",
+    "record": "https://www.nationalgallery.org.uk/paintings/pieter-bruegel-the-elder-the-adoration-of-the-kings",
+    "rights": "https://commons.wikimedia.org/?curid=74460944",
+    "license": "Public domain",
+    "credit": "National Gallery, London via Wikimedia Commons",
+    "path": "plates/kings.jpg",
+    "size": [
+      1159,
+      1550
+    ],
+    "sha256": "4958f3c428443d3e824472e90e5b16d501bf39ccd464e8817e36077d1d2cf034"
+  },
+  "42_3": {
+    "title": "Big Fish Eat Little Fish · drawing",
+    "date": "1556",
+    "sort": 1556,
+    "medium": "Pen and brush in grey and black",
+    "museum": "Albertina, Vienna · 7875",
+    "dimensions": "21.6 × 30.7 cm",
+    "record": "https://sammlungenonline.albertina.at/objects/28754/die-groen-fische-fressen-die-kleinen",
+    "rights": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Big_Fish_Eat_Little_Fish,_1556_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "credit": "Albertina, Vienna · Google Art Project via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Pieter_Bruegel_the_Elder_-_Big_Fish_Eat_Little_Fish%2C_1556_-_Google_Art_Project.jpg",
+    "path": "plates/42_3.jpg",
+    "size": [
+      1850,
+      1333
+    ],
+    "sha256": "93d2965c5845ce6fa43c8c40da7788d8cbc0a2bf1e0caf79226315c209b4127d"
+  },
+  "42_4": {
+    "title": "Big Fish Eat Little Fish · 28.4(22)",
+    "date": "1557",
+    "sort": 1557,
+    "medium": "Engraving, first state of four · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(22) · published by Hieronymus Cock",
+    "dimensions": "Sheet: 10 1/4 x 13 1/4 in. (26.1 x 33.7 cm) · Plate: 9 x 11 11/16 in. (22.9 x 29.7 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/410921",
+    "rights": "https://www.metmuseum.org/art/collection/search/410921",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(22)",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP825754.jpg",
+    "path": "plates/42_4.jpg",
+    "size": [
+      1850,
+      1413
+    ],
+    "sha256": "4decc5282e10e9b6ec3df02b7bff3c2b53137b64455b9fc8e9814867a19ef4b6"
+  },
+  "42_5": {
+    "title": "Big Fish Eat Little Fish · 17.3.859",
+    "date": "1557",
+    "sort": 1557,
+    "medium": "Engraving, first state of four · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 17.3.859 · published by Hieronymus Cock",
+    "dimensions": "9 x 11 5/8 in.  (22.9 x 29.6 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/338694",
+    "rights": "https://www.metmuseum.org/art/collection/search/338694",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1917 · 17.3.859",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818314.jpg",
+    "path": "plates/42_5.jpg",
+    "size": [
+      1850,
+      1402
+    ],
+    "sha256": "3bcf4804de969faa27fa3de825fead9591f8957a5b132da5e0f146f5cf4139bb"
+  },
+  "42_6": {
+    "title": "The Fat Kitchen",
+    "date": "1563",
+    "sort": 1563,
+    "medium": "Engraving, first state · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(12) · published by Hieronymus Cock",
+    "dimensions": "plate: 8 3/4 x 11 5/8 in. (22.2 x 29.5 cm) · sheet: 10 1/4 x 13 1/4 in. (26.1 x 33.6 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/392424",
+    "rights": "https://www.metmuseum.org/art/collection/search/392424",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(12)",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP808143.jpg",
+    "path": "plates/42_6.jpg",
+    "size": [
+      1850,
+      1428
+    ],
+    "sha256": "2180c6c31b6933fd09c99d5c60d4802b3bbad0c21680d5b864b346495f3696fe"
+  },
+  "42_7": {
+    "title": "The Thin Kitchen",
+    "date": "1563",
+    "sort": 1563,
+    "medium": "Engraving, first state · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(11) · published by Hieronymus Cock",
+    "dimensions": "plate: 8 3/4 x 11 1/2 in. (22.2 x 29.2 cm) · sheet: 10 1/4 x 13 3/16 in. (26.1 x 33.5 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/392426",
+    "rights": "https://www.metmuseum.org/art/collection/search/392426",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(11)",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP808144.jpg",
+    "path": "plates/42_7.jpg",
+    "size": [
+      1850,
+      1427
+    ],
+    "sha256": "17bba0aaab3b15c53d0876852f42e69dfe27cfea79ccc5fa430fd9c9f6c042b7"
+  },
+  "42_8": {
+    "title": "The Alchemist",
+    "date": "after 1558",
+    "sort": 1558,
+    "medium": "Engraving, first state of three · Philips Galle after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 26.72.29 · published by Hieronymus Cock",
+    "dimensions": "sheet (irreg cut to plate line and within it): 13 3/16 x 17 11/16 in. (33.5 x 44.9 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/366817",
+    "rights": "https://www.metmuseum.org/art/collection/search/366817",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.29",
+    "attribution": "Philips Galle after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP826009.jpg",
+    "path": "plates/42_8.jpg",
+    "size": [
+      1850,
+      1389
+    ],
+    "sha256": "62d2894b0d2809b4b78b5f1ea1ede7574e98d417fa8cbf340db615d586620c59"
+  },
+  "42_9": {
+    "title": "Skating before the St. George's Gate, Antwerp",
+    "date": "ca. 1558",
+    "sort": 1558,
+    "medium": "Engraving, first state of two · Frans Huys after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 26.72.24 · published by Hieronymus Cock",
+    "dimensions": "9 1/8 x 11 3/4 in.  (23.2 x 29.9 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/338697",
+    "rights": "https://www.metmuseum.org/art/collection/search/338697",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.24",
+    "attribution": "Frans Huys after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818326.jpg",
+    "path": "plates/42_9.jpg",
+    "size": [
+      1850,
+      1342
+    ],
+    "sha256": "5b55914439610ac3799336ba266e371e801f98544ea975987ebd6b41ccdf9029"
+  },
+  "42_10": {
+    "title": "The Festival of Fools",
+    "date": "after 1570",
+    "sort": 1570,
+    "medium": "Engraving, second state of three · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 69.598 · published by Volcxken Dierix, Aux Quatre Vents",
+    "dimensions": "sheet: 11 13/16 x 16 3/4 in. (30 x 42.5 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/371790",
+    "rights": "https://www.metmuseum.org/art/collection/search/371790",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1969 · 69.598",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818328.jpg",
+    "path": "plates/42_10.jpg",
+    "size": [
+      1850,
+      1312
+    ],
+    "sha256": "4ea4a546daae19752c5505f7e22bd36502c78c11f21b7f073c717b53d3b3f96b"
+  },
+  "42_11": {
+    "title": "The Penitent Magdalene (Magdalena Poenitens), from \"The Large Landscapes\"",
+    "date": "ca. 1555–56",
+    "sort": 1555,
+    "medium": "Etching · Johannes van Doetecum I and Lucas van Doetecum after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 26.72.14 · published by Hieronymus Cock",
+    "dimensions": "sheet: 12 11/16 x 16 7/8 in. (32.3 x 42.8 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/338695",
+    "rights": "https://www.metmuseum.org/art/collection/search/338695",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.14",
+    "attribution": "Johannes van Doetecum I and Lucas van Doetecum after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP826007.jpg",
+    "path": "plates/42_11.jpg",
+    "size": [
+      1850,
+      1381
+    ],
+    "sha256": "d457351d03067e31051654777094fdc02bf4807c9df66b7aa549de086ffb2987"
+  },
+  "42_12": {
+    "title": "Four-Master (Left) and Two Three-Masters Anchored near a Fortified Island with a Lighthouse from The Sailing Vessels",
+    "date": "1561–65",
+    "sort": 1561,
+    "medium": "Engraving, first state of three · Frans Huys after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(1) · published by Hieronymus Cock",
+    "dimensions": "sheet: 10 1/4 x 13 1/4 in. (26.1 x 33.7 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383062",
+    "rights": "https://www.metmuseum.org/art/collection/search/383062",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(1)",
+    "attribution": "Frans Huys after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818253.jpg",
+    "path": "plates/42_12.jpg",
+    "size": [
+      1850,
+      1426
+    ],
+    "sha256": "9297dd9259f90f291d0aa645fcd31341fe6191f183b3b6bc496f2804c6a9af19"
+  },
+  "42_13": {
+    "title": "St. James and the Magician Hermogenes",
+    "date": "1565",
+    "sort": 1565,
+    "medium": "Engraving, first state of three · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(23) · published by Hieronymus Cock",
+    "dimensions": "plate: 10 5/16 x 13 3/8 in. (26.2 x 34 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383064",
+    "rights": "https://www.metmuseum.org/art/collection/search/383064",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(23)",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818257.jpg",
+    "path": "plates/42_13.jpg",
+    "size": [
+      1850,
+      1404
+    ],
+    "sha256": "10d51e0a32e2ce7559077f3dbb75389ef8956dcd2d11962f8d930a3033c7ed1f"
+  },
+  "42_14": {
+    "title": "The Parable of the Wise and Foolish Virgins",
+    "date": "ca. 1560–63",
+    "sort": 1560,
+    "medium": "Engraving, first state of two · Philips Galle after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(27) · published by Hieronymus Cock",
+    "dimensions": "sheet: 10 5/16 x 13 3/16 in. (26.2 x 33.5 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383065",
+    "rights": "https://www.metmuseum.org/art/collection/search/383065",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(27)",
+    "attribution": "Philips Galle after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818243.jpg",
+    "path": "plates/42_14.jpg",
+    "size": [
+      1850,
+      1418
+    ],
+    "sha256": "8bf02445331295d6907f7fea9d72b1eff08b2263256b600d6ed8870489bdea6a"
+  },
+  "42_15": {
+    "title": "Hope (Spes), from \"The Virtues\"",
+    "date": "1559–60",
+    "sort": 1559,
+    "medium": "Engraving · Philips Galle after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 26.72.20 · published by Hieronymus Cock",
+    "dimensions": "Plate: 8 7/8 x 11 9/16 in. (22.6 x 29.3 cm) · Sheet: 9 3/4 x 12 3/8 in. (24.8 x 31.4 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383067",
+    "rights": "https://www.metmuseum.org/art/collection/search/383067",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.20",
+    "attribution": "Philips Galle after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818262.jpg",
+    "path": "plates/42_15.jpg",
+    "size": [
+      1850,
+      1418
+    ],
+    "sha256": "9507cfb7b6b58d630faf971b9c3e4d2bed96baf6b775e8f76b0b6bfc461c9b90"
+  },
+  "42_16": {
+    "title": "Justice (Justicia) from The Virtues",
+    "date": "ca. 1559–60",
+    "sort": 1559,
+    "medium": "Engraving · Philips Galle after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(29) · published by Hieronymus Cock",
+    "dimensions": "Sheet: 10 1/4 x 13 3/16 in. (26 x 33.5 cm) · Plate: 8 7/8 x 11 7/16 in. (22.5 x 29 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/410925",
+    "rights": "https://www.metmuseum.org/art/collection/search/410925",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(29)",
+    "attribution": "Philips Galle after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP825752.jpg",
+    "path": "plates/42_16.jpg",
+    "size": [
+      1850,
+      1401
+    ],
+    "sha256": "df0495d996607eb8fd509a66a6dc7dc49a18612f9103ec9a213dd1b162b16a32"
+  },
+  "42_17": {
+    "title": "Temperance (Temperantia), from \"The Virtues\"",
+    "date": "ca.1559–60",
+    "sort": 1559,
+    "medium": "Engraving, first state of two · Philips Galle after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 26.72.43 · published by Hieronymus Cock",
+    "dimensions": "Sheet: 9 5/8 x 12 5/16 in. (24.4 x 31.2 cm) · Plate: 8 3/4 x 11 7/16 in. (22.3 x 29.1 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/410929",
+    "rights": "https://www.metmuseum.org/art/collection/search/410929",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.43",
+    "attribution": "Philips Galle after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP825753.jpg",
+    "path": "plates/42_17.jpg",
+    "size": [
+      1850,
+      1379
+    ],
+    "sha256": "b972569637cf6b75510befe9e1627ddb24360a2bb63398999641b4e9029c69cc"
+  },
+  "42_18": {
+    "title": "Faith (Fides), from \"The Virtues\"",
+    "date": "ca. 1559–60",
+    "sort": 1559,
+    "medium": "Engraving, first state of two · Philips Galle after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 26.72.30 · published by Hieronymus Cock",
+    "dimensions": "sheet: 9 1/2 x 11 7/8 in. (24.2 x 30.2 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383066",
+    "rights": "https://www.metmuseum.org/art/collection/search/383066",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.30",
+    "attribution": "Philips Galle after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818265.jpg",
+    "path": "plates/42_18.jpg",
+    "size": [
+      1850,
+      1430
+    ],
+    "sha256": "7e0381c3a97550f272105e65fc8135503d6da8a57065da27006edb4c51e1f95b"
+  },
+  "42_19": {
+    "title": "Pride (Superbia) from The Seven Deadly Sins",
+    "date": "1558",
+    "sort": 1558,
+    "medium": "Engraving · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(39) · published by Hieronymus Cock",
+    "dimensions": "sheet: 10 1/4 x 13 9/16 in. (26 x 34.4 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383069",
+    "rights": "https://www.metmuseum.org/art/collection/search/383069",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(39)",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818311.jpg",
+    "path": "plates/42_19.jpg",
+    "size": [
+      1850,
+      1391
+    ],
+    "sha256": "4a4ada9cff53fe9a900084d1e73a6806908ddeee423f5a4304217b147ce6b710"
+  },
+  "42_20": {
+    "title": "Avarice (Avaritia) from The Seven Deadly Sins",
+    "date": "1558",
+    "sort": 1558,
+    "medium": "Engraving, first state of two · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(33) · published by Hieronymus Cock",
+    "dimensions": "sheet: 10 3/16 x 13 in. (25.9 x 33 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383070",
+    "rights": "https://www.metmuseum.org/art/collection/search/383070",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(33)",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818267.jpg",
+    "path": "plates/42_20.jpg",
+    "size": [
+      1850,
+      1408
+    ],
+    "sha256": "8046cdb8348ac93a32bdb5ddc15e2933666e90d1b9178c146747e3146512db90"
+  },
+  "42_21": {
+    "title": "Anger (Ira) from The Seven Deadly Sins",
+    "date": "1558",
+    "sort": 1558,
+    "medium": "Engraving · Pieter van der Heyden after Pieter Bruegel the Elder",
+    "museum": "The Metropolitan Museum of Art, New York · 28.4(31) · published by Hieronymus Cock",
+    "dimensions": "plate: 8 13/16 x 11 9/16 in. (22.4 x 29.4 cm) · sheet: 10 1/4 x 13 1/4 in. (26.1 x 33.6 cm)",
+    "record": "https://www.metmuseum.org/art/collection/search/383073",
+    "rights": "https://www.metmuseum.org/art/collection/search/383073",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1928 · 28.4(31)",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818261.jpg",
+    "path": "plates/42_21.jpg",
+    "size": [
+      1850,
+      1393
+    ],
+    "sha256": "ac8f7aff8a6f6eb25e5d2824d1123dc7d2a2d37ceb210ad1f41690ecb54b37df"
+  }
+}
