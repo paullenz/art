@@ -1826,3 +1826,7 @@ Independent checks added the complete BAdW PDF passage for the Tempest radiograp
 ## Package 8 checkpoint · run 4756be22 · 14:06 UTC
 
 Per-use reconciliation completed for the 16 recorded follow-up rows. The report [audit/package8-1406-reconciliation.md](audit/package8-1406-reconciliation.md) separates task-supported alternatives from direct-source restrictions. Several restricted destinations have defensible alternatives, but a linked 403/429/empty shell is not counted as a completed source reading. No weekly lesson, runtime file, image, rights verdict or reading-count value changed. Package 8 remains partial pending the closure decision and exact restart note.
+
+## Package 8 checkpoint · run 4756be22 · 14:10 UTC
+
+Two independent alternatives further reduce access risk without changing any lesson. Rimini's municipal/RAI records confirm Giotto's Crucifix in San Francesco/Malatesta Temple, its late-thirteenth-century or c.1300 dating and mutilated state; the official Royal Collection record for Lotto's Odoni confirms the Diana/cross gesture while explicitly presenting the Christian-priority reading as one interpretation. These alternatives support the existing Week 1 and Week 3 exercises while retaining the original source restrictions and attribution qualifications. No runtime, rights, image or reading-count change.
