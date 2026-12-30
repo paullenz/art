@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T044057Z · UTC start 2026-12-30T04:40:57Z
+
+Expected head: `1ad0f0229a81b5a0ab48f937343da3043774c01d`.
+Scope: AR29 Package 8 Week 14 plus the outstanding mobile-width checks for Weeks 7–13; verify route composition, source access/evidence and preserve exact gaps. Next handover: release or record exact partial IDs before another claim.
+
 ## AR29 · Package 8 · Week 13 checkpoint · 30 December 2026 · released · run manual-20261230T034013Z
 
 [Detailed audit](audit/weeks-13.md) · [Access JSONL](audit/weeks-13.jsonl) · [Week 13](https://paullenz.github.io/art/#course/13). Content checkpoint `48fc4a5b283a559089331f12c539f2a298736be5`; ledger release `f46352aefea721e83c302da4b650b09ba22e43c0`. The connected route was checked at desktop width; source access is split between direct institutional pages, indexed previews and partial glossary extraction. No Package 9 credit.
