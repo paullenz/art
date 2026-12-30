@@ -2398,3 +2398,7 @@ The four rows in [package9-results-1538.jsonl](audit/package9-results-1538.jsonl
 ## AR29 Package 9 · W005–W008 course-map reconciliation · 30 December 2026
 
 The current running-syllabus rows for Weeks 5–8 were checked against `audit/course-map.jsonl`. Titles, pairs, reading IDs and source-target arrays agree; Week 7 retains `s7`, and Week 8 retains separate `p1` and `t7-ref-3` targets. Optional alternatives were not counted as evidence. No public course, image, rights, reading-array or assessment data changed. Continue with W009–W012 or another independent group before releasing the Package 9 claim.
+
+## AR29 Package 9 · W009–W012 course-map reconciliation · 30 December 2026
+
+Weeks 9–12 were checked against the current course map. Titles, pairs, reading IDs and source targets agree; `t9-ref-0` is retained for Week 11, and the Week 12 correction remains Masaccio movement/rediscovery rather than Ghent. No public course or metadata change was made. Package 9 remains partial; next exact route is W013–W016 or another independent group before claim release.
