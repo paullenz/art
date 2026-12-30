@@ -352,3 +352,7 @@ Eight public-domain Met images under Open Access CC0, one Cleveland open-access 
 [Thirteen records, dimensions, source links and display hashes](research/e05/objects.json) · [Scope](audit/e05.md)
 
 Eight public-domain Met images under CC0 and one CC0 photograph by 14GTR of the V&A plaster cast. CC BY 2.0 for Jules & Jenny’s York views and mutovkin’s Westminster Hall. CC BY-SA 4.0 for Tristan Surtel’s Westminster Hall interior. Retain the source links, photographer credits and licence links with the resized photographs, including share-alike on the Surtel adaptation. No photographic rights inferred from the age of any monument.
+
+## E06 · Books, ivory and tapestry · 30 December 2026
+
+Eight Met public-domain object records with CC0 images and five public-domain Getty manuscript reproductions from individual Wikimedia Commons file pages. [Image sources, rights pages, leaf numbers, saved dimensions and hashes](research/e06/objects.json). JPEGs reduced and metadata stripped for delivery. The manuscript link covers the complete volume. Folios 4, 45 and 124 credit both campaigns. Folios 135v and 143v belong to the added alphabet. No reproduction of the other comparative material linked from the essays.

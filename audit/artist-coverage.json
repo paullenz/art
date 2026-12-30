@@ -1153,6 +1153,73 @@
       "records": [
         "193_1"
       ]
+    },
+    {
+      "id": "a194",
+      "name": "Jean Pucelle",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "194_1"
+      ]
+    },
+    {
+      "id": "a195",
+      "name": "The Paris ivory carvers",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "195_1",
+        "195_2",
+        "195_3"
+      ]
+    },
+    {
+      "id": "a196",
+      "name": "Simon Marmion",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "196_1"
+      ]
+    },
+    {
+      "id": "a197",
+      "name": "Pasquier and Jean Grenier",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "197_1",
+        "197_2",
+        "197_3"
+      ]
+    },
+    {
+      "id": "a198",
+      "name": "Georg Bocskay",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "198_1",
+        "198_2"
+      ]
+    },
+    {
+      "id": "a199",
+      "name": "Joris Hoefnagel",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "199_1",
+        "199_2",
+        "199_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1173,8 +1240,15 @@
       "a179",
       "catalogue"
     ],
-    "Jean Pucelle": [],
-    "Joris Hoefnagel": [],
+    "Jean Pucelle": [
+      "a194",
+      "catalogue"
+    ],
+    "Joris Hoefnagel": [
+      "a198",
+      "a199",
+      "catalogue"
+    ],
     "Juan de Flandes": [],
     "Joachim Beuckelaer": [],
     "Joachim Patinir": [
@@ -1249,11 +1323,30 @@
     "English alabaster carvers": [
       "a167",
       "a192",
+      "a194",
       "catalogue",
       "records"
     ],
     "William Torel": [
       "a193",
+      "catalogue"
+    ],
+    "The Paris ivory carvers": [
+      "a195",
+      "catalogue"
+    ],
+    "Simon Marmion": [
+      "a153",
+      "a196",
+      "catalogue"
+    ],
+    "Pasquier and Jean Grenier": [
+      "a197",
+      "catalogue"
+    ],
+    "Georg Bocskay": [
+      "a198",
+      "a199",
       "catalogue"
     ]
   }

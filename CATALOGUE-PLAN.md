@@ -1,3 +1,9 @@
+## E06 complete · manual claim released · 30 December 2026
+
+[Changing hands](https://paullenz.github.io/art/#bookarts) · [Results and limits](audit/e06.md) · [Next work](EXPANSION.md)
+
+Six new profiles, thirteen views and 6,155 reading words. The period now has 133 profiles, 489 views and 513,612 reading words. Next investigate Iberia in E07, starting with Juan de Flandes. Prioritise new names. Formal course production and scheduled runs remain paused.
+
 ## E05 complete · manual claim released · 30 December 2026
 
 [From the floor to the scaffold](https://paullenz.github.io/art/#gothicwork) · [Results and limits](audit/e05.md) · [Next work](EXPANSION.md)
