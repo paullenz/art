@@ -1,3 +1,15 @@
+# Package 8 · Week 17 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T074027Z
+
+[Detailed audit](audit/weeks-17.md) · [Access JSONL](audit/weeks-17.jsonl) · [Week 17](https://paullenz.github.io/art/#course/17). Route composition and required source-use checks completed; the bounded availability note now matches the Rogier–Hugo–Memling reading set. Direct institutional pages, indexed previews and the Musea Brugge access error remain separated. No Package 9 credit.
+
+**Verified academic progress.** The emotional-spectator route preserves the Descent/Death of the Virgin comparison, three connected readings, pity-versus-evidence task, looking lab, notes/export controls and Week 18 handoff. No prose, image, rights, authorship or catalogue entry changed.
+
+**Limits.** Mobile-width reruns for Weeks 7–17 remain open. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next.** Continue at Week 18, then reconcile Weeks 1–17 against the earlier Weeks 18–24 records and finish the mobile checks before closing Package 8.
+
 # Package 8 · Week 16 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T064216Z

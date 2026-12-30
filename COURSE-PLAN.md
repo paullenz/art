@@ -1,7 +1,12 @@
-## ACTIVE CLAIM · manual-20261230T074027Z · UTC start 2026-12-30T07:40:27Z
+## AR29 · Package 8 · Week 17 checkpoint · 30 December 2026 · released · manual-20261230T074027Z
 
-Expected head: `8c5fadcfde27d6cb910a39e6ffca70e84e0d3ecb`.
-Scope: AR29 Package 8 Week 17 plus outstanding mobile-width checks for Weeks 7–16; verify route composition, source access/evidence and preserve exact gaps. Next handover: release or record exact partial IDs before another claim.
+[Detailed audit](audit/weeks-17.md) · [Access JSONL](audit/weeks-17.jsonl) · [Week 17](https://paullenz.github.io/art/#course/17). Route composition and required source-use checks completed; a bounded Week 17 availability note now matches the Rogier–Hugo–Memling reading set. Direct institutional pages, indexed previews and the Musea Brugge access error remain separated. No Package 9 credit.
+
+**Verified progress:** “The emotional spectator” preserves the Descent/Death of the Virgin comparison, three connected readings, the pity-versus-evidence task, looking lab, notes/export controls and Week 18 handoff. Source checks support Rogier’s Campin apprenticeship and pathos, the Portinari commission and 1483 arrival, the technical-bulletin limits on workshop hands, and Memling’s Bruges career. No prose, image, rights, authorship or catalogue entry changed.
+
+**Limits:** Mobile-width reruns for Weeks 7–17 remain open; this checkpoint records static route/source verification, not a completed mobile pass. Smarthistory pages and the Musea Brugge page remain indexed/search evidence or access errors where direct retrieval failed. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next route:** Continue at Week 18, then reconcile Weeks 1–17 against the earlier Weeks 18–24 records and finish the mobile checks before closing Package 8.
 
 ## AR29 · Package 8 · Week 16 checkpoint · 30 December 2026 · released · run manual-20261230T064216Z
 

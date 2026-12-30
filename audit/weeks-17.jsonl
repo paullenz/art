@@ -1,0 +1,12 @@
+{"kind":"route","week":17,"run":"manual-20261230T074027Z","route":"course/17","status":"verified","works":["13_1","20_2"],"readings":["a13","a20","a19"],"mobile":"open"}
+{"kind":"source","week":17,"key":"13.0","status":"direct","claim":"Rogier apprenticeship to Robert Campin, Brussels appointment and expressive pathos","url":"https://www.nationalgallery.org.uk/artists/rogier-van-der-weyden"}
+{"kind":"source","week":17,"key":"13.1","status":"direct-abstract","claim":"technical abstract distinguishes materials and workshop hands; full PDF not claimed as read","url":"https://www.nationalgallery.org.uk/technical-bulletin/van_der_weyden1997"}
+{"kind":"source","week":17,"key":"20.5","status":"direct","claim":"Portinari commission, Bruges-to-Florence transport in 1483 and later Florentine response","url":"https://www.uffizi.it/en/online-exhibitions/portinari-triptych"}
+{"kind":"source","week":17,"key":"19.0","status":"direct","claim":"Memling Bruges citizenship in 1465, German origin, pupils and Italian patronage","url":"https://www.nationalgallery.org.uk/artists/hans-memling"}
+{"kind":"source","week":17,"key":"20.1","status":"indexed-preview","claim":"Smarthistory object pointer; direct full text not claimed","url":"https://smarthistory.org/hugo-van-der-goes-portinari-altarpiece/"}
+{"kind":"source","week":17,"key":"19.1","status":"indexed-preview","claim":"Smarthistory shrine pointer; direct full text not claimed","url":"https://smarthistory.org/hans-memling-saint-ursula-shrine/"}
+{"kind":"source","week":17,"key":"19.2","status":"indexed-preview","claim":"Smarthistory Saint John pointer; direct full text not claimed","url":"https://smarthistory.org/hans-memling-saint-johns/"}
+{"kind":"source","week":17,"key":"r6Death","status":"search-snippet-direct-error","claim":"Musea Brugge object/date/conservation snippet; substantive evidence deferred","url":"https://collectie.museabrugge.be/en/collection/work/id/0000_gro0204_i"}
+{"kind":"repair","week":17,"run":"manual-20261230T074027Z","path":"course.js","summary":"Added bounded fallback note matching Rogier, Hugo and Memling sources; preserves access/evidence distinction."}
+{"kind":"teaching","week":17,"run":"manual-20261230T074027Z","summary":"Pity-versus-evidence task and looking lab retained; no wording or content deletion."}
+{"kind":"continuation","week":17,"next":"Week 18; reconcile Weeks 1–17; mobile checks Weeks 7–17"}

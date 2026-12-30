@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Week 17 source checkpoint · 30 December 2026 · released · manual-20261230T074027Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 17 audit](audit/weeks-17.md) · [Week 17](https://paullenz.github.io/art/#course/17). Route and required-use checks completed; the bounded fallback now matches the Rogier–Hugo–Memling reading set. Direct pages, indexed previews and the Musea Brugge access error remain explicit. No Package 9 credit.
+
+**Next route:** Week 18, then reconcile Weeks 1–17 against the earlier Weeks 18–24 records. Revisit mobile checks for Weeks 7–17 before closing Package 8.
+
 ## AR29 · Package 8 · Week 16 source checkpoint · 30 December 2026 · released · manual-20261230T064216Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 16 audit](audit/weeks-16.md) · [Week 16](https://paullenz.github.io/art/#course/16). Route and required-use checks completed; the stale fallback mismatch was repaired and mirror/signature evidence boundaries remain explicit. No Package 9 credit.
