@@ -1,3 +1,7 @@
+## Active manual claim · E04a · 30 December 2026
+
+Base f25f97f. New artist profiles, starting with Campagnola and Palma Vecchio. Schedules paused.
+
 ## E03b complete · claim released · 30 December 2026
 
 [A year in six paintings](https://paullenz.github.io/art/#seasons) · [Results](audit/e03b.md) · [Revised breadth plan](audit/breadth.md) · [Expansion register](EXPANSION.md)
