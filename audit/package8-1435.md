@@ -72,3 +72,14 @@ Captured all 24 in Chromium under print media and again with details open. The l
 | 24 | The supplied account supports the two-map test above even when the external page serves only a shell. |
 
 No new required failure in these eight. These are route decisions, not eight new direct downloads.
+
+## Further gallery retries
+
+Direct museum text retrieved for the following four records. Retain the 1313 HTTP history separately. No new visual inspection or rights decision claimed.
+
+* 3, 5_10. [Met 438605](https://www.metmuseum.org/art/collection/search/438605), opening paragraph, describes the swooning Virgin supported by her companions. The change of support is a suitable subject for the caption. The precise contact point must come from tracing the image, as the exercise requests.
+* 4, 139_1. [Seated Bishop](https://www.metmuseum.org/art/collection/search/470315), first two paragraphs, black details at the eyes, clear glaze, proposed position inferred from head and scale. That inference does not fix a backboard in plan.
+* 4, 139_2. [Standing Bishop](https://www.metmuseum.org/art/collection/search/471993), technical analysis in first paragraph, later colour over an originally transparent finish. A contrast of coloured and exposed wood today would be a poor way to separate an apprentice from the master. Retain the workshop attribution.
+* 11, 146_1. [Bening](https://www.metmuseum.org/art/collection/search/459254), opening inscription and easel description. Gold lettering against red names the painter and reports his age and date. Exchanging its position with the Gospel ending tests visual precedence. Keep the spelling Bennik when citing the museum rendering.
+
+22, 150_2. Indexed Royal Collection descriptions for [420987](https://www.rct.uk/collection/420987/elizabeth-i-1533-1603) and [420944](https://www.rct.uk/collection/420944/elizabeth-i-1533-1603). Van der Doort’s unknown hand and uncertain sitter in the former inventory answer different questions. The comparison helps identify Elizabeth. Reynolds’s 2011 proposal of Hilliard for both is one argument repeated, not two independent attributions. The current headings give British School. In a150 the journey money went to George. Neither that payee nor the activity identifies the painter of this miniature. Direct RCT access remains unconfirmed.
