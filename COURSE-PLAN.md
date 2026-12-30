@@ -1,4 +1,15 @@
-## ACTIVE CLAIM · manual-20261230T014415Z · UTC start 2026-12-30T01:44:15.860Z
+## AR29 · Package 8 · Weeks 7–9 checkpoint · 30 December 2026 · released · manual-20261230T014415Z
+
+[Weeks 7–9 trial and access log](audit/weeks-7-9.md) · [Access JSONL](audit/weeks-7-9.jsonl) · [Week 7](https://paullenz.github.io/art/#course/7) · [Week 8](https://paullenz.github.io/art/#course/8) · [Week 9](https://paullenz.github.io/art/#course/9). Release commit to follow; source checkpoint `390fec23f88c608e85f4ac0a737871df6fec383d`.
+
+**Verified progress.** The three live desktop routes, comparisons, readings, tasks, notes/export controls and continuation links were checked. Week 7 separates civic imagery from transparent social evidence; Week 8 separates plague causation from chronology and testimony; Week 9 separates fixed monument, court appointment and portable portrait.
+
+**Evidence and access.** Museo Civico, Uffizi, Brown, Cambridge, National Gallery and Met routes opened at their bounded scopes. Pinacoteca, Unina, Musea Brugge and Smarthistory remain access gaps. Cambridge summary access is not full-book access. A new Week 8 fallback note preserves these distinctions.
+
+**Limits.** Mobile-width rerun remains open for this group. No image, rights, authorship or architecture changes; no Package 9 or expansion credit. Continue Package 8 in sequence.
+
+**Next.** Start Week 10, and revisit the Weeks 7–9 mobile check when the next grouped verification permits.
+\n## ACTIVE CLAIM · manual-20261230T014415Z · UTC start 2026-12-30T01:44:15.860Z
 
 Expected head: `6b8e231ef1022d771584d175219a28805e019f3b`.
 Scope: AR29 Package 8 reopen Weeks 7–9; perform live route checks and named-source access/evidence checks, preserving unresolved gaps. Next handover: release or record exact partial IDs before another claim.

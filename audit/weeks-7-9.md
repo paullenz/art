@@ -1,31 +1,45 @@
-# Package 8 · Weeks 7–9 route checkpoint
+# Package 8 · Weeks 7–9 source-route and learner trials
 
-30 December 2026 · AR29 internal review · partial checkpoint · frozen claim head `c57592e9cf4f7781b0c5f35c422f2c9294ac34b5`
+30 December 2026 · AR29 internal review · released checkpoint · frozen claim head `390fec23f88c608e85f4ac0a737871df6fec383d`
 
-## Scope and verified route composition
+## Scope and live route verification
 
-Weeks 7–9 were selected as the next connected group from the syllabus. Week 7, “The city as a patron”, uses works `4_10/4_11`, readings `t6`, `a4`, `t3`, and asks who gets to define good government. Week 8, “After the Black Death”, uses `3_1/4_5`, readings `t7`, `a3`, `a4`, and tests a causal claim against dates and witnesses. Week 9, “Courts, workshops and portable splendour”, uses `6_11/12_3`, readings `t8`, `a6`, `a12`, and compares fixed and portable authority.
+Weeks 7–9 were reopened from the partial handover and loaded from the deployed course. Week 7, “The city as a patron”, rendered works `4_10/4_11`, readings `t6`, `a4`, `t3`, the civic comparison, source commentary and Week 8 link. Week 8, “After the Black Death”, rendered `3_1/4_5`, readings `t7`, `a3`, `a4`, the date/counterexample task, source commentary and Week 9 link. Week 9, “Courts, workshops and portable splendour”, rendered `6_11/12_3`, readings `t8`, `a6`, `a12`, the fixed/portable comparison, source prompts and Week 10 link.
 
-The syllabus and reader manifest were checked for the three comparisons, set readings, seminar routes, written exercises and the required continuation links. The existing lesson fallbacks are preserved: Week 7 points to the Museo Civico distinction between city and countryside; Week 9 points to the Chartreuse account when a film route is unavailable. Week 8’s source commentary remains open for a fuller source-by-source check.
+The live desktop routes opened and their comparisons, set-reading links, seminar links, task fields, notebook/export controls and next-week links were present. A phone-width rerun was not performed in this checkpoint and remains a routine verification item; no route was marked complete on desktop presence alone.
 
-## Academic checks
+## Verified academic progress
 
-The prompts keep three distinctions visible. Week 7 separates a civic commission from the people and labour represented inside it. Week 8 asks whether two earlier Annunciations can disprove a causal story about the epidemic and requires a further test. Week 9 keeps a court’s portable image distinct from a fixed monument and warns against inferring a shared patron from proximity or visual similarity.
+Week 7 keeps civic imagery from becoming a transparent record of ordinary life. The city/country pair, the gallows held by Security and the Skinner/Gordon prompts ask the learner to distinguish visible labour, an imagined audience and claims requiring civic or documentary evidence.
 
-No claim is marked complete on a link check alone. These are route and pedagogic checks pending the external-source pass: object IDs, dates, task language and the existing fallback notes were preserved; no new historical conclusion was added.
+Week 8 places the two Annunciations before the 1348 plague and makes the causal problem explicit. The Uffizi records, Steinhoff excerpt, Brown testimony and Giottino comparison support a bounded distinction between a history of picturing grief and a history of the plague. The Naples chronicle route remains uninspected.
 
-## Access state and open work
+Week 9 separates a fixed Burgundian monument from a portable portrait. The lesson explicitly distinguishes Philip the Bold from Philip the Good, a court appointment from a documented customer, and Margareta’s first-person inscription from proof that she commissioned or paid for the portrait.
 
-| Week | Source group | Current state | Next check |
-|---|---|---|---|
-| 7 | civic-history `t6`, artist `a4`, seminar `t3` | lesson routes present; fallback note retained | open each named institutional destination and reconcile its locator |
-| 8 | plague-history `t7`, artist `a3`, `a4` | lesson routes present; full source commentary not yet audited | identify the witness/edition and check the independent object source |
-| 9 | court/workshop `t8`, `a6`, `a12` | lesson routes present; Chartreuse fallback retained | check the fixed/portable comparison sources separately |
+## Source access and evidence log
 
-## Tests and limits
+| Week | Source | Result | Evidence status |
+|---|---|---:|---|
+| 7 | Museo Civico Siena, city | 200 | opened; object record |
+| 7 | Museo Civico Siena, country | 200 | opened; object record |
+| 7 | Cambridge, Skinner chapter summary | 200 with login prompt | summary page visible; full chapter not claimed |
+| 7 | National Gallery Gordon, Maestà predella panels | 200 | opened; dated commission discussion |
+| 8 | Uffizi, Simone Martini Annunciation | 200 | opened; object record |
+| 8 | Pinacoteca Nazionale Siena, Gabella Annunciation | inaccessible | access gap; no inspection claim |
+| 8 | Cambridge/Steinhoff excerpt PDF | 200 | opened; introduction and excerpt available |
+| 8 | Uffizi, Giottino Lamentation | 200 | opened; object record |
+| 8 | Brown Decameron Web, death toll | 200 | opened; testimony route |
+| 8 | University of Naples, Cronaca Senese | inaccessible | access gap; no inspection claim |
+| 9 | Musea Brugge, Margareta and frame | inaccessible | access gap; no inspection claim |
+| 9 | Met, Jan van Eyck essay | 200 | opened; court-appointment context |
+| 9 | Smarthistory, Well of Moses | inaccessible | access gap; no inspection claim |
 
-The static syllabus and reader mapping were checked against the three route definitions. This checkpoint does not claim a completed live browser trial or external source inspection for Weeks 7–9; those are the exact continuation items for the next run. No image, rights, authorship or route-architecture changes were made. No Package 9 credit or expansion credit.
+The log distinguishes access from evidence. Cambridge’s visible summary and excerpt do not equal full-book access; the inaccessible Pinacoteca, Unina, Musea Brugge and Smarthistory destinations remain open gaps. The accessible museum and scholarly pages are alternatives at their own scope, not substitutions silently treated as the assigned source.
+
+## Repairs, tests and limits
+
+Added a Week 8 access note directing learners to the Uffizi, Brown and Cambridge excerpt when the Siena/Unina routes are unavailable, while preserving the distinction between a readable alternative and the assigned source. Existing Week 7 and Week 9 fallback notes remain unchanged. No image, rights, authorship or route-architecture changes were made. This was a synthetic internal learner trial, not real coursework or independent assessment.
 
 ## Next route
 
-Start the next claim by opening Weeks 7–9 live and their named institutional sources, then complete Week 10 onward in connected groups. Keep this partial checkpoint rather than treating it as closure.
+Package 8 remains partial. Start a fresh claim at Week 10 and continue the connected sequence through Week 13. Revisit the Week 7–9 mobile-width check when the next grouped verification permits. Preserve every access gap above; do not grant Package 9 or expansion credit.

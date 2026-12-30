@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Weeks 7–9 source checkpoint · 30 December 2026 · released · manual-20261230T014415Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · Weeks 7–9 now have live desktop route checks and a source-by-source access log. Four destinations remain inaccessible; mobile-width verification is still open. No Package 9 credit.
+
+**Next route:** Week 10, then Weeks 11–13. Revisit mobile checks and preserve the four access gaps in subsequent reconciliation.
+
 ## AR29 · Package 8 · Weeks 7–9 route checkpoint · 30 December 2026 · partial · manual-20261230T012012Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · Weeks 7–9 are mapped and pedagogically checked, but their external source pass and live route trials remain open. No Package 9 credit.
