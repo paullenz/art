@@ -37,6 +37,10 @@ Twelve additional full views. The [image register](rights/gallery.tsv) and [pain
 
 The displayed 1250–1600 inventory now has 375 embedded views and 23 links to external images. The image count treats each side of the Washington panel separately.
 
+## E04a · 30 December 2026
+
+Fourteen full views, resized. Eight public-domain Met impressions under CC0, two public-domain National Gallery paintings via Commons and four Venetian photographs by Didier Descouens via Commons under CC BY-SA 4.0. Credit the photographs separately from the underlying paintings. Preserve attribution, links and licence on reuse. The musicians on 177_3 are a joint credit on one view. [Records, links, dimensions and file digests](research/e04/objects.json).
+
 ## E02 · 30 December 2026
 
 Added 17 full photographs of Dürer prints under The Metropolitan Museum of Art’s [Open Access programme](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access), CC0. Each [object record](research/e02/objects.json) carries the Met ID, accession number, credit, public-domain flag, source image URL, local dimensions and SHA-256 of the local file. Resized JPEGs preserve the full field. The optional alignment in the print room masks edges on screen only. Open the individual record for the complete image.
