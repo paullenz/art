@@ -1,7 +1,8 @@
-## ACTIVE CLAIM · manual-20261230T094317Z · UTC start 2026-12-30T09:43:17Z
+## AR29 · Package 8 · Week 22 source checkpoint · 30 December 2026 · released · run manual-20261230T094317Z
 
-Expected head: `ab85b0c9717f14459dba521756d9f88f29c8ac17`.
-Scope: AR29 Package 8 Week 22 source-route and learner trial. Check “Making papal Rome,” its paired objects and readings, every required source use, source panel, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 22 audit](audit/weeks-22.md) · [Week 22](https://paullenz.github.io/art/#course/22). Route and required-use checks completed; the Week 22 source panel now points to the four existing Vatican records rather than the undefined xray key. Access boundaries remain explicit. No Package 9 credit.
+
+**Next route:** Week 23, then reconcile Weeks 1–22 against the earlier Weeks 23–24 records. Revisit mobile checks for Weeks 7–22 before closing Package 8.
 
 ## AR29 · Package 8 · Week 21 source checkpoint · 30 December 2026 · released · run manual-20261230T084524Z
 

@@ -1,7 +1,14 @@
-## ACTIVE CLAIM · manual-20261230T094317Z · UTC start 2026-12-30T09:43:17Z
+## AR29 · Package 8 · Week 22 checkpoint · 30 December 2026 · released · manual-20261230T094317Z
 
-Expected head: `ab85b0c9717f14459dba521756d9f88f29c8ac17`.
-Scope: AR29 Package 8 Week 22 source-route and learner trial. Check “Making papal Rome,” its paired objects and readings, every required source use, source panel, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+[Detailed audit](audit/weeks-22.md) · [Access JSONL](audit/weeks-22.jsonl) · [Week 22](https://paullenz.github.io/art/#course/22). Route composition and required source-use checks completed; repaired the undefined Week 22 source key so the panel now points to the four existing Vatican Museums records for the Sistine vault, Genesis scenes, School of Athens and Room of the Segnatura. No prose, image, rights, authorship or catalogue entry changed.
+
+**Verified academic progress:** “Making papal Rome” renders Michelangelo’s Sistine ceiling (27_3) against Raphael’s School of Athens (28_1), readings t23, a26 and t24, the architectural-boundaries lab, patron/programme exercise, notes/export controls and the Week 23 handoff. The Vatican records support the 1504 crack and 1508 contract, nine Genesis scenes and 1512 completion; they also distinguish the Room of the Segnatura’s Julius II library/private-office use from its later name and court function. The programme’s theological and humanist coherence remains an institutional interpretation, not proof that every decision belonged to one painter.
+
+**Finding repaired:** the optional “At the source” panel had been keyed to `xray`, which is not a defined record in the loaded source registry. It now uses `vault`, `genesis`, `athens` and `libraryRoom`, the existing Vatican records already attached to the two object entries and their linked looking prompts.
+
+**Limits:** mobile-width reruns for Weeks 7–22 remain open; Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred. No new candidate or changed scholarly verdict was required.
+
+**Next route:** Continue at Week 23 (“Bosch and the pleasures of disagreement”), then reconcile Weeks 1–22 against the earlier Weeks 23–24 records and finish the mobile checks before closing Package 8.
 
 ## AR29 · Package 8 · Week 21 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 
