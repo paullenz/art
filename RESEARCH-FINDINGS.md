@@ -1,5 +1,11 @@
 # Research findings · The History of Looking
 
+## Poligny · revised internal verdict · 30 December 2026
+
+[Week 9](https://paullenz.github.io/art/#course/9), optional 142_4. [Forsyth, MMJ 21 (1986), opening discussion and Appendix 1](https://resources.metmuseum.org/resources/metpublications/pdf/Fifteenth_Century_Virgin_and_Child_Claux_de_Werve_The_Metropolitan_Museum_Journal_v_21_1986.pdf#page=2) distinguishes the convent gift of 1415 from his inference by analogy about the statue. The indexed passage explicitly acknowledges the missing written record. The [Met record](https://www.metmuseum.org/fr/art/collection/search/467594) permits either John the Fearless or Margaret of Bavaria as probable patron and attributes the carving to Claus de Werve. Substituting Margaret for John in the proposed commission leaves the object evidence intact. Substituting her in the deed would change its history. A different donor remains possible. No inference from patron to carving hand. The 1987 article concerns three other sculptures.
+
+This corrects an assignment and recognises a published inference. No discovery or new attribution. To strengthen it, seek an inventory or payment naming the statue and donor together, then test continuity with the surviving object. Keep the first placement open.
+
 > **Audit correction · 29 December 2026.** [Revised method and exception list](AUDIT-METHOD.md) supersede the Package 8–10 conclusions below. Package 8 counted chapter references and did not establish learner access. Package 9 contains page and subject errors and repeats earlier claims. The original 500 remain historical. All 100 follow-up rows are retained for reconciliation and excluded from the fresh count. Package 10’s clearance for expansion is withdrawn. Preserve the technical observations and published biographies. See [current priorities](ACADEMIC-PACKAGES.md).
 
 [Academic audit](ACADEMIC-AUDIT.md) · [Course plan](COURSE-PLAN.md) · [Catalogue plan](CATALOGUE-PLAN.md)
