@@ -51,6 +51,8 @@ def check(browser, width):
           lesson()
           const w=syllabus[r.week-1]
           check(same(w.pair,r.pair)&&same(w.readings,r.readings),'assignment')
+          const assigned=[...document.querySelectorAll('main .setReading a')].map(a=>a.hash.slice(1))
+          check(same(assigned,r.set_reading),'set readings')
           const links=[...document.querySelectorAll('main a')].map(a=>a.hash.slice(1))
           if(r.week<24)check(links.includes('course/'+(r.week+1)),'next lesson')
           check(document.querySelector('#notes')&&document.querySelector('#courseDownload'),'notebook')
@@ -63,11 +65,22 @@ def check(browser, width):
           check(same(alternatives,r.alternatives.map(u=>new URL(u).href)),'reading alternatives')
           note.open=true
           lesson()
-          const routes=[...r.pair,...r.readings,'compare/'+r.pair.join('/')]
+          const routes=[...r.pair,...new Set([...r.readings,...assigned]),'compare/'+r.pair.join('/')]
           for(const route of routes){
             check(links.includes(route),'missing link '+route)
             await openStudy(route)
             check(location.hash==='#'+route,route)
+            if(assigned.includes(route)){
+              check(document.querySelector('.courseReturn a')?.hash==='#'+week,'return from '+route)
+              const field=document.querySelector('textarea[aria-label="Private note"]')
+              check(field,'notebook on '+route)
+              const note='Synthetic study '+r.week+' '+route
+              field.value=note
+              field.dispatchEvent(new Event('input',{bubbles:true}))
+              await openStudy(week)
+              await openStudy(route)
+              check(document.querySelector('textarea[aria-label="Private note"]').value===note,'saved note on '+route)
+            }
             await openStudy(week)
             lesson()
           }

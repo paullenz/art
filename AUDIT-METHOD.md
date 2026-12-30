@@ -21,6 +21,18 @@ The [frozen diagnostic edition](https://github.com/paullenz/art/tree/c473ea558b7
 3. Keep a dated record per required use with week, route, task, cited wording, key or URL, author or institution, title, edition, translator where applicable, accession, precise page/section/paragraph, destination after redirects, access result and inspected passage. Separate missing metadata, failed locator, host restriction, paywall, temporary failure and confirmed wrong destination. Check a 200 response for a soft error or unrelated page. Retry or find an authoritative alternative before calling a URL dead.
 4. In a clean session without subscriptions, reconstruct each week’s central argument. Write the answer the sources allow, identify the decisive passage and what a student cannot infer. Compare substitutes with the original. Where an alternative changes the question, record the narrower outcome and revise the requirement or leave a named blocker. Retain the source and new test for every repair. Report unresolved uses, distinct destinations and affected weeks separately.
 
+**30 December 2026 correction.** The previous inventory covered the Reading seminar list only. Also extract the three Set reading links from each rendered lesson. Count a chapter assigned by both lists once per week, preserving both roles in [the course map](audit/course-map.jsonl). In the inventory, bibliography retains its original definition and set-only identifies the additional placements. The combined list covers 97 weekly chapter assignments, 50 distinct chapters, 1,444 reference placements, 647 keys, 611 URLs and 601 targets on [the repaired edition](audit/reading-edition.json). The rendered seminar links add 16 more targets. These are inventory counts. An assignment to read an opening section does not require every reference from later in the chapter.
+
+To repeat the checks from the current repository with a clean checkout of dc5de0b in ../edition and CHROMIUM set, run
+
+```sh
+python tools/audit_ar29.py --edition ../edition --ledger audit/reading-edition.json --inventory /tmp/reading-inventory-new.jsonl
+python tools/test-ar29-audit.py --edition ../edition --ledger audit/reading-edition.json
+python tools/test-course-map.py
+```
+
+The last command checks the current working tree. Keep the approved map separate from the code under test. Check the human meaning of every changed assignment before deliberately updating the map. The new edition carries the five controls and zero sample verdicts. The 600 historical entries remain exclusions.
+
 The diagnostic inventory reproduced 1,025 chapter placements, 623 keys, 591 URLs and 582 fragment-free targets. Seminar links supplied 18 further targets. The old 162 request errors describe one retrieval attempt. Neither the inventory nor a successful request proves reading access. Start with Week 14’s inventory note, then the other seminars and the remaining required uses. Close only when all required tasks have a tested route or an explicitly approved limitation.
 
 ## 9 · How to select and test fresh claims

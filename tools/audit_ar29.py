@@ -138,18 +138,26 @@ def check_page(page, row):
 def inventory(page):
     page.goto(BASE+'#course',wait_until='domcontentloaded')
     page.evaluate('async()=>{await StudyText.all();await ChapterText.all()}')
-    weeks = page.evaluate('''()=>syllabus.map(w=>({title:w.title,pair:w.pair,readings:w.readings,
-        refs:w.readings.flatMap(id=>essays[id].refs.map(k=>[id,k,...library.sources[k].slice(0,2)]))}))''')
+    weeks = page.evaluate('()=>syllabus.map(w=>({title:w.title,pair:w.pair,readings:w.readings}))')
     require(len(weeks)==24, 'Unexpected syllabus size')
     output=[]
     for n,w in enumerate(weeks,1):
-        for route,k,label,url in w['refs']:
-            output.append([n,'bibliography',route,k,label,url])
-        for route in dict.fromkeys([f'course/{n}',*w['pair'],*w['readings']]):
+        lesson=f'course/{n}'
+        page.evaluate('r=>location.hash=r',lesson)
+        page.wait_for_function('t=>document.querySelector("main h1")?.textContent.trim()===t',arg=w['title'])
+        assigned=page.locator('main .setReading a').evaluate_all('links=>links.map(a=>a.hash.slice(1))')
+        require(len(assigned)==3 and len(set(assigned))==3, f'{lesson}: set reading list')
+        chapters=list(dict.fromkeys([*w['readings'],*assigned]))
+        refs=page.evaluate('''ids=>ids.flatMap(id=>essays[id].refs.map(k=>
+            [id,k,...library.sources[k].slice(0,2)]))''',chapters)
+        for route,k,label,url in refs:
+            scope='bibliography' if route in w['readings'] else 'set-only'
+            output.append([n,scope,route,k,label,url])
+        for route in dict.fromkeys([lesson,*w['pair'],*chapters]):
             page.evaluate('r=>location.hash=r',route)
             page.wait_for_function('r=>window.previous===r.split("/")[0]',arg=route)
             page.locator('main h1').first.wait_for()
-            if route in w['readings']:
+            if route in chapters:
                 page.locator('main .passage').first.wait_for()
             if route.startswith('course/'):
                 require(page.locator('main h1').first.text_content().strip()==w['title'], route)
@@ -199,10 +207,13 @@ def run(args):
             for *_,url in rows:
                 require(urlparse(url).scheme in ('http','https') and urlparse(url).hostname, str(url))
             refs=[r for r in rows if r[1]=='bibliography']
-            urls={urldefrag(r[-1]).url for r in refs}
+            combined=refs+[r for r in rows if r[1]=='set-only']
+            urls={urldefrag(r[-1]).url for r in combined}
+            print('Combined placements, keys, URLs, HTTP targets:',len(combined),
+                  len({r[3] for r in combined}),len({r[-1] for r in combined}),len(urls))
             extra={urldefrag(r[-1]).url for r in rows if r[1]=='seminar'}-urls
             print('Bibliography placements, keys, URLs, HTTP targets:',len(refs),len({r[3] for r in refs}),
-                  len({r[-1] for r in refs}),len(urls))
+                  len({r[-1] for r in refs}),len({urldefrag(r[-1]).url for r in refs}))
             print('Additional seminar targets:',len(extra),'All distinct targets:',len({urldefrag(r[-1]).url for r in rows}))
             with args.inventory.open('x') as out:
                 for row in rows:
