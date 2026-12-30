@@ -1,3 +1,7 @@
+## Active manual claim · Package 10 · 30 December 2026 · 16:52 UTC
+
+From dd25168. Check archive, sources and release behaviour, then record the decision. Schedules remain paused.
+
 ## Claim released · 30 December 2026 · 16:51 UTC · manual-1630
 
 Paul paused all three art schedules. Continue only when prompted. The Package 9 selection is fully examined. [Results and limitations](audit/p9-manual-1630.md) · [100 outcomes](audit/p9-1522.json). 88 added in this manual run. 95 supported, three qualified and corrected live at a49f4c9, two unresolved. Internal readings only. No expansion authorised.
