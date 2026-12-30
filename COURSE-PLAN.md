@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T084524Z · UTC start 2026-12-30T08:45:24Z
+
+Expected head: `d36b680edbad2f5785f84baea3f21f0cf515be45`.
+Scope: AR29 Package 8 Week 20 source-route and learner trial. Check the Botticelli identification route, each required source use, object links, optional catalogue material, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+
 ## AR29 · Package 8 · Week 19 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 
 [Detailed audit](audit/weeks-19.md) · [Access JSONL](audit/weeks-19.jsonl) · [Week 19](https://paullenz.github.io/art/#course/19). Route composition and required source-use checks completed; repaired the Week 19 source-commentary list so it points to the Botticelli/household route rather than Week 21’s Leonardo references. No prose, image, rights, authorship or catalogue entry changed.
