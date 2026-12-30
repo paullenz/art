@@ -1844,3 +1844,8 @@ A further independent source batch tested the remaining closure candidates. A se
 ## Package 8 checkpoint · run 4756be22 · 14:08 UTC
 
 The Poligny gift question now has a stronger, still qualified source basis. Forsyth's full Met Journal PDF states that, in the absence of a written record, it is reasonable to suppose the statue was a ducal gift, probably commissioned between 1415 and 1417; the same article supplies the 1415 foundation deed and explicitly keeps the original location unknown. The live lesson should therefore retain the gift as a reasoned scholarly inference, not as a documented fact. This changes the evidence verdict only; no runtime prose, image, rights, reading count or assessment changed. Package 8 remains partial.
+
+
+## Package 8 checkpoint · run 4756be22 · 14:11 UTC
+
+A current KIK-IRPA treatment summary provides a reliable alternative for Week 12's display question: it reports that the upper and lower registers were adjoining and that the wings could be opened and closed separately, while the original-display reconstruction remains a matter of ongoing study. This supports the named visual task without pretending to reproduce Schlegel's inaccessible full article or collapsing a modern treatment summary into a fifteenth-century certainty. The abstract/full-text access gap remains recorded. No runtime, image, rights, reading-count or assessment change; Package 8 remains partial.
