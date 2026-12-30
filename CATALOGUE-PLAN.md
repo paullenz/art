@@ -1,6 +1,6 @@
 ## AR29 · Package 8 · Weeks 7–9 route checkpoint · 30 December 2026 · partial · manual-20261230T012012Z
 
-[Weeks 7–9 checkpoint](audit/weeks-7-9.md) · [Access register](audit/weeks-7-9.jsonl) · [Week 7](https://paullenz.github.io/art/#course/7) · [Week 8](https://paullenz.github.io/art/#course/8) · [Week 9](https://paullenz.github.io/art/#course/9). Release commit to follow; source checkpoint `c57592e9cf4f7781b0c5f35c422f2c9294ac34b5`.
+[Weeks 7–9 checkpoint](audit/weeks-7-9.md) · [Access register](audit/weeks-7-9.jsonl) · [Week 7](https://paullenz.github.io/art/#course/7) · [Week 8](https://paullenz.github.io/art/#course/8) · [Week 9](https://paullenz.github.io/art/#course/9). Release commit `8e0ec94ea394cc659c3fac03c664e04fda2f4423`; source checkpoint `c57592e9cf4f7781b0c5f35c422f2c9294ac34b5`.
 
 **Verified progress.** The syllabus and reader manifest preserve the three comparisons, set readings, seminar routes, tasks and continuation links. The prompts distinguish civic commission from represented labour, epidemic causation from chronology, and fixed monument from portable authority.
 
