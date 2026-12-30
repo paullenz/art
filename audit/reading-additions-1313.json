@@ -1,0 +1,39 @@
+{
+  "edition": "b96220d77c295c35d262a9cc3feb2c5d30711b73",
+  "access": [
+    {
+      "url": "https://boeken-cdn.e-activesites.nl/fragment/92/9789464666892.pdf",
+      "final": "https://boeken-cdn.e-activesites.nl/fragment/92/9789464666892.pdf",
+      "http": "200",
+      "result": "PDF received",
+      "lesson_passage": false,
+      "weeks": [
+        15
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "memlingFolio"
+      ],
+      "placements": 1
+    },
+    {
+      "url": "https://www.archiefbankbrugge.be/nl/archiefbank",
+      "final": "https://www.archiefbankbrugge.be/nl/archiefbank",
+      "http": "200",
+      "result": "Search results inspected in Chromium. Viewer intermittent.",
+      "lesson_passage": false,
+      "weeks": [
+        15
+      ],
+      "roles": [
+        "bibliography"
+      ],
+      "keys": [
+        "memlingIndex"
+      ],
+      "placements": 1
+    }
+  ]
+}

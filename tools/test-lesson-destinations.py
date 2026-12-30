@@ -4,6 +4,7 @@ Run from the repository root. No real accounts or student data.
 from pathlib import Path
 from collections import Counter
 import os
+import sys
 
 from playwright.sync_api import sync_playwright
 from audit_ar29 import BASE, require
@@ -54,6 +55,19 @@ def check(browser, width):
            return [...document.querySelectorAll('main a[href^="#"]')].map(a=>a.hash.slice(1))
         }""",n)
         destinations.update(links)
+    if '--field-guides' in sys.argv:
+        guides = sorted(r for r in destinations if r.startswith('visits/') and r.count('/')==1)
+        require(len(guides)==46, 'Reconcile field guides with the course map')
+        print(width,'week links',sum(destinations.values()),len(destinations),flush=True)
+        extra = Counter()
+        for r in guides:
+            links=page.evaluate('''async r=>{
+              await loadLessonLink(r)
+              return [...document.querySelectorAll('main a[href^="#"]')].map(a=>a.hash.slice(1))
+            }''',r)
+            extra.update(links)
+        print(width,'field guides',len(guides),'links',sum(extra.values()),len(extra),flush=True)
+        destinations.update(extra)
     headings = {}
     for route in destinations:
         headings[route] = page.evaluate('r=>loadLessonLink(r)', route)

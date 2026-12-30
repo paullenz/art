@@ -67,6 +67,10 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('inventory',type=Path)
     parser.add_argument('--release-1231', action='store_true', help='Include the register, OKV and Villani checks.')
+    parser.add_argument('--release-1313', action='store_true', help='Include 1231 and the Memling page and city archive.')
     args = parser.parse_args()
-    additions = json.loads((AUDIT / 'reading-additions-1231.json').read_text()) if args.release_1231 else None
+    additions = json.loads((AUDIT / 'reading-additions-1231.json').read_text()) if args.release_1231 or args.release_1313 else None
+    if args.release_1313:
+        extra = json.loads((AUDIT / 'reading-additions-1313.json').read_text())
+        additions['access'].extend(extra['access'])
     validate(read(args.inventory), additions)
