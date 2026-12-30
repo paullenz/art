@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 8 · manual-20261230T001230Z
+
+Started 00:12 UTC 30 December on 5110d1e. Review Weeks 17–24 as a connected group. Check reading access, assessment and evidence. Keep expansion deferred.
+
 ## AR29 · Package 8 · Week 16 checkpoint · 30 December 2026 · released · manual-20261230T000230Z
 
 [Week 16 trial and access log](audit/week-16.md) · [Lesson](https://paullenz.github.io/art/#course/16) · [Repair](https://github.com/paullenz/art/commit/5bfba110cf57f95eca52195f3ca7f9e37cf0794c). Frozen baseline 6d4d0e1. Both Portfolio 3 routes reconstructed. Separated the dated and undated Siena agreements, made the competing Sassetti dates visible and provided the open Cambridge text at p. 86 when PMC presented a challenge.
