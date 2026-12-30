@@ -1827,3 +1827,13 @@ Package 10 read representative routes from catalogue to study, comparison, essay
 **Tests.** Local Chromium at 320, 390 and 1280 pixels showed the revised prompts and Cambridge link. At 320 and 1280 both comparisons, all three readings and Week 17 opened and returned to Week 16. The portfolio suite passed including export and simulated timed handover. Live index.html and research/term-two.js matched the tested files byte for byte.
 
 **Next.** Continue Package 8 at Week 17, Antiquity in the home (t19, a17, a24), then Weeks 18–24 and 1–13. Retain earlier exceptions. In particular Week 15’s ten named source checks cover only part of 60 chapter placements. Its assigned chapter IDs are a13, a20 and a19. Distinguish these from linked contextual essays. Check all remaining required uses before closing 8. Keep Package 9, Package 10 clearance and further BIG29 expansion deferred.
+
+## AR29 · Package 8 · Weeks 17–24 · 30 December 2026 · released · manual-20261230T001230Z
+
+[Eight learner trials](audit/weeks-17-24.md) · [Access log](audit/weeks-17-24.jsonl) · [Course changes](https://github.com/paullenz/art/commit/fee41a91179a6656bd0f58e62b864aab54923504). Frozen at 5110d1e. Added an Ovid translation and a second English account of the Veronese hearing. Clarified calendar and document dates, the status of the Vatican summary, Windsor access, the Bosch text route, radiograph interpretation and the limits of organ vibration evidence.
+
+**Limits.** The 302 chapter placements and 94 additional lesson link occurrences yielded 251 distinct targets. Of these, 63 returned 403, 429, 502 or 503. Several HTTP 200 responses supplied shells or challenges. The inventory documents retrieval. Only named passages received substantive review. Leave unresolved uses open, including earlier checkpoints. No new Package 9 credit.
+
+**Verification.** The deployed index and three changed scripts matched local bytes. Both phone and desktop trials passed all eight weeks, 53 outward and return journeys per width, and the portfolio suite. No real coursework or submissions used.
+
+**Next.** Start Package 8 Week 1 and work in connected groups through 13. Then reconcile remaining uses across all 24 weeks, including the Weeks 14–16 scope gaps and unresolved evidence from this group. Deduplicate retrieval by destination and verify each task against its own locator. Keep Packages 9, 10 clearance and expansion deferred.
