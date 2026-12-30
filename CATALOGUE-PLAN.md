@@ -1,3 +1,7 @@
+## Active manual claim · E03b · 30 December 2026
+
+Base 8517911. Seasonal landscapes, evidence of climate and workshop practice. Manual run in progress. Schedules paused.
+
 ## E03a complete · claim released · 30 December 2026
 
 The [expansion register](EXPANSION.md) governs the queue. [Who drew the fish?](https://paullenz.github.io/art/#antwerp) · [Findings and checks](audit/e03.md) · [Coverage](audit/coverage.jsonl). Added 11,270 reading words, 21 guided studies and an optional Week 13 comparison. Next manual work is E03b on landscape, seasonal labour and the family workshop. Schedules stay paused.
