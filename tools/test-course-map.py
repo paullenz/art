@@ -59,6 +59,8 @@ def check(browser, width):
           check(same(actual,r.sources.map(k=>new URL(library.sources[k][1]).href)),'sources')
           const note=[...document.querySelectorAll('main details')].find(d=>d.querySelector('summary')?.textContent==='If a reading is unavailable')
           check(note,'missing reading alternative')
+          const alternatives=[...note.querySelectorAll('a')].map(a=>a.href)
+          check(same(alternatives,r.alternatives.map(u=>new URL(u).href)),'reading alternatives')
           note.open=true
           lesson()
           const routes=[...r.pair,...r.readings,'compare/'+r.pair.join('/')]

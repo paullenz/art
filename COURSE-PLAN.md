@@ -2,6 +2,10 @@
 
 AR29 Package 8 from 8a67573. Reconcile Weeks 23–24 and earlier records against current syllabus, run mobile and desktop trials across the course and repair confirmed issues. Continue open evidence work. Preserve clearance gates.
 
+## AR29 · 30 December 2026 · Package 8 in progress · manual-20261230T100634Z
+
+Use [the rendered course map](audit/course-map.jsonl) for lesson identity. It supersedes the reading lists in earlier checkpoints wherever they differ. In particular, the individual audits labelled Weeks 13–22 describe Weeks 11–20. Never use those numbers for changes. The separate [17–24 trial](audit/weeks-17-24.md) follows the actual sequence. [53 passage checks](audit/lesson-passages.jsonl) support the new alternatives in all 24 lessons. Mobile and desktop navigation reruns passed. Confirm deployment and finish reconciling access and required uses before Package 9. Expansion remains deferred.
+
 ## AR29 · Package 8 · Week 22 checkpoint · 30 December 2026 · released · manual-20261230T094317Z
 
 [Detailed audit](audit/weeks-22.md) · [Access JSONL](audit/weeks-22.jsonl) · [Week 22](https://paullenz.github.io/art/#course/22). Route composition and required source-use checks completed; repaired the undefined Week 22 source key so the panel now points to the four existing Vatican Museums records for the Sistine vault, Genesis scenes, School of Athens and Room of the Segnatura. No prose, image, rights, authorship or catalogue entry changed.
