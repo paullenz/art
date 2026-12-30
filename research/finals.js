@@ -25,6 +25,10 @@ Object.assign(foundations.sources,{
     "Ca’ Foscari · Discussion of the 1939 examination, in Italian (PDF)",
     "https://unitesi.unive.it/retrieve/440dfcd2-34e4-43d1-96d8-7c97ecb2bd7c/775242-22142.pdf#page=147"
   ],
+  "hearingKaplan": [
+    "Paul H. D. Kaplan · English translation of the hearing, appendix, pp. 108–111 (PDF 19–20)",
+    "https://warwick.ac.uk/fac/arts/ren/jhu/summerschool2019/reading/day_2-paul_kaplan_veronese_and_the_inquisition._the_geopolitcal_context.pdf#page=19"
+  ],
   "hearingScan": [
     "Library of Congress · F. Marion Crawford, Salve Venetia (1905), vol. II, pp. 29–34 (PDF 45–50)",
     "https://tile.loc.gov/storage-services/service/gdc/gdclccn/05/04/03/67/v2/05040367v2/05040367v2.pdf#page=45"
@@ -112,8 +116,9 @@ foundations.lessons.push(...[
   "Put a finger over the animal. The pavement now offers an approach to the table. Take the finger away. In one respect the dog obstructs our approach. In another it is a spectator who has already made the journey but may have found something more interesting than Christ. Give a precise account of where its head points. How far does the comparison with a spectator hold?",
   "#A report of a report",
   "@hearing",
+  "@hearingKaplan",
   "@hearingScan",
-  "On 18 July 1573 Paolo Veronese was questioned about the painting. If the transcript asks for a browser check, turn to Crawford’s English account. On printed page 29 Veronese recalls a conversation with the prior. On page 34 the judges require a correction within three months at the painter’s expense. Does the closing decision specify what must replace the dog? Cite the version you read. Crawford introduces the exchange through Yriarte, another step between you and the Venetian record. Who, according to the painter, had told him of a proposed substitution for the dog? Draw a line from the people supposedly giving the instruction to the person carrying it and another to the painter recalling it. How many of those voices can you actually hear in the record?",
+  "On 18 July 1573 Paolo Veronese was questioned about the painting. If the first link asks for a browser check, open Kaplan’s appendix. Read the painter’s first account of the dog and then the ruling at the foot of the hearing. Keep a finger on the words Kaplan marks as crossed out. Now try Crawford’s English account. On printed page 29 Veronese recalls a conversation with the prior. On page 34 the judges require a correction within three months at the painter’s expense. Does the closing decision specify what must replace the dog? Which version lets you tell that a condition about the Last Supper was considered and struck out? Cite the version you read. Crawford introduces the exchange through Yriarte, another step between you and the Venetian record. Who, according to the painter, had told him of a proposed substitution for the dog? Draw a line from the people supposedly giving the instruction to the person carrying it and another to the painter recalling it. How many of those voices can you actually hear in the record?",
   "A proposal to insert Mary Magdalene is a splendid opportunity for practical criticism. Keep the position of Christ, the height of the table and the existing dog’s patch of floor. Try a standing Magdalene, a kneeling one and a figure bending forward. Which neighbour disappears first? Could a change in scale solve the problem? What new difficulty would it introduce?",
   "The exercise gives you a way to assess a defence on grounds of composition. It leaves open the question of why the painter made that particular defence to those particular men. A good answer under pressure might also be a perfectly sensible remark about painting.",
   "#Who asked the question?",
