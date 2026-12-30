@@ -1,3 +1,7 @@
+## ACTIVE · AR29 9 · 00adbf27-dcb0-8330-9105-0f6d6aa39625 · 2026-12-30T15:22:35.579274Z
+
+Base 92b3df1605e809064e52a70ddd6c0f1edf4ce8ec. Reconcile frozen sample and exclusions, test syllabus and selected tasks, check Bellini and Memling sources, review Florence evidence and next eligible cases. Package 10 awaits valid results. Earlier W coverage suspended pending reconciliation.
+
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
 A further continuation started 15:21:00 UTC against expected head `5273e8863351580ce73d5a3d873e6b9f729cc63e`; checkpoint `6e381543db8aa2637bc505018a08c3ef1db4eea2`.
