@@ -1,0 +1,38 @@
+{
+  "edition": "719782ce95eb5ddd950339d284eae5491cd236d5",
+  "fingerprint": "504f119ab4c6d4bb764f0f20f859679992ed0f64b1f7155a1f07117a2b2cf0a8",
+  "controls": [
+    {
+      "id": "B502-control",
+      "route": "a45",
+      "title": "Fra Filippo Lippi",
+      "passage": "The Dizionario Biografico records her return to Santa Margherita late in 1458 and her vows in December 1459."
+    },
+    {
+      "id": "W14-control",
+      "route": "course/14",
+      "title": "The problem of symbols",
+      "passage": "Margaret of Austria orders a lock at Mechlin in 1516."
+    },
+    {
+      "id": "C-control",
+      "route": "connections/a162",
+      "title": "How artists were connected",
+      "edge": "tie.a162.a161.one-subject-two-rooms",
+      "passage": "In the two Annunciations both angels have entered a room: the distribution of space differs."
+    },
+    {
+      "id": "H-control",
+      "route": "t0",
+      "title": "Gothic Europe",
+      "passage": "An ambulatory allowed people to circulate behind the high altar and approach chapels containing relics."
+    },
+    {
+      "id": "O-control",
+      "route": "10_7",
+      "title": "Holy Trinity",
+      "passage": "The church dates the work to 1425–26."
+    }
+  ],
+  "sample": []
+}
