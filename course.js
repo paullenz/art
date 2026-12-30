@@ -426,8 +426,8 @@ const sourcePractice={
  ],
  "19": [
   "An earlier Judas",
-  "Write a caption for the upper left of the Windsor drawing. Now write one for the episode to its right. Put the two possible arrangements beside the mural.",
-  "On the left Judas sits on the near side. On the right he rises to take bread. Both appear on one sheet. Their positions on the paper alone cannot establish which idea came first."
+  "Write a caption for the upper left of the Windsor drawing. Now write one for the episode to its right. Put the two possible arrangements beside the mural. If you have only the Venice sheet, compare the near-side diner with Judas in Milan. How much of his face can you see in each?",
+  "On the Windsor sheet Judas sits on the near side at the left and rises to take bread at the right. Their positions on the paper alone cannot establish which idea came first. With the Venice sheet, try drawing the sightline from the viewer to the diner’s cheek. A difference in visibility is easier to demonstrate than a sequence of designs."
  ],
  "20": [
   "A brief for a ceiling",
