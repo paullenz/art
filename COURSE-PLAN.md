@@ -1,3 +1,8 @@
+## ACTIVE CLAIM · manual-20261230T034013Z · UTC start 2026-12-30T03:40:13Z
+
+Expected head: `55b11410f6649a1dbee9bb5bc7a642de934ef337`.
+Scope: AR29 Package 8 Week 13 plus the outstanding mobile-width checks for Weeks 7–12; verify route composition, source access/evidence and preserve exact gaps. Next handover: release or record exact partial IDs before another claim.
+
 ## AR29 · Package 8 · Weeks 10–12 checkpoint · 30 December 2026 · released · manual-20261230T024627Z
 
 [Detailed audit](audit/weeks-10-12.md) · [Access JSONL](audit/weeks-10-12.jsonl) · [Week 10](https://paullenz.github.io/art/#course/10) · [Week 11](https://paullenz.github.io/art/#course/11) · [Week 12](https://paullenz.github.io/art/#course/12). Release commit `64a1c53d206441b4479d52fe2eea6a95c6f33366`; source checkpoint `64a1c53d206441b4479d52fe2eea6a95c6f33366`.
