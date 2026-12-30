@@ -46,6 +46,10 @@ Object.assign(foundations.sources,{
     "National Gallery · Leonardo da Vinci, Painter at the Court of Milan, exhibition guide, cat. 69 (PDF)",
     "https://www.nationalgallery.org.uk/media/15705/exhibition-guide_leonardo-da-vinci.pdf#page=32"
   ],
+  "windsorView": [
+    "Royal Collection Trust on Google Arts & Culture · Enlarge the same sheet, RCIN 912542",
+    "https://artsandculture.google.com/asset/r-sketches-for-the-last-supper-and-other-studies-leonardo-da-vinci/aQGZtz-e5QIV6Q?hl=en"
+  ],
   "windsor": [
     "Royal Collection · Sketches for the Last Supper, RCIN 912542",
     "https://www.rct.uk/collection/912542/recto-sketches-for-the-last-supper-and-other-studies-verso-calculations-with-architectural-engineering-and-geometric-sketches"
@@ -143,6 +147,7 @@ foundations.lessons.push(...[
   "Find <i>Study after a Last Supper</i> on PDF page 32 of the National Gallery guide, catalogue 69. The small word “after” is doing an extraordinary amount of work. The guide identifies two appearances of the name Filippo, one above and another below. It also distinguishes the evidence of the handwriting from judgements about the quality of the drawing.",
   "Think of three reasons why someone might write a name twice. He could be copying separate groups from an existing picture, trying alternative positions for one man or simply losing track of the company. What observation on the sheet would make each possibility more persuasive? The museum’s proposal is a hypothesis you can interrogate.",
   "@windsor",
+  "@windsorView",
   "Open the Windsor sheet separately. The Royal Collection identifies the Windsor sheet as the earliest surviving sketch for the composition. Isolate the small group at the upper left and then the incident on its right. Write a caption for each in which the main verb belongs to Judas. Compare those verbs with the one you would choose for the finished mural.",
   "If Windsor is unavailable, use the Venice sheet instead. Caption the near-side diner there and Judas in the mural. Which arrangement gives you the better view of his face? Leave the order of Leonardo’s sketches open.",
   "?If the Venice drawing records someone else’s work, must it leave the argument?|It might tell you what arrangements Leonardo examined and which details interested him. It becomes much harder to use it to date a decision about his own mural. A record of looking and a proposal for a client answer different questions.",
