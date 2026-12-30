@@ -1,6 +1,8 @@
-## Active manual claim · Package 10 · 30 December 2026 · 16:52 UTC
+## Claim released · Package 10 · 30 December 2026 · manual continuation
 
-From dd25168. Check archive, sources and release behaviour, then record the decision. Schedules remain paused.
+**Editorial decision.** Retain the public edition. Corrective Packages 8–10 closed. Recommend resuming BIG29 in Western Europe 1250–1600 once Paul gives clearance. Await that decision. Schedules remain paused. No expansion in this run.
+
+[Release review and Term 3 gap](audit/p10-release.md) · [Ghent, Folger and Arezzo](audit/p10-evidence.md) · [24 historical access outcomes](audit/p10-exceptions.md). The full frozen fingerprint matched. Both outstanding Package 9 propositions now have support. Keep the Arezzo chronology open. Current release search passes. Reconcile the older build inputs before a full rebuild. No external review or site-wide accuracy claim.
 
 ## Claim released · 30 December 2026 · 16:51 UTC · manual-1630
 
