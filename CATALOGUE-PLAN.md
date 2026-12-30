@@ -1,3 +1,7 @@
+## Active manual claim · E02 · 30 December 2026
+
+From e92a861. Dürer and the market for prints, with a target of roughly twice E01’s reading volume where warranted. Follow [the register](EXPANSION.md). Manual runs only.
+
 ## E01 complete · claim released · 30 December 2026
 
 The [approved expansion register](EXPANSION.md) supersedes all older queues. [E01 results](audit/e01.md) · [Coverage](audit/coverage.jsonl). Added 16 guided studies and three public-domain museum images. 427,663 reading words. Next manual work is E02, Dürer and printmaking. All schedules remain paused.
