@@ -1,3 +1,7 @@
+## ACTIVE · AR29 Package 9 · scheduled-20261230T144940Z · start 2026-12-30T14:49:40Z
+
+From `1d0387fd5414d88213282e87373c88c30f165d78` after Package 8 closure. Four queued groups: B001–B004 biography sources; O001–O004 object/source records; C001–C004 connections; H001–H004 historical essays; then W001–W004 rendered course tasks. Save verified results incrementally, preserve source qualifications and original questions/endings, and release or continue the claim only after a recoverable checkpoint.
+
 ## AR29 Package 8 complete · claim released · scheduled-20261230T144940Z · 30 December 2026
 
 Started 14:49:40 UTC from `69fbcabcd2375685899a5d9b85d6db5c25edc30b`; the claim was taken with an expected-head update at `7eaebdfe35da28a534f890b64176e4a394925949`. [Closure audit](audit/package8-1450-closure.md) records the four queued groups, evidence limits, alternatives, changed verdicts and verification. The documentation release is [RELEASE_SHA](https://github.com/paullenz/art/commit/RELEASE_SHA).
