@@ -1,3 +1,13 @@
+# Package 8 · Week 16 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T064216Z
+
+[Detailed audit](audit/weeks-16.md) · [Access JSONL](audit/weeks-16.jsonl).
+
+Week 16’s route and required-use links were checked. A stale Naples/Gordon fallback was replaced with Arnolfini and Van Eyck alternatives. Direct pages, indexed previews and symbolic inferences remain distinct; no preview counts as full-text inspection.
+
+**Limits.** Live desktop/mobile reruns remain open, including mobile checks for Weeks 7–15. Package 8 is not complete; Package 9 and BIG29 remain deferred. Next route is Week 17, followed by reconciliation of Weeks 1–16 against the earlier Weeks 17–24 records.
+
 # Package 8 · Week 15 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T054430Z

@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Week 16 source checkpoint · 30 December 2026 · released · manual-20261230T064216Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 16 audit](audit/weeks-16.md) · [Week 16](https://paullenz.github.io/art/#course/16). Route and required-use checks completed; the stale fallback mismatch was repaired and mirror/signature evidence boundaries remain explicit. No Package 9 credit.
+
+**Next route:** Week 17, then reconcile Weeks 1–16 against the earlier Weeks 17–24 records. Revisit live desktop/mobile checks for Weeks 7–16 before closing Package 8.
+
 ## AR29 · Package 8 · Week 15 source checkpoint · 30 December 2026 · released · manual-20261230T054430Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 15 audit](audit/weeks-15.md) · [Week 15](https://paullenz.github.io/art/#course/15). Route and source checks completed; the stale fallback mismatch was repaired and access boundaries remain explicit. No Package 9 credit.
