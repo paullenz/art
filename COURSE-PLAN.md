@@ -1,6 +1,6 @@
-## Active manual claim · E02c · 30 December 2026
+## E02c complete · claim released · 30 December 2026
 
-From 6daa320. Measurement, proportion and reform. No overlapping run. Schedules paused.
+The [expansion register](EXPANSION.md) governs the queue. [Drawing with a thread](https://paullenz.github.io/art/#measure) · [Results](audit/e02c.md) · [Coverage](audit/coverage.jsonl). E02c added 11,454 reading words, seventeen studies and two exercises. Next manual work is E03a, Bruegel and the Antwerp print trade. Schedules stay paused.
 
 ## E02b complete · claim released · 30 December 2026
 

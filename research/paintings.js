@@ -42,8 +42,8 @@ function paintingRoom(){
 }
 
 // Chapter text may arrive after navigation. Find its section by title, independent of chapter order.
-function paintingPassage(id){
- const title={a43:'The first grey hair',t26:'Fifty beads for Stephen Paumgartner'}[id]
+function paintingPassage(id,route){
+ const title=route==='measure'?{t11:'The point of a lute',a43:'An arm sent on ahead',t28:'An awkward present for the council'}[id]:{a43:'The first grey hair',t26:'Fifty beads for Stephen Paumgartner'}[id]
  const box=document.querySelector('main [aria-label="Chapter"]')
  if(!box||!title)return
  const observer=new MutationObserver(seek)

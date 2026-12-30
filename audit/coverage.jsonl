@@ -205,6 +205,23 @@
 {"id": "43_28", "title": "Madonna and Child · Haller panel, front", "artist": "a43", "year": 1498, "image": "embedded", "study": "guided", "pair": "43_29", "weeks": []}
 {"id": "43_29", "title": "Lot and His Daughters · Haller panel, back", "artist": "a43", "year": 1498, "image": "embedded", "study": "guided", "pair": "43_28", "weeks": []}
 {"id": "43_30", "title": "The Painter’s Father · after Dürer", "artist": "a43", "year": 1575, "image": "embedded", "study": "guided", "pair": "43_21", "weeks": []}
+{"id": "43_31", "title": "Underweysung · Drawing the capital A", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_33", "weeks": []}
+{"id": "43_32", "title": "Underweysung · The spiral and its scaffolding", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_34", "weeks": []}
+{"id": "43_33", "title": "Underweysung · Letters on a high wall", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_31", "weeks": []}
+{"id": "43_34", "title": "Underweysung · A winding line seen from two directions", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_32", "weeks": []}
+{"id": "43_35", "title": "Underweysung · Circles in the square", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_36", "weeks": []}
+{"id": "43_36", "title": "Underweysung · Six squares and twelve triangles", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_35", "weeks": []}
+{"id": "43_37", "title": "Underweysung · The spectator on a strip of paper", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_39", "weeks": []}
+{"id": "43_38", "title": "Underweysung · The draughtsman at the window", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_39", "weeks": []}
+{"id": "43_39", "title": "Underweysung · Two men drawing a lute", "artist": "a43", "year": 1525, "image": "embedded", "study": "guided", "pair": "43_38", "weeks": []}
+{"id": "43_40", "title": "Four Books · Proportions · A I, front and side", "artist": "a43", "year": 1528, "image": "embedded", "study": "guided", "pair": "43_44", "weeks": []}
+{"id": "43_41", "title": "Four Books · Proportions · A I, back and scale", "artist": "a43", "year": 1528, "image": "embedded", "study": "guided", "pair": "43_40", "weeks": []}
+{"id": "43_42", "title": "Four Books · Proportions · horizontal divisions", "artist": "a43", "year": 1528, "image": "embedded", "study": "guided", "pair": "43_43", "weeks": []}
+{"id": "43_43", "title": "Four Books · Proportions · the unruled figures", "artist": "a43", "year": 1528, "image": "embedded", "study": "guided", "pair": "43_42", "weeks": []}
+{"id": "43_44", "title": "Four Books · Proportions · D I", "artist": "a43", "year": 1528, "image": "embedded", "study": "guided", "pair": "43_45", "weeks": []}
+{"id": "43_45", "title": "Four Books · Proportions · E I", "artist": "a43", "year": 1528, "image": "embedded", "study": "guided", "pair": "43_40", "weeks": []}
+{"id": "43_46", "title": "The Four Apostles · John and Peter", "artist": "a43", "year": 1526, "image": "embedded", "study": "guided", "pair": "43_47", "weeks": []}
+{"id": "43_47", "title": "The Four Apostles · Mark and Paul", "artist": "a43", "year": 1526, "image": "embedded", "study": "guided", "pair": "43_46", "weeks": []}
 {"id": "44_1", "title": "The Ambassadors", "artist": "a44", "year": 1533, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "44_2", "title": "Benedikt von Hertenstein (born about 1495, died 1522)", "artist": "a44", "year": 1517, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "44_3", "title": "Erasmus of Rotterdam", "artist": "a44", "year": 1532, "image": "embedded", "study": "guided", "pair": "44_4", "weeks": []}
