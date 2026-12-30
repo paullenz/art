@@ -1,3 +1,7 @@
+## H · Draft ranking · 30 December · 00adbf27
+
+[29 candidates](audit/p9-frame-h.json), 29 routes. One distinct claim per included essay. Hold t0 and t2 out of this draft because the initial leads revisit Chartres and early background outside the period. Ovid and Matthew are tested as readings used in the Renaissance discussions. The chapter route, resolved subject and degree of confidence accompany each extract. The frozen Chromium passage checks and ranking replay passed. Review paraphrases, previous repairs and risks before drawing the two bands. Zero outcomes.
+
 ## W candidate frame · 30 December 15:33 UTC · 00adbf27
 
 [Ranked draft](audit/p9-frame-w.json) covers all 24 writing assignments in order of draw. Take one specific demand from each task, distinct from the 1455 lab prompts. For each, test the available evidence, including the assigned reading and any alternatives, against the demand. A possible student answer must handle the stated risk. Do not score a student or infer that an exercise succeeds merely from its presence. No external evidence sought for these draft propositions. Each includes a reason for possible targeted inclusion.
