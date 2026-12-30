@@ -1,3 +1,7 @@
+## B · Draft ranking · 30 December · 00adbf27
+
+[26 candidates](audit/p9-frame-b.json), 26 routes. The initial a6, a83 and a142 extracts missed inline link arrows. Retained those characters in the rendered excerpts and reran all 26 before ranking for review. Keep the distinction between a failed literal match and missing content. The frozen Chromium passage checks and ranking replay passed. Review paraphrases, previous repairs and risks before drawing the two bands. Zero outcomes.
+
 ## C · Draft ranking · 30 December · 00adbf27
 
 [28 candidates](audit/p9-frame-c.json), 25 routes. Compared the exact reviewed edge statement and its rendered citation list for each case, including supplementary connection sources outside library.sources. Three routes recur. The draw moves their second cases behind all first cases. Visual claims still require actual image inspection. The frozen Chromium passage checks and ranking replay passed. Review paraphrases, previous repairs and risks before drawing the two bands. Zero outcomes.
