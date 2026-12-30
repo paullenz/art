@@ -214,3 +214,8 @@ Saved source checks for Weeks 4, 11 and 15 in [audit/package8-1349.md](audit/pac
 ## Package 8 continuation · run 4756be22 · 13:54 UTC
 
 Checked Week 13 halo evidence and Week 20 plan/ceremony evidence. Findings are in [audit/package8-1349b.md](audit/package8-1349b.md). No runtime prose, image or reading-count changes. Continue the four queued Package 8 source groups before Package 9.
+
+
+## Package 8 checkpoint · run 4756be22 · 13:57 UTC
+
+Completed the next source groups for Weeks 4, 11, 13, 15 and 20. See [audit/package8-1349c.md](audit/package8-1349c.md). The Memling folio image and full Schlegel text remain unresolved. No runtime or reading-count changes.
