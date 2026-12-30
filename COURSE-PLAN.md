@@ -1,6 +1,10 @@
-## ACTIVE · AR29 Package 9 continuation · scheduled-20261230T144940Z · start 2026-12-30T15:21:00Z
+## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
-Continuation claim against expected main head `5273e8863351580ce73d5a3d873e6b9f729cc63e` for B009–B012 independent biography checks. Save one recoverable source checkpoint, then release. Preserve visual-observation limits and source qualifications.
+A further continuation started 15:21:00 UTC against expected head `5273e8863351580ce73d5a3d873e6b9f729cc63e`; checkpoint `6e381543db8aa2637bc505018a08c3ef1db4eea2`.
+
+**Verified.** B009–B012 are recorded in [package9-results-1635.jsonl](audit/package9-results-1635.jsonl). B009’s Mantegna observation is supported by the National Gallery; B010’s Virtues commission and Botticelli intervention by the Uffizi; B011’s visual observation by the Uffizi, while the selected Kimbell URL remains an access gap; B012 has independent NPG support for Bruges’ foreign commercial clientele, while the selected Leeds thesis remains to be opened. No runtime prose, image, rights, reading-array or assessment change.
+
+**Restart.** Package 9 remains partial. Exact next checks are the selected Kimbell record for B011 and Leeds thesis passage for B012, then the remaining fresh-100 selection; Package 10 recommendation and clearance precede BIG29. The claim is released.
 
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
