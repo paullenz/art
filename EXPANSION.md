@@ -4,7 +4,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 ## Current work
 
-**Active · E01 · manual continuation from 30a25b0.** Start with the Week 1 portraits. [Release review](audit/p10-release.md) · [Source limitations](audit/p10-exceptions.md). Preserve the open Arezzo chronology. The two Robbia biographies and all ten associated studies exist, including 173_3 and 173_6. Link them where useful. No duplicate commission.
+**E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
+
+**Next manual work · E02.** Begin at [Dürer](https://paullenz.github.io/art/#a43) and [Adam and Eve](https://paullenz.github.io/art/#43_1). Review the existing print essay t59 and the Melencolia discussion before selecting new impressions. Start with an identifiable impression, physical measurements, an accessible high-resolution image and an exercise comparing engraving with woodcut. Keep copper plate, block, impression and later reproduction distinct. Identify a route to Bruegel through the print trade. Carry the [historical access limits](audit/p10-exceptions.md) and Arezzo chronology forward. Schedules stay paused.
 
 ## Order of work
 

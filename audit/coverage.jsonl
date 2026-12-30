@@ -360,10 +360,10 @@
 {"id": "173_5", "title": "Virgin Adoring the Christ Child · Pratt relief", "artist": "a173", "year": 1480, "image": "embedded", "study": "guided", "pair": "173_1", "weeks": []}
 {"id": "173_6", "title": "Madonna and Child · Workshop of Andrea della Robbia", "artist": "a173", "year": 1485, "image": "embedded", "study": "guided", "pair": "172_1", "weeks": []}
 {"id": "174_1", "title": "Monumental Tomb of Leonardo Bruni", "artist": "a174", "year": 1447, "image": "source", "study": "guided", "pair": "175_1", "weeks": []}
-{"id": "174_2", "title": "Palazzo Piccolomini and the Pienza urban project", "artist": "a174", "year": 1462, "image": "source", "study": "record", "pair": null, "weeks": []}
+{"id": "174_2", "title": "Palazzo Piccolomini and the Pienza urban project", "artist": "a174", "year": 1462, "image": "source", "study": "guided", "pair": "28_1", "weeks": []}
 {"id": "175_1", "title": "Monumental Tomb of Carlo Marsuppini", "artist": "a175", "year": 1457, "image": "source", "study": "guided", "pair": "174_1", "weeks": []}
-{"id": "175_2", "title": "Portrait of a Young Lady, “Marietta Strozzi”", "artist": "a175", "year": 1462, "image": "source", "study": "record", "pair": null, "weeks": []}
+{"id": "175_2", "title": "Portrait of a Young Lady, “Marietta Strozzi”", "artist": "a175", "year": 1462, "image": "source", "study": "guided", "pair": "176_1", "weeks": []}
 {"id": "176_1", "title": "Bust of Giovanni di Antonio Chellini", "artist": "a176", "year": 1456, "image": "source", "study": "guided", "pair": "25_2", "weeks": []}
-{"id": "176_2", "title": "Madonna and Child with Angels", "artist": "a176", "year": 1457, "image": "source", "study": "record", "pair": null, "weeks": []}
-{"id": "176_3", "title": "The Young Saint John the Baptist", "artist": "a176", "year": 1470, "image": "source", "study": "record", "pair": null, "weeks": []}
-{"id": "176_4", "title": "Madonna and Child", "artist": "a176", "year": 1475, "image": "source", "study": "record", "pair": null, "weeks": []}
+{"id": "176_2", "title": "Madonna and Child with Angels", "artist": "a176", "year": 1457, "image": "embedded", "study": "guided", "pair": "176_4", "weeks": []}
+{"id": "176_3", "title": "The Young Saint John the Baptist", "artist": "a176", "year": 1470, "image": "embedded", "study": "guided", "pair": "176_1", "weeks": []}
+{"id": "176_4", "title": "Madonna and Child", "artist": "a176", "year": 1475, "image": "embedded", "study": "guided", "pair": "176_2", "weeks": []}

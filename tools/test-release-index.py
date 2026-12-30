@@ -65,7 +65,7 @@ with sync_playwright() as pw:
         keys = eager.evaluate("i=>A[i].keys",artist)
         assert len(keys)==count_expected,keys
         for key in keys:
-            assert eager.evaluate("k=>W[k].external===true",key),key
+            assert eager.evaluate("k=>W[k].external===true",key)==(key not in {"176_2","176_3","176_4"}),key
         for key in ['a'+str(artist),*keys]:
             eager.evaluate("k=>location.hash=k",key)
             eager.wait_for_function("k=>window.previous===k",arg=key)
@@ -76,7 +76,7 @@ with sync_playwright() as pw:
     eager.wait_for_load_state('networkidle')
     eager.close()
     p = open_page(False)
-    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 288
+    assert p.evaluate('Object.values(guidedWorks).filter(s=>s.chunk!=null).length') == 293
     p.route('**/records/study-*.json',lambda r:r.abort(),times=1)
     p.evaluate("location.hash='12_1'")
     p.get_by_role('button',name='Try again',exact=True).focus()

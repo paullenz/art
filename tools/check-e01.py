@@ -38,7 +38,7 @@ with sync_playwright() as pw:
         if '--write' in sys.argv and width==320:out.write_text(data)
         assert data==out.read_text()
         ids=page.evaluate("Object.keys(guidedWorks).filter(k=>guidedWorks[k].weeks)")
-        assert len(ids)==11
+        assert len(ids)==16
         def go(route):
             page.evaluate('r=>location.hash=r',route)
             page.wait_for_function('r=>window.previous===r.split("/")[0] && location.hash==="#"+r',arg=route)
@@ -51,11 +51,16 @@ with sync_playwright() as pw:
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(width,k)
             for n in row['weeks']:
                 assert page.locator('main a[href="#course/'+str(n)+'"]').count(),(k,n)
+            if k in ['176_2','176_3','176_4']:
+                img=page.locator('main figure.plate img').first
+                img.evaluate('async im=>await im.decode()')
+                assert img.evaluate('im=>im.naturalWidth===Number(im.getAttribute("width"))')
+                assert page.locator('main figure.plate .credit').first.locator('a').count()
             pair='compare/'+k+'/'+row['pair']
             page.locator('main a[href="#'+pair+'"]').first.click()
             page.wait_for_function("k=>document.querySelector('main p.lead')?.textContent===studyQuestions[k]",arg=k)
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(width,pair)
         assert not errors,errors
-        print(width,len(rows),'views',sum(bool(r['weeks']) for r in rows),'paired works, 11 readings and comparisons passed',flush=True)
+        print(width,len(rows),'views',sum(bool(r['weeks']) for r in rows),'paired works, 16 readings and comparisons passed',flush=True)
         page.close()
     browser.close()

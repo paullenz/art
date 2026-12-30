@@ -4,6 +4,14 @@
 [Gallery credit register](https://paullenz.github.io/art/#about) · [Gallery evidence](rights/gallery.tsv) · Archive evidence [1](rights/archive-1.tsv) / [2](rights/archive-2.tsv) / [3](rights/archive-3.tsv) / [4](rights/archive-4.tsv) / [5](rights/archive-5.tsv)
 
 
+## E01 · 30 December 2026
+
+This entry supersedes the original source-only decision for three of the four Antonio Rossellino objects. The other five recent records retain external photography. The register now covers 346 embedded views for 1250–1600, with 23 more shown at source. No cropped or recoloured files have been substituted.
+
+- [176_2](https://paullenz.github.io/art/#176_2). The [Met object API](https://collectionapi.metmuseum.org/public/collection/v1/objects/192716) supplies isPublicDomain true, accession 14.40.675 and [DP236934](https://images.metmuseum.org/CRDImages/es/web-large/DP236934.jpg) as primaryImageSmall. CC0 under the [museum programme](https://www.metmuseum.org/hubs/open-access). Bequest of Benjamin Altman, 1913. Git blob 2b751ef9f4f55817dea32a1062a93e7701186249.
+- [176_3](https://paullenz.github.io/art/#176_3). [NGA 1943.4.79](https://www.nga.gov/artworks/12177-young-saint-john-baptist), Samuel H. Kress Collection. The object media notice states public domain. [Full view](https://api.nga.gov/iiif/cdffe37b-6fbe-42e3-acfd-765b1555bf2a/full/!1200,1200/0/default.jpg). Git blob c2304e9920b94c876e4187d04f5c5421e9cce22f.
+- [176_4](https://paullenz.github.io/art/#176_4). [NGA 1937.1.125](https://www.nga.gov/artworks/132-madonna-and-child), Andrew W. Mellon Collection. The object media notice states public domain. [Full view](https://api.nga.gov/iiif/37603545-af45-4b0c-a589-b0997a7f2f3d/full/!1200,1200/0/default.jpg). Git blob 0f6c7513d21c97ccddbff2d31841ddb25ae5b06d.
+
 ## BIG29 package 1 · source-only additions · 29 December 2026
 
 The package added source-only records for the Monumental Tomb of Leonardo Bruni (Bernardo Rossellino), Palazzo Piccolomini and the Pienza urban project, the Monumental Tomb of Carlo Marsuppini (Desiderio da Settignano), and the disputed Berlin “Marietta Strozzi” bust. No local image, reproduction permission or credit-register row was added. Institutional photographs remain at the cited Santa Croce, IMSS/Pienza and Bode-Museum routes. The absence of an embedded image is intentional while rights and attribution remain separate questions.

@@ -1,6 +1,6 @@
-## Active manual claim · E01 · 30 December 2026
+## E01 complete · claim released · 30 December 2026
 
-Paul approved the [revised expansion programme](EXPANSION.md). Follow that register in place of the earlier BIG29 queue. Begin with the two Week 1 portraits. Schedules remain paused.
+The [approved expansion register](EXPANSION.md) supersedes all older queues. [E01 results](audit/e01.md) · [Coverage](audit/coverage.jsonl). Added 16 guided studies and three public-domain museum images. 427,663 reading words. Next manual work is E02, Dürer and printmaking. All schedules remain paused.
 
 ## Claim released · Package 10 · 30 December 2026 · manual continuation
 
