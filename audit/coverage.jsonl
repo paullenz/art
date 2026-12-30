@@ -437,3 +437,17 @@
 {"id": "176_2", "title": "Madonna and Child with Angels", "artist": "a176", "year": 1457, "image": "embedded", "study": "guided", "pair": "176_4", "weeks": []}
 {"id": "176_3", "title": "The Young Saint John the Baptist", "artist": "a176", "year": 1470, "image": "embedded", "study": "guided", "pair": "176_1", "weeks": []}
 {"id": "176_4", "title": "Madonna and Child", "artist": "a176", "year": 1475, "image": "embedded", "study": "guided", "pair": "176_2", "weeks": []}
+{"id": "177_1", "title": "The Old Shepherd", "artist": "a177", "year": 1507, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "177_2", "title": "Ganymede carried by the eagle", "artist": "a177", "year": 1503, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "177_3", "title": "Four shepherds making music", "artist": "a177", "artists": ["a177", "a180"], "year": 1517, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "178_1", "title": "A Blonde Woman", "artist": "a178", "year": 1520, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "178_2", "title": "The Assumption of the Virgin", "artist": "a178", "year": 1514, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "179_1", "title": "Horatius Cocles escaping by swimming", "artist": "a179", "year": 1575, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "179_2", "title": "The Birth of Saint John the Baptist", "artist": "a179", "year": 1570, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "180_1", "title": "Holy Family beneath trees", "artist": "a180", "year": 1517, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "180_2", "title": "The Assumption of the Virgin", "artist": "a180", "year": 1517, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "180_3", "title": "Landscape with a family on the road", "artist": "a180", "year": 1538, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "181_1", "title": "Miracle of the Relic of the Cross in Campo San Lio", "artist": "a181", "year": 1496, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "181_2", "title": "Saint Mark heals Anianus", "artist": "a181", "year": 1516, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "182_1", "title": "The Fisherman presenting the Ring to the Doge", "artist": "a182", "year": 1534, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "182_2", "title": "Christ as the Light of the World", "artist": "a182", "year": 1550, "image": "embedded", "study": "record", "pair": null, "weeks": []}

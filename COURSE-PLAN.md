@@ -1,6 +1,8 @@
-## Active manual claim · E04a · 30 December 2026
+## E04a complete · manual claim released · 30 December 2026
 
-Base f25f97f. New artist profiles, starting with Campagnola and Palma Vecchio. Schedules paused.
+[Six artists and the work they shared](https://paullenz.github.io/art/#veneto) · [Release and evidence](audit/e04a.md) · [Next catalogue work](audit/breadth.md) · [Expansion register](EXPANSION.md)
+
+Six artists, 14 distinct views and 10,082 additional reading words. The 1250–1600 register now contains 116 profiles and 453 views. Bruegel’s planned expansion is complete. Give new names priority over further studies. Formal course production remains paused under [Learning to See](FOUNDATION-YEAR.md). Existing pages stay available. Manual requests only.
 
 ## E03b complete · claim released · 30 December 2026
 

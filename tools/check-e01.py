@@ -27,7 +27,7 @@ with sync_playwright() as pw:
         page.locator('#results a[href="#30_4"]').wait_for()
         rows=page.evaluate("""()=>works.filter(w=>w.year>=1250&&w.year<=1600).map(w=>{
           const g=guidedWorks[w.id]
-          return {id:w.id,title:w.title,artist:A[w.a].id,year:w.year,image:w.external?'source':'embedded',
+          return {id:w.id,title:w.title,artist:A[w.a].id,...(w.id==='177_3'?{artists:['a177','a180']}:{}),year:w.year,image:w.external?'source':'embedded',
             study:g?'guided':portraitStudies[w.id]?'portrait':'record',pair:g?.pair||null,
             weeks:syllabus.flatMap((s,i)=>s.pair.includes(w.id)?[i+1]:[])}
         }).sort((a,b)=>a.id.localeCompare(b.id,'en',{numeric:true}))""")

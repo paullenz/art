@@ -962,14 +962,95 @@
       "guided": 4,
       "portraits": 0,
       "records": []
+    },
+    {
+      "id": "a177",
+      "name": "Giulio Campagnola",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "177_1",
+        "177_2",
+        "177_3"
+      ]
+    },
+    {
+      "id": "a178",
+      "name": "Palma Vecchio",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "178_1",
+        "178_2"
+      ]
+    },
+    {
+      "id": "a179",
+      "name": "Diana Scultori",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "179_1",
+        "179_2"
+      ]
+    },
+    {
+      "id": "a180",
+      "name": "Domenico Campagnola",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "180_1",
+        "180_2",
+        "180_3",
+        "177_3"
+      ]
+    },
+    {
+      "id": "a181",
+      "name": "Giovanni Mansueti",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "181_1",
+        "181_2"
+      ]
+    },
+    {
+      "id": "a182",
+      "name": "Paris Bordone",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "182_1",
+        "182_2"
+      ]
     }
   ],
   "possible_mentions": {
     "Palma Vecchio": [
+      "a178",
+      "a180",
+      "a182",
+      "catalogue",
       "records"
     ],
-    "Giulio Campagnola": [],
-    "Diana Scultori": [],
+    "Giulio Campagnola": [
+      "a177",
+      "a180",
+      "catalogue",
+      "records"
+    ],
+    "Diana Scultori": [
+      "a179",
+      "catalogue"
+    ],
     "Jean Pucelle": [],
     "Joris Hoefnagel": [],
     "Juan de Flandes": [],
@@ -989,6 +1070,18 @@
       "a29",
       "records",
       "portraits"
+    ],
+    "Domenico Campagnola": [
+      "a180",
+      "catalogue",
+      "records"
+    ],
+    "Giovanni Mansueti": [
+      "a181",
+      "catalogue"
+    ],
+    "Paris Bordone": [
+      "a182"
     ]
   }
 }

@@ -35,7 +35,7 @@ with sync_playwright() as pw:
     }""")
     browser.close()
 docs={k:fold(json.dumps(v,ensure_ascii=False)) for k,v in data['docs'].items()}
-names=json.loads(Path('research/e03b/candidates.json').read_text())
+names=json.loads(Path('research/e04/candidates.json').read_text())
 hits={n:[k for k,t in docs.items() if any(fold(a) in t for a in forms)] for n,forms in names.items()}
 profiles=data['profiles']
 print(len(profiles),'period profiles;',len([r for r in profiles if not r['guided']]),'without a period guided study')

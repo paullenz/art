@@ -32,7 +32,7 @@ with sync_playwright() as pw:
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,key)
             assert '§' not in page.locator('main').inner_text()
         page.evaluate('ChapterText.all()')
-        failed=page.evaluate("""()=>Object.keys(readingFiles.chapters).filter(id=>{
+        failed=page.evaluate("""()=>Object.keys(essays).filter(id=>Object.hasOwn(readingFiles.chapters,id)||entry(id)?.veneto).filter(id=>{
             try {
                 const html=chapters(entry(id))
                 return !html.includes('passage') || essays[id].lines.some(x=>/^§[0-9]+§$/.test(x))
@@ -42,7 +42,7 @@ with sync_playwright() as pw:
         assert not errors,errors
         # Compare URLs including their fragments. Two labels may legitimately
         # point at the same page in different parts of a chapter.
-        citations = page.evaluate("""()=>Object.keys(readingFiles.chapters).flatMap(id=>{
+        citations = page.evaluate("""()=>Object.keys(essays).filter(id=>Object.hasOwn(readingFiles.chapters,id)||entry(id)?.veneto).flatMap(id=>{
             const {lines,refs}=essays[id]
             const url=key=>library.sources[key]?.[1]
             const listed=new Set(refs.map(url))
@@ -56,6 +56,6 @@ with sync_playwright() as pw:
             return issues
         })""")
         assert not citations,citations
-        print(width,page.evaluate('Object.keys(readingFiles.chapters).length'),'chapters rendered')
+        print(width,page.evaluate('Object.keys(essays).filter(id=>Object.hasOwn(readingFiles.chapters,id)||entry(id)?.veneto).length'),'chapters rendered')
         page.close()
     browser.close()
