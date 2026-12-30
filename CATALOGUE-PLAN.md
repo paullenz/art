@@ -1,6 +1,6 @@
 ## AR29 · Package 8 · Weeks 10–12 checkpoint · 30 December 2026 · released · manual-20261230T024627Z
 
-[Detailed audit](audit/weeks-10-12.md) · [Access JSONL](audit/weeks-10-12.jsonl) · [Week 10](https://paullenz.github.io/art/#course/10) · [Week 11](https://paullenz.github.io/art/#course/11) · [Week 12](https://paullenz.github.io/art/#course/12). Release commit `PENDING`; source checkpoint `3f661cbf525a7d680885ce1a7c05c28389caf4f5`.
+[Detailed audit](audit/weeks-10-12.md) · [Access JSONL](audit/weeks-10-12.jsonl) · [Week 10](https://paullenz.github.io/art/#course/10) · [Week 11](https://paullenz.github.io/art/#course/11) · [Week 12](https://paullenz.github.io/art/#course/12). Release commit `64a1c53d206441b4479d52fe2eea6a95c6f33366`; source checkpoint `64a1c53d206441b4479d52fe2eea6a95c6f33366`.
 
 **Verified progress.** Three connected desktop routes were reconstructed. Week 10 separates chapel patronage, sitter identification and workshop authorship; Week 11 separates a learner’s aesthetic verdict from the evidence for the Baptistery decision; Week 12 separates a bronze’s documented display from a proposed setting and a fresco’s geometric viewpoint from a visitor’s path.
 
