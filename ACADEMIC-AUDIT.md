@@ -1,3 +1,7 @@
+## AR29 Package 9 final evidence continuation · claim released · 30 December 2026
+
+The official Beaune PDF was directly opened and checked. B006 is supported with a visible qualification: the retable's placement and patients' view from beds are documented, while “great ward” remains a spatial inference rather than a measured sightline. Evidence is saved in `audit/package9-results-1628.jsonl`. No public content, image, rights, reading-array or assessment change. **Restart:** remaining fresh-100 selection, then Package 10 recommendation and clearance.
+
 ## AR29 Package 9 continuation · claim released · 30 December 2026
 
 W021–W024 and B005–B008 were saved in `audit/package9-results-1620.jsonl` and `audit/package9-results-1625.jsonl`. B006 retains an exact direct-PDF sightline gap; the official Hospices alternative supports the arrangement but not a measured line of sight. B005, B007 and B008 have independent evidence. No public lesson, image, rights, reading-array or assessment change. **Restart:** repeat the B006 PDF check, then continue the remaining fresh-100 selection and Package 10 recommendation/clearance. Claim released.
