@@ -376,5 +376,47 @@
     "path": "plates/211_3.jpg",
     "sha256": "20e7a8e0b671771b66f2b03bff0626622e238c41e8370ff03ebe688a20103266",
     "attribution": null
+  },
+  "208_4": {
+    "title": "Mehmed II · portrait",
+    "sort": 1480,
+    "date": "model 1480 (old aftercast)",
+    "medium": "Bronze",
+    "museum": "The Met, New York · 1975.1.1264",
+    "dimensions": "Diam. 9.4 cm, wt. 321.66 g.",
+    "note": "Later cast. The sort date follows the model.",
+    "record": "https://www.metmuseum.org/art/collection/search/461519",
+    "rights": "https://www.metmuseum.org/art/collection/search/461519",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Robert Lehman Collection, 1975 · 1975.1.1264",
+    "src": "https://images.metmuseum.org/CRDImages/rl/original/DP-1241-009.jpg",
+    "size": [
+      1630,
+      1601
+    ],
+    "path": "plates/208_4.jpg",
+    "sha256": "43b3947a898b26cc18200bd40228111532b0df04a355c74b239cc7247f4cdbad",
+    "attribution": "Aftercast of a medal by Bertoldo di Giovanni"
+  },
+  "208_5": {
+    "title": "Mehmed II · triumph",
+    "sort": 1480,
+    "date": "model 1480 (old aftercast)",
+    "medium": "Bronze",
+    "museum": "The Met, New York · 1975.1.1264",
+    "dimensions": "Diam. 9.4 cm, wt. 321.66 g.",
+    "note": "The reverse of the same aftercast.",
+    "record": "https://www.metmuseum.org/art/collection/search/461519",
+    "rights": "https://www.metmuseum.org/art/collection/search/461519",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Robert Lehman Collection, 1975 · 1975.1.1264",
+    "src": "https://images.metmuseum.org/CRDImages/rl/original/DP-1241-010.jpg",
+    "size": [
+      1630,
+      1601
+    ],
+    "path": "plates/208_5.jpg",
+    "sha256": "1be833e666bd407dc92dc889b5c0de75acc9ed52247f61b4f4bd286cf93199d5",
+    "attribution": "Aftercast of a medal by Bertoldo di Giovanni"
   }
 }

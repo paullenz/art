@@ -1,3 +1,9 @@
+## E08 complete · manual claim released · 30 December 2026
+
+[Who made the bronze?](https://paullenz.github.io/art/#bronzes) · [Results and limits](audit/e08.md) · [Next work](EXPANSION.md)
+
+Six new profiles and twenty views of seventeen objects add 6,623 reading words. The period now has 145 profiles, 524 views and 526,845 reading words. E09 moves to labour in the Low Countries. Scheduled runs and formal course production remain paused.
+
 ## E07 complete · manual claim released · 30 December 2026
 
 [From Cervera to Évora](https://paullenz.github.io/art/#iberia) · [Results and limits](audit/e07.md) · [Next work](EXPANSION.md)

@@ -8,8 +8,6 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 ## Current work
 
-**Active manual claim E08 · 30 December 2026 · starting at 688b432.** Renaissance sculpture. Skip until released.
-
 **E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
 
 **E02a complete · manual claim released.** [Results](audit/e02.md) · [Print room](https://paullenz.github.io/art/#prints). E01 is live. E02a adds 18 studies of 16 designs, ten sections on the artist and trade, and a comparison viewer. The edition now has 438,868 reading words. Continue to aim for roughly twice E01 per manual group when the evidence warrants it. Record text, distinct works, images and reader journeys separately.
@@ -32,7 +30,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E07 complete · manual claim released.** [From Cervera to Évora](https://paullenz.github.io/art/#iberia) · [Results](audit/e07.md). Six profiles, fifteen views and sixteen comparisons. The period now has 139 profiles, 504 views and 520,222 reading words.
 
-**Next manual work · E08.** Follow the [breadth plan](audit/breadth.md). Start with Antonio and Piero del Pollaiuolo. Distinguish shared commissions, contested attributions and work for other media. Seek additional sculptors, founders or goldsmiths without profiles. Reuse existing Donatello, Verrocchio, Robbia and Michelangelo material as comparisons. Reserve Aertsen and Beuckelaer for the E09 group on labour. Check names and earlier mentions before adding profiles. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+**E08 complete · manual claim released.** [Who made the bronze?](https://paullenz.github.io/art/#bronzes) · [Results](audit/e08.md). Six profiles, twenty views of seventeen objects and 6,623 reading words. The period now has 145 profiles, 524 views and 526,845 reading words.
+
+**Next manual work · E09.** Follow the [breadth plan](audit/breadth.md). Start with Pieter Aertsen and Joachim Beuckelaer. Compare the evidence for labour, markets, food preparation and domestic service with existing Bruegel material. Check names before adding profiles. Look for women as makers as well as subjects, and for documentary evidence of payment. Avoid deriving wages from pictures. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

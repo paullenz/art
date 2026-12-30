@@ -1289,6 +1289,80 @@
       "records": [
         "205_1"
       ]
+    },
+    {
+      "id": "a206",
+      "name": "Antonio del Pollaiuolo",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "206_1",
+        "206_2",
+        "206_3"
+      ]
+    },
+    {
+      "id": "a207",
+      "name": "Piero del Pollaiuolo",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "207_1",
+        "207_2"
+      ]
+    },
+    {
+      "id": "a208",
+      "name": "Bertoldo di Giovanni",
+      "views": 5,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "208_1",
+        "208_2",
+        "208_3",
+        "208_4",
+        "208_5"
+      ]
+    },
+    {
+      "id": "a209",
+      "name": "Andrea Riccio",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "209_1",
+        "209_2",
+        "209_3"
+      ]
+    },
+    {
+      "id": "a210",
+      "name": "Severo da Ravenna",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "210_1",
+        "210_2",
+        "210_3",
+        "210_4"
+      ]
+    },
+    {
+      "id": "a211",
+      "name": "Antico · Pier Jacopo Alari Bonacolsi",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "211_1",
+        "211_2",
+        "211_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1440,6 +1514,37 @@
     ],
     "Luis de Morales": [
       "a205",
+      "catalogue"
+    ],
+    "Antonio del Pollaiuolo": [
+      "a206",
+      "catalogue",
+      "records"
+    ],
+    "Piero del Pollaiuolo": [
+      "a17",
+      "a207",
+      "catalogue",
+      "records"
+    ],
+    "Bertoldo di Giovanni": [
+      "a9",
+      "a27",
+      "a81",
+      "a208",
+      "catalogue"
+    ],
+    "Andrea Riccio": [
+      "a209",
+      "a210",
+      "catalogue"
+    ],
+    "Severo da Ravenna": [
+      "a210",
+      "catalogue"
+    ],
+    "Antico · Pier Jacopo Alari Bonacolsi": [
+      "a211",
       "catalogue"
     ]
   }

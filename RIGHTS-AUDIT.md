@@ -360,3 +360,7 @@ Eight Met public-domain object records with CC0 images and five public-domain Ge
 ## E07 · Iberia · 30 December 2026
 
 [Image and rights records](research/e07/objects.json) for ten Met Open Access images under CC0, three public-domain pages or openings of the Cervera Bible from the Biblioteca Nacional de Portugal via Commons and two CC BY 3.0 photographs by Sailko of the Annunciation, including a crop and a detail. JPEGs resized and embedded metadata stripped. Artist credit, photographer, changes, source and licence are displayed in the records. The article measurement for the whole Annunciation differs from Commons. The curtain is comparative and its place of production is unresolved.
+
+## E08 · Italian workshops · 30 December 2026
+
+[Twenty views](research/e08/objects.json) include seventeen Met Open Access images under CC0, two public domain reproductions of paintings via Wikimedia Commons and one photograph of the silver cross by Sailko under CC BY 2.5. JPEGs resized and embedded metadata stripped. Both faces of two medals and two views of Mercury are counted separately. Rights, source, credit, attribution, size and local hash are recorded per view.
