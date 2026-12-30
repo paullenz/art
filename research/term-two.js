@@ -62,6 +62,10 @@ Object.assign(foundations.sources,{
     "Samuel K. Cohn Jr · Epidemiology of the Black Death and Successive Waves of Plague (2008), search for “Siena in June”",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2630035/"
   ],
+  "cohnCambridge": [
+    "Cambridge University Press · Cohn, p. 86 (PDF page 13), same article",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6B70B323BC04D13C7EBCDBB991B728CB/S0025727300072100a.pdf/div-class-title-4-epidemiology-of-the-black-death-and-successive-waves-of-plague-div.pdf#page=13"
+  ],
   "chronicle": [
     "University of Naples · Cronaca Senese, p. 555, in Italian (find “E io Agnolo”)",
     "https://www.rm.unina.it/didattica/fonti/anto_bme/cap_XVII/XVII_2.htm"
@@ -159,17 +163,17 @@ foundations.lessons.push(...[
   "In each painting locate the point at which the shepherds meet the rest of the company. Compare the number of people who intervene between a shepherd and the child, the height from which he looks down and the amount of empty ground he would have to cross. These are three fairly exact ways to describe what an artist has done with an idea he might have borrowed.",
   "#A route for a resemblance",
   "@sassetti",
-  "Ghirlandaio’s panel is usually dated 1485. The interval after May 1483 makes direct study possible. It supplies no appointment in Ghirlandaio’s diary. Devise a rival account in which a drawing of the three heads reaches a workshop independently of the triptych. What should survive particularly well in a small monochrome copy? What would be much harder to transmit?",
+  "The Web Gallery of Art gives 1483–85 for the panel. The Innsbruck record linked under the picture gives 1485. How much time does each dating allow for Ghirlandaio to study the triptych after May 1483? Neither records a visit. Devise a rival account in which a drawing of the three heads reaches a workshop independently of the triptych. What should survive particularly well in a small monochrome copy? What would be much harder to transmit?",
   "?A reversed resemblance proves a print was involved. Does it?|A printed impression can reverse the design on a block or plate. An artist can also reverse a group to fit a new composition. Identify a particular print, date an impression and compare an incidental detail that neither painting’s story requires. Until then the print is a possible intermediary.",
   "#Practise on the shipment, then change documents",
   "Write “Sixteen men saw the shepherds arrive.” Cross out any word that exceeds the museum’s account. Men waiting to unload a consignment might have seen only its packing. Notice also whose account you are using. The Uffizi’s retelling is a modern source. You have yet to examine the record on which its number depends.",
-  "Take this distinction into the assessed commentary. Choose one of the following two routes. The shipment is your rehearsal. The assessed document comes from Siena. In either route, name the person who produced each record and the scholar or editor through whom you read it.",
+  "Take this distinction into the assessed commentary. Choose one of the following two routes. The shipment is your rehearsal. The assessed document comes from Siena. Identify the people or offices behind each record and the scholar or editor through whom you read it. Where a writer’s name is missing, say whose interests the document represents.",
   "#Route A · An agreement about work",
   "@contract",
   "Locate 9 October 1308 in Dillian Gordon’s catalogue. Separate her summary of the agreement for Duccio’s Maestà from the Latin words she gives. Ask why the cathedral authorities might specify payment for days on which the master worked with his own hands. Does the clause exclude assistants, or specify the condition for a particular payment?",
   "@predella",
   "The Annunciation in London came from the far left of the front predella. On printed page 177 Gordon discusses another agreement, undated, which counts work on the back. If you use its figure of 38 to calculate a fee, where in your reckoning would this little London panel belong? Look for Gordon’s comment on what the documents omit.",
-  "For a separate record of official pressure, return to the request of the Nine dated 28 November 1310, on that same page, note 17. What can it tell you about the cost of delay? What would still be missing if you wanted to identify the hand that painted Gabriel? You have read two records through one scholar. Cite her account and give each record its date.",
+  "For a separate record of official pressure, return to the request of the Nine dated 28 November 1310, on that same page, note 17. Why might the city want fewer men on the payroll and faster work at the same time? What would still be missing if you wanted to identify the hand that painted Gabriel? Use the request to test your reading of the 1308 agreement. Cite Gordon for both. If you discuss the extra agreement about the back, keep its estimated date distinct from the dates on the other two records.",
   "#Route B · A chronicler counts the dead",
   "@plague",
   "@chronicle",
@@ -179,7 +183,8 @@ foundations.lessons.push(...[
   "Return to the Lamentation from week 8. Explain the risk of using a Florentine religious picture as evidence for behaviour in Siena. Before looking up a second source, write down the claim you hope it will test. A register might tell you when the counting broke down. Could it tell you whether a father wept?",
   "@lament",
   "@burialSeries",
-  "Cohn describes neighbourhood records in one paragraph and a break in recording in another. Find “Siena in June”. On a strip of paper mark the months covered by Brown’s estimate and shade the gap Cohn reports. What happens to your estimate if you enter zero for every missing month? Cite Cohn for his reading of the registers. You can use this evidence or another independent source you locate.",
+  "@cohnCambridge",
+  "If the first link asks for a browser check, open the Cambridge PDF at printed page 86. Find “Siena in June”. Draw a line from April to October for the period Brown gives. Shade the break in the burial records Cohn describes. What would happen to the apparent course of the epidemic if you plotted the missing entries as zero deaths? Explain which part of Brown’s account a burial series could test and why this gap matters. Cite Cohn for his reading of the registers, or use another independent source you locate.",
   "?I have two links. How many witnesses have I got?|Brown and Naples lead back to Agnolo. Their different treatment of the figures is evidence about editing. Cohn discusses a different way of recording deaths. On the other route, one catalogue leads you to two bodies with different responsibilities, the cathedral administration and the Nine. In each case ask who could have supplied the information without reading the first account.",
   "#Your 1,500 words",
   "Allow 150 words for the question and your answer, 250 to establish who produced the evidence and how it reached you, 400 for close analysis of the wording, 400 for the object and independent evidence, and 300 for the strongest objection and your revised judgement. Cite the edition or summary you actually used. Underline the sentence most exposed to a mistranslation, a missing clause or an exaggerated number. Explain how much of your argument would survive its loss."
