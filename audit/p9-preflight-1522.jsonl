@@ -1,0 +1,100 @@
+{"id":"B-001","route":"a0","h1":"Cimabue","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-002","route":"a1","h1":"Duccio","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-003","route":"a10","h1":"Masaccio","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-004","route":"a11","h1":"Fra Angelico","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-005","route":"a12","h1":"Jan van Eyck","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-006","route":"a13","h1":"Rogier van der Weyden","titleMatch":false,"passageTestAfterHeadingSubstitution":"B-006: passage absent from a13","wrongCategory":false}
+{"id":"B-007","route":"a14","h1":"Piero della Francesca","titleMatch":false,"passageTestAfterHeadingSubstitution":"B-007: passage absent from a14","wrongCategory":false}
+{"id":"B-008","route":"a15","h1":"Paolo Uccello","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-009","route":"a16","h1":"Andrea Mantegna","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-010","route":"a17","h1":"Sandro Botticelli","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-011","route":"a18","h1":"Giovanni Bellini","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-012","route":"a19","h1":"Hans Memling","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"B-013","route":"t0","h1":"Gothic Europe","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"B-014","route":"t10","h1":"The early Italian Renaissance","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"B-015","route":"t13","h1":"Early Netherlandish painting","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"B-016","route":"t18","h1":"Painting in Venice","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"B-017","route":"t2","h1":"The Italo-Byzantine tradition","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"B-018","route":"t3","h1":"The Sienese school","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"B-019","route":"t5","h1":"The Proto-Renaissance","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"B-020","route":"t8","h1":"International Gothic","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":true}
+{"id":"O-001","route":"65_4","h1":"Frederick the Wise and John the Constant of Saxony","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-002","route":"65_5","h1":"Saint Christopher","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-003","route":"65_6","h1":"The Martyrdom of Saint Barbara","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-004","route":"65_7","h1":"Saint Maurice","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-005","route":"65_8","h1":"Luther as an Augustinian Friar, with Cap","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-006","route":"66_1","h1":"The Small Crucifixion","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-007","route":"66_3","h1":"Heller Altarpiece · Saint Lawrence","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-008","route":"66_4","h1":"Heller Altarpiece · Saint Cyriacus","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-009","route":"66_6","h1":"Isenheim Altarpiece · outer wings opened","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-010","route":"66_7","h1":"Isenheim Altarpiece · inner wings opened","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-011","route":"66_8","h1":"Stuppach Madonna","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-012","route":"66_9","h1":"Saint Erasmus and Saint Maurice","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-013","route":"149_1","h1":"Portrait of an Unknown Lady · proposed connection only","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-014","route":"149_2","h1":"Unknown Lady · reverse of the support","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-015","route":"149_3","h1":"Unknown Lady · infrared photograph","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-016","route":"150_1","h1":"Elizabeth I with flowers · former attribution","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-017","route":"150_2","h1":"Elizabeth I with folded hands · former attribution","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-018","route":"151_1","h1":"Portrait of a Woman with a pendant","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-019","route":"151_2","h1":"Portrait of a Woman in a jewelled mount","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"O-020","route":"151_3","h1":"Portrait of a Young Man, probably Robert Devereux, second Earl of Essex","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-001","route":"connections/a153","h1":"How artists were connected","titleMatch":false,"edges":["tie.a153.a150"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-002","route":"connections/a154","h1":"How artists were connected","titleMatch":false,"edges":["tie.a154.a153"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-003","route":"connections/a153","h1":"How artists were connected","titleMatch":false,"edges":["tie.a153.a154"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-004","route":"connections/a155","h1":"How artists were connected","titleMatch":false,"edges":["tie.a155.a153"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-005","route":"connections/a157","h1":"How artists were connected","titleMatch":false,"edges":["tie.a157.a156"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-006","route":"connections/a158","h1":"How artists were connected","titleMatch":false,"edges":["tie.a158.a155"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-007","route":"connections/a164","h1":"How artists were connected","titleMatch":false,"edges":["tie.a164.a154"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-008","route":"connections/a165","h1":"How artists were connected","titleMatch":false,"edges":["tie.a165.a164"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-009","route":"connections/a166","h1":"How artists were connected","titleMatch":false,"edges":["tie.a166.a164"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-010","route":"connections/a167","h1":"How artists were connected","titleMatch":false,"edges":["tie.a167.a164"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-011","route":"connections/a168","h1":"How artists were connected","titleMatch":false,"edges":["tie.a168.a167"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-012","route":"connections/a42","h1":"How artists were connected","titleMatch":false,"edges":["tie.a42.a21"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-013","route":"connections/a10","h1":"How artists were connected","titleMatch":false,"edges":["tie.a10.a15"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-014","route":"connections/a18","h1":"How artists were connected","titleMatch":false,"edges":["tie.a18.a22"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-015","route":"connections/a64","h1":"How artists were connected","titleMatch":false,"edges":["tie.a64.a49"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-016","route":"connections/a43","h1":"How artists were connected","titleMatch":false,"edges":["tie.a43.a18"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-017","route":"connections/a18","h1":"How artists were connected","titleMatch":false,"edges":["tie.a18.a32"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-018","route":"connections/a66","h1":"How artists were connected","titleMatch":false,"edges":["tie.a66.a63"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-019","route":"connections/a61","h1":"How artists were connected","titleMatch":false,"edges":["tie.a61.a51"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"C-020","route":"connections/a18","h1":"How artists were connected","titleMatch":false,"edges":["tie.a18.a30"],"edgeMatch":true,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"H-001","route":"t0","h1":"Gothic Europe","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-001: passage absent from t0","wrongCategory":false}
+{"id":"H-002","route":"t1","h1":"Gold ground and egg tempera","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-002: passage absent from t1","wrongCategory":false}
+{"id":"H-003","route":"t10","h1":"The early Italian Renaissance","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-003: passage absent from t10","wrongCategory":false}
+{"id":"H-004","route":"t11","h1":"Linear perspective","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-004: passage absent from t11","wrongCategory":false}
+{"id":"H-005","route":"t12","h1":"Relief and lost-wax casting","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-005: passage absent from t12","wrongCategory":false}
+{"id":"H-006","route":"t13","h1":"Early Netherlandish painting","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-006: passage absent from t13","wrongCategory":false}
+{"id":"H-007","route":"t14","h1":"Oil, light and reflection","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-007: passage absent from t14","wrongCategory":false}
+{"id":"H-008","route":"t15","h1":"Reading several moments at once","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-008: passage absent from t15","wrongCategory":false}
+{"id":"H-009","route":"t16","h1":"The printed image","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-009: passage absent from t16","wrongCategory":false}
+{"id":"H-010","route":"t17","h1":"Foreshortening","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-010: passage absent from t17","wrongCategory":false}
+{"id":"H-011","route":"t18","h1":"Painting in Venice","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-011: passage absent from t18","wrongCategory":false}
+{"id":"H-012","route":"t19","h1":"Classical stories in the home","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-012: passage absent from t19","wrongCategory":false}
+{"id":"H-013","route":"t22","h1":"At the edge of the garden","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-013: passage absent from t22","wrongCategory":false}
+{"id":"H-014","route":"t3","h1":"The Sienese school","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-014: passage absent from t3","wrongCategory":false}
+{"id":"H-015","route":"t4","h1":"Painting into wet plaster","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-015: passage absent from t4","wrongCategory":false}
+{"id":"H-016","route":"t5","h1":"The Proto-Renaissance","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-016: passage absent from t5","wrongCategory":false}
+{"id":"H-017","route":"t6","h1":"Who paid for a painted city?","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-017: passage absent from t6","wrongCategory":false}
+{"id":"H-018","route":"t7","h1":"After the Black Death","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-018: passage absent from t7","wrongCategory":false}
+{"id":"H-019","route":"t8","h1":"International Gothic","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-019: passage absent from t8","wrongCategory":false}
+{"id":"H-020","route":"t9","h1":"The Baptistery competition","titleMatch":true,"passageTestAfterHeadingSubstitution":"H-020: passage absent from t9","wrongCategory":false}
+{"id":"W-001","route":"course/1","h1":"How to look at a work of art","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-002","route":"course/2","h1":"Who invented the Renaissance?","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-003","route":"course/3","h1":"Prayer and the painted body","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-004","route":"course/4","h1":"Gothic spaces and their audiences","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-005","route":"course/5","h1":"Gold, light and the icon","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-006","route":"course/6","h1":"Cimabue, Duccio and Giotto","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-007","route":"course/7","h1":"The city as a patron","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-008","route":"course/8","h1":"After the Black Death","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-009","route":"course/9","h1":"Courts, workshops and portable splendour","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-010","route":"course/10","h1":"The people who paid for Florence","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-011","route":"course/11","h1":"Designing for a public jury","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-012","route":"course/12","h1":"Florence and the human figure","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-013","route":"course/17","h1":"Antiquity in the home","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-014","route":"course/18","h1":"Botticelli and the limits of identification","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-015","route":"course/19","h1":"Leonardo and the interrupted meal","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-016","route":"course/20","h1":"Making papal Rome","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-017","route":"course/21","h1":"Bosch and the pleasures of disagreement","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-018","route":"course/22","h1":"Venetian colour and design","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-019","route":"course/23","h1":"The painter before the tribunal","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}
+{"id":"W-020","route":"course/24","h1":"Was there a Renaissance?","titleMatch":false,"passageTestAfterHeadingSubstitution":"pass","wrongCategory":false}

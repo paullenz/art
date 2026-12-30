@@ -2,6 +2,12 @@
 
 Base 92b3df1605e809064e52a70ddd6c0f1edf4ce8ec. Reconcile frozen sample and exclusions, test syllabus and selected tasks, check Bellini and Memling sources, review Florence evidence and next eligible cases. Package 10 awaits valid results. Earlier W coverage suspended pending reconciliation.
 
+## AR29 9 · Correction to the 14:49 handover · 30 December 2026
+
+[All 100 navigation checks](audit/p9-preflight-1522.jsonl) on 92b3df1. The comparison with c0c7317 shows only documentation and audit changes. The 14:49 report overstated the rendered checks. Its Week 1 evidence showed only the shell. The W files copied map data, shifted W-013 through W-020 by four weeks and introduced four unselected IDs. W-021's Prado mirror path also differs from the map. Supersede those verdicts. Today’s fresh Chromium test-course-map.py passed all 24 assignments and 169 journeys per width at 320, 390 and 1280, including returns and synthetic saved notes. All 20 selected instructions were found at their actual routes (1–12, 17–24). Feasibility against evidence is a separate test.
+
+**Selection correction.** Keep 6646180 and 1d0387f and all source notes as diagnostics. The ledger sample is empty. Of 100 selected rows, 80 have the wrong h1. After substituting actual titles for diagnosis, B-006, B-007 and H-001–020 still fail the scoped passage test. B-013–020 are essays. All 20 connection edges matched. The 12 general W cases run in week order, with no saved ranked frame. The targeted cases share a generic risk label. Prior results lack the required overlap comparisons and second readings. No valid fresh total follows from them. The prescribed checker also compares reduced row keys to selection dictionaries containing additional keys, which rejects otherwise identical records. Preserve the old sample and IDs, log replacements separately, retain all access failures, and use a precommitted ranked frame before new verdicts. The historical register passed at 600. No change to 8 closure or to any lesson.
+
 ## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
 
 A further continuation started 15:21:00 UTC against expected head `5273e8863351580ce73d5a3d873e6b9f729cc63e`; checkpoint `6e381543db8aa2637bc505018a08c3ef1db4eea2`.
