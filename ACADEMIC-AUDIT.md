@@ -2406,3 +2406,7 @@ Weeks 9–12 were checked against the current course map. Titles, pairs, reading
 ## AR29 Package 9 · W013–W016 course-map reconciliation · 30 December 2026
 
 Weeks 13–16 were checked against the current course map. Titles, pairs, reading IDs and source targets agree, with mapped source IDs preserved and alternatives kept separate from evidence. No public course or metadata change was made. Package 9 remains partial; next exact route is W017–W020 before claim release.
+
+## AR29 Package 9 · W017–W020 course-map reconciliation · 30 December 2026
+
+Weeks 17–20 were checked against the current course map. Titles, pairs, reading IDs and source targets agree, with alternatives kept separate from evidence. The Week 20 limitation on the blocked Met plan comparison remains visible. No public course or metadata change was made. Package 9 is partial; exact restart is W021–W024, followed by Package 10 recommendation and clearance.
