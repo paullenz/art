@@ -1881,3 +1881,8 @@ A fresh selection has been generated from the frozen runtime and committed in [a
 ## Package 9 selection correction · scheduled-20261230T144940Z
 
 The frozen selection remains 100 rows with 12 general and eight targeted checks in each category. W rows are page-level assertions about what the rendered lesson asks students to do, so their predicate is recorded as `asks`, not as a historical fact. The selection commit is `6646180e35dbc920a33cd052ebe3f5c929ea3f4f`; outcomes remain unrecorded.
+
+
+## Package 9 checkpoint · biography group B-001–B-004 · scheduled-20261230T144940Z
+
+Four biography claims have been checked. B-001 is supported by the National Gallery's Cimabue record. B-002 is supported in context, with the unit-price detail retained as a specific contract check rather than generalized biography. B-003 is supported by the official Uffizi split attribution while the Getty PDF remains an access gap. B-004 is supported after splitting the Met chronology (Angelico/Cosimo) from the official San Marco building record (Michelozzo, 1437–1443); the combined Cosimo-and-Lorenzo wording remains qualified. Results: [package9-results-1508.jsonl](audit/package9-results-1508.jsonl). Next queued groups: O-001–O-004, C-001–C-004, H-001–H-004, then W-001–W-004. No runtime, image, rights, reading-count or assessment change.
