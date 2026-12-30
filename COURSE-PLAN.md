@@ -1,4 +1,15 @@
-## ACTIVE CLAIM · manual-20261230T010602Z · UTC start 2026-12-30T01:06:02.000Z
+## AR29 · Package 8 · Weeks 4–6 checkpoint · 30 December 2026 · released · manual-20261230T010602Z
+
+[Weeks 4–6 trial and access log](audit/weeks-4-6.md) · [Access JSONL](audit/weeks-4-6.jsonl) · [Week 4](https://paullenz.github.io/art/#course/4) · [Week 5](https://paullenz.github.io/art/#course/5) · [Week 6](https://paullenz.github.io/art/#course/6). Release commit to follow; source checkpoint `9e08601af946fd696483a2d36eb9ee8051470fee`.
+
+**Verified academic progress.** Three connected lessons were read in sequence. Week 4 separates photographic access from the original Champmol site; Week 5 treats gold as material and optical evidence; Week 6 makes the throne a test of visual construction while keeping chronology and installation distinct.
+
+**Evidence and access.** The Courtauld Nash PDF, Warwick Cennini extract, Uffizi records, Met Duccio record and National Gallery artist pages opened. The Smarthistory Well of Moses route remains inaccessible and is recorded as an access gap, not a dead-link or inspected source. New Week 5–6 access notes provide bounded alternatives without collapsing source distinctions.
+
+**Limits and tests.** All three routes, comparisons, set readings, tasks, notebook/export controls and next-week links passed phone and desktop checks. No image, rights, authorship or architecture changes were made; no real coursework or independent assessment was used. Package 8 remains partial and receives no Package 9 credit.
+
+**Next.** Start a fresh claim at Week 7 and continue through Week 13, preserving the Smarthistory gap and reconciling every repeated source use.
+\n## ACTIVE CLAIM · manual-20261230T010602Z · UTC start 2026-12-30T01:06:02.000Z
 
 Expected head: `5e2309e64e15cba62699ce0a92e553761e91f260`.
 Scope: AR29 Package 8 source-route and learner trials, Weeks 4–6; preserve access/evidence distinctions and test connected routes. Next handover: release this checkpoint or record exact partial IDs before taking another claim.

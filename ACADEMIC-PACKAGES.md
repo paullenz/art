@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Weeks 4–6 checkpoint · 30 December 2026 · released · manual-20261230T010602Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 4](https://paullenz.github.io/art/#course/4) · [Week 5](https://paullenz.github.io/art/#course/5) · [Week 6](https://paullenz.github.io/art/#course/6). Three connected route trials completed. Source access and evidence use are distinguished; the Week 5–6 fallback notes are now published. No Package 9 credit.
+
+**Next route:** Week 7, then Weeks 8–13. Preserve the Smarthistory Well of Moses access gap and reconcile repeated sources separately.
+
 ## AR29 · Package 8 · Weeks 2–3 checkpoint · 30 December 2026 · released · manual-20261230T005358Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 2](https://paullenz.github.io/art/#course/2) · [Week 3](https://paullenz.github.io/art/#course/3). Two connected learner trials completed with source access distinguished from evidence use. No Package 9 credit.
