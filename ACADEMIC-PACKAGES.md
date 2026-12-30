@@ -209,3 +209,8 @@ Log the baseline, pages examined, source locators, changes, unresolved questions
 ## Package 8 checkpoint · run 4756be22 · 13:51 UTC
 
 Saved source checks for Weeks 4, 11 and 15 in [audit/package8-1349.md](audit/package8-1349.md). Week 12 remains an access gap. No prose, questions, images or reading counts changed. Continue with the exact source and route checks in the checkpoint before any Package 9 selection.
+
+
+## Package 8 continuation · run 4756be22 · 13:54 UTC
+
+Checked Week 13 halo evidence and Week 20 plan/ceremony evidence. Findings are in [audit/package8-1349b.md](audit/package8-1349b.md). No runtime prose, image or reading-count changes. Continue the four queued Package 8 source groups before Package 9.
