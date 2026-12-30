@@ -107,7 +107,7 @@ foundations.lessons.push(...[
   "~7_4/8_8",
   "Open the two entries together. In Ghiberti’s relief, put a fingertip in the gap between the angel and Abraham. Is the intervention more or less powerful for requiring no physical grip? An order understood in time might be more effective than a desperate tackle. It is possible to prefer the violence of one solution and the theology of the other.",
   "@jury",
-  "Listen to the two speakers in the museum discussion. Note where they move from an account of bodily contact into an assessment of emotional complexity. Would you be willing to put that assessment in your report to the guild? Give one reason a juror might dispute it.",
+  "The summary above the museum discussion gives Ghiberti the advantage in emotional complexity. Listen to Steven Zucker on the grip at 2:48 and Beth Harris on the angel’s flight at 3:01. How far do those observations support the summary? Would you be willing to put that assessment in your report to the guild? Give one reason a juror might dispute it.",
   "If the discussion is unavailable, try the argument on a fellow juror. One angel catches an arm and the other leaves a gap. Suppose your colleague thinks the gap gives Abraham time to decide for himself. What can you point to in the bronze that would make you doubt that reading?",
   "#The men who missed the miracle",
   "Begin again at the bottom. A servant in Brunelleschi’s relief bends over a foot. Compare the angle of his back with the sweep of the animal’s neck. Then look for the border immediately beside him. How much does his body depend on the shape of the available space?",
