@@ -1,3 +1,9 @@
+## AR29 Package 9 partial · claim released · scheduled-20261230T144940Z · 30 December 2026
+
+This continuation started at 14:49:40 UTC from `69fbcabcd2375685899a5d9b85d6db5c25edc30b` and saved verified groups through `f1c94e6926c482e7d6f932dfbbef03e4ceb929fa`. B/O/C/H groups and W001–W020 are recorded in the Package 9 result files. The course-map integrity rule was followed: current `audit/course-map.jsonl` rows, not source-file lines, supplied the lesson authority; the live Week 1 route loaded; the 320/390/1280 Chromium control and 600 historical exclusions remain preserved. No public course, reading array, image, rights or assessment change.
+
+**Restart:** W021–W024, then remaining fresh-100 checks and Package 10 recommendation/clearance. The active claim is released.
+
 ## AR29 · Package 8 partial · claim released · manual-20261230T143512Z · 30 December 2026
 
 Started 14:35:12 UTC. Short manual interval before 14:45. [Corrected evidence and restart](audit/package8-1435.md) supersedes 4756be22 below. That scheduled run began at 13:49:12 and ended at 14:08:33, with [successful release deployment](https://github.com/paullenz/art/actions/runs/52766369755). Its exhaustion claim is withdrawn. The previous “1411” label is not a commit time.
