@@ -1,3 +1,9 @@
+## W candidate frame · 30 December 15:33 UTC · 00adbf27
+
+[Ranked draft](audit/p9-frame-w.json) covers all 24 writing assignments in order of draw. Take one specific demand from each task, distinct from the 1455 lab prompts. For each, test the available evidence, including the assigned reading and any alternatives, against the demand. A possible student answer must handle the stated risk. Do not score a student or infer that an exercise succeeds merely from its presence. No external evidence sought for these draft propositions. Each includes a reason for possible targeted inclusion.
+
+Run `CHROMIUM=/path/to/chromium python3 tools/check-p9-frame.py audit/p9-frame-w.json --edition /path/to/47f717a`. All 24 passed the current offline title, task, map, URL and ranking checks. The separate full map test also passed. The comparison lists cover register neighbours, diagnostic rows (1455 prefix) and controls. They are starting points for semantic review across the whole register and earlier repairs. No selections or verdicts yet. Proceed through H, C, B and O, review conflicts and freeze all five together.
+
 ## 30 December · Three misplaced references in the 1455 diagnostic selection
 
 Reread a17 → a18 → a19 in the frozen edition. Keep these outside the fresh count. The links attached by the selection cannot stand in for reading each chapter in sequence.
