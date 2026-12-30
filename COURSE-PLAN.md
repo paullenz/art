@@ -1,7 +1,8 @@
-## ACTIVE CLAIM · manual-20261230T054430Z · UTC start 2026-12-30T05:44:30Z
+## AR29 · Package 8 · Week 15 checkpoint · 30 December 2026 · released · run manual-20261230T054430Z
 
-Expected head: `5b73be04100fac23c475049b8fa6c2ed7805af2f`.
-Scope: AR29 Package 8 Week 15 plus the outstanding mobile-width checks for Weeks 7–14; verify route composition, source access/evidence and preserve exact gaps. Next handover: release or record exact partial IDs before another claim.
+[Detailed audit](audit/weeks-15.md) · [Access JSONL](audit/weeks-15.jsonl) · [Week 15](https://paullenz.github.io/art/#course/15). Static route composition and source checks completed; a stale fallback was corrected to match the actual Week 15 reading set. Direct pages and indexed previews remain separated. No Package 9 credit.
+
+**Next route:** Week 16, then reconcile Weeks 1–15 against the earlier Weeks 16–24 records. Revisit live desktop/mobile checks for Weeks 7–15 before closing Package 8.
 
 ## AR29 · Package 8 · Week 14 checkpoint · 30 December 2026 · released · run manual-20261230T044057Z
 

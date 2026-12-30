@@ -1,3 +1,13 @@
+# Package 8 · Week 15 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T054430Z
+
+[Detailed audit](audit/weeks-15.md) · [Access JSONL](audit/weeks-15.jsonl).
+
+Week 15’s route and source graph were checked. A stale Prado fallback was replaced with alternatives matching the Jan van Eyck/Ghent reading set. Direct pages, indexed previews and workshop inferences remain distinct; no preview counts as full-text inspection.
+
+**Limits.** Live desktop/mobile reruns remain open, including mobile checks for Weeks 7–14. Package 8 is not complete; Package 9 and BIG29 remain deferred. Next route is Week 16, followed by reconciliation of Weeks 1–15 against the earlier Weeks 16–24 records.
+
 # Package 8 · Week 14 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T044057Z
