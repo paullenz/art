@@ -1,3 +1,15 @@
+# Package 8 · Week 21 source-route and learner trial
+
+30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T084524Z
+
+[Detailed audit](audit/weeks-21.md) · [Week 21](https://paullenz.github.io/art/#course/21). The route and required-use checks completed, and the stale Week 21 source-commentary list was repaired from Bosch references to the matching Leonardo/Last Supper references. No Package 9 credit.
+
+**Verified academic progress.** Week 21 preserves the Leonardo/Ghirlandaio comparison, three readings, hand-mapping lab, counter-reading exercise, notes/export controls and Week 22 handoff. The Cenacolo, Royal Collection and Ognissanti records support the bounded object and process claims; Gospel sequencing remains interpretive.
+
+**Limits.** Mobile-width reruns for Weeks 7–21 remain open; some secondary routes were not used as full-text evidence. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next.** Continue at Week 22, then reconcile Weeks 1–21 against the earlier Weeks 22–24 records and finish mobile checks before closing Package 8.
+
 # Package 8 · Week 20 source-route and learner trial
 
 30 December 2026 · AR29 internal review · released checkpoint · run manual-20261230T084524Z

@@ -1,7 +1,14 @@
-## ACTIVE CLAIM · manual-20261230T084524Z · UTC start 2026-12-30T08:45:24Z
+## AR29 · Package 8 · Week 21 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 
-Expected head: `920494c2574aa806a9cc73d856e6e1c7d8384a73`.
-Scope: AR29 Package 8 Week 21 source-route and learner trial. Check the Leonardo meal comparison, preparatory-study route, each required source use, object links, notes/export controls and continuation. Preserve evidence distinctions; no Package 9 or expansion credit. Release this claim before handoff.
+[Detailed audit](audit/weeks-21.md) · [Access JSONL](audit/weeks-21.jsonl) · [Week 21](https://paullenz.github.io/art/#course/21). Route composition and required source-use checks completed; repaired the Week 21 source-commentary list so it points to the Leonardo/Last Supper references rather than Week 22’s Bosch references. No prose, image, rights, authorship or catalogue entry changed.
+
+**Verified academic progress:** “Leonardo and the interrupted meal” renders Leonardo’s Last Supper (22_100) against Ghirlandaio’s Ognissanti Last Supper (25_3), readings t21, a22 and t20, the hand-mapping lab, counter-reading exercise, notes/export controls and the Week 22 handoff. The official Cenacolo record supports the 1494–98 date, refectory location and dry-wall technique; the Royal Collection supports the compositional study and its Judas/John alternatives; the Italian Ministry of Culture confirms Ghirlandaio’s 1488 Ognissanti refectory. Interpretation of the chosen moment remains an argument, not a fact recovered from a single Gospel.
+
+**Finding repaired:** the optional “At the source” panel for Week 21 had been keyed to debd30/debb32, which belong to the Bosch/garden route. It now uses debc50/debc51, the existing Leonardo Gospel/Last Supper references used by t21. No image or rights change was needed.
+
+**Limits:** mobile-width reruns for Weeks 7–21 remain open; some secondary routes were not used as full-text evidence in this checkpoint. Package 8 remains partial; Package 9, Package 10 clearance and BIG29 remain deferred.
+
+**Next route:** Continue at Week 22, then reconcile Weeks 1–21 against the earlier Weeks 22–24 records and finish the mobile checks before closing Package 8.
 
 ## AR29 · Package 8 · Week 20 checkpoint · 30 December 2026 · released · manual-20261230T084524Z
 

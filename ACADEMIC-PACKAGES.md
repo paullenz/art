@@ -1,3 +1,9 @@
+## AR29 · Package 8 · Week 21 source checkpoint · 30 December 2026 · released · run manual-20261230T084524Z
+
+[Detailed audit](ACADEMIC-AUDIT.md) · [Week 21 audit](audit/weeks-21.md) · [Week 21](https://paullenz.github.io/art/#course/21). Route and required-use checks completed; the Week 21 source panel now points to the Leonardo references rather than the Bosch route. Access boundaries remain explicit. No Package 9 credit.
+
+**Next route:** Week 22, then reconcile Weeks 1–21 against the earlier Weeks 22–24 records. Revisit mobile checks for Weeks 7–21 before closing Package 8.
+
 ## AR29 · Package 8 · Week 20 source checkpoint · 30 December 2026 · released · run manual-20261230T084524Z
 
 [Detailed audit](ACADEMIC-AUDIT.md) · [Week 20 audit](audit/weeks-20.md) · [Week 20](https://paullenz.github.io/art/#course/20). Route and required-use checks completed; Botticelli’s object and identification claims retain their museum qualifications. No Package 9 credit.
