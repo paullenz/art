@@ -1,3 +1,7 @@
+## 15:43 UTC · Package 9 · 00adbf27
+
+B-105–108 passed both readings. A witness’s name leaves his identification open. Bening’s fees are distinct from a loan or the old entry fee. The [ledger](audit/p9-1522.json) passed with all eight B general cases, seven supported, B-102 unresolved and all five controls. Continue B-109–112 before B targeted. No new research finding or changed historical verdict.
+
 ## 30 December · 15:41 UTC · Package 9 partial · 00adbf27
 
 The [new selection](audit/p9-selection-1522.json) was committed at 19bb73ce23397b12e020f26049f6057c4d2af7df before opening its sources. [Design and replay](audit/p9-design-1522.md). 138 draft cases across five frames, three exclusions and 35 reserves. All 100 selected, 12 G and eight T per category. Same assistant on both readings. [Ledger](audit/p9-1522.json) B-101–104, three supported, B-102 unresolved. Other bands unexamined. Five controls, 600 exclusions and four outcome rows passed. Next B-105 Cavallinus, B-106 Simone, B-107 Van Orley, B-108 Bening. Keep older 1455 results diagnostic. A separate check is due on the attributed duration of the Arezzo commission. The [catalogue](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900222559) indexed text gives two or three years. Treccani traces work into January 1324. Preserve both attributions pending documentary comparison. No page changed.
