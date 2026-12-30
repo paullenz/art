@@ -2394,3 +2394,7 @@ Four historical claims have been checked. H-001 is supported by Smarthistory and
 ## AR29 Package 9 · W001–W004 course-map reconciliation · 30 December 2026
 
 The four rows in [package9-results-1538.jsonl](audit/package9-results-1538.jsonl) were checked against the current `audit/course-map.jsonl`, not source-file line numbers. Each row agrees on rendered title, pair, reading IDs, source targets and alternatives. Week 1’s live route loaded in the browser; the existing multi-width Chromium control (320/390/1280) and all 600 historical exclusions remain the regression control. No lesson, reading, image, rights or assessment data changed. Continue with W005–W008 or another independent group before releasing the Package 9 claim.
+
+## AR29 Package 9 · W005–W008 course-map reconciliation · 30 December 2026
+
+The current running-syllabus rows for Weeks 5–8 were checked against `audit/course-map.jsonl`. Titles, pairs, reading IDs and source-target arrays agree; Week 7 retains `s7`, and Week 8 retains separate `p1` and `t7-ref-3` targets. Optional alternatives were not counted as evidence. No public course, image, rights, reading-array or assessment data changed. Continue with W009–W012 or another independent group before releasing the Package 9 claim.
