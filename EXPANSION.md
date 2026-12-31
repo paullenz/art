@@ -40,7 +40,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E09d–e complete · manual claim released.** [The sculptors’ Italy](https://paullenz.github.io/art/#stoneitaly) · [The king and his sculptors](https://paullenz.github.io/art/#stonearagon) · [Results](audit/e09d.md). Twelve artists, forty views, twenty-five comparison routes and 12,283 reading words.
 
-**Next manual work · E09f–g.** Investigate northern workshops before Dürer. Start with the [breadth plan](audit/breadth.md). Test names and variants against the current release. Aim for two connected groups of six where evidence and rights permit. Give priority to artists missing from the site. Check later assemblies and the names attached to workshop production. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+**E09f–g complete · manual claim released.** [When the wings open](https://paullenz.github.io/art/#northwings) · [The weight of a carving](https://paullenz.github.io/art/#northcarving) · [Results](audit/e09f.md). Twelve artists, forty views, thirty-five comparison routes and 12,278 new reading words.
+
+**Next manual work · E09h–i.** Look at the gaps in France from Tours and Moulins to the royal building workshops. Start with the [breadth plan](audit/breadth.md). Check candidates against the loaded catalogue, then investigate patrons, objects, workshop roles and rights. Aim for two linked groups of six where evidence permits. Give priority to artists missing from the site. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

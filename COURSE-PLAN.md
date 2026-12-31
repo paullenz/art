@@ -1,3 +1,9 @@
+## E09f–g complete · manual claim released · 31 December 2026
+
+[When the wings open](https://paullenz.github.io/art/#northwings) · [The weight of a carving](https://paullenz.github.io/art/#northcarving) · [Evidence and checks](audit/e09f.md) · [Next work](EXPANSION.md)
+
+Twelve new profiles, forty views and 12,278 reading words bring the period to 186 profiles, 662 views and 568,669 reading words. Thirty-four profiles have timeline positions before 1400. Scheduled runs and formal course production remain paused.
+
 ## E09d–e complete · manual claim released · 31 December 2026
 
 [The sculptors’ Italy](https://paullenz.github.io/art/#stoneitaly) · [The king and his sculptors](https://paullenz.github.io/art/#stonearagon) · [Evidence and checks](audit/e09d.md) · [Next work](EXPANSION.md)

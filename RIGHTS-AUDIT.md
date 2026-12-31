@@ -381,3 +381,8 @@ Eight Met public-domain object records with CC0 images and five public-domain Ge
 ## E09d–e · 31 December 2026
 
 Forty local views. The [object register](research/e09d/objects.json) supplies the source, credit, licence, file checksums and dimensions for each view. See [gallery ledger](rights/gallery.tsv) for reuse terms. The five cropped views retain derivative notices. For the Siena baptism comparison 8_9 remains at Bluffton University. No new external-only plates. A licence covers the photograph independently of the proposed maker of a sculpture.
+
+
+## E09f–g · 31 December 2026
+
+Forty local images, all resized. The [object register](research/e09f/objects.json) supplies per-file credits, source links, dimensions and checksums. See [gallery ledger](rights/gallery.tsv) for reuse terms. Twenty public domain reproductions, three CC0 and seventeen attributed Creative Commons images. The Austrian CC BY-SA 3.0 licence applies to the Frauenstein photograph. The Strasbourg bust uses the photographer’s CC BY-SA 4.0 option. No image of a sculpture relies on a flat artwork reproduction claim.

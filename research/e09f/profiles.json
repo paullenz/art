@@ -1,0 +1,706 @@
+{
+  "241": {
+    "name": "Master Bertram",
+    "aliases": "Master Bertram Meister Bertram Bertram of Minden Grabower Altar Petri Grabow",
+    "life": "c. 1345–before 1415",
+    "city": "Hamburg",
+    "region": "Northern Europe",
+    "year": 1380,
+    "topics": [
+      "t0",
+      "t1"
+    ],
+    "relation": [
+      "The first animals",
+      "How many species can a small patch of ground accommodate?",
+      "43_1",
+      "241_3"
+    ],
+    "events": [
+      [
+        "1367",
+        "Appears in Hamburg’s civic accounts."
+      ],
+      [
+        "1379",
+        "Date on the back of the shrine at St Peter’s."
+      ],
+      [
+        "1390",
+        "Draws up a will before a proposed trip to Rome."
+      ],
+      [
+        "1410",
+        "A second will and a senior position among his fellow craftsmen."
+      ]
+    ],
+    "opening": [
+      "The history of the world begins in the first of twenty-four pictures.",
+      "The first man has yet to arrive.",
+      "The fish are already in danger of running out of water."
+    ],
+    "refs": {
+      "12.2": [
+        "Neue Deutsche Biographie · Hamburg accounts and wills",
+        "https://www.deutsche-biographie.de/downloadPDF?url=sfz4181.pdf#page=1"
+      ],
+      "12.0": [
+        "Kirchenaltäre · Bertram of Minden",
+        "https://altar.sh-kunst.de/kuenstler/bertram-von-minden/"
+      ],
+      "36.0": [
+        "Hamburger Kunsthalle · St Peter’s panels",
+        "https://hamburger-kunsthalle.de/en/old-masters"
+      ]
+    }
+  },
+  "242": {
+    "name": "Master Francke",
+    "aliases": "Master Francke Meister Francke Master Franke Thomasaltar Englandfahrer",
+    "life": "Active early 15th century",
+    "city": "Hamburg",
+    "region": "Northern Europe",
+    "year": 1426,
+    "topics": [
+      "t8",
+      "t0"
+    ],
+    "relation": [
+      "Night duty",
+      "Find the first person to notice that the light has changed.",
+      "82_1",
+      "242_1"
+    ],
+    "events": [
+      [
+        "1424",
+        "Merchants trading with England order a painted altar."
+      ],
+      [
+        "1420s",
+        "Work on the surviving Hamburg scenes."
+      ],
+      [
+        "1429",
+        "A commission at Reval raises questions of identity."
+      ]
+    ],
+    "opening": [
+      "English business in Hamburg had an ecclesiastical address.",
+      "The address was a chapel in a Dominican church.",
+      "The archbishop responsible for identifying it had been dead for more than two hundred years."
+    ],
+    "refs": {
+      "1.3": [
+        "Neue Deutsche Biographie · The 1424 entry and its interpretation",
+        "https://www.deutsche-biographie.de/downloadPDF?url=sfz60126.pdf#page=1"
+      ],
+      "19.0": [
+        "Hamburger Kunsthalle · Old Masters",
+        "https://alt.hamburger-kunsthalle.de/de/alte-meister"
+      ]
+    }
+  },
+  "243": {
+    "name": "Conrad von Soest",
+    "aliases": "Conrad von Soest Konrad von Soest Conrad of Soest",
+    "life": "c. 1370–after 1425",
+    "city": "Dortmund and Bad Wildungen",
+    "region": "Northern Europe",
+    "year": 1403,
+    "topics": [
+      "t8",
+      "t1"
+    ],
+    "relation": [
+      "Close to the child",
+      "How much space does each mother share with her baby?",
+      "1_3",
+      "243_2"
+    ],
+    "events": [
+      [
+        "1394",
+        "Marries Gertrud von Münster in Dortmund."
+      ],
+      [
+        "1403",
+        "Date recorded at Wildungen."
+      ],
+      [
+        "c.",
+        "1420 Marian altarpiece in Dortmund."
+      ],
+      [
+        "1721",
+        "The Dortmund panels are cut to fit a new setting."
+      ]
+    ],
+    "opening": [
+      "A signature can be hidden in a book.",
+      "A date can survive in somebody’s transcription.",
+      "Both have proved unexpectedly good ways of getting information through several centuries of alterations to churches."
+    ],
+    "refs": {
+      "2.4": [
+        "Neue Deutsche Biographie · Conrad and Dortmund",
+        "https://www.deutsche-biographie.de/downloadPDF?url=sfz44466.pdf#page=1"
+      ],
+      "24.1": [
+        "Dehio · What survives in Dortmund",
+        "https://de.dehio.org/ausstattungsobjekt/dortmund-ev-marienkirche-holzfigur-der-thronenden-madonna"
+      ],
+      "2.9": [
+        "Dehio · Wildungen and the inscription",
+        "https://de.dehio.org/ausstattungsobjekt/niederwildungen-ev-stadtkirche-epitaphe"
+      ]
+    }
+  },
+  "244": {
+    "name": "Stefan Lochner",
+    "aliases": "Stefan Lochner Stephan Lochner",
+    "life": "c. 1400/10–1451",
+    "city": "Cologne",
+    "region": "Northern Europe",
+    "year": 1442,
+    "topics": [
+      "t8",
+      "t1"
+    ],
+    "relation": [
+      "Clothes for an audience",
+      "Which of the visitors gets the best light on his gold?",
+      "51_1",
+      "244_2"
+    ],
+    "events": [
+      [
+        "c.",
+        "1435 Last Judgement."
+      ],
+      [
+        "c.",
+        "1442 Altarpiece for the council chapel."
+      ],
+      [
+        "1451",
+        "Death in Cologne."
+      ],
+      [
+        "1810",
+        "The civic altarpiece moves to the cathedral."
+      ]
+    ],
+    "opening": [
+      "A council chamber, a garden and the gates of hell may seem an improbable itinerary for a short visit to Cologne.",
+      "One painter supplies all three connections.",
+      "A second painter has left us a tantalising entry in his travelling expenses."
+    ],
+    "refs": {
+      "31.3": [
+        "Wallraf · The painter and the identification",
+        "https://www.wallraf.museum/en/collections/middle-ages/masterpieces/stefan-lochner-madonna-of-the-rose-bower/the-artist/"
+      ],
+      "32.0": [
+        "Cologne Cathedral · The council chapel and its shutters",
+        "https://www.koelner-dom.de/kunstwerke/altar-der-stadtpatrone"
+      ],
+      "20.0": [
+        "Deutsche Biographie · Early arguments over Master Stefan",
+        "https://www.deutsche-biographie.de/pnd118728679.html"
+      ],
+      "3.0": [
+        "Wallraf · The Madonna and reproduction",
+        "https://www.wallraf.museum/en/collections/middle-ages/masterpieces/stefan-lochner-madonna-of-the-rose-bower/the-highlight/?l=0"
+      ],
+      "31.1": [
+        "Wallraf · Dürer’s payments, the houses and the Last Judgement",
+        "https://www.wallraf.museum/raum-6/"
+      ]
+    }
+  },
+  "245": {
+    "name": "Konrad Witz",
+    "aliases": "Konrad Witz Conrad Witz Heilsspiegelaltar La Pêche miraculeuse",
+    "life": "c. 1400–mid-1440s",
+    "city": "Basel and Geneva",
+    "region": "Northern Europe",
+    "year": 1444,
+    "topics": [
+      "t8",
+      "t11"
+    ],
+    "relation": [
+      "A dispute about water",
+      "How do you recognise Peter when he is making difficulties for Christ?",
+      "140_3",
+      "245_1"
+    ],
+    "events": [
+      [
+        "1434",
+        "Joins the painters’ guild in Basel."
+      ],
+      [
+        "1435",
+        "Acquires citizenship."
+      ],
+      [
+        "1441–42",
+        "Paid for paintings at the granary."
+      ],
+      [
+        "1444",
+        "Signed work for Geneva Cathedral."
+      ]
+    ],
+    "opening": [
+      "This miracle has a local address.",
+      "It is possible to recognise the country behind the fishing boat.",
+      "The difficulty lies in working out which miracle we are watching."
+    ],
+    "refs": {
+      "23.0": [
+        "Deutsche Biographie · Witz in Basel",
+        "https://www.deutsche-biographie.de/gnd118769677.html?language=en"
+      ],
+      "4.2": [
+        "Musée d’art et d’histoire · Geneva panel guide",
+        "https://institutions.ville-geneve.ch/fileadmin/user_upload/mah/2013/Publics/Scolaire-enseignants/Documents-PDF/Dossier_pedagogique_Geneve_au_Moyen_Age_01.pdf#page=16"
+      ],
+      "15.1": [
+        "Kunstmuseum Basel · Reuniting the panels",
+        "https://kunstmuseumbasel.ch/fr/file/2031/4577596a/KMB_JB11.pdf#page=13"
+      ],
+      "37.0": [
+        "Kunstmuseum Basel · Conservation register, nos. 641 and 642",
+        "https://kunstmuseumbasel.ch/de/file/2032/8b3fd163/KMB_JB10.pdf#page=34"
+      ],
+      "47.0": [
+        "Berlin · The Queen of Sheba",
+        "https://search.smb.museum/object/obj-863503"
+      ]
+    }
+  },
+  "246": {
+    "name": "Michael Pacher",
+    "aliases": "Michael Pacher",
+    "life": "Died 1498",
+    "city": "Bruneck, St Wolfgang and Salzburg",
+    "region": "Northern Europe",
+    "year": 1481,
+    "topics": [
+      "t0",
+      "t11"
+    ],
+    "relation": [
+      "Scholars at work",
+      "How much privacy does a learned man need to read a book?",
+      "43_13",
+      "246_3"
+    ],
+    "events": [
+      [
+        "1467",
+        "Documented in Bruneck."
+      ],
+      [
+        "1471",
+        "Contracts for Gries and St Wolfgang."
+      ],
+      [
+        "c.",
+        "1481 Completion at St Wolfgang."
+      ],
+      [
+        "1498",
+        "Dies in Salzburg."
+      ]
+    ],
+    "opening": [
+      "The middle of this altarpiece is full of holes.",
+      "A great deal of skill has gone into making them.",
+      "You can alter their appearance by walking past."
+    ],
+    "refs": {
+      "5.9": [
+        "Neue Deutsche Biographie · Pacher’s commissions",
+        "https://www.deutsche-biographie.de/sfz74418.html"
+      ],
+      "5.3": [
+        "Ars Electronica · The price and the shrine",
+        "https://ars.electronica.art/aeblog/de/2015/12/07/der-pacher-altar-als-gigapixel-im-deep-space-8k/"
+      ],
+      "25.1": [
+        "Alte Pinakothek · Augustine and the devil",
+        "https://www.sammlung.pinakothek.de/de/artwork/Qlx2Qo94Xq"
+      ],
+      "16.0": [
+        "Alte Pinakothek · The painted shrine",
+        "https://www.sammlung.pinakothek.de/de/artwork/wE4KX6rxZ5"
+      ]
+    }
+  },
+  "247": {
+    "name": "Niclaus Gerhaert",
+    "aliases": "Niclaus Gerhaert Nicolaus Gerhaert Nikolaus Gerhaert Niclas Gerhaert Niclaus of Leiden",
+    "life": "Documented 1462–73",
+    "city": "Trier, Strasbourg and Austria",
+    "region": "Northern Europe",
+    "year": 1464,
+    "topics": [
+      "t0",
+      "t12"
+    ],
+    "relation": [
+      "Fingers and flesh",
+      "What can you tell about the weight of a child from the adult’s fingertips?",
+      "234_2",
+      "247_3"
+    ],
+    "events": [
+      [
+        "1462",
+        "Recorded at Trier."
+      ],
+      [
+        "1464",
+        "Agreement concerning upkeep of the chancery portal."
+      ],
+      [
+        "1467",
+        "Date on the Baden-Baden cross."
+      ],
+      [
+        "c.",
+        "1473 Probable death in Wiener Neustadt."
+      ]
+    ],
+    "opening": [
+      "Strasbourg secured a remarkable undertaking from a man who was already attracting imperial attention.",
+      "If bad weather damaged the portal, the sculptor would repair it.",
+      "The city would have twenty years to find out how good the carving was."
+    ],
+    "refs": {
+      "6.4": [
+        "Fédération des Sociétés d’Histoire d’Alsace · Gerhaert in the archives",
+        "https://www.alsace-histoire.org/netdba/gerhaert-von-leiden-nicolaus/"
+      ],
+      "6.1": [
+        "Strasbourg museums · The leaning man",
+        "https://collections.musees.strasbourg.eu/fr/document/buste-d-homme-accoude/5ee338d9461cda28a3ab327f"
+      ],
+      "17.0": [
+        "Metropolitan Museum · The boxwood Virgin",
+        "https://www.metmuseum.org/art/collection/search/466287"
+      ],
+      "45.0": [
+        "Dehio · The cemetery cross",
+        "https://de.dehio.org/ausstattungsobjekt/baden-baden-kath-pfarrkirche-st-petrus-und-paulus-maria-mit-kind?facet%5Bobject_types_browsable%5D%5Bindex%5D=G&filter%5Bcontent_type%5D%5B0%5D=Ausstattungsobjekt&filter%5Bcontent_type%5D%5B1%5D=Ortsgeschichte&filter%5Blocations%5D%5B0%5D=BADEN-BADEN&filter%5Bvolume%5D%5B0%5D=Hamburg%2C+Schleswig-Holstein&filter%5Bvolume%5D%5B1%5D=Sachsen-Anhalt+II.+Regierungsbezirke+Dessau+und+Halle&filter%5Bvolume%5D%5B2%5D=Sachsen+I.+Regierungsbezirk+Dresden&filter%5Bvolume%5D%5B3%5D=Baden-W%C3%BCrttemberg+I.+Die+Regierungsbezirke+Stuttgart+und+Karlsruhe&position=0&widget%5Bobject_types_browsable_facet%5D%5Bshow%5D=1&widget%5Bpersons_browsable_facet%5D%5Bshow%5D=1"
+      ]
+    }
+  },
+  "248": {
+    "name": "Hans Multscher",
+    "aliases": "Hans Multscher Multscher",
+    "life": "c. 1400–1467",
+    "city": "Ulm and Sterzing",
+    "region": "Northern Europe",
+    "year": 1437,
+    "topics": [
+      "t0",
+      "t8"
+    ],
+    "relation": [
+      "An awkward awakening",
+      "What has the painter done with the weight of each sleeping head?",
+      "14_1",
+      "248_1"
+    ],
+    "events": [
+      [
+        "1427",
+        "Citizenship and marriage in Ulm."
+      ],
+      [
+        "1429",
+        "Man of Sorrows for the minster."
+      ],
+      [
+        "1437",
+        "Painted wings known by the name Wurzach."
+      ],
+      [
+        "1456–59",
+        "Sterzing commission."
+      ]
+    ],
+    "opening": [
+      "A signature would normally be a very welcome piece of evidence.",
+      "At Wurzach there are two.",
+      "The trade of the man who supplied them has caused some difficulty."
+    ],
+    "refs": {
+      "13.0": [
+        "Deutsche Biographie · Multscher in Ulm",
+        "https://www.deutsche-biographie.de/gnd118735195.html"
+      ],
+      "28.0": [
+        "Gemäldegalerie Berlin · Wurzach, the signatures and the Resurrection",
+        "https://search.smb.museum/en/object/obj-871661"
+      ],
+      "44.0": [
+        "Dehio · Ulm Minster and the original figure",
+        "https://de.dehio.org/ausstattungsobjekt/ulm-muenster-unserer-lieben-frau-ev-stadtpfarrkirche-passionsszenen?facet%5Bobject_types_browsable%5D%5Bindex%5D=E&filter%5Bcontent_type%5D%5B0%5D=Ausstattungsobjekt&filter%5Bvolume%5D%5B0%5D=Baden-W%C3%BCrttemberg+II.+Die+Regierungsbezirke+Freiburg+und+T%C3%BCbingen&filter%5Bvolume%5D%5B1%5D=Hessen+I%3A+Regierungsbezirke+Gie%C3%9Fen+und+Kassel&position=0&widget%5Bobject_types_browsable_facet%5D%5Bshow%5D=1&widget%5Bpersons_browsable_facet%5D%5Bshow%5D=1"
+      ],
+      "41.0": [
+        "Sterzing · The painted wings",
+        "https://www.sterzing.com/media/a8362783-6e19-41d8-a862-90d3bf8e5409/kulturfuehrer-deutsch-2023.pdf#page=15"
+      ]
+    }
+  },
+  "249": {
+    "name": "Michel Erhart",
+    "aliases": "Michel Erhart Michael Erhart",
+    "life": "Documented from 1469 to 1522",
+    "city": "Ulm and Blaubeuren",
+    "region": "Northern Europe",
+    "year": 1494,
+    "topics": [
+      "t0",
+      "t12"
+    ],
+    "relation": [
+      "A room in a church",
+      "Where does a carved canopy stop and the surrounding building begin?",
+      "229_4",
+      "249_1"
+    ],
+    "events": [
+      [
+        "1469",
+        "Appears in the Ulm tax records."
+      ],
+      [
+        "1474",
+        "Commission with Jörg Syrlin the Elder."
+      ],
+      [
+        "1485",
+        "Ulrich Fugger orders an altar."
+      ],
+      [
+        "c.",
+        "1494 Shrine figures at Blaubeuren associated with the workshop."
+      ]
+    ],
+    "opening": [
+      "The biggest job in a man’s career can disappear.",
+      "The smaller jobs then have to explain a great deal.",
+      "In Ulm the gaps include most of a high altar."
+    ],
+    "refs": {
+      "34.0": [
+        "Neue Deutsche Biographie · Michel Erhart",
+        "https://www.deutsche-biographie.de/downloadPDF?url=sfz31642.pdf#page=1"
+      ],
+      "26.0": [
+        "Bode-Museum · Ravensburg and Friedrich Schramm",
+        "https://search.smb.museum/object/obj-864094"
+      ],
+      "8.0": [
+        "National Gallery of Art · Late Gothic sculpture and the Ulm workshops",
+        "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/publications/pdfs/tilman-riemenchneider.pdf#page=58"
+      ],
+      "27.2": [
+        "Blaubeuren · The monastery",
+        "https://www.blaubeuren.de/Kloster"
+      ]
+    }
+  },
+  "250": {
+    "name": "Gregor Erhart",
+    "aliases": "Gregor Erhart",
+    "life": "c. 1470–1540",
+    "city": "Ulm and Augsburg",
+    "region": "Northern Europe",
+    "year": 1515,
+    "topics": [
+      "t0",
+      "t12"
+    ],
+    "relation": [
+      "Finding the penitent",
+      "How far from the earth is the Magdalene in each account of her retreat?",
+      "42_11",
+      "250_1"
+    ],
+    "events": [
+      [
+        "1494",
+        "Citizen of Augsburg."
+      ],
+      [
+        "1502",
+        "Kaisheim orders an altar from three craftsmen."
+      ],
+      [
+        "c.",
+        "1515–20 Date assigned to the Louvre Magdalene."
+      ],
+      [
+        "1540",
+        "Dies in Augsburg."
+      ]
+    ],
+    "opening": [
+      "A woman once supported by flying angels has acquired a piece of solid ground.",
+      "The change involved a little surgery.",
+      "There is a clue at the front of each foot."
+    ],
+    "refs": {
+      "9.0": [
+        "Louvre · Construction, colour and provenance",
+        "https://collections.louvre.fr/ark%3A/53355/cl010093565"
+      ],
+      "14.0": [
+        "Neue Deutsche Biographie · Augsburg workshops",
+        "https://www.deutsche-biographie.de/sfz31641.html"
+      ],
+      "39.0": [
+        "Diocese of Linz · The Frauenstein tradition",
+        "https://www.dioezese-linz.at/dl/KpMkJKJkMMkMJqx4KJK/Die_Geschichte_der_Schutzmantelmadonna_pdf#page=16"
+      ],
+      "8.0": [
+        "National Gallery of Art · Late Gothic sculpture and the Ulm workshops",
+        "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/publications/pdfs/tilman-riemenchneider.pdf#page=58"
+      ],
+      "51.0": [
+        "Metropolitan Museum Journal · Magdalene legend, note 16",
+        "https://resources.metmuseum.org/resources/metpublications/pdf/A_Neo_Renaissance_Italian_Majolica_Dish_The_Metropolitan_Museum_Journal_v_23_1988.pdf#page=6"
+      ]
+    }
+  },
+  "251": {
+    "name": "Adam Kraft",
+    "aliases": "Adam Kraft Adam Krafft Sakramentshaus",
+    "life": "c. 1455/60–1508/09",
+    "city": "Nuremberg",
+    "region": "Northern Europe",
+    "year": 1496,
+    "topics": [
+      "t0",
+      "t12"
+    ],
+    "relation": [
+      "The thickness of a crowd",
+      "How many layers of people can you count behind the first head?",
+      "232_3",
+      "251_5"
+    ],
+    "events": [
+      [
+        "1490–92",
+        "Memorial at St Sebald."
+      ],
+      [
+        "1493–96",
+        "Sacrament house at St Lorenz."
+      ],
+      [
+        "1509",
+        "Burial recorded in January."
+      ],
+      [
+        "1525",
+        "Nuremberg adopts the Reformation."
+      ]
+    ],
+    "opening": [
+      "One of the men responsible for this enormous building can be found underneath it.",
+      "He has two colleagues.",
+      "All three have been on duty for more than five hundred years."
+    ],
+    "refs": {
+      "38.0": [
+        "Neue Deutsche Biographie · Kraft’s career",
+        "https://www.deutsche-biographie.de/sfz44792.html"
+      ],
+      "10.0": [
+        "St Lorenz · The sacrament house",
+        "https://lorenzkirche.de/detail/sakramentshaus/"
+      ],
+      "10.3": [
+        "St Sebald · The Schreyer and Landauer memorial",
+        "https://sebalduskirche.de/schreyer-landauer-epitaph/"
+      ]
+    }
+  },
+  "252": {
+    "name": "Veit Stoss",
+    "aliases": "Veit Stoss Veit Stoß Wit Stwosz Engelsgruß Englischer Gruß",
+    "life": "c. 1447–1533",
+    "city": "Nuremberg and Bamberg",
+    "region": "Northern Europe",
+    "year": 1518,
+    "topics": [
+      "t0",
+      "t12"
+    ],
+    "relation": [
+      "News for a reader",
+      "What happens to the book when Gabriel arrives?",
+      "3_1",
+      "252_2"
+    ],
+    "events": [
+      [
+        "1496",
+        "Settles in Nuremberg again."
+      ],
+      [
+        "1503",
+        "Punished for forging a debt instrument."
+      ],
+      [
+        "1517",
+        "Work starts on the Angelic Salutation."
+      ],
+      [
+        "1518",
+        "The carving is raised into the choir."
+      ],
+      [
+        "1523",
+        "Completes an altar for his son’s Carmelite house."
+      ],
+      [
+        "1817",
+        "The Salutation falls after its return to the church."
+      ]
+    ],
+    "opening": [
+      "One way to interrupt a reader is to send an angel.",
+      "At Nuremberg the book slips from the hand of the woman reading it.",
+      "It has a long way to fall."
+    ],
+    "refs": {
+      "11.0": [
+        "Historisches Lexikon Bayerns · Anton Tucher’s commission",
+        "https://www.historisches-lexikon-bayerns.de/Lexikon/Sto%C3%9F%2C_Veit%3A_Englischer_Gru%C3%9F"
+      ],
+      "18.0": [
+        "St Lorenz · The fall and restoration",
+        "https://lorenzkirche.de/detail/engelsgruss/"
+      ],
+      "11.1": [
+        "Tucher Kulturstiftung · Weight and suspension",
+        "https://www.tucher-kulturstiftung.de/der-englische-gruss-1517-1518-von-anton-ii-tucher-und-veit-stoss/"
+      ],
+      "29.0": [
+        "Bamberg Cathedral · The Carmelite altarpiece",
+        "https://bamberger-dom.de/kirchenraum/querschiffe/Veit-Stoss-Altar/"
+      ]
+    }
+  }
+}

@@ -1722,6 +1722,154 @@
         "240_2",
         "240_3"
       ]
+    },
+    {
+      "id": "a241",
+      "name": "Master Bertram",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "241_1",
+        "241_2",
+        "241_3"
+      ]
+    },
+    {
+      "id": "a242",
+      "name": "Master Francke",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "242_1",
+        "242_2",
+        "242_3",
+        "242_4"
+      ]
+    },
+    {
+      "id": "a243",
+      "name": "Conrad von Soest",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "243_1",
+        "243_2",
+        "243_3"
+      ]
+    },
+    {
+      "id": "a244",
+      "name": "Stefan Lochner",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "244_1",
+        "244_2",
+        "244_3"
+      ]
+    },
+    {
+      "id": "a245",
+      "name": "Konrad Witz",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "245_1",
+        "245_2",
+        "245_3"
+      ]
+    },
+    {
+      "id": "a246",
+      "name": "Michael Pacher",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "246_1",
+        "246_2",
+        "246_3"
+      ]
+    },
+    {
+      "id": "a247",
+      "name": "Niclaus Gerhaert",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "247_1",
+        "247_2",
+        "247_3"
+      ]
+    },
+    {
+      "id": "a248",
+      "name": "Hans Multscher",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "248_1",
+        "248_2",
+        "248_3"
+      ]
+    },
+    {
+      "id": "a249",
+      "name": "Michel Erhart",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "249_1",
+        "249_2",
+        "249_3",
+        "249_4"
+      ]
+    },
+    {
+      "id": "a250",
+      "name": "Gregor Erhart",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "250_1",
+        "250_2",
+        "250_3"
+      ]
+    },
+    {
+      "id": "a251",
+      "name": "Adam Kraft",
+      "views": 5,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "251_1",
+        "251_2",
+        "251_3",
+        "251_4",
+        "251_5"
+      ]
+    },
+    {
+      "id": "a252",
+      "name": "Veit Stoss",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "252_1",
+        "252_2",
+        "252_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -2087,6 +2235,63 @@
     ],
     "Pere Oller": [
       "a239",
+      "catalogue",
+      "records"
+    ],
+    "Master Bertram": [
+      "catalogue"
+    ],
+    "Master Francke": [
+      "catalogue",
+      "records"
+    ],
+    "Conrad von Soest": [
+      "catalogue",
+      "records"
+    ],
+    "Stefan Lochner": [
+      "a244",
+      "catalogue",
+      "records"
+    ],
+    "Konrad Witz": [
+      "a245",
+      "catalogue",
+      "records"
+    ],
+    "Michael Pacher": [
+      "a246",
+      "catalogue",
+      "records"
+    ],
+    "Niclaus Gerhaert": [
+      "a247",
+      "catalogue",
+      "records"
+    ],
+    "Hans Multscher": [
+      "a248",
+      "catalogue",
+      "records"
+    ],
+    "Michel Erhart": [
+      "a249",
+      "catalogue",
+      "records"
+    ],
+    "Gregor Erhart": [
+      "a250",
+      "catalogue",
+      "records"
+    ],
+    "Adam Kraft": [
+      "a251",
+      "catalogue",
+      "records"
+    ],
+    "Veit Stoss": [
+      "a251",
+      "a252",
       "catalogue",
       "records"
     ]

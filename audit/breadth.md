@@ -1,6 +1,6 @@
 # Breadth before further expansion of individual profiles
 
-31 December 2026 · Updated after E09d–e · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
+31 December 2026 · Updated after E09f–g · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
 
 ## Editorial decision
 
@@ -14,11 +14,11 @@ Use the larger manual session to research several people together. Give a new ar
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.
 2. **Mentioned without a profile.** Patinir appears in the northern material, Aertsen in the Hemessen chapter, Bassano in the El Greco chapter and Catena in the Venetian material. Use these references to connect the eventual profile. A name in an attribution dispute carries no presumption of authorship. The Jacopo Palma match in 30_16 concerns Palma Giovane, a different person from Palma Vecchio.
-3. **Profile without a period guided work.** Seventy-four of 174 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c and twelve in E09d–e. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
+3. **Profile without a period guided work.** Eighty-six of 186 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e and twelve in E09f–g. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
 
 ## Research queue
 
-Start with E09f–g. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
+Start with E09h–i. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
 
 | Group | First investigations | What the new work can change |
 |---|---|---|
@@ -33,8 +33,10 @@ Start with E09f–g. The [Learning to See decision](../FOUNDATION-YEAR.md) pause
 | E09c · [Complete](e09c.md) | Tuscany and Catalonia. Test the names in the expansion register against the loaded catalogue. | Check older paint, dated inscriptions, workshop records and the limits of individual attribution. |
 | E09d · [Complete](e09d.md) | Six Italian sculptors from Arnolfo to Nino Pisano. | How do a tomb and a door direct the visitor’s attention? |
 | E09e · [Complete](e09d.md) | Six sculptors and builders working for the Crown of Aragon and its cities. | Who received the payment for the carving? |
-| E09f · Northern altarpieces | Investigate Master Bertram, Master Francke, Conrad von Soest, Stefan Lochner, Konrad Witz and Michael Pacher. | What did the congregation see with the shutters closed? |
-| E09g · Carving and commissions | Investigate Niclaus Gerhaert, Hans Multscher, Michael and Gregor Erhart, Adam Kraft and the Nuremberg work of Veit Stoss. | Where does the contract leave room for another hand? |
+| E09f · [Complete](e09f.md) | Master Bertram, Master Francke, Conrad von Soest, Stefan Lochner, Konrad Witz and Michael Pacher. | What did the congregation see with the shutters closed? |
+| E09g · [Complete](e09f.md) | Niclaus Gerhaert, Hans Multscher, Michel and Gregor Erhart, Adam Kraft and the Nuremberg work of Veit Stoss. | Where does the contract leave room for another hand? |
+| E09h · Books, panels and portraits in France | Test Jean Bourdichon, Jean Hey, Jean Colombe, Antoine Caron, Jean Perréal and Corneille de Lyon. | When can a portrait be connected to a name in the accounts? |
+| E09i · Building workshops in France | Test Michel Colombe, Ligier Richier, Germain Pilon, Pierre Lescot, Philibert de l’Orme and Jean Bullant. | Who supplied the design, who cut the stone and what survives of the setting? |
 
 ## Deferred standalone readings
 
@@ -45,7 +47,7 @@ Keep the ten pre-E04a gaps visible without scheduling them ahead of new artists.
 - Sculpture · Nicola Pisano 79_1–2 and Giovanni Pisano 80_1.
 - Textiles · Pieter van Aelst workshop 127_1–2 and Pannemaker 128_1–2.
 
-E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c and E09d–e also introduce profiles a177–a240 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
+E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e and E09f–g also introduce profiles a177–a252 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
 
 ## Check after each publication
 
