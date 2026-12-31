@@ -7,13 +7,16 @@ const ReaderNav=(()=>{
       pictures:[
         ['5_9','A wall goes missing',
           'Follow the white upright between the bed and the women coming in from the right. It reaches the arch like part of a frame. Look down at the floor, though, and the women seem quite able to walk round it.',
-          'Pietro Lorenzetti has given us a view rather like the one you get when you open the front of a dolls’ house. We can see the birth of Mary in the bedroom and the men waiting outside it. Nobody in the house enjoys quite that freedom.'],
+          'Pietro Lorenzetti has given us a view rather like the one you get when you open the front of a dolls’ house. We can see the birth of Mary in the bedroom and the men waiting outside it. Nobody in the house enjoys quite that freedom.',
+          'Notice the tiled floor in the waiting room on the left. Cover the bedroom for a moment. From the way the seated men fit between the walls, how big would you expect the adjoining room to be? Now uncover it and see how much of the house the bed alone occupies.'],
         ['10_7','The ceiling gives you a place to stand',
           'Look up into the barrel of the vault. The square recesses get smaller as they go back. Trace the long edges of the rows towards one another and carry them on down past the cross.',
-          'They converge low down, near the ledge where the two people kneel. That is roughly the height of your eyes if you stand in the church where Masaccio painted this fresco. The higher the ceiling seems to soar, the more precisely the painter has placed you on the floor.'],
+          'They converge low down, near the ledge where the two people kneel. That is roughly the height of your eyes if you stand in the church where Masaccio painted this fresco. The higher the ceiling seems to soar, the more precisely the painter has placed you on the floor.',
+          'Here is a small experiment you can do in a real room. Stand up, look at the join between the ceiling and a side wall, then sit down without taking your eyes off it. Watch the angle change. Masaccio had to choose which of those two views his visitors would get.'],
         ['12_1','The room continues behind you',
           'The floorboards lead straight to the back wall. There, between the two heads, a small round mirror offers a view in the opposite direction.',
-          'In the glass you can see the backs of the couple and, further away, two figures at a doorway. Try stepping backwards in your imagination. You might bump into somebody.']
+          'In the glass you can see the backs of the couple and, further away, two figures at a doorway. Try stepping backwards in your imagination. You might bump into somebody.',
+          'Try to draw a plan of the room with the window on the left and the bed on the right. The near wall is the hard part. The mirror gives you evidence for a door, but a curved surface is a treacherous instrument for measuring the width of a room.']
       ],
       conclusion:'Lorenzetti gives you the freedom to look into two rooms at once. Masaccio finds you a particular spot in the church. Van Eyck goes a step further and gives you company there.'
     },
@@ -23,13 +26,16 @@ const ReaderNav=(()=>{
       pictures:[
         ['0_1','Gold lines trace a bend',
           'Start below the child. Fine gold strokes spread out across the blue robe, turn a corner and run down towards Mary’s feet. Follow the change of direction and you can feel where a thigh ends and a shin begins.',
-          'Now look underneath the seat. Four men fit into the arches below. Cimabue has made the throne big enough to be a building, yet a few thin strokes tell us how a person sits on it.'],
+          'Now look underneath the seat. Four men fit into the arches below. Cimabue has made the throne big enough to be a building, yet a few thin strokes tell us how a person sits on it.',
+          'Now follow a line on the robe until it meets a hand. A moment ago the gold was helping you to read a body beneath cloth. Beside the hand it brings the pattern of the surface into sharp focus. How readily can you hold both impressions together?'],
         ['1_6','A foot needs somewhere to rest',
           'Duccio turns the throne so that we can see along one side. Find the little platform beneath Mary’s shoes and follow its edge back towards the seat.',
-          'Try putting your own feet in that position. The distance from the footrest up to the seat gives you a measure for the length of her legs. It helps you find the knees even where the dark blue cloth gives very little away.'],
+          'Try putting your own feet in that position. The distance from the footrest up to the seat gives you a measure for the length of her legs. It helps you find the knees even where the dark blue cloth gives very little away.',
+          'The angels make a useful check on our sense of the furniture. Find the lowest pair and follow the edge of the throne upwards past the others. Could you put each angel’s feet on a firm support? The seat seems considerably easier to use for Mary than for her attendants.'],
         ['2_10','Light falls across a lap',
           'In Giotto’s painting look for two broad patches of lighter blue below the child. They come forward towards you. The darker fold between them seems to sink back.',
-          'Imagine a small ball placed on the cloth. Where would it settle? The hollow between the knees tells us as much about the shape of the body as the raised parts on either side.']
+          'Imagine a small ball placed on the cloth. Where would it settle? The hollow between the knees tells us as much about the shape of the body as the raised parts on either side.',
+          'Bring your eye down to the two kneeling angels in white. Their turned bodies offer another lesson in finding a joint through fabric. A knee makes an abrupt change in the direction of the cloth. A shoulder produces a gentler slope. Try tracing the difference with your finger.']
       ],
       conclusion:'Cover the faces and look again. You can still make out the bend of a leg from a line of gold, the angle of a footrest or a patch of light. Which woman seems to put most weight on her seat?'
     },
@@ -39,13 +45,16 @@ const ReaderNav=(()=>{
       pictures:[
         ['19_7','A face to remember',
           'Hans Memling gives Portinari a dark background and a black coat. The edge of the coat is hard to find. The edge of the face is wonderfully clear.',
-          'Follow the line from the bridge of the nose to the tip, then down past the thin lips to the chin. Pick one feature you think you could recognise on a much smaller scale.'],
+          'Follow the line from the bridge of the nose to the tip, then down past the thin lips to the chin. Pick one feature you think you could recognise on a much smaller scale.',
+          'His hands suggest a less reliable clue. Held together in prayer, they form a shape that you will meet over and over again in portraits made for devotional use. A feature can be wonderfully easy to remember and still be of very little help in telling two people apart.'],
         ['20_4','The banker takes his place',
           'Look at the left panel, near the join with the central scene. The man kneeling in black with his hands together is Portinari again. His sons kneel behind him. The adults towering over the family are saints.',
-          'Portinari commissioned this altarpiece for a church in Florence. He has paid for a place close to the newborn Christ and accepted a striking reduction in size. In this company even an important banker comes quite low in the order of things.'],
+          'Portinari commissioned this altarpiece for a church in Florence. He has paid for a place close to the newborn Christ and accepted a striking reduction in size. In this company even an important banker comes quite low in the order of things.',
+          'Move your eye across the central panel to the family on the other side. The kneeling adults face inwards from opposite directions. If the central scene were hidden, the angle of their bodies and the direction of their prayer would still tell you roughly where to look for the child.'],
         ['17_5','A face without a name',
           'At the far right a young man in a golden cloak turns to look straight at us. He is often identified as Botticelli himself. What would persuade you that the identification was right?',
-          'This time you have no agreed portrait beside the painting to help you. A glance out of the crowd is a very good way of attracting attention. It makes rather poor proof of a name.']
+          'This time you have no agreed portrait beside the painting to help you. A glance out of the crowd is a very good way of attracting attention. It makes rather poor proof of a name.',
+          'Pick another spectator whose identity you would like to establish. Would an account of the commission help? It might tell you who ordered the picture while saying very little about who appeared in it. A second securely identified likeness would let you try the Portinari experiment again.']
       ],
       conclusion:'With Portinari we can put a portrait alongside a family commission. In Botticelli’s crowd we have a memorable face and a suggestion. The difference lies in the evidence we can bring from outside the painting.'
     },
@@ -55,24 +64,35 @@ const ReaderNav=(()=>{
       pictures:[
         ['12_1','A view from the doorway',
           'Look at the couple’s joined hands. The man raises his other hand. He could be greeting somebody, making a promise or simply holding still while we look. For the moment, cover the little circle on the wall.',
-          'Who else could see the gesture? The bed, the window and the dog are easy to account for. The space on our side of the couple is much harder to describe.'],
+          'Who else could see the gesture? The bed, the window and the dog are easy to account for. The space on our side of the couple is much harder to describe.',
+          'There is a clue to the position of the mirror even while you have it covered. Extend the line between the two faces, then drop from its middle towards the joined hands. The little disc occupies an unusually privileged position for a piece of household equipment.'],
         ['12_10','Two visitors in the glass',
           'Here is the same wall close up. Find the couple again, now with their backs to us. Between them, in the distance, are two tiny figures in a doorway. The curved glass has squeezed almost the entire room into a circle.',
-          'Above the glass Van Eyck has written that he was here. It is tempting to give one of those visitors his name. But which one? A signature tells us who signed the painting. Neither face in the mirror is clear enough to settle the question.'],
+          'Above the glass Van Eyck has written that he was here. It is tempting to give one of those visitors his name. But which one? A signature tells us who signed the painting. Neither face in the mirror is clear enough to settle the question.',
+          'Take a moment to reverse the view for yourself. You have been looking at a window on your left. Turn round in imagination to face the doorway and the window changes sides. Find the bright opening in the reflection and use it to get your bearings before counting heads.'],
         ['48_1','The street comes indoors',
           'In Petrus Christus’s shop the mirror has come down from the wall to the counter. Look beside the money at the lower right. Two people appear in the glass with a street behind them.',
-          'Imagine leaning in to inspect the goldsmith’s wares. Your face would be very close to that mirror. Are you standing in the street with the passers-by or have you already stepped inside?']
+          'Imagine leaning in to inspect the goldsmith’s wares. Your face would be very close to that mirror. Are you standing in the street with the passers-by or have you already stepped inside?',
+          'Compare the mirror with the pans of the balance hanging nearby. Both are small round things in a shop full of costly objects. One invites an exact measurement of weight. The other bends the street into such an extraordinary curve that it is hard to judge even the width of the road.']
       ],
       conclusion:'Both mirrors widen the view. We can count people and place them in relation to a doorway or a counter. To find out who they were, or what they came to witness, we would need another kind of evidence.'
     }
   }
+  articles.rooms.theme='Looking'
+  articles.thrones.theme='Bodies'
+  articles.patrons.theme='Portraits'
+  articles.glass.theme='Looking'
+  Object.assign(articles,pictureGuides)
   function guideId(key){
+    const slug=key.startsWith('guide/')&&key.slice(6)
+    if(slug&&Object.hasOwn(articles,slug))return slug
     const [,id,step]=/^(?:guide|walk|finish)\/(rooms|thrones|patrons|glass)(?:\/([1-8]))?$/.exec(key)||[]
     return step&&id!=='glass'&&+step>3?null:id
   }
   let returnTo
   const choices=[
     ['discover','Discover something','One picture and its story in two minutes'],
+    ['study','Picture guides','Explore one question through three pictures'],
     ['ideas','Understand a subject','Choose a question and follow it through art'],
     ['course','Learn systematically','Start or resume the weekly course'],
     ['gallery','Explore the collection','Browse pictures or find an artist'],
@@ -83,7 +103,7 @@ const ReaderNav=(()=>{
     const toggle=menu.querySelector('summary')
     menu.querySelector('nav').innerHTML=`
       <div>${choices.map(([id,label])=>link(id,label)).join('')}</div>
-      <div>${link('study','Short picture guides')}${link('timeline','Timeline')}${link('artists','Artists')}
+      <div>${link('timeline','Timeline')}${link('artists','Artists')}
       ${link('compare','Compare two works')}${link('connections','Artist connections')}
       ${link('notebook','My notebook')}${link('about','About and sources')}</div>`
     document.addEventListener('click',event=>{
@@ -215,13 +235,19 @@ const ReaderNav=(()=>{
     returnTo=null
     if(main.contains(a)&&!a.closest('.walkBar')&&a.hash!==location.hash){
       const discovery=a.closest('.singleLook')&&!a.hash.startsWith('#discover')?location.hash.slice(1):null
-      returnTo={key:guideId(location.hash.slice(1)),destination:a.hash,discovery}
+      returnTo={theme:history.state?.guideTheme,key:guideId(location.hash.slice(1)),destination:a.hash,discovery}
     }
   },true)
   function begin(){
     document.getElementById('siteMenu').open=false
     const key=location.hash.slice(1)
     const id=guideId(key)
+    if(key==='study'&&returnTo?.destination==='#study'&&returnTo.theme){
+      history.replaceState({...history.state,guideTheme:returnTo.theme},'')
+    }
+    if(id&&returnTo?.destination===location.hash&&returnTo.theme){
+      history.replaceState({...history.state,guideTheme:returnTo.theme},'')
+    }
     if(id&&key!=='guide/'+id)history.replaceState(history.state,'','#guide/'+id)
     if(!id&&key!=='study'&&returnTo?.destination===location.hash&&returnTo.key){
       history.replaceState({...history.state,guideBack:returnTo.key},'')
@@ -307,15 +333,30 @@ const ReaderNav=(()=>{
     if(['ideas','gallery','artists','search','notebook','guide','discover','study'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
   }
   function guides(){
-    const cards=Object.entries(articles).map(([id,article])=>
-      `<a class="guideCard" href="#guide/${id}">${img(article.pictures[0][0],'')}<div><h2>${article.name}</h2>
-        <p>${article.intro}</p></div></a>`
+    const entries=Object.entries(articles)
+    const themes=[...new Set(entries.map(([,a])=>a.theme))].sort()
+    const cards=entries.map(([id,article])=>
+      `<a class="guideCard" data-theme="${article.theme}" href="#guide/${id}">${img(article.pictures[0][0],'')}<div><h2>${article.name}</h2>
+        <p>${article.teaser||article.intro}</p></div></a>`
     ).join('')
     main.innerHTML=`<section class="reading guideMenu">
       <h1>Picture guides</h1>
       <p>Each guide explores one question on a single page. Allow about five minutes.</p>
+      <label class="discoverFilter">Browse by theme
+        <select id="guideTheme"><option value="">All ${entries.length} guides</option>
+          ${themes.map(t=>`<option>${t}</option>`).join('')}
+        </select>
+      </label>
       ${cards}
       <details class="quiz"><summary>Try the artist quiz</summary><h2>Who made this?</h2><div id="quiz"></div></details></section>`
+    const filter=$('#guideTheme')
+    function refresh(){
+      for(const card of main.querySelectorAll('.guideCard'))card.hidden=!!filter.value&&card.dataset.theme!==filter.value
+      history.replaceState({...history.state,guideTheme:filter.value},'')
+    }
+    filter.value=history.state?.guideTheme||''
+    filter.onchange=refresh
+    refresh()
     quiz()
   }
   return {setupMenu,begin,after,catalogue,suggest,guide,guides}

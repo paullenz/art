@@ -137,8 +137,7 @@ const Discover=(()=>{
     const list=items.slice(start).concat(items.slice(0,start))
     main.innerHTML=`<section class="discover">
       <small>A few minutes with a picture</small><h1>Discover something</h1>
-      <div class="walkActions"><button class="solid" id="surprise">Surprise me →</button>
-      ${link('guide/rooms','Three rooms in five minutes →')}${link('study','Short picture guides →')}</div>
+      <div class="walkActions"><button class="solid" id="surprise">Surprise me →</button></div>
       <label class="discoverFilter">Browse by theme
         <select id="discoveryTheme"><option value="">All ${ids.length} discoveries</option>
           ${themes.map((theme,i)=>`<option value="${i}">${theme} (${items.filter(row=>row[6]===i).length})</option>`).join('')}

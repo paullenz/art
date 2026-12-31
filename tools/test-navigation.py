@@ -39,7 +39,9 @@ def exercise(browser,width):
         page.evaluate('dest=>location.hash=dest',dest)
         page.wait_for_url(base+'#'+dest)
         check()
-    assert page.locator('.ways a').count()==5
+    assert page.locator('.ways a').count()==6
+    assert page.locator('.ways a').evaluate_all('a=>a.slice(0,2).map(x=>x.hash)')==['#discover','#study']
+    assert page.locator('#siteMenu a[href="#study"]').count()==1
     toggle=page.locator('#siteMenu summary')
     assert not page.locator('#siteMenu nav').is_visible()
     toggle.focus()
@@ -85,7 +87,10 @@ def exercise(browser,width):
     click('43_10','.discoveryText')
     click('discover/43_8','.walkBar')
     click('discover','main')
-    click('guide/rooms','main')
+    assert not page.locator('.discover a[href="#study"],.discover a[href^="#guide/"],.discover progress').count()
+    home()
+    click('study','.ways')
+    click('guide/rooms','.guideMenu')
     click('5_9','.guidePicture')
     page.get_by_text('Study notes & bookmarks',exact=True).first.click()
     page.get_by_label('Private note').first.fill('Columns')
@@ -162,14 +167,21 @@ def exercise(browser,width):
     click('timeline','header')
     assert page.evaluate('scrollY>0')
     click('study','header')
-    assert page.locator('.guideCard').count()==4
+    assert page.locator('.guideCard').count()>=50
+    page.locator('#guideTheme').select_option('Nature')
+    assert page.locator('.guideCard:visible').count()>=6
+    click('guide/wind','.guideMenu')
+    assert page.locator('.guidePicture').count()==3
+    click('study','main')
+    assert page.locator('#guideTheme').input_value()=='Nature'
+    page.locator('#guideTheme').select_option('')
     assert not page.locator('#quiz').is_visible()
     page.locator('.quiz summary').click()
     assert page.locator('#quiz button:visible').count()==4
     for guide in ('rooms','thrones','patrons','glass'):
         click('guide/'+guide,'.guideMenu')
         assert page.locator('.pictureLesson figure').count()==3
-        assert page.locator('.guidePicture p:visible').count()==6
+        assert page.locator('.guidePicture p:visible').count()>=6
         assert page.locator('.guideConclusion').is_visible()
         assert not page.locator('.walkBar, .pictureLesson details').count()
         for button in page.locator('.pictureLesson button').all():
@@ -185,7 +197,7 @@ def exercise(browser,width):
         page.wait_for_url(base+'#guide/'+new)
         assert page.locator('.guidePicture').count()==3
     check()
-    print(width,'five journeys, search, notes, history and blocked storage passed',flush=True)
+    print(width,'six journeys, search, notes, history and blocked storage passed',flush=True)
     page.context.close()
 
 with sync_playwright() as pw:
