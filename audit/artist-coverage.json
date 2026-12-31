@@ -1363,6 +1363,79 @@
         "211_2",
         "211_3"
       ]
+    },
+    {
+      "id": "a212",
+      "name": "Pieter Aertsen",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "212_1",
+        "212_2",
+        "212_3",
+        "212_4"
+      ]
+    },
+    {
+      "id": "a213",
+      "name": "Joachim Beuckelaer",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "213_1",
+        "213_2",
+        "213_3"
+      ]
+    },
+    {
+      "id": "a214",
+      "name": "Hieronymus Cock",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "214_1",
+        "214_2",
+        "214_3"
+      ]
+    },
+    {
+      "id": "a215",
+      "name": "Pieter van der Heyden",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "215_1",
+        "215_2",
+        "215_3"
+      ]
+    },
+    {
+      "id": "a216",
+      "name": "Volcxken Diericx",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "216_1",
+        "216_2",
+        "216_3"
+      ]
+    },
+    {
+      "id": "a217",
+      "name": "Hans Vredeman de Vries",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "217_1",
+        "217_2",
+        "217_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1397,14 +1470,21 @@
       "a201",
       "catalogue"
     ],
-    "Joachim Beuckelaer": [],
+    "Joachim Beuckelaer": [
+      "a213",
+      "catalogue"
+    ],
     "Joachim Patinir": [
       "t13",
       "a50",
       "t58"
     ],
     "Pieter Aertsen": [
-      "a68"
+      "a68",
+      "a212",
+      "a213",
+      "a214",
+      "catalogue"
     ],
     "Jacopo Bassano": [
       "a157"
@@ -1545,6 +1625,43 @@
     ],
     "Antico · Pier Jacopo Alari Bonacolsi": [
       "a211",
+      "catalogue"
+    ],
+    "Hieronymus Cock": [
+      "a42",
+      "t59",
+      "a215",
+      "a216",
+      "42_10",
+      "catalogue",
+      "records"
+    ],
+    "Volcxken Diericx": [
+      "t59",
+      "a214",
+      "a216",
+      "a217",
+      "42_10",
+      "catalogue",
+      "records"
+    ],
+    "Pieter van der Heyden": [
+      "a42",
+      "t59",
+      "a214",
+      "a215",
+      "a216",
+      "42_4",
+      "42_7",
+      "42_19",
+      "catalogue",
+      "records"
+    ],
+    "Hans Vredeman de Vries": [
+      "t59",
+      "a152",
+      "a216",
+      "a217",
       "catalogue"
     ]
   }

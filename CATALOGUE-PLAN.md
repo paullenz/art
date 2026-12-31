@@ -1,3 +1,9 @@
+## E09 complete · manual claim released · 31 December 2026
+
+[Antwerp at work](https://paullenz.github.io/art/#markets) · [Results and limits](audit/e09.md) · [Next work](EXPANSION.md)
+
+Six new profiles and nineteen views of seventeen objects add 6,231 reading words. The period has 151 profiles, 543 views and 533,076 reading words. E09b will look for women missing from the catalogue. Scheduled runs and formal course production remain paused.
+
 ## E08 complete · manual claim released · 30 December 2026
 
 [Who made the bronze?](https://paullenz.github.io/art/#bronzes) · [Results and limits](audit/e08.md) · [Next work](EXPANSION.md)

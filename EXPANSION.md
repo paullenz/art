@@ -8,8 +8,6 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 ## Current work
 
-**E09 manual work in progress · 31 December 2026.** Starting from c29427af2fa06be759db79f95ecb5ad62a10ad53. Markets, kitchens and the work of publishing in Antwerp.
-
 **E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
 
 **E02a complete · manual claim released.** [Results](audit/e02.md) · [Print room](https://paullenz.github.io/art/#prints). E01 is live. E02a adds 18 studies of 16 designs, ten sections on the artist and trade, and a comparison viewer. The edition now has 438,868 reading words. Continue to aim for roughly twice E01 per manual group when the evidence warrants it. Record text, distinct works, images and reader journeys separately.
@@ -34,7 +32,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E08 complete · manual claim released.** [Who made the bronze?](https://paullenz.github.io/art/#bronzes) · [Results](audit/e08.md). Six profiles, twenty views of seventeen objects and 6,623 reading words. The period now has 145 profiles, 524 views and 526,845 reading words.
 
-**Next manual work · E09.** Follow the [breadth plan](audit/breadth.md). Start with Pieter Aertsen and Joachim Beuckelaer. Compare the evidence for labour, markets, food preparation and domestic service with existing Bruegel material. Check names before adding profiles. Look for women as makers as well as subjects, and for documentary evidence of payment. Avoid deriving wages from pictures. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+**E09 complete · manual claim released.** [Antwerp at work](https://paullenz.github.io/art/#markets) · [Results](audit/e09.md). Six profiles, nineteen views of seventeen objects, sixteen comparisons and 6,231 reading words. The period now has 151 profiles, 543 views and 533,076 reading words.
+
+**Next manual work · E09b.** Follow the [breadth plan](audit/breadth.md). Look for women missing from the register, starting with Properzia de’ Rossi, Lucia Anguissola, Barbara Longhi and Fede Galizia. Check which works can be placed by 1600. Use existing profiles of Sofonisba Anguissola, Lavinia Fontana and Diana Scultori as comparisons. Separate evidence of authorship, family connection, payment and later attribution. These are leads, not guaranteed inclusions. Review outstanding geographical and chronological gaps after this group. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

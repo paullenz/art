@@ -1,6 +1,6 @@
 # Breadth before further expansion of individual profiles
 
-30 December 2026 · Updated after E08 · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
+31 December 2026 · Updated after E09 · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
 
 ## Editorial decision
 
@@ -14,11 +14,11 @@ Use the larger manual session to research several people together. Give a new ar
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.
 2. **Mentioned without a profile.** Patinir appears in the northern material, Aertsen in the Hemessen chapter, Bassano in the El Greco chapter and Catena in the Venetian material. Use these references to connect the eventual profile. A name in an attribution dispute carries no presumption of authorship. The Jacopo Palma match in 30_16 concerns Palma Giovane, a different person from Palma Vecchio.
-3. **Profile without a period guided work.** Forty-five of 145 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07 and six in E08. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
+3. **Profile without a period guided work.** Fifty-one of 151 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08 and six in E09. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
 
 ## Research queue
 
-Start with E09. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
+Start with E09b. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
 
 | Group | First investigations | What the new work can change |
 |---|---|---|
@@ -28,7 +28,8 @@ Start with E09. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses for
 | E06 · [Complete](e06.md) | [Jean Pucelle, Hours of Jeanne d’Evreux](https://www.metmuseum.org/art/collection/search/470309) and [Joris Hoefnagel, Mira calligraphiae monumenta](https://www.getty.edu/art/collection/object/103RWD). | Separate an object’s first campaign from later interventions. Compare turning a leaf with unfolding a textile. Preserve distinctions between author, designer and producer. |
 | E07 · [Complete](e07.md) | [Juan de Flandes, Christ appearing to the Virgin](https://www.nationalgallery.org.uk/paintings/juan-de-flandes-christ-appearing-to-the-virgin). Check an additional Portuguese or Spanish maker against the same roster. | Reconstruct the evidence for removing and rearranging panels. Distinguish a working destination from a birthplace. |
 | E08 · [Complete](e08.md) | Antonio and Piero del Pollaiuolo and further sculptors or goldsmiths missing from the roster. | Separate design, execution and foundry work. Look for disagreements between catalogues. |
-| E09 · Labour | [Joachim Beuckelaer, Fire](https://www.nationalgallery.org.uk/paintings/joachim-beuckelaer-the-four-elements-fire) and the already mentioned Pieter Aertsen. | Revisit Bruegel’s kitchens through the evidence of cooking and service. Use a new maker’s work to test an old interpretation. |
+| E09 · [Complete](e09.md) | [Joachim Beuckelaer, Fire](https://www.nationalgallery.org.uk/paintings/joachim-beuckelaer-the-four-elements-fire) and the already mentioned Pieter Aertsen. | Revisit Bruegel’s kitchens through the evidence of cooking and service. Use a new maker’s work to test an old interpretation. |
+| E09b · Women in Italian workshops | Investigate Properzia de’ Rossi, Lucia Anguissola, Barbara Longhi and Fede Galizia within the existing date range. | Check for signed works and dated evidence. Compare the position of daughters, sisters and independent masters. |
 
 ## Deferred standalone readings
 
@@ -39,7 +40,7 @@ Keep the ten pre-E04a gaps visible without scheduling them ahead of new artists.
 - Sculpture · Nicola Pisano 79_1–2 and Giovanni Pisano 80_1.
 - Textiles · Pieter van Aelst workshop 127_1–2 and Pannemaker 128_1–2.
 
-E04a, E04b, E05, E06, E07 and E08 also introduce profiles a177–a211 without standalone studies. Keep the E09–10 ideas for later review. New artists come first.
+E04a, E04b, E05, E06, E07, E08 and E09 also introduce profiles a177–a217 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
 
 ## Check after each publication
 

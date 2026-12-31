@@ -364,3 +364,7 @@ Eight Met public-domain object records with CC0 images and five public-domain Ge
 ## E08 · Italian workshops · 30 December 2026
 
 [Twenty views](research/e08/objects.json) include seventeen Met Open Access images under CC0, two public domain reproductions of paintings via Wikimedia Commons and one photograph of the silver cross by Sailko under CC BY 2.5. JPEGs resized and embedded metadata stripped. Both faces of two medals and two views of Mercury are counted separately. Rights, source, credit, attribution, size and local hash are recorded per view.
+
+## E09 · Antwerp at work · 31 December 2026
+
+[Nineteen views](research/e09/objects.json) include eleven Met Open Access images under CC0 and eight public domain reproductions via Wikimedia Commons. Two views are crops of works also shown whole. Each record includes image dimensions, source, attribution, reproduction credit, rights link and local hash. The street view is a reproduction of the KBR impression. Its linked Rijksmuseum entry is a comparison. The Tuscan order book is linked as evidence only. Previous Bruegel images are reused by ID.
