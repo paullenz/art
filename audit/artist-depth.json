@@ -350,6 +350,16 @@
     "id": "a34"
   },
   {
+    "name": "Caravaggio",
+    "reading_words": 1588,
+    "period_views": 3,
+    "sections": 10,
+    "inline_pairs": 3,
+    "timeline_events": 8,
+    "connections": 5,
+    "id": "a35"
+  },
+  {
     "name": "Pieter Bruegel the Elder",
     "reading_words": 7080,
     "period_views": 26,
@@ -2736,7 +2746,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 2,
+    "connections": 3,
     "id": "a340"
   },
   {
@@ -2746,7 +2756,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 4,
+    "connections": 5,
     "id": "a341"
   },
   {
@@ -2826,7 +2836,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 5,
+    "connections": 6,
     "id": "a349"
   },
   {
@@ -2836,7 +2846,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 3,
+    "connections": 5,
     "id": "a350"
   },
   {
@@ -2846,7 +2856,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 2,
+    "connections": 3,
     "id": "a351"
   },
   {
@@ -2866,7 +2876,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 2,
+    "connections": 3,
     "id": "a353"
   },
   {
@@ -2876,7 +2886,57 @@
     "sections": 7,
     "inline_pairs": 3,
     "timeline_events": 6,
-    "connections": 2,
+    "connections": 3,
     "id": "a354"
+  },
+  {
+    "name": "Giuseppe Arcimboldo",
+    "reading_words": 1215,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a355"
+  },
+  {
+    "name": "Federico Barocci",
+    "reading_words": 1214,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 4,
+    "id": "a356"
+  },
+  {
+    "name": "Ludovico Carracci",
+    "reading_words": 1215,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a357"
+  },
+  {
+    "name": "Agostino Carracci",
+    "reading_words": 1204,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a358"
+  },
+  {
+    "name": "Annibale Carracci",
+    "reading_words": 1224,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a359"
   }
 ]

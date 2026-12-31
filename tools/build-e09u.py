@@ -59,5 +59,5 @@ dest='records/e09u-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'
 Path(dest).write_text(code)
 page=Path('index.html')
 html=re.sub('<script src="records/e09u-[a-f0-9]+.js"></script>','',page.read_text())
-page.write_text(html.replace('<script src="records/comparison-notes.js','<script src="'+dest+'"></script><script src="records/comparison-notes.js'))
+page.write_text(html.replace('<script src="records/e09v-','<script src="'+dest+'"></script><script src="records/e09v-'))
 print(dest)

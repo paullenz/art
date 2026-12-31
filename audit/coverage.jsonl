@@ -173,6 +173,9 @@
 {"id": "34_4", "title": "The Conversion of Mary Magdalene", "artist": "a34", "year": 1548, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "34_7", "title": "The Wedding at Cana", "artist": "a34", "year": 1563, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "34_8", "title": "Feast in the House of Levi", "artist": "a34", "year": 1573, "image": "source", "study": "guided", "pair": "33_13", "weeks": [23]}
+{"id": "35_2", "title": "The Cardsharps", "artist": "a35", "year": 1596, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "35_3", "title": "The Musicians", "artist": "a35", "year": 1595, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "35_4", "title": "The Calling of Saint Matthew", "artist": "a35", "year": 1599, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "42_1", "title": "The Harvesters", "artist": "a42", "year": 1565, "image": "embedded", "study": "guided", "pair": "42_2", "weeks": []}
 {"id": "42_2", "title": "The Adoration of the Kings", "artist": "a42", "year": 1564, "image": "embedded", "study": "guided", "pair": "42_1", "weeks": []}
 {"id": "42_3", "title": "Big Fish Eat Little Fish · drawing", "artist": "a42", "year": 1556, "image": "embedded", "study": "guided", "pair": "42_4", "weeks": []}
@@ -930,3 +933,14 @@
 {"id": "354_1", "title": "The artist’s right hand", "artist": "a354", "year": 1588, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "354_2", "title": "Icarus", "artist": "a354", "year": 1588, "image": "embedded", "study": "record", "pair": null, "weeks": []}
 {"id": "354_3", "title": "The Great Hercules", "artist": "a354", "year": 1589, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "355_1", "title": "Rudolf II as Vertumnus", "artist": "a355", "year": 1590, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "355_2", "title": "Winter", "artist": "a355", "year": 1563, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "355_3", "title": "Four Seasons in One Head", "artist": "a355", "year": 1590, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "356_1", "title": "Madonna del Popolo", "artist": "a356", "year": 1579, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "356_2", "title": "The Nativity", "artist": "a356", "year": 1597, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "357_1", "title": "The Annunciation", "artist": "a357", "year": 1584, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "357_2", "title": "The Bargellini Altarpiece", "artist": "a357", "year": 1588, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "358_1", "title": "The Great Crucifixion", "artist": "a358", "year": 1589, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "358_2", "title": "The Last Communion of Saint Jerome", "artist": "a358", "year": 1591, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "359_1", "title": "The Bean Eater", "artist": "a359", "year": 1580, "image": "embedded", "study": "record", "pair": null, "weeks": []}
+{"id": "359_2", "title": "The Butcher’s Shop", "artist": "a359", "year": 1582, "image": "embedded", "study": "record", "pair": null, "weeks": []}

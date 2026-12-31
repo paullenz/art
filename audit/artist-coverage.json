@@ -315,6 +315,18 @@
       ]
     },
     {
+      "id": "a35",
+      "name": "Caravaggio",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "35_2",
+        "35_3",
+        "35_4"
+      ]
+    },
+    {
       "id": "a42",
       "name": "Pieter Bruegel the Elder",
       "views": 26,
@@ -3058,6 +3070,62 @@
         "354_2",
         "354_3"
       ]
+    },
+    {
+      "id": "a355",
+      "name": "Giuseppe Arcimboldo",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "355_1",
+        "355_2",
+        "355_3"
+      ]
+    },
+    {
+      "id": "a356",
+      "name": "Federico Barocci",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "356_1",
+        "356_2"
+      ]
+    },
+    {
+      "id": "a357",
+      "name": "Ludovico Carracci",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "357_1",
+        "357_2"
+      ]
+    },
+    {
+      "id": "a358",
+      "name": "Agostino Carracci",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "358_1",
+        "358_2"
+      ]
+    },
+    {
+      "id": "a359",
+      "name": "Annibale Carracci",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "359_1",
+        "359_2"
+      ]
     }
   ],
   "possible_mentions": {
@@ -3605,6 +3673,7 @@
     "Correggio": [
       "a269",
       "a270",
+      "a359",
       "catalogue",
       "records"
     ],
