@@ -93,7 +93,7 @@ const ReaderNav=(()=>{
   const choices=[
     ['discover','Discover something','One picture and its story in two minutes'],
     ['study','Picture guides','Explore one question through three pictures'],
-    ['ideas','Understand a subject','Choose a question and follow it through art'],
+    ['ideas','Understand a subject','From the Renaissance to everyday life'],
     ['course','Learn systematically','Start or resume the weekly course'],
     ['gallery','Explore the collection','Browse pictures or find an artist'],
     ['visits','Visit a gallery','Plan a visit to Oxford or London']
@@ -140,19 +140,11 @@ const ReaderNav=(()=>{
     [/oil paint|glaze/,'t14','Oil, light and reflection'],
     [/caravaggio|cardsharps/,'threshold','Italy at the turn of 1600']
   ]
-  const questions=[
-    ['guide/glass','12_10','What can a mirror reveal?', 'Look behind the couple in the Arnolfini Portrait.'],
-    ['bookarts','194_1','How did a medieval book work?', 'Follow illustrated pages from one owner to the next.'],
-    ['guide/rooms','5_9','How does a painted room become believable?', 'Try three paintings in five minutes.'],
-    ['imprints','343_1','How do we know who made it?', 'Find the women behind embroideries, manuscripts and printed books.'],
-    ['seasons','42_1','How did Bruegel paint a whole year?', 'Follow the changing seasons and the work they bring.'],
-    ['prints','43_8','How did an image travel before photography?', 'Compare different impressions of Dürer’s prints.']
-  ]
   function subjectMenu(){
     const group=document.createElement('div')
     group.className='subjectMenu'
-    group.innerHTML='<h2>Start with a question</h2><div>'+questions.map(([key,work,title,intro])=>
-      `<a href="#${key}">${img(work,'')}<span>${title}<small>${intro}</small></span></a>`).join('')+'</div>'
+    group.innerHTML='<h2>Choose a subject</h2><div>'+Object.entries(paths).map(([key,[title,work,intro]])=>
+      `<a href="#subject/${key}">${img(work,'')}<span>${title}<small>${intro}</small></span></a>`).join('')+'</div>'
     main.querySelector('.mirrorPath')?.remove()
     $('#subjectMatches').before(group)
     suggest()
@@ -160,6 +152,7 @@ const ReaderNav=(()=>{
   function suggest(){
     const box=$('#subjectMatches')
     if(!box)return
+    gallerySelection()
     const term=norm(query.trim())
     const subjects=main.querySelector('.subjectMenu')
     const browsing=!term&&region==='All regions'&&category==='Ideas'
@@ -228,6 +221,7 @@ const ReaderNav=(()=>{
       else if(a.hash==='#search')$('#query')?.focus()
       else scrollTo(0,0)
     }
+    if(a.closest('.guideCard,.discoverGrid'))history.replaceState({...history.state,readingList:{hash:location.hash,target:a.hash,y:scrollY}},'')
     if($('#subjectMatches')){
       const indexView={page:route,query,category,region,open:$('.directory').open,filters:$('.filters').open,y:scrollY,target:a.hash}
       history.replaceState({...history.state,indexView},'')
@@ -277,12 +271,25 @@ const ReaderNav=(()=>{
       ${pictures}
       <p class="guideConclusion">${article.conclusion}</p>
       ${article.sources?`<aside class="credit guideSources">Museum notes · ${article.sources.map(([name,url])=>outside(url,name)).join(' · ')}</aside>`:''}
+      ${onward(id,article)}
       <div class="guideLinks">${link('study','← All picture guides')}
         ${id==='glass'?link('mirrors/ideas','Further reading on mirrors →'):''}
       </div></section>`
   }
   function after(page,l){
-    if(page==='home'||page==='timeline')home()
+    if(page==='home')home()
+    if(page==='subject')document.title=main.querySelector('h1').textContent+' · The History of Looking'
+    const list=history.state?.readingList
+    if(list?.hash===location.hash)requestAnimationFrame(()=>{
+      if(location.hash!==list.hash)return
+      Array.from(main.querySelectorAll('a')).find(a=>a.hash===list.target)?.focus({preventScroll:true})
+      scrollTo(0,list.y)
+    })
+    if(main.querySelector('.enlargeLook'))pictureReturn()
+    if(page==='gallery'){
+      $('#subjectMatches').after(Object.assign(document.createElement('div'),{className:'selection'}))
+      gallerySelection()
+    }
     if(page==='ideas')subjectMenu()
     if(page==='visits'&&!l){
       const grid=main.querySelector('.cityGrid')
@@ -304,7 +311,7 @@ const ReaderNav=(()=>{
     }
     if(page==='course'&&!l)main.querySelector('.courseIntro')?.insertAdjacentHTML('beforebegin','<details class="courseBox"><summary>How do I check my work?</summary><p>Use the examples and marking guides to review your own answers. Private submission is available only to the course owner. Year Two starts at Term 4 after Week 24 of Year One.</p></details>')
     if(page==='timeline'){
-      $('.bar').scrollIntoView()
+      document.title='Timeline · The History of Looking'
       $('.bar input').focus({preventScroll:true})
     }
     if(page==='course'&&!l)main.querySelector('.courseCover h1')?.insertAdjacentHTML('afterend','<div class="commitment">Year One · 24 weeks, about two hours a week.<br>Try the first lesson at your own pace. Year Two is a 16-week draft.</div>')
@@ -360,5 +367,5 @@ const ReaderNav=(()=>{
     refresh()
     quiz()
   }
-  return {setupMenu,begin,after,catalogue,suggest,guide,guides}
+  return {articles,setupMenu,begin,after,catalogue,suggest,guide,guides}
 })()

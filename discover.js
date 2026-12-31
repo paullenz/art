@@ -1,7 +1,7 @@
 // Each question has a stable artwork key, a short reading and one further experiment.
 const Discover=(()=>{
   const original=[
-    ['35_2','What would give the cheat away?', 'Follow the striped player’s arms. Which hand would you watch if you were the boy opposite?',
+    ['35_2','What would give the cheat away?', 'Two boys are playing cards. Only one of them knows how much help he’s getting.',
      [
        "Only the boy on the left can afford to give his cards his full attention. The older man is close enough to look over his shoulder. Across the table the third player is watching for a signal.",
        "A gloved hand rises beside the boy’s head. The older man can tell his accomplice what he has seen without saying a word. With his eyes on his cards, the boy misses a signal made only inches from his face.",
@@ -21,7 +21,7 @@ const Discover=(()=>{
        "This is January in the Duke’s book of hours. A picture of a month might show us winter weather or work in the fields. Here we learn what the new year looks like from the place of honour at a feast."
      ],
      '42_25','Step outside with Bruegel’s hunters'],
-    ['43_8','Where does skin turn into armour?', 'A curved line runs up behind the front leg. A row of studs follows the curve.',
+    ['43_8','The rhinoceros Dürer never saw', 'A curved line runs up behind the front leg. A row of studs follows the curve.',
      [
        "There are two horns in this woodcut. One rises from the nose. The other, a small twisted spike just above the shoulders, is an invention.",
        "In May 1515 an Indian rhinoceros arrived in Lisbon. Albrecht Dürer was in Nuremberg. He never saw the animal. A written account and a sketch made the journey to him, and that same year he produced this woodcut.",
@@ -31,7 +31,7 @@ const Discover=(()=>{
        "The curved plate ends just where the foreleg needs to swing. We can almost see how one sheet would slide under the next as the animal walked. Dürer’s imagined armour is persuasive because he has given it a working joint."
      ],
      '43_10','Find the moving joints in a knight’s armour'],
-    ['7_4','How close is the knife?', 'Find the angel entering from the left. Follow the arm until it meets Abraham’s.',
+    ['7_4','How close is the knife?', 'An angel has only the width of a panel in which to prevent a killing.',
      [
        "The blade is already at Isaac’s throat. Abraham holds his son’s head back with one hand. His other hand grips the knife.",
        "An angel reaches in from the left and catches Abraham’s arm. The two arms meet above Isaac’s shoulder. The angel has stopped the stroke, yet Abraham’s grip on his son is still tight.",
@@ -41,7 +41,7 @@ const Discover=(()=>{
        "Brunelleschi made this bronze panel in a competition for a set of doors in Florence. His rival Ghiberti had to fit the same story into the same awkward outline. See how much further Ghiberti’s angel still has to travel."
      ],
      'compare/7_4/8_8','See how a rival stages the same instant'],
-    ['42_1','Who has the most room to rest?', 'Find the sleeper under the tree. Compare the space between his feet with the width of a distant field worker.',
+    ['42_1','A little space under the pear tree', 'At midday under a pear tree, one man has secured an extravagant amount of space.',
      [
        "In the shade of the pear tree the harvesters sit close enough to share their food. Beside them one man has stretched out at full length.",
        "The people eating have bent their knees and tucked their feet out of one another’s way. The sleeper has a stretch of stubble to himself. His legs spread out into the open field.",
@@ -51,7 +51,7 @@ const Discover=(()=>{
        "The standing grain makes it possible to judge how much cutting still lies ahead. The space the sleeper takes up is a measure of the work already done."
      ],
      'seasons','Follow the year through Bruegel’s landscapes'],
-    ['44_1','What has gone wrong with the floor?', 'Look at the objects on the shelves. Find the long pale shape below them. Look across your screen from the right edge.',
+    ['44_1','What has gone wrong with the floor?', 'Among all the expensive objects belonging to Holbein’s ambassadors, the real puzzle lies on the floor.',
      [
        "The floor is the last place you would expect to lose your bearings. The men are standing firmly on it. The pattern in the paving tells you which way the room goes. Yet something long and pale seems to float across it.",
        "Turn your screen until you are looking almost along its surface from the right. Move slowly. There’s a point at which the smear begins to gather itself into a skull. If the reflection on your screen defeats you, try it again with the picture enlarged.",
@@ -61,7 +61,7 @@ const Discover=(()=>{
        "A skull was a familiar reminder of mortality. Holbein gives that reminder a peculiar timing. It can arrive just as a visitor who has finished admiring the two men turns to leave."
      ],
      'measure','Try constructing a viewpoint with thread'],
-    ['194_1','What happens below the last line?', 'Cover the two upper scenes with your hand. Look at the space under the writing on each page.',
+    ['194_1','At the foot of a queen’s page', 'The queen who owned this little book had plenty to enjoy once she reached the bottom of the text.',
      [
        "This book belonged to a queen. It was small enough to hold in one hand. Enlarge the page until you can see what is going on underneath the writing, then spare a thought for the person who had to paint it.",
        "The two large scenes have a fairly clear claim on our attention. On the left Christ is being arrested. On the right an angel has come to tell Mary that she will bear a child. Between the pictures and the figures at the bottom lie a few orderly lines of prayer.",
@@ -71,12 +71,12 @@ const Discover=(()=>{
        "The Metropolitan Museum counts about seven hundred pictures in the margins of this little book. Someone returning to the same prayers each day could still find an unfamiliar scene at the foot of a page."
      ],
      'bookarts','Explore what changes when a book opens'],
-    ['30_4','How much of a portrait can a sleeve do?', 'Cover the blue sleeve. Look at the face. Now uncover the sleeve and judge how close the man seems.',
+    ['30_4','The man behind the blue sleeve', 'There’s enough blue cloth in this portrait to change how close we feel to the man wearing it.',
      [
        "Try to follow the top of the stone ledge from one side of this painting to the other. You have to invent a surprisingly long stretch of it.",
        "Titian has put an elbow in the way. The sleeve comes down, flattens where it meets the stone and then swells up again. If you wanted to know how far the young man was leaning towards you, the cloth would be a better place to start than his face.",
        "Now see if you can locate the elbow itself. Follow a line of stitching and you may find yourself travelling in quite the wrong direction. The tailor has given the sleeve a shape of its own. There is a much thinner arm somewhere inside it.",
-       "The National Gallery identifies Titian’s initials on the parapet near the sleeve. They’re hard to make out at this size, but their position is revealing. The stone belongs to the sitter’s surroundings and also gives the painter a place to sign his work.",
+       "For a time the sitter was thought to be the poet Ariosto. His identity is still uncertain, though the painter left a clue to his own. The National Gallery identifies Titian’s initials on the parapet near the sleeve. They’re hard to make out at this size, but their position is revealing. The stone belongs to the sitter’s surroundings and also gives the painter a place to sign his work.",
        "That puts the two claims on our attention side by side. The man displays a costly piece of clothing. Titian displays his ability to paint it.",
        "The elbow seems to rest on the very edge of the space we occupy. The man can keep his distance behind the stone and still give the impression of leaning out to meet us."
      ],
@@ -91,12 +91,13 @@ const Discover=(()=>{
        "Jost Amman’s picture of a printing shop was itself printed. A block carrying this whole crowded room could go through a press in a single impression. Someone had to put each of those little figures into the block first."
      ],
      'imprints','Investigate whose name reached the page'],
-    ['48_1','How did the street get into the shop?', 'Look at the three people at the counter. How many more people can you find in the picture?',
+    ['48_1','The street in the goldsmith’s shop', 'There are three people at the counter. The shop has a rather larger audience.',
      [
        "Two men outside the shop have found their way into the painting. To see them, go to the right-hand end of the counter and look into the little round mirror.",
        "The glass holds a street, some buildings and two men. Look up from it. The shelves at the back of the shop are so full, and the three figures take up so much of the remaining space, that it is quite a surprise to find there is a whole town immediately behind you.",
        "The mirror bulges towards us. A convex surface gathers a wide view into a small area, bending the lines of buildings as it goes. That is how a sliver of the counter can accommodate a street.",
-       "Beside it the goldsmith has a balance for detecting minute differences in weight. Two instruments sit within reach of his hand, one for measuring precisely and one that makes distances difficult to judge.",
+       "The Met suggests that the customers might be Mary of Guelders and James II of Scotland. In 1449, the date on the painting, a goldsmith called Willem van Vleuten supplied a wedding gift for Mary. That coincidence gives us a possible story for the visit, though the couple’s identity remains open.",
+       "Beside the mirror the goldsmith has a balance for detecting minute differences in weight. Two instruments sit within reach of his hand, one for measuring precisely and one that makes distances difficult to judge.",
        "Follow the curve of the mirror’s rim. Its owner could pick it up and turn it a few degrees. The people in the street would vanish. The rest of the painting could stay exactly as it is.",
        "Jan van Eyck hung a mirror on the far wall of a bedroom. Petrus Christus brings his right up to the counter, where a customer leaning forward to inspect the goods might expect to see a reflection."
      ],
@@ -209,5 +210,5 @@ const Discover=(()=>{
     $('#surprise').onclick=()=>surprise(id)
   }
   const titleFor=key=>items.find(row=>'discover/'+row[0]===key)?.[1]
-  return {render,titleFor}
+  return {render,titleFor,items}
 })()

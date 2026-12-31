@@ -106,7 +106,7 @@ def exercise(browser,width):
     assert not page.locator('.walkBar').count()
     home()
     click('ideas','.ways')
-    assert page.locator('.subjectMenu a:visible').count()==6
+    assert page.locator('.subjectMenu a:visible').count()==10
     page.locator('#query').fill('women artists')
     assert page.locator('#subjectMatches a[href="#a74"]').is_visible()
     assert not page.locator('.subjectMenu').is_visible()
@@ -166,7 +166,7 @@ def exercise(browser,width):
     go('a343')
     assert not page.locator('main a[href="#veneto"]').count()
     click('timeline','header')
-    assert page.evaluate('scrollY>0')
+    assert page.locator('.timelineIntro').is_visible()
     click('study','header')
     assert page.locator('.guideCard').count()>=50
     page.locator('#guideTheme').select_option('Nature')
@@ -211,6 +211,45 @@ def exercise(browser,width):
             assert page.locator('dialog').is_visible()
             page.keyboard.press('Escape')
         click('study','main')
+    if width==390:
+        go('search')
+        assert page.evaluate("""()=>{
+          const titles=[
+           ...Discover.items.map(([id,title])=>['discover/'+id,title]),
+           ...Object.entries(ReaderNav.articles).map(([id,g])=>['guide/'+id,g.name]),
+           ...Object.entries(previousTitles).map(([id,title])=>['discover/'+id,title])]
+          return titles.every(([route,title])=>shortMatches(title)[0]?.[0]===route)
+        }""")
+        for term,slug in [('How do you paint the wind?','guide/wind'),('What would give the cheat away?','discover/35_2')]:
+            page.locator('#query').fill(term)
+            assert page.locator('#results a').first.get_attribute('href')=='#'+slug
+        page.locator('#query').fill('Monet')
+        assert not page.locator('#results a[href="#a0"]').count()
+        go('discover')
+        page.select_option('#discoveryTheme','1')
+        target=page.locator('.discoverGrid a').nth(14)
+        target.scroll_into_view_if_needed()
+        y=page.evaluate('scrollY')
+        target.click()
+        page.locator('.singleLook').wait_for()
+        page.evaluate('scrollTo(0,document.documentElement.scrollHeight)')
+        page.locator('.returnPicture').click()
+        assert page.locator('dialog').is_visible()
+        page.keyboard.press('Escape')
+        page.go_back()
+        page.wait_for_function('y=>Math.abs(scrollY-y)<4',arg=y)
+        assert page.locator('#discoveryTheme').input_value()=='1'
+        for key in page.evaluate('Object.keys(paths)'):
+            go('subject/'+key)
+            assert page.locator('.pathPage .guideCard').count()==4
+            assert 'undefined' not in page.locator('main').inner_text()
+        for pair in page.evaluate('Object.keys(pairReadings)'):
+            for order in [pair,'/'.join(reversed(pair.split('/')))]:
+                go('compare/'+order)
+                assert len(page.locator('.pairReading').inner_text().split())>=145
+        go('t11')
+        page.locator('.essayStart button').click()
+        assert page.evaluate("document.activeElement.id==='part-1'")
     page.evaluate("() => {Storage.prototype.setItem=()=>{throw new Error('storage unavailable')}}")
     for old,new in [('walk/rooms/2','rooms'),('walk/glass/8','glass'),('finish/patrons','patrons')]:
         page.evaluate('k=>location.hash=k',old)

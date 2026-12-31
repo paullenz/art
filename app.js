@@ -68,8 +68,14 @@ let filter='All entries',records=[],positions={},store={}
 try{store=JSON.parse(localStorage.looking1||'{}')}catch{}
 function save(id,key,value){store[id]={...store[id],[key]:value};try{localStorage.looking1=JSON.stringify(store)}catch{$('#status').textContent='Storage unavailable. These changes last until you reload.'}}
 function home(){
- main.innerHTML=`<div class="hero"><small>Europe, Mughal India and New Spain · <span>1250–${lastYear}</span></small><h1>The History<br><i>of Looking</i></h1><p>How did artists make a wall open into a room, a figure carry weight, or a face betray a thought?</p><a class="row" href="#timeline"><span class="down">↓</span> Explore the timeline</a><a class="caption" href="#17_12">Sandro Botticelli, Primavera · c. 1482 ↗</a></div><div class="bar"><strong>1250</strong><input type="range" min="1250" max="${lastYear}" value="1250" aria-label="Jump to year" oninput="jump(+this.value)"><span>${lastYear} &nbsp; |</span><select aria-label="Entry type" onchange="filter=this.value;events();$('.bar').scrollIntoView()">${options(['All entries','Artist','Movement','Technique','History','Work'],filter)}</select><select aria-label="Jump to period" onchange="jump(+this.value);this.selectedIndex=0"><option disabled selected>Jump to</option>${options([1250,1300,1350,1400,1425,1450,1475,1500,1510,1520,1527,1540,1550,1560,1576,1600,1615,1647,1656,1661,1683,1698,1773,...[...new Set(all.map(o=>o.year).filter(y=>y>1773))].sort((a,b)=>a-b)])}</select></div><section class="events"></section>`
- events()
+ main.innerHTML=`<div class="hero"><small>Europe, Mughal India and New Spain · <span>1250–${lastYear}</span></small><h1>The History<br><i>of Looking</i></h1><p>A free, illustrated history of art. Spend two minutes with a painting or follow a course at your own pace.</p><a class="row" href="#timeline"><span class="down">↓</span> Explore the timeline</a><a class="caption" href="#17_12">Sandro Botticelli, Primavera · c. 1482 ↗</a></div><div class="bar"><strong>1250</strong><input type="range" min="1250" max="${lastYear}" value="1250" aria-label="Jump to year" oninput="jump(+this.value)"><span>${lastYear} &nbsp; |</span><select aria-label="Entry type" onchange="filter=this.value;events();$('.bar').scrollIntoView()">${options(['All entries','Artist','Movement','Technique','History','Work'],filter)}</select><select aria-label="Jump to period" onchange="jump(+this.value);this.selectedIndex=0"><option disabled selected>Jump to</option>${options([1250,1300,1350,1400,1425,1450,1475,1500,1510,1520,1527,1540,1550,1560,1576,1600,1615,1647,1656,1661,1683,1698,1773,...[...new Set(all.map(o=>o.year).filter(y=>y>1773))].sort((a,b)=>a-b)])}</select></div><section class="events"></section>`
+ if(route==='timeline'){
+   $('.hero').outerHTML='<section class="timelineIntro"><h1>Timeline</h1><p>Choose a year or a period. Switch to “Work” to follow individual pictures through time.</p><div class="browseLinks">'+[1250,1300,1400,1500,1600,1700,1800].map(y=>`<button onclick="jump(${y})">${y}</button>`).join('')+'</div></section>'
+   events()
+ }else{
+   $('.bar').remove()
+   $('.events').remove()
+ }
 }
 function events(){
  let list=filter==='Work'?works.slice().sort(byDate):topics.filter(o=>filter==='All entries'||o.kind===filter)
@@ -266,8 +272,8 @@ function chapters(o){
  }
  flush()
  let ties=tiesFor(o.id)
- let contents=headings.length>=5?`<details class="essay-list" open><summary>In this essay · ${headings.length} sections</summary><ol>${headings.map((h,i)=>`<li><button onclick="readPart(${i})">${h.slice(1)}</button></li>`).join('')}</ol></details>`:'' 
- return `<div class="reading">${contents}${parts.join('')}${e.shop?`<div class="workshop"><small>Training, colleagues &amp; successors</small><p>${annotate(e.shop,o.id)}</p></div>`:''}
+ let contents=headings.length>=5?`<details class="essay-list"><summary>In this essay · ${headings.length} sections</summary><ol>${headings.map((h,i)=>`<li><button onclick="readPart(${i})">${h.slice(1)}</button></li>`).join('')}</ol></details>`:''
+ return `<div class="reading">${essayOpening(o.id)}${contents}${parts.join('')}${e.shop?`<div class="workshop"><small>Training, colleagues &amp; successors</small><p>${annotate(e.shop,o.id)}</p></div>`:''}
  ${ties.length?`<h2>People &amp; patronage</h2><div class="threads">${ties.map(c=>thread(c,o.id)).join('')}</div>`:''}
  <a class="more" href="#connections">Browse all artist connections →</a>
  ${essayRoute(o.id)}${references(o)}</div><h2>${o.keys?'Movements and history to explore':'Artists to explore'}</h2>${grid(relatedTo(o))}`
@@ -1042,9 +1048,6 @@ function detail(o){
 }
 function sortGallery(id,sort){let list=entry(id).keys.map(k=>W[k]);if(sort==='By date')list.sort(byDate);if(sort==='By title')list.sort((a,b)=>a.title.localeCompare(b.title));$('#selected').innerHTML=grid(list)}
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-function similar(s,t){if(s.length<5||Math.abs(s.length-t.length)>1)return false
- for(let i=0;i<s.length;i++)if(s.slice(0,i)+s.slice(i+1)===t||s.slice(0,i)+s.slice(i+1)===t.slice(0,i)+t.slice(i+1)||s.slice(0,i)+s.slice(i+1,i+2)+s[i]+s.slice(i+2)===t)return true
- return t.length>s.length&&similar(t,s)}
 let query='',category='Everything',region='All regions'
 function catalogue(page){
  let title={artists:'Artists',ideas:'Movements, techniques & history',gallery:'Explore the collection',search:'Search the collection'}[page]
@@ -1054,19 +1057,41 @@ function catalogue(page){
 function find(){
  const focused=main.querySelector("#results .tile:focus")?.hash
  ReaderNav.suggest()
- let before=9999,after=0,active=0,terms=norm(query).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
+ let before=9999,after=0,active=0,terms=cleanTitle(query).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
  if(typeof ChapterText!=="undefined")ChapterText.search(terms.length)
  else StudyText.search(terms.length && ['Everything','Gallery','Work'].includes(category))
+ const extras=shortMatches(query)
+ const title=cleanTitle(query)
+ const ranks=new Map()
+ const patterns=terms.map(t=>new RegExp('(?:^|[^\\p{L}\\p{N}])'+t+'s?(?![\\p{L}\\p{N}])','u'))
  let hits=all.filter(o=>{
  let a=A[W[o.im||o.id].a],north=[6,12,13,19,20,21].includes(A.indexOf(a))
  if(category!=='Everything'&&(category==='Ideas'?!T.includes(o):category==='Gallery'?!!o.kind:category!==(o.kind||'Work')))return false
  if(region!=='All regions'&&region!==(a.region|| (a.id==='a37'?'Mughal India':north?'Northern Europe':'Italy')))return false
  if(active&&(!o.keys||active<Number(o.ev[0][0].match(/\d{4}/)?.[0]||o.year)||active>+(o.life.match(/\d{4}/g).at(-1))))return false
  let s=norm([o.title,o.year,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,typeof ChapterText==="undefined"?o.extra:ChapterText.extra(o),a.region||(a.id==='a37'?'mughal india':north?'northern europe burgundy netherlandish':'italian italy'),o.keys?.map(k=>W[k].title)].join(' '))
- return o.year<before&&o.year>after&&terms.every(t=>s.includes(t)||s.split(/\W+/).some(x=>similar(t,x)))})
- if(terms.length)hits.sort((a,b)=>Number(norm(b.title).includes(terms[0]))-Number(norm(a.title).includes(terms[0])))
+ if(o.year>=before||o.year<=after)return false
+ if(!terms.length)return true
+ const name=cleanTitle(o.title),by=cleanTitle(a.title)
+ const matches=text=>terms.every(t=>text.includes(t))
+ const primary=matches(name+' '+by)
+ if(!primary&&!patterns.every(pattern=>pattern.test(s)))return false
+ ranks.set(o,name===title?0:matches(name)?1:primary?2:3)
+ return true})
+ if(terms.length)hits.sort((a,b)=>ranks.get(a)-ranks.get(b))
  else hits.sort(category==='Artist'?(a,b)=>a.title.localeCompare(b.title):byDate)
- $('#count').textContent=hits.length+(hits.length===1?' result':' results');$('#results').innerHTML=hits.length?grid(hits):'No matches. Try fewer words or change the filters.'
+ const total=hits.length+extras.length
+ $('#count').textContent=total+(total===1?' result':' results')
+ const exact=extras.filter(([key,label])=>cleanTitle(label)===title||cleanTitle(previousTitles[key.slice(9)]||'')===title)
+ const direct=hits.filter(o=>ranks.get(o)<3)
+ const mentions=hits.slice(direct.length)
+ const section=(name,html)=>html?'<h2 class="topicHeading">'+name+'</h2>'+html:''
+ $('#results').innerHTML=!total?'No matches. Try fewer words or change the filters.':
+   !terms.length&&!extras.length?grid(hits):
+   resultCards(exact)+
+   (direct.length?grid(direct):'')+
+   resultCards(extras.filter(x=>!exact.includes(x)))+
+   (mentions.length?section('In the text',grid(mentions)):'')
  if(focused)Array.from($('#results').querySelectorAll('.tile')).find(a=>a.hash===focused)?.focus({preventScroll:true})
 }
 function compare(left,right){
@@ -1075,6 +1100,7 @@ function compare(left,right){
  main.innerHTML=`<section class="comparePage"><h1>Compare two works</h1><p class="lead pairQuestion"></p><details class="otherPairs"><summary>Choose other pictures</summary><p class="hint">Try a suggested pair, or use the lists above the pictures to choose your own.</p><div class="row"><button onclick="location.hash='compare/0_1/2_10'">Two thrones</button><button onclick="location.hash='compare/7_4/8_8'">The competition reliefs</button><button onclick="location.hash='compare/3_1/11_1'">Two Annunciations</button><button onclick="location.hash='compare/10_7/12_1'">Two interiors</button><button onclick="location.hash='compare/9_8/9_1'">Two Davids</button></div></details><div class="row sharedZoom"><label ${ids.every(id=>W[id].external)?'hidden':''}>Zoom <input aria-label="Zoom both works"  type="range" min="1" max="4" step=".1" value="1" oninput="document.querySelectorAll('.pair img').forEach(i=>{i.style.width=this.value*100+'%';i.style.height=this.value*54+'vh'});document.querySelectorAll('.pair figure div').forEach(d=>d.style.maxHeight='54vh')"></label></div><div class="pair">${ids.map((id,i)=>`<div><select aria-label="Choose work ${i+1}" onchange="location.hash='compare/'+[...document.querySelectorAll('.pair select')].map(s=>s.value).join('/')">${works.map(w=>`<option value="${w.id}" ${w.id===id?'selected':''}>${label(w)} — ${w.title}</option>`).join('')}</select>${figure(id,true)}</div>`).join('')}</div></section>`
  main.querySelector('.pairQuestion').textContent=note||'Choose one detail that both works share. What changes when you look from one to the other?'
  if(typeof WorkComparison!=='undefined' && typeof RelativeScale!=='undefined') WorkComparison.attach(ids,main.querySelector('section'))
+ comparisonReading(ids)
  // An image opened at its source cannot respond to our controls.
  const embedded=ids.map((id,i)=>W[id].external?null:i+1).filter(Boolean)
  if(embedded.length===1){
@@ -1141,6 +1167,7 @@ function render(){
  else if(page==='connections')connectionsPage(l)
  else if(page==='discover')Discover.render(l)
  else if(page==='study'||page==='notebook')study()
+ else if(page==='subject')subjectPage(l)
  else if(page==='guide')ReaderNav.guide(l)
  else if(page==='compare')compare(l,r)
  else if(['gallery','artists','search','ideas'].includes(page)){
@@ -1150,7 +1177,7 @@ function render(){
  else home()
  course.back(page,l,r)
  MirrorRoute.connect(location.hash.slice(1),window.previous)
- if(page==='course'&&l==='9')main.insertAdjacentHTML('beforeend','<section><small>Optional comparison · Calendars</small><h2>Who gets to be warm in January?</h2><p>Compare <a href="#83_2">the Duke of Berry’s feast</a> with <a href="#seasons">the hunters on their way home</a>. Trace the route to the fire in each work. How does the change from a book to a wall alter the audience?</p></section>')
+ if(page==='course'&&l==='9')main.insertAdjacentHTML('beforeend','<section><small>Optional comparison · Calendars</small><h2>Who gets to be warm in January?</h2><p>Compare <a href="#83_2">the Duke of Berry’s feast</a> with <a href="#seasons">the hunters on their way home</a>. Compare the richly laid table with the hunters’ return through the snow. How does the change from a book to a wall alter the audience?</p></section>')
  if(page==='course'&&l==='13')main.insertAdjacentHTML('beforeend','<section><small>Optional comparison · London</small><h2>Did the king move?</h2><p>Read the <a href="#42_2">study of Balthasar’s boot</a> and <a href="#a42/antwerp">the discussion of Caspar’s profile under “Three people looking down”</a>. Why does Campbell accept one change of position and question the other? Use the infrared details in his catalogue to check the argument. What would you still need to know to explain the painter’s decision?</p></section>')
  if(page==='antwerp'||page==='42_2')main.insertAdjacentHTML('beforeend','<section><small>Year One · Week 13</small><p><a href="#course/13">The northern workshop →</a> Compare the positions of the red boot in the London Adoration with the marks beside Caspar’s face. Which changes can an infrared image establish?</p></section>')
  if(fromVisit&&lastFieldRoute&&(page==='compare'||page==='course'||entry(page)))main.insertAdjacentHTML('afterbegin','<p class="fieldBack">'+link(lastFieldRoute,'← Return to gallery guide')+'</p>')
