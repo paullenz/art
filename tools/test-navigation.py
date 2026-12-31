@@ -28,6 +28,8 @@ def exercise(browser,width):
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,page.url)
         assert not errors,errors
     def click(dest,scope=''):
+        if scope=='header' and dest not in ('home','search'):
+            page.locator('#siteMenu summary').click()
         page.locator(scope+' a[href="#'+dest+'"]:visible').first.click()
         page.wait_for_url(base+'#'+dest)
         check()
@@ -38,11 +40,18 @@ def exercise(browser,width):
         page.wait_for_url(base+'#'+dest)
         check()
     assert page.locator('.ways a').count()==5
+    toggle=page.locator('#siteMenu summary')
+    assert not page.locator('#siteMenu nav').is_visible()
+    toggle.focus()
+    page.keyboard.press('Enter')
+    assert page.locator('#siteMenu nav').is_visible()
+    page.keyboard.press('Escape')
+    assert not page.locator('#siteMenu nav').is_visible()
+    assert page.evaluate("document.activeElement===document.querySelector('#siteMenu summary')")
     click('discover','.ways')
     cards=page.locator('.discoverGrid a')
     assert cards.count()==12
     featured=cards.first.get_attribute('href')
-    page.locator('.moreLooks summary').click()
     assert page.locator('.discoverGrid a:visible').count()==12
     seen=set()
     for i in range(12):
@@ -50,11 +59,19 @@ def exercise(browser,width):
         page.wait_for_function('seen=>location.hash.startsWith("#discover/")&&!seen.includes(location.hash)',arg=list(seen))
         seen.add(page.evaluate('location.hash'))
         check()
-        page.locator('.lookPair details summary').click()
-        assert page.locator('.lookPair details p').is_visible()
+        paragraphs=page.locator('.discoveryText p')
+        assert paragraphs.count()==4 and all(p.is_visible() for p in paragraphs.all())
+        assert len(' '.join(paragraphs.all_text_contents()).split())>=110
+        page.locator('.enlargeLook').click()
+        assert page.locator('dialog').is_visible()
+        page.keyboard.press('Escape')
         page.wait_for_function("document.querySelector('.lookPair img').naturalWidth>0")
     click('discover','main')
     assert featured!=cards.first.get_attribute('href')
+    click('discover/43_8','main')
+    click('43_10','.discoveryText')
+    click('discover/43_8','.walkBar')
+    click('discover','main')
     click('walk/rooms/1','main')
     page.get_by_text('Study notes & bookmarks',exact=True).click()
     page.get_by_label('Private note').fill('Columns')
@@ -74,6 +91,10 @@ def exercise(browser,width):
     assert not page.locator('.walkBar').count()
     home()
     click('ideas','.ways')
+    assert page.locator('.subjectMenu a:visible').count()==6
+    page.locator('#query').fill('women artists')
+    assert page.locator('#subjectMatches a[href="#a74"]').is_visible()
+    assert not page.locator('.subjectMenu').is_visible()
     page.locator('#query').fill('mirrors')
     click('mirrors/ideas','#subjectMatches')
     click('walk/glass/1','main')
@@ -86,6 +107,12 @@ def exercise(browser,width):
     assert page.locator('.handin summary').first.inner_text().endswith('owner only')
     home()
     click('gallery','.ways')
+    assert not page.locator('#type').is_visible()
+    page.locator('.filters summary').click()
+    page.locator('#type').select_option('Artist')
+    check()
+    page.locator('#type').select_option('Gallery')
+    page.locator('.filters summary').click()
     page.locator('#query').fill('Harvesters')
     page.wait_for_function("document.querySelector('#readingStatus')?.textContent===''")
     tile=page.locator('#results a[href="#42_1"]')
@@ -104,6 +131,8 @@ def exercise(browser,width):
     assert page.evaluate('document.activeElement.hash')=='#42_1',page.evaluate('[history.state,document.activeElement.outerHTML.slice(0,120)]')
     home()
     click('visits','.ways')
+    assert page.locator('.cityGrid a[href="#visits/london"] h2').bounding_box()['y']<844
+    assert not page.locator('.visitExtras').evaluate('el=>el.open')
     for city in ['oxford','london']:
         click('visits/'+city,'main')
         click('visits/'+city+'/short','main')
@@ -115,12 +144,29 @@ def exercise(browser,width):
     go('35_2')
     assert page.locator('a[href="#compare/35_2/359_1"]').count()
     assert not page.locator('main a[href="#veneto"]').count()
+    click('compare/35_2/359_1','main')
+    assert page.locator('.pairQuestion').inner_text()
+    assert not page.locator('.pair select').first.is_visible()
+    page.locator('.otherPairs summary').click()
+    assert page.locator('.pair select').first.is_visible()
+    page.locator('.pair select').first.select_option('12_1')
+    page.wait_for_url(base+'#compare/12_1/359_1')
     go('a343')
     assert not page.locator('main a[href="#veneto"]').count()
     click('timeline','header')
     assert page.evaluate('scrollY>0')
     click('study','header')
-    assert page.locator('#quiz button').count()==4
+    assert page.locator('.guideCard').count()==3
+    assert not page.locator('#quiz').is_visible()
+    page.locator('.quiz summary').click()
+    assert page.locator('#quiz button:visible').count()==4
+    for guide in ('rooms','thrones','patrons'):
+        click('walk/'+guide+'/1','.guideMenu')
+        for step in (2,3):
+            assert page.locator('.pictureLesson figure').count()==1
+            click('walk/'+guide+'/'+str(step),'.walkBar')
+        click('finish/'+guide,'.walkBar')
+        click('study','main')
     page.evaluate("() => {Storage.prototype.setItem=()=>{throw new Error('storage unavailable')}}")
     go('walk/rooms/1')
     assert 'temporary' in page.locator('.walkBar').inner_text()

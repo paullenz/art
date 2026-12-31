@@ -68,14 +68,115 @@ header nav{gap:14px}
 .lookPair img{height:auto;max-height:67vh}
 .lookPair figcaption{margin:10px 0}
 .lookPair figcaption a{color:var(--red)}
-.lookPair details{border-block:1px solid var(--line)}
+.lookPair figure{position:sticky;top:18px;align-self:start}
+.enlargeLook{display:block;border:0;cursor:zoom-in;width:100%;padding:0}
+.discoveryText{max-width:64ch;line-height:1.6}
+.discoveryText p{margin:0 0 1em}
+.discoveryText .walkActions{border-top:1px solid var(--line);padding-top:15px}
+.discover .discoveryText .walkActions{margin-top:16px}
+.discover .discoveryText .credit{margin-bottom:14px}
+.discover>h2{margin-top:34px;font-size:28px}
 @media(max-width:750px){
  .discoverGrid{grid-template-columns:1fr;gap:16px}
  .discoverGrid a{grid-template-columns:32% 1fr;gap:6px 14px;align-items:end}
  .discoverGrid img{grid-row:1/3;height:110px}
  .discoverGrid small{align-self:start}
  .lookPair{display:block}
+ .lookPair figure{position:static;margin-bottom:18px}
  .lookPair img{max-height:48vh}
  .discover .walkActions{gap:10px 14px;margin:0 0 16px}
  .lookPair .walkActions{margin-top:16px}
+}
+.guideMenu,.pictureLesson{padding-top:26px}
+.guideMenu h1,.pictureLesson h1{font-size:clamp(33px,5vw,54px);line-height:1.05;margin:10px 0 14px}
+.guideMenu>p{margin:0 0 18px;font-size:18px;line-height:1.4}
+.guideCard{display:grid;grid-template-columns:30% 1fr;align-items:center;gap:clamp(14px,3vw,30px);border-top:1px solid var(--line);padding:18px 0}
+.guideCard img{width:100%;height:auto;max-height:195px;object-fit:contain}
+.guideCard h2{font-size:clamp(23px,3vw,33px);line-height:1.1;margin:0}
+.guideCard p{font:15px/1.4 system-ui;margin:8px 0;color:#51483a}
+.guideCard span,.guideMenu summary{font:600 14px/1.5 system-ui;color:var(--red);cursor:pointer}
+.guideCard:hover{text-decoration:none}
+.guideCard:hover span{text-decoration:underline}
+.guideMenu .quiz{border-top:1px solid var(--line);padding-top:18px}
+.pictureLesson .plate img{max-height:46vh;height:auto}
+.reading.guideMenu,.reading.pictureLesson{margin-top:0;max-width:1040px}
+/* One compact header with the same five choices as the front page. */
+body>header{height:auto;min-height:72px;gap:8px;padding-block:10px;flex-wrap:nowrap}
+body>header .utilities{font:15px/1.4 system-ui;gap:20px;flex-wrap:nowrap}
+#siteMenu{position:relative;margin:0}
+#siteMenu summary,.utilities .search{display:flex;align-items:center;gap:6px;cursor:pointer;min-height:44px;font:inherit;list-style:none}
+#siteMenu summary::-webkit-details-marker{display:none}
+#siteMenu summary:before{content:"";width:16px;height:10px;background:linear-gradient(currentColor 0 1px,transparent 1px 45%,currentColor 45% 55%,transparent 55% 90%,currentColor 90%)}
+#siteMenu[open] summary{color:var(--red)}
+#siteMenu nav{position:absolute;right:0;top:100%;background:#fffdf7;border:1px solid var(--line);padding:12px 20px;box-shadow:0 12px 36px #32240f20;display:grid;grid-template-columns:1fr 1fr;width:min(90vw,530px);max-height:calc(100dvh - 70px);overflow:auto;gap:20px;z-index:12;font:15px/1.3 system-ui}
+#siteMenu nav>div+div{border-left:1px solid var(--line);padding-left:20px}
+#siteMenu nav a{display:flex;align-items:center;width:100%;min-height:42px;padding:5px 0}
+#siteMenu nav a.active{box-shadow:none;font-weight:600}
+#siteMenu nav>div:first-child a{font:21px/1.15 Georgia,serif;min-height:54px}
+header .search svg{width:18px}
+.indexPage,.comparePage,.field:has(.cityGrid){padding-top:clamp(24px,3vw,48px)}
+.indexPage h1,.comparePage h1{margin:0 0 14px;font-size:clamp(34px,4.2vw,64px)}
+.indexPage .searchFields{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;margin-bottom:0}
+.indexPage #query{min-width:0}
+.filters,.indexPage .directory,.otherPairs,.visitExtras{margin:0}
+.filters summary,.visitExtras summary,.otherPairs summary,.indexPage .directory summary{color:var(--red);font:15px/1.4 system-ui;cursor:pointer;padding:10px 0}
+.filters[open]{grid-column:1/-1}
+.filters[open]+#count{grid-row:1;grid-column:2/4}
+.filters[open] select{margin:0 8px 8px 0}
+#subjectMatches small{flex-basis:100%}
+#subjectMatches{row-gap:6px}
+.subjectMenu h2,.indexPage .topicHeading{font-size:clamp(24px,2.2vw,36px);margin:20px 0 10px}
+.subjectMenu>div{display:grid;grid-template-columns:1fr 1fr;gap:0 4vw}
+.subjectMenu a,.subjectMenu .mirrorPath a{display:grid;grid-template-columns:84px 1fr;align-items:center;gap:18px;padding:14px 0;border-top:1px solid var(--line);font:clamp(21px,1.75vw,29px)/1.15 Georgia,serif;text-decoration:none}
+.subjectMenu a:hover span{color:var(--red)}
+.subjectMenu img{width:84px;height:88px;object-fit:contain;background:#eee9dc}
+.subjectMenu small{display:block;font:15px/1.35 system-ui;color:#605747;text-transform:none;letter-spacing:0;margin-top:5px}
+.visitExtras{border-top:1px solid var(--line);padding:12px 0}
+.visitExtras summary{font-size:17px}
+.comparePage .pairQuestion{font:clamp(18px,1.6vw,23px)/1.45 Georgia,serif;margin:8px 0;max-width:48em}
+.comparePage .sharedZoom,.comparePage .compareTools{margin:8px 0 14px}
+.comparePage .compareTools .row{margin:0}
+.comparePage .sharedZoom label{font:15px system-ui}
+@media(max-width:750px){
+ body>header{min-height:58px;padding-block:5px}
+ body>header .utilities{font-size:14px;gap:14px}
+ .subjectMenu>div{display:block}
+ .subjectMenu a,.subjectMenu .mirrorPath a{grid-template-columns:70px 1fr;gap:12px}
+ .subjectMenu img{width:70px;height:82px}
+ .indexPage .searchFields{grid-template-columns:minmax(0,1fr) auto;gap:0 12px}
+ .indexPage .searchFields #count{grid-column:1/-1;font:14px/1.4 system-ui;margin-top:8px}
+ .indexPage .searchFields .filters[open]+#count{grid-row:auto}
+ .indexPage .searchFields #query{font-size:16px;padding:12px 9px}
+ .comparePage .compareTools button{padding:9px;font-size:13px}
+ .comparePage .compareTools .row{gap:6px}
+}
+@media(max-width:550px){
+ #siteMenu nav{grid-template-columns:1fr;gap:7px}
+ #siteMenu nav>div+div{border-left:0;padding:6px 0 0;border-top:1px solid var(--line)}
+ #siteMenu nav>div:first-child a{min-height:44px}
+}
+@media(max-width:380px){
+ body>header .utilities{font-size:13px;gap:12px}
+ body>header .search svg{display:none}
+}
+.welcome .hero small span{white-space:nowrap}
+.indexPage .searchFields #count[hidden]{display:none}
+.indexPage .searchFields:has(.filters[open]){grid-template-columns:minmax(0,1fr) auto}
+.indexPage .searchFields:has(.filters[open]) #query{grid-column:1/-1}
+.indexPage .searchFields:has(.filters[open]) #count{grid-column:1/-1;grid-row:auto}
+.filters:not([open]){max-width:12rem}
+.comparePage:not(:has(.otherPairs[open])) .pair select{display:none}
+.comparePage .sharedZoom input{vertical-align:middle}
+.field .cityGrid span{display:block;font:15px/1.5 system-ui;color:#615543}
+.walkBar>a{font:15px system-ui;color:var(--red)}
+@media(max-width:750px){
+ .filters:not([open]){max-width:110px}
+ .field .cityGrid{grid-template-columns:1fr;margin:22px 0}
+ .field .cityGrid a{display:grid;grid-template-columns:32% 1fr;gap:4px 15px;align-items:center;padding-top:16px;border-top:1px solid var(--line)}
+ .field .cityGrid img{grid-row:1/4;height:102px;aspect-ratio:auto;margin:0}
+ .field .cityGrid h2{font-size:25px;line-height:1.12;margin:0}
+ .field .cityGrid p{grid-column:1/-1;font-size:16px;margin:6px 0}
+ .field .cityGrid span{font-size:14px}
+ .field:has(.cityGrid) .lead{font-size:19px;margin:10px 0}
+ .comparePage .pair .detailWindow,.comparePage .pair img{height:29vh}
 }
