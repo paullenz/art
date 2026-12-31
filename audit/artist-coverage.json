@@ -2596,6 +2596,73 @@
         "312_1",
         "312_2"
       ]
+    },
+    {
+      "id": "a313",
+      "name": "Margarito d’Arezzo",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "313_1",
+        "313_2"
+      ]
+    },
+    {
+      "id": "a314",
+      "name": "Master of Saint Francis",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "314_1",
+        "314_2",
+        "314_3"
+      ]
+    },
+    {
+      "id": "a315",
+      "name": "Jacopo Torriti",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "315_1",
+        "315_2"
+      ]
+    },
+    {
+      "id": "a316",
+      "name": "Master Honoré",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "316_1",
+        "316_2"
+      ]
+    },
+    {
+      "id": "a317",
+      "name": "Jeanne and Richard de Montbaston",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "317_1",
+        "317_2"
+      ]
+    },
+    {
+      "id": "a318",
+      "name": "Jean Le Noir and Bourgot",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "318_1",
+        "318_2"
+      ]
     }
   ],
   "possible_mentions": {
@@ -2618,6 +2685,8 @@
     ],
     "Jean Pucelle": [
       "a194",
+      "a316",
+      "a318",
       "catalogue"
     ],
     "Joris Hoefnagel": [
@@ -2874,6 +2943,7 @@
     ],
     "Coppo di Marcovaldo": [
       "a223",
+      "a313",
       "catalogue",
       "records"
     ],

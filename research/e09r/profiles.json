@@ -1,0 +1,362 @@
+{
+  "313": {
+    "name": "Margarito d’Arezzo",
+    "aliases": "Margaritone da Arezzo Margarito of Arezzo",
+    "life": "documented 1262",
+    "city": "Arezzo",
+    "region": "Italy",
+    "year": 1263,
+    "topics": [
+      "t1",
+      "t2",
+      "t15"
+    ],
+    "relation": [
+      "A child on a throne",
+      "Track the child’s knees. Which side of the throne takes his weight?",
+      "223_1",
+      "313_1"
+    ],
+    "events": [
+      [
+        "1262",
+        "A painter called Margarito is documented at Arezzo."
+      ],
+      [
+        "c.1263–64",
+        "Suggested date for the London panel."
+      ],
+      [
+        "1857",
+        "The National Gallery buys the panel."
+      ],
+      [
+        "1872",
+        "The Sargiano Francis enters the civic collection."
+      ],
+      [
+        "1975",
+        "Conservation reveals repainting."
+      ]
+    ],
+    "opening": [
+      "In Arezzo a friar holds up a wounded hand.",
+      "In London a bishop interrupts an execution.",
+      "Both pictures carry the name of a painter who could make a saint instantly recognisable."
+    ],
+    "refs": {
+      "r0_4": [
+        "National Gallery · The painter and his signatures",
+        "https://www.nationalgallery.org.uk/artists/margarito-d-arezzo"
+      ],
+      "d0_1": [
+        "Dillian Gordon · Catalogue of Italian paintings before 1400",
+        "https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2011/the-virgin-and-child-enthroned-with-narrative-scenes"
+      ],
+      "b0_5": [
+        "Treccani · The Francis panels",
+        "https://www.treccani.it/enciclopedia/margarito-d-arezzo_%28Dizionario-Biografico%29/"
+      ]
+    }
+  },
+  "314": {
+    "name": "Master of Saint Francis",
+    "aliases": "Maestro di San Francesco Master of St Francis",
+    "life": "active c. 1255–80",
+    "city": "Assisi and Perugia",
+    "region": "Italy",
+    "year": 1272,
+    "topics": [
+      "t1",
+      "t2"
+    ],
+    "relation": [
+      "Francis shows his hands",
+      "What is gained by opening the book?",
+      "313_2",
+      "314_2"
+    ],
+    "events": [
+      [
+        "c.1255",
+        "Early activity associated with Assisi."
+      ],
+      [
+        "1262",
+        "Early Christian sarcophagus found at Perugia."
+      ],
+      [
+        "1272",
+        "Painted cross for San Francesco al Prato."
+      ],
+      [
+        "1793",
+        "Ottley sees fragments in Perugia."
+      ]
+    ],
+    "opening": [
+      "One altar could show a different painting to each half of a church.",
+      "A saw made it possible to sell the two sides separately.",
+      "Which pictures could the friars once see from their places in the choir?"
+    ],
+    "refs": {
+      "r1_0": [
+        "National Gallery of Art · The formation of a catalogue",
+        "https://www.nga.gov/artists/1700-master-saint-francis"
+      ],
+      "d3_1": [
+        "Galleria Nazionale dell’Umbria · The suspended cross",
+        "https://gallerianazionaledellumbria.it/en/accessibility/tactile-resources/master-of-saint-francis-room-1/"
+      ],
+      "d3_2": [
+        "Galleria Nazionale dell’Umbria · The altar fragments",
+        "https://gallerianazionaledellumbria.it/opere/73426-dossale-bifacciale-frammenti/"
+      ],
+      "r1_1": [
+        "National Gallery of Art · John and the Perugia provenance",
+        "https://www.nga.gov/artworks/41626-saint-john-evangelist"
+      ]
+    }
+  },
+  "315": {
+    "name": "Jacopo Torriti",
+    "aliases": "Iacopo Torriti Jacopo Turriti",
+    "life": "active late thirteenth century",
+    "city": "Rome",
+    "region": "Italy",
+    "year": 1295,
+    "topics": [
+      "t0",
+      "t6",
+      "t15"
+    ],
+    "relation": [
+      "Two beds for Mary",
+      "How many people gather round a birth and a death?",
+      "81_1",
+      "315_1"
+    ],
+    "events": [
+      [
+        "1288",
+        "Nicholas IV becomes pope."
+      ],
+      [
+        "c.1291",
+        "Lateran design."
+      ],
+      [
+        "1292",
+        "Death of the patron."
+      ],
+      [
+        "1295",
+        "Recorded date of the Marian apse."
+      ],
+      [
+        "1880s",
+        "Lateran mosaic remade."
+      ]
+    ],
+    "opening": [
+      "Four windows leave an unusually important patch of solid wall.",
+      "Below a coronation in heaven lies a bed on earth.",
+      "Both can be seen from the nave of Santa Maria Maggiore."
+    ],
+    "refs": {
+      "r2_1": [
+        "Treccani · The new apse and its windows",
+        "https://www.treccani.it/enciclopedia/jacopo-torriti_%28Enciclopedia-dell%27-Arte-Medievale%29/"
+      ],
+      "d1_3": [
+        "Dizionario Biografico degli Italiani · Chronology and reconstruction",
+        "https://www.treccani.it/enciclopedia/iacopo-torriti_%28Dizionario-Biografico%29/"
+      ]
+    }
+  },
+  "316": {
+    "name": "Master Honoré",
+    "aliases": "Maître Honoré Honoré d’Amiens Maitre Honore",
+    "life": "documented 1289–1312",
+    "city": "Paris",
+    "region": "Northern Europe",
+    "year": 1290,
+    "topics": [
+      "t0",
+      "t15"
+    ],
+    "relation": [
+      "A miniature inside a letter",
+      "Find the first letter a reader would say aloud in each prayer.",
+      "194_1",
+      "316_2"
+    ],
+    "events": [
+      [
+        "1279",
+        "Laurent compiles a manual for Philip III."
+      ],
+      [
+        "c.1290",
+        "Cambridge leaves painted."
+      ],
+      [
+        "1292",
+        "Honoré assessed for tax in Paris."
+      ],
+      [
+        "1906",
+        "Cockerell identifies a detached leaf."
+      ],
+      [
+        "1934",
+        "Cambridge acquires its companion."
+      ]
+    ],
+    "opening": [
+      "A pig and a bird share a precious blue.",
+      "In a book made to distinguish right from wrong, even an apparently simple choice of colour is worth a second look.",
+      "The evidence survives under magnification in Cambridge."
+    ],
+    "refs": {
+      "b3_0": [
+        "Fitzwilliam Museum · Cockerell and the dispersed book",
+        "https://cockerel.fitzmuseum.cam.ac.uk/friends/master-honore"
+      ],
+      "b3_2": [
+        "Fitzwilliam Museum · Tax, patronage and attribution",
+        "https://www.fitzmuseum.cam.ac.uk/explore-our-collection/highlights/MS-192"
+      ],
+      "f3_1": [
+        "Fitzwilliam Museum · Pigments and infrared imaging of MS 368",
+        "https://www.fitzmuseum.cam.ac.uk/illuminated/manuscript/discover/leaves-from-laurent-dorleans-la-somme-le-roi/technique/underdrawing-84/folio/ms-368"
+      ],
+      "f3_3": [
+        "Fitzwilliam Museum · Chastity and Lust",
+        "https://data.fitzmuseum.cam.ac.uk/id/object/209484"
+      ]
+    }
+  },
+  "317": {
+    "name": "Jeanne and Richard de Montbaston",
+    "aliases": "Jeanne de Montbaston Richard de Montbaston Montbaston workshop",
+    "life": "documented 1338–53",
+    "city": "Paris",
+    "region": "Northern Europe",
+    "year": 1345,
+    "topics": [
+      "t0",
+      "t15"
+    ],
+    "relation": [
+      "Off the line",
+      "What keeps a figure in the lower margin from falling off the page?",
+      "194_1",
+      "317_1"
+    ],
+    "events": [
+      [
+        "1338",
+        "Richard recorded as a Paris bookseller."
+      ],
+      [
+        "c.1325–50",
+        "Library dating of Français 25526."
+      ],
+      [
+        "1348",
+        "Richard advertises his services in the Golden Legend."
+      ],
+      [
+        "1353",
+        "Jeanne recorded as a sworn illuminator."
+      ]
+    ],
+    "opening": [
+      "In a Paris romance a woman sits at a sloping desk.",
+      "We know the name of a woman who could have painted her.",
+      "How many steps separate that knowledge from a self-portrait?"
+    ],
+    "refs": {
+      "r4_0": [
+        "IRHT Initiale · The workshop and the Rouse hypothesis",
+        "https://initiale.irht.cnrs.fr/intervenant/2113"
+      ],
+      "r4_1": [
+        "IRHT Jonas · Jeanne’s professional record",
+        "https://jonas.irht.cnrs.fr/consulter/intervenant/detail_intervenant.php?intervenant=1174"
+      ],
+      "b5_1": [
+        "University of Michigan · Identifying hands from the Golden Legend",
+        "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/110492/mgarcias_1.pdf?isAllowed=y&sequence=1#page=90"
+      ],
+      "j1_3": [
+        "University of Michigan · Variation across copies of the Rose",
+        "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/110492/mgarcias_1.pdf?isAllowed=y&sequence=1#page=135"
+      ]
+    }
+  },
+  "318": {
+    "name": "Jean Le Noir and Bourgot",
+    "aliases": "Bourgot Le Noir Jean Lenoir Bourgotte",
+    "life": "active in the fourteenth century",
+    "city": "Paris and Bourges",
+    "region": "Northern Europe",
+    "year": 1348,
+    "topics": [
+      "t0",
+      "t6"
+    ],
+    "relation": [
+      "Family prayer books",
+      "How does colour change the outline of a grey figure?",
+      "194_1",
+      "318_1"
+    ],
+    "events": [
+      [
+        "1332",
+        "Bonne marries the duke of Normandy."
+      ],
+      [
+        "1349",
+        "Death of Bonne, for whom the book was made."
+      ],
+      [
+        "1358",
+        "Jean receives a house and Bourgot is associated with the workshop."
+      ],
+      [
+        "1372",
+        "Jean appears in the accounts of the duke of Berry."
+      ],
+      [
+        "1375",
+        "Jean recorded at Bourges."
+      ]
+    ],
+    "opening": [
+      "Three riders meet three corpses.",
+      "The family that owned this tiny book kept returning to the same workshop.",
+      "Its most elusive member is the illuminator Bourgot."
+    ],
+    "refs": {
+      "b4_0": [
+        "IRHT Initiale · Jean in Paris and Bourges",
+        "https://initiale.irht.cnrs.fr/en/intervenant/2197"
+      ],
+      "b4_4": [
+        "Smarthistory · Bourgot and the patronage of two generations",
+        "https://smarthistory.org/jean-le-noir-bourgot-miniature-of-christ-wound-passion-prayer-book-bonne-luxembourg/"
+      ],
+      "j0_0": [
+        "A Matter of Life and Death · The text on leaves 321–327",
+        "https://scispace.com/pdf/a-matter-of-life-and-death-forms-functions-and-audiences-for-admqj61xy6.pdf#page=100"
+      ],
+      "f4_3": [
+        "The Met · Earlier attribution including Bourgot",
+        "https://blog.metmuseum.org/cloistersgardens/2010/12/10/decembers-labors/6986_450/"
+      ]
+    }
+  }
+}

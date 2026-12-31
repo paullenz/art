@@ -6,7 +6,7 @@
     "sections": 10,
     "inline_pairs": 3,
     "timeline_events": 6,
-    "connections": 4,
+    "connections": 5,
     "id": "a0"
   },
   {
@@ -626,7 +626,7 @@
     "sections": 14,
     "inline_pairs": 3,
     "timeline_events": 2,
-    "connections": 1,
+    "connections": 2,
     "id": "a81"
   },
   {
@@ -1276,7 +1276,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 3,
-    "connections": 6,
+    "connections": 9,
     "id": "a194"
   },
   {
@@ -1566,7 +1566,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 3,
+    "connections": 4,
     "id": "a223"
   },
   {
@@ -2458,5 +2458,65 @@
     "timeline_events": 7,
     "connections": 3,
     "id": "a312"
+  },
+  {
+    "name": "Margarito d’Arezzo",
+    "reading_words": 1211,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a313"
+  },
+  {
+    "name": "Master of Saint Francis",
+    "reading_words": 1220,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a314"
+  },
+  {
+    "name": "Jacopo Torriti",
+    "reading_words": 1231,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a315"
+  },
+  {
+    "name": "Master Honoré",
+    "reading_words": 1221,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a316"
+  },
+  {
+    "name": "Jeanne and Richard de Montbaston",
+    "reading_words": 1234,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a317"
+  },
+  {
+    "name": "Jean Le Noir and Bourgot",
+    "reading_words": 1251,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a318"
   }
 ]
