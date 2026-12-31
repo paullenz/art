@@ -12,25 +12,25 @@ const paths = {
  'babies','t21','t28','babies thrones angels heaven grief body supper danger death'],
  portraits:['People and portraits','12_3','How much can a likeness tell us about a stranger?',
  'Margaret van Eyck has turned her head towards us. Her husband painted her, a fact that makes it tempting to read an entire marriage into her expression. Clothes, inscriptions and the angle of a shoulder give us other ways of getting acquainted. Sometimes the most revealing part of a portrait is the piece of furniture the sitter leans on.',
- 'faces','t36','t44','faces dress miniatures books touch secrets'],
+ 'faces','a44','a12','faces dress miniatures books touch secrets'],
  space:['Space and perspective','10_7','How a flat wall can open into a chapel.',
  'Imagine standing in a church and looking up at a ceiling that nobody could ever reach. The whole chapel, right down to the ledge where two people kneel, is painted on a wall. Masaccio could make the ceiling seem high because he had decided how far above the floor your eyes would be. A mirror offers quite another way of extending a room.',
  'rooms','t11','t17','rooms glass square columns flight weight'],
  money:['Money and patronage','12_1','Who paid for a picture, and what did they get in return?',
- 'We can see the fruit on the windowsill and the hairs on a little dog. The terms on which Jan van Eyck painted the couple behind it are far harder to recover. In other pictures the people who paid are keen to advertise the fact. Some kneel beside a saint. A whole trade might club together to secure a place in church.',
- 'patrons','t33','t26','patrons money'],
+ 'We can see the fruit on the windowsill and the hairs on a little dog. The terms on which Jan van Eyck painted the couple behind it are far harder to recover. In other pictures the people who paid are keen to advertise the fact. Some kneel beside a saint. A brotherhood might commission a whole roomful of pictures.',
+ 'patrons','t26','t31','patrons money'],
  women:['Women and art','73_1','Finding the makers of portraits, books and embroidery.',
  'A woman sits at a keyboard. How could someone looking at her portrait know she had also painted it? For an artist, a self-portrait could double as a sample of work to show a prospective customer. Finding the women who made a book or embroidered a vestment can take us away from the object altogether, into accounts of who was paid for what.',
  'self','imprints','a74','self'],
  everyday:['Everyday life','35_2','Games, meals and the people who do the work.',
  'The boy playing cards has no idea how interesting his hand is to the man behind him. We have the pleasure of knowing more than he does. Pictures of meals and games often offer us this privileged seat at the table. They also leave questions about who prepared the food and who will have to clear up afterwards.',
- 'food','t46','t48','food harvest birth sleep crowds journeys time'],
+ 'food','a42','a359','food harvest birth sleep crowds journeys time'],
  power:['Art and political power','4_11','The view from a town hall or a royal court.',
  'What would persuade a councillor that a city was well run? In Siena, Ambrogio Lorenzetti painted the answer across the walls of a room where the city’s governors met. Part of his case rests on people being able to get to market safely. A ruler commissioning a portrait had a rather different audience to impress.',
- 'city','t6','t29','city kings war horses'],
+ 'city','t6','a355','city kings war horses'],
  nature:['Landscape and nature','42_25','How painters found room for weather, distance and work.',
  'Bruegel’s hunters still have a long way to walk. From where we stand we can already see what people are doing on the ice below. A landscape gives us the peculiar pleasure of being in two places at once. The further the eye travels, the fewer marks a painter needs to suggest a person, a boat or a distant town.',
- 'snow','seasons','t50','snow woods water earth animals flowers light']
+ 'snow','seasons','a51','snow woods water earth animals flowers light']
 }
 const routeNames={imprints:'Women who made books and embroidery',seasons:'Bruegel’s year in six paintings'}
 function pathFor(id){

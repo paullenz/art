@@ -50,7 +50,7 @@ function archiveShell(id,standalone=false){
  <div class="row">
  <input type="search" aria-label="Search the wider collection" placeholder="Search titles, museums or artists">
  <select aria-label="Filter by type"><option value="">All types</option></select>
- <select aria-label="Filter by catalogue status"><option value="">All records</option><option value="period">Dated 1250–1600</option><option value="outside">Outside 1250–1600</option><option value="undated">Undated</option><option value="copy">Possible copies</option><option value="qualified">Qualified attribution</option><option value="source">Source only</option></select>
+ <select aria-label="Filter by catalogue status"><option value="">All records</option><option value="period">Dated 1250–1600</option><option value="undated">Undated</option><option value="copy">Possible copies</option><option value="qualified">Qualified attribution</option><option value="source">Source only</option></select>
  <select aria-label="Order the catalogue"><option value="date">By date</option><option value="title">By title</option><option value="museum">By collection</option></select>
  </div>
  <div class="row"><span role="status" class="archive-count">Loading catalogue…</span>
@@ -176,7 +176,7 @@ async function loadArchive(a){
   return
  }
  const unique=new Set()
- rows=rows.filter(w=>{if(unique.has(w.file))return false;unique.add(w.file);return true})
+ rows=rows.filter(w=>{if(archivePeriod(w)==='outside'||unique.has(w.file))return false;unique.add(w.file);return true})
  for(const k of [...new Set(rows.map(w=>w.kind).filter(Boolean))].sort())kind.add(new Option(k,k))
  function more(){
   const next=results.slice(shown,shown+24)

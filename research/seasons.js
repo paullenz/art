@@ -34,7 +34,7 @@ function seasonsRoom(){
  <figcaption>Joachim Patinir · <a href="https://www.museodelprado.es/coleccion/obra-de-arte/wd/116e5d91-b895-48cf-9cf1-3bd5bf17f983">Landscape with Saint Jerome</a> · Prado, P001614 · <a href="https://commons.wikimedia.org/wiki/File:Paisaje_con_san_Jerónimo,_Joachim_Patinir,_Museo_del_Prado.jpg">Public domain, Wikimedia Commons</a></figcaption></figure>
  <figure><a href="#42_11">${img('42_11')}</a><figcaption><a href="#42_11">The Penitent Magdalene</a> · Johannes and Lucas van Doetecum after Bruegel · The Met, CC0</figcaption></figure></div>
  <p><a href="#t13/seasons">Patinir and a river that goes nowhere in particular →</a></p>
- <h2>A winter in the family</h2><p><a href="#a42/workshop">A signature on a barrel · How the workshop repeated a design →</a></p><p><a href="#compare/42_26/69_1">Compare the Brussels paintings of 1566 and 1610 →</a> Allow for the frame on the later photograph. Can the same pattern have served for the travellers and the village?</p>
+ <h2>Roads through a landscape</h2>
  ${shelf('42_26','70_2','42_9')}
  <h2>The working day</h2>${shelf('83_2','82_1','67_1')}
  <h2>Roads and processions</h2>${shelf('51_1','67_2','54_2','62_2')}

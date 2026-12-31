@@ -105,7 +105,7 @@ const ReaderNav=(()=>{
       <div>${choices.map(([id,label])=>link(id,label)).join('')}</div>
       <div>${link('timeline','Timeline')}${link('artists','Artists')}
       ${link('compare','Compare two works')}${link('connections','Artist connections')}
-      ${link('notebook','My notebook')}${link('about','About and sources')}</div>`
+      ${link('notebook','My notebook')}</div>`
     document.addEventListener('click',event=>{
       if(menu.open&&(!menu.contains(event.target)||event.target.closest('a')))menu.open=false
     })
@@ -309,12 +309,12 @@ const ReaderNav=(()=>{
       })
       document.title='Visit a gallery · The History of Looking'
     }
-    if(page==='course'&&!l)main.querySelector('.courseIntro')?.insertAdjacentHTML('beforebegin','<details class="courseBox"><summary>How do I check my work?</summary><p>Use the examples and marking guides to review your own answers. Private submission is available only to the course owner. Year Two starts at Term 4 after Week 24 of Year One.</p></details>')
+    if(page==='course'&&!l)main.querySelector('.courseIntro')?.insertAdjacentHTML('beforebegin','<details class="courseBox"><summary>How do I check my work?</summary><p>Use the examples and marking guides to review your own answers. Private submission is available only to the course owner.</p></details>')
     if(page==='timeline'){
       document.title='Timeline · The History of Looking'
       $('.bar input').focus({preventScroll:true})
     }
-    if(page==='course'&&!l)main.querySelector('.courseCover h1')?.insertAdjacentHTML('afterend','<div class="commitment">Year One · 24 weeks, about two hours a week.<br>Try the first lesson at your own pace. Year Two is a 16-week draft.</div>')
+    if(page==='course'&&!l)main.querySelector('.courseCover h1')?.insertAdjacentHTML('afterend','<div class="commitment">Year One · 24 weeks, about two hours a week.<br>Try the first lesson at your own pace.</div>')
     if(page==='course'&&l){
       const summary=main.querySelector('.handin summary')
       if(summary)summary.textContent='Submit for marking · course owner only'

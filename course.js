@@ -545,9 +545,7 @@ function board(){
  return `<a class="weekRow" href="#course/${n}"><small>${String(n).padStart(2,'0')}</small>${img(w.pair[0],'')}<div><h3>${w.title}</h3><span>${w.question}</span></div><small>${state(n).done?'✓ Complete':n<=foundations.cases.length?'Full lesson':'Study guide'} →</small></a>`
  }).join('')}</div>`).join('')}
  <div class="courseBox"><h2>After Week 24</h2>
- <p>Bring your Week 23 reading of the tribunal and your Week 24 thesis to a final revision session. Separate the painter’s reported words from your own view of his picture. Then put your notes away for the ${link('course/final','Year One final examination')}. Year Two is a working draft. Its lessons begin with Term 4. The numbering skips Term 3, so you can go straight from Week 24 to ${link('course/y2w01','the first week of Year Two')}.</p>
- <p id="laterProgress">${[...yearTwo.weeks.keys()].filter(id=>progress[id]?.done).length} of ${yearTwo.weeks.size} Year Two weeks complete</p></div>
- ${yearTwo.board(progress)}
+ <p>Bring your Week 23 reading of the tribunal and your Week 24 thesis to a final revision session. Separate the painter’s reported words from your own view of his picture. Then put your notes away for the ${link('course/final','Year One final examination')}.</p></div>
  </section></div>`
 }
 const input=(id,label)=>`<label class="courseNote">${label}<textarea id="${id}" aria-describedby="${id}Count"></textarea></label><div class="hint" id="${id}Count"></div>`
