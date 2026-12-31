@@ -183,6 +183,20 @@ def exercise(browser,width):
     assert 'bless' in page.locator('.pictureLesson').inner_text()
     assert page.locator('.guidePicture figcaption a').evaluate_all('links=>links.map(a=>a.hash)')==['#0_1','#2_10','#1_2']
     click('study','main')
+    for key,anchor,absent in [
+        ('discover/83_2','tapestry','fire'),
+        ('discover/67_1','second cow','human legs'),
+        ('discover/149_2','paper','hood'),
+        ('guide/food','tapestry','fire'),
+        ('guide/self','Catharina van Hemessen','Sofonisba'),
+        ('guide/artifice','paper','edge of the veil'),
+    ]:
+        go(key)
+        prose=page.locator('.pictureLesson' if key.startswith('guide/') else '.singleLook').inner_text()
+        assert anchor in prose and absent.lower() not in prose.lower(),key
+        if key=='discover/149_2':
+            assert page.locator('.discoveryText a[href="#discover/149_1"]').count()==1
+    go('study')
     for guide in ('rooms','thrones','patrons','glass'):
         click('guide/'+guide,'.guideMenu')
         assert page.locator('.pictureLesson figure').count()==3

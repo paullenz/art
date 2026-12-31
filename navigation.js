@@ -3,7 +3,7 @@ const ReaderNav=(()=>{
   const articles={
     rooms:{
       name:'What makes a room believable?',
-      intro:'Imagine stepping into each of these paintings. Where would you put your feet?',
+      intro:'A tiled floor, a vaulted ceiling and a mirror each give us a place to stand in a room that exists only in paint.',
       pictures:[
         ['5_9','A wall goes missing',
           'Follow the white upright between the bed and the women coming in from the right. It reaches the arch like part of a frame. Look down at the floor, though, and the women seem quite able to walk round it.',
@@ -15,7 +15,7 @@ const ReaderNav=(()=>{
           'Here is a small experiment you can do in a real room. Stand up, look at the join between the ceiling and a side wall, then sit down without taking your eyes off it. Watch the angle change. Masaccio had to choose which of those two views his visitors would get.'],
         ['12_1','The room continues behind you',
           'The floorboards lead straight to the back wall. There, between the two heads, a small round mirror offers a view in the opposite direction.',
-          'In the glass you can see the backs of the couple and, further away, two figures at a doorway. Try stepping backwards in your imagination. You might bump into somebody.',
+          'In the glass you can see the backs of the couple and, further away, two figures at a doorway. The visitors in the doorway occupy much the same position as we do in front of the painting.',
           'Try to draw a plan of the room with the window on the left and the bed on the right. The near wall is the hard part. The mirror gives you evidence for a door, but a curved surface is a treacherous instrument for measuring the width of a room.']
       ],
       conclusion:'Lorenzetti gives you the freedom to look into two rooms at once. Masaccio finds you a particular spot in the church. Van Eyck goes a step further and gives you company there.'
@@ -26,27 +26,27 @@ const ReaderNav=(()=>{
       pictures:[
         ['0_1','Gold lines trace a bend',
           'Start below the child. Fine gold strokes spread out across the blue robe, turn a corner and run down towards Mary’s feet. Follow the change of direction and you can feel where a thigh ends and a shin begins.',
-          'Now look underneath the seat. Four men fit into the arches below. Cimabue has made the throne big enough to be a building, yet a few thin strokes tell us how a person sits on it.',
-          'Now follow a line on the robe until it meets a hand. A moment ago the gold was helping you to read a body beneath cloth. Beside the hand it brings the pattern of the surface into sharp focus. How readily can you hold both impressions together?'],
-        ['1_6','A foot needs somewhere to rest',
-          'Duccio turns the throne so that we can see along one side. Find the little platform beneath Mary’s shoes and follow its edge back towards the seat.',
-          'Try putting your own feet in that position. The distance from the footrest up to the seat gives you a measure for the length of her legs. It helps you find the knees even where the dark blue cloth gives very little away.',
-          'The angels make a useful check on our sense of the furniture. Find the lowest pair and follow the edge of the throne upwards past the others. Could you put each angel’s feet on a firm support? The seat seems considerably easier to use for Mary than for her attendants.'],
+          'Four men fit into the arches underneath the seat. Cimabue has made the throne big enough to be a building, yet a few thin strokes tell us how a person sits on it.',
+          'Where the robe meets Mary’s hand, the gold looks like a pattern worked into the surface of the cloth. Across her lap, those same fine lines reveal the shape of the body underneath.'],
+        ['1_6','A throne seen from the front',
+          'Duccio places us directly in front of the throne. The tall uprights frame Mary on either side. Near the bottom, a patterned platform projects towards us beneath the hem of her blue robe.',
+          'A narrow line of gold winds across the blue. It changes direction just beneath the child’s bare feet, where the cloth runs over Mary’s knee and falls towards the platform.',
+          'Three angels kneel on either side, one pair above another. We can see where Mary’s weight rests, but the angels have no visible steps beneath them. The throne gives us a clear sense of height while the angels seem free of gravity.'],
         ['2_10','Light falls across a lap',
           'In Giotto’s painting look for two broad patches of lighter blue below the child. They come forward towards you. The darker fold between them seems to sink back.',
           'Imagine a small ball placed on the cloth. Where would it settle? The hollow between the knees tells us as much about the shape of the body as the raised parts on either side.',
           'Bring your eye down to the two kneeling angels in white. Their turned bodies offer another lesson in finding a joint through fabric. A knee makes an abrupt change in the direction of the cloth. A shoulder produces a gentler slope. Try tracing the difference with your finger.']
       ],
-      conclusion:'Cover the faces and look again. You can still make out the bend of a leg from a line of gold, the angle of a footrest or a patch of light. Which woman seems to put most weight on her seat?'
+      conclusion:'Cover the faces and look again. You can still make out the bend of a leg from a line of gold, the fall of a hem or a patch of light. Which woman seems to put most weight on her seat?'
     },
     patrons:{
       name:'Can you spot the man who paid for the painting?',
       intro:'Meet Tommaso Portinari, a Florentine banker in Bruges. Then try to pick him out in a family group.',
       pictures:[
         ['19_7','A face to remember',
-          'Hans Memling gives Portinari a dark background and a black coat. The edge of the coat is hard to find. The edge of the face is wonderfully clear.',
+          'Hans Memling gives Portinari a dark background and a black coat. The edge of the coat is hard to find. The light on his face picks out every change in its outline.',
           'Follow the line from the bridge of the nose to the tip, then down past the thin lips to the chin. Pick one feature you think you could recognise on a much smaller scale.',
-          'His hands suggest a less reliable clue. Held together in prayer, they form a shape that you will meet over and over again in portraits made for devotional use. A feature can be wonderfully easy to remember and still be of very little help in telling two people apart.'],
+          'His hands suggest a less reliable clue. Held together in prayer, they form a shape that you will meet over and over again in portraits made for devotional use. The gesture tells us what Portinari is doing. The line of his nose is a better clue to his identity.'],
         ['20_4','The banker takes his place',
           'Look at the left panel, near the join with the central scene. The man kneeling in black with his hands together is Portinari again. His sons kneel behind him. The adults towering over the family are saints.',
           'Portinari commissioned this altarpiece for a church in Florence. He has paid for a place close to the newborn Christ and accepted a striking reduction in size. In this company even an important banker comes quite low in the order of things.',
@@ -63,9 +63,9 @@ const ReaderNav=(()=>{
       intro:'Two small mirrors show us people who would otherwise be just outside the picture.',
       pictures:[
         ['12_1','A view from the doorway',
-          'Look at the couple’s joined hands. The man raises his other hand. He could be greeting somebody, making a promise or simply holding still while we look. For the moment, cover the little circle on the wall.',
+          'Look at the couple’s joined hands. The man raises his other hand. He could be greeting somebody, making a promise or simply holding still while we look. Between the two faces, just above the hands, hangs a small round mirror.',
           'Who else could see the gesture? The bed, the window and the dog are easy to account for. The space on our side of the couple is much harder to describe.',
-          'There is a clue to the position of the mirror even while you have it covered. Extend the line between the two faces, then drop from its middle towards the joined hands. The little disc occupies an unusually privileged position for a piece of household equipment.'],
+          'The mirror gives us a view back towards the doorway. In the full painting the figures in the glass are barely more than points of colour. The detail below makes it easier to see who is there.'],
         ['12_10','Two visitors in the glass',
           'Here is the same wall close up. Find the couple again, now with their backs to us. Between them, in the distance, are two tiny figures in a doorway. The curved glass has squeezed almost the entire room into a circle.',
           'Above the glass Van Eyck has written that he was here. It is tempting to give one of those visitors his name. But which one? A signature tells us who signed the painting. Neither face in the mirror is clear enough to settle the question.',

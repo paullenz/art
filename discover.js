@@ -5,56 +5,56 @@ const Discover=(()=>{
      [
        "There are three men at the table and only one of them can afford to look at his own cards. The boy on the left studies his hand so intently that the man behind him has been able to borrow the view.",
        "Look at the fingers raised beside the boy’s head. The older man has to tell his accomplice what he has seen. He can hardly call it out. For a moment the most important conversation in the room is going on between two hands, one in plain sight and the other tucked behind a belt.",
-       "Now try to straighten up from the striped player’s position. One arm is busy fishing out a spare card. The other is taking his weight on the table. If the boy were to glance up, the cheat would have a whole body to rearrange.",
-       "Caravaggio lets us see both signals. Imagine sitting a little further round the table. How far could you move before the cheating became invisible?"
+       "Try to straighten up from the striped player’s position. One arm is busy fishing out a spare card. The other is taking his weight on the table. If the boy were to glance up, the cheat would have a whole body to rearrange.",
+       "From the boy’s seat the striped player’s back would hide the spare card. Caravaggio gives us just enough of a view round the table to see both halves of the deception."
      ],
      'compare/359_1/35_2','Compare him with a man interrupted at lunch'],
-    ['83_2','Who gets to come in from the cold?', 'Start with the blue arch above the feast. Then find the fire, the table and the little dogs.',
+    ['83_2','Why is there a battle at dinner?', 'Just below the blue arch, on the left, a pale horse raises its head above the guests in red hats.',
      [
-       "An entire battle is being fought just above the heads of the dinner guests. You might have expected at least one of the dogs to take an interest.",
-       "Start at the fire and work upwards until you find horses and weapons. The fighting belongs to a tapestry hanging in the room. Now try to draw a line with your finger between the last of the soldiers and the first of the guests. A bright sleeve or an elaborate headdress can put you on the wrong side of it remarkably easily.",
-       "This is January in a book of hours made for the Duke of Berry. The blue arch gives the month a sky of its own. Beneath it we get to spend the winter indoors, with food on the table and the best place by the fire occupied.",
-       "What would you need to change to show January from the point of view of somebody bringing in the wood?"
+       "The horse belongs to an army. Behind it, helmets and long weapons fill the space above the dinner table. Nobody at the feast seems in the least alarmed.",
+       "The battle is woven into a tapestry hanging on the wall. The difficulty is seeing where the tapestry ends. The soldiers are much the same size as the guests, and the bright reds and blues carry on from one crowd into the other.",
+       "On the right, the Duke of Berry sits in a blue gown and black hat. The pale round screen behind his head sets him apart from all that bustle.",
+       "This is January in the Duke’s book of hours. The tapestry gives us a sense of the scale of his household. Even a hanging large enough to show an army almost disappears behind the guests who have come to dine."
      ],
      '42_25','Step outside with Bruegel’s hunters'],
-    ['43_8','Where does skin turn into armour?', 'Trace the line behind the front leg. Where would you put a hinge?',
+    ['43_8','Where does skin turn into armour?', 'A curved line runs up behind the front leg. A row of studs follows the curve.',
      [
-       "There’s a horn on this rhinoceros that has no business being there. Leave the great one on the nose alone and follow the line of the animal’s back towards its ears. Just above the shoulders there’s a little twisted spike.",
+       "There are two horns in this woodcut. One rises from the nose. The other, a small twisted spike just above the shoulders, is an invention.",
        "In May 1515 an Indian rhinoceros arrived in Lisbon. Albrecht Dürer was in Nuremberg. He never saw the animal. A written account and a sketch made the journey to him, and that same year he produced this woodcut.",
-       "The extra horn is easy to dismiss once somebody has pointed it out. The shoulder is harder to give up. A curved plate comes to an end just where the foreleg needs to swing. Along its edge runs a row of little bosses. Further down, the great sheets of armour give way to small, flexible scales.",
-       "Try lifting that front foot an inch. You can almost see which piece would slide underneath its neighbour. Dürer has given us such a good explanation of how the animal moves that it hardly seems necessary to ask whether he ever saw it move."
+       "The skin begins to look like armour just behind the head. A curved plate ends where the foreleg needs to swing. Along its edge runs a row of raised studs. Lower down, the broad sheets give way to small, overlapping scales.",
+       "At the shoulder we can almost see how one plate would slide under the next as the animal walked. Dürer’s imagined armour is persuasive because he has given it a working joint."
      ],
      '43_10','Find the moving joints in a knight’s armour'],
     ['7_4','How close is the knife?', 'Find the angel entering from the left. Follow the arm until it meets Abraham’s.',
      [
-       "For a moment, try to forget the knife. Look at the hand Abraham has placed on his son’s head. If he suddenly let go, which way would Isaac fall?",
-       "Brunelleschi has given Abraham two jobs. He has to hold his son up in that desperately uncomfortable position and he is about to kill him. The angel coming in from the left has reached the arm that carries the blade. The other hand still has its grip.",
-       "A few inches below this emergency a man is having a look at his foot. A donkey puts its head down. Run your finger along the animal’s back and you have a fairly good dividing line between people with all the time in the world and a boy who may have less than a second.",
+       "The blade is already at Isaac’s throat. Abraham holds his son’s head back with one hand. His other hand grips the knife.",
+       "An angel reaches in from the left and catches Abraham’s arm. The two arms meet above Isaac’s shoulder. The angel has stopped the stroke, yet Abraham’s grip on his son is still tight.",
+       "Below them, a seated man bends over his foot and a donkey lowers its head. The line of the donkey’s back separates the urgency of the struggle from the stillness of the two servants.",
        "Brunelleschi made this bronze panel in a competition for a set of doors in Florence. His rival Ghiberti had to fit the same story into the same awkward outline. See how much further Ghiberti’s angel still has to travel."
      ],
      'compare/7_4/8_8','See how a rival stages the same instant'],
     ['42_1','Who has the most room to rest?', 'Find the sleeper under the tree. Compare the space between his feet with the width of a distant field worker.',
      [
-       "There’s a small problem with lying down in a field at lunchtime. Where do you put your legs?",
-       "Under the tree the people eating have bent their knees and tucked their feet out of one another’s way. The sleeping man has abandoned the whole business of being considerate. One leg stretches so far across the stubble that you could almost trip over it.",
+       "In the shade of the pear tree the harvesters sit close enough to share their food. Beside them one man has stretched out at full length.",
+       "The people eating have bent their knees and tucked their feet out of one another’s way. The sleeper has a stretch of stubble to himself. His legs spread out into the open field.",
        "Follow that leg back into the picture. A man carrying a load is coming towards us through a narrow opening in the grain. From where we stand we can see across the fields to the water. From where he stands he may have trouble seeing much beyond the next few yards.",
-       "Cover the sleeper with a hand. The tracks still carry your eye a considerable distance into the landscape. What disappears is a very good indication of how it might feel to have walked across it."
+       "The standing grain makes it possible to judge how much cutting still lies ahead. The space the sleeper takes up is a measure of the work already done."
      ],
      'seasons','Follow the year through Bruegel’s landscapes'],
-    ['44_1','What has gone wrong with the floor?', 'Look at the objects on the shelves. Now find the long pale shape below them. Try looking across your screen from the right edge.',
+    ['44_1','What has gone wrong with the floor?', 'Look at the objects on the shelves. Find the long pale shape below them. Look across your screen from the right edge.',
      [
        "The floor is the last place you would expect to lose your bearings. The men are standing firmly on it. The pattern in the paving tells you which way the room goes. Yet something long and pale seems to float across it.",
        "Turn your screen until you are looking almost along its surface from the right. Move slowly. There’s a point at which the smear begins to gather itself into a skull. If the reflection on your screen defeats you, try it again with the picture enlarged.",
-       "This kind of distortion is called anamorphosis. Holbein has put two quite different viewing positions into a single painting. From one you can inspect the globes, books and musical instruments. From the other the skull makes sense and the two beautifully dressed men have become difficult to see.",
-       "Imagine the picture hanging beside a door. Which of its two views might you carry away as you left the room?"
+       "This kind of distortion is called anamorphosis. Holbein has put two different viewing positions into a single painting. From one you can inspect the globes, books and musical instruments. From the other the skull makes sense and the two beautifully dressed men have become difficult to see.",
+       "From the front we can study the possessions of two living men. From the side the skull comes into focus and the men themselves become difficult to see."
      ],
      'measure','Try constructing a viewpoint with thread'],
     ['194_1','What happens below the last line?', 'Cover the two upper scenes with your hand. Look at the space under the writing on each page.',
      [
        "This book belonged to a queen. It was small enough to hold in one hand. Enlarge the page until you can see what is going on underneath the writing, then spare a thought for the person who had to paint it.",
        "The two large scenes have a fairly clear claim on our attention. On the left Christ is being arrested. On the right an angel has come to tell Mary that she will bear a child. Between the pictures and the figures at the bottom lie a few orderly lines of prayer.",
-       "Now look at the lower right corner. The people down here have room to stretch out sideways. Follow their arms. Their actions can draw your eye across the page just as efficiently as the lines of writing above them.",
-       "The Metropolitan Museum counts about seven hundred pictures in the margins of this little book. Imagine returning to the same prayer every morning. How long would it take before you knew all your neighbours?"
+       "Look at the lower right corner. The people down here have room to stretch out sideways. Follow their arms. Their actions can draw your eye across the page just as efficiently as the lines of writing above them.",
+       "The Metropolitan Museum counts about seven hundred pictures in the margins of this little book. Someone returning to the same prayers each day could still find an unfamiliar scene at the foot of a page."
      ],
      'bookarts','Explore what changes when a book opens'],
     ['30_4','How much of a portrait can a sleeve do?', 'Cover the blue sleeve. Look at the face. Now uncover the sleeve and judge how close the man seems.',
@@ -62,14 +62,14 @@ const Discover=(()=>{
        "Try to follow the top of the stone ledge from one side of this painting to the other. You have to invent a surprisingly long stretch of it.",
        "Titian has put an elbow in the way. The sleeve comes down, flattens where it meets the stone and then swells up again. If you wanted to know how far the young man was leaning towards you, the cloth would be a better place to start than his face.",
        "Now see if you can locate the elbow itself. Follow a line of stitching and you may find yourself travelling in quite the wrong direction. The tailor has given the sleeve a shape of its own. There is a much thinner arm somewhere inside it.",
-       "Cover the blue with a piece of paper. The man still turns to look at you. Has he moved any further away?"
+       "Without the sleeve the man still turns to look at us. What we lose is the sense that his elbow is resting on the very edge of the space we occupy."
      ],
      'compare/30_4/32_7','Meet another sitter who turns towards you'],
-    ['311_2','How does a roomful of people print a page?', 'Start with the sheets at the front. How many pairs of hands can you find at work behind them?',
+    ['311_2','How does a roomful of people print a page?', 'Two stacks of paper fill the foreground. The open pages on the left already carry columns of print.',
      [
-       "How much of this room would you have to employ to print a single word?",
+       "The blank stack and the printed sheets sit side by side. Behind them four men divide the labour of getting words onto paper.",
        "Two people in the background work on opposite sides of a sloping case. In a workshop using movable type, each letter has to come from somewhere. A compositor picks out individual pieces of type and assembles a line. Think of the number of times the same hand has to go back for an e.",
-       "Over on the right the work calls for a different sort of movement. Look at the long bar projecting from the press and imagine the sweep of the arm needed to pull it. How much floor space would you have to keep clear?",
+       "In front, the man on the right holds a round pad in each hand to spread ink over the type. His neighbour handles the sheet in a hinged frame. Once the paper and the type meet, the press can apply the pressure needed to transfer the ink.",
        "Jost Amman’s picture of a printing shop was itself printed. A block carrying this whole crowded room could go through a press in a single impression. Someone had to put each of those little figures into the block first."
      ],
      'imprints','Investigate whose name reached the page'],
@@ -77,24 +77,24 @@ const Discover=(()=>{
      [
        "Two men outside the shop have found their way into the painting. To see them, go to the right-hand end of the counter and look into the little round mirror.",
        "The glass holds a street, some buildings and two men. Look up from it. The shelves at the back of the shop are so full, and the three figures take up so much of the remaining space, that it is quite a surprise to find there is a whole town immediately behind you.",
-       "Now follow the curve of the mirror’s rim. Its owner could pick it up and turn it a few degrees. The people in the street would vanish. The rest of the painting could stay exactly as it is.",
-       "Jan van Eyck put a mirror on the far wall of a bedroom. Petrus Christus brings his right up to the counter. Which of the two would you find it easier to imagine seeing yourself in?"
+       "Follow the curve of the mirror’s rim. Its owner could pick it up and turn it a few degrees. The people in the street would vanish. The rest of the painting could stay exactly as it is.",
+       "Jan van Eyck hung a mirror on the far wall of a bedroom. Petrus Christus brings his right up to the counter, where a customer leaning forward to inspect the goods might expect to see a reflection."
      ],
      'compare/12_1/48_1','Compare two mirrors facing different worlds'],
-    ['20_5','Which flowers could survive the washing up?', 'Follow the stems down. Which flowers have vessels, and which lie loose at the front?',
+    ['20_5','Why put the flowers in two different pots?', 'The patterned jar and the clear glass stand side by side in front of a bundle of straw.',
      [
-       "There are two quite different answers here to the question of what happens to a flower stalk when you put it in water.",
-       "On the left the stems go into a dark opening and that is the last we see of them. On the right you can follow a stalk down through the side of the glass. Try to decide exactly where you lose it. Does another stem cross it, or does a patch of light get in the way?",
-       "The solid pot has a little garden of its own painted on the outside. Cover the flower heads above it. Hugo van der Goes has used the same pigments to make one set of flowers look as if they might wilt by tomorrow and another as if they could survive a hundred years of washing up.",
-       "There are flowers lower down still, lying loose. Look at the whole altarpiece and see who else has been laid on the ground."
+       "The tall leaves on the left disappear into the mouth of a painted jar. We can only guess how far they reach down inside it.",
+       "The smaller glass on the right gives us a view of the stems all the way down to the water. A streak of reflected light cuts across the dark lines and makes the glass itself visible.",
+       "There are flowers on the jar too. The ones painted on its curved sides repeat at regular intervals. Above them the living flowers lean out in different directions, each on a stem of its own.",
+       "Hugo van der Goes brings these vessels so close that we can study the difference between them before we notice the smallest flowers of all, scattered on the ground at their feet."
      ],
      '20_4','Pull back to see the whole altarpiece'],
-    ['43_6','Can a still image make a racket?', 'Count the horses, then try to give each animal its own set of legs.',
+    ['43_6','Can a still image make a racket?', 'The horses’ heads form a diagonal from the thin animal at the front to the right edge of the print.',
      [
-       "Four horses ought to give you sixteen legs. Good luck.",
-       "Begin at the mouths instead. Collect the heads one at a time, then try to follow each neck down to its proper pair of forelegs. Just when you think you have a line to yourself, another animal gets in the way.",
-       "The curious thing is that the horses nearest to us are bringing up the rear. The archer in the distance is already well over to the right. The gaunt animal in the foreground has some catching up to do. Between them the riders have spread across most of the width of the road.",
-       "In the Book of Revelation the riders appear one after another as successive seals are opened. Dürer has sent them all down the road together. Look at the people under the horses and see if you can find a gap big enough to escape through."
+       "The four heads are easy enough to separate. Below them the forelegs overlap, hooves cut across the bodies of the fallen and the riders seem to arrive in a single rush.",
+       "Short, closely spaced lines darken the sky behind the riders. Against them the pale flanks and raised legs stand out, repeating the same few curves at slightly different heights.",
+       "The archer in the distance has nearly reached the right edge. The gaunt horse closest to us is still some way behind. The further back into the picture we look, the further the charge has advanced.",
+       "In the Book of Revelation the riders appear one after another as successive seals are opened. Dürer sends them down the road together. The repeated beat of all those hooves is almost audible."
      ],
      '43_7','See what happens when the action changes direction']
   ]
