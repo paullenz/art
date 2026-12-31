@@ -2020,6 +2020,161 @@
         "264_2",
         "264_3"
       ]
+    },
+    {
+      "id": "a265",
+      "name": "Andrea del Sarto",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "265_1",
+        "265_2",
+        "265_3",
+        "265_4"
+      ]
+    },
+    {
+      "id": "a266",
+      "name": "Pontormo",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "266_1",
+        "266_2",
+        "266_3",
+        "266_4"
+      ]
+    },
+    {
+      "id": "a267",
+      "name": "Rosso Fiorentino",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "267_1",
+        "267_2",
+        "267_3",
+        "267_4"
+      ]
+    },
+    {
+      "id": "a268",
+      "name": "Bronzino",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "268_1",
+        "268_2",
+        "268_3"
+      ]
+    },
+    {
+      "id": "a269",
+      "name": "Correggio",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "269_1",
+        "269_2",
+        "269_3"
+      ]
+    },
+    {
+      "id": "a270",
+      "name": "Parmigianino",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "270_1",
+        "270_2",
+        "270_3"
+      ]
+    },
+    {
+      "id": "a271",
+      "name": "Giulio Romano",
+      "views": 6,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "271_1",
+        "271_2",
+        "271_3",
+        "271_4",
+        "271_5",
+        "271_6"
+      ]
+    },
+    {
+      "id": "a272",
+      "name": "Giorgio Vasari",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "272_1",
+        "272_2",
+        "272_3"
+      ]
+    },
+    {
+      "id": "a273",
+      "name": "Jacopo Bassano",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "273_1",
+        "273_2",
+        "273_3",
+        "273_4"
+      ]
+    },
+    {
+      "id": "a274",
+      "name": "Benvenuto Cellini",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "274_1",
+        "274_2",
+        "274_3",
+        "274_4"
+      ]
+    },
+    {
+      "id": "a275",
+      "name": "Giambologna",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "275_1",
+        "275_2",
+        "275_3",
+        "275_4"
+      ]
+    },
+    {
+      "id": "a276",
+      "name": "Andrea Palladio",
+      "views": 5,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "276_1",
+        "276_2",
+        "276_3",
+        "276_4",
+        "276_5"
+      ]
     }
   ],
   "possible_mentions": {
@@ -2071,7 +2226,11 @@
       "catalogue"
     ],
     "Jacopo Bassano": [
-      "a157"
+      "a157",
+      "a266",
+      "a273",
+      "catalogue",
+      "records"
     ],
     "Vincenzo Catena": [
       "a29",
@@ -2106,6 +2265,7 @@
     ],
     "Andrea Schiavone": [
       "a186",
+      "a273",
       "catalogue"
     ],
     "Jacopo de’ Barbari": [
@@ -2504,12 +2664,131 @@
     "Philibert de l’Orme": [
       "a165",
       "a263",
+      "a274",
       "catalogue",
       "records"
     ],
     "Jean Bullant": [
       "a262",
       "a264",
+      "catalogue",
+      "records"
+    ],
+    "Andrea del Sarto": [
+      "a265",
+      "a272",
+      "catalogue",
+      "records"
+    ],
+    "Pontormo": [
+      "t58",
+      "a265",
+      "a266",
+      "a267",
+      "a268",
+      "catalogue",
+      "records"
+    ],
+    "Rosso Fiorentino": [
+      "t58",
+      "a265",
+      "a266",
+      "a267",
+      "catalogue",
+      "records"
+    ],
+    "Bronzino": [
+      "a266",
+      "a268",
+      "a272",
+      "catalogue",
+      "records"
+    ],
+    "Correggio": [
+      "a269",
+      "a270",
+      "catalogue",
+      "records"
+    ],
+    "Parmigianino": [
+      "t24",
+      "a186",
+      "a270",
+      "catalogue",
+      "records"
+    ],
+    "Giulio Romano": [
+      "a28",
+      "t24",
+      "a179",
+      "a222",
+      "a271",
+      "catalogue",
+      "records"
+    ],
+    "Giorgio Vasari": [
+      "a0",
+      "a5",
+      "a15",
+      "a17",
+      "a22",
+      "t5",
+      "t18",
+      "t16",
+      "a25",
+      "a28",
+      "a29",
+      "a31",
+      "a33",
+      "t25",
+      "a42",
+      "a52",
+      "a53",
+      "a56",
+      "a68",
+      "a72",
+      "a74",
+      "a79",
+      "study-a10",
+      "study-a17",
+      "a149",
+      "a171",
+      "a172",
+      "a179",
+      "a182",
+      "a186",
+      "a208",
+      "a218",
+      "a219",
+      "a222",
+      "a265",
+      "a267",
+      "a268",
+      "a270",
+      "a272",
+      "5_8",
+      "10_7",
+      "17_5",
+      "25_4",
+      "175_2",
+      "catalogue",
+      "records"
+    ],
+    "Benvenuto Cellini": [
+      "t24",
+      "a272",
+      "a274",
+      "a275",
+      "catalogue",
+      "records"
+    ],
+    "Giambologna": [
+      "a275",
+      "catalogue",
+      "records"
+    ],
+    "Andrea Palladio": [
+      "a276",
       "catalogue",
       "records"
     ]

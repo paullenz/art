@@ -48,7 +48,13 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 Twelve profiles add 11,903 reading words and 42 illustrated views. Each has four career events and at least two comparisons. The 1250–1600 catalogue now has 198 profiles, 704 views and 580,572 reading words. See the [depth register](audit/artist-depth.json) for individual coverage.
 
-**Next manual work · E09j–k.** Investigate two groups of six missing profiles in sixteenth-century Italy using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 19 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+## E09j–k complete · manual claim released · 31 December 2026
+
+[Figures in Florence and Parma](https://paullenz.github.io/art/#italianfigures) · [From table to town square](https://paullenz.github.io/art/#italianplaces) · [Checks and individual counts](audit/e09j.md)
+
+Twelve Italian profiles add 11,380 reading words and 47 illustrated views. The 1250–1600 catalogue now contains 210 profiles, 751 views and 591,952 reading words. Each new profile has six sections, four career events, at least two illustrated comparisons and at least three views.
+
+**Next manual work · E09l–m.** Investigate two groups of six missing profiles in the Low Countries using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 19 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

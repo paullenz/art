@@ -390,3 +390,7 @@ Forty local images, all resized. The [object register](research/e09f/objects.jso
 ## E09h–i · 31 December 2026
 
 Added 42 local views with individual source and credit entries in rights/gallery.tsv. Nineteen public domain, one CC0, nine CC BY-SA 3.0, seven CC BY-SA 4.0, three CC BY 3.0, two CC BY 2.0 and one CC BY-SA 2.5. Detail crops include 256_2, 258_3 and 262_3. The [release note](audit/e09h.md) distinguishes views from independent objects.
+
+## E09j–k · 31 December 2026
+
+The 47 new illustrations have source pages, credits, terms and local paths in the [object register](research/e09j/objects.json) and corresponding entries in rights/gallery.tsv. The mix is 25 public domain, two CC0, ten CC BY-SA 4.0, eight CC BY-SA 3.0 and two CC BY 3.0. The licence for the photograph is recorded separately from the maker of the object. Use the linked file page to check original resolution and attribution. The references for the medal in Munich include a related example and a later reproduction.

@@ -26,7 +26,7 @@
     "sections": 12,
     "inline_pairs": 1,
     "timeline_events": 5,
-    "connections": 5,
+    "connections": 6,
     "id": "a2"
   },
   {
@@ -96,7 +96,7 @@
     "sections": 14,
     "inline_pairs": 3,
     "timeline_events": 6,
-    "connections": 9,
+    "connections": 10,
     "id": "a9"
   },
   {
@@ -226,7 +226,7 @@
     "sections": 13,
     "inline_pairs": 1,
     "timeline_events": 14,
-    "connections": 8,
+    "connections": 9,
     "id": "a22"
   },
   {
@@ -266,7 +266,7 @@
     "sections": 10,
     "inline_pairs": 2,
     "timeline_events": 6,
-    "connections": 3,
+    "connections": 4,
     "id": "a26"
   },
   {
@@ -276,7 +276,7 @@
     "sections": 10,
     "inline_pairs": 4,
     "timeline_events": 10,
-    "connections": 8,
+    "connections": 10,
     "id": "a27"
   },
   {
@@ -286,7 +286,7 @@
     "sections": 11,
     "inline_pairs": 2,
     "timeline_events": 8,
-    "connections": 5,
+    "connections": 7,
     "id": "a28"
   },
   {
@@ -296,7 +296,7 @@
     "sections": 10,
     "inline_pairs": 1,
     "timeline_events": 4,
-    "connections": 3,
+    "connections": 4,
     "id": "a29"
   },
   {
@@ -306,7 +306,7 @@
     "sections": 12,
     "inline_pairs": 1,
     "timeline_events": 6,
-    "connections": 6,
+    "connections": 8,
     "id": "a30"
   },
   {
@@ -1896,7 +1896,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a256"
   },
   {
@@ -1966,7 +1966,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 4,
+    "connections": 5,
     "id": "a263"
   },
   {
@@ -1978,5 +1978,125 @@
     "timeline_events": 4,
     "connections": 3,
     "id": "a264"
+  },
+  {
+    "name": "Andrea del Sarto",
+    "reading_words": 903,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a265"
+  },
+  {
+    "name": "Pontormo",
+    "reading_words": 1010,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 5,
+    "id": "a266"
+  },
+  {
+    "name": "Rosso Fiorentino",
+    "reading_words": 936,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a267"
+  },
+  {
+    "name": "Bronzino",
+    "reading_words": 900,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a268"
+  },
+  {
+    "name": "Correggio",
+    "reading_words": 903,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a269"
+  },
+  {
+    "name": "Parmigianino",
+    "reading_words": 976,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a270"
+  },
+  {
+    "name": "Giulio Romano",
+    "reading_words": 961,
+    "period_views": 6,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a271"
+  },
+  {
+    "name": "Giorgio Vasari",
+    "reading_words": 925,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a272"
+  },
+  {
+    "name": "Jacopo Bassano",
+    "reading_words": 903,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a273"
+  },
+  {
+    "name": "Benvenuto Cellini",
+    "reading_words": 1054,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a274"
+  },
+  {
+    "name": "Giambologna",
+    "reading_words": 973,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a275"
+  },
+  {
+    "name": "Andrea Palladio",
+    "reading_words": 936,
+    "period_views": 5,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a276"
   }
 ]

@@ -1,3 +1,11 @@
+## E09j–k complete · manual claim released · 31 December 2026
+
+[Figures in Florence and Parma](https://paullenz.github.io/art/#italianfigures) · [From table to town square](https://paullenz.github.io/art/#italianplaces) · [Checks and individual counts](audit/e09j.md)
+
+Twelve Italian profiles add 11,380 reading words and 47 illustrated views. The 1250–1600 catalogue now contains 210 profiles, 751 views and 591,952 reading words. Each new profile has six sections, four career events, at least two illustrated comparisons and at least three views.
+
+Continue manually with the [Low Countries](audit/breadth.md) under the [expansion programme](EXPANSION.md). Formal teaching work and schedules remain paused.
+
 ## E09h–i complete · manual claim released · 31 December 2026
 
 [Faces at court](https://paullenz.github.io/art/#frenchfaces) · [Building for the living and the dead](https://paullenz.github.io/art/#frenchstone) · [Checks](audit/e09h.md)
