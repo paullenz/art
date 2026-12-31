@@ -1,0 +1,401 @@
+{
+  "212_1": {
+    "title": "A Meat Stall with the Holy Family Giving Alms",
+    "sort": 1551,
+    "date": "1551",
+    "medium": "Oil on panel",
+    "museum": "North Carolina Museum of Art, Raleigh · 93.2",
+    "dimensions": "115.6 × 168.9 cm",
+    "note": "The Raleigh version. Other versions include one in Uppsala.",
+    "record": "https://learn.ncartmuseum.org/artwork/a-meat-stall-with-the-holy-family-giving-alms/",
+    "rights": "https://commons.wikimedia.org/wiki/File:A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+    "license": "Public domain",
+    "credit": "North Carolina Museum of Art via Google Cultural Institute via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+    "size": [
+      1700,
+      1184
+    ],
+    "path": "plates/212_1.jpg",
+    "sha256": "07e419d02bbe60035928c9dbe43b503537c0d413b67be46c47bc6c7ab0955497",
+    "attribution": null
+  },
+  "212_2": {
+    "title": "Land for sale · detail",
+    "sort": 1551,
+    "date": "1551",
+    "medium": "Oil on panel",
+    "museum": "North Carolina Museum of Art, Raleigh · 93.2",
+    "dimensions": "115.6 × 168.9 cm",
+    "note": "Dimensions describe the whole panel. The property has no address here.",
+    "record": "https://learn.ncartmuseum.org/artwork/a-meat-stall-with-the-holy-family-giving-alms/",
+    "rights": "https://commons.wikimedia.org/wiki/File:A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+    "license": "Public domain",
+    "credit": "North Carolina Museum of Art via Google Cultural Institute via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+    "size": [
+      907,
+      767
+    ],
+    "path": "plates/212_2.jpg",
+    "sha256": "aeee545a14a419e9ee30b2f882cf68348c394e0eeed0bf2aa2215056258c1c22",
+    "attribution": null
+  },
+  "212_3": {
+    "title": "The Egg Dance",
+    "sort": 1552,
+    "date": "1552",
+    "medium": "Oil on panel",
+    "museum": "Rijksmuseum, Amsterdam · SK-A-3",
+    "dimensions": "84 × 172 cm",
+    "note": "Look on the floor beside the dancer’s feet.",
+    "record": "https://www.rijksmuseum.nl/en/collection/object/The-Egg-Dance--91dcdcf42fbaa18fafee20c129bd62af",
+    "rights": "https://commons.wikimedia.org/wiki/File:De_eierdans_Rijksmuseum_SK-A-3.jpeg",
+    "license": "Public domain",
+    "credit": "Rijksmuseum via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/De_eierdans_Rijksmuseum_SK-A-3.jpeg",
+    "size": [
+      1700,
+      827
+    ],
+    "path": "plates/212_3.jpg",
+    "sha256": "c8a5c9bf6d27ac57f2fc2c23b75fd65910489233dd324b3f03247358c6913c4c",
+    "attribution": null
+  },
+  "212_4": {
+    "title": "The Cook",
+    "sort": 1559,
+    "date": "1559",
+    "medium": "Oil on panel",
+    "museum": "Palazzo Bianco, Genoa",
+    "dimensions": "171 × 85 cm",
+    "note": "An identification with a picture in the Balbi inventory is proposed.",
+    "record": "https://catalogo.museidigenova.it/oggetti/196979-la-cuoca?i=16",
+    "rights": "https://commons.wikimedia.org/wiki/File:Pieter_Aertsen_-_The_Cook_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "credit": "Musei di Strada Nuova via Google Art Project via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Pieter_Aertsen_-_The_Cook_-_Google_Art_Project.jpg",
+    "size": [
+      821,
+      1700
+    ],
+    "path": "plates/212_4.jpg",
+    "sha256": "bbf95e939e69891c7f6d8ada33717bc8413790e7719c6779e06537411938975d",
+    "attribution": null
+  },
+  "213_1": {
+    "title": "The Miraculous Draught of Fishes",
+    "sort": 1563,
+    "date": "1563",
+    "medium": "Oil on panel",
+    "museum": "J. Paul Getty Museum, Los Angeles",
+    "dimensions": "110.5 × 210.8 cm",
+    "note": "Follow the curve of the boat towards the shore.",
+    "record": "https://www.getty.edu/art/collection/object/103RBZ",
+    "rights": "https://commons.wikimedia.org/wiki/File:Joachim_Beuckelaer_%28Netherlandish_-_The_Miraculous_Draught_of_Fishes_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "credit": "J. Paul Getty Museum via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Joachim_Beuckelaer_%28Netherlandish_-_The_Miraculous_Draught_of_Fishes_-_Google_Art_Project.jpg",
+    "size": [
+      1700,
+      872
+    ],
+    "path": "plates/213_1.jpg",
+    "sha256": "bc2e31a74c4064aa3e80e8c9f5bf1dc8cb2bd271b9555baa6dfb0733b74b164a",
+    "attribution": null
+  },
+  "213_2": {
+    "title": "Kitchen Scene with Christ at Emmaus",
+    "sort": 1562,
+    "date": "c. 1560–65",
+    "medium": "Oil on panel",
+    "museum": "Mauritshuis, The Hague · 965",
+    "dimensions": "109.5 × 169 cm",
+    "note": "Christ and the disciples are in the room on the right.",
+    "record": "https://www.mauritshuis.nl/en/our-collection/artworks/965-kitchen-scene-with-christ-at-emmaus",
+    "rights": "https://commons.wikimedia.org/wiki/File:Joachim_Beuckelaer_-_Keukensc%C3%A8ne_met_Christus_en_de_Emma%C3%BCsgangers.jpg",
+    "license": "Public domain",
+    "credit": "Mauritshuis, The Hague via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Joachim_Beuckelaer_-_Keukensc%C3%A8ne_met_Christus_en_de_Emma%C3%BCsgangers.jpg",
+    "size": [
+      1700,
+      1101
+    ],
+    "path": "plates/213_2.jpg",
+    "sha256": "ed4a51b5a443aa8800ad7dcddea2a086fd47a3f1f93566e74fac27a4732631d5",
+    "attribution": null
+  },
+  "213_3": {
+    "title": "Fish Market",
+    "sort": 1568,
+    "date": "1568",
+    "medium": "Oil on Baltic oak",
+    "museum": "The Met, New York · 2015.146",
+    "dimensions": "50 5/8 × 68 7/8 in. (128.6 × 174.9 cm)",
+    "note": "Compare the cut steaks on the table with the fish in the tilted bowl.",
+    "record": "https://www.metmuseum.org/art/collection/search/679844",
+    "rights": "https://www.metmuseum.org/art/collection/search/679844",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Purchase, Lila Acheson Wallace Gift and Bequest of George Blumenthal, by exchange, 2015 · 2015.146",
+    "src": "https://images.metmuseum.org/CRDImages/ep/original/DP375107.jpg",
+    "size": [
+      1700,
+      1263
+    ],
+    "path": "plates/213_3.jpg",
+    "sha256": "e426287e6cec42fde774fe0c441a8f3edae4da25040bfdab133f984140b8ec01",
+    "attribution": null
+  },
+  "214_1": {
+    "title": "Second View of the Baths of Diocletian",
+    "sort": 1550,
+    "date": "1550",
+    "medium": "Etching with plate tone",
+    "museum": "The Met, New York · 2009.290.1",
+    "dimensions": "plate: 8 5/8 x 12 in. (21.9 x 30.5 cm), sheet: 9 1/8 x 12 1/2 in. (23.1 x 31.8 cm)",
+    "note": "The grey tone extends over open areas of the paper.",
+    "record": "https://www.metmuseum.org/art/collection/search/384522",
+    "rights": "https://www.metmuseum.org/art/collection/search/384522",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Gift of Leo Steinberg, 2009 · 2009.290.1",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP821174.jpg",
+    "size": [
+      1700,
+      1237
+    ],
+    "path": "plates/214_1.jpg",
+    "sha256": "a44b82e1a0e1de8f88759171bc0be770b67fd422dcc2d1d59ae1131f7b476b38",
+    "attribution": null
+  },
+  "214_2": {
+    "title": "The Roman Ruins · unidentified buildings",
+    "sort": 1551,
+    "date": "1551",
+    "medium": "Etching and engraving",
+    "museum": "The Met, New York · 2012.136.357",
+    "dimensions": "sheet: 7 7/16 x 5 3/16 in. (18.9 x 13.2 cm)",
+    "note": "The Met lists a vertical sheet size for this horizontal image. Do not infer scale from it.",
+    "record": "https://www.metmuseum.org/art/collection/search/397460",
+    "rights": "https://www.metmuseum.org/art/collection/search/397460",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Bequest of Phyllis Massar, 2011 · 2012.136.357",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP828813.jpg",
+    "size": [
+      1700,
+      1080
+    ],
+    "path": "plates/214_2.jpg",
+    "sha256": "5d696f1e5be5953b00ce7e4fc97328773086a472176f32e889adc10fb19da0d8",
+    "attribution": null
+  },
+  "214_3": {
+    "title": "Landscape with the Temptation of Christ",
+    "sort": 1554,
+    "date": "ca. 1554",
+    "medium": "Etching",
+    "museum": "The Met, New York · 2007.205",
+    "dimensions": "sheet: 12 3/8 x 17 1/8 in. (31.5 x 43.5 cm)",
+    "note": "The Met distinguishes the maker of the print from the designer.",
+    "record": "https://www.metmuseum.org/art/collection/search/376471",
+    "rights": "https://www.metmuseum.org/art/collection/search/376471",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Purchase, Barbara and Howard Fox Gift, and The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 2007 · 2007.205",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP823137.jpg",
+    "size": [
+      1700,
+      1234
+    ],
+    "path": "plates/214_3.jpg",
+    "sha256": "debd292f1239fa9039325cd6deba97d4b5df5e8d006adbec85a6c9d1a021ed90",
+    "attribution": "Hieronymus Cock after Pieter Bruegel the Elder"
+  },
+  "215_1": {
+    "title": "Spring",
+    "sort": 1570,
+    "date": "1570",
+    "medium": "Engraving · first state of three",
+    "museum": "The Met, New York · 26.72.57",
+    "dimensions": "sheet: 9 x 11 7/16 in. (22.8 x 29 cm)",
+    "note": "The borders of the beds are still being made.",
+    "record": "https://www.metmuseum.org/art/collection/search/338706",
+    "rights": "https://www.metmuseum.org/art/collection/search/338706",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.57",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818324.jpg",
+    "size": [
+      1700,
+      1331
+    ],
+    "path": "plates/215_1.jpg",
+    "sha256": "66158a89b15caf5fe12b38df60cd78ebca56e310b897aee1bee94c00f7eea451",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder · Cock named as publisher"
+  },
+  "215_2": {
+    "title": "Summer",
+    "sort": 1570,
+    "date": "1570",
+    "medium": "Engraving · first state of two",
+    "museum": "The Met, New York · 26.72.23",
+    "dimensions": "Sheet: 8 7/8 x 11 5/16 in. (22.5 x 28.7 cm)",
+    "note": "A scythe lies across the foreground.",
+    "record": "https://www.metmuseum.org/art/collection/search/338696",
+    "rights": "https://www.metmuseum.org/art/collection/search/338696",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.23",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818325.jpg",
+    "size": [
+      1700,
+      1338
+    ],
+    "path": "plates/215_2.jpg",
+    "sha256": "2d14af9152895c1b540e45781733312c3e895190facbfe27269a650c5429fdf8",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder · Cock named as publisher"
+  },
+  "215_3": {
+    "title": "The Peasant Wedding Dance",
+    "sort": 1571,
+    "date": "after 1570",
+    "medium": "Engraving · first state of three",
+    "museum": "The Met, New York · 33.52.29",
+    "dimensions": "sheet: 14 15/16 x 17 1/16 in. (38 x 43.3 cm)",
+    "note": "The Met names Cock as publisher but dates the impression after his death.",
+    "record": "https://www.metmuseum.org/art/collection/search/338711",
+    "rights": "https://www.metmuseum.org/art/collection/search/338711",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1933 · 33.52.29",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP825997.jpg",
+    "size": [
+      1700,
+      1487
+    ],
+    "path": "plates/215_3.jpg",
+    "sha256": "9dc742be9e405ad02451797c8817d2135bcd39c0337fa7132d38bf4b7ba64133",
+    "attribution": "Pieter van der Heyden after Pieter Bruegel the Elder · Cock named as publisher"
+  },
+  "216_1": {
+    "title": "Portrait of Volcxken Diericx",
+    "sort": 1579,
+    "date": "1579",
+    "medium": "Engraving",
+    "museum": "Rijksmuseum, Amsterdam · RP-P-OB-67.071",
+    "dimensions": "15.9 × 12.4 cm",
+    "note": "Diericx is the sitter. The Rijksmuseum qualifies the attribution.",
+    "record": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Volcxken-Diericx--9f839e03f40ab07d732998c756320e94",
+    "rights": "https://commons.wikimedia.org/wiki/File:Johannes_Wierix_-_Portrait_of_Volcxken_Diericx_1579_RP-P-OB-67.071.jpg",
+    "license": "Public domain",
+    "credit": "Rijksmuseum via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Johannes_Wierix_-_Portrait_of_Volcxken_Diericx_1579_RP-P-OB-67.071.jpg",
+    "size": [
+      1330,
+      1700
+    ],
+    "path": "plates/216_1.jpg",
+    "sha256": "96598b4248a201e02666f429ee01927c4d4e84c091ebc2c4ff905f2b5c33084a",
+    "attribution": "Attributed to Johannes Wierix"
+  },
+  "216_2": {
+    "title": "The Battle about Money",
+    "sort": 1571,
+    "date": "after 1570",
+    "medium": "Engraving · second state of four",
+    "museum": "The Met, New York · 26.72.40",
+    "dimensions": "Sheet: 9 5/16 x 11 15/16 in. (23.6 x 30.4 cm)",
+    "note": "Second state. The publisher is named by the shop sign. Dimensions refer to the full sheet.",
+    "record": "https://www.metmuseum.org/art/collection/search/338702",
+    "rights": "https://www.metmuseum.org/art/collection/search/338702",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.40",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP808184.jpg",
+    "size": [
+      1700,
+      1310
+    ],
+    "path": "plates/216_2.jpg",
+    "sha256": "4bec3e21a3aa618d7362a25396fee8da049219b7fa7d16c4aa8021dbbfcd90af",
+    "attribution": "Pieter van der Heyden after Bruegel · published by Aux Quatre Vents after 1570"
+  },
+  "216_3": {
+    "title": "The Battle about Money · lettering",
+    "sort": 1571,
+    "date": "after 1570",
+    "medium": "Engraving · second state of four",
+    "museum": "The Met, New York · 26.72.40",
+    "dimensions": "Sheet: 9 5/16 x 11 15/16 in. (23.6 x 30.4 cm)",
+    "note": "Second state. The publisher is named by the shop sign. Dimensions refer to the full sheet.",
+    "record": "https://www.metmuseum.org/art/collection/search/338702",
+    "rights": "https://www.metmuseum.org/art/collection/search/338702",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1926 · 26.72.40 · detail cropped",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP808184.jpg",
+    "size": [
+      1700,
+      249
+    ],
+    "path": "plates/216_3.jpg",
+    "sha256": "81ffd099d03d01ea2d5cf6b357252e6f8436068fe14bd90ecc2a0896caa3581d",
+    "attribution": "Pieter van der Heyden after Bruegel · published by Aux Quatre Vents after 1570"
+  },
+  "217_1": {
+    "title": "The Four Winds · imaginary street",
+    "sort": 1560,
+    "date": "c. 1560–63",
+    "medium": "Print",
+    "museum": "KBR, Brussels · S.II 79414-16",
+    "dimensions": "20.8 × 25.6 cm",
+    "note": "Dimensions and image from the Brussels sheet. The linked Amsterdam impression is dated 1563. Identification of the figures is tentative.",
+    "record": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-in-een-straat-met-op-de-hoek-de-prentwinkel-van-Hieronymus-Cock--000dd067e05c68c1bfb109043ce303f2",
+    "rights": "https://commons.wikimedia.org/wiki/File:Hieronymus-Cock-Aux-Quatre-Vents.jpg",
+    "license": "Public domain",
+    "credit": "Royal Library of Belgium via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hieronymus-Cock-Aux-Quatre-Vents.jpg",
+    "size": [
+      1600,
+      1282
+    ],
+    "path": "plates/217_1.jpg",
+    "sha256": "8d0653805254cea57a482fa433c7e935b936dac70e3ced3c2ab607cd2d6ad2ea",
+    "attribution": "After Hans Vredeman de Vries · Van Doetecum workshop"
+  },
+  "217_2": {
+    "title": "Cœnotaphiorum 8 · a wall tomb",
+    "sort": 1563,
+    "date": "1563",
+    "medium": "Etching · first state of four",
+    "museum": "The Met, New York · 2011.510.8",
+    "dimensions": "sheet: 6 5/8 x 8 1/4 in. (16.8 x 21 cm)",
+    "note": "A printed design. No executed monument is assumed.",
+    "record": "https://www.metmuseum.org/art/collection/search/402136",
+    "rights": "https://www.metmuseum.org/art/collection/search/402136",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Purchase, Phyllis D. Massar Gift, 2011 · 2011.510.8",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP820852.jpg",
+    "size": [
+      1700,
+      1342
+    ],
+    "path": "plates/217_2.jpg",
+    "sha256": "1fe7973a00a33348ebdcd61ff5d8b96193435dd30932e1425688c0fdd13b954e",
+    "attribution": "Hans Vredeman de Vries · Johannes and Lucas van Doetecum · published by Hieronymus Cock"
+  },
+  "217_3": {
+    "title": "Cœnotaphiorum 15 · a freestanding tomb",
+    "sort": 1563,
+    "date": "1563",
+    "medium": "Etching · first state of four",
+    "museum": "The Met, New York · 2011.510.15",
+    "dimensions": "sheet: 6 9/16 x 8 3/16 in. (16.7 x 20.8 cm)",
+    "note": "A printed design. No executed monument is assumed.",
+    "record": "https://www.metmuseum.org/art/collection/search/402143",
+    "rights": "https://www.metmuseum.org/art/collection/search/402143",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Purchase, Phyllis D. Massar Gift, 2011 · 2011.510.15",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP820804.jpg",
+    "size": [
+      1700,
+      1353
+    ],
+    "path": "plates/217_3.jpg",
+    "sha256": "314e04c58578e205a894bca62e9626fd4ad60bbc9760d2ee326ec7fb81bf0061",
+    "attribution": "Hans Vredeman de Vries · Johannes and Lucas van Doetecum · published by Hieronymus Cock"
+  }
+}
