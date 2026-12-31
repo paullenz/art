@@ -20,11 +20,11 @@ Use the individual figures in the depth register, excluding headings, introducti
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.
 2. **Examples of earlier mentions before a profile was added or considered.** Patinir appears in the northern material, Aertsen in the Hemessen chapter, Bassano in the El Greco chapter and Catena in the Venetian material. Use these references to connect the eventual profile. A name in an attribution dispute carries no presumption of authorship. The Jacopo Palma match in 30_16 concerns Palma Giovane, a different person from Palma Vecchio.
-3. **Profile without a period guided work.** 134 of 234 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e, twelve in E09f–g, twelve in E09h–i, twelve in E09j–k, twelve in E09l–m and twelve in E09n–o. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
+3. **Profile without a period guided work.** 146 of 246 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e, twelve in E09f–g, twelve in E09h–i, twelve in E09j–k, twelve in E09l–m, twelve in E09n–o and twelve in E09p–q. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
 
 ## Research queue
 
-Start with E09p–q. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
+E09p–q complete. Refresh the missing-name list before commissioning the next two groups. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
 
 | Group | First investigations | What the new work can change |
 |---|---|---|
@@ -49,8 +49,8 @@ Start with E09p–q. The [Learning to See decision](../FOUNDATION-YEAR.md) pause
 | E09m · [Complete](e09l.md) | Jan van Scorel, Maarten van Heemskerck, Jan Sanders van Hemessen, Frans Floris, Anthonis Mor and Joachim Wtewael. | What travelled between a court, a studio and a town? Apply the 1600 limit to all featured works. |
 | E09n · Britain · [Complete](e09n.md) | Hans Eworth, John Bettes the Elder, Robert Peake the Elder, Marcus Gheeraerts the Elder and Younger and William Segar. | Which portraits can be attached securely to named hands before 1601? Check the evidence for attribution and for identification separately. |
 | E09o · Iberia · [Complete](e09n.md) | Alonso Sánchez Coello, Juan Pantoja de la Cruz, Juan de Juanes, Luis de Vargas, Gaspar Becerra and Juan Fernández de Navarrete. | What changed between painting a likeness for circulation and working on a large church commission? Check works in situ as well as museum pictures. |
-| E09p · Portugal | Investigate Gregório Lopes, Cristóvão de Figueiredo, Garcia Fernandes, Cristóvão de Morais, Francisco de Holanda and Nicolau Chanterene. | How do court commissions and joint workshop contracts change the evidence for a single name? |
-| E09q · German-speaking print workshops | Investigate Daniel Hopfer, Hans Sebald Beham, Barthel Beham, Georg Pencz, Jost Amman and Virgil Solis. | Which marks distinguish designer, printmaker and publisher? Check impressions and editions separately. |
+| E09p · Portugal · [Complete](e09p.md) | Gregório Lopes, Cristóvão de Figueiredo, Garcia Fernandes, Cristóvão de Morais, Francisco de Holanda and Nicolau Chanterene. | How do court commissions and joint workshop contracts change the evidence for a single name? |
+| E09q · German-speaking print workshops · [Complete](e09p.md) | Daniel Hopfer, Sebald Beham, Barthel Beham, Georg Pencz, Jost Amman and Virgil Solis. | Which marks distinguish designer, printmaker and publisher? Check impressions and editions separately. |
 
 Review [individual coverage](artist-depth.json) after each group. Look for an intelligible career, dated evidence, close visual discussion, useful comparisons and clear limits on attribution. Counts flag cases for reading. Avoid padding to match a target length.
 
@@ -63,7 +63,7 @@ Keep the ten pre-E04a gaps visible without scheduling them ahead of new artists.
 - Sculpture · Nicola Pisano 79_1–2 and Giovanni Pisano 80_1.
 - Textiles · Pieter van Aelst workshop 127_1–2 and Pannemaker 128_1–2.
 
-E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e, E09f–g, E09h–i, E09j–k, E09l–m and E09n–o also introduce profiles a177–a300 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
+E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e, E09f–g, E09h–i, E09j–k, E09l–m, E09n–o and E09p–q also introduce profiles a177–a312 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
 
 ## Check after each publication
 

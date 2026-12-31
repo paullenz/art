@@ -76,7 +76,13 @@ Twelve new artists, 14,918 words of main essay prose, 27 views of 26 works or en
 
 [Five groups of twelve with individual decisions and counts](audit/previous-60.md). Expanded 59 essays and retained Veit Stoss. The 60 now contain 73,265 main essay words. The period total is 424,571 across 234 profiles. Scope and course policy are unchanged.
 
-**Next manual work · E09p–q.** Investigate two groups of six missing profiles in Portugal and German-speaking print workshops using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually against the [depth guidance](audit/breadth.md). Aim for 1,200–1,500 words of main essay prose per artist where the evidence supports it. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 20 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+## E09p–q complete · 31 December 2026
+
+[The king’s painters and sculptors](https://paullenz.github.io/art/#portugalcourt) · [From plate to press](https://paullenz.github.io/art/#printshops) · [Sources, counts and limits](audit/e09p.md)
+
+Twelve new artists, 14,759 main essay words and 26 illustrated records. There are now 246 profiles with 439,330 main essay words and 848 period views. Manual claim released.
+
+**Next manual work · E09r–s.** Refresh the list of missing artists against the [breadth plan](audit/breadth.md), checking women in workshops and publishing as well as regional gaps before choosing two groups of up to six. Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually against the [depth guidance](audit/breadth.md). Aim for 1,200–1,500 words of main essay prose per artist where the evidence supports it. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 20 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

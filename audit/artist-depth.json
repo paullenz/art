@@ -366,7 +366,7 @@
     "sections": 23,
     "inline_pairs": 8,
     "timeline_events": 14,
-    "connections": 11,
+    "connections": 13,
     "id": "a43"
   },
   {
@@ -916,7 +916,7 @@
     "sections": 5,
     "inline_pairs": 1,
     "timeline_events": 5,
-    "connections": 1,
+    "connections": 2,
     "id": "a158"
   },
   {
@@ -946,7 +946,7 @@
     "sections": 8,
     "inline_pairs": 1,
     "timeline_events": 4,
-    "connections": 5,
+    "connections": 6,
     "id": "a161"
   },
   {
@@ -956,7 +956,7 @@
     "sections": 7,
     "inline_pairs": 1,
     "timeline_events": 3,
-    "connections": 5,
+    "connections": 6,
     "id": "a162"
   },
   {
@@ -966,7 +966,7 @@
     "sections": 8,
     "inline_pairs": 2,
     "timeline_events": 3,
-    "connections": 3,
+    "connections": 4,
     "id": "a163"
   },
   {
@@ -1746,7 +1746,7 @@
     "sections": 8,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a241"
   },
   {
@@ -1956,7 +1956,7 @@
     "sections": 8,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 3,
+    "connections": 4,
     "id": "a262"
   },
   {
@@ -2016,7 +2016,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a268"
   },
   {
@@ -2056,7 +2056,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a272"
   },
   {
@@ -2096,7 +2096,7 @@
     "sections": 7,
     "inline_pairs": 3,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a276"
   },
   {
@@ -2146,7 +2146,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a281"
   },
   {
@@ -2166,7 +2166,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 3,
+    "connections": 4,
     "id": "a283"
   },
   {
@@ -2186,7 +2186,7 @@
     "sections": 7,
     "inline_pairs": 3,
     "timeline_events": 4,
-    "connections": 3,
+    "connections": 4,
     "id": "a285"
   },
   {
@@ -2206,7 +2206,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 4,
+    "connections": 5,
     "id": "a287"
   },
   {
@@ -2216,7 +2216,7 @@
     "sections": 7,
     "inline_pairs": 3,
     "timeline_events": 4,
-    "connections": 4,
+    "connections": 5,
     "id": "a288"
   },
   {
@@ -2256,7 +2256,7 @@
     "sections": 8,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a292"
   },
   {
@@ -2286,7 +2286,7 @@
     "sections": 7,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 3,
+    "connections": 4,
     "id": "a295"
   },
   {
@@ -2296,7 +2296,7 @@
     "sections": 9,
     "inline_pairs": 2,
     "timeline_events": 6,
-    "connections": 2,
+    "connections": 3,
     "id": "a296"
   },
   {
@@ -2326,7 +2326,7 @@
     "sections": 9,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 3,
+    "connections": 4,
     "id": "a299"
   },
   {
@@ -2338,5 +2338,125 @@
     "timeline_events": 5,
     "connections": 2,
     "id": "a300"
+  },
+  {
+    "name": "Gregório Lopes",
+    "reading_words": 1229,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a301"
+  },
+  {
+    "name": "Cristóvão de Figueiredo",
+    "reading_words": 1247,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a302"
+  },
+  {
+    "name": "Garcia Fernandes",
+    "reading_words": 1227,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a303"
+  },
+  {
+    "name": "Cristóvão de Morais",
+    "reading_words": 1229,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a304"
+  },
+  {
+    "name": "Francisco de Holanda",
+    "reading_words": 1232,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a305"
+  },
+  {
+    "name": "Nicolau Chanterene",
+    "reading_words": 1220,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a306"
+  },
+  {
+    "name": "Daniel Hopfer",
+    "reading_words": 1206,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a307"
+  },
+  {
+    "name": "Sebald Beham",
+    "reading_words": 1259,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a308"
+  },
+  {
+    "name": "Barthel Beham",
+    "reading_words": 1232,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 4,
+    "id": "a309"
+  },
+  {
+    "name": "Georg Pencz",
+    "reading_words": 1234,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a310"
+  },
+  {
+    "name": "Jost Amman",
+    "reading_words": 1220,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a311"
+  },
+  {
+    "name": "Virgil Solis",
+    "reading_words": 1224,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 7,
+    "connections": 3,
+    "id": "a312"
   }
 ]

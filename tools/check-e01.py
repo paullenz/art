@@ -58,7 +58,11 @@ with sync_playwright() as pw:
                 assert page.locator('main figure.plate .credit').first.locator('a').count()
             pair='compare/'+k+'/'+row['pair']
             page.locator('main a[href="#'+pair+'"]').first.click()
-            page.wait_for_function("k=>document.querySelector('main p.lead')?.textContent===studyQuestions[k]",arg=k)
+            page.wait_for_function("""ids=>{
+                const expected=comparisonNote(...ids)
+                return location.hash==='#compare/'+ids.join('/') && expected &&
+                  document.querySelector('main p.lead')?.textContent===expected
+            }""",arg=[k,row['pair']])
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(width,pair)
         assert not errors,errors
         print(width,len(rows),'views',sum(bool(r['weeks']) for r in rows),'paired works, 16 readings and comparisons passed',flush=True)

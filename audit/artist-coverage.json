@@ -2462,6 +2462,140 @@
         "300_2",
         "300_3"
       ]
+    },
+    {
+      "id": "a301",
+      "name": "Gregório Lopes",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "301_1",
+        "301_2"
+      ]
+    },
+    {
+      "id": "a302",
+      "name": "Cristóvão de Figueiredo",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "302_1",
+        "302_2"
+      ]
+    },
+    {
+      "id": "a303",
+      "name": "Garcia Fernandes",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "303_1",
+        "303_2"
+      ]
+    },
+    {
+      "id": "a304",
+      "name": "Cristóvão de Morais",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "304_1",
+        "304_2"
+      ]
+    },
+    {
+      "id": "a305",
+      "name": "Francisco de Holanda",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "305_1",
+        "305_2"
+      ]
+    },
+    {
+      "id": "a306",
+      "name": "Nicolau Chanterene",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "306_1",
+        "306_2",
+        "306_3"
+      ]
+    },
+    {
+      "id": "a307",
+      "name": "Daniel Hopfer",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "307_1",
+        "307_2",
+        "307_3"
+      ]
+    },
+    {
+      "id": "a308",
+      "name": "Sebald Beham",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "308_1",
+        "308_2"
+      ]
+    },
+    {
+      "id": "a309",
+      "name": "Barthel Beham",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "309_1",
+        "309_2"
+      ]
+    },
+    {
+      "id": "a310",
+      "name": "Georg Pencz",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "310_1",
+        "310_2"
+      ]
+    },
+    {
+      "id": "a311",
+      "name": "Jost Amman",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "311_1",
+        "311_2"
+      ]
+    },
+    {
+      "id": "a312",
+      "name": "Virgil Solis",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "312_1",
+        "312_2"
+      ]
     }
   ],
   "possible_mentions": {
@@ -2715,6 +2849,7 @@
     ],
     "Fede Galizia": [
       "a221",
+      "a306",
       "catalogue",
       "records"
     ],
@@ -3015,6 +3150,7 @@
       "a179",
       "a222",
       "a271",
+      "a310",
       "catalogue",
       "records"
     ],
@@ -3060,6 +3196,7 @@
       "a272",
       "a298",
       "a299",
+      "a311",
       "5_8",
       "10_7",
       "17_5",
@@ -3084,6 +3221,7 @@
     ],
     "Andrea Palladio": [
       "a276",
+      "a305",
       "catalogue",
       "records"
     ],
@@ -3106,6 +3244,7 @@
     ],
     "Joos van Cleve": [
       "a281",
+      "a309",
       "catalogue",
       "records"
     ],
@@ -3120,6 +3259,7 @@
       "a283",
       "a284",
       "a287",
+      "a302",
       "catalogue",
       "records"
     ],
