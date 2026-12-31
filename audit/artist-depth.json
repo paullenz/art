@@ -1,0 +1,1982 @@
+[
+  {
+    "name": "Cimabue",
+    "reading_words": 2510,
+    "period_views": 3,
+    "sections": 10,
+    "inline_pairs": 3,
+    "timeline_events": 6,
+    "connections": 4,
+    "id": "a0"
+  },
+  {
+    "name": "Duccio",
+    "reading_words": 2328,
+    "period_views": 6,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 6,
+    "id": "a1"
+  },
+  {
+    "name": "Giotto",
+    "reading_words": 2816,
+    "period_views": 4,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 5,
+    "id": "a2"
+  },
+  {
+    "name": "Simone Martini",
+    "reading_words": 2660,
+    "period_views": 4,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 6,
+    "id": "a3"
+  },
+  {
+    "name": "Ambrogio Lorenzetti",
+    "reading_words": 2567,
+    "period_views": 6,
+    "sections": 9,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 3,
+    "id": "a4"
+  },
+  {
+    "name": "Pietro Lorenzetti",
+    "reading_words": 2410,
+    "period_views": 5,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 6,
+    "id": "a5"
+  },
+  {
+    "name": "Claus Sluter",
+    "reading_words": 1948,
+    "period_views": 7,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 4,
+    "id": "a6"
+  },
+  {
+    "name": "Filippo Brunelleschi",
+    "reading_words": 3902,
+    "period_views": 3,
+    "sections": 15,
+    "inline_pairs": 1,
+    "timeline_events": 7,
+    "connections": 10,
+    "id": "a7"
+  },
+  {
+    "name": "Lorenzo Ghiberti",
+    "reading_words": 4866,
+    "period_views": 6,
+    "sections": 17,
+    "inline_pairs": 2,
+    "timeline_events": 7,
+    "connections": 10,
+    "id": "a8"
+  },
+  {
+    "name": "Donatello",
+    "reading_words": 3703,
+    "period_views": 3,
+    "sections": 14,
+    "inline_pairs": 3,
+    "timeline_events": 6,
+    "connections": 9,
+    "id": "a9"
+  },
+  {
+    "name": "Masaccio",
+    "reading_words": 2791,
+    "period_views": 4,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 9,
+    "id": "a10"
+  },
+  {
+    "name": "Fra Angelico",
+    "reading_words": 2809,
+    "period_views": 6,
+    "sections": 16,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 8,
+    "id": "a11"
+  },
+  {
+    "name": "Jan van Eyck",
+    "reading_words": 1977,
+    "period_views": 6,
+    "sections": 13,
+    "inline_pairs": 1,
+    "timeline_events": 8,
+    "connections": 8,
+    "id": "a12"
+  },
+  {
+    "name": "Rogier van der Weyden",
+    "reading_words": 2436,
+    "period_views": 4,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 7,
+    "connections": 5,
+    "id": "a13"
+  },
+  {
+    "name": "Piero della Francesca",
+    "reading_words": 2120,
+    "period_views": 4,
+    "sections": 10,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 5,
+    "id": "a14"
+  },
+  {
+    "name": "Paolo Uccello",
+    "reading_words": 2468,
+    "period_views": 5,
+    "sections": 13,
+    "inline_pairs": 1,
+    "timeline_events": 8,
+    "connections": 4,
+    "id": "a15"
+  },
+  {
+    "name": "Andrea Mantegna",
+    "reading_words": 2172,
+    "period_views": 5,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 3,
+    "id": "a16"
+  },
+  {
+    "name": "Sandro Botticelli",
+    "reading_words": 2196,
+    "period_views": 5,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 7,
+    "connections": 7,
+    "id": "a17"
+  },
+  {
+    "name": "Giovanni Bellini",
+    "reading_words": 3918,
+    "period_views": 5,
+    "sections": 14,
+    "inline_pairs": 2,
+    "timeline_events": 7,
+    "connections": 6,
+    "id": "a18"
+  },
+  {
+    "name": "Hans Memling",
+    "reading_words": 2318,
+    "period_views": 4,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 7,
+    "connections": 4,
+    "id": "a19"
+  },
+  {
+    "name": "Hugo van der Goes",
+    "reading_words": 2741,
+    "period_views": 4,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 6,
+    "id": "a20"
+  },
+  {
+    "name": "Hieronymus Bosch",
+    "reading_words": 2316,
+    "period_views": 6,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 5,
+    "id": "a21"
+  },
+  {
+    "name": "Leonardo da Vinci",
+    "reading_words": 2459,
+    "period_views": 8,
+    "sections": 13,
+    "inline_pairs": 1,
+    "timeline_events": 14,
+    "connections": 8,
+    "id": "a22"
+  },
+  {
+    "name": "Andrea del Verrocchio",
+    "reading_words": 2324,
+    "period_views": 4,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 4,
+    "id": "a23"
+  },
+  {
+    "name": "Pietro Perugino",
+    "reading_words": 2571,
+    "period_views": 5,
+    "sections": 12,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 4,
+    "id": "a24"
+  },
+  {
+    "name": "Domenico Ghirlandaio",
+    "reading_words": 2576,
+    "period_views": 7,
+    "sections": 12,
+    "inline_pairs": 3,
+    "timeline_events": 7,
+    "connections": 4,
+    "id": "a25"
+  },
+  {
+    "name": "Donato Bramante",
+    "reading_words": 2159,
+    "period_views": 5,
+    "sections": 10,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 3,
+    "id": "a26"
+  },
+  {
+    "name": "Michelangelo",
+    "reading_words": 2220,
+    "period_views": 7,
+    "sections": 10,
+    "inline_pairs": 4,
+    "timeline_events": 10,
+    "connections": 8,
+    "id": "a27"
+  },
+  {
+    "name": "Raphael",
+    "reading_words": 2401,
+    "period_views": 6,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 8,
+    "connections": 5,
+    "id": "a28"
+  },
+  {
+    "name": "Giorgione",
+    "reading_words": 2193,
+    "period_views": 6,
+    "sections": 10,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a29"
+  },
+  {
+    "name": "Titian",
+    "reading_words": 2229,
+    "period_views": 5,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 6,
+    "id": "a30"
+  },
+  {
+    "name": "Sebastiano del Piombo",
+    "reading_words": 2217,
+    "period_views": 4,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 4,
+    "id": "a31"
+  },
+  {
+    "name": "Lorenzo Lotto",
+    "reading_words": 2217,
+    "period_views": 4,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a32"
+  },
+  {
+    "name": "Tintoretto",
+    "reading_words": 2200,
+    "period_views": 5,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 4,
+    "id": "a33"
+  },
+  {
+    "name": "Paolo Veronese",
+    "reading_words": 2237,
+    "period_views": 4,
+    "sections": 10,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 4,
+    "id": "a34"
+  },
+  {
+    "name": "Pieter Bruegel the Elder",
+    "reading_words": 7080,
+    "period_views": 26,
+    "sections": 25,
+    "inline_pairs": 7,
+    "timeline_events": 10,
+    "connections": 16,
+    "id": "a42"
+  },
+  {
+    "name": "Albrecht Dürer",
+    "reading_words": 7728,
+    "period_views": 47,
+    "sections": 23,
+    "inline_pairs": 8,
+    "timeline_events": 14,
+    "connections": 11,
+    "id": "a43"
+  },
+  {
+    "name": "Hans Holbein the Younger",
+    "reading_words": 2876,
+    "period_views": 7,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 10,
+    "connections": 8,
+    "id": "a44"
+  },
+  {
+    "name": "Fra Filippo Lippi",
+    "reading_words": 2415,
+    "period_views": 1,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a45"
+  },
+  {
+    "name": "Robert Campin",
+    "reading_words": 2142,
+    "period_views": 2,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a47"
+  },
+  {
+    "name": "Petrus Christus",
+    "reading_words": 2282,
+    "period_views": 3,
+    "sections": 14,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a48"
+  },
+  {
+    "name": "Gerard David",
+    "reading_words": 2522,
+    "period_views": 2,
+    "sections": 14,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a49"
+  },
+  {
+    "name": "Quinten Massys",
+    "reading_words": 2858,
+    "period_views": 2,
+    "sections": 16,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a50"
+  },
+  {
+    "name": "Gentile da Fabriano",
+    "reading_words": 2158,
+    "period_views": 2,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 5,
+    "id": "a51"
+  },
+  {
+    "name": "Masolino",
+    "reading_words": 2267,
+    "period_views": 1,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a52"
+  },
+  {
+    "name": "Domenico Veneziano",
+    "reading_words": 2327,
+    "period_views": 1,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a53"
+  },
+  {
+    "name": "Benozzo Gozzoli",
+    "reading_words": 2163,
+    "period_views": 2,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a54"
+  },
+  {
+    "name": "Filippino Lippi",
+    "reading_words": 2529,
+    "period_views": 1,
+    "sections": 12,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a55"
+  },
+  {
+    "name": "Luca Signorelli",
+    "reading_words": 2122,
+    "period_views": 1,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a56"
+  },
+  {
+    "name": "Jacopo Bellini",
+    "reading_words": 2535,
+    "period_views": 1,
+    "sections": 12,
+    "inline_pairs": 2,
+    "timeline_events": 2,
+    "connections": 1,
+    "id": "a61"
+  },
+  {
+    "name": "Gentile Bellini",
+    "reading_words": 2715,
+    "period_views": 2,
+    "sections": 12,
+    "inline_pairs": 2,
+    "timeline_events": 2,
+    "connections": 4,
+    "id": "a62"
+  },
+  {
+    "name": "Antonello da Messina",
+    "reading_words": 2661,
+    "period_views": 2,
+    "sections": 11,
+    "inline_pairs": 3,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a63"
+  },
+  {
+    "name": "Vittore Carpaccio",
+    "reading_words": 2760,
+    "period_views": 2,
+    "sections": 12,
+    "inline_pairs": 2,
+    "timeline_events": 2,
+    "connections": 1,
+    "id": "a64"
+  },
+  {
+    "name": "Lucas Cranach the Elder",
+    "reading_words": 2939,
+    "period_views": 9,
+    "sections": 13,
+    "inline_pairs": 4,
+    "timeline_events": 13,
+    "connections": 5,
+    "id": "a65"
+  },
+  {
+    "name": "Matthias Grünewald",
+    "reading_words": 3439,
+    "period_views": 9,
+    "sections": 14,
+    "inline_pairs": 5,
+    "timeline_events": 10,
+    "connections": 6,
+    "id": "a66"
+  },
+  {
+    "name": "Lucas van Leyden",
+    "reading_words": 2074,
+    "period_views": 2,
+    "sections": 10,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a67"
+  },
+  {
+    "name": "Catharina van Hemessen",
+    "reading_words": 2105,
+    "period_views": 1,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 2,
+    "connections": 3,
+    "id": "a68"
+  },
+  {
+    "name": "Sofonisba Anguissola",
+    "reading_words": 2080,
+    "period_views": 1,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a72"
+  },
+  {
+    "name": "Lavinia Fontana",
+    "reading_words": 2069,
+    "period_views": 1,
+    "sections": 10,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a73"
+  },
+  {
+    "name": "Plautilla Nelli",
+    "reading_words": 2094,
+    "period_views": 1,
+    "sections": 10,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a74"
+  },
+  {
+    "name": "Nicola Pisano",
+    "reading_words": 2451,
+    "period_views": 2,
+    "sections": 12,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 7,
+    "id": "a79"
+  },
+  {
+    "name": "Giovanni Pisano",
+    "reading_words": 2572,
+    "period_views": 1,
+    "sections": 12,
+    "inline_pairs": 1,
+    "timeline_events": 2,
+    "connections": 1,
+    "id": "a80"
+  },
+  {
+    "name": "Pietro Cavallini",
+    "reading_words": 2752,
+    "period_views": 2,
+    "sections": 14,
+    "inline_pairs": 3,
+    "timeline_events": 2,
+    "connections": 1,
+    "id": "a81"
+  },
+  {
+    "name": "Taddeo Gaddi",
+    "reading_words": 2833,
+    "period_views": 2,
+    "sections": 14,
+    "inline_pairs": 2,
+    "timeline_events": 2,
+    "connections": 2,
+    "id": "a82"
+  },
+  {
+    "name": "The Limbourg brothers",
+    "reading_words": 2061,
+    "period_views": 2,
+    "sections": 10,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a83"
+  },
+  {
+    "name": "Pieter van Aelst the Younger · workshop",
+    "reading_words": 2155,
+    "period_views": 2,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a127"
+  },
+  {
+    "name": "Pieter and Willem de Pannemaker",
+    "reading_words": 1968,
+    "period_views": 2,
+    "sections": 11,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a128"
+  },
+  {
+    "name": "Bernard van Orley",
+    "reading_words": 2181,
+    "period_views": 1,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a129"
+  },
+  {
+    "name": "Martin Schongauer",
+    "reading_words": 2024,
+    "period_views": 3,
+    "sections": 10,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a135"
+  },
+  {
+    "name": "Hans Baldung Grien",
+    "reading_words": 2004,
+    "period_views": 4,
+    "sections": 8,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a136"
+  },
+  {
+    "name": "Hans Burgkmair the Elder",
+    "reading_words": 1956,
+    "period_views": 3,
+    "sections": 9,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 3,
+    "id": "a137"
+  },
+  {
+    "name": "Albrecht Altdorfer",
+    "reading_words": 1926,
+    "period_views": 3,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 1,
+    "id": "a138"
+  },
+  {
+    "name": "Tilman Riemenschneider",
+    "reading_words": 1976,
+    "period_views": 4,
+    "sections": 8,
+    "inline_pairs": 2,
+    "timeline_events": 7,
+    "connections": 1,
+    "id": "a139"
+  },
+  {
+    "name": "Hans Holbein the Elder",
+    "reading_words": 2380,
+    "period_views": 4,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 6,
+    "connections": 4,
+    "id": "a140"
+  },
+  {
+    "name": "Ambrosius Holbein",
+    "reading_words": 1986,
+    "period_views": 4,
+    "sections": 8,
+    "inline_pairs": 3,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a141"
+  },
+  {
+    "name": "Claus de Werve",
+    "reading_words": 2312,
+    "period_views": 4,
+    "sections": 11,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a142"
+  },
+  {
+    "name": "Jost de Negker",
+    "reading_words": 2255,
+    "period_views": 3,
+    "sections": 4,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 1,
+    "id": "a143"
+  },
+  {
+    "name": "Jacques Daret",
+    "reading_words": 2931,
+    "period_views": 2,
+    "sections": 9,
+    "inline_pairs": 3,
+    "timeline_events": 5,
+    "connections": 4,
+    "id": "a144"
+  },
+  {
+    "name": "Agnes van den Bossche",
+    "reading_words": 2455,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a145"
+  },
+  {
+    "name": "Simon Bening",
+    "reading_words": 2156,
+    "period_views": 2,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a146"
+  },
+  {
+    "name": "Gerard Horenbout",
+    "reading_words": 2589,
+    "period_views": 2,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a147"
+  },
+  {
+    "name": "Lucas Horenbout",
+    "reading_words": 2635,
+    "period_views": 1,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a148"
+  },
+  {
+    "name": "Susanna Horenbout",
+    "reading_words": 2601,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a149"
+  },
+  {
+    "name": "Levina Teerlinc",
+    "reading_words": 2066,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a150"
+  },
+  {
+    "name": "Nicholas Hilliard",
+    "reading_words": 2256,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a151"
+  },
+  {
+    "name": "Isaac Oliver",
+    "reading_words": 2400,
+    "period_views": 1,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a152"
+  },
+  {
+    "name": "Jean Clouet",
+    "reading_words": 2004,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 6,
+    "id": "a153"
+  },
+  {
+    "name": "François Clouet",
+    "reading_words": 1991,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 4,
+    "id": "a154"
+  },
+  {
+    "name": "Jean Fouquet",
+    "reading_words": 2001,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a155"
+  },
+  {
+    "name": "Alonso Berruguete",
+    "reading_words": 3029,
+    "period_views": 3,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 5,
+    "id": "a156"
+  },
+  {
+    "name": "El Greco",
+    "reading_words": 2044,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 1,
+    "id": "a157"
+  },
+  {
+    "name": "Nuno Gonçalves",
+    "reading_words": 1987,
+    "period_views": 4,
+    "sections": 5,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 1,
+    "id": "a158"
+  },
+  {
+    "name": "Pedro Berruguete",
+    "reading_words": 2038,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a159"
+  },
+  {
+    "name": "Juan de Juni",
+    "reading_words": 3076,
+    "period_views": 3,
+    "sections": 11,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a160"
+  },
+  {
+    "name": "Vasco Fernandes · Grão Vasco",
+    "reading_words": 2210,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 5,
+    "id": "a161"
+  },
+  {
+    "name": "Jorge Afonso",
+    "reading_words": 2332,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 5,
+    "id": "a162"
+  },
+  {
+    "name": "Francisco Henriques",
+    "reading_words": 2039,
+    "period_views": 2,
+    "sections": 8,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a163"
+  },
+  {
+    "name": "Pierre Lescot",
+    "reading_words": 1998,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 5,
+    "id": "a164"
+  },
+  {
+    "name": "Jean Goujon",
+    "reading_words": 2144,
+    "period_views": 4,
+    "sections": 10,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a165"
+  },
+  {
+    "name": "Jacques Androuet du Cerceau the Elder",
+    "reading_words": 2050,
+    "period_views": 3,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a166"
+  },
+  {
+    "name": "Robert Smythson",
+    "reading_words": 2048,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a167"
+  },
+  {
+    "name": "Abraham Smith",
+    "reading_words": 2106,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a168"
+  },
+  {
+    "name": "Mayken Verhulst",
+    "reading_words": 2961,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 7,
+    "connections": 1,
+    "id": "a169"
+  },
+  {
+    "name": "Gaspar Vaz",
+    "reading_words": 2388,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a170"
+  },
+  {
+    "name": "Michelozzo",
+    "reading_words": 2975,
+    "period_views": 2,
+    "sections": 9,
+    "inline_pairs": 2,
+    "timeline_events": 7,
+    "connections": 5,
+    "id": "a171"
+  },
+  {
+    "name": "Luca della Robbia",
+    "reading_words": 2699,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 7,
+    "connections": 4,
+    "id": "a172"
+  },
+  {
+    "name": "Andrea della Robbia",
+    "reading_words": 2464,
+    "period_views": 6,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 8,
+    "connections": 2,
+    "id": "a173"
+  },
+  {
+    "name": "Bernardo Rossellino",
+    "reading_words": 2175,
+    "period_views": 2,
+    "sections": 4,
+    "inline_pairs": 0,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a174"
+  },
+  {
+    "name": "Desiderio da Settignano",
+    "reading_words": 2376,
+    "period_views": 2,
+    "sections": 4,
+    "inline_pairs": 0,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a175"
+  },
+  {
+    "name": "Antonio Rossellino",
+    "reading_words": 2289,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 0,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a176"
+  },
+  {
+    "name": "Giulio Campagnola",
+    "reading_words": 1739,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a177"
+  },
+  {
+    "name": "Palma Vecchio",
+    "reading_words": 1709,
+    "period_views": 2,
+    "sections": 9,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a178"
+  },
+  {
+    "name": "Diana Scultori",
+    "reading_words": 1805,
+    "period_views": 2,
+    "sections": 8,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a179"
+  },
+  {
+    "name": "Domenico Campagnola",
+    "reading_words": 1543,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a180"
+  },
+  {
+    "name": "Giovanni Mansueti",
+    "reading_words": 1614,
+    "period_views": 2,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a181"
+  },
+  {
+    "name": "Paris Bordone",
+    "reading_words": 1672,
+    "period_views": 2,
+    "sections": 8,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a182"
+  },
+  {
+    "name": "Marietta Barovier",
+    "reading_words": 1208,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a183"
+  },
+  {
+    "name": "Marietta Robusti",
+    "reading_words": 1234,
+    "period_views": 1,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a184"
+  },
+  {
+    "name": "Giovanni Battista Moroni",
+    "reading_words": 1281,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a185"
+  },
+  {
+    "name": "Andrea Schiavone",
+    "reading_words": 1225,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a186"
+  },
+  {
+    "name": "Jacopo de’ Barbari",
+    "reading_words": 1290,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a187"
+  },
+  {
+    "name": "The glaziers of Saint-Ouen",
+    "reading_words": 1111,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a188"
+  },
+  {
+    "name": "John Thornton and workshop",
+    "reading_words": 1072,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a189"
+  },
+  {
+    "name": "Henry Yevele and Hugh Herland",
+    "reading_words": 1292,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a190"
+  },
+  {
+    "name": "Jean de Liège",
+    "reading_words": 1181,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a191"
+  },
+  {
+    "name": "The Nottingham alabaster carvers",
+    "reading_words": 1387,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a192"
+  },
+  {
+    "name": "William Torel",
+    "reading_words": 1144,
+    "period_views": 1,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a193"
+  },
+  {
+    "name": "Jean Pucelle",
+    "reading_words": 1030,
+    "period_views": 1,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 6,
+    "id": "a194"
+  },
+  {
+    "name": "The Paris ivory carvers",
+    "reading_words": 986,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a195"
+  },
+  {
+    "name": "Simon Marmion",
+    "reading_words": 1076,
+    "period_views": 1,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a196"
+  },
+  {
+    "name": "Pasquier and Jean Grenier",
+    "reading_words": 991,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a197"
+  },
+  {
+    "name": "Georg Bocskay",
+    "reading_words": 1034,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a198"
+  },
+  {
+    "name": "Joris Hoefnagel",
+    "reading_words": 1038,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a199"
+  },
+  {
+    "name": "Juan de Flandes",
+    "reading_words": 1170,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a200"
+  },
+  {
+    "name": "Frei Carlos",
+    "reading_words": 1254,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 4,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a201"
+  },
+  {
+    "name": "Joseph Hazarfati and the Cervera Bible team",
+    "reading_words": 1039,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a202"
+  },
+  {
+    "name": "The silk weavers of Granada",
+    "reading_words": 1077,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a203"
+  },
+  {
+    "name": "The potters of Manises",
+    "reading_words": 1021,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a204"
+  },
+  {
+    "name": "Luis de Morales",
+    "reading_words": 1049,
+    "period_views": 1,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 1,
+    "id": "a205"
+  },
+  {
+    "name": "Antonio del Pollaiuolo",
+    "reading_words": 1211,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a206"
+  },
+  {
+    "name": "Piero del Pollaiuolo",
+    "reading_words": 1152,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a207"
+  },
+  {
+    "name": "Bertoldo di Giovanni",
+    "reading_words": 1064,
+    "period_views": 5,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a208"
+  },
+  {
+    "name": "Andrea Riccio",
+    "reading_words": 1082,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a209"
+  },
+  {
+    "name": "Severo da Ravenna",
+    "reading_words": 1046,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a210"
+  },
+  {
+    "name": "Antico · Pier Jacopo Alari Bonacolsi",
+    "reading_words": 1068,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 1,
+    "id": "a211"
+  },
+  {
+    "name": "Pieter Aertsen",
+    "reading_words": 1055,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a212"
+  },
+  {
+    "name": "Joachim Beuckelaer",
+    "reading_words": 1127,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a213"
+  },
+  {
+    "name": "Hieronymus Cock",
+    "reading_words": 985,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a214"
+  },
+  {
+    "name": "Pieter van der Heyden",
+    "reading_words": 991,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 4,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a215"
+  },
+  {
+    "name": "Volcxken Diericx",
+    "reading_words": 1003,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a216"
+  },
+  {
+    "name": "Hans Vredeman de Vries",
+    "reading_words": 1070,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a217"
+  },
+  {
+    "name": "Properzia de’ Rossi",
+    "reading_words": 1044,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a218"
+  },
+  {
+    "name": "Lucia Anguissola",
+    "reading_words": 971,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a219"
+  },
+  {
+    "name": "Barbara Longhi",
+    "reading_words": 1062,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a220"
+  },
+  {
+    "name": "Fede Galizia",
+    "reading_words": 965,
+    "period_views": 5,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a221"
+  },
+  {
+    "name": "Marcantonio Raimondi",
+    "reading_words": 1078,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a222"
+  },
+  {
+    "name": "Coppo di Marcovaldo",
+    "reading_words": 1007,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a223"
+  },
+  {
+    "name": "Guido da Siena",
+    "reading_words": 896,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a224"
+  },
+  {
+    "name": "Ferrer Bassa",
+    "reading_words": 997,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a225"
+  },
+  {
+    "name": "Arnau Bassa",
+    "reading_words": 937,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a226"
+  },
+  {
+    "name": "Jaume Serra",
+    "reading_words": 1031,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a227"
+  },
+  {
+    "name": "Pere Serra",
+    "reading_words": 1044,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a228"
+  },
+  {
+    "name": "Arnolfo di Cambio",
+    "reading_words": 1015,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a229"
+  },
+  {
+    "name": "Tino di Camaino",
+    "reading_words": 1038,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a230"
+  },
+  {
+    "name": "Goro di Gregorio",
+    "reading_words": 992,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a231"
+  },
+  {
+    "name": "Lorenzo Maitani",
+    "reading_words": 1038,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 1,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a232"
+  },
+  {
+    "name": "Andrea Pisano",
+    "reading_words": 1063,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a233"
+  },
+  {
+    "name": "Nino Pisano",
+    "reading_words": 1024,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 1,
+    "timeline_events": 3,
+    "connections": 2,
+    "id": "a234"
+  },
+  {
+    "name": "Aloi de Montbrai",
+    "reading_words": 1100,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a235"
+  },
+  {
+    "name": "Jaume Cascalls",
+    "reading_words": 1020,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a236"
+  },
+  {
+    "name": "Jordi de Déu",
+    "reading_words": 980,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a237"
+  },
+  {
+    "name": "Pere Joan",
+    "reading_words": 1012,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a238"
+  },
+  {
+    "name": "Pere Oller",
+    "reading_words": 1017,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 3,
+    "connections": 4,
+    "id": "a239"
+  },
+  {
+    "name": "Guillem Sagrera",
+    "reading_words": 984,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 1,
+    "id": "a240"
+  },
+  {
+    "name": "Master Bertram",
+    "reading_words": 1021,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a241"
+  },
+  {
+    "name": "Master Francke",
+    "reading_words": 1131,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 3,
+    "connections": 3,
+    "id": "a242"
+  },
+  {
+    "name": "Conrad von Soest",
+    "reading_words": 928,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a243"
+  },
+  {
+    "name": "Stefan Lochner",
+    "reading_words": 1076,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a244"
+  },
+  {
+    "name": "Konrad Witz",
+    "reading_words": 1053,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a245"
+  },
+  {
+    "name": "Michael Pacher",
+    "reading_words": 934,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a246"
+  },
+  {
+    "name": "Niclaus Gerhaert",
+    "reading_words": 1089,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a247"
+  },
+  {
+    "name": "Hans Multscher",
+    "reading_words": 905,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a248"
+  },
+  {
+    "name": "Michel Erhart",
+    "reading_words": 936,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a249"
+  },
+  {
+    "name": "Gregor Erhart",
+    "reading_words": 1024,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 4,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a250"
+  },
+  {
+    "name": "Adam Kraft",
+    "reading_words": 949,
+    "period_views": 5,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a251"
+  },
+  {
+    "name": "Veit Stoss",
+    "reading_words": 1232,
+    "period_views": 3,
+    "sections": 8,
+    "inline_pairs": 3,
+    "timeline_events": 6,
+    "connections": 3,
+    "id": "a252"
+  },
+  {
+    "name": "Jean Bourdichon",
+    "reading_words": 1032,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a253"
+  },
+  {
+    "name": "Jean Hey",
+    "reading_words": 1011,
+    "period_views": 4,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a254"
+  },
+  {
+    "name": "Jean Colombe",
+    "reading_words": 952,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 4,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a255"
+  },
+  {
+    "name": "Antoine Caron",
+    "reading_words": 948,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a256"
+  },
+  {
+    "name": "Jean Perréal",
+    "reading_words": 1011,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 4,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a257"
+  },
+  {
+    "name": "Corneille de Lyon",
+    "reading_words": 965,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a258"
+  },
+  {
+    "name": "Michel Colombe",
+    "reading_words": 1042,
+    "period_views": 6,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a259"
+  },
+  {
+    "name": "Ligier Richier",
+    "reading_words": 1003,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a260"
+  },
+  {
+    "name": "Germain Pilon",
+    "reading_words": 942,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a261"
+  },
+  {
+    "name": "Barthélemy Prieur",
+    "reading_words": 952,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a262"
+  },
+  {
+    "name": "Philibert de l’Orme",
+    "reading_words": 985,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a263"
+  },
+  {
+    "name": "Jean Bullant",
+    "reading_words": 1060,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a264"
+  }
+]

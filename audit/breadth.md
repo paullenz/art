@@ -1,6 +1,6 @@
 # Breadth before further expansion of individual profiles
 
-31 December 2026 · Updated after E09f–g · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
+31 December 2026 · Updated after E09h–i · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
 
 ## Editorial decision
 
@@ -14,11 +14,11 @@ Use the larger manual session to research several people together. Give a new ar
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.
 2. **Mentioned without a profile.** Patinir appears in the northern material, Aertsen in the Hemessen chapter, Bassano in the El Greco chapter and Catena in the Venetian material. Use these references to connect the eventual profile. A name in an attribution dispute carries no presumption of authorship. The Jacopo Palma match in 30_16 concerns Palma Giovane, a different person from Palma Vecchio.
-3. **Profile without a period guided work.** Eighty-six of 186 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e and twelve in E09f–g. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
+3. **Profile without a period guided work.** Ninety-eight of 198 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e, twelve in E09f–g and twelve in E09h–i. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
 
 ## Research queue
 
-Start with E09h–i. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
+Start with E09j–k. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
 
 | Group | First investigations | What the new work can change |
 |---|---|---|
@@ -35,8 +35,12 @@ Start with E09h–i. The [Learning to See decision](../FOUNDATION-YEAR.md) pause
 | E09e · [Complete](e09d.md) | Six sculptors and builders working for the Crown of Aragon and its cities. | Who received the payment for the carving? |
 | E09f · [Complete](e09f.md) | Master Bertram, Master Francke, Conrad von Soest, Stefan Lochner, Konrad Witz and Michael Pacher. | What did the congregation see with the shutters closed? |
 | E09g · [Complete](e09f.md) | Niclaus Gerhaert, Hans Multscher, Michel and Gregor Erhart, Adam Kraft and the Nuremberg work of Veit Stoss. | Where does the contract leave room for another hand? |
-| E09h · Books, panels and portraits in France | Test Jean Bourdichon, Jean Hey, Jean Colombe, Antoine Caron, Jean Perréal and Corneille de Lyon. | When can a portrait be connected to a name in the accounts? |
-| E09i · Building workshops in France | Test Michel Colombe, Ligier Richier, Germain Pilon, Pierre Lescot, Philibert de l’Orme and Jean Bullant. | Who supplied the design, who cut the stone and what survives of the setting? |
+| E09h · [Complete](e09h.md) | Jean Bourdichon, Jean Hey, Jean Colombe, Antoine Caron, Jean Perréal and Corneille de Lyon. | When can a portrait be connected to a name in the accounts? |
+| E09i · [Complete](e09h.md) | Michel Colombe, Ligier Richier, Germain Pilon, Barthélemy Prieur, Philibert de l’Orme and Jean Bullant. | Who supplied the design, who cut the stone and what survives of the setting? |
+| E09j · Figure and setting | Investigate Andrea del Sarto, Pontormo, Rosso Fiorentino, Bronzino, Correggio and Parmigianino. | How does a figure change when seen from below or at close quarters? |
+| E09k · Making for a place | Investigate Giulio Romano, Giorgio Vasari, Jacopo Bassano, Benvenuto Cellini, Giambologna and Andrea Palladio. | How did a commission shape the way a visitor moved and looked? |
+
+Review [individual coverage](artist-depth.json) after each group. Look for an intelligible career, dated evidence, close visual discussion, useful comparisons and clear limits on attribution. Counts flag cases for reading. Avoid padding to match a target length.
 
 ## Deferred standalone readings
 
@@ -47,7 +51,7 @@ Keep the ten pre-E04a gaps visible without scheduling them ahead of new artists.
 - Sculpture · Nicola Pisano 79_1–2 and Giovanni Pisano 80_1.
 - Textiles · Pieter van Aelst workshop 127_1–2 and Pannemaker 128_1–2.
 
-E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e and E09f–g also introduce profiles a177–a252 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
+E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e, E09f–g and E09h–i also introduce profiles a177–a264 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
 
 ## Check after each publication
 

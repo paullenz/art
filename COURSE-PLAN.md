@@ -1,3 +1,11 @@
+## E09h–i complete · manual claim released · 31 December 2026
+
+[Faces at court](https://paullenz.github.io/art/#frenchfaces) · [Building for the living and the dead](https://paullenz.github.io/art/#frenchstone) · [Checks](audit/e09h.md)
+
+Twelve profiles add 11,903 reading words and 42 illustrated views. Each has four career events and at least two comparisons. The 1250–1600 catalogue now has 198 profiles, 704 views and 580,572 reading words. See the [depth register](audit/artist-depth.json) for individual coverage.
+
+Next, follow the [expansion programme](EXPANSION.md) for Italy. Formal teaching work and schedules remain paused.
+
 ## E09f–g complete · manual claim released · 31 December 2026
 
 [When the wings open](https://paullenz.github.io/art/#northwings) · [The weight of a carving](https://paullenz.github.io/art/#northcarving) · [Evidence and checks](audit/e09f.md) · [Next work](EXPANSION.md)

@@ -1870,6 +1870,156 @@
         "252_2",
         "252_3"
       ]
+    },
+    {
+      "id": "a253",
+      "name": "Jean Bourdichon",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "253_1",
+        "253_2",
+        "253_3"
+      ]
+    },
+    {
+      "id": "a254",
+      "name": "Jean Hey",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "254_1",
+        "254_2",
+        "254_3",
+        "254_4"
+      ]
+    },
+    {
+      "id": "a255",
+      "name": "Jean Colombe",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "255_1",
+        "255_2",
+        "255_3"
+      ]
+    },
+    {
+      "id": "a256",
+      "name": "Antoine Caron",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "256_1",
+        "256_2",
+        "256_3"
+      ]
+    },
+    {
+      "id": "a257",
+      "name": "Jean Perréal",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "257_1",
+        "257_2",
+        "257_3"
+      ]
+    },
+    {
+      "id": "a258",
+      "name": "Corneille de Lyon",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "258_1",
+        "258_2",
+        "258_3"
+      ]
+    },
+    {
+      "id": "a259",
+      "name": "Michel Colombe",
+      "views": 6,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "259_1",
+        "259_2",
+        "259_3",
+        "259_4",
+        "259_5",
+        "259_6"
+      ]
+    },
+    {
+      "id": "a260",
+      "name": "Ligier Richier",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "260_1",
+        "260_2",
+        "260_3"
+      ]
+    },
+    {
+      "id": "a261",
+      "name": "Germain Pilon",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "261_1",
+        "261_2",
+        "261_3",
+        "261_4"
+      ]
+    },
+    {
+      "id": "a262",
+      "name": "Barthélemy Prieur",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "262_1",
+        "262_2",
+        "262_3"
+      ]
+    },
+    {
+      "id": "a263",
+      "name": "Philibert de l’Orme",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "263_1",
+        "263_2",
+        "263_3",
+        "263_4"
+      ]
+    },
+    {
+      "id": "a264",
+      "name": "Jean Bullant",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "264_1",
+        "264_2",
+        "264_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -2292,6 +2442,74 @@
     "Veit Stoss": [
       "a251",
       "a252",
+      "catalogue",
+      "records"
+    ],
+    "Jean Bourdichon": [
+      "a153",
+      "a253",
+      "catalogue",
+      "records"
+    ],
+    "Jean Hey": [
+      "a254",
+      "catalogue",
+      "records"
+    ],
+    "Jean Colombe": [
+      "t8",
+      "a83",
+      "a255",
+      "catalogue",
+      "records"
+    ],
+    "Antoine Caron": [
+      "a256",
+      "catalogue",
+      "records"
+    ],
+    "Jean Perréal": [
+      "a153",
+      "a257",
+      "a259",
+      "catalogue",
+      "records"
+    ],
+    "Corneille de Lyon": [
+      "a258",
+      "catalogue",
+      "records"
+    ],
+    "Michel Colombe": [
+      "a257",
+      "a259",
+      "catalogue",
+      "records"
+    ],
+    "Ligier Richier": [
+      "a260",
+      "catalogue",
+      "records"
+    ],
+    "Germain Pilon": [
+      "a261",
+      "catalogue",
+      "records"
+    ],
+    "Barthélemy Prieur": [
+      "a262",
+      "catalogue",
+      "records"
+    ],
+    "Philibert de l’Orme": [
+      "a165",
+      "a263",
+      "catalogue",
+      "records"
+    ],
+    "Jean Bullant": [
+      "a262",
+      "a264",
       "catalogue",
       "records"
     ]

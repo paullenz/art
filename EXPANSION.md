@@ -42,7 +42,13 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E09f–g complete · manual claim released.** [When the wings open](https://paullenz.github.io/art/#northwings) · [The weight of a carving](https://paullenz.github.io/art/#northcarving) · [Results](audit/e09f.md). Twelve artists, forty views, thirty-five comparison routes and 12,278 new reading words.
 
-**Next manual work · E09h–i.** Look at the gaps in France from Tours and Moulins to the royal building workshops. Start with the [breadth plan](audit/breadth.md). Check candidates against the loaded catalogue, then investigate patrons, objects, workshop roles and rights. Aim for two linked groups of six where evidence permits. Give priority to artists missing from the site. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+## E09h–i complete · manual claim released · 31 December 2026
+
+[Faces at court](https://paullenz.github.io/art/#frenchfaces) · [Building for the living and the dead](https://paullenz.github.io/art/#frenchstone) · [Checks](audit/e09h.md)
+
+Twelve profiles add 11,903 reading words and 42 illustrated views. Each has four career events and at least two comparisons. The 1250–1600 catalogue now has 198 profiles, 704 views and 580,572 reading words. See the [depth register](audit/artist-depth.json) for individual coverage.
+
+**Next manual work · E09j–k.** Investigate two groups of six missing profiles in sixteenth-century Italy using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 19 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

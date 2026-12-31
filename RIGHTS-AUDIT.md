@@ -386,3 +386,7 @@ Forty local views. The [object register](research/e09d/objects.json) supplies th
 ## E09f–g · 31 December 2026
 
 Forty local images, all resized. The [object register](research/e09f/objects.json) supplies per-file credits, source links, dimensions and checksums. See [gallery ledger](rights/gallery.tsv) for reuse terms. Twenty public domain reproductions, three CC0 and seventeen attributed Creative Commons images. The Austrian CC BY-SA 3.0 licence applies to the Frauenstein photograph. The Strasbourg bust uses the photographer’s CC BY-SA 4.0 option. No image of a sculpture relies on a flat artwork reproduction claim.
+
+## E09h–i · 31 December 2026
+
+Added 42 local views with individual source and credit entries in rights/gallery.tsv. Nineteen public domain, one CC0, nine CC BY-SA 3.0, seven CC BY-SA 4.0, three CC BY 3.0, two CC BY 2.0 and one CC BY-SA 2.5. Detail crops include 256_2, 258_3 and 262_3. The [release note](audit/e09h.md) distinguishes views from independent objects.
