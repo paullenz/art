@@ -38,7 +38,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E09c complete · manual claim released.** [Before 1400](https://paullenz.github.io/art/#before1400) · [Results](audit/e09c.md). Six additional profiles, twenty views, fourteen comparisons and 5,912 new reading words. The period now has 162 profiles, 582 views and 544,108 reading words.
 
-**E09d and E09e in progress · manual claim 31 December 2026 from 8c8dc871c00c2c81090e828f368162b041278c3d.** Early sculpture in Italy and the Crown of Aragon. Investigate Arnolfo di Cambio, Tino di Camaino, the Sienese sculptor Goro di Gregorio, the Cascalls workshop, Aloi de Montbrai and Jordi de Déu. Follow the [breadth plan](audit/breadth.md). Test names against the loaded edition. Favour missing makers, check recut and reassembled monuments and separate original fragments from replacements. Use securely licensed views only. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+**E09d–e complete · manual claim released.** [The sculptors’ Italy](https://paullenz.github.io/art/#stoneitaly) · [The king and his sculptors](https://paullenz.github.io/art/#stonearagon) · [Results](audit/e09d.md). Twelve artists, forty views, twenty-five comparison routes and 12,283 reading words.
+
+**Next manual work · E09f–g.** Investigate northern workshops before Dürer. Start with the [breadth plan](audit/breadth.md). Test names and variants against the current release. Aim for two connected groups of six where evidence and rights permit. Give priority to artists missing from the site. Check later assemblies and the names attached to workshop production. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

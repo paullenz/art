@@ -376,3 +376,8 @@ Eight Met public-domain object records with CC0 images and five public-domain Ge
 ## E09c · Before 1400 · 31 December 2026
 
 [Twenty image records](research/e09c/objects.json) include original file links, source and rights links, pixel sizes and SHA-256 checksums. Fourteen views use Commons public domain reproductions. The two views of Saint Mark by Amadalvarez retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The two views of Tortosa by Joan (Carlets) and two views of the Manresa composite by Josep Renalias (Lohen11) retain [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The site identifies crops and resizing. The files for Zaragoza and Tobed were downloaded at the 1280-pixel derivative size.
+
+
+## E09d–e · 31 December 2026
+
+Forty local views. The [object register](research/e09d/objects.json) supplies the source, credit, licence, file checksums and dimensions for each view. See [gallery ledger](rights/gallery.tsv) for reuse terms. The five cropped views retain derivative notices. For the Siena baptism comparison 8_9 remains at Bluffton University. No new external-only plates. A licence covers the photograph independently of the proposed maker of a sculpture.

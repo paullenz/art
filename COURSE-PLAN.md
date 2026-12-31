@@ -1,3 +1,9 @@
+## E09d–e complete · manual claim released · 31 December 2026
+
+[The sculptors’ Italy](https://paullenz.github.io/art/#stoneitaly) · [The king and his sculptors](https://paullenz.github.io/art/#stonearagon) · [Evidence and checks](audit/e09d.md) · [Next work](EXPANSION.md)
+
+Twelve new profiles, forty views and 12,283 reading words bring the period to 174 profiles, 622 views and 556,391 reading words. Thirty-three profiles now have timeline positions before 1400. Scheduled runs and formal course production remain paused.
+
 ## E09c complete · manual claim released · 31 December 2026
 
 [Before 1400](https://paullenz.github.io/art/#before1400) · [Evidence and checks](audit/e09c.md) · [Next work](EXPANSION.md)

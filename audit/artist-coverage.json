@@ -1574,6 +1574,154 @@
         "228_3",
         "228_4"
       ]
+    },
+    {
+      "id": "a229",
+      "name": "Arnolfo di Cambio",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "229_1",
+        "229_2",
+        "229_3",
+        "229_4"
+      ]
+    },
+    {
+      "id": "a230",
+      "name": "Tino di Camaino",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "230_1",
+        "230_2",
+        "230_3",
+        "230_4"
+      ]
+    },
+    {
+      "id": "a231",
+      "name": "Goro di Gregorio",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "231_1",
+        "231_2",
+        "231_3"
+      ]
+    },
+    {
+      "id": "a232",
+      "name": "Lorenzo Maitani",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "232_1",
+        "232_2",
+        "232_3",
+        "232_4"
+      ]
+    },
+    {
+      "id": "a233",
+      "name": "Andrea Pisano",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "233_1",
+        "233_2",
+        "233_3",
+        "233_4"
+      ]
+    },
+    {
+      "id": "a234",
+      "name": "Nino Pisano",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "234_1",
+        "234_2",
+        "234_3"
+      ]
+    },
+    {
+      "id": "a235",
+      "name": "Aloi de Montbrai",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "235_1",
+        "235_2",
+        "235_3"
+      ]
+    },
+    {
+      "id": "a236",
+      "name": "Jaume Cascalls",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "236_1",
+        "236_2",
+        "236_3"
+      ]
+    },
+    {
+      "id": "a237",
+      "name": "Jordi de Déu",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "237_1",
+        "237_2"
+      ]
+    },
+    {
+      "id": "a238",
+      "name": "Pere Joan",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "238_1",
+        "238_2",
+        "238_3",
+        "238_4"
+      ]
+    },
+    {
+      "id": "a239",
+      "name": "Pere Oller",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "239_1",
+        "239_2",
+        "239_3"
+      ]
+    },
+    {
+      "id": "a240",
+      "name": "Guillem Sagrera",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "240_1",
+        "240_2",
+        "240_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1851,27 +1999,94 @@
     "Arnolfo di Cambio": [
       "a79",
       "a80",
-      "a81"
+      "a81",
+      "a229",
+      "catalogue",
+      "records"
     ],
     "Ferrer Bassa": [
       "a225",
       "a226",
       "a227",
+      "a236",
       "catalogue"
     ],
     "Arnau Bassa": [
       "a225",
       "a226",
       "a227",
+      "a236",
       "catalogue"
     ],
     "Jaume Serra": [
       "a227",
+      "a237",
       "catalogue",
       "records"
     ],
     "Pere Serra": [
       "a227",
+      "a237",
+      "catalogue",
+      "records"
+    ],
+    "Tino di Camaino": [
+      "a230",
+      "catalogue",
+      "records"
+    ],
+    "Goro di Gregorio": [
+      "a8",
+      "a79",
+      "a231",
+      "catalogue",
+      "records"
+    ],
+    "Andrea Pisano": [
+      "a2",
+      "t9",
+      "a234",
+      "a238",
+      "catalogue",
+      "records"
+    ],
+    "Nino Pisano": [
+      "catalogue",
+      "records"
+    ],
+    "Lorenzo Maitani": [
+      "a232",
+      "catalogue",
+      "records"
+    ],
+    "Jaume Cascalls": [
+      "a236",
+      "a237",
+      "catalogue",
+      "records"
+    ],
+    "Aloi de Montbrai": [
+      "catalogue",
+      "records"
+    ],
+    "Jordi de Déu": [
+      "a237",
+      "a238",
+      "catalogue",
+      "records"
+    ],
+    "Pere Joan": [
+      "a237",
+      "catalogue",
+      "records"
+    ],
+    "Guillem Sagrera": [
+      "a240",
+      "catalogue",
+      "records"
+    ],
+    "Pere Oller": [
+      "a239",
       "catalogue",
       "records"
     ]
