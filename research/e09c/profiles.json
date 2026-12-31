@@ -1,0 +1,312 @@
+{
+  "223": {
+    "name": "Coppo di Marcovaldo",
+    "life": "Recorded 1260–76",
+    "city": "Florence, Siena and Pistoia",
+    "year": 1261,
+    "aliases": "Bordone Montaperti Salerno Orvieto",
+    "topics": [
+      "t1",
+      "t2"
+    ],
+    "relation": [
+      "Seats of honour",
+      "How far forward of the throne do the feet come?",
+      "0_1",
+      "223_1"
+    ],
+    "refs": {
+      "life": [
+        "Treccani · Coppo, the documents, radiographs and Orvieto attribution",
+        "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_%28Enciclopedia-dell%27-Arte-Medievale%29/"
+      ],
+      "size": [
+        "Fondazione Zeri · Panel measurements and catalogue history",
+        "https://catalogo.fondazionezeri.unibo.it/scheda.v2.jsp?apply=true&decorator=layout_resp&id=1412&locale=en&tipo_scheda=OA&titolo=Coppo+di+Marcovaldo%2C+Madonna+con+Bambino+in+trono+e+angeli"
+      ]
+    },
+    "events": [
+      [
+        "1260",
+        "A Florentine record names a painter called Coppo."
+      ],
+      [
+        "1261",
+        "Dates the panel at Santa Maria dei Servi in Siena."
+      ],
+      [
+        "1265",
+        "A commission in Pistoia and a house in Florence."
+      ],
+      [
+        "1274–76",
+        "Works with his son Salerno in Pistoia."
+      ]
+    ],
+    "opening": [
+      "A picture in Siena tells us in the first person who painted it.",
+      "We can even put a year to the work.",
+      "It is a pity that the two people in the picture have since been given new faces."
+    ],
+    "region": "Italy"
+  },
+  "224": {
+    "name": "Guido da Siena",
+    "life": "Active in the later 13th century",
+    "city": "Siena",
+    "year": 1280,
+    "aliases": "Guido of Siena Domenico Gardner Offner",
+    "topics": [
+      "t3",
+      "t1"
+    ],
+    "relation": [
+      "What does a date date?",
+      "Look below the two thrones. Which parts of the image could have been changed independently?",
+      "223_1",
+      "224_1"
+    ],
+    "refs": {
+      "life": [
+        "Treccani · Alternative readings of 1221 and the reconstruction of Guido’s work",
+        "https://www.treccani.it/enciclopedia/guido-da-siena_%28Enciclopedia-dell%27-Arte-Medievale%29/"
+      ],
+      "panel": [
+        "Web Gallery of Art · The principal panel",
+        "https://www.wga.hu/html_m/g/guido/madonna.html"
+      ]
+    },
+    "events": [
+      [
+        "1221",
+        "Year on the San Domenico painting. Its meaning is disputed."
+      ],
+      [
+        "Later 1200s",
+        "Probable period of the main panel."
+      ],
+      [
+        "Early 1300s",
+        "The faces are reworked."
+      ]
+    ],
+    "opening": [
+      "There is an inconvenient date just below the Virgin’s feet.",
+      "Accept it and an entire chapter of Italian painting has to be written differently.",
+      "How much can we ask a short row of letters to do?"
+    ],
+    "region": "Italy"
+  },
+  "225": {
+    "name": "Ferrer Bassa",
+    "life": "Recorded 1324–48",
+    "city": "Barcelona and Pedralbes",
+    "year": 1346,
+    "aliases": "Francesca Portella Sitges Navarre Marciana",
+    "topics": [
+      "t4",
+      "t15"
+    ],
+    "relation": [
+      "How fast is the donkey going?",
+      "Find a walker in each journey and follow the position of the feet.",
+      "1_10",
+      "225_3"
+    ],
+    "refs": {
+      "life": [
+        "Gran Enciclopèdia Catalana · Sitges, the court and the family",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/ferrer-bassa"
+      ],
+      "work": [
+        "Monestir de Pedralbes · Contracts and the evidence of the walls",
+        "https://www.monestirpedralbes.barcelona/en/monastery/lespai/st-michaels-chapel"
+      ]
+    },
+    "events": [
+      [
+        "1324",
+        "Two chapels at Sitges."
+      ],
+      [
+        "1343 and 1346",
+        "Contracts for the abbess’s cell at Pedralbes."
+      ],
+      [
+        "1348",
+        "Further work commissioned with Arnau."
+      ]
+    ],
+    "opening": [
+      "An abbess ordered a roomful of paintings in oil.",
+      "The people who worked on the walls used wet and dry plaster.",
+      "The same room would one day be used for storing clothes."
+    ],
+    "region": "Spain"
+  },
+  "226": {
+    "name": "Arnau Bassa",
+    "life": "Recorded in the 1340s",
+    "city": "Barcelona",
+    "year": 1346,
+    "aliases": "Anianus Anià Aniano Jonqueres shoemakers",
+    "topics": [
+      "t15",
+      "t0"
+    ],
+    "relation": [
+      "Two ways to tell a long story",
+      "Follow the painted divisions from one scene to another. How does the architecture of the room change the route?",
+      "225_1",
+      "226_1"
+    ],
+    "refs": {
+      "life": [
+        "L’art gòtic a Catalunya · Arnau and the Master of Saint Mark",
+        "https://www.enciclopedia.cat/lart-gotic-a-catalunya/arnau-bassa-hereu-i-interpret"
+      ],
+      "guild": [
+        "Pobles de Catalunya · The shoemakers’ commission",
+        "https://www.poblesdecatalunya.cat/element.php?e=24091"
+      ],
+      "inventory": [
+        "Spanish state inventory · Entries 12 and 16, dimensions and credits",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4767"
+      ],
+      "family": [
+        "Gran Enciclopèdia Catalana · Ferrer and Arnau in 1348",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/ferrer-bassa"
+      ]
+    },
+    "events": [
+      [
+        "1345",
+        "The family takes on work for the royal chapel in Palma."
+      ],
+      [
+        "1346",
+        "Saint Mark for the Barcelona shoemakers."
+      ],
+      [
+        "1347",
+        "The Saint James panel from Jonqueres."
+      ],
+      [
+        "1348",
+        "Named alongside his father at Pedralbes."
+      ]
+    ],
+    "opening": [
+      "The shoes are out on the counter.",
+      "Behind them a man has hurt his hand and the next customer may have to wait.",
+      "The shoemakers of Barcelona paid for this picture to hang in their cathedral."
+    ],
+    "region": "Spain"
+  },
+  "227": {
+    "name": "Jaume Serra",
+    "life": "Recorded from 1358 to about 1390",
+    "city": "Barcelona and Zaragoza",
+    "year": 1381,
+    "aliases": "Jaime Serra Berenguer Alpartil Tobed",
+    "topics": [
+      "t15",
+      "t0"
+    ],
+    "relation": [
+      "Leading someone out",
+      "Who takes the initiative when two hands meet?",
+      "226_2",
+      "227_2"
+    ],
+    "refs": {
+      "life": [
+        "Gran Enciclopèdia Catalana · Family and early chronology",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/jaume-serra"
+      ],
+      "revision": [
+        "L’art gòtic a Catalunya · Revised date and its consequences",
+        "https://www.enciclopedia.cat/lart-gotic-a-catalunya/la-plenitud-de-jaume-serra"
+      ],
+      "shop": [
+        "L’art gòtic a Catalunya · The Serra workshop",
+        "https://www.enciclopedia.cat/lart-gotic-a-catalunya/el-taller-dels-serra"
+      ]
+    },
+    "events": [
+      [
+        "1358",
+        "Working in the circle of his elder brother Francesc."
+      ],
+      [
+        "1368",
+        "A joint commission at Pedralbes."
+      ],
+      [
+        "1381",
+        "Martín de Alpartil’s final wishes help date the Zaragoza altarpiece."
+      ]
+    ],
+    "opening": [
+      "A little devil has secured an excellent seat on the nose of a much larger animal.",
+      "From there he can see what Christ is doing to the occupants of hell.",
+      "There seems to be very little he can do to stop it."
+    ],
+    "region": "Spain"
+  },
+  "228": {
+    "name": "Pere Serra",
+    "life": "Recorded from 1357 into the early 1400s",
+    "city": "Barcelona, Tortosa and Manresa",
+    "year": 1394,
+    "aliases": "Pedro Serra Destorrents Borrassà Pentecost",
+    "topics": [
+      "t0",
+      "t15"
+    ],
+    "relation": [
+      "The edge of a robe",
+      "Follow the embroidered cloth down to the ground. Where does the painter make room for other people?",
+      "227_3",
+      "228_1"
+    ],
+    "refs": {
+      "life": [
+        "Gran Enciclopèdia Catalana · Training and documented work",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/pere-serra"
+      ],
+      "shop": [
+        "L’art gòtic a Catalunya · Shared responsibilities",
+        "https://www.enciclopedia.cat/lart-gotic-a-catalunya/el-taller-dels-serra"
+      ],
+      "care": [
+        "La Seu, Manresa · Conservation report, July 2026",
+        "https://seudemanresa.cat/restaurat-el-retaule-del-sant-esperit/"
+      ],
+      "addition": [
+        "Pobles de Catalunya · Photographs including the Borrassà panel",
+        "https://www.poblesdecatalunya.cat/element.php?e=24089"
+      ]
+    },
+    "events": [
+      [
+        "1357",
+        "Apprenticed to Ramon Destorrents."
+      ],
+      [
+        "Early 1360s",
+        "Joins the family business."
+      ],
+      [
+        "1393–94",
+        "The Holy Spirit altarpiece for Manresa."
+      ]
+    ],
+    "opening": [
+      "The Virgin at Tortosa has six musicians to herself.",
+      "Nobody has thought to leave them much space for their elbows.",
+      "Below them a company of saints once kept watch on either side of a tabernacle."
+    ],
+    "region": "Spain"
+  }
+}

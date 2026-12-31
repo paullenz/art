@@ -1500,6 +1500,80 @@
         "222_3",
         "222_4"
       ]
+    },
+    {
+      "id": "a223",
+      "name": "Coppo di Marcovaldo",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "223_1",
+        "223_2",
+        "223_3"
+      ]
+    },
+    {
+      "id": "a224",
+      "name": "Guido da Siena",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "224_1",
+        "224_2",
+        "224_3"
+      ]
+    },
+    {
+      "id": "a225",
+      "name": "Ferrer Bassa",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "225_1",
+        "225_2",
+        "225_3"
+      ]
+    },
+    {
+      "id": "a226",
+      "name": "Arnau Bassa",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "226_1",
+        "226_2",
+        "226_3"
+      ]
+    },
+    {
+      "id": "a227",
+      "name": "Jaume Serra",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "227_1",
+        "227_2",
+        "227_3",
+        "227_4"
+      ]
+    },
+    {
+      "id": "a228",
+      "name": "Pere Serra",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "228_1",
+        "228_2",
+        "228_3",
+        "228_4"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1762,6 +1836,42 @@
       "a222",
       "29_12",
       "29_3",
+      "catalogue",
+      "records"
+    ],
+    "Coppo di Marcovaldo": [
+      "a223",
+      "catalogue",
+      "records"
+    ],
+    "Guido da Siena": [
+      "catalogue",
+      "records"
+    ],
+    "Arnolfo di Cambio": [
+      "a79",
+      "a80",
+      "a81"
+    ],
+    "Ferrer Bassa": [
+      "a225",
+      "a226",
+      "a227",
+      "catalogue"
+    ],
+    "Arnau Bassa": [
+      "a225",
+      "a226",
+      "a227",
+      "catalogue"
+    ],
+    "Jaume Serra": [
+      "a227",
+      "catalogue",
+      "records"
+    ],
+    "Pere Serra": [
+      "a227",
       "catalogue",
       "records"
     ]

@@ -1,3 +1,9 @@
+## E09c complete · manual claim released · 31 December 2026
+
+[Before 1400](https://paullenz.github.io/art/#before1400) · [Evidence and checks](audit/e09c.md) · [Next work](EXPANSION.md)
+
+Six new profiles, twenty views and 5,912 reading words bring the period to 162 profiles, 582 views and 544,108 reading words. Twenty-four profiles now have timeline positions before 1400. E09d will investigate sculpture. Scheduled runs and formal course production remain paused.
+
 ## E09b complete · manual claim released · 31 December 2026
 
 [Whose hand?](https://paullenz.github.io/art/#workshopsitaly) · [Results and limits](audit/e09b.md) · [Next work](EXPANSION.md)

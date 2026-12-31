@@ -372,3 +372,7 @@ Eight Met public-domain object records with CC0 images and five public-domain Ge
 ## E09b · Whose hand? · 31 December 2026
 
 [Image records](research/e09b/objects.json) include the original URL, file or institutional rights record, dimensions, credit and local checksum. Four Met CC0 views and thirteen public domain reproductions are joined by two views of Yair Haklai’s photograph under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Both the resized photograph and the cropped detail retain this licence. Six details count as views of works already represented. The Rijksmuseum link is a comparison for the print type. The Commons file supplies the specific reproduction.
+
+## E09c · Before 1400 · 31 December 2026
+
+[Twenty image records](research/e09c/objects.json) include original file links, source and rights links, pixel sizes and SHA-256 checksums. Fourteen views use Commons public domain reproductions. The two views of Saint Mark by Amadalvarez retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The two views of Tortosa by Joan (Carlets) and two views of the Manresa composite by Josep Renalias (Lohen11) retain [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The site identifies crops and resizing. The files for Zaragoza and Tobed were downloaded at the 1280-pixel derivative size.
