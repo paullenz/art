@@ -96,7 +96,16 @@ Twelve new artists, 14,759 main essay words and 26 illustrated records. There ar
 
 **E09v complete · 31 December 2026.** [Italy at the turn of 1600](audit/e09v.md) adds five new artist pages and expands Caravaggio. All seven groups are complete at 294 period profiles.
 
-**Next manual work · Period review.** Review the [55 distinct cases](audit/e09v.md#review-queue), beginning with William Torel, Jean Pucelle, Simon Marmion and Luis de Morales. Read the essays, assess the quality of the works and links, and expand only where the evidence warrants it. Review date, regional and medium balance, starting with Gothic architecture and sculpture. Check rights, external access, attribution and repeated prose. Choose among [reserve candidates](audit/e09r.md) only after assessing what a new example adds. Keep the coverage and depth registers current. Formal course production and scheduled jobs remain paused. Retain the independent learning and comparison pilots for after the site review.
+### Navigation first · 31 December 2026
+
+The site review and five simulated visits led to a change of priority. The first navigation release comes before the remaining period review. It keeps the timeline, direct catalogue and course links, existing short walks and Oxford and London guides. This supersedes the older six-choice navigation proposal.
+
+- **N1–N2.** Five intentions on the homepage. Keep search fields and results together, with guided directories folded. Suggest routes alongside collection matches. The next search work is to test broader subjects, synonyms and queries without a known name.
+- **N3–N4.** [Rooms](https://paullenz.github.io/art/#walk/rooms/1) and [Mirrors](https://paullenz.github.io/art/#walk/glass/1) use the existing entries with a step, a question, a route back and a finish. The last unfinished walk is local to the browser. Course progress and object notes remain separate. Keep [Notebook](https://paullenz.github.io/art/#notebook) directly accessible.
+- **N5.** Repeat `python tools/test-navigation.py` and `python tools/test-connected-routes.py` with Playwright after navigation changes. Automated journeys check the implementation. First-time reader trials remain outstanding. Give two readers per intention a task without naming the link. Aim for eight of ten reaching a useful starting point unaided within a minute. Revisit any intention missed by both readers. Include keyboard, magnification and screen-reader users.
+- **Review findings.** A named work was easier to find than a broad theme. The Gallery controls began 4,879 pixels down at 390 pixels wide. Moving the controls alone left the grid too far away. Keep both above the directory content. Retain the existing short routes to Week 1 and the city guides. Test the way back as well as the outward journey. The Cardsharps now leads to The Bean Eater. The Venice recommendation is restricted to the six relevant artists, their works and related topics.
+
+**Next manual work · Period review.** Review the [55 distinct cases](audit/e09v.md#review-queue), beginning with William Torel, Jean Pucelle, Simon Marmion and Luis de Morales. Read the essays, assess the quality of the works and links, and expand only where the evidence warrants it. Review date, regional and medium balance, starting with Gothic architecture and sculpture. Check rights, external access, attribution and repeated prose. Choose among [reserve candidates](audit/e09r.md) only after assessing what a new example adds. Keep the coverage and depth registers current. Formal course production and scheduled jobs remain paused. Follow the period review with the question and comparison pilots below.
 
 ## Order of work
 
@@ -117,7 +126,7 @@ The ranges in thousands of new words are planning estimates across multiple sess
 
 ## Independent learning and discovery · deferred · 31 December 2026
 
-**Sequence for both plans.** Finish the current catalogue additions through 1600, then complete the site-wide review and record its findings. Begin D1 only after both steps, on manual request. A batch check or artist balance review alone does not start this phase. E09t retains priority. Schedules and formal course production, including E10, remain paused. The future [foundation year and optional terms](FOUNDATION-YEAR.md) can reuse this material.
+**Sequence for both plans.** Finish the current catalogue additions through 1600, then complete the site-wide review and record its findings. Begin D1 only after both steps, on manual request. A batch check or artist balance review alone does not start this phase. E09t through E09v and the site-wide review are complete. Finish navigation and the remaining period review before commissioning new comparisons. Schedules and formal course production, including E10, remain paused. The future [foundation year and optional terms](FOUNDATION-YEAR.md) can reuse this material.
 
 **Reader goal.** Someone arriving with a question can find a satisfying answer, see the evidence in two pictures and try the idea on a third work without enrolling in a course.
 
@@ -151,7 +160,7 @@ Offer a three-minute illustrated answer, a 15-minute walk through four or five w
 
 ### D4 · Connect the pilot to the rest of the site
 
-- Test six homepage choices covering Timeline, Explore a question, Artists and artworks, Compare, Gallery guides and Study. Keep search, ideas, connections, glossary help and notebook access easy to find. Preserve existing deep links.
+- Test Discover something, Understand a subject, Learn systematically, Explore the collection and Visit a gallery. Keep search, ideas, connections, glossary help and notebook access easy to find. Preserve existing deep links.
 - Add a few specific onward questions to pilot artworks. From the Arnolfini Portrait, for example, follow the mirror to optics, the clothes to trade or the couple to disputed identity. Show the way back to the journey. Let readers resume locally and save observations in the notebook.
 - Separate curated comparisons from choosing any two works. Prioritise readable side-by-side viewing, a mobile toggle that retains the chosen detail, keyboard access, optional commentary and a useful next comparison. Test existing zoom and relative scale before extending them. Trial linked and independent zoom, annotated details and third-work exercises where useful. Indicate missing dimensions and provide accessible alternatives for external images.
 

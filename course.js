@@ -582,7 +582,7 @@ ${input('initial','Record five things you see and one impression you cannot yet 
 <h3>${sourcePractice[1][0]}</h3><p>${sourcePractice[1][1]}</p><details class="courseBox sourcePractice"><summary>Check your argument</summary><p>${sourcePractice[1][2]}</p></details></div>`
 function week(n){
  const w=syllabus[n-1],d=state(n),due=assessment.find(a=>a[0]===n)
- progress.last=n
+ if(!location.hash.startsWith('#walk/'))progress.last=n
  main.innerHTML=`<section class="course week">
  <div class="courseNav">${link('course','← Course overview')}<span>Term ${Math.ceil(n/12)} &nbsp; / &nbsp; Week ${n} of 24</span></div>
  <h1>${w.title}</h1><p class="lead">${w.question}</p>
