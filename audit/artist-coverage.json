@@ -2327,6 +2327,141 @@
         "288_2",
         "288_3"
       ]
+    },
+    {
+      "id": "a289",
+      "name": "Hans Eworth",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "289_1",
+        "289_2",
+        "289_3"
+      ]
+    },
+    {
+      "id": "a290",
+      "name": "John Bettes the Elder",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "290_1"
+      ]
+    },
+    {
+      "id": "a291",
+      "name": "Robert Peake the Elder",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "291_1",
+        "291_2"
+      ]
+    },
+    {
+      "id": "a292",
+      "name": "Marcus Gheeraerts the Elder",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "292_1",
+        "292_2",
+        "292_3"
+      ]
+    },
+    {
+      "id": "a293",
+      "name": "Marcus Gheeraerts the Younger",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "293_1",
+        "293_2",
+        "293_3"
+      ]
+    },
+    {
+      "id": "a294",
+      "name": "William Segar",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "294_1",
+        "294_2"
+      ]
+    },
+    {
+      "id": "a295",
+      "name": "Alonso Sánchez Coello",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "295_1",
+        "295_2"
+      ]
+    },
+    {
+      "id": "a296",
+      "name": "Juan Pantoja de la Cruz",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "296_1",
+        "296_2"
+      ]
+    },
+    {
+      "id": "a297",
+      "name": "Juan de Juanes",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "297_1",
+        "297_2"
+      ]
+    },
+    {
+      "id": "a298",
+      "name": "Luis de Vargas",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "298_1",
+        "298_2"
+      ]
+    },
+    {
+      "id": "a299",
+      "name": "Gaspar Becerra",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "299_1",
+        "299_2"
+      ]
+    },
+    {
+      "id": "a300",
+      "name": "Juan Fernández de Navarrete",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "300_1",
+        "300_2",
+        "300_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -2726,7 +2861,6 @@
       "records"
     ],
     "Michael Pacher": [
-      "a246",
       "catalogue",
       "records"
     ],
@@ -2922,6 +3056,8 @@
       "a268",
       "a270",
       "a272",
+      "a298",
+      "a299",
       "5_8",
       "10_7",
       "17_5",
@@ -3009,6 +3145,8 @@
       "a213",
       "a283",
       "a287",
+      "a289",
+      "a295",
       "catalogue",
       "records"
     ],

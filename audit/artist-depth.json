@@ -226,7 +226,7 @@
     "sections": 13,
     "inline_pairs": 1,
     "timeline_events": 14,
-    "connections": 9,
+    "connections": 10,
     "id": "a22"
   },
   {
@@ -356,7 +356,7 @@
     "sections": 25,
     "inline_pairs": 7,
     "timeline_events": 10,
-    "connections": 17,
+    "connections": 18,
     "id": "a42"
   },
   {
@@ -376,7 +376,7 @@
     "sections": 11,
     "inline_pairs": 2,
     "timeline_events": 10,
-    "connections": 9,
+    "connections": 11,
     "id": "a44"
   },
   {
@@ -856,7 +856,7 @@
     "sections": 8,
     "inline_pairs": 1,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a152"
   },
   {
@@ -866,7 +866,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 6,
+    "connections": 7,
     "id": "a153"
   },
   {
@@ -936,7 +936,7 @@
     "sections": 11,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 3,
+    "connections": 4,
     "id": "a160"
   },
   {
@@ -1986,7 +1986,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a265"
   },
   {
@@ -2206,7 +2206,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 4,
     "id": "a287"
   },
   {
@@ -2216,7 +2216,127 @@
     "sections": 6,
     "inline_pairs": 3,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 4,
     "id": "a288"
+  },
+  {
+    "name": "Hans Eworth",
+    "reading_words": 630,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a289"
+  },
+  {
+    "name": "John Bettes the Elder",
+    "reading_words": 692,
+    "period_views": 1,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a290"
+  },
+  {
+    "name": "Robert Peake the Elder",
+    "reading_words": 640,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a291"
+  },
+  {
+    "name": "Marcus Gheeraerts the Elder",
+    "reading_words": 597,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a292"
+  },
+  {
+    "name": "Marcus Gheeraerts the Younger",
+    "reading_words": 611,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a293"
+  },
+  {
+    "name": "William Segar",
+    "reading_words": 578,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a294"
+  },
+  {
+    "name": "Alonso Sánchez Coello",
+    "reading_words": 624,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a295"
+  },
+  {
+    "name": "Juan Pantoja de la Cruz",
+    "reading_words": 561,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a296"
+  },
+  {
+    "name": "Juan de Juanes",
+    "reading_words": 580,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a297"
+  },
+  {
+    "name": "Luis de Vargas",
+    "reading_words": 583,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a298"
+  },
+  {
+    "name": "Gaspar Becerra",
+    "reading_words": 588,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a299"
+  },
+  {
+    "name": "Juan Fernández de Navarrete",
+    "reading_words": 628,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a300"
   }
 ]

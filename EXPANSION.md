@@ -66,7 +66,13 @@ Revised 104 paragraphs in the 60 most recent profiles and 32 introductions that 
 
 For future groups, read the first sentence on its own as it appears on the timeline, then read the introduction and the first illustrated section together. Check that the second gives the reader something new. Run `node tools/check-comparisons.cjs --all` to spot repeated openings and shared passages. Review the wording in context before editing. Ordinary phrases, names and necessary qualifications can recur.
 
-**Next manual work · E09n–o.** Investigate two groups of six missing profiles in Britain and Iberia using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 19 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+## E09n–o complete · 31 December 2026
+
+[Who sat for this portrait?](https://paullenz.github.io/art/#tudorfaces) · [From court to cathedral](https://paullenz.github.io/art/#spanishcourt) · [Checks and attribution decisions](audit/e09n.md)
+
+Twelve new artists, 7,312 words of main essay prose, 27 views of 26 works or ensembles and 22 comparison links. The period register now covers 234 artist profiles and 822 views. The main artist essays alone contain 401,737 words.
+
+**Next manual work · E09p–q.** Investigate two groups of six missing profiles in Portugal and German-speaking print workshops using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 20 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 
