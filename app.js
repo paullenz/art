@@ -1139,6 +1139,7 @@ function render(){
  else if(page==='prints')printRoom()
  else if(page==='mirrors')MirrorRoute.render(location.hash.slice(9))
  else if(page==='connections')connectionsPage(l)
+ else if(page==='discover')Discover.render(l)
  else if(page==='study'||page==='notebook')study()
  else if(page==='finish'&&['rooms','glass'].includes(l))ReaderNav.finish(l)
  else if(page==='compare')compare(l,r)

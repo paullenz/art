@@ -38,7 +38,24 @@ def exercise(browser,width):
         page.wait_for_url(base+'#'+dest)
         check()
     assert page.locator('.ways a').count()==5
-    click('walk/rooms/1','.ways')
+    click('discover','.ways')
+    cards=page.locator('.discoverGrid a')
+    assert cards.count()==12
+    featured=cards.first.get_attribute('href')
+    page.locator('.moreLooks summary').click()
+    assert page.locator('.discoverGrid a:visible').count()==12
+    seen=set()
+    for i in range(12):
+        page.locator('#surprise').click()
+        page.wait_for_function('seen=>location.hash.startsWith("#discover/")&&!seen.includes(location.hash)',arg=list(seen))
+        seen.add(page.evaluate('location.hash'))
+        check()
+        page.locator('.lookPair details summary').click()
+        assert page.locator('.lookPair details p').is_visible()
+        page.wait_for_function("document.querySelector('.lookPair img').naturalWidth>0")
+    click('discover','main')
+    assert featured!=cards.first.get_attribute('href')
+    click('walk/rooms/1','main')
     page.get_by_text('Study notes & bookmarks',exact=True).click()
     page.get_by_label('Private note').fill('Columns')
     click('walk/rooms/2','.walkBar')

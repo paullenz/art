@@ -54,3 +54,28 @@ header nav{gap:14px}
  .walkBar{font-size:17px}
 }
 @media(max-width:375px){header .logo svg,header .search svg{display:none}header .logo{font-size:17px}}
+.discover{max-width:1600px;margin:auto;padding-top:clamp(20px,3vw,52px)}
+.discover .walkActions{margin:14px 0 24px}
+.discoverGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.discoverGrid a{display:grid;align-content:start;gap:10px;font-size:clamp(22px,2vw,32px);line-height:1.12}
+.discoverGrid img,.lookPair img{display:block;width:100%;height:clamp(200px,23vw,360px);object-fit:contain;background:#eee9dc}
+.discoverGrid small{line-height:1.4}
+.moreLooks{margin-top:24px}
+.discover summary{cursor:pointer;color:var(--red);font:16px/1.5 system-ui;padding:12px 0}
+.lookPair{display:grid;grid-template-columns:1.5fr 1fr;gap:0 4vw;grid-template-rows:auto 1fr}
+.lookPair figure{grid-area:1/1/3/2;min-width:0;margin:0}
+.lookPair h1{font-size:clamp(36px,3.6vw,62px);margin-top:0}
+.lookPair img{height:auto;max-height:67vh}
+.lookPair figcaption{margin:10px 0}
+.lookPair figcaption a{color:var(--red)}
+.lookPair details{border-block:1px solid var(--line)}
+@media(max-width:750px){
+ .discoverGrid{grid-template-columns:1fr;gap:16px}
+ .discoverGrid a{grid-template-columns:32% 1fr;gap:6px 14px;align-items:end}
+ .discoverGrid img{grid-row:1/3;height:110px}
+ .discoverGrid small{align-self:start}
+ .lookPair{display:block}
+ .lookPair img{max-height:48vh}
+ .discover .walkActions{gap:10px 14px;margin:0 0 16px}
+ .lookPair .walkActions{margin-top:16px}
+}

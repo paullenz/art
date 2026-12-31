@@ -29,7 +29,7 @@ const ReaderNav=(()=>{
   try{last=valid(localStorage.getItem(storageKey))}catch{temporary=true}
   const resume=()=>last?`<div class="continueWalk">${link(last.key,'Resume · '+last.walk.name+' ('+last.n+'/'+last.walk.steps.length+')')}${last.n>1?link(path(last.id,1),'Start again'):''}</div>`:''
   const choices=[
-    ['walk/rooms/1','Discover something','Step inside three painted rooms'],
+    ['discover','Discover something','Pick a picture or let us surprise you'],
     ['ideas','Understand a subject','Mirrors, manuscripts and more'],
     ['course','Learn systematically','Try the first lesson or continue'],
     ['gallery','Explore the collection','Find a picture or an artist'],
@@ -182,7 +182,7 @@ const ReaderNav=(()=>{
       focus.tabIndex=-1
       focus.focus({preventScroll:true})
     }
-    if(['ideas','gallery','artists','search','notebook','finish'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
+    if(['ideas','gallery','artists','search','notebook','finish','discover'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
   }
   return {begin,after,catalogue,suggest,finish}
 })()
