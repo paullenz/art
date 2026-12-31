@@ -62,5 +62,5 @@ dest='records/e09f-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'
 Path(dest).write_text(code)
 page=Path('index.html')
 html=re.sub('<script src="records/e09f-[a-f0-9]+.js"></script>','',page.read_text())
-page.write_text(html.replace('<script src="app.js','<script src="'+dest+'"></script><script src="app.js'))
+page.write_text(html.replace('<script src="records/e09h-','<script src="'+dest+'"></script><script src="records/e09h-'))
 print(dest)

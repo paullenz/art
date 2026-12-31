@@ -59,6 +59,10 @@
       "0.1": [
         "BnF · The queen’s book and its borders",
         "https://www.bnf.fr/fr/mediatheque/les-grandes-heures-danne-de-bretagne"
+      ],
+      "extra": [
+        "Université de Tours · The range of royal commissions",
+        "https://orb.univ-tours.fr/personnes/215/"
       ]
     }
   },
@@ -122,6 +126,10 @@
       "37.0": [
         "Art Institute of Chicago · Annunciation",
         "https://archive.artic.edu/kings-queens/artwork/16327"
+      ],
+      "extra": [
+        "Ministère de la Culture · The Rolin Nativity at Autun",
+        "https://pop.culture.gouv.fr/notice/joconde/01610009991"
       ]
     }
   },
@@ -236,6 +244,10 @@
       "81.0": [
         "Larousse · Caron at Fontainebleau and Paris",
         "https://www.larousse.fr/encyclopedie/personnage/Antoine_Caron/111834"
+      ],
+      "extra": [
+        "Cleveland Museum of Art · The Valois Tapestries",
+        "https://www.clevelandart.org/articles/renaissance-splendor"
       ]
     }
   },
@@ -362,6 +374,10 @@
       "5.2": [
         "Musée des Beaux-Arts de Lyon · Portraits and the fairs",
         "https://www.mba-lyon.fr/sites/mba/files/medias/images/2019-12/dpresse_expo_lyon_renaissance.pdf#page=11"
+      ],
+      "extra": [
+        "Corneille de Lyon · Brantôme’s recollection of the royal visit",
+        "https://ngabiographies.org/biographies/corneilledelyon"
       ]
     }
   },
@@ -677,6 +693,10 @@
       "95.0": [
         "BnF · The first volume of Architecture",
         "https://catalogue.bnf.fr/ark%3A/12148/cb30319713j"
+      ],
+      "extra": [
+        "Forest Research · Building with short timbers",
+        "https://cdn.forestresearch.gov.uk/2001/01/designingwithtimber.pdf#page=7"
       ]
     }
   },
@@ -744,6 +764,10 @@
       "9.2": [
         "Louvre · The monument to the heart",
         "https://collections.louvre.fr/ark%3A/53355/cl010091737"
+      ],
+      "extra": [
+        "Université de Tours · Bullant’s Reigle, 1564",
+        "https://architectura.univ-tours.fr/en/livres-notice/ensba_les1537c490/"
       ]
     }
   }

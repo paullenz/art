@@ -1,6 +1,6 @@
 # Breadth before further expansion of individual profiles
 
-31 December 2026 · Updated after E09n–o · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
+31 December 2026 · [Retrospective review of 60 profiles](previous-60.md) · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
 
 ## Editorial decision
 

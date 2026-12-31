@@ -62,6 +62,10 @@
       "70.0": [
         "Web Gallery of Art · the collaboration with Massys",
         "https://www.wga.hu/html_m/p/patenier/temptati.html"
+      ],
+      "extra": [
+        "National Gallery · Saint Jerome and the lion",
+        "https://www.nationalgallery.org.uk/paintings/workshop-of-joachim-patinir-saint-jerome-in-a-rocky-landscape"
       ]
     },
     "region": "Northern Europe"
@@ -133,6 +137,10 @@
       "37.0": [
         "Landscape with the Offering of Isaac – Objects – Cincinnati Art Museum",
         "https://collection.cincinnatiartmuseum.org/objects/111721/landscape-with-the-offering-of-isaac"
+      ],
+      "extra": [
+        "Liechtenstein Collections · Landscape with Forge",
+        "https://www.liechtensteincollections.at/en/collections-online/landscape-with-forge"
       ]
     },
     "region": "Northern Europe"
@@ -196,6 +204,10 @@
       "101.0": [
         "Landscape with an Episode from the Conquest of America - Rijksmuseum",
         "https://www.rijksmuseum.nl/en/collection/object/Landscape-with-an-Episode-from-the-Conquest-of-America--e5905da5447c6881b0b5b1551cbcd10c"
+      ],
+      "extra": [
+        "Rijksmuseum · Mostaert’s appointments and portrait practice",
+        "https://www.rijksmuseum.nl/nl/collectie/object/Portret-van-een-man--154caf1583a0f1d0be4d9094cdfe59a5"
       ]
     },
     "region": "Northern Europe"
@@ -255,6 +267,10 @@
       "3.0": [
         "Museum De Lakenhal · Crucifixion, construction and restoration",
         "https://www.lakenhal.nl/en/collection/s-93"
+      ],
+      "extra": [
+        "Journal of Historians of Netherlandish Art · The Leiden painters’ technique",
+        "https://jhna.org/articles/cloeck-en-veerdigh-energetic-skillful-painting-techniques-sixteenth-century-leiden-school/"
       ]
     },
     "region": "Northern Europe"
@@ -322,6 +338,10 @@
       "55.0": [
         "Workshop of Joos van Cleve - Francis I (1494–1547), King of France - The Metropolitan Museum of Art",
         "https://www.metmuseum.org/art/collection/search/436796"
+      ],
+      "extra": [
+        "Sagep · The Raggio triptych in San Donato",
+        "https://www.sagep.it/prodotto/joos-van-cleve/"
       ]
     },
     "region": "Northern Europe"
@@ -385,6 +405,10 @@
       "59.0": [
         "Sammlung | Danaë",
         "https://www.sammlung.pinakothek.de/en/artwork/7yxYmBnxYm"
+      ],
+      "extra": [
+        "National Gallery · The Adoration of the Kings",
+        "https://www.nationalgallery.org.uk/paintings/jan-gossaert-jean-gossart-the-adoration-of-the-kings"
       ]
     },
     "region": "Northern Europe"
@@ -452,6 +476,10 @@
       "83.0": [
         "Jan van Scorel (1496-1562) - Society of Antiquaries of London",
         "https://www.sal.org.uk/collections/explore-our-collections/collections-highlights/jan-van-scorel-1496-1562/"
+      ],
+      "extra": [
+        "Wallraf-Richartz-Museum · Two hands in the Cologne Lamentation",
+        "https://www.wallraf.museum/das-museum/sammlung/mittelalter?l=1"
       ]
     },
     "region": "Northern Europe"
@@ -515,6 +543,10 @@
       "66.0": [
         "Philips Galle - The Colossus of Rhodes, plate 4 from \"The Eight Wonders of the World\" - The Metropolitan Museum of Art",
         "https://www.metmuseum.org/art/collection/search/632135"
+      ],
+      "extra": [
+        "Wallraf-Richartz-Museum · The recovery of the wine glass",
+        "https://www.wallraf.museum/das-museum/sammlung/mittelalter?l=1"
       ]
     },
     "region": "Northern Europe"
@@ -578,6 +610,10 @@
       "100.0": [
         "The Surgeon by HEMESSEN, Jan Sanders van",
         "https://www.wga.hu/html_m/h/hemessen/jan/surgeon.html"
+      ],
+      "extra": [
+        "Web Gallery of Art · The Prodigal Son",
+        "https://www.wga.hu/html/h/hemessen/jan/prodigal.html"
       ]
     },
     "region": "Northern Europe"
@@ -637,6 +673,10 @@
       "28.0": [
         "Familieportret - Stadsmuseum Lier",
         "https://www.stadsmuseumlier.be/collectie/familieportret/"
+      ],
+      "extra": [
+        "Artheon · Study Head of a Bearded Man in Chicago",
+        "https://www.artheonmuseum.org/artwork/study-head-of-a-bearded-man-aic-93372"
       ]
     },
     "region": "Northern Europe"
@@ -712,6 +752,10 @@
       "83.0": [
         "Jan van Scorel (1496-1562) - Society of Antiquaries of London",
         "https://www.sal.org.uk/collections/explore-our-collections/collections-highlights/jan-van-scorel-1496-1562/"
+      ],
+      "extra": [
+        "Louvre · A portrait from Granvelle’s household",
+        "https://collections.louvre.fr/ark%3A/53355/cl010061703"
       ]
     },
     "region": "Northern Europe"
@@ -775,6 +819,14 @@
       "126.0": [
         "Metamorphoses — Ovid",
         "https://forage.com/ovid/metamorphoses/ovid-metamorphoses.pdf#page=186"
+      ],
+      "extra": [
+        "Alte Pinakothek · The Marriage of Peleus and Thetis",
+        "https://www.sammlung.pinakothek.de/de/artwork/01G1Pm9LkE"
+      ],
+      "other": [
+        "Alte Pinakothek · Bloemaert’s wedding banquet",
+        "https://www.sammlung.pinakothek.de/de/artwork/9pL3QXm4eb"
       ]
     },
     "region": "Northern Europe"

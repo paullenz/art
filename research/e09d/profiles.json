@@ -31,6 +31,10 @@
       [
         "1285",
         "Shares credit on the canopy at San Paolo."
+      ],
+      [
+        "1296–1300",
+        "Boniface VIII for the cathedral façade in Florence, with assistants."
       ]
     ],
     "opening": [
@@ -50,6 +54,10 @@
       "pc0": [
         "Capitoline Museums · The medieval hall",
         "https://www.museicapitolini.org/it/percorso/sala-del-medioevo"
+      ],
+      "pontiff": [
+        "Opera di Santa Maria del Fiore · Boniface VIII",
+        "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8631/arnolfo-di-cambio-papa-bonifacio-viii"
       ]
     },
     "region": "Italy"
@@ -82,6 +90,10 @@
       [
         "1320s",
         "Moves to the Angevin court in Naples."
+      ],
+      [
+        "1324",
+        "Work on the tomb of Maria of Hungary in Naples."
       ]
     ],
     "opening": [
@@ -97,6 +109,10 @@
       "ti2": [
         "The virtual reconstruction of the imperial tomb",
         "https://www.cnr.it/it/news/4145/ricostruzione-virtuale-del-monumento-funebre-dell-imperatore-arrigo-vii"
+      ],
+      "queen": [
+        "Museo Diocesano di Napoli · Tomb of Maria of Hungary",
+        "https://www.museodiocesanonapoli.com/complesso-monumentale-donnaregina/sepolcro-di-maria-dungheria-tino-di-camaino/"
       ]
     },
     "region": "Italy"
@@ -239,6 +255,10 @@
       [
         "1340s",
         "Work on the bell tower reliefs."
+      ],
+      [
+        "1359",
+        "Francesco Talenti completes the Florentine bell tower."
       ]
     ],
     "opening": [
@@ -266,6 +286,10 @@
       "an1": [
         "Florence As It Was · The guild and the commission",
         "https://florenceasitwas.wlu.edu/art/baptistery-doors-pisano"
+      ],
+      "tower": [
+        "Opera di Santa Maria del Fiore · Inside the bell tower",
+        "https://duomo.firenze.it/en/opera-magazine/post/10980/the-restoration-of-the-internal-walls-of-two-rooms-of-giotto-s-bell-tower"
       ]
     },
     "region": "Italy"
@@ -321,6 +345,14 @@
       "nn2": [
         "Comune di Pisa · The rebuilding and replacement sculptures",
         "https://www.comune.pisa.it/Vivere-il-Comune/Luoghi/Chiesa-di-Santa-Maria-della-Spina"
+      ],
+      "zeri": [
+        "Fondazione Zeri · The Virgin of the Annunciation, photographic record",
+        "https://catalogo.fondazionezeri.unibo.it/scheda/opera/78671/Pisano%20Nino%2C%20Maria%20Vergine%20annunciata"
+      ],
+      "pisacity": [
+        "Comune di Pisa · Santa Caterina",
+        "https://turismo.pisa.it/en/culture/detail/Chiesa-di-Santa-Caterina-00002?context=221"
       ]
     },
     "region": "Italy"

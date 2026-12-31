@@ -72,6 +72,10 @@ For future groups, read the first sentence on its own as it appears on the timel
 
 Twelve new artists, 14,918 words of main essay prose, 27 views of 26 works or ensembles and 22 comparison links. The period register now covers 234 artist profiles and 822 views. The main artist essays alone contain 409,343 words. The twelve revised essays range from 1,204 to 1,291 words, excluding introductions and captions.
 
+## Review of E09d–m · 31 December 2026
+
+[Five groups of twelve with individual decisions and counts](audit/previous-60.md). Expanded 59 essays and retained Veit Stoss. The 60 now contain 73,265 main essay words. The period total is 424,571 across 234 profiles. Scope and course policy are unchanged.
+
 **Next manual work · E09p–q.** Investigate two groups of six missing profiles in Portugal and German-speaking print workshops using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually against the [depth guidance](audit/breadth.md). Aim for 1,200–1,500 words of main essay prose per artist where the evidence supports it. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 20 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
