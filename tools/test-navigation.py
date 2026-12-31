@@ -73,8 +73,9 @@ def exercise(browser,width):
         seen.add(page.evaluate('location.hash'))
         check()
         paragraphs=page.locator('.discoveryText p')
-        assert paragraphs.count()==4 and all(p.is_visible() for p in paragraphs.all())
-        assert len(' '.join(paragraphs.all_text_contents()).split())>=110
+        assert paragraphs.count()>=5 and all(p.is_visible() for p in paragraphs.all())
+        assert len(' '.join(paragraphs.all_text_contents()).split())>=165
+        assert len(set(paragraphs.all_text_contents()))==paragraphs.count()
         for dest in page.locator('.discoveryText a[href^="#discover/"]').evaluate_all('links=>links.map(a=>a.hash)'):
             assert dest in urls and dest!=page.evaluate('location.hash')
         page.locator('.enlargeLook').click()
