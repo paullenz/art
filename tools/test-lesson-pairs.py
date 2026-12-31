@@ -47,7 +47,7 @@ def check(browser, width):
               seen.push({picture,i})
             }
           }
-          const zoom=document.querySelector('main input[type=range][aria-label^="Zoom "]')
+          const zoom=document.querySelector('main .sharedZoom input[type=range][aria-label^="Zoom "]')
           const caption=seen.length===2?'Zoom both works':'Zoom work '+(seen[0].i+1)+' only'
           if(zoom.getAttribute('aria-label')!==caption) throw Error('Mislabeled '+ids)
           zoom.value=2
