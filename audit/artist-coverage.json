@@ -2795,6 +2795,138 @@
         "330_1",
         "330_2"
       ]
+    },
+    {
+      "id": "a331",
+      "name": "Lluís Borrassà",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "331_1",
+        "331_2"
+      ]
+    },
+    {
+      "id": "a332",
+      "name": "Bernat Martorell",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "332_1",
+        "332_2"
+      ]
+    },
+    {
+      "id": "a333",
+      "name": "Lluís Dalmau",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "333_1",
+        "333_2"
+      ]
+    },
+    {
+      "id": "a334",
+      "name": "Jaume Huguet",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "334_1",
+        "334_2"
+      ]
+    },
+    {
+      "id": "a335",
+      "name": "Bartolomé Bermejo",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "335_1",
+        "335_2"
+      ]
+    },
+    {
+      "id": "a336",
+      "name": "Fernando Gallego",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "336_1",
+        "336_2"
+      ]
+    },
+    {
+      "id": "a337",
+      "name": "Cosmè Tura",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "337_1",
+        "337_2"
+      ]
+    },
+    {
+      "id": "a338",
+      "name": "Francesco del Cossa",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "338_1",
+        "338_2"
+      ]
+    },
+    {
+      "id": "a339",
+      "name": "Ercole de’ Roberti",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "339_1",
+        "339_2"
+      ]
+    },
+    {
+      "id": "a340",
+      "name": "Lorenzo Costa",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "340_1",
+        "340_2"
+      ]
+    },
+    {
+      "id": "a341",
+      "name": "Francesco Francia",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "341_1",
+        "341_2"
+      ]
+    },
+    {
+      "id": "a342",
+      "name": "Ambrogio Bergognone",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "342_1",
+        "342_2"
+      ]
     }
   ],
   "possible_mentions": {
@@ -3051,6 +3183,7 @@
     "Fede Galizia": [
       "a221",
       "a306",
+      "a336",
       "catalogue",
       "records"
     ],
@@ -3096,6 +3229,7 @@
       "a226",
       "a227",
       "a236",
+      "a331",
       "catalogue"
     ],
     "Arnau Bassa": [
@@ -3103,6 +3237,7 @@
       "a226",
       "a227",
       "a236",
+      "a331",
       "catalogue"
     ],
     "Jaume Serra": [

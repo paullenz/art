@@ -1,0 +1,751 @@
+{
+  "331": {
+    "name": "Lluís Borrassà",
+    "aliases": "Luis Borrassá Lluc",
+    "life": "c. 1360–1424/25",
+    "city": "Girona and Barcelona",
+    "region": "Spain",
+    "year": 1414,
+    "topics": [
+      "t8",
+      "t15"
+    ],
+    "relation": [
+      "Fishing for Peter",
+      "At what point does the net disappear beneath the water?",
+      "1_1",
+      "331_1"
+    ],
+    "events": [
+      [
+        "c.1360",
+        "Born in Girona."
+      ],
+      [
+        "1383",
+        "Workshop documented in Barcelona."
+      ],
+      [
+        "1411",
+        "Terrassa commission."
+      ],
+      [
+        "1415",
+        "Payment recorded at Vic."
+      ],
+      [
+        "1424–25",
+        "Death in Barcelona."
+      ]
+    ],
+    "opening": [
+      "Peter goes overboard in Terrassa.",
+      "At Vic the sisters receive a wall of pictures.",
+      "Two documents from Barcelona’s painting trade put very different prices on the work of human hands."
+    ],
+    "refs": {
+      "a0_1": [
+        "Museu Nacional · Cathedral commissions and the purchase of Lluc",
+        "https://www.museunacional.cat/sites/default/files/exibitions/related_materials/full_ma_borrassa_ang.pdf#page=2"
+      ],
+      "a0_0": [
+        "MEV · The Vic altarpiece and its receipt",
+        "https://museuartmedieval.cat/en/colleccions/gotic/retaule-dadvocacio-franciscana-mev-12-13-51-714719"
+      ],
+      "c0_0": [
+        "Visitmuseum · Surviving Terrassa panels",
+        "https://visitmuseum.gencat.cat/en/museum/seu-d-egara-esglesies-de-sant-pere/object/retaule-major-de-sant-pere"
+      ]
+    }
+  },
+  "332": {
+    "name": "Bernat Martorell",
+    "aliases": "Bernardo Martorell Master of Saint George",
+    "life": "c. 1400–1452",
+    "city": "Sant Celoni and Barcelona",
+    "region": "Spain",
+    "year": 1435,
+    "topics": [
+      "t8",
+      "t15"
+    ],
+    "relation": [
+      "Danger on a diagonal",
+      "Trace the force in the bridle and the tension in the fishing net.",
+      "331_1",
+      "332_1"
+    ],
+    "events": [
+      [
+        "1427",
+        "Early contract."
+      ],
+      [
+        "1433",
+        "Receipt for civic painting."
+      ],
+      [
+        "1434–35",
+        "Chicago dates the dragon fight."
+      ],
+      [
+        "1448",
+        "Manuscript agreement."
+      ],
+      [
+        "1452",
+        "Death in Barcelona."
+      ]
+    ],
+    "opening": [
+      "A dragon has been given a surface as elaborate as a princess’s crown.",
+      "A fire has to be kept going beneath a saint.",
+      "Martorell understood how much of a miracle depended on the people doing the work."
+    ],
+    "refs": {
+      "a1_0": [
+        "Art Institute of Chicago · Raised ornament and the dragon",
+        "https://www.artic.edu/files/null60bda28b-a1ac-4309-9b26-dd33194ac7cc/StGeorge.pdf#page=2"
+      ],
+      "b1_1": [
+        "Enciclopèdia Catalana · Contracts and the workshop",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/bernat-martorell"
+      ],
+      "a1_1": [
+        "Louvre · The trial and the exhibition of 1867",
+        "https://collections.louvre.fr/en/ark%3A/53355/cl010063048"
+      ],
+      "c1_2": [
+        "Museu Nacional · Lucy and the purse",
+        "https://www.museunacional.cat/en/martyrdom-st-lucy-stake"
+      ]
+    }
+  },
+  "333": {
+    "name": "Lluís Dalmau",
+    "aliases": "Luis Dalmau Consellers",
+    "life": "documented 1428–61",
+    "city": "Valencia, Flanders and Barcelona",
+    "region": "Spain",
+    "year": 1445,
+    "topics": [
+      "t8",
+      "t13",
+      "t14"
+    ],
+    "relation": [
+      "Two choirs",
+      "Find the singers and work out who needs a share of the book.",
+      "12_2",
+      "333_1"
+    ],
+    "events": [
+      [
+        "1428",
+        "Early records."
+      ],
+      [
+        "1431",
+        "Sent to Flanders by Alfonso."
+      ],
+      [
+        "1443",
+        "Council contract in Barcelona."
+      ],
+      [
+        "1445",
+        "Dated altarpiece."
+      ],
+      [
+        "1448",
+        "Saint Baldiri commission."
+      ]
+    ],
+    "opening": [
+      "Five councillors have to fit into one chapel.",
+      "Their painter had seen how things were done in Flanders.",
+      "At Sant Boi he had another use for a gold background."
+    ],
+    "refs": {
+      "a2_0": [
+        "Museu Nacional · Councillors and technique",
+        "https://www.museunacional.cat/en/colleccio/virgin-consellers/lluis-dalmau/015938-000"
+      ],
+      "d0_1": [
+        "Patrimoni · Articles of the council contract",
+        "https://patrimoni.gencat.cat/en/catalunyapaisdarxius/digital-resource/resource/document/capitols-del-retaule-de-la-mare-de-deu-dels-consellers/"
+      ],
+      "d1_0": [
+        "BOE · Sant Baldiri heritage record",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-1875"
+      ],
+      "a2_1": [
+        "Museu Nacional · The beheading panel",
+        "https://blog.museunacional.cat/en/a-gothic-panel-by-lluis-dalmau-a-new-addition-to-the-museums-collection/"
+      ]
+    }
+  },
+  "334": {
+    "name": "Jaume Huguet",
+    "aliases": "Jaime Huguet Vergós",
+    "life": "c. 1412–1492",
+    "city": "Valls and Barcelona",
+    "region": "Spain",
+    "year": 1465,
+    "topics": [
+      "t6",
+      "t8"
+    ],
+    "relation": [
+      "Clothed in office",
+      "Which man can command attention without turning his head?",
+      "333_1",
+      "334_1"
+    ],
+    "events": [
+      [
+        "1419",
+        "Father dies."
+      ],
+      [
+        "1434",
+        "Uncle Pere in Barcelona."
+      ],
+      [
+        "1463",
+        "Tanners place their order."
+      ],
+      [
+        "1464–65",
+        "Palace altarpiece."
+      ],
+      [
+        "1486",
+        "Tanners’ altarpiece completed."
+      ],
+      [
+        "1492",
+        "Death."
+      ]
+    ],
+    "opening": [
+      "The tanners waited twenty-three years for their altarpiece.",
+      "A royal customer got a turn in the interval.",
+      "One bishop’s embroidered clothes offer a clue to the scale of the undertaking."
+    ],
+    "refs": {
+      "b3_3": [
+        "Enciclopèdia Catalana · Early family records",
+        "https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-pintor-jaume-huguet"
+      ],
+      "b3_1": [
+        "Enciclopèdia Catalana · Pere’s workshop",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/jaume-huguet-0"
+      ],
+      "a3_0": [
+        "Museu Nacional · Augustine and the tanners",
+        "https://www.museunacional.cat/en/colleccio/consecration-saint-augustine/jaume-huguet/024140-000"
+      ],
+      "d2_0": [
+        "Generalitat de Catalunya · Conservation of the palace altarpiece",
+        "https://centrederestauracio.gencat.cat/web/.content/crbmc/pdf/arxiu/2_conestable.pdf#page=1"
+      ]
+    }
+  },
+  "335": {
+    "name": "Bartolomé Bermejo",
+    "aliases": "Bartolomé de Cárdenas Rubeus",
+    "life": "c. 1440–c. 1501",
+    "city": "Córdoba, Valencia, Daroca and Barcelona",
+    "region": "Spain",
+    "year": 1474,
+    "topics": [
+      "t6",
+      "t14"
+    ],
+    "relation": [
+      "The animal at our feet",
+      "Imagine a candle moving past the two monsters. Which scales would glitter?",
+      "332_1",
+      "335_1"
+    ],
+    "events": [
+      [
+        "c.1440",
+        "Probable birth in Córdoba."
+      ],
+      [
+        "1468",
+        "Saint Michael at Tous."
+      ],
+      [
+        "1474",
+        "Daroca agreement."
+      ],
+      [
+        "1477",
+        "Central panel finished."
+      ],
+      [
+        "1490",
+        "Desplà Pietà."
+      ]
+    ],
+    "opening": [
+      "One knight has brought a sword he will never use.",
+      "The other wears a whole landscape on his breast.",
+      "A folded scrap of parchment identifies the painter."
+    ],
+    "refs": {
+      "a4_1": [
+        "National Gallery · Bartolomé de Cárdenas",
+        "https://www.nationalgallery.org.uk/artists/bartolome-bermejo"
+      ],
+      "a4_3": [
+        "National Gallery · Córdoba and the Desplà frame",
+        "https://www.nationalgallery.org.uk/exhibitions/past/bartolome-bermejo/10-things-you-should-know"
+      ],
+      "a4_4": [
+        "National Gallery · The donor at Tous",
+        "https://www.nationalgallery.org.uk/paintings/bartolome-bermejo-saint-michael-triumphs-over-the-devil"
+      ],
+      "e0_0": [
+        "Prado bulletin · The Daroca contract",
+        "https://boletin.museodelprado.es/index.php/bmp/es/article/download/1260/1260/1260#page=1"
+      ],
+      "d3_1": [
+        "Museo del Prado · Joan Molina on Dominic’s vestments",
+        "https://www.youtube.com/watch?v=wcBeJGPrxnk"
+      ]
+    }
+  },
+  "336": {
+    "name": "Fernando Gallego",
+    "aliases": "Fernando Gallego Salamanca Maestro Bartolomé",
+    "life": "c. 1440–c. 1507",
+    "city": "Salamanca and Ciudad Rodrigo",
+    "region": "Spain",
+    "year": 1485,
+    "topics": [
+      "t13",
+      "t14"
+    ],
+    "relation": [
+      "The inconvenient length of a body",
+      "What disappears beyond the edge of the round panel?",
+      "326_1",
+      "336_1"
+    ],
+    "events": [
+      [
+        "1468",
+        "Early documented activity."
+      ],
+      [
+        "c.1470",
+        "Pietà in Madrid."
+      ],
+      [
+        "1480–88",
+        "Principal Ciudad Rodrigo campaign."
+      ],
+      [
+        "c.1494–96",
+        "Christ Blessing."
+      ],
+      [
+        "1507",
+        "Last years in Salamanca."
+      ]
+    ],
+    "opening": [
+      "Two donors have an excellent view of the mourners.",
+      "The signature is easier to read than their prayer.",
+      "To see the scale of Gallego’s workshop it helps to go to Arizona."
+    ],
+    "refs": {
+      "d4_0": [
+        "Real Academia de la Historia · Salamanca and the surname",
+        "https://historia-hispanica.rah.es/biografias/18616"
+      ],
+      "d4_1": [
+        "Web Gallery of Art · The Pietà",
+        "https://www.wga.hu/html_m/g/gallego/pieta.html"
+      ],
+      "d7_2": [
+        "Iconografía · Christ Blessing",
+        "https://ficonofue.fuesp.com/ficha/15197"
+      ],
+      "d5_0": [
+        "University of Arizona · Ciudad Rodrigo",
+        "https://artmuseum.arizona.edu/see-do/exhibitions/2023/12/23/the-altarpiece-from-ciudad-rodrigo"
+      ],
+      "c4_0": [
+        "Arizona Daily Wildcat · Infrared examination",
+        "https://wildcat.arizona.edu/142655/arts/uncovering-the-retablo-of-ciudad-rodrigo/"
+      ]
+    }
+  },
+  "337": {
+    "name": "Cosmè Tura",
+    "aliases": "Cosimo Tura Belfiore",
+    "life": "born before 1431, died 1495",
+    "city": "Ferrara",
+    "region": "Italy",
+    "year": 1469,
+    "topics": [
+      "t6",
+      "t14"
+    ],
+    "relation": [
+      "Seats of authority",
+      "What would be the least comfortable feature of either seat?",
+      "335_2",
+      "337_1"
+    ],
+    "events": [
+      [
+        "1447",
+        "Guarino discusses the Muses."
+      ],
+      [
+        "1450",
+        "Death of Leonello."
+      ],
+      [
+        "c.1455–60",
+        "London Muse."
+      ],
+      [
+        "1469",
+        "Organ doors for Ferrara Cathedral."
+      ],
+      [
+        "1495",
+        "Death."
+      ]
+    ],
+    "opening": [
+      "A court scholar has to decide how to recognise a Muse.",
+      "A painter supplies her with some disconcerting furniture.",
+      "At the cathedral the organist can make a dragon disappear."
+    ],
+    "refs": {
+      "a6_0": [
+        "National Gallery · Este service and possible training",
+        "https://www.nationalgallery.org.uk/artists/cosimo-tura"
+      ],
+      "f0_0": [
+        "National Gallery · The two versions of the Muse",
+        "https://www.nationalgallery.org.uk/paintings/cosimo-tura-a-muse-calliope"
+      ],
+      "f3_0": [
+        "Musei di Ferrara · Opening the organ doors",
+        "https://www.museiferrara.it/en/capolavori/cosme-tura-the-organ-doors/"
+      ]
+    }
+  },
+  "338": {
+    "name": "Francesco del Cossa",
+    "aliases": "Francesco Cossa Schifanoia",
+    "life": "active by 1456, died 1478",
+    "city": "Ferrara and Bologna",
+    "region": "Italy",
+    "year": 1470,
+    "topics": [
+      "t4",
+      "t6"
+    ],
+    "relation": [
+      "The eyes of Lucy",
+      "Which painter asks us to imagine the missing episode?",
+      "332_2",
+      "338_2"
+    ],
+    "events": [
+      [
+        "1456",
+        "Recorded in Ferrara."
+      ],
+      [
+        "1470",
+        "Letter to Borso in March."
+      ],
+      [
+        "1470–71",
+        "Back in Bologna."
+      ],
+      [
+        "1473",
+        "Griffoni frame documented."
+      ],
+      [
+        "1478",
+        "Death."
+      ]
+    ],
+    "opening": [
+      "Francesco put a price on three months of the year.",
+      "His employer disagreed.",
+      "The tiny stalk in Lucy’s hand makes a case for the painter."
+    ],
+    "refs": {
+      "f2_0": [
+        "Treccani · The March letter",
+        "https://www.treccani.it/enciclopedia/francesco-del-cossa_%28Dizionario-Biografico%29/"
+      ],
+      "f2_2": [
+        "Treccani · Ferrara and Bologna",
+        "https://www.treccani.it/enciclopedia/francesco-del-cossa/"
+      ],
+      "a7_1": [
+        "Smarthistory · The Hall of the Months",
+        "https://smarthistory.org/reframing-art-history/art-sovereign-states-italian-renaissance/"
+      ],
+      "c5_0": [
+        "National Gallery of Art · Lucy and the Griffoni frame",
+        "https://www.nga.gov/artworks/369-saint-lucy"
+      ]
+    }
+  },
+  "339": {
+    "name": "Ercole de’ Roberti",
+    "aliases": "Ercole de' Roberti Ercole Roberti",
+    "life": "documented 1479–96",
+    "city": "Ferrara, Bologna and Ravenna",
+    "region": "Italy",
+    "year": 1481,
+    "topics": [
+      "t11",
+      "t15"
+    ],
+    "relation": [
+      "A distant execution",
+      "How far have the mourners carried the body?",
+      "336_1",
+      "339_2"
+    ],
+    "events": [
+      [
+        "1479",
+        "Recorded in Ferrara."
+      ],
+      [
+        "1479–81",
+        "Ravenna altarpiece."
+      ],
+      [
+        "c.1482–86",
+        "Bologna predella."
+      ],
+      [
+        "1487",
+        "Back in Ferrara."
+      ],
+      [
+        "1496",
+        "Death."
+      ]
+    ],
+    "opening": [
+      "A port lies under a chair.",
+      "Three crosses stand a long way behind the mourners.",
+      "Ercole could tell a great deal of a story in a strip of distant country."
+    ],
+    "refs": {
+      "a8_0": [
+        "National Gallery · Court service and the Garganelli chapel",
+        "https://www.nationalgallery.org.uk/artists/ercole-de-roberti"
+      ],
+      "b8_0": [
+        "Brera · Ravenna and the shipwreck",
+        "https://pinacotecabrera.org/en/collezioni/collezione-on-line/virgin-enthroned-with-the-christ-child-st-anne-st-elisabeth-st-augustine-and-the-blessed-pietro-degli-onesti/"
+      ],
+      "f4_0": [
+        "Walker Art Gallery · The priest’s view",
+        "https://artsandculture.google.com/asset/wd/HQE7wjY3lazoag"
+      ]
+    }
+  },
+  "340": {
+    "name": "Lorenzo Costa",
+    "aliases": "Lorenzo Costa the Elder",
+    "life": "1460–1535",
+    "city": "Ferrara, Bologna and Mantua",
+    "region": "Italy",
+    "year": 1488,
+    "topics": [
+      "t6",
+      "t11"
+    ],
+    "relation": [
+      "Under the throne",
+      "Who gets the space that once belonged to a landscape?",
+      "339_1",
+      "340_1"
+    ],
+    "events": [
+      [
+        "1460",
+        "Born in Ferrara."
+      ],
+      [
+        "1488",
+        "Bentivoglio family picture."
+      ],
+      [
+        "1504",
+        "Isabella places her order."
+      ],
+      [
+        "1507",
+        "Move to Mantua."
+      ],
+      [
+        "1535",
+        "Death."
+      ]
+    ],
+    "opening": [
+      "Eleven children leave room for a small stone tablet.",
+      "In Mantua a court gathers under the trees.",
+      "Costa painted both groups in Bologna."
+    ],
+    "refs": {
+      "a9_0": [
+        "National Gallery · From Bologna to Mantua",
+        "https://www.nationalgallery.org.uk/artists/lorenzo-costa"
+      ],
+      "b9_1": [
+        "Bologna Welcome · The Bentivoglio family inscription",
+        "https://static.bolognawelcome.com/immagini/e8/43/7d/f9/20250819140457.pdf#page=16"
+      ],
+      "c6_0": [
+        "Louvre · The commission for Isabella",
+        "https://collections.louvre.fr/ark%3A/53355/cl010059310"
+      ]
+    }
+  },
+  "341": {
+    "name": "Francesco Francia",
+    "aliases": "Francesco Raibolini",
+    "life": "c. 1447–1517",
+    "city": "Bologna",
+    "region": "Italy",
+    "year": 1500,
+    "topics": [
+      "t6",
+      "t14"
+    ],
+    "relation": [
+      "Two sorts of family portrait",
+      "Which likeness would work best for an absent child?",
+      "340_1",
+      "341_2"
+    ],
+    "events": [
+      [
+        "1482",
+        "Recorded as a goldsmith."
+      ],
+      [
+        "1486",
+        "Recorded as a painter."
+      ],
+      [
+        "c.1493–95",
+        "Bianchini portrait."
+      ],
+      [
+        "1510",
+        "Federico passes through Bologna."
+      ],
+      [
+        "1517",
+        "Death."
+      ]
+    ],
+    "opening": [
+      "The address on a letter identifies one sitter.",
+      "Another letter records a mother’s complaint.",
+      "For Isabella d’Este the colour of a boy’s hair mattered enormously."
+    ],
+    "refs": {
+      "a10_0": [
+        "National Gallery · Guild and painting records",
+        "https://www.nationalgallery.org.uk/artists/francesco-francia"
+      ],
+      "c7_0": [
+        "National Gallery · A letter and a possible companion",
+        "https://www.nationalgallery.org.uk/paintings/francesco-francia-bartolomeo-bianchini"
+      ],
+      "f8_0": [
+        "Metropolitan Museum · Federico and the correction",
+        "https://www.metmuseum.org/art/collection/search/436333"
+      ]
+    }
+  },
+  "342": {
+    "name": "Ambrogio Bergognone",
+    "aliases": "Ambrogio da Fossano Borgognone",
+    "life": "active by 1481, died c. 1523",
+    "city": "Milan, Pavia, Lodi and Bergamo",
+    "region": "Italy",
+    "year": 1490,
+    "topics": [
+      "t6",
+      "t14"
+    ],
+    "relation": [
+      "Books within reach",
+      "Could the reader turn a page without disturbing anybody?",
+      "320_1",
+      "342_1"
+    ],
+    "events": [
+      [
+        "1481",
+        "Milanese painters’ register."
+      ],
+      [
+        "1488–94",
+        "Work at the Certosa."
+      ],
+      [
+        "1498–1500",
+        "Incoronata at Lodi."
+      ],
+      [
+        "1508",
+        "Santo Spirito in Bergamo."
+      ],
+      [
+        "1522",
+        "Nerviano polyptych."
+      ]
+    ],
+    "opening": [
+      "A man has taken a dog for a walk.",
+      "A church is still being built.",
+      "A picture intended for a quiet room preserves an unusually busy corner of Lombardy."
+    ],
+    "refs": {
+      "a11_0": [
+        "National Gallery · Milan and Pavia",
+        "https://www.nationalgallery.org.uk/artists/ambrogio-bergognone"
+      ],
+      "f7_3": [
+        "Dizionario Biografico · The later chronology",
+        "https://www.treccani.it/enciclopedia/ambrogio-da-fossano-detto-il-bergognone_%28Dizionario-Biografico%29/"
+      ],
+      "f5_0": [
+        "National Gallery · Matins and Lady Eastlake",
+        "https://www.nationalgallery.org.uk/paintings/ambrogio-bergognone-the-virgin-and-child"
+      ],
+      "f6_0": [
+        "Brera · The Carthusian in white",
+        "https://pinacotecabrera.org/en/collezioni/collezione-on-line/madonna-and-child-st-catherine-of-siena-and-a-carthusian-monk/"
+      ]
+    }
+  }
+}

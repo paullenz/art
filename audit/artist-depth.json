@@ -16,7 +16,7 @@
     "sections": 11,
     "inline_pairs": 2,
     "timeline_events": 6,
-    "connections": 8,
+    "connections": 9,
     "id": "a1"
   },
   {
@@ -126,7 +126,7 @@
     "sections": 13,
     "inline_pairs": 1,
     "timeline_events": 8,
-    "connections": 8,
+    "connections": 9,
     "id": "a12"
   },
   {
@@ -2536,7 +2536,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 3,
+    "connections": 4,
     "id": "a320"
   },
   {
@@ -2596,7 +2596,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 3,
+    "connections": 4,
     "id": "a326"
   },
   {
@@ -2638,5 +2638,125 @@
     "timeline_events": 4,
     "connections": 2,
     "id": "a330"
+  },
+  {
+    "name": "Lluís Borrassà",
+    "reading_words": 1209,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a331"
+  },
+  {
+    "name": "Bernat Martorell",
+    "reading_words": 1224,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 4,
+    "id": "a332"
+  },
+  {
+    "name": "Lluís Dalmau",
+    "reading_words": 1209,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a333"
+  },
+  {
+    "name": "Jaume Huguet",
+    "reading_words": 1209,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 3,
+    "id": "a334"
+  },
+  {
+    "name": "Bartolomé Bermejo",
+    "reading_words": 1209,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a335"
+  },
+  {
+    "name": "Fernando Gallego",
+    "reading_words": 1213,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a336"
+  },
+  {
+    "name": "Cosmè Tura",
+    "reading_words": 1214,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a337"
+  },
+  {
+    "name": "Francesco del Cossa",
+    "reading_words": 1228,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a338"
+  },
+  {
+    "name": "Ercole de’ Roberti",
+    "reading_words": 1217,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a339"
+  },
+  {
+    "name": "Lorenzo Costa",
+    "reading_words": 1225,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a340"
+  },
+  {
+    "name": "Francesco Francia",
+    "reading_words": 1213,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a341"
+  },
+  {
+    "name": "Ambrogio Bergognone",
+    "reading_words": 1222,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a342"
   }
 ]
