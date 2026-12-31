@@ -8,8 +8,6 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 ## Current work
 
-**E09b manual work in progress · 31 December 2026.** Starting from 871d53202c3d40be0ac77a66fc40664b700fbed8. Women in Italian workshops.
-
 **E01 complete · manual claim released.** [Results and source limitations](audit/e01.md) · [Current coverage by view, artist, comparison and week](audit/coverage.jsonl). All 42 weekly pair views have guided studies. The eight recent sculpture and architecture records are now covered too. Three institutional photographs added after rights checks. The two Robbia biographies and all ten associated studies already exist.
 
 **E02a complete · manual claim released.** [Results](audit/e02.md) · [Print room](https://paullenz.github.io/art/#prints). E01 is live. E02a adds 18 studies of 16 designs, ten sections on the artist and trade, and a comparison viewer. The edition now has 438,868 reading words. Continue to aim for roughly twice E01 per manual group when the evidence warrants it. Record text, distinct works, images and reader journeys separately.
@@ -36,7 +34,9 @@ Approved 30 December 2026. This register governs the sequence in both plans. Ear
 
 **E09 complete · manual claim released.** [Antwerp at work](https://paullenz.github.io/art/#markets) · [Results](audit/e09.md). Six profiles, nineteen views of seventeen objects, sixteen comparisons and 6,231 reading words. The period now has 151 profiles, 543 views and 533,076 reading words.
 
-**Next manual work · E09b.** Follow the [breadth plan](audit/breadth.md). Look for women missing from the register, starting with Properzia de’ Rossi, Lucia Anguissola, Barbara Longhi and Fede Galizia. Check which works can be placed by 1600. Use existing profiles of Sofonisba Anguissola, Lavinia Fontana and Diana Scultori as comparisons. Separate evidence of authorship, family connection, payment and later attribution. These are leads, not guaranteed inclusions. Review outstanding geographical and chronological gaps after this group. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
+**E09b complete · manual claim released.** [Whose hand?](https://paullenz.github.io/art/#workshopsitaly) · [Results](audit/e09b.md). Five new profiles, nineteen views of thirteen works, ten comparisons and 5,120 additional reading words bring the period to 156 profiles, 562 views and 538,196 reading words.
+
+**Next manual work · E09c.** Only eighteen profiles have a timeline date before 1400. Follow the [breadth plan](audit/breadth.md) into Tuscany, Rome and Catalonia. Investigate Coppo di Marcovaldo, Guido da Siena, Arnolfo di Cambio, Ferrer Bassa, Jaume Serra and Pere Serra. Test what happens to a date or an attribution when an older panel is repainted or a team works under a family name. These are leads. Check the earlier mention list before admitting each maker and favour missing names. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
 

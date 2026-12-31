@@ -368,3 +368,7 @@ Eight Met public-domain object records with CC0 images and five public-domain Ge
 ## E09 · Antwerp at work · 31 December 2026
 
 [Nineteen views](research/e09/objects.json) include eleven Met Open Access images under CC0 and eight public domain reproductions via Wikimedia Commons. Two views are crops of works also shown whole. Each record includes image dimensions, source, attribution, reproduction credit, rights link and local hash. The street view is a reproduction of the KBR impression. Its linked Rijksmuseum entry is a comparison. The Tuscan order book is linked as evidence only. Previous Bruegel images are reused by ID.
+
+## E09b · Whose hand? · 31 December 2026
+
+[Image records](research/e09b/objects.json) include the original URL, file or institutional rights record, dimensions, credit and local checksum. Four Met CC0 views and thirteen public domain reproductions are joined by two views of Yair Haklai’s photograph under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Both the resized photograph and the cropped detail retain this licence. Six details count as views of works already represented. The Rijksmuseum link is a comparison for the print type. The Commons file supplies the specific reproduction.

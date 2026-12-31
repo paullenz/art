@@ -1436,6 +1436,70 @@
         "217_2",
         "217_3"
       ]
+    },
+    {
+      "id": "a218",
+      "name": "Properzia de’ Rossi",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "218_1",
+        "218_2",
+        "218_3"
+      ]
+    },
+    {
+      "id": "a219",
+      "name": "Lucia Anguissola",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "219_1",
+        "219_2",
+        "219_3",
+        "219_4"
+      ]
+    },
+    {
+      "id": "a220",
+      "name": "Barbara Longhi",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "220_1",
+        "220_2",
+        "220_3"
+      ]
+    },
+    {
+      "id": "a221",
+      "name": "Fede Galizia",
+      "views": 5,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "221_1",
+        "221_2",
+        "221_3",
+        "221_4",
+        "221_5"
+      ]
+    },
+    {
+      "id": "a222",
+      "name": "Marcantonio Raimondi",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "222_1",
+        "222_2",
+        "222_3",
+        "222_4"
+      ]
     }
   ],
   "possible_mentions": {
@@ -1663,6 +1727,43 @@
       "a216",
       "a217",
       "catalogue"
+    ],
+    "Properzia de’ Rossi": [
+      "a72",
+      "a218",
+      "a222",
+      "catalogue",
+      "records"
+    ],
+    "Lucia Anguissola": [
+      "catalogue"
+    ],
+    "Barbara Longhi": [
+      "a220",
+      "catalogue"
+    ],
+    "Fede Galizia": [
+      "a221",
+      "catalogue",
+      "records"
+    ],
+    "Marcantonio Raimondi": [
+      "a18",
+      "a28",
+      "a29",
+      "a32",
+      "t26",
+      "a63",
+      "a67",
+      "a129",
+      "a178",
+      "a180",
+      "a218",
+      "a222",
+      "29_12",
+      "29_3",
+      "catalogue",
+      "records"
     ]
   }
 }

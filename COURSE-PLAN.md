@@ -1,3 +1,9 @@
+## E09b complete · manual claim released · 31 December 2026
+
+[Whose hand?](https://paullenz.github.io/art/#workshopsitaly) · [Results and limits](audit/e09b.md) · [Next work](EXPANSION.md)
+
+Five new profiles and nineteen views of thirteen works add 5,120 reading words. The period has 156 profiles, 562 views and 538,196 reading words. E09c turns to earlier Italian and Iberian makers. Scheduled runs and formal course production remain paused.
+
 ## E09 complete · manual claim released · 31 December 2026
 
 [Antwerp at work](https://paullenz.github.io/art/#markets) · [Results and limits](audit/e09.md) · [Next work](EXPANSION.md)
