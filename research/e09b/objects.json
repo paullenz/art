@@ -1,0 +1,401 @@
+{
+  "218_1": {
+    "title": "Joseph and Potiphar’s Wife",
+    "sort": 1525,
+    "date": "c. 1524–25",
+    "medium": "Marble",
+    "museum": "Museo di San Petronio, Bologna",
+    "dimensions": "53 × 54 cm",
+    "note": "Made for the right portal of San Petronio.",
+    "record": "https://space.artmuseum.indiana.edu/artists/59",
+    "rights": "https://commons.wikimedia.org/wiki/File:Joseph_harassed_by_Putifar%27s_wife._Relief_of_Properzia_de%27Rossi%2C_circa_1520._Museo_de_San_Petronio%2C_Bologna.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Yair Haklai via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Joseph_harassed_by_Putifar%27s_wife._Relief_of_Properzia_de%27Rossi%2C_circa_1520._Museo_de_San_Petronio%2C_Bologna.jpg",
+    "size": [
+      1700,
+      1664
+    ],
+    "path": "plates/218_1.jpg",
+    "sha256": "e598fa48fc5493de4e179f5746c67ad5e0fa13dbdccc99e35802e106f678f8f6",
+    "attribution": null
+  },
+  "218_2": {
+    "title": "Joseph · the cloth",
+    "sort": 1525,
+    "date": "c. 1524–25",
+    "medium": "Marble",
+    "museum": "Museo di San Petronio, Bologna",
+    "dimensions": "53 × 54 cm",
+    "note": "Detail. Dimensions of the relief.",
+    "record": "https://space.artmuseum.indiana.edu/artists/59",
+    "rights": "https://commons.wikimedia.org/wiki/File:Joseph_harassed_by_Putifar%27s_wife._Relief_of_Properzia_de%27Rossi%2C_circa_1520._Museo_de_San_Petronio%2C_Bologna.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Yair Haklai via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Joseph_harassed_by_Putifar%27s_wife._Relief_of_Properzia_de%27Rossi%2C_circa_1520._Museo_de_San_Petronio%2C_Bologna.jpg",
+    "size": [
+      988,
+      1004
+    ],
+    "path": "plates/218_2.jpg",
+    "sha256": "3d27f538542bfdd9ac114a6a8368126016cb455d0d716b9aac6a5a1a84ffb121",
+    "attribution": null
+  },
+  "218_3": {
+    "title": "Properzia de’ Rossi in the Lives",
+    "sort": 1568,
+    "date": "1568 edition design",
+    "medium": "Woodcut illustration",
+    "museum": "Vasari, Lives · portrait type",
+    "dimensions": "Block dimensions unverified",
+    "note": "Small reproduction. Rijksmuseum link shows a related portrait impression, dated more broadly.",
+    "record": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Properzia-deRossi--645dfd377e693f373a5f7d47a247fbbe",
+    "rights": "https://commons.wikimedia.org/wiki/File:108_le_vite%2C_properzia_de%27_rossi.jpg",
+    "license": "Public domain",
+    "credit": "Wikimedia contributors via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/108_le_vite%2C_properzia_de%27_rossi.jpg",
+    "size": [
+      260,
+      300
+    ],
+    "path": "plates/218_3.jpg",
+    "sha256": "99c3a3dfd4dded47aebc025ba58cdd218fc818a591c9a025faf2208b66d29f05",
+    "attribution": "Unidentified printmaker · Properzia as subject"
+  },
+  "219_1": {
+    "title": "The Chess Game",
+    "sort": 1555,
+    "date": "1555",
+    "medium": "Oil and tempera on canvas",
+    "museum": "National Museum in Poznań · Raczyński Foundation",
+    "dimensions": "72 × 97 cm",
+    "note": "Lucia is identified as the player at the left.",
+    "record": "https://mnp.art.pl/sofonisba-anguissola-gra-w-szachy-1555",
+    "rights": "https://commons.wikimedia.org/wiki/File:The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg",
+    "license": "Public domain",
+    "credit": "National Museum in Poznań via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg",
+    "size": [
+      1700,
+      1343
+    ],
+    "path": "plates/219_1.jpg",
+    "sha256": "851f4dcec6e85b3f2d17c5e956b75c2d4b9ea8c85ec26809ed3c3a2a08646def",
+    "attribution": "Sofonisba Anguissola · Lucia as sitter"
+  },
+  "219_2": {
+    "title": "Self-portrait with a book",
+    "sort": 1557,
+    "date": "1557",
+    "medium": "Oil on panel",
+    "museum": "Castello Sforzesco, Milan",
+    "dimensions": "28 × 20 cm",
+    "note": "The hand is almost as large as the open book.",
+    "record": "https://www.lombardiabeniculturali.it/opere-arte/schede/B0030-00537/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Lucia_Anguissola%2C_Self_Portrait%2C_1557.jpg",
+    "license": "Public domain",
+    "credit": "Web Gallery of Art via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lucia_Anguissola%2C_Self_Portrait%2C_1557.jpg",
+    "size": [
+      714,
+      1000
+    ],
+    "path": "plates/219_2.jpg",
+    "sha256": "94b9d5e966efed1e421432166ed1da631e955810f1d8424244f52e4d0a93af2b",
+    "attribution": null
+  },
+  "219_3": {
+    "title": "Portrait of a physician",
+    "sort": 1559,
+    "date": "c. 1557–60",
+    "medium": "Oil on canvas",
+    "museum": "Museo del Prado, Madrid",
+    "dimensions": "96 × 76 cm",
+    "note": "Traditionally identified as Pietro Manna of Cremona.",
+    "record": "https://space.artmuseum.indiana.edu/artists/51",
+    "rights": "https://commons.wikimedia.org/wiki/File:Pietro_Manna%2C_m%C3%A9dico_de_Cremona.jpg",
+    "license": "Public domain",
+    "credit": "Museo del Prado via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Pietro_Manna%2C_m%C3%A9dico_de_Cremona.jpg",
+    "size": [
+      1363,
+      1700
+    ],
+    "path": "plates/219_3.jpg",
+    "sha256": "d78ad77bc18fb63b14f32d2385f4dfc5b1490bb8a6804f826be625aa2ac0caa1",
+    "attribution": null
+  },
+  "219_4": {
+    "title": "The physician · signature",
+    "sort": 1559,
+    "date": "c. 1557–60",
+    "medium": "Oil on canvas",
+    "museum": "Museo del Prado, Madrid",
+    "dimensions": "96 × 76 cm",
+    "note": "Detail from a different photograph. Dimensions of the canvas.",
+    "record": "https://space.artmuseum.indiana.edu/artists/51",
+    "rights": "https://commons.wikimedia.org/wiki/File:Signature_of_Lucia_Anguissola_on_painting_of_Pietro_Manna%2C_m%C3%A9dico_de_Cremona_%28cropped%29.jpg",
+    "license": "Public domain",
+    "credit": "Ellywa · detail via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Signature_of_Lucia_Anguissola_on_painting_of_Pietro_Manna%2C_m%C3%A9dico_de_Cremona_%28cropped%29.jpg",
+    "size": [
+      435,
+      194
+    ],
+    "path": "plates/219_4.jpg",
+    "sha256": "660c7fcd27cd290c41854beafeee4880346b481cf178e31f5f6eaea20a8e97c8",
+    "attribution": null
+  },
+  "220_1": {
+    "title": "Saint Catherine of Alexandria",
+    "sort": 1589,
+    "date": "late 16th century · WGA gives 1589",
+    "medium": "Oil on canvas",
+    "museum": "MAR, Ravenna",
+    "dimensions": "41 × 34 cm per WGA",
+    "note": "Sometimes called a self-portrait. The file description gives 45.7 × 35.6 cm. Date and measurements need confirmation.",
+    "record": "https://www.wga.hu/html/l/longhi1/barbara/catherin.html",
+    "rights": "https://commons.wikimedia.org/wiki/File:Presumed_Self-Portrait_as_St._Catherine_of_Alexandria%2C_Barbara_Longhi.jpg",
+    "license": "Public domain",
+    "credit": "Web Gallery of Art via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Presumed_Self-Portrait_as_St._Catherine_of_Alexandria%2C_Barbara_Longhi.jpg",
+    "size": [
+      391,
+      480
+    ],
+    "path": "plates/220_1.jpg",
+    "sha256": "ee8cddcf8f334588bfb533429dcb28fe6ef68c12a1f131016ceae8252095fb82",
+    "attribution": null
+  },
+  "220_2": {
+    "title": "Madonna and Child",
+    "sort": 1583,
+    "date": "c. 1580–85",
+    "medium": "Oil on canvas",
+    "museum": "Indianapolis Museum of Art at Newfields",
+    "dimensions": "43.8 × 28.8 cm",
+    "note": "The child balances an orb on his leg.",
+    "record": "https://artsandculture.google.com/asset/madonna-and-child/7QHAWVWKn1Tmvg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_%28Indianapolis%29%2C_Barbara_Longhi.jpg",
+    "license": "Public domain",
+    "credit": "Indianapolis Museum of Art via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Madonna_and_Child_%28Indianapolis%29%2C_Barbara_Longhi.jpg",
+    "size": [
+      1054,
+      1600
+    ],
+    "path": "plates/220_2.jpg",
+    "sha256": "6cef16dd1f16400ed1bcaa7e401a593ba0c345026a02db632e75c93e4592b3a3",
+    "attribution": null
+  },
+  "220_3": {
+    "title": "Madonna and Child · the book",
+    "sort": 1583,
+    "date": "c. 1580–85",
+    "medium": "Oil on canvas",
+    "museum": "Indianapolis Museum of Art at Newfields",
+    "dimensions": "43.8 × 28.8 cm",
+    "note": "Detail. Dimensions of the canvas.",
+    "record": "https://artsandculture.google.com/asset/madonna-and-child/7QHAWVWKn1Tmvg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_%28Indianapolis%29%2C_Barbara_Longhi.jpg",
+    "license": "Public domain",
+    "credit": "Indianapolis Museum of Art via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Madonna_and_Child_%28Indianapolis%29%2C_Barbara_Longhi.jpg",
+    "size": [
+      664,
+      928
+    ],
+    "path": "plates/220_3.jpg",
+    "sha256": "4dbc4064176928a43a393358452e61ba432bc27cacd1d0e2c320086f0b4f1617",
+    "attribution": null
+  },
+  "221_1": {
+    "title": "Paolo Morigia",
+    "sort": 1594,
+    "date": "c. 1592–95",
+    "medium": "Oil on canvas",
+    "museum": "Pinacoteca Ambrosiana, Milan",
+    "dimensions": "88 × 79 cm",
+    "note": "The inscription above the sitter gives a disputed date of 1596.",
+    "record": "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/L0060-00029/#page=4",
+    "rights": "https://commons.wikimedia.org/wiki/File:Fede_Galizia_-_Portrait_of_Paolo_Morigia_-_WGA08429.jpg",
+    "license": "Public domain",
+    "credit": "Web Gallery of Art via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Fede_Galizia_-_Portrait_of_Paolo_Morigia_-_WGA08429.jpg",
+    "size": [
+      1000,
+      1104
+    ],
+    "path": "plates/221_1.jpg",
+    "sha256": "a660ce88887065b2214fb06f66f90d5d785604094abeb8c089d8e1f55cf5aee2",
+    "attribution": null
+  },
+  "221_2": {
+    "title": "Morigia · spectacles",
+    "sort": 1594,
+    "date": "c. 1592–95",
+    "medium": "Oil on canvas",
+    "museum": "Pinacoteca Ambrosiana, Milan",
+    "dimensions": "88 × 79 cm",
+    "note": "Detail. Dimensions of the canvas.",
+    "record": "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/L0060-00029/#page=4",
+    "rights": "https://commons.wikimedia.org/wiki/File:Fede_Galizia_-_Portrait_of_Paolo_Morigia_%28detail%29_-_WGA08430.jpg",
+    "license": "Public domain",
+    "credit": "Web Gallery of Art via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Fede_Galizia_-_Portrait_of_Paolo_Morigia_%28detail%29_-_WGA08430.jpg",
+    "size": [
+      951,
+      900
+    ],
+    "path": "plates/221_2.jpg",
+    "sha256": "428b2348b5f2e775d952c4d957bbb3da39a0d6a5f1767b1124f038e3c10ddc1a",
+    "attribution": null
+  },
+  "221_3": {
+    "title": "Morigia · the upper inscription",
+    "sort": 1594,
+    "date": "c. 1592–95",
+    "medium": "Oil on canvas",
+    "museum": "Pinacoteca Ambrosiana, Milan",
+    "dimensions": "88 × 79 cm",
+    "note": "Detail. Dimensions of the canvas.",
+    "record": "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/L0060-00029/#page=4",
+    "rights": "https://commons.wikimedia.org/wiki/File:Fede_Galizia_-_Portrait_of_Paolo_Morigia_-_WGA08429.jpg",
+    "license": "Public domain",
+    "credit": "Web Gallery of Art via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Fede_Galizia_-_Portrait_of_Paolo_Morigia_-_WGA08429.jpg",
+    "size": [
+      1000,
+      144
+    ],
+    "path": "plates/221_3.jpg",
+    "sha256": "4a4d85770b0989fa1276ab84053391752597fb619c83a108fbbb3e7c63db6600",
+    "attribution": null
+  },
+  "221_4": {
+    "title": "Judith with the Head of Holofernes",
+    "sort": 1596,
+    "date": "1596",
+    "medium": "Oil on canvas",
+    "museum": "The Ringling, Sarasota",
+    "dimensions": "121 × 94 cm",
+    "note": "The blade passes just under the jewelled bodice.",
+    "record": "https://www.treccani.it/enciclopedia/fede-galizia_%28Dizionario-Biografico%29/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Judith_with_the_head_of_Holofernes.jpg",
+    "license": "Public domain",
+    "credit": "Wikimedia contributors via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Judith_with_the_head_of_Holofernes.jpg",
+    "size": [
+      1110,
+      1400
+    ],
+    "path": "plates/221_4.jpg",
+    "sha256": "df3d71813dbaee20a9031fc235253919c9081e9663f1703475f1a72cd428d1b2",
+    "attribution": null
+  },
+  "221_5": {
+    "title": "Judith · the sword",
+    "sort": 1596,
+    "date": "1596",
+    "medium": "Oil on canvas",
+    "museum": "The Ringling, Sarasota",
+    "dimensions": "121 × 94 cm",
+    "note": "Detail. Dimensions of the canvas.",
+    "record": "https://www.treccani.it/enciclopedia/fede-galizia_%28Dizionario-Biografico%29/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Judith_with_the_head_of_Holofernes.jpg",
+    "license": "Public domain",
+    "credit": "Wikimedia contributors via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Judith_with_the_head_of_Holofernes.jpg",
+    "size": [
+      722,
+      238
+    ],
+    "path": "plates/221_5.jpg",
+    "sha256": "df50662c77e71e840c0924607b2231ceb26dea4eab01a96db091f8d813061fac",
+    "attribution": null
+  },
+  "222_1": {
+    "title": "Joseph fleeing from Potiphar's wife",
+    "sort": 1520,
+    "date": "ca. 1515–25",
+    "medium": "Engraving",
+    "museum": "The Met, New York · 41.8",
+    "dimensions": "8 1/8 x 9 1/2 in.  (20.7 x 24.1 cm)",
+    "note": "Compare the curtain with the shallow canopy in Bologna.",
+    "record": "https://www.metmuseum.org/art/collection/search/342525",
+    "rights": "https://www.metmuseum.org/art/collection/search/342525",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1941 · 41.8",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP852716.jpg",
+    "size": [
+      1700,
+      1450
+    ],
+    "path": "plates/222_1.jpg",
+    "sha256": "76eea87ff16f44fb54bed1a0df880f1f264b3417b684a774cb3c027b9e4b4a1b",
+    "attribution": "Marcantonio Raimondi after Raphael"
+  },
+  "222_2": {
+    "title": "The Betrothal of the Virgin, from \"The Life of the Virgin\" (copy)",
+    "sort": 1510,
+    "date": "early 16th century",
+    "medium": "Engraving",
+    "museum": "The Met, New York · 47.100.1255",
+    "dimensions": "Sheet: 11 7/16 × 8 1/8 in. (29 × 20.6 cm)",
+    "note": "Look for the monogram at the foot of the scene.",
+    "record": "https://www.metmuseum.org/art/collection/search/388833",
+    "rights": "https://www.metmuseum.org/art/collection/search/388833",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Harris Brisbane Dick Fund, 1947 · 47.100.1255",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP816155.jpg",
+    "size": [
+      1206,
+      1700
+    ],
+    "path": "plates/222_2.jpg",
+    "sha256": "fdc6063c244c6e8163aed5b104d700c461ee0159a1e81f614945615acea808f3",
+    "attribution": "Marcantonio Raimondi after Albrecht Dürer"
+  },
+  "222_3": {
+    "title": "The Nativity (copy)",
+    "sort": 1510,
+    "date": "n.d.",
+    "medium": "Engraving",
+    "museum": "The Met, New York · 17.37.239",
+    "dimensions": "sheet: about 5 x 4 in. (12.7 x 10.2 cm)",
+    "note": "A blank tablet hangs at lower right. Sorting year approximate.",
+    "record": "https://www.metmuseum.org/art/collection/search/387743",
+    "rights": "https://www.metmuseum.org/art/collection/search/387743",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Gift of Henry Walters, 1917 · 17.37.239",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP816620.jpg",
+    "size": [
+      1327,
+      1700
+    ],
+    "path": "plates/222_3.jpg",
+    "sha256": "c3279e299fd492c1c1e8602e00972861c639fff48a1d968bd251b23f516e0deb",
+    "attribution": "Marcantonio Raimondi after Albrecht Dürer"
+  },
+  "222_4": {
+    "title": "The Massacre of the Innocents",
+    "sort": 1513,
+    "date": "ca. 1512–13",
+    "medium": "Engraving",
+    "museum": "The Met, New York · 22.67.21",
+    "dimensions": "11 1/16 x 16 15/16 in.  (28.1 x 43.0 cm)",
+    "note": "Follow the line of the bridge.",
+    "record": "https://www.metmuseum.org/art/collection/search/342748",
+    "rights": "https://www.metmuseum.org/art/collection/search/342748",
+    "license": "CC0",
+    "credit": "The Metropolitan Museum of Art · Rogers Fund, 1922 · 22.67.21",
+    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP839588.jpg",
+    "size": [
+      1700,
+      1121
+    ],
+    "path": "plates/222_4.jpg",
+    "sha256": "647a068381d8ff456d08d11ccfdfb9f07cd143c83df1632102b8ecf054489797",
+    "attribution": "Marcantonio Raimondi after Raphael"
+  }
+}
