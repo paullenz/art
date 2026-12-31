@@ -1,6 +1,6 @@
 // Each question has a stable artwork key, a short reading and one further experiment.
 const Discover=(()=>{
-  const items=[
+  const original=[
     ['35_2','What would give the cheat away?', 'Follow the striped player’s arms. Which hand would you watch if you were the boy opposite?',
      [
        "There are three men at the table and only one of them can afford to look at his own cards. The boy on the left studies his hand so intently that the man behind him has been able to borrow the view.",
@@ -98,15 +98,24 @@ const Discover=(()=>{
      ],
      '43_7','See what happens when the action changes direction']
   ]
+  const themes=['Faces and portraits','Rooms and perspective','Landscapes and journeys','Gestures and drama','Buildings and sculpture','Prints, books and small objects','Crowds and everyday life','Faith and the body']
+  const originalThemes=[6,5,5,4,2,0,5,0,5,1,7,5]
+  const groups=themes.map((_,i)=>discoveryReadings.filter(row=>row[6]===i))
+  const items=[]
+  // Deal a mix of subjects, keeping each artwork’s permanent URL.
+  for(let i=0;i<Math.max(original.length,...groups.map(group=>group.length));i++){
+    if(original[i])items.push([...original[i],originalThemes[i]])
+    for(const group of groups)if(group[i])items.push(group[i])
+  }
   const ids=items.map(row=>row[0])
   let remaining=[],offset=0
   try{
-    const saved=JSON.parse(sessionStorage.getItem('looking.discover.v1'))
+    const saved=JSON.parse(sessionStorage.getItem('looking.discover.v2'))
     if(Array.isArray(saved?.remaining))remaining=ids.filter(id=>saved.remaining.includes(id))
     if(Number.isInteger(saved?.offset)&&saved.offset>=0)offset=saved.offset%ids.length
   }catch{}
   function save(){
-    try{sessionStorage.setItem('looking.discover.v1',JSON.stringify({remaining,offset}))}catch{}
+    try{sessionStorage.setItem('looking.discover.v2',JSON.stringify({remaining,offset}))}catch{}
   }
   function surprise(exclude){
     if(!remaining.length)remaining=ids.slice()
@@ -130,9 +139,22 @@ const Discover=(()=>{
       <small>A few minutes with a picture</small><h1>Discover something</h1>
       <div class="walkActions"><button class="solid" id="surprise">Surprise me →</button>
       ${link('walk/rooms/1','Three rooms in five minutes →')}${link('study','Short picture guides →')}</div>
-      <div class="discoverGrid">${list.slice(0,3).map(card).join('')}</div>
-      <h2>More to discover</h2><div class="discoverGrid">${list.slice(3).map(card).join('')}</div>
+      <label class="discoverFilter">Browse by theme
+        <select id="discoveryTheme"><option value="">All ${ids.length} discoveries</option>
+          ${themes.map((theme,i)=>`<option value="${i}">${theme} (${items.filter(row=>row[6]===i).length})</option>`).join('')}
+        </select>
+      </label>
+      <div class="discoverGrid"></div>
       </section>`
+    const filter=$('#discoveryTheme')
+    function refresh(){
+      const value=filter.value
+      history.replaceState({...history.state,discoveryTheme:value},'')
+      $('.discoverGrid').innerHTML=list.filter(row=>!value||String(row[6])===value).map(card).join('')
+    }
+    filter.value=history.state?.discoveryTheme||''
+    filter.onchange=refresh
+    refresh()
     $('#surprise').onclick=()=>surprise()
   }
   function render(key){
@@ -147,11 +169,11 @@ const Discover=(()=>{
       <div class="lookPair"><div><h1>${title}</h1><p>${prompt}</p></div>
       <figure><button type="button" class="enlargeLook" aria-label="Enlarge picture" onclick="show('${id}')">${img(id)}</button>
       <figcaption>${label(W[id])} · ${link(id,W[id].title)} · ${objectFiles[id]?.[0]||W[id].year}
-      ${id==='7_4'?'<br>'+reproductionCredit(id):''}</figcaption></figure>
+      ${W[id].credit.includes('|')?'<br>'+reproductionCredit(id):''}</figcaption></figure>
       <div class="discoveryText">${reading.map(text=>'<p>'+text+'</p>').join('')}
       ${id==='43_8'?'<div class="credit"><a href="https://www.clevelandart.org/art/1993.9">How the news reached Dürer · Cleveland Museum of Art ↗</a></div>':''}
       ${id==='194_1'?'<div class="credit"><a href="https://www.metmuseum.org/art/collection/search/470309">Inside the queen’s book · The Met ↗</a></div>':''}
-      <div class="walkActions">${link(next,why+' →')}${link(id,'Artwork, sources and notes →')}</div></div></div></section>`
+      <div class="walkActions">${id==='149_2'?link('149_1','Turn the miniature over →'):''}${link(next,why+' →')}${link(id,'Artwork, sources and notes →')}</div></div></div></section>`
     $('#surprise').onclick=()=>surprise(id)
   }
   const titleFor=key=>items.find(row=>'discover/'+row[0]===key)?.[1]

@@ -180,3 +180,7 @@ header .search svg{width:18px}
  .field:has(.cityGrid) .lead{font-size:19px;margin:10px 0}
  .comparePage .pair .detailWindow,.comparePage .pair img{height:29vh}
 }
+
+.discoverFilter{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:20px 0 26px;font:1rem/1.4 system-ui,sans-serif}
+.discoverFilter select{min-width:0;max-width:100%;text-overflow:ellipsis}
+@media(max-width:560px){.discoverFilter select{width:100%}}

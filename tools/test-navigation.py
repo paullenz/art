@@ -50,11 +50,22 @@ def exercise(browser,width):
     assert page.evaluate("document.activeElement===document.querySelector('#siteMenu summary')")
     click('discover','.ways')
     cards=page.locator('.discoverGrid a')
-    assert cards.count()==12
+    total=cards.count()
+    assert total>=100
+    urls=cards.evaluate_all('links=>links.map(a=>a.hash)')
+    assert len(set(urls))==total
+    themed=[]
+    theme=page.locator('#discoveryTheme')
+    for value in range(8):
+        theme.select_option(str(value))
+        assert cards.count()>=10
+        themed.extend(cards.evaluate_all('links=>links.map(a=>a.hash)'))
+    assert sorted(themed)==sorted(urls)
+    theme.select_option('')
     featured=cards.first.get_attribute('href')
-    assert page.locator('.discoverGrid a:visible').count()==12
+    assert page.locator('.discoverGrid a:visible').count()==total
     seen=set()
-    for i in range(12):
+    for i in range(total if width==390 else 12):
         page.locator('#surprise').click()
         page.wait_for_function('seen=>location.hash.startsWith("#discover/")&&!seen.includes(location.hash)',arg=list(seen))
         seen.add(page.evaluate('location.hash'))
@@ -62,6 +73,8 @@ def exercise(browser,width):
         paragraphs=page.locator('.discoveryText p')
         assert paragraphs.count()==4 and all(p.is_visible() for p in paragraphs.all())
         assert len(' '.join(paragraphs.all_text_contents()).split())>=110
+        for dest in page.locator('.discoveryText a[href^="#discover/"]').evaluate_all('links=>links.map(a=>a.hash)'):
+            assert dest in urls and dest!=page.evaluate('location.hash')
         page.locator('.enlargeLook').click()
         assert page.locator('dialog').is_visible()
         page.keyboard.press('Escape')
