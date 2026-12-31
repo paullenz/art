@@ -109,6 +109,52 @@ The ranges in thousands of new words are planning estimates across multiple sess
 | E09 | The social history of making | Compare wages, contracts, apprenticeships, women’s labour, materials and trade using dated documents and objects. | 25–40 |
 | E10 | Year One and Term 3 | Bridge the Week 24 thesis and separate final to independent object selection, source criticism and defended revision before draft Year Two. Test continuity of notes and marking. | 20–35 |
 
+## Independent learning and discovery · deferred · 31 December 2026
+
+**Sequence for both plans.** Finish the current catalogue additions through 1600, then complete the site-wide review and record its findings. Begin D1 only after both steps, on manual request. A batch check or artist balance review alone does not start this phase. E09t retains priority. Schedules and formal course production, including E10, remain paused. The future [foundation year and optional terms](FOUNDATION-YEAR.md) can reuse this material.
+
+**Reader goal.** Someone arriving with a question can find a satisfying answer, see the evidence in two pictures and try the idea on a third work without enrolling in a course.
+
+### D1 · Use the site review to select the pilot
+
+- Carry forward the review’s findings on search, dead ends, repetitive writing, image access and mobile use. Identify fixes that affect the pilot. Record the starting edition and a short list of journeys to repeat after the changes.
+- Count distinct curated pairs by unordered work IDs. Reconcile authored notes, existing studies, relationship text and missing explanations. The initial count of 331 authored notes is a snapshot. Keep free selection available without commissioning prose for every possible combination.
+- Choose ten pairs across dates, regions, media and levels of familiarity. Include Two interiors, a pair with existing extended teaching and a case where the best image is external. Select five questions that use those pairs and lead into different parts of the collection.
+
+### D2 · Write ten standalone comparisons
+
+Aim for **200–300 words** of varied continuous prose per curated pair. Establish why the works belong together, guide the eye to precise details in both, explain what the difference tells us and leave an open question the reader can investigate. Explain unfamiliar terms in context. Let the pictures determine the order and emphasis. Reserve extra length for an exceptional argument.
+
+For Two interiors, start by following the ceiling lines and finding the visitors in the convex mirror. Explain how each device locates the spectator. Ask where the reader would stand in a third interior. Keep the initial observation prompt visible and let the reader reveal the explanation when ready.
+
+Read all ten together for repeated language and arguments. Check each against its images, sources and individual artwork pages. Distinguish observation from inference, acknowledge plausible alternatives and link to existing longer studies. Test the prose with the works reversed.
+
+### D3 · Build five question-led journeys
+
+Pilot **Explore a question** from the homepage and search. Suggested starting questions are provisional.
+
+| Question | Starting material | What the reader can try |
+|---|---|---|
+| How does a painted room become believable? | Two interiors and the short walk on rooms | Locate the spectator in another interior. |
+| Why do some medieval figures look flat? | Two thrones and the Madonna walk | Separate signs of rank from signs of depth. |
+| What did oil paint make possible? | A documented comparison of surfaces and techniques | Identify a visible effect and explain what would require technical evidence. |
+| Who decided what went into a painting? | A documented commission and the patronage connections | Distinguish a recorded instruction from a guess about the patron. |
+| How much can we read into a mirror? | The mirror route and the Arnolfini Portrait | Test two interpretations against a reflected detail. |
+
+Offer a three-minute illustrated answer, a 15-minute walk through four or five works, a 45-minute comparison with historical context and an afternoon reading route. Reuse existing pages. Explain why each next stop matters and give each shorter visit a satisfying ending. Make timings indicative and check them during testing.
+
+### D4 · Connect the pilot to the rest of the site
+
+- Test six homepage choices covering Timeline, Explore a question, Artists and artworks, Compare, Gallery guides and Study. Keep search, ideas, connections, glossary help and notebook access easy to find. Preserve existing deep links.
+- Add a few specific onward questions to pilot artworks. From the Arnolfini Portrait, for example, follow the mirror to optics, the clothes to trade or the couple to disputed identity. Show the way back to the journey. Let readers resume locally and save observations in the notebook.
+- Separate curated comparisons from choosing any two works. Prioritise readable side-by-side viewing, a mobile toggle that retains the chosen detail, keyboard access, optional commentary and a useful next comparison. Test existing zoom and relative scale before extending them. Trial linked and independent zoom, annotated details and third-work exercises where useful. Indicate missing dimensions and provide accessible alternatives for external images.
+
+### D5 · Test before expanding
+
+Ask first-time readers on phone and desktop to start from the homepage, search or an artwork. Can they find an answer without knowing specialist vocabulary, point to evidence in both works, apply the idea to an unfamiliar picture and return to their route? Record where help was needed. Keep reader feedback separate from internal checks. Verify links, image permissions, saved notes, back navigation, keyboard controls and existing course routes.
+
+Review all ten pairs and five journeys together. Record changes, unresolved problems and a decision to revise or expand. If scaling up, prioritise one-line and missing explanations on heavily connected routes, then work through the remaining curated pairs in reviewed batches. Track distinct pairs improved, questions answered, broken routes and reader difficulties. Reassess the earlier ambition of 60 questions and 40 walks against actual use and gaps. Revisit routes as later centuries enter the catalogue.
+
 ## How to commission and release a group
 
 1. Check the breadth plan and rerun the artist audit. Separate absent names from passing references and profiles without guided works. Read the coverage register, current route, neighbouring chapters and actual week. Join on stable IDs and verify the title, object and current task. Identify what a reader still cannot do. Count views, objects, studies and lessons separately.
