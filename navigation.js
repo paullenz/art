@@ -276,6 +276,7 @@ const ReaderNav=(()=>{
       <h1>${article.name}</h1><p class="guideIntro">${article.intro}</p>
       ${pictures}
       <p class="guideConclusion">${article.conclusion}</p>
+      ${article.sources?`<aside class="credit guideSources">Museum notes · ${article.sources.map(([name,url])=>outside(url,name)).join(' · ')}</aside>`:''}
       <div class="guideLinks">${link('study','← All picture guides')}
         ${id==='glass'?link('mirrors/ideas','Further reading on mirrors →'):''}
       </div></section>`

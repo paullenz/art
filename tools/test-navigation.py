@@ -53,7 +53,7 @@ def exercise(browser,width):
     click('discover','.ways')
     cards=page.locator('.discoverGrid a')
     total=cards.count()
-    assert total>=100
+    assert total>=200
     urls=cards.evaluate_all('links=>links.map(a=>a.hash)')
     assert len(set(urls))==total
     themed=[]
@@ -178,6 +178,11 @@ def exercise(browser,width):
     assert not page.locator('#quiz').is_visible()
     page.locator('.quiz summary').click()
     assert page.locator('#quiz button:visible').count()==4
+    click('guide/babies','.guideMenu')
+    assert page.locator('.guideSources a').count()==4
+    assert 'bless' in page.locator('.pictureLesson').inner_text()
+    assert page.locator('.guidePicture figcaption a').evaluate_all('links=>links.map(a=>a.hash)')==['#0_1','#2_10','#1_2']
+    click('study','main')
     for guide in ('rooms','thrones','patrons','glass'):
         click('guide/'+guide,'.guideMenu')
         assert page.locator('.pictureLesson figure').count()==3

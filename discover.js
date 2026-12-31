@@ -65,7 +65,7 @@ const Discover=(()=>{
        "Cover the blue with a piece of paper. The man still turns to look at you. Has he moved any further away?"
      ],
      'compare/30_4/32_7','Meet another sitter who turns towards you'],
-    ['311_2','How many jobs make a printed page?', 'Start with the sheets at the front. How many pairs of hands can you find at work behind them?',
+    ['311_2','How does a roomful of people print a page?', 'Start with the sheets at the front. How many pairs of hands can you find at work behind them?',
      [
        "How much of this room would you have to employ to print a single word?",
        "Two people in the background work on opposite sides of a sloping case. In a workshop using movable type, each letter has to come from somewhere. A compositor picks out individual pieces of type and assembles a line. Think of the number of times the same hand has to go back for an e.",
@@ -81,7 +81,7 @@ const Discover=(()=>{
        "Jan van Eyck put a mirror on the far wall of a bedroom. Petrus Christus brings his right up to the counter. Which of the two would you find it easier to imagine seeing yourself in?"
      ],
      'compare/12_1/48_1','Compare two mirrors facing different worlds'],
-    ['20_5','Why leave flowers on the ground?', 'Follow the stems down. Which flowers have vessels, and which lie loose at the front?',
+    ['20_5','Which flowers could survive the washing up?', 'Follow the stems down. Which flowers have vessels, and which lie loose at the front?',
      [
        "There are two quite different answers here to the question of what happens to a flower stalk when you put it in water.",
        "On the left the stems go into a dark opening and that is the last we see of them. On the right you can follow a stalk down through the side of the glass. Try to decide exactly where you lose it. Does another stem cross it, or does a patch of light get in the way?",
@@ -100,7 +100,12 @@ const Discover=(()=>{
   ]
   const themes=['Faces and portraits','Rooms and perspective','Landscapes and journeys','Gestures and drama','Buildings and sculpture','Prints, books and small objects','Crowds and everyday life','Faith and the body']
   const originalThemes=[6,5,5,4,2,0,5,0,5,1,7,5]
-  const groups=themes.map((_,i)=>discoveryReadings.filter(row=>row[6]===i))
+  const groups=themes.map((_,i)=>{
+    const group=discoveryReadings.filter(row=>row[6]===i)
+    // Mix the two editions, so returning visitors see fresh choices straight away.
+    const earlier=group.slice(0,11), later=group.slice(11)
+    return later.flatMap((row,j)=>earlier[j]?[row,earlier[j]]:[row]).concat(earlier.slice(later.length))
+  })
   const items=[]
   // Deal a mix of subjects, keeping each artwork’s permanent URL.
   for(let i=0;i<Math.max(original.length,...groups.map(group=>group.length));i++){
@@ -110,12 +115,16 @@ const Discover=(()=>{
   const ids=items.map(row=>row[0])
   let remaining=[],offset=0
   try{
-    const saved=JSON.parse(sessionStorage.getItem('looking.discover.v2'))
+    const saved=JSON.parse(sessionStorage.getItem('looking.discover.v3'))
     if(Array.isArray(saved?.remaining))remaining=ids.filter(id=>saved.remaining.includes(id))
+    else {
+      const prior=JSON.parse(sessionStorage.getItem('looking.discover.v2'))
+      if(prior?.remaining?.length)remaining=ids.filter(id=>prior.remaining.includes(id)||discoveryReadings.slice(88).some(r=>r[0]===id))
+    }
     if(Number.isInteger(saved?.offset)&&saved.offset>=0)offset=saved.offset%ids.length
   }catch{}
   function save(){
-    try{sessionStorage.setItem('looking.discover.v2',JSON.stringify({remaining,offset}))}catch{}
+    try{sessionStorage.setItem('looking.discover.v3',JSON.stringify({remaining,offset}))}catch{}
   }
   function surprise(exclude){
     if(!remaining.length)remaining=ids.slice()
