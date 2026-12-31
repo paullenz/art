@@ -2663,6 +2663,138 @@
         "318_1",
         "318_2"
       ]
+    },
+    {
+      "id": "a319",
+      "name": "Ugolino di Nerio",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "319_1",
+        "319_2"
+      ]
+    },
+    {
+      "id": "a320",
+      "name": "Bernardo Daddi",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "320_1",
+        "320_2"
+      ]
+    },
+    {
+      "id": "a321",
+      "name": "Andrea di Cione · Orcagna",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "321_1",
+        "321_2"
+      ]
+    },
+    {
+      "id": "a322",
+      "name": "Nardo di Cione",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "322_1",
+        "322_2"
+      ]
+    },
+    {
+      "id": "a323",
+      "name": "Niccolò di Pietro Gerini",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "323_1",
+        "323_2"
+      ]
+    },
+    {
+      "id": "a324",
+      "name": "Agnolo Gaddi",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "324_1",
+        "324_2"
+      ]
+    },
+    {
+      "id": "a325",
+      "name": "Melchior Broederlam",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "325_1",
+        "325_2"
+      ]
+    },
+    {
+      "id": "a326",
+      "name": "Jean Malouel",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "326_1",
+        "326_2"
+      ]
+    },
+    {
+      "id": "a327",
+      "name": "Henri Bellechose",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "327_1",
+        "327_2"
+      ]
+    },
+    {
+      "id": "a328",
+      "name": "André Beauneveu",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "328_1",
+        "328_2"
+      ]
+    },
+    {
+      "id": "a329",
+      "name": "Jacquemart de Hesdin",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "329_1",
+        "329_2"
+      ]
+    },
+    {
+      "id": "a330",
+      "name": "Painter of the Wilton Diptych",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "330_1",
+        "330_2"
+      ]
     }
   ],
   "possible_mentions": {
@@ -3267,6 +3399,7 @@
       "a298",
       "a299",
       "a311",
+      "a319",
       "5_8",
       "10_7",
       "17_5",

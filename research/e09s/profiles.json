@@ -1,0 +1,757 @@
+{
+  "319": {
+    "name": "Ugolino di Nerio",
+    "aliases": "Ugolino da Siena",
+    "life": "documented 1317–27",
+    "city": "Siena and Florence",
+    "region": "Italy",
+    "year": 1325,
+    "topics": [
+      "t1",
+      "t3",
+      "t15"
+    ],
+    "relation": [
+      "Mothers and children",
+      "Follow the edge of each veil to the place where the child can reach it.",
+      "1_2",
+      "319_1"
+    ],
+    "events": [
+      [
+        "c.1315–20",
+        "Louvre dates its central panel."
+      ],
+      [
+        "1317",
+        "Documentary record begins."
+      ],
+      [
+        "1325",
+        "Recorded in Siena."
+      ],
+      [
+        "1327",
+        "Further Sienese record."
+      ],
+      [
+        "1986",
+        "Louvre acquires the Madonna."
+      ]
+    ],
+    "opening": [
+      "One brother painted, then another, then a third.",
+      "Their father Nerio painted too.",
+      "Among the family’s customers were the friars of two great Florentine churches."
+    ],
+    "refs": {
+      "y0_0": [
+        "Museo Thyssen · The painting family",
+        "https://www.museothyssen.org/en/collection/artists/nerio-ugolino-di"
+      ],
+      "z0_1": [
+        "National Gallery · A disputed chronology",
+        "https://www.nationalgallery.org.uk/artists/ugolino-di-nerio"
+      ],
+      "z0_2": [
+        "National Gallery · Deposition from Santa Croce",
+        "https://www.nationalgallery.org.uk/paintings/ugolino-di-nerio-the-deposition"
+      ],
+      "x0_0": [
+        "Louvre · The missing companions",
+        "https://collections.louvre.fr/en/ark%3A/53355/cl010061279"
+      ]
+    }
+  },
+  "320": {
+    "name": "Bernardo Daddi",
+    "aliases": "Bernardus de Florentia",
+    "life": "active by 1320, died probably 1348",
+    "city": "Florence",
+    "region": "Italy",
+    "year": 1335,
+    "topics": [
+      "t1",
+      "t5"
+    ],
+    "relation": [
+      "At the foot of the cross",
+      "Whose arms could take the weight of Christ?",
+      "314_1",
+      "320_2"
+    ],
+    "events": [
+      [
+        "1312–20",
+        "Guild registration."
+      ],
+      [
+        "1328",
+        "Dated Ognissanti triptych."
+      ],
+      [
+        "c.1335",
+        "Getty triptych."
+      ],
+      [
+        "1344",
+        "Polyptych for Santa Maria Novella."
+      ],
+      [
+        "1347",
+        "Madonna for Orsanmichele."
+      ]
+    ],
+    "opening": [
+      "The Virgin’s hand hangs over a marble parapet.",
+      "For centuries a later addition explained what she was reaching for.",
+      "The Getty’s conservators uncovered a more interesting possibility."
+    ],
+    "refs": {
+      "z1_1": [
+        "National Gallery of Art · Bernardo’s commissions",
+        "https://www.nga.gov/artists/1204-bernardo-daddi"
+      ],
+      "z1_0": [
+        "Uffizi · The 1328 inscription",
+        "https://www.uffizi.it/en/artworks/daddi-triptych-en"
+      ],
+      "x1_0": [
+        "Getty · Examination of the later child",
+        "https://www.getty.edu/art/collection/object/103QS4"
+      ],
+      "x2_3": [
+        "National Gallery of Art · The Crucifixion",
+        "https://www.nga.gov/artworks/46101-crucifixion"
+      ]
+    }
+  },
+  "321": {
+    "name": "Andrea di Cione · Orcagna",
+    "aliases": "Orcagna Andrea di Cione Arcangelo",
+    "life": "documented 1343–68",
+    "city": "Florence and Orvieto",
+    "region": "Italy",
+    "year": 1357,
+    "topics": [
+      "t0",
+      "t7",
+      "t12"
+    ],
+    "relation": [
+      "A book for Thomas",
+      "Compare a book already owned with one being handed over.",
+      "320_1",
+      "321_1"
+    ],
+    "events": [
+      [
+        "1343",
+        "Florentine guild register."
+      ],
+      [
+        "1357",
+        "Strozzi Altarpiece."
+      ],
+      [
+        "1359",
+        "Signed relief at Orsanmichele."
+      ],
+      [
+        "1368",
+        "Jacopo takes over the Saint Matthew."
+      ]
+    ],
+    "opening": [
+      "A sculptor who could build a shrine also knew when to leave out a column.",
+      "In a Florentine altarpiece two transactions take place across the space it would have occupied.",
+      "The recipients are Peter and Thomas Aquinas."
+    ],
+    "refs": {
+      "y2_1": [
+        "Treccani · Family and commissions",
+        "https://www.treccani.it/enciclopedia/andrea-di-cione-arcangelo-detto-l-orcagna/"
+      ],
+      "x3_5": [
+        "Web Gallery of Art · The Strozzi ensemble",
+        "https://www.wga.hu/html_m/n/nardo/strozzi/"
+      ],
+      "z3_4": [
+        "Santa Maria Novella archive · Thomas receives a book",
+        "https://archivio.smn.it/arte/ch06.htm"
+      ],
+      "v1_0": [
+        "Dizionario Biografico · The last painting",
+        "https://www.treccani.it/enciclopedia/andrea-di-cione-arcagnuolo-detto-l-orcagna_%28Dizionario-Biografico%29/"
+      ],
+      "v1_3": [
+        "National Gallery of Art · Jacopo inherits the shop",
+        "https://www.nga.gov/artists/5528-jacopo-di-cione"
+      ]
+    }
+  },
+  "322": {
+    "name": "Nardo di Cione",
+    "aliases": "Nardo Cione Strozzi di Mantova",
+    "life": "active c. 1340, died 1365–66",
+    "city": "Florence",
+    "region": "Italy",
+    "year": 1356,
+    "topics": [
+      "t0",
+      "t4",
+      "t7"
+    ],
+    "relation": [
+      "Two walls of one chapel",
+      "Count the people an arm’s length from Christ in each picture.",
+      "321_1",
+      "322_1"
+    ],
+    "events": [
+      [
+        "1346–48",
+        "Guild registration."
+      ],
+      [
+        "c.1354–57",
+        "Strozzi frescoes."
+      ],
+      [
+        "1363",
+        "Bigallo commission."
+      ],
+      [
+        "1365",
+        "Makes his will in May."
+      ]
+    ],
+    "opening": [
+      "A painter must fit the whole company of heaven onto a wall.",
+      "The people at the front can stand in comfort.",
+      "What happens to the people at the back?"
+    ],
+    "refs": {
+      "z3_0": [
+        "National Gallery of Art · Ghiberti and the documentary evidence",
+        "https://www.nga.gov/artists/1745-nardo-di-cione"
+      ],
+      "z3_4": [
+        "Santa Maria Novella · Chapel layout",
+        "https://archivio.smn.it/arte/ch06.htm"
+      ],
+      "v2_0": [
+        "Catalogo generale · Workshop drawing under Paradise",
+        "https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/0900285297"
+      ],
+      "v0_0": [
+        "Catalogo generale · The Crucifixion",
+        "https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/0900284918"
+      ]
+    }
+  },
+  "323": {
+    "name": "Niccolò di Pietro Gerini",
+    "aliases": "Niccolo Gerini",
+    "life": "documented 1368, died c. 1415–16",
+    "city": "Florence, Prato and Pisa",
+    "region": "Italy",
+    "year": 1397,
+    "topics": [
+      "t4",
+      "t6"
+    ],
+    "relation": [
+      "Painting a meeting room",
+      "Locate the level line that holds the wall together.",
+      "82_2",
+      "323_1"
+    ],
+    "events": [
+      [
+        "1368",
+        "Enrols in Florence."
+      ],
+      [
+        "1383",
+        "Works at Volterra."
+      ],
+      [
+        "1386",
+        "Bigallo in Florence."
+      ],
+      [
+        "1395–1400",
+        "Chapter house at Prato."
+      ],
+      [
+        "c.1405–10",
+        "Trinity in Rome."
+      ]
+    ],
+    "opening": [
+      "Who designed the painting credited to another man?",
+      "Gerini’s career takes us from an altarpiece in Florence to a meeting room in Prato.",
+      "A family in Rome shows us how to look up."
+    ],
+    "refs": {
+      "z4_0": [
+        "National Gallery · Collaborations and attribution",
+        "https://www.nationalgallery.org.uk/artists/niccolo-di-pietro-gerini"
+      ],
+      "z4_3": [
+        "Treccani · Volterra and Florence",
+        "https://www.treccani.it/enciclopedia/niccolo-di-pietro-gerini_%28Enciclopedia-dell%27-Arte-Medievale%29/"
+      ],
+      "z4_4": [
+        "National Gallery Technical Bulletin · The Baptism",
+        "https://www.nationalgallery.org.uk/media/16056/new-howard-billinge-tomlinson-peggie-gordon_2012.pdf#page=5"
+      ],
+      "x8_1": [
+        "San Francesco · The chapter house",
+        "https://www.sanfrancescoprato.it/il-capitolo-cappella-migliorati/"
+      ],
+      "g2_4": [
+        "Catalogo generale · Matthew’s martyrdom",
+        "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900037360A-11"
+      ],
+      "x4_0": [
+        "Musei Capitolini · Datini family",
+        "https://www.museicapitolini.org/en/opera/la-trinit%C3%A0-con-tre-membri-della-famiglia-datini"
+      ]
+    }
+  },
+  "324": {
+    "name": "Agnolo Gaddi",
+    "aliases": "Agnolo di Taddeo Gaddi",
+    "life": "c. 1350–1396",
+    "city": "Florence and Prato",
+    "region": "Italy",
+    "year": 1389,
+    "topics": [
+      "t4",
+      "t15"
+    ],
+    "relation": [
+      "Two generations at Santa Croce",
+      "Trace a route through the branches and across the choir.",
+      "82_2",
+      "324_1"
+    ],
+    "events": [
+      [
+        "1375",
+        "Dated Parma triptych."
+      ],
+      [
+        "1380",
+        "Alberti commission."
+      ],
+      [
+        "c.1388–90",
+        "Probable painting of the chancel."
+      ],
+      [
+        "1390s",
+        "Work in Prato."
+      ],
+      [
+        "1396",
+        "Death."
+      ]
+    ],
+    "opening": [
+      "A piece of timber has a life before and after the Crucifixion.",
+      "To see it through to the end a visitor must turn several times.",
+      "The story occupies two walls of Santa Croce."
+    ],
+    "refs": {
+      "z5_0": [
+        "National Gallery of Art · Cennino and his teacher",
+        "https://www.nga.gov/artists/1327-agnolo-gaddi"
+      ],
+      "z5_2": [
+        "Santa Croce · The Alberti commission",
+        "https://www.santacroceopera.it/en/places/basilica/chancel-chapel/"
+      ],
+      "g3_1": [
+        "Web Gallery of Art · Heraclius",
+        "https://www.wga.hu/html_m/g/gaddi/agnolo/croce/2north7.html"
+      ],
+      "z5_4": [
+        "Santa Croce · Restoration and scaffold visits",
+        "https://www.santacroceopera.it/en/restorations/chancel-chapel/"
+      ],
+      "y5_0": [
+        "National Gallery of Art · The Coronation",
+        "https://www.nga.gov/artworks/344-coronation-virgin-six-angels"
+      ]
+    }
+  },
+  "325": {
+    "name": "Melchior Broederlam",
+    "aliases": "Broederlam Ypres Champmol",
+    "life": "active late fourteenth and early fifteenth centuries",
+    "city": "Ypres and Dijon",
+    "region": "Northern Europe",
+    "year": 1397,
+    "topics": [
+      "t8",
+      "t15"
+    ],
+    "relation": [
+      "Room for a donkey",
+      "Which traveller is closest to leaving the picture?",
+      "1_10",
+      "325_2"
+    ],
+    "events": [
+      [
+        "1387",
+        "Valet de chambre."
+      ],
+      [
+        "1390",
+        "Duke orders two carved altarpieces."
+      ],
+      [
+        "1392",
+        "Sent to Ypres."
+      ],
+      [
+        "1399",
+        "Installation at Champmol."
+      ],
+      [
+        "1403",
+        "Blue shared with Malouel."
+      ]
+    ],
+    "opening": [
+      "Two painted doors conceal a crowd of gilded figures.",
+      "The same painter had a hand in both effects.",
+      "The journey between the workshops took the sculptures to Ypres."
+    ],
+    "refs": {
+      "h2_1": [
+        "Larousse · Ducal employment",
+        "https://www.larousse.fr/encyclopedie/peinture/Melchior_Broederlam/151306"
+      ],
+      "z6_2": [
+        "Dijon Musées · Commission and installation",
+        "https://musees.dijon.fr/artworks/retable-de-la-crucifixion/"
+      ],
+      "z6_0": [
+        "CODART · Open dimensions and carving",
+        "https://canon.codart.nl/artwork/the-dijon-altarpiece/"
+      ],
+      "h0_4": [
+        "Susie Nash · Burgundian accounts for painters’ materials",
+        "https://www.academia.edu/12328485/Pour_couleurs_et_autres_choses_pris_de_lui_The_Supply_Cost_Acquisition_and_Employment_of_Painters_Materials_at_the_Burgundian_Court_c_1375_1419_in_Trade_in_Artists_Materials_Markets_and_Commerce_in_Europe_to_1700_J_S_Nash_and_J_Cannon_eds_London_Archetype_Press_2010_pp_97_182"
+      ]
+    }
+  },
+  "326": {
+    "name": "Jean Malouel",
+    "aliases": "Johan Maelwael Jan Maelwael",
+    "life": "died 1415",
+    "city": "Nijmegen, Paris and Dijon",
+    "region": "Northern Europe",
+    "year": 1400,
+    "topics": [
+      "t8",
+      "t12"
+    ],
+    "relation": [
+      "A father’s hands",
+      "Does the Father touch his son or support the wood?",
+      "323_2",
+      "326_1"
+    ],
+    "events": [
+      [
+        "1396–97",
+        "Heraldry for Isabeau of Bavaria."
+      ],
+      [
+        "1397",
+        "Enters Philip’s service."
+      ],
+      [
+        "c.1402",
+        "Colour on the Well of Moses."
+      ],
+      [
+        "1404",
+        "Death of Philip the Bold."
+      ],
+      [
+        "1415",
+        "Bellechose succeeds him."
+      ]
+    ],
+    "opening": [
+      "The duke’s arms survive on the reverse.",
+      "On the front a father struggles with the weight of a son.",
+      "How much does one side tell us about the maker of the other?"
+    ],
+    "refs": {
+      "y7_2": [
+        "Flemish Primitives · Family and court records",
+        "https://vlaamseprimitieven.vkc.corecrew.be/en/biography/jan-maelwael/"
+      ],
+      "z7_0": [
+        "Louvre · Philip’s arms and the Pietà",
+        "https://collections.louvre.fr/en/ark%3A/53355/cl010059173"
+      ],
+      "h0_4": [
+        "Susie Nash · Materials shared between painters",
+        "https://www.academia.edu/12328485/Pour_couleurs_et_autres_choses_pris_de_lui_The_Supply_Cost_Acquisition_and_Employment_of_Painters_Materials_at_the_Burgundian_Court_c_1375_1419_in_Trade_in_Artists_Materials_Markets_and_Commerce_in_Europe_to_1700_J_S_Nash_and_J_Cannon_eds_London_Archetype_Press_2010_pp_97_182"
+      ],
+      "h1_0": [
+        "Smarthistory · Colour at Champmol",
+        "https://smarthistory.org/claus-sluter-the-well-of-moses"
+      ],
+      "x5_1": [
+        "Louvre · Former attribution of the Vic panel",
+        "https://collections.louvre.fr/ark%3A/53355/cl010067652"
+      ]
+    }
+  },
+  "327": {
+    "name": "Henri Bellechose",
+    "aliases": "Henri de Bellechose Saint Denis",
+    "life": "documented 1415–40",
+    "city": "Brabant and Dijon",
+    "region": "Northern Europe",
+    "year": 1416,
+    "topics": [
+      "t8",
+      "t15"
+    ],
+    "relation": [
+      "Christ in the centre",
+      "Compare the span of the arms above the people on the ground.",
+      "322_2",
+      "327_1"
+    ],
+    "events": [
+      [
+        "1415",
+        "Appointed to John the Fearless."
+      ],
+      [
+        "1416",
+        "Materials for Saint Denis."
+      ],
+      [
+        "1849",
+        "Sold under an Italian name."
+      ],
+      [
+        "1852",
+        "Transferred to canvas."
+      ],
+      [
+        "1863",
+        "Given to the Louvre."
+      ]
+    ],
+    "opening": [
+      "A grocer supplied four pounds of white lead.",
+      "An executioner raises an axe.",
+      "The problem of connecting these two observations begins with a single verb in an account."
+    ],
+    "refs": {
+      "h0_4": [
+        "Susie Nash · Lestot’s account in May 1416",
+        "https://www.academia.edu/12328485/Pour_couleurs_et_autres_choses_pris_de_lui_The_Supply_Cost_Acquisition_and_Employment_of_Painters_Materials_at_the_Burgundian_Court_c_1375_1419_in_Trade_in_Artists_Materials_Markets_and_Commerce_in_Europe_to_1700_J_S_Nash_and_J_Cannon_eds_London_Archetype_Press_2010_pp_97_182"
+      ],
+      "y8_0": [
+        "Larousse · The Burgundian appointment",
+        "https://www.larousse.fr/encyclopedie/peinture/Henri_Bellechose/151069"
+      ],
+      "z8_0": [
+        "Louvre · Dimensions, transfer and provenance",
+        "https://collections.louvre.fr/ark%3A/53355/cl010063178"
+      ]
+    }
+  },
+  "328": {
+    "name": "André Beauneveu",
+    "aliases": "Andre Beauneveu Valenciennes",
+    "life": "active from the 1360s, died c. 1402",
+    "city": "Valenciennes, Kortrijk and Bourges",
+    "region": "Northern Europe",
+    "year": 1386,
+    "topics": [
+      "t8",
+      "t12"
+    ],
+    "relation": [
+      "Carving a fragile projection",
+      "Find the places where the attribute is attached to the figure.",
+      "6_11",
+      "328_1"
+    ],
+    "events": [
+      [
+        "1364",
+        "Charles V employs Beauneveu."
+      ],
+      [
+        "1370–74",
+        "Louis provides a chapel at Kortrijk."
+      ],
+      [
+        "1384",
+        "Death of the count."
+      ],
+      [
+        "1386",
+        "In service at Bourges."
+      ]
+    ],
+    "opening": [
+      "A king can inspect his own tomb.",
+      "A count changes his mind about his burial.",
+      "A sculptor finds room for twenty-four seated figures in a book."
+    ],
+    "refs": {
+      "y9_3": [
+        "Web Gallery of Art · Royal tombs",
+        "https://www.wga.hu/bio/b/beauneve/biograph.html"
+      ],
+      "u0_4": [
+        "KIK-IRPA · Catherine and her colour",
+        "https://www.kikirpa.be/fr/nouvelles/la-sainte-catherine-d-alexandrie-de-courtrai-en-albatre-va-t-elle-reveler-des-couleurs"
+      ],
+      "u0_2": [
+        "Kortrijk · Louis and the chapel",
+        "https://www.visitkortrijk.be/nl/media/10548/download?inline=#page=12"
+      ],
+      "y9_1": [
+        "French Ministry of Culture · Jean de Berry’s Psalter",
+        "https://www.culture.gouv.fr/Media/medias-creation-rapide/dossier_de_presse_ein_chantilly.pdf#page=29"
+      ]
+    }
+  },
+  "329": {
+    "name": "Jacquemart de Hesdin",
+    "aliases": "Jacquemart de Odin",
+    "life": "documented 1384–1413",
+    "city": "Bourges and Poitiers",
+    "region": "Northern Europe",
+    "year": 1405,
+    "topics": [
+      "t8",
+      "t15"
+    ],
+    "relation": [
+      "A crowd within a crowd",
+      "Find the highest pair of eyes watching the action.",
+      "83_2",
+      "329_2"
+    ],
+    "events": [
+      [
+        "1384",
+        "Recorded in ducal accounts."
+      ],
+      [
+        "1398",
+        "Accusation at Poitiers."
+      ],
+      [
+        "1402",
+        "Inventory names Jacquemart."
+      ],
+      [
+        "1409",
+        "Grandes Heures completed."
+      ],
+      [
+        "1413",
+        "Further inventory."
+      ]
+    ],
+    "opening": [
+      "A collection of models goes missing in Poitiers.",
+      "A book of drawings in New York suggests why anyone might want such a thing.",
+      "The names in the accusation lead back to the same employer."
+    ],
+    "refs": {
+      "y10_0": [
+        "IRHT Initiale · Inventories and the Poitiers accusation",
+        "https://initiale.irht.cnrs.fr/en/intervenant/1935"
+      ],
+      "jz1_0": [
+        "Morgan Library · Boxwood sketchbook and attribution",
+        "https://www.themorgan.org/sites/default/files/pdf/press/DrawingsLabels.pdf#page=20"
+      ],
+      "y9_1": [
+        "French Ministry of Culture · Collaboration on the Psalter",
+        "https://www.culture.gouv.fr/Media/medias-creation-rapide/dossier_de_presse_ein_chantilly.pdf#page=29"
+      ],
+      "z10_0": [
+        "Louvre · A leaf on canvas",
+        "https://collections.louvre.fr/ark%3A/53355/cl010065576"
+      ]
+    }
+  },
+  "330": {
+    "name": "Painter of the Wilton Diptych",
+    "aliases": "Wilton Diptych Master Richard II",
+    "life": "active late fourteenth century",
+    "city": "England or France",
+    "region": "Northern Europe",
+    "year": 1397,
+    "topics": [
+      "t8",
+      "t6"
+    ],
+    "relation": [
+      "Royal introductions",
+      "Which person has the authority to bring a petitioner forward?",
+      "321_1",
+      "330_1"
+    ],
+    "events": [
+      [
+        "1377",
+        "Richard II becomes king."
+      ],
+      [
+        "1396",
+        "Marriage to Isabelle."
+      ],
+      [
+        "1398–99",
+        "Jewel inventory."
+      ],
+      [
+        "1399",
+        "Deposition of Richard."
+      ]
+    ],
+    "opening": [
+      "A company of angels wears the badge of an English king.",
+      "The king’s own likeness presents a puzzle about his age.",
+      "Close the little painting to meet his white hart."
+    ],
+    "refs": {
+      "z11_0": [
+        "National Gallery · Catalogue and royal jewels",
+        "https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/the-wilton-diptych"
+      ],
+      "z11_1": [
+        "National Gallery · Use, saints and the king’s age",
+        "https://www.nationalgallery.org.uk/paintings/english-or-french-the-wilton-diptych?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "u3_4": [
+        "Smarthistory · Island in the orb",
+        "https://smarthistory.org/the-wilton-diptych/"
+      ]
+    }
+  }
+}

@@ -16,7 +16,7 @@
     "sections": 11,
     "inline_pairs": 2,
     "timeline_events": 6,
-    "connections": 6,
+    "connections": 8,
     "id": "a1"
   },
   {
@@ -66,7 +66,7 @@
     "sections": 11,
     "inline_pairs": 2,
     "timeline_events": 6,
-    "connections": 4,
+    "connections": 5,
     "id": "a6"
   },
   {
@@ -636,7 +636,7 @@
     "sections": 14,
     "inline_pairs": 2,
     "timeline_events": 2,
-    "connections": 2,
+    "connections": 4,
     "id": "a82"
   },
   {
@@ -646,7 +646,7 @@
     "sections": 10,
     "inline_pairs": 2,
     "timeline_events": 3,
-    "connections": 2,
+    "connections": 3,
     "id": "a83"
   },
   {
@@ -2476,7 +2476,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a314"
   },
   {
@@ -2518,5 +2518,125 @@
     "timeline_events": 5,
     "connections": 2,
     "id": "a318"
+  },
+  {
+    "name": "Ugolino di Nerio",
+    "reading_words": 1245,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a319"
+  },
+  {
+    "name": "Bernardo Daddi",
+    "reading_words": 1220,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a320"
+  },
+  {
+    "name": "Andrea di Cione · Orcagna",
+    "reading_words": 1230,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a321"
+  },
+  {
+    "name": "Nardo di Cione",
+    "reading_words": 1205,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a322"
+  },
+  {
+    "name": "Niccolò di Pietro Gerini",
+    "reading_words": 1236,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a323"
+  },
+  {
+    "name": "Agnolo Gaddi",
+    "reading_words": 1239,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a324"
+  },
+  {
+    "name": "Melchior Broederlam",
+    "reading_words": 1214,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a325"
+  },
+  {
+    "name": "Jean Malouel",
+    "reading_words": 1209,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a326"
+  },
+  {
+    "name": "Henri Bellechose",
+    "reading_words": 1214,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a327"
+  },
+  {
+    "name": "André Beauneveu",
+    "reading_words": 1213,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a328"
+  },
+  {
+    "name": "Jacquemart de Hesdin",
+    "reading_words": 1210,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a329"
+  },
+  {
+    "name": "Painter of the Wilton Diptych",
+    "reading_words": 1201,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a330"
   }
 ]
