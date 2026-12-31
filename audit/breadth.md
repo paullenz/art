@@ -10,6 +10,12 @@ Use the larger manual session to research several people together. Give a new ar
 
 **New artists take precedence over additional guided studies.** Start with well-supported artists absent from the teaching, followed by makers mentioned in passing who lack a profile. Choose another such artist if capacity remains. A strong, sourced profile with object records, attribution and rights decisions, search, chronology and links is a complete addition. Do not require a guided reading. Use existing artists and teaching as links where helpful. Preserve earlier work, the deliberate Bruegel exception and essential corrections. Measure progress first by new substantive artist profiles and the new geographical, technical or historical ground they cover.
 
+## Depth of a new profile
+
+Aim for 1,200–1,500 words of main essay prose per artist. Give readers a sense of the life, training, livelihood, patrons and development of the work. Let the evidence decide which of these can sustain a discussion. Show how a particular painting, print or object supports the account and where another interpretation is possible.
+
+Use the individual figures in the depth register, excluding headings, introductions, captions, comparisons and source links. Read shorter profiles before publication. Where the evidence is genuinely limited, explain the limit and keep the essay concise. If time is the constraint, reduce the number of artists in the group. Preserve longer treatments where the subject warrants them.
+
 ## Three different starting points
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.

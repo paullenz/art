@@ -32,6 +32,10 @@
       [
         "1559",
         "Pairs Lady Dacre with her son."
+      ],
+      [
+        "1569",
+        "Elizabeth I and the Three Goddesses."
       ]
     ],
     "opening": [
@@ -47,13 +51,25 @@
       "a0_0": [
         "Making Art in Tudor Britain · technical study of four paintings",
         "https://www.npg.org.uk/collections/research/programmes/making-art-in-tudor-britain/workshops/workshop-3-abstract-3"
+      ],
+      "b0_3": [
+        "National Portrait Gallery · Eworth in the returns of London aliens",
+        "https://www.npg.org.uk/collections/research/programmes/making-art-in-tudor-britain/extended-abstracts-and-videos/exploring-the-london-stranger-painters"
+      ],
+      "x6_4": [
+        "National Portrait Gallery · Mary Neville’s campaign",
+        "https://www.npg.org.uk/collections/search/person/mp05217/mary-neville-lady-dacre"
+      ],
+      "y0_0": [
+        "Royal Collection · Elizabeth I and the Three Goddesses, RCIN 403446",
+        "https://www.rct.uk/collection/exhibitions/treasures-from-the-royal-collection-mythology-and-regency/the-queens-gallery/elizabeth-i-and-the-three-goddesses"
       ]
     }
   },
   "290": {
     "name": "John Bettes the Elder",
     "aliases": "John Betts Bettes senior",
-    "life": "active by 1531–dead by 1570",
+    "life": "documented from 1527, dead by 1570",
     "city": "London",
     "region": "Northern Europe",
     "year": 1545,
@@ -68,6 +84,10 @@
       "290_1"
     ],
     "events": [
+      [
+        "1527",
+        "Named among painters working to Holbein’s designs at Greenwich."
+      ],
       [
         "1531–33",
         "Decorative work for Henry VIII."
@@ -157,6 +177,14 @@
       "c0_2": [
         "Anne Knollys · discussion of the portrait identification",
         "https://tudorhistory.org/pdf/knollys_portrait.pdf#page=3"
+      ],
+      "x4_1": [
+        "Government Art Collection · apprenticeship and appointments",
+        "https://artcollection.dcms.gov.uk/person/peake-robert/"
+      ],
+      "b2_0": [
+        "Metropolitan Museum of Art · Prince Henry and Sir John Harington, 1603",
+        "https://www.metmuseum.org/art/collection/search/437262"
       ]
     }
   },
@@ -212,6 +240,10 @@
       "e1_0": [
         "National Galleries of Scotland · the family migration",
         "https://www.nationalgalleries.org/art-and-artists/artists/marcus-gheeraerts-younger"
+      ],
+      "z2_5": [
+        "Metropolitan Museum of Art · designs and the Antwerp print trade",
+        "https://www.metmuseum.org/art/collection/search/370639"
       ]
     }
   },
@@ -263,6 +295,10 @@
       "b4_0": [
         "National Portrait Gallery · Ditchley and Sir Henry Lee",
         "https://www.npg.org.uk/collections/search/portrait/mw02079/Queen-Elizabeth-I-The-Ditchley-portrait"
+      ],
+      "b4_2": [
+        "Government Art Collection · Sir Henry Lee and later competition",
+        "https://artcollection.dcms.gov.uk/person/gheeraerts-marcus-the-younger/"
       ]
     }
   },
@@ -297,6 +333,10 @@
         "Date of the Dublin Essex."
       ],
       [
+        "1597",
+        "Last known payment for a portrait of Elizabeth."
+      ],
+      [
         "1602",
         "Publishes Honor Military and Civill."
       ]
@@ -318,6 +358,10 @@
       "b5_0": [
         "National Portrait Gallery · Sir William Segar",
         "https://www.npg.org.uk/collections/search/person/mp56968/sir-william-segar?role=sit"
+      ],
+      "z1_0": [
+        "Ferens · changing identifications of the sitter",
+        "https://www.mylearning.org/stories/the-painted-lady--tudor-portraits-at-the-ferens/who-is-the-painted-lady--the-changing-identity-of-the-segar-sitter"
       ]
     }
   },
@@ -357,7 +401,7 @@
       ]
     ],
     "opening": [
-      "Two of Philip II’s daughters share a wreath that either of them could easily carry alone.",
+      "A wreath hangs between the daughters of Philip II, just beyond the reach of the younger girl.",
       "Their painter had learnt his trade between Portugal and the Low Countries.",
       "His duties eventually included deciding where other people’s pictures should hang."
     ],
@@ -373,6 +417,10 @@
       "file295": [
         "Image documentation · dimensions of Saint Sebastian",
         "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_entre_San_Bernardo_y_San_Francisco_%28Museo_del_Prado%29.jpg"
+      ],
+      "a0_1": [
+        "Web Gallery of Art · Isabel Clara Eugenia, 1577",
+        "https://www.wga.hu/html_m/s/sanchez/coello/claraeug.html"
       ]
     }
   },
@@ -394,6 +442,14 @@
       "296_1"
     ],
     "events": [
+      [
+        "1587",
+        "Marries Francisca de Huertos."
+      ],
+      [
+        "1590",
+        "Commissioned to paint thirteen kings for the archive at Simancas."
+      ],
       [
         "1592–94",
         "Portraits of the prince for Vienna."
@@ -475,6 +531,22 @@
       "prj": [
         "Museo del Prado · Juan de Juanes",
         "https://www.museodelprado.es/coleccion/artista/juanes-juan-de/54316d5a-3170-46bf-9469-aae30c9fbedd"
+      ],
+      "x1_1": [
+        "San Nicolás, Valencia · the family workshop",
+        "https://www.sannicolasvalencia.com/coleccion/"
+      ],
+      "a1_2": [
+        "Mercedes Gómez-Ferrer · new documents on the San Esteban altarpiece",
+        "https://boletin.museodelprado.es/index.php/bmp/es/article/download/1421/1421/1421#page=1"
+      ],
+      "ret_0": [
+        "Mercedes Gómez-Ferrer · the case for Onofre Falcó",
+        "https://revistes.uab.cat/locus/article/download/v11-gomez/221-pdf-es/791#page=12"
+      ],
+      "sale_2": [
+        "Juan Luis González García · the paintings in the royal collection",
+        "https://boletin.museodelprado.es/index.php/bmp/es/article/download/1430/1430/1430#page=2"
       ]
     }
   },
@@ -507,6 +579,10 @@
       [
         "1561",
         "Immaculate Conception for the cathedral."
+      ],
+      [
+        "1564",
+        "Pietà for Santa María la Blanca in Seville."
       ],
       [
         "1567",
@@ -552,6 +628,10 @@
     ],
     "events": [
       [
+        "1544 and 1550",
+        "Attends meetings of the congregation of Saint Luke in Rome."
+      ],
+      [
         "1557",
         "In Valladolid after working in Italy."
       ],
@@ -585,6 +665,22 @@
       "a10_4": [
         "Dialnet · Becerra and Italian influence at Astorga",
         "https://dialnet.unirioja.es/servlet/articulo?codigo=152851"
+      ],
+      "x2_0": [
+        "Instituto de Estudios Giennenses · Astorga contract and payments",
+        "https://www.dipujaen.es/publicacionesieg/high.raw?attachment=0001617344.pdf&id=0001617344&name=00000001.original.pdf#page=195"
+      ],
+      "x2_4": [
+        "Instituto de Estudios Giennenses · Becerra’s arrival and the model",
+        "https://www.dipujaen.es/publicacionesieg/high.raw?attachment=0001617344.pdf&id=0001617344&name=00000001.original.pdf#page=26"
+      ],
+      "x2_1": [
+        "Ceán Bermúdez project · contributors to the Astorga altarpiece",
+        "https://ceanbermudez.es/wiki/Retablo_mayor_de_la_catedral_de_Astorga_-_Becerra%2C_Gaspar"
+      ],
+      "a3_1": [
+        "Gonzalo Redín Michaus · Becerra in Rome, especially p. 139",
+        "https://doi.org/10.3989/aearte.2002.v75.i298.344"
       ]
     }
   },
@@ -621,6 +717,10 @@
       [
         "1579",
         "Dies in Toledo with the commission incomplete."
+      ],
+      [
+        "1580",
+        "His brother Diego delivers the remaining pictures to El Escorial."
       ]
     ],
     "opening": [
@@ -636,6 +736,22 @@
       "e3_0": [
         "Patrimonio Nacional · works, payments and contracts",
         "https://www.patrimonionacional.es/microsites/navarrete/obras.htm"
+      ],
+      "a2_2": [
+        "Correos · biographical tradition and La Estrella",
+        "https://www.correos.es/es/es/particulares/filatelia/productos-filatelicos/sellos/espana/2023/navarrete"
+      ],
+      "a2_5": [
+        "Boletín del Museo del Prado · the signature and the legacy of Pliny",
+        "https://boletin.museodelprado.es/index.php/bmp/es/article/view/1673"
+      ],
+      "x3_1": [
+        "Instituto Andaluz del Patrimonio Histórico · woven supports, note 9",
+        "https://www.iaph.es/revistaph/index.php/revistaph/article/download/685/685#page=11"
+      ],
+      "c10_0": [
+        "Fundación Universitaria Española · Baptism, locations and provenance",
+        "https://ficonofue.fuesp.com/ficha/2965"
       ]
     }
   }

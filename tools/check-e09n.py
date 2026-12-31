@@ -52,6 +52,13 @@ with sync_playwright() as pw:
             go('a'+str(n))
             assert page.locator('.passage h2').count()>=6,n
             assert page.locator('.bibliog').count()
+            assert page.evaluate("""n=>{
+                const chapter=library.chapters["a"+n]
+                const urls=new Set([...document.querySelectorAll(".bibliog a")].map(a=>a.href))
+                return chapter.refs.every(k=>urls.has(new URL(library.sources[k][1]).href))
+                  && chapter.lines.filter(x=>x.startsWith("^")).every(x=>chapter.refs.includes(x.slice(1)))
+                  && chapter.lines.filter(x=>!/^([!#^%~])/.test(x)).every(x=>document.querySelector("main").innerText.includes(x.slice(0,35)))
+            }""",n),n
             assert page.evaluate('n=>A[n].ev.length>=4 && A[n].keys.length>=1 && library.chapters["a"+n].refs.length>=3',n)
             assert page.evaluate('n=>library.chapters["a"+n].lines.filter(x=>x.startsWith("~")).length>=2',n)
             assert page.evaluate('n=>tiesFor("a"+n).length>0',n)
