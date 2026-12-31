@@ -60,6 +60,12 @@ Twelve Italian profiles add 11,380 reading words and 47 illustrated views. The 1
 
 Twelve profiles from the Low Countries add 11,040 reading words and 44 illustrated views. The 1250–1600 catalogue now contains 222 profiles, 795 views and 602,992 reading words. Each new profile has six sections, four dated entries, at least two illustrated comparisons and at least three views.
 
+## Editorial review · 31 December 2026
+
+Revised 104 paragraphs in the 60 most recent profiles and 32 introductions that also appear on the timeline. The 60 essays retain all 965 prose paragraphs, with 58,037 words after editing. The [depth register](audit/artist-depth.json) now counts 394,425 words in the main essays of 222 period profiles, including the earlier François Clouet amendment. The broader reading total above records the earlier release and includes other material.
+
+For future groups, read the first sentence on its own as it appears on the timeline, then read the introduction and the first illustrated section together. Check that the second gives the reader something new. Run `node tools/check-comparisons.cjs --all` to spot repeated openings and shared passages. Review the wording in context before editing. Ordinary phrases, names and necessary qualifications can recur.
+
 **Next manual work · E09n–o.** Investigate two groups of six missing profiles in Britain and Iberia using the [breadth plan](audit/breadth.md). Give each artist a substantial account of their career, a dated context, close looking at specific works, a useful comparison and sources with limits made clear. Check each profile individually. Shorten the group if necessary to preserve depth. Run `python tools/artist-depth.py --write` alongside the coverage checks. Review the 19 single-view profiles for useful additional objects as opportunities arise. Keep [coverage](audit/coverage.jsonl), the [artist register](audit/artist-coverage.json), the [earlier access exceptions](audit/p10-exceptions.md) and Arezzo chronology intact. No resumption of scheduled runs or formal course production. Treat later course tasks below as deferred.
 
 ## Order of work
