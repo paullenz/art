@@ -21,10 +21,10 @@ const objectFiles={
  '8_8':['1401–02','Gilded bronze','Museo Nazionale del Bargello, Florence','Ghiberti’s surviving competition entry. The quatrefoil outline was a condition shared with Brunelleschi. Compare the space left between the angel and Abraham.','jury'],
  '8_5':['1425–52','Gilded bronze · design for the east doors','Original doors in the Museo dell’Opera del Duomo, Florence','The Abraham panel belongs to Ghiberti’s later Gates of Paradise. Several episodes share the square field. Replicas occupy the Baptistery doorway.','gates']
 }
-function recordFor(id){
+function recordFor(id,compact=false){
  if(!objectFiles[id])return ''
  const [date,material,place,note,...refs]=objectFiles[id]
- return `<details class="objectFile"><summary>Object record · ${date}</summary><p><strong>${material}</strong><br>${place}</p><p>${note}</p>${typeof BrugesPilot==='undefined'?'':BrugesPilot.reading(id)}${refs.map(key=>{
+ return `<details class="objectFile"><summary>Object record${compact?'':' · '+date}</summary><p><strong>${material}</strong><br>${place}</p><p>${note}</p>${typeof BrugesPilot==='undefined'?'':BrugesPilot.reading(id)}${refs.map(key=>{
  const [title,url]=Array.isArray(key)?key:foundations.sources[key]
  return outside(url,title)
  }).join('<br>')}</details>`
