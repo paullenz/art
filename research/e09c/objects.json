@@ -1,0 +1,422 @@
+{
+  "223_1": {
+    "title": "Madonna del Bordone",
+    "sort": 1261,
+    "date": "1261 · faces repainted",
+    "medium": "Tempera and varnish on silvered panel",
+    "museum": "Santa Maria dei Servi, Siena",
+    "dimensions": "225 × 125 cm per WGA",
+    "note": "The Zeri record gives a height of 220 cm. Later paint covers the two faces.",
+    "record": "https://www.wga.hu/html/c/coppo/madonna.html",
+    "rights": "https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo%2C_madonna_del_bordone%2C_siena%2C_chiesa_dei_servi%2C_1261_tavola%2C.jpg",
+    "license": "Public domain",
+    "credit": "Wikimedia Commons contributors via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Coppo_di_marcovaldo%2C_madonna_del_bordone%2C_siena%2C_chiesa_dei_servi%2C_1261_tavola%2C.jpg",
+    "size": [
+      931,
+      1700
+    ],
+    "path": "plates/223_1.jpg",
+    "sha256": "1dddfaa4df8a8613e164cca9e02f91f1e5ea1e7662e726954c743e85348f53ee",
+    "attribution": null
+  },
+  "223_2": {
+    "title": "Madonna del Bordone · the two faces",
+    "sort": 1261,
+    "date": "1261 · faces repainted",
+    "medium": "Tempera and varnish on silvered panel",
+    "museum": "Santa Maria dei Servi, Siena",
+    "dimensions": "225 × 125 cm per WGA",
+    "note": "Detail. Dimensions of the panel.",
+    "record": "https://www.wga.hu/html/c/coppo/madonna.html",
+    "rights": "https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo%2C_madonna_del_bordone%2C_siena%2C_chiesa_dei_servi%2C_1261_tavola%2C.jpg",
+    "license": "Public domain",
+    "credit": "Wikimedia Commons contributors via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Coppo_di_marcovaldo%2C_madonna_del_bordone%2C_siena%2C_chiesa_dei_servi%2C_1261_tavola%2C.jpg",
+    "size": [
+      714,
+      639
+    ],
+    "path": "plates/223_2.jpg",
+    "sha256": "2600e933f4e8178f1fc3d291757eb3f3422161105599c08aa95d1f905cf10175",
+    "attribution": null
+  },
+  "223_3": {
+    "title": "Madonna and Child with two angels, Orvieto",
+    "sort": 1268,
+    "date": "after 1265 · later repainting",
+    "medium": "Tempera and varnish on panel with gold and silver",
+    "museum": "From Santa Maria dei Servi, Orvieto",
+    "dimensions": "238 × 135 cm",
+    "note": "The faces were repainted in the eighteenth century.",
+    "record": "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_%28Enciclopedia-dell%27-Arte-Medievale%29/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo%2C_madonna_col_bambino_di_orvieto%2C_museo_dell%27opera_del_duomo%2C_1270_circa%2C_135x238cm.jpg",
+    "license": "Public domain",
+    "credit": "Wikimedia Commons contributors via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Coppo_di_marcovaldo%2C_madonna_col_bambino_di_orvieto%2C_museo_dell%27opera_del_duomo%2C_1270_circa%2C_135x238cm.jpg",
+    "size": [
+      1043,
+      1700
+    ],
+    "path": "plates/223_3.jpg",
+    "sha256": "f27d51e0ca4afb28f290253db269567a8c070bf81117afa775616600fedc3a63",
+    "attribution": "Attributed to Coppo di Marcovaldo"
+  },
+  "224_1": {
+    "title": "Maestà from San Domenico",
+    "sort": 1280,
+    "date": "late 13th century · inscription reads 1221",
+    "medium": "Tempera on panel",
+    "museum": "From San Domenico, Siena",
+    "dimensions": "283 × 194 cm · main panel",
+    "note": "The triangular gable is shown above the main panel.",
+    "record": "https://provincedesienne.com/2020/04/17/guido-da-siena-maesta/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Madonna71.jpg",
+    "license": "Public domain",
+    "credit": "Web Gallery of Art via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Madonna71.jpg",
+    "size": [
+      750,
+      1378
+    ],
+    "path": "plates/224_1.jpg",
+    "sha256": "58327b1460c72716a21eb49b37948710c843e3e330b3972b1ff87b2053582cec",
+    "attribution": null
+  },
+  "224_2": {
+    "title": "Maestà · throne and inscription",
+    "sort": 1280,
+    "date": "late 13th century · inscription reads 1221",
+    "medium": "Tempera on panel",
+    "museum": "From San Domenico, Siena",
+    "dimensions": "283 × 194 cm · main panel",
+    "note": "Detail. Dimensions of the main panel.",
+    "record": "https://provincedesienne.com/2020/04/17/guido-da-siena-maesta/",
+    "rights": "https://commons.wikimedia.org/wiki/File:Madonna71.jpg",
+    "license": "Public domain",
+    "credit": "Web Gallery of Art via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Madonna71.jpg",
+    "size": [
+      750,
+      395
+    ],
+    "path": "plates/224_2.jpg",
+    "sha256": "6585067c9b2b528e48bcfb0cc998d43b7ec98376ab5a2da9d44858ba1b41bab4",
+    "attribution": null
+  },
+  "224_3": {
+    "title": "Annunciation",
+    "sort": 1280,
+    "date": "late 13th century",
+    "medium": "Tempera on panel",
+    "museum": "Princeton University Art Museum",
+    "dimensions": "35.1 × 48.8 cm",
+    "note": "Measurements exclude the modern frame.",
+    "record": "https://artmuseum.princeton.edu/art/collections/objects/18583",
+    "rights": "https://commons.wikimedia.org/wiki/File:Guido_da_Siena_-_Annunciation_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "credit": "Princeton University Art Museum via Google Cultural Institute via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Guido_da_Siena_-_Annunciation_-_Google_Art_Project.jpg",
+    "size": [
+      1700,
+      1216
+    ],
+    "path": "plates/224_3.jpg",
+    "sha256": "5cca15faee4b79249856cb72e42c4e2cfd011707fb3c8e64e3c6821f1d4917bc",
+    "attribution": null
+  },
+  "225_1": {
+    "title": "St Michael’s Chapel · central wall",
+    "sort": 1346,
+    "date": "c. 1346",
+    "medium": "Fresco and painting on dry plaster",
+    "museum": "St Michael’s Chapel, Monestir de Pedralbes, Barcelona",
+    "dimensions": "Wall dimensions unconfirmed",
+    "note": "The Crucifixion is directly above the Virgin in glory.",
+    "record": "https://www.monestirpedralbes.barcelona/en/monastery/lespai/st-michaels-chapel",
+    "rights": "https://commons.wikimedia.org/wiki/File:CelaStMiquel_centre_3626.jpg",
+    "license": "Public domain",
+    "credit": "Amadalvarez via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/CelaStMiquel_centre_3626.jpg",
+    "size": [
+      874,
+      800
+    ],
+    "path": "plates/225_1.jpg",
+    "sha256": "4e9dd3d27b81da3d1e1897b2701b90cb28ae253ce66c2223ee7f02a3c94476e7",
+    "attribution": "Ferrer Bassa and workshop"
+  },
+  "225_2": {
+    "title": "Coronation of the Virgin",
+    "sort": 1346,
+    "date": "c. 1346",
+    "medium": "Fresco and painting on dry plaster",
+    "museum": "St Michael’s Chapel, Monestir de Pedralbes, Barcelona",
+    "dimensions": "Wall dimensions unconfirmed",
+    "note": "From the right wall of the chapel.",
+    "record": "https://www.monestirpedralbes.barcelona/en/monastery/lespai/st-michaels-chapel",
+    "rights": "https://commons.wikimedia.org/wiki/File:FerrerBassa-Coronacio-6460.jpg",
+    "license": "Public domain",
+    "credit": "Amadalvarez via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/FerrerBassa-Coronacio-6460.jpg",
+    "size": [
+      464,
+      800
+    ],
+    "path": "plates/225_2.jpg",
+    "sha256": "5c3e8b6898ed949dbd8d5734e389ce80f0b37accbcc3a2e4ce11813f0a50ab5e",
+    "attribution": "Ferrer Bassa and workshop"
+  },
+  "225_3": {
+    "title": "Flight into Egypt · Hours of Maria of Navarre",
+    "sort": 1342,
+    "date": "c. 1340–42",
+    "medium": "Manuscript illumination",
+    "museum": "Biblioteca Nazionale Marciana, Venice · Lat. I 104 (12640)",
+    "dimensions": "17 × 11.3 cm · leaf",
+    "note": "Attribution applies to the volume.",
+    "record": "https://biblioteca.ucm.es/ghi/libro-de-horas-de-la-reina-maria-de-navarra",
+    "rights": "https://commons.wikimedia.org/wiki/File:Ferrer_Bassa_Llibre_Hores_Maria_Navarra_3056.JPG",
+    "license": "Public domain",
+    "credit": "Amadalvarez via L’Art espagnol, Flammarion via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ferrer_Bassa_Llibre_Hores_Maria_Navarra_3056.JPG",
+    "size": [
+      1330,
+      1700
+    ],
+    "path": "plates/225_3.jpg",
+    "sha256": "aa7bfb8911285d994d843d59e656045d2fd82376144ba8d302b299cbb99afe0f",
+    "attribution": "Bassa workshop and the Master of Baltimore · individual hand uncertain"
+  },
+  "226_1": {
+    "title": "Altarpiece of Saint Mark and Saint Anianus",
+    "sort": 1346,
+    "date": "1346",
+    "medium": "Paint and gold leaf on wood",
+    "museum": "La Seu, Manresa",
+    "dimensions": "224 × 247 × 10 cm",
+    "note": "Commissioned for the Barcelona shoemakers.",
+    "record": "https://ficonofue.fuesp.com/ficha/97445",
+    "rights": "https://commons.wikimedia.org/wiki/File:Retaule_de_sant_Marc_i_sant_Ania.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Amadalvarez via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Retaule_de_sant_Marc_i_sant_Ania.jpg",
+    "size": [
+      1163,
+      988
+    ],
+    "path": "plates/226_1.jpg",
+    "sha256": "304b7a0b6d1c162e8acb330d0a20d258ed3cdb0117a85bde6d5d81b63427f05e",
+    "attribution": null
+  },
+  "226_2": {
+    "title": "Saint Mark · the shoemaker",
+    "sort": 1346,
+    "date": "1346",
+    "medium": "Paint and gold leaf on wood",
+    "museum": "La Seu, Manresa",
+    "dimensions": "224 × 247 × 10 cm",
+    "note": "Left wing detail. Dimensions of the retable.",
+    "record": "https://ficonofue.fuesp.com/ficha/97445",
+    "rights": "https://commons.wikimedia.org/wiki/File:Retaule_de_sant_Marc_i_sant_Ania.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Amadalvarez via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Retaule_de_sant_Marc_i_sant_Ania.jpg",
+    "size": [
+      405,
+      326
+    ],
+    "path": "plates/226_2.jpg",
+    "sha256": "7ff313ffd9aa5e1dafd781c472ea5c043985b650c68e01180a2237fd84a123a3",
+    "attribution": null
+  },
+  "226_3": {
+    "title": "Saint James · central panel from Jonqueres",
+    "sort": 1347,
+    "date": "1347",
+    "medium": "Mixed media on wood",
+    "museum": "Museu Diocesà de Barcelona · 30",
+    "dimensions": "246 × 103.5 cm",
+    "note": "The Spanish government inventory credits both father and son.",
+    "record": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4767",
+    "rights": "https://commons.wikimedia.org/wiki/File:Ferrer-Arnau_Bassa_stJaume_4225.jpg",
+    "license": "Public domain",
+    "credit": "Amadalvarez via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ferrer-Arnau_Bassa_stJaume_4225.jpg",
+    "size": [
+      520,
+      1200
+    ],
+    "path": "plates/226_3.jpg",
+    "sha256": "dd741d60ac8b3dc8bc0d2b1d752b7797b674103f396d31ff3263f6c2febef269",
+    "attribution": "Ferrer and Arnau Bassa"
+  },
+  "227_1": {
+    "title": "Descent into Hell",
+    "sort": 1381,
+    "date": "c. 1381",
+    "medium": "Tempera on wood",
+    "museum": "Museo de Zaragoza",
+    "dimensions": "116 × 115 cm per image record",
+    "note": "A compartment of the Resurrection altarpiece from Zaragoza.",
+    "record": "https://artsandculture.google.com/asset/mAGrRACkeqdD5Q",
+    "rights": "https://commons.wikimedia.org/wiki/File:Jaume_Serra_limbo.jpg",
+    "license": "Public domain",
+    "credit": "Museo de Zaragoza via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Jaume_Serra_limbo.jpg/1280px-Jaume_Serra_limbo.jpg",
+    "size": [
+      1280,
+      1355
+    ],
+    "path": "plates/227_1.jpg",
+    "sha256": "0ca9a70cb1e9d6e72e51ba9125dd81eeac4c21574f2107175e5389193053cf7b",
+    "attribution": null
+  },
+  "227_2": {
+    "title": "Descent into Hell · the rescue",
+    "sort": 1381,
+    "date": "c. 1381",
+    "medium": "Tempera on wood",
+    "museum": "Museo de Zaragoza",
+    "dimensions": "116 × 115 cm per image record",
+    "note": "Detail. Dimensions of the compartment.",
+    "record": "https://artsandculture.google.com/asset/mAGrRACkeqdD5Q",
+    "rights": "https://commons.wikimedia.org/wiki/File:Jaume_Serra_limbo.jpg",
+    "license": "Public domain",
+    "credit": "Museo de Zaragoza via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Jaume_Serra_limbo.jpg/1280px-Jaume_Serra_limbo.jpg",
+    "size": [
+      765,
+      765
+    ],
+    "path": "plates/227_2.jpg",
+    "sha256": "9077735fe465d347c23c5893c5ce9d80761fe066b05626c538163618739638e3",
+    "attribution": null
+  },
+  "227_3": {
+    "title": "The Virgin of Tobed",
+    "sort": 1375,
+    "date": "c. 1375 · disputed",
+    "medium": "Tempera on wood",
+    "museum": "Museo Nacional del Prado, Madrid",
+    "dimensions": "161.4 × 117.8 cm",
+    "note": "The proposed date and attribution follow Borrás.",
+    "record": "https://ifc.dpz.es/recursos/publicaciones/34/03/15borras.pdf#page=1",
+    "rights": "https://commons.wikimedia.org/wiki/File:Virgen_de_Tobed.jpg",
+    "license": "Public domain",
+    "credit": "Museo Nacional del Prado via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Virgen_de_Tobed.jpg/1280px-Virgen_de_Tobed.jpg",
+    "size": [
+      1270,
+      1700
+    ],
+    "path": "plates/227_3.jpg",
+    "sha256": "34ebec2f7e574b62f3db447f8887f4cbe1fad293b4996b9ea137f21b030c22f3",
+    "attribution": "Attributed to Jaume Serra · workshop participation debated"
+  },
+  "227_4": {
+    "title": "Tobed · the kneeling family",
+    "sort": 1375,
+    "date": "c. 1375 · disputed",
+    "medium": "Tempera on wood",
+    "museum": "Museo Nacional del Prado, Madrid",
+    "dimensions": "161.4 × 117.8 cm",
+    "note": "Detail. Dimensions of the panel.",
+    "record": "https://ifc.dpz.es/recursos/publicaciones/34/03/15borras.pdf#page=1",
+    "rights": "https://commons.wikimedia.org/wiki/File:Virgen_de_Tobed.jpg",
+    "license": "Public domain",
+    "credit": "Museo Nacional del Prado via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Virgen_de_Tobed.jpg/1280px-Virgen_de_Tobed.jpg",
+    "size": [
+      1280,
+      681
+    ],
+    "path": "plates/227_4.jpg",
+    "sha256": "5f6658bcf8209c202b8ca3723e2919cb09b88569262643856b4491192e14e840",
+    "attribution": "Attributed to Jaume Serra"
+  },
+  "228_1": {
+    "title": "Virgin of the Angels",
+    "sort": 1385,
+    "date": "1380s",
+    "medium": "Tempera, gold and silver on wood",
+    "museum": "Museu Nacional d’Art de Catalunya, Barcelona · 003950-000",
+    "dimensions": "195.8 × 131 × 11 cm",
+    "note": "Central panel of a retable from Tortosa cathedral.",
+    "record": "https://www.museunacional.cat/en/colleccio/virgin-angels/pere-serra/003950-000",
+    "rights": "https://commons.wikimedia.org/wiki/File:Pere_Serra-Retaule_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels-_Catedral_de_Tortosa_-_MNAC.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Joan (Carlets) via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pere_Serra-Retaule_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels-_Catedral_de_Tortosa_-_MNAC.jpg",
+    "size": [
+      952,
+      1604
+    ],
+    "path": "plates/228_1.jpg",
+    "sha256": "44ef11e389c4950f2f25fa8e3b286a5d556bd35e4d904afa34e85f7685f3c281",
+    "attribution": null
+  },
+  "228_2": {
+    "title": "Virgin of the Angels · the musicians",
+    "sort": 1385,
+    "date": "1380s",
+    "medium": "Tempera, gold and silver on wood",
+    "museum": "Museu Nacional d’Art de Catalunya, Barcelona · 003950-000",
+    "dimensions": "195.8 × 131 × 11 cm",
+    "note": "Detail. Dimensions of the central panel.",
+    "record": "https://www.museunacional.cat/en/colleccio/virgin-angels/pere-serra/003950-000",
+    "rights": "https://commons.wikimedia.org/wiki/File:Pere_Serra-Retaule_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels-_Catedral_de_Tortosa_-_MNAC.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Joan (Carlets) via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pere_Serra-Retaule_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels-_Catedral_de_Tortosa_-_MNAC.jpg",
+    "size": [
+      448,
+      1060
+    ],
+    "path": "plates/228_2.jpg",
+    "sha256": "8edca725b969ea3dbeaac18b7531944e9f33151de1f362265abdcc1fde30be05",
+    "attribution": null
+  },
+  "228_3": {
+    "title": "Altarpiece of the Holy Spirit",
+    "sort": 1394,
+    "date": "1393–94 · later addition below",
+    "medium": "Painted and gilded wood",
+    "museum": "La Seu, Manresa",
+    "dimensions": "Overall dimensions unconfirmed",
+    "note": "Photographic assembly. The Entombment below is by Lluís Borrassà.",
+    "record": "https://seudemanresa.cat/conferencia-sobre-el-retaule-del-sant-esperit-de-la-seu/",
+    "rights": "https://commons.wikimedia.org/wiki/File:PereSerra-Retaule_del_Sant_Esperit-collage.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Josep Renalias (Lohen11) · composite via Wikimedia Commons",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/PereSerra-Retaule_del_Sant_Esperit-collage.jpg",
+    "size": [
+      1474,
+      1700
+    ],
+    "path": "plates/228_3.jpg",
+    "sha256": "ed269d1f250357baa6c1e1d72a037d45cde0cc15fe4b1fb24b13efb823642310",
+    "attribution": "Pere Serra and workshop · later panel by Lluís Borrassà"
+  },
+  "228_4": {
+    "title": "Holy Spirit · Pentecost",
+    "sort": 1394,
+    "date": "1393–94 · later addition below",
+    "medium": "Painted and gilded wood",
+    "museum": "La Seu, Manresa",
+    "dimensions": "Overall dimensions unconfirmed",
+    "note": "Detail of the composite image.",
+    "record": "https://seudemanresa.cat/conferencia-sobre-el-retaule-del-sant-esperit-de-la-seu/",
+    "rights": "https://commons.wikimedia.org/wiki/File:PereSerra-Retaule_del_Sant_Esperit-collage.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Josep Renalias (Lohen11) · composite via Wikimedia Commons · detail cropped",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/PereSerra-Retaule_del_Sant_Esperit-collage.jpg",
+    "size": [
+      675,
+      1120
+    ],
+    "path": "plates/228_4.jpg",
+    "sha256": "33a9971118ce0ff567630982f8fd93ddaf1a71af1b69074469a6af097958099c",
+    "attribution": "Pere Serra and workshop"
+  }
+}
