@@ -64,6 +64,7 @@ function shortMatches(q){
  if(!phrase||region!=='All regions'||!['Everything','Ideas'].includes(category))return []
  const rows=Object.entries(paths).map(([key,[name,id]])=>['subject/'+key,name,'Subject',id])
  if(category==='Everything'){
+   for(const [k,[title]] of Object.entries(pairReadings))rows.push(['compare/'+k,title,'Comparison',k.split('/')[0]])
    for(const [id,title] of Discover.items)rows.push(['discover/'+id,title,'Discovery',id])
    for(const [id,g] of Object.entries(ReaderNav.articles))rows.push(['guide/'+id,g.name,'Picture guide',g.pictures[0][0]])
  }
@@ -132,14 +133,6 @@ const pairReadings={
  'Both painters have managed to get two more people into an already crowded picture. What I like about the shop is that the world outside seems quite prepared to carry on without us. At the back of the bedroom there is the awkward possibility that we are standing in somebody’s way.',
  'guide/glass']
 }
-function comparisonReading(ids){
- const reading=pairReadings[ids.join('/')]||pairReadings[ids.slice().reverse().join('/')]
- if(!reading)return
- const [title,...body]=reading,destination=body.pop()
- const name=entry(destination)?.title||ReaderNav.articles[destination.slice(6)].name
- $('.comparePage').insertAdjacentHTML('beforeend',`<article class="pairReading"><h2>${title}</h2>${body.map(s=>'<p>'+s+'</p>').join('')}${link(destination,name+' →')}</article>`)
-}
-
 // Offer an easy first encounter with a long essay, keeping the full text and sources intact.
 const openings={
  t10:'A painter in Florence could find ancient Rome in the folds of a stone tunic. The more interesting difficulty was how to get the figure inside those folds to move.',

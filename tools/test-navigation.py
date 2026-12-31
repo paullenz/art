@@ -42,6 +42,37 @@ def exercise(browser,width):
     assert page.locator('.ways a').count()==6
     assert page.locator('.ways a').evaluate_all('a=>a.slice(0,2).map(x=>x.hash)')==['#discover','#study']
     assert page.locator('#siteMenu a[href="#study"]').count()==1
+    assert not page.locator('a[href="#about"]').count()
+    assert page.locator('.hero small').inner_text().lower()=='western european art · 1250–1600'
+    assert page.evaluate("all.every(o=>o.year<=1600)&&publishedArtists.every(a=>a.keys.every(k=>inPeriod(W[k])))")
+    if width==390:
+        for old in ['about','a71','35_1','t50','course/y2w01','compare/35_1/35_2']:
+            page.evaluate('key=>location.hash=key',old)
+            page.wait_for_url(base+'#home')
+            check()
+        go('compare')
+        assert page.locator('.pairModes button').first.get_attribute('aria-pressed')=='true'
+        page.locator('.pairBrowser input').fill('Dürer')
+        assert page.locator('.comparisonCard').count()>=2
+        page.locator('.comparisonCard').first.click()
+        page.locator('.pairReading').wait_for()
+        page.locator('.layoutToggle').click()
+        assert page.locator('.stacked').count()
+        page.go_back()
+        assert page.locator('.pairBrowser input').input_value()=='Dürer'
+        page.locator('.pairModes button').nth(1).click()
+        assert page.locator('.comparisonCard').count()
+        page.locator('.pairModes button').nth(2).click()
+        page.fill('#pickWork','Vermeer')
+        assert not page.locator('.options button').count()
+        page.fill('#pickWork','Arnolfini')
+        page.locator('.options button').first.click()
+        page.fill('#pickWork','Cardsharps')
+        page.locator('.options button').first.click()
+        page.locator('.makePair').click()
+        page.wait_for_url(base+'#compare/12_1/35_2')
+        check()
+        home()
     toggle=page.locator('#siteMenu summary')
     assert not page.locator('#siteMenu nav').is_visible()
     toggle.focus()
@@ -159,9 +190,10 @@ def exercise(browser,width):
     click('compare/35_2/359_1','main')
     assert page.locator('.pairQuestion').inner_text()
     assert not page.locator('.pair select').first.is_visible()
-    page.locator('.otherPairs summary').click()
-    assert page.locator('.pair select').first.is_visible()
-    page.locator('.pair select').first.select_option('12_1')
+    page.locator('.changePair').click()
+    page.locator('#pickWork').fill('Arnolfini')
+    page.locator('.options button').filter(has_text='The Arnolfini Portrait').first.click()
+    page.locator('.makePair').click()
     page.wait_for_url(base+'#compare/12_1/359_1')
     go('a343')
     assert not page.locator('main a[href="#veneto"]').count()

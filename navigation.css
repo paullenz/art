@@ -221,3 +221,59 @@ header .search svg{width:18px}
 .essayStart{margin:1rem 0 2rem;padding:0 0 1.25rem;border-bottom:1px solid var(--line)}
 .essayStart a,.essayStart button{font:16px/1.5 system-ui}
 .essayStart button{display:block;margin-bottom:.65rem}
+.comparePage{max-width:1500px;margin:auto;padding-bottom:5rem}
+.comparePage [hidden]{display:none!important}
+.comparePage .pairBack,.continuePair>a:last-child{display:inline-block;font:15px system-ui;color:var(--red);margin:0 0 1rem}
+.comparePage .pairQuestion{font:17px/1.45 system-ui;color:#605747}
+.pairModes,.pairActions{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
+.comparePage button,.comparePage input[type=search]{font:15px/1.3 system-ui;min-height:44px;white-space:normal;overflow-wrap:anywhere}
+.pairModes button[aria-pressed=true],.picked button[aria-pressed=true]{background:var(--red);color:white}
+.pairBrowser input,.workPicker input{width:100%;max-width:620px}
+.comparisonCards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:2rem}
+.comparisonCard{display:block;min-width:0;overflow-wrap:anywhere}
+.comparisonCard>div,.picked,.pictureNotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.comparisonCard img{width:100%;height:clamp(130px,15vw,210px);object-fit:contain;background:#ede8db}
+.comparisonCard small,.picked small,.options small{display:block;margin:.55rem 0 .25rem;font:600 12px/1.45 system-ui;letter-spacing:.07em}
+.comparisonCard h2{font-size:clamp(23px,2vw,30px);line-height:1.15;margin:0}
+.morePairs,.makePair{margin:1rem 0}
+.workPicker,.pairReading,.pairSources,.continuePair{width:100%;max-width:680px;margin:1.6rem auto}
+.picked button{min-width:0;text-align:left;padding:.6rem}
+.picked button[aria-pressed=true] small{color:inherit}
+.pickerLabel{display:block;margin:1rem 0 .4rem}
+.workPicker input{max-width:none}
+.workPicker .options{max-height:41vh;overflow:auto}
+.options button{display:flex;align-items:center;gap:1rem;width:100%;padding:.55rem;text-align:left;border:0;border-bottom:1px solid var(--line);min-width:0}
+.options button span{min-width:0}
+.options img,.options button>small{flex:none;width:65px;height:63px;object-fit:contain}
+.makePair:disabled{opacity:.55;cursor:default}
+.comparePage .pair{margin:.5rem 0 1rem;scroll-margin-top:85px}
+.comparePage .pair figure{margin:0}
+.comparePage .pair .detailWindow{overscroll-behavior:auto}
+.pair.stacked{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+.comparePage .stacked .detailWindow,.comparePage .stacked img{height:65vh}
+.comparePage .pair .detailWindow img{height:100%}
+.pairSources,.continuePair{border-top:1px solid var(--line);padding-top:1rem;overflow-wrap:anywhere}
+.pairSources summary{font:16px system-ui;color:var(--red);cursor:pointer}
+.pairSources h3{font-size:20px}
+.continuePair .comparisonCard{margin:1rem 0}
+.enlargeHint{font:14px system-ui;text-transform:none;color:#605747;letter-spacing:0}
+@media(max-width:700px){
+ .pairModes{gap:5px}
+ .pairModes button,.pairActions button{padding:8px;font-size:14px;flex:1}
+ .comparePage .pairQuestion{font-size:15px}
+ .pictureNotes{grid-template-columns:minmax(0,1fr)}
+ .comparePage .pair:not(.stacked) .detailWindow{height:clamp(150px,56vw,300px)}
+ .comparePage .stacked .detailWindow{height:min(62vh,108vw)}
+ .comparePage .pair figcaption{font-size:13px}
+ .comparePage .returnPicture{min-height:44px;background:var(--red);color:#fff}
+ .comparePage input[type=search]{font-size:16px}
+}
+.welcome .hero small{display:block;font:650 clamp(11px,1.05vw,14px)/1.35 system-ui;letter-spacing:.09em;color:#ffe6b2;text-shadow:0 1px 4px #000}
+.welcome .hero p{text-wrap:pretty;text-shadow:0 1px 4px #000}
+footer>span{white-space:nowrap}
+.comparePage .stacked .detailWindow{height:auto;aspect-ratio:var(--aspect);max-height:68vh;width:100%}
+@media(max-width:700px){
+ .comparePage .pair.landscapes:not(.stacked) .detailWindow{height:clamp(110px,36vw,245px)}
+ .welcome .hero{background-image:linear-gradient(90deg,#12120def 3%,#16140ebe 52%,#15140e42),url(17_12.webp)}
+ .welcome .hero small{font-size:clamp(10px,2.95vw,12px)}
+}

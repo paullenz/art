@@ -221,7 +221,7 @@ const ReaderNav=(()=>{
       else if(a.hash==='#search')$('#query')?.focus()
       else scrollTo(0,0)
     }
-    if(a.closest('.guideCard,.discoverGrid'))history.replaceState({...history.state,readingList:{hash:location.hash,target:a.hash,y:scrollY}},'')
+    if(a.closest('.guideCard,.discoverGrid,.comparisonCard'))history.replaceState({...history.state,readingList:{hash:location.hash,target:a.hash,y:scrollY}},'')
     if($('#subjectMatches')){
       const indexView={page:route,query,category,region,open:$('.directory').open,filters:$('.filters').open,y:scrollY,target:a.hash}
       history.replaceState({...history.state,indexView},'')
@@ -338,7 +338,7 @@ const ReaderNav=(()=>{
       focus.tabIndex=-1
       focus.focus({preventScroll:true})
     }
-    if(['ideas','gallery','artists','search','notebook','guide','discover','study'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
+    if(['compare','ideas','gallery','artists','search','notebook','guide','discover','study'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
   }
   function guides(){
     const entries=Object.entries(articles)
