@@ -136,7 +136,7 @@
     "sections": 12,
     "inline_pairs": 1,
     "timeline_events": 7,
-    "connections": 5,
+    "connections": 6,
     "id": "a13"
   },
   {
@@ -196,7 +196,7 @@
     "sections": 11,
     "inline_pairs": 1,
     "timeline_events": 7,
-    "connections": 4,
+    "connections": 6,
     "id": "a19"
   },
   {
@@ -216,7 +216,7 @@
     "sections": 11,
     "inline_pairs": 1,
     "timeline_events": 6,
-    "connections": 5,
+    "connections": 6,
     "id": "a21"
   },
   {
@@ -356,7 +356,7 @@
     "sections": 25,
     "inline_pairs": 7,
     "timeline_events": 10,
-    "connections": 16,
+    "connections": 17,
     "id": "a42"
   },
   {
@@ -376,7 +376,7 @@
     "sections": 11,
     "inline_pairs": 2,
     "timeline_events": 10,
-    "connections": 8,
+    "connections": 9,
     "id": "a44"
   },
   {
@@ -396,7 +396,7 @@
     "sections": 12,
     "inline_pairs": 1,
     "timeline_events": 4,
-    "connections": 2,
+    "connections": 3,
     "id": "a47"
   },
   {
@@ -426,7 +426,7 @@
     "sections": 16,
     "inline_pairs": 1,
     "timeline_events": 4,
-    "connections": 1,
+    "connections": 2,
     "id": "a50"
   },
   {
@@ -566,7 +566,7 @@
     "sections": 11,
     "inline_pairs": 1,
     "timeline_events": 2,
-    "connections": 3,
+    "connections": 5,
     "id": "a68"
   },
   {
@@ -1476,7 +1476,7 @@
     "sections": 6,
     "inline_pairs": 3,
     "timeline_events": 4,
-    "connections": 1,
+    "connections": 2,
     "id": "a214"
   },
   {
@@ -1996,7 +1996,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 4,
-    "connections": 5,
+    "connections": 6,
     "id": "a266"
   },
   {
@@ -2098,5 +2098,125 @@
     "timeline_events": 4,
     "connections": 2,
     "id": "a276"
+  },
+  {
+    "name": "Joachim Patinir",
+    "reading_words": 901,
+    "period_views": 5,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a277"
+  },
+  {
+    "name": "Herri met de Bles",
+    "reading_words": 902,
+    "period_views": 5,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a278"
+  },
+  {
+    "name": "Jan Mostaert",
+    "reading_words": 924,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a279"
+  },
+  {
+    "name": "Cornelis Engebrechtsz",
+    "reading_words": 904,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a280"
+  },
+  {
+    "name": "Joos van Cleve",
+    "reading_words": 943,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a281"
+  },
+  {
+    "name": "Jan Gossaert",
+    "reading_words": 910,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a282"
+  },
+  {
+    "name": "Jan van Scorel",
+    "reading_words": 913,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a283"
+  },
+  {
+    "name": "Maarten van Heemskerck",
+    "reading_words": 922,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a284"
+  },
+  {
+    "name": "Jan Sanders van Hemessen",
+    "reading_words": 934,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a285"
+  },
+  {
+    "name": "Frans Floris",
+    "reading_words": 927,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a286"
+  },
+  {
+    "name": "Anthonis Mor",
+    "reading_words": 926,
+    "period_views": 4,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a287"
+  },
+  {
+    "name": "Joachim Wtewael",
+    "reading_words": 934,
+    "period_views": 3,
+    "sections": 6,
+    "inline_pairs": 3,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a288"
   }
 ]

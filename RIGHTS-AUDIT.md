@@ -394,3 +394,7 @@ Added 42 local views with individual source and credit entries in rights/gallery
 ## E09j–k · 31 December 2026
 
 The 47 new illustrations have source pages, credits, terms and local paths in the [object register](research/e09j/objects.json) and corresponding entries in rights/gallery.tsv. The mix is 25 public domain, two CC0, ten CC BY-SA 4.0, eight CC BY-SA 3.0 and two CC BY 3.0. The licence for the photograph is recorded separately from the maker of the object. Use the linked file page to check original resolution and attribution. The references for the medal in Munich include a related example and a later reproduction.
+
+## E09l–m · 31 December 2026
+
+The [44 illustrations](research/e09l/objects.json) have corresponding ledger entries in rights/gallery.tsv. The files comprise 38 public domain images, five CC0 files and one CC BY-SA 3.0 photograph of Danaë (282_4). The credit and licence travel with the resized image. The three details (277_5, 278_5, 279_4) refer to the dimensions of the whole work. The plate of the two parts of Heemskerck’s Luke counts as one view.

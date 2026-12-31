@@ -1,6 +1,6 @@
 # Breadth before further expansion of individual profiles
 
-31 December 2026 · Updated after E09j–k · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
+31 December 2026 · Updated after E09l–m · [Expansion register](../EXPANSION.md) · [Artist counts and possible mentions](artist-coverage.json) · [View-level register](coverage.jsonl)
 
 ## Editorial decision
 
@@ -14,11 +14,11 @@ Use the larger manual session to research several people together. Give a new ar
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.
 2. **Examples of earlier mentions before a profile was added or considered.** Patinir appears in the northern material, Aertsen in the Hemessen chapter, Bassano in the El Greco chapter and Catena in the Venetian material. Use these references to connect the eventual profile. A name in an attribution dispute carries no presumption of authorship. The Jacopo Palma match in 30_16 concerns Palma Giovane, a different person from Palma Vecchio.
-3. **Profile without a period guided work.** 110 of 210 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e, twelve in E09f–g, twelve in E09h–i and twelve in E09j–k. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
+3. **Profile without a period guided work.** 122 of 222 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e, twelve in E09f–g, twelve in E09h–i, twelve in E09j–k and twelve in E09l–m. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
 
 ## Research queue
 
-Start with E09l–m. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
+Start with E09n–o. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
 
 | Group | First investigations | What the new work can change |
 |---|---|---|
@@ -39,8 +39,10 @@ Start with E09l–m. The [Learning to See decision](../FOUNDATION-YEAR.md) pause
 | E09i · [Complete](e09h.md) | Michel Colombe, Ligier Richier, Germain Pilon, Barthélemy Prieur, Philibert de l’Orme and Jean Bullant. | Who supplied the design, who cut the stone and what survives of the setting? |
 | E09j · [Complete](e09j.md) | Andrea del Sarto, Pontormo, Rosso Fiorentino, Bronzino, Correggio and Parmigianino. | How does a figure change when seen from below or at close quarters? |
 | E09k · [Complete](e09j.md) | Giulio Romano, Giorgio Vasari, Jacopo Bassano, Benvenuto Cellini, Giambologna and Andrea Palladio. | How did a commission shape the way a visitor moved and looked? |
-| E09l · Landscape and workshop | Check Joachim Patinir, Herri met de Bles, Jan Mostaert, Cornelis Engebrechtsz, Joos van Cleve and Jan Gossaert. | How much of a picture can be assigned to one hand, and when is a second painter documented? |
-| E09m · Courts and towns | Check Jan van Scorel, Maarten van Heemskerck, Jan Sanders van Hemessen, Frans Floris, Anthonis Mor and Joachim Wtewael. | What travelled between a court, a studio and a town? Apply the 1600 limit to all featured works. |
+| E09l · [Complete](e09l.md) | Joachim Patinir, Herri met de Bles, Jan Mostaert, Cornelis Engebrechtsz, Joos van Cleve and Jan Gossaert. | How much of a picture can be assigned to one hand, and when is a second painter documented? |
+| E09m · [Complete](e09l.md) | Jan van Scorel, Maarten van Heemskerck, Jan Sanders van Hemessen, Frans Floris, Anthonis Mor and Joachim Wtewael. | What travelled between a court, a studio and a town? Apply the 1600 limit to all featured works. |
+| E09n · Britain | Investigate Hans Eworth, John Bettes the Elder, Robert Peake the Elder, Marcus Gheeraerts the Elder and Younger and William Segar. | Which portraits can be attached securely to named hands before 1601? Check the evidence for attribution and for identification separately. |
+| E09o · Iberia | Investigate Alonso Sánchez Coello, Juan Pantoja de la Cruz, Juan de Juanes, Luis de Vargas, Gaspar Becerra and Juan Fernández de Navarrete. | What changed between painting a likeness for circulation and working on a large church commission? Check works in situ as well as museum pictures. |
 
 Review [individual coverage](artist-depth.json) after each group. Look for an intelligible career, dated evidence, close visual discussion, useful comparisons and clear limits on attribution. Counts flag cases for reading. Avoid padding to match a target length.
 
@@ -53,7 +55,7 @@ Keep the ten pre-E04a gaps visible without scheduling them ahead of new artists.
 - Sculpture · Nicola Pisano 79_1–2 and Giovanni Pisano 80_1.
 - Textiles · Pieter van Aelst workshop 127_1–2 and Pannemaker 128_1–2.
 
-E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e, E09f–g, E09h–i and E09j–k also introduce profiles a177–a276 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
+E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e, E09f–g, E09h–i, E09j–k and E09l–m also introduce profiles a177–a288 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
 
 ## Check after each publication
 

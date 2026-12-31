@@ -2175,6 +2175,158 @@
         "276_4",
         "276_5"
       ]
+    },
+    {
+      "id": "a277",
+      "name": "Joachim Patinir",
+      "views": 5,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "277_1",
+        "277_2",
+        "277_3",
+        "277_4",
+        "277_5"
+      ]
+    },
+    {
+      "id": "a278",
+      "name": "Herri met de Bles",
+      "views": 5,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "278_1",
+        "278_2",
+        "278_3",
+        "278_4",
+        "278_5"
+      ]
+    },
+    {
+      "id": "a279",
+      "name": "Jan Mostaert",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "279_1",
+        "279_2",
+        "279_3",
+        "279_4"
+      ]
+    },
+    {
+      "id": "a280",
+      "name": "Cornelis Engebrechtsz",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "280_1",
+        "280_2",
+        "280_3"
+      ]
+    },
+    {
+      "id": "a281",
+      "name": "Joos van Cleve",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "281_1",
+        "281_2",
+        "281_3"
+      ]
+    },
+    {
+      "id": "a282",
+      "name": "Jan Gossaert",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "282_1",
+        "282_2",
+        "282_3",
+        "282_4"
+      ]
+    },
+    {
+      "id": "a283",
+      "name": "Jan van Scorel",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "283_1",
+        "283_2",
+        "283_3"
+      ]
+    },
+    {
+      "id": "a284",
+      "name": "Maarten van Heemskerck",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "284_1",
+        "284_2",
+        "284_3"
+      ]
+    },
+    {
+      "id": "a285",
+      "name": "Jan Sanders van Hemessen",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "285_1",
+        "285_2",
+        "285_3",
+        "285_4"
+      ]
+    },
+    {
+      "id": "a286",
+      "name": "Frans Floris",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "286_1",
+        "286_2",
+        "286_3"
+      ]
+    },
+    {
+      "id": "a287",
+      "name": "Anthonis Mor",
+      "views": 4,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "287_1",
+        "287_2",
+        "287_3",
+        "287_4"
+      ]
+    },
+    {
+      "id": "a288",
+      "name": "Joachim Wtewael",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "288_1",
+        "288_2",
+        "288_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -2216,7 +2368,11 @@
     "Joachim Patinir": [
       "t13",
       "a50",
-      "t58"
+      "t58",
+      "a277",
+      "a278",
+      "catalogue",
+      "records"
     ],
     "Pieter Aertsen": [
       "a68",
@@ -2779,6 +2935,7 @@
       "a272",
       "a274",
       "a275",
+      "a282",
       "catalogue",
       "records"
     ],
@@ -2789,6 +2946,74 @@
     ],
     "Andrea Palladio": [
       "a276",
+      "catalogue",
+      "records"
+    ],
+    "Herri met de Bles": [
+      "a278",
+      "a280",
+      "catalogue",
+      "records"
+    ],
+    "Jan Mostaert": [
+      "a279",
+      "catalogue",
+      "records"
+    ],
+    "Cornelis Engebrechtsz": [
+      "a67",
+      "a280",
+      "catalogue",
+      "records"
+    ],
+    "Joos van Cleve": [
+      "a281",
+      "catalogue",
+      "records"
+    ],
+    "Jan Gossaert": [
+      "a279",
+      "a282",
+      "a284",
+      "catalogue",
+      "records"
+    ],
+    "Jan van Scorel": [
+      "a283",
+      "a284",
+      "a287",
+      "catalogue",
+      "records"
+    ],
+    "Maarten van Heemskerck": [
+      "a283",
+      "a284",
+      "a286",
+      "catalogue",
+      "records"
+    ],
+    "Jan Sanders van Hemessen": [
+      "t58",
+      "a285",
+      "catalogue",
+      "records"
+    ],
+    "Frans Floris": [
+      "a42",
+      "a286",
+      "a288",
+      "catalogue",
+      "records"
+    ],
+    "Anthonis Mor": [
+      "a213",
+      "a283",
+      "a287",
+      "catalogue",
+      "records"
+    ],
+    "Joachim Wtewael": [
+      "a288",
       "catalogue",
       "records"
     ]

@@ -1,3 +1,11 @@
+## E09l–m complete · 31 December 2026
+
+[Roads, rivers and rooms](https://paullenz.github.io/art/#lowroads) · [Inside the painter’s studio](https://paullenz.github.io/art/#lowstudios) · [Individual checks](audit/e09l.md)
+
+Twelve profiles from the Low Countries add 11,040 reading words and 44 illustrated views. The 1250–1600 catalogue now contains 222 profiles, 795 views and 602,992 reading words. Each new profile has six sections, four dated entries, at least two illustrated comparisons and at least three views.
+
+Continue manually with [Britain and Iberia](audit/breadth.md) under the [expansion programme](EXPANSION.md). Formal course work and schedules remain paused.
+
 ## E09j–k complete · manual claim released · 31 December 2026
 
 [Figures in Florence and Parma](https://paullenz.github.io/art/#italianfigures) · [From table to town square](https://paullenz.github.io/art/#italianplaces) · [Checks and individual counts](audit/e09j.md)
