@@ -85,18 +85,14 @@ def exercise(browser,width):
     click('43_10','.discoveryText')
     click('discover/43_8','.walkBar')
     click('discover','main')
-    click('walk/rooms/1','main')
-    page.get_by_text('Study notes & bookmarks',exact=True).click()
-    page.get_by_label('Private note').fill('Columns')
-    click('walk/rooms/2','.walkBar')
-    click('a10','main')
-    click('walk/rooms/2','.walkBar')
+    click('guide/rooms','main')
+    click('5_9','.guidePicture')
+    page.get_by_text('Study notes & bookmarks',exact=True).first.click()
+    page.get_by_label('Private note').first.fill('Columns')
+    click('guide/rooms','.walkBar')
     page.reload(wait_until='domcontentloaded')
     click('notebook','header')
     assert page.locator('#saved a[href="#5_9"]').count()==1
-    click('walk/rooms/2','.continueWalk')
-    click('walk/rooms/3','.walkBar')
-    click('finish/rooms','.walkBar')
     home()
     assert not page.locator('.continueWalk').count()
     go('5_9')
@@ -109,11 +105,8 @@ def exercise(browser,width):
     assert page.locator('#subjectMatches a[href="#a74"]').is_visible()
     assert not page.locator('.subjectMenu').is_visible()
     page.locator('#query').fill('mirrors')
-    click('mirrors/ideas','#subjectMatches')
-    click('walk/glass/1','main')
-    for i in range(2,9):
-        click('walk/glass/'+str(i),'.walkBar')
-    click('finish/glass','.walkBar')
+    click('guide/glass','#subjectMatches')
+    assert page.locator('.guidePicture').count()==3
     home()
     click('course','.ways')
     click('course/1','.courseCover')
@@ -169,20 +162,28 @@ def exercise(browser,width):
     click('timeline','header')
     assert page.evaluate('scrollY>0')
     click('study','header')
-    assert page.locator('.guideCard').count()==3
+    assert page.locator('.guideCard').count()==4
     assert not page.locator('#quiz').is_visible()
     page.locator('.quiz summary').click()
     assert page.locator('#quiz button:visible').count()==4
-    for guide in ('rooms','thrones','patrons'):
-        click('walk/'+guide+'/1','.guideMenu')
-        for step in (2,3):
-            assert page.locator('.pictureLesson figure').count()==1
-            click('walk/'+guide+'/'+str(step),'.walkBar')
-        click('finish/'+guide,'.walkBar')
+    for guide in ('rooms','thrones','patrons','glass'):
+        click('guide/'+guide,'.guideMenu')
+        assert page.locator('.pictureLesson figure').count()==3
+        assert page.locator('.guidePicture p:visible').count()==6
+        assert page.locator('.guideConclusion').is_visible()
+        assert not page.locator('.walkBar, .pictureLesson details').count()
+        for button in page.locator('.pictureLesson button').all():
+            button.scroll_into_view_if_needed()
+            page.wait_for_function('img=>img.naturalWidth>0',arg=button.locator('img').element_handle())
+            button.click()
+            assert page.locator('dialog').is_visible()
+            page.keyboard.press('Escape')
         click('study','main')
     page.evaluate("() => {Storage.prototype.setItem=()=>{throw new Error('storage unavailable')}}")
-    go('walk/rooms/1')
-    assert 'temporary' in page.locator('.walkBar').inner_text()
+    for old,new in [('walk/rooms/2','rooms'),('walk/glass/8','glass'),('finish/patrons','patrons')]:
+        page.evaluate('k=>location.hash=k',old)
+        page.wait_for_url(base+'#guide/'+new)
+        assert page.locator('.guidePicture').count()==3
     check()
     print(width,'five journeys, search, notes, history and blocked storage passed',flush=True)
     page.context.close()

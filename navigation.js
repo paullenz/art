@@ -1,43 +1,76 @@
-// Navigation uses the existing detail, compare and course renderers.
-// Keep validated route keys in history. A normal artwork link remains independent.
+// Each guide is a complete illustrated article. Old step links open the same article.
 const ReaderNav=(()=>{
-  const walks={
-    thrones:{takeaway:'Try covering the faces. The direction of a knee, the light across a lap and the angle of a footrest can still make a body feel solid.',name:'How do you paint someone sitting down?',intro:'Look for the weight of a body beneath the folds of a robe.',end:'Which figure seems to press most heavily on the seat? What did the painter do to give you that impression?',steps:[
-      ['0_1','Cimabue','Find Mary’s knees beneath the blue cloth. Which lines tell you where her legs bend?'],
-      ['1_6','Duccio','Follow the sloping edge of the throne. Can you tell where Mary’s feet rest in relation to her knees?'],
-      ['2_10','Giotto','Look at the light across Mary’s lap. How much space would her body take up if she stood?']
-    ]},
-    patrons:{takeaway:'Memling gives Portinari a portrait of his own. In the altarpiece you can find him again, kneeling on a smaller scale than his patron saint. A likeness can help you recognise someone. Identifying a stranger in Botticelli’s crowd takes more evidence.',name:'Can you spot the man who paid for the painting?',intro:'Follow a banker from a portrait in Bruges into a crowded scene made for Florence.',end:'How does a painter make a real person recognisable while keeping your attention on the sacred story?',steps:[
-      ['19_7','Hans Memling','Study Tommaso Portinari’s nose, chin and hairline. Which feature would help you recognise him in a crowd?'],
-      ['20_4','Hugo van der Goes','Look at the kneeling man on the left wing. What connects him to the portrait? Compare his size with the figures behind him.'],
-      ['17_5','Sandro Botticelli','Who looks out towards you instead of at the child? Look for a distinctive face. Could you name its owner from the picture alone?']
-    ]},
-    rooms:{takeaway:'Lorenzetti lets you peer through a missing wall. Masaccio’s ceiling draws you towards a point. Van Eyck’s mirror brings the space behind you into view. Each room makes a different place for you.',intro:'Look at a wall, a ceiling and a mirror. How does each draw you into the room?',name:'What makes a room believable?',end:'Where would you stand in each of these three rooms?',steps:[
-      ['5_9','Pietro Lorenzetti','Follow the column up to the arch. Where does the frame become part of the room?'],
-      ['10_7','Masaccio','Trace the lines of the ceiling down towards the people. How high are your eyes?'],
-      ['12_1','Jan van Eyck','Look in the mirror. How much of the room lies behind you?']
-    ]},
-    glass:{name:'Mirrors and spectatorship',end:'Which of your conclusions could someone check by looking at the glass alone?',steps:[
-      ['12_1','Stand in the room','Which side of the couple is hidden from you?'],
-      ['compare/12_1/12_10','Room and detail','Enlarge the glass and count the people near the door.'],
-      ['12_10','The signature','Can you connect a name on the wall to a face in the glass?'],
-      ['t14','Oil and light','What could you learn from the hands if you covered the mirror?'],
-      ['48_1','The goldsmith','Find the people outside the shop.'],
-      ['compare/12_1/48_1','Two mirrors','Which reflection places you among the figures?'],
-      ['a48','Petrus Christus','Find the fly in the portrait of a Carthusian. Which way does the illusion reach?'],
-      ['course/14','The witnesses','Try the exercise “A witness in a circle”. What can the reflection establish?']
-    ]}
+  const articles={
+    rooms:{
+      name:'What makes a room believable?',
+      intro:'Imagine stepping into each of these paintings. Where would you put your feet?',
+      pictures:[
+        ['5_9','A wall goes missing',
+          'Follow the white upright between the bed and the women coming in from the right. It reaches the arch like part of a frame. Look down at the floor, though, and the women seem quite able to walk round it.',
+          'Pietro Lorenzetti has given us a view rather like the one you get when you open the front of a dolls’ house. We can see the birth of Mary in the bedroom and the men waiting outside it. Nobody in the house enjoys quite that freedom.'],
+        ['10_7','The ceiling gives you a place to stand',
+          'Look up into the barrel of the vault. The square recesses get smaller as they go back. Trace the long edges of the rows towards one another and carry them on down past the cross.',
+          'They converge low down, near the ledge where the two people kneel. That is roughly the height of your eyes if you stand in the church where Masaccio painted this fresco. The higher the ceiling seems to soar, the more precisely the painter has placed you on the floor.'],
+        ['12_1','The room continues behind you',
+          'The floorboards lead straight to the back wall. There, between the two heads, a small round mirror offers a view in the opposite direction.',
+          'In the glass you can see the backs of the couple and, further away, two figures at a doorway. Try stepping backwards in your imagination. You might bump into somebody.']
+      ],
+      conclusion:'Lorenzetti gives you the freedom to look into two rooms at once. Masaccio finds you a particular spot in the church. Van Eyck goes a step further and gives you company there.'
+    },
+    thrones:{
+      name:'How do you paint someone sitting down?',
+      intro:'A long robe hides almost everything you need to see. Look for Mary’s knees in these three paintings.',
+      pictures:[
+        ['0_1','Gold lines trace a bend',
+          'Start below the child. Fine gold strokes spread out across the blue robe, turn a corner and run down towards Mary’s feet. Follow the change of direction and you can feel where a thigh ends and a shin begins.',
+          'Now look underneath the seat. Four men fit into the arches below. Cimabue has made the throne big enough to be a building, yet a few thin strokes tell us how a person sits on it.'],
+        ['1_6','A foot needs somewhere to rest',
+          'Duccio turns the throne so that we can see along one side. Find the little platform beneath Mary’s shoes and follow its edge back towards the seat.',
+          'Try putting your own feet in that position. The distance from the footrest up to the seat gives you a measure for the length of her legs. It helps you find the knees even where the dark blue cloth gives very little away.'],
+        ['2_10','Light falls across a lap',
+          'In Giotto’s painting look for two broad patches of lighter blue below the child. They come forward towards you. The darker fold between them seems to sink back.',
+          'Imagine a small ball placed on the cloth. Where would it settle? The hollow between the knees tells us as much about the shape of the body as the raised parts on either side.']
+      ],
+      conclusion:'Cover the faces and look again. You can still make out the bend of a leg from a line of gold, the angle of a footrest or a patch of light. Which woman seems to put most weight on her seat?'
+    },
+    patrons:{
+      name:'Can you spot the man who paid for the painting?',
+      intro:'Meet Tommaso Portinari, a Florentine banker in Bruges. Then try to pick him out in a family group.',
+      pictures:[
+        ['19_7','A face to remember',
+          'Hans Memling gives Portinari a dark background and a black coat. The edge of the coat is hard to find. The edge of the face is wonderfully clear.',
+          'Follow the line from the bridge of the nose to the tip, then down past the thin lips to the chin. Pick one feature you think you could recognise on a much smaller scale.'],
+        ['20_4','The banker takes his place',
+          'Look at the left panel, near the join with the central scene. The man kneeling in black with his hands together is Portinari again. His sons kneel behind him. The adults towering over the family are saints.',
+          'Portinari commissioned this altarpiece for a church in Florence. He has paid for a place close to the newborn Christ and accepted a striking reduction in size. In this company even an important banker comes quite low in the order of things.'],
+        ['17_5','A face without a name',
+          'At the far right a young man in a golden cloak turns to look straight at us. He is often identified as Botticelli himself. What would persuade you that the identification was right?',
+          'This time you have no agreed portrait beside the painting to help you. A glance out of the crowd is a very good way of attracting attention. It makes rather poor proof of a name.']
+      ],
+      conclusion:'With Portinari we can put a portrait alongside a family commission. In Botticelli’s crowd we have a memorable face and a suggestion. The difference lies in the evidence we can bring from outside the painting.'
+    },
+    glass:{
+      name:'What can a mirror reveal?',
+      intro:'Two small mirrors show us people who would otherwise be just outside the picture.',
+      pictures:[
+        ['12_1','A view from the doorway',
+          'Look at the couple’s joined hands. The man raises his other hand. He could be greeting somebody, making a promise or simply holding still while we look. For the moment, cover the little circle on the wall.',
+          'Who else could see the gesture? The bed, the window and the dog are easy to account for. The space on our side of the couple is much harder to describe.'],
+        ['12_10','Two visitors in the glass',
+          'Here is the same wall close up. Find the couple again, now with their backs to us. Between them, in the distance, are two tiny figures in a doorway. The curved glass has squeezed almost the entire room into a circle.',
+          'Above the glass Van Eyck has written that he was here. It is tempting to give one of those visitors his name. But which one? A signature tells us who signed the painting. Neither face in the mirror is clear enough to settle the question.'],
+        ['48_1','The street comes indoors',
+          'In Petrus Christus’s shop the mirror has come down from the wall to the counter. Look beside the money at the lower right. Two people appear in the glass with a street behind them.',
+          'Imagine leaning in to inspect the goldsmith’s wares. Your face would be very close to that mirror. Are you standing in the street with the passers-by or have you already stepped inside?']
+      ],
+      conclusion:'Both mirrors widen the view. We can count people and place them in relation to a doorway or a counter. To find out who they were, or what they came to witness, we would need another kind of evidence.'
+    }
   }
-  const path=(id,n)=>'walk/'+id+'/'+n
-  const valid=key=>{
-    const [,id,n]=/^walk\/(rooms|glass|patrons|thrones)\/([1-9])$/.exec(key)||[]
-    const walk=walks[id], step=walk?.steps[n-1]
-    return step?{id,n:+n,walk,step,key}:null
+  function guideId(key){
+    const [,id,step]=/^(?:guide|walk|finish)\/(rooms|thrones|patrons|glass)(?:\/([1-8]))?$/.exec(key)||[]
+    return step&&id!=='glass'&&+step>3?null:id
   }
-  const storageKey='looking.walk.v1'
-  let current,returnTo,last,temporary=false
-  try{last=valid(localStorage.getItem(storageKey))}catch{temporary=true}
-  const resume=()=>last?`<div class="continueWalk">${link(last.key,'Resume · '+last.walk.name+' ('+last.n+'/'+last.walk.steps.length+')')}${last.n>1?link(path(last.id,1),'Start again'):''}</div>`:''
+  let returnTo
   const choices=[
     ['discover','Discover something','One picture and its story in two minutes'],
     ['ideas','Understand a subject','Choose a question and follow it through art'],
@@ -74,24 +107,23 @@ const ReaderNav=(()=>{
     intro.append(hero)
     intro.insertAdjacentHTML('beforeend',`<div class="ways">${choices.map(([key,label,hint])=>
       `<a href="#${key}"><span>${label}</span><small>${hint}</small></a>`).join('')}</div>`)
-    intro.insertAdjacentHTML('afterend',resume())
   }
   const suggestions=[
     [/\b(oxford|ashmolean)\b/,'visits/oxford','Visit the Ashmolean · Oxford'],
     [/\b(london|national gallery)\b/,'visits/london','Visit the National Gallery · London'],
-    [/mirror|reflection|arnolfini|spectator/,'mirrors/ideas','Mirrors and spectatorship'],
+    [/mirror|reflection|arnolfini|spectator/,'guide/glass','What can a mirror reveal?'],
     [/manuscript|illumina|ivory|tapestr|books?/,'bookarts','Changing hands · books, ivory and tapestry'],
     [/manuscript|illuminat|women|female|embroider/,'imprints','Whose name is on the page?'],
-    [/rooms?|interior|perspective/,'walk/rooms/1','How does a room become believable?'],
+    [/rooms?|interior|perspective/,'guide/rooms','How does a room become believable?'],
     [/bruegel|harvest|seasons?/,'seasons','Bruegel · A year in six paintings'],
     [/durer|printmaking|engrav/,'prints','Dürer · The print room'],
     [/oil paint|glaze/,'t14','Oil, light and reflection'],
     [/caravaggio|cardsharps/,'threshold','Italy at the turn of 1600']
   ]
   const questions=[
-    ['mirrors/ideas','12_10','What can a mirror reveal?', 'Look behind the couple in the Arnolfini Portrait.'],
+    ['guide/glass','12_10','What can a mirror reveal?', 'Look behind the couple in the Arnolfini Portrait.'],
     ['bookarts','194_1','How did a medieval book work?', 'Follow illustrated pages from one owner to the next.'],
-    ['walk/rooms/1','5_9','How does a painted room become believable?', 'Try three paintings in five minutes.'],
+    ['guide/rooms','5_9','How does a painted room become believable?', 'Try three paintings in five minutes.'],
     ['imprints','343_1','How do we know who made it?', 'Find the women behind embroideries, manuscripts and printed books.'],
     ['seasons','42_1','How did Bruegel paint a whole year?', 'Follow the changing seasons and the work they bring.'],
     ['prints','43_8','How did an image travel before photography?', 'Compare different impressions of Dürer’s prints.']
@@ -101,18 +133,7 @@ const ReaderNav=(()=>{
     group.className='subjectMenu'
     group.innerHTML='<h2>Start with a question</h2><div>'+questions.map(([key,work,title,intro])=>
       `<a href="#${key}">${img(work,'')}<span>${title}<small>${intro}</small></span></a>`).join('')+'</div>'
-    // Keep the existing mirror route and its contextual return behaviour.
-    const old=main.querySelector('.mirrorPath')
-    if(old){
-      const first=group.querySelector('a')
-      const mirror=old.querySelector('a')
-      mirror.innerHTML=first.innerHTML
-      const holder=document.createElement('div')
-      holder.className='mirrorPath'
-      holder.append(mirror)
-      first.replaceWith(holder)
-      old.remove()
-    }
+    main.querySelector('.mirrorPath')?.remove()
     $('#subjectMatches').before(group)
     suggest()
   }
@@ -194,51 +215,44 @@ const ReaderNav=(()=>{
     returnTo=null
     if(main.contains(a)&&!a.closest('.walkBar')&&a.hash!==location.hash){
       const discovery=a.closest('.singleLook')&&!a.hash.startsWith('#discover')?location.hash.slice(1):null
-      returnTo={key:current?.key||history.state?.walkBack,destination:a.hash,discovery}
+      returnTo={key:guideId(location.hash.slice(1)),destination:a.hash,discovery}
     }
   },true)
   function begin(){
     document.getElementById('siteMenu').open=false
-    current=valid(location.hash.slice(1))
-    if(!current&&returnTo?.destination===location.hash&&valid(returnTo.key)){
-      history.replaceState({...history.state,walkBack:returnTo.key},'')
+    const key=location.hash.slice(1)
+    const id=guideId(key)
+    if(id&&key!=='guide/'+id)history.replaceState(history.state,'','#guide/'+id)
+    if(!id&&key!=='study'&&returnTo?.destination===location.hash&&returnTo.key){
+      history.replaceState({...history.state,guideBack:returnTo.key},'')
     }
     if(returnTo?.destination===location.hash&&Discover.titleFor(returnTo.discovery)){
       history.replaceState({...history.state,discoveryBack:returnTo.discovery},'')
     }
     returnTo=null
-    return current?.step[0]||location.hash.slice(1)
+    return location.hash.slice(1)
   }
-  function bar(){
-    const {id,n,walk,step,key}=current
-    const size=walk.steps.length
-    last=current
-    try{localStorage.setItem(storageKey,key)}catch{temporary=true}
-    const prev=n>1?link(path(id,n-1),'← Previous'):link(id==='glass'?'mirrors/ideas':'study',id==='glass'?'← Overview':'← All guides')
-    const next=n<size?link(path(id,n+1),(id==='glass'?'Next step':'Next picture')+' →'):link('finish/'+id,'Finish →')
-    const overview=n===1?'':id==='glass'?link('mirrors/ideas','All steps'):link('study','All guides')
-    if(id!=='glass'){
-      const work=step[0]
-      main.innerHTML=`<section class="reading pictureLesson"><h1>${W[work].title}</h1>
-        ${figure(work)}
-        <div class="walkActions">${link(work,'Read about this painting →')}</div>
-        ${notebook(work)}</section>`
-      main.querySelector('textarea').value=store[work]?.note||''
-    }
-    main.insertAdjacentHTML('afterbegin',`<div class="walkBar"><small>${id==='glass'?'Step':'Picture'} ${n} of ${size} · ${walk.name}</small>
-      <div>${step[2]}</div><div class="walkActions">${prev}${overview}${next}</div>
-      ${temporary?'Progress is temporary in this tab. Bookmark this page to return.':''}</div>`)
-  }
-  function finish(id){
-    const walk=walks[id]
-    if(last?.id===id){
-      last=null
-      try{localStorage.removeItem(storageKey)}catch{}
-    }
-    main.innerHTML=`<section class="reading"><small>One last question</small><h1>${walk.name}</h1>
-      ${walk.takeaway?'<p>'+walk.takeaway+'</p>':''}<p class="lead">${walk.end}</p><div class="walkActions">${link(path(id,1),'Start again')}
-      ${id==='rooms'?link('compare/10_7/12_1','Compare the two interiors'):link('walk/rooms/1','Try three painted rooms')}
-      ${link('study','All picture guides')}${link('notebook','My notebook')}</div></section>`
+  function guide(id){
+    if(!Object.hasOwn(articles,id))return guides()
+    const article=articles[id]
+    const pictures=article.pictures.map(([work,heading,...paragraphs])=>{
+      const w=W[work]
+      return `<div class="guidePicture">
+        <figure><button type="button" class="enlargeLook" onclick="show('${work}')" aria-label="Enlarge ${w.title}">${img(work)}</button>
+          <figcaption>${label(w)} · ${link(work,w.title)} · ${objectFiles[work]?.[0]||w.year}
+          ${w.credit.includes('|')?'<br>'+reproductionCredit(work):''}</figcaption>
+        </figure>
+        <div><h2>${heading}</h2>${paragraphs.map(p=>'<p>'+p+'</p>').join('')}</div>
+      </div>`
+    }).join('')
+    main.innerHTML=`<section class="reading pictureLesson">
+      <div class="guideLinks">${link('study','← Picture guides')}</div>
+      <h1>${article.name}</h1><p class="guideIntro">${article.intro}</p>
+      ${pictures}
+      <p class="guideConclusion">${article.conclusion}</p>
+      <div class="guideLinks">${link('study','← All picture guides')}
+        ${id==='glass'?link('mirrors/ideas','Further reading on mirrors →'):''}
+      </div></section>`
   }
   function after(page,l){
     if(page==='home'||page==='timeline')home()
@@ -266,25 +280,15 @@ const ReaderNav=(()=>{
       $('.bar').scrollIntoView()
       $('.bar input').focus({preventScroll:true})
     }
-    if(page==='notebook')main.querySelector('section').insertAdjacentHTML('afterbegin',resume())
     if(page==='course'&&!l)main.querySelector('.courseCover h1')?.insertAdjacentHTML('afterend','<div class="commitment">Year One · 24 weeks, about two hours a week.<br>Try the first lesson at your own pace. Year Two is a 16-week draft.</div>')
     if(page==='course'&&l){
       const summary=main.querySelector('.handin summary')
       if(summary)summary.textContent='Submit for marking · course owner only'
     }
-    if(page==='mirrors'){
-      main.querySelector('.mirrorStops')?.insertAdjacentHTML('beforebegin','<div class="walkActions">'+link('walk/glass/1','Start the guide · 8 steps →')+'</div>')
-    }
-    if(current){
-      main.querySelector('.mirrorPath')?.remove()
-      bar()
-    }
-    else{
-      const discovery=history.state?.discoveryBack
-      if(Discover.titleFor(discovery))main.insertAdjacentHTML('afterbegin','<div class="walkBar">'+link(discovery,'← '+Discover.titleFor(discovery))+'</div>')
-      const back=valid(history.state?.walkBack)
-      if(back)main.insertAdjacentHTML('afterbegin','<div class="walkBar">'+link(back.key,'← Return to '+back.walk.name+' · '+back.n+' of '+back.walk.steps.length)+'</div>')
-    }
+    const discovery=history.state?.discoveryBack
+    if(Discover.titleFor(discovery))main.insertAdjacentHTML('afterbegin','<div class="walkBar">'+link(discovery,'← '+Discover.titleFor(discovery))+'</div>')
+    const back=history.state?.guideBack
+    if(Object.hasOwn(articles,back))main.insertAdjacentHTML('afterbegin','<div class="walkBar">'+link('guide/'+back,'← '+articles[back].name)+'</div>')
     const state=history.state?.indexView
     if(state?.page===page&&$('#subjectMatches')){
       const box=$('#query')
@@ -300,21 +304,19 @@ const ReaderNav=(()=>{
       focus.tabIndex=-1
       focus.focus({preventScroll:true})
     }
-    if(['ideas','gallery','artists','search','notebook','finish','discover','study'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
+    if(['ideas','gallery','artists','search','notebook','guide','discover','study'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
   }
   function guides(){
-    const cards=['rooms','thrones','patrons'].map(id=>{
-      const walk=walks[id]
-      return `<a class="guideCard" href="#${path(id,1)}">${img(walk.steps[0][0],'')}<div><h2>${walk.name}</h2>
-        <p>${walk.intro}</p><span>Start with ${walk.steps[0][1]} →</span></div></a>`
-    }).join('')
+    const cards=Object.entries(articles).map(([id,article])=>
+      `<a class="guideCard" href="#guide/${id}">${img(article.pictures[0][0],'')}<div><h2>${article.name}</h2>
+        <p>${article.intro}</p></div></a>`
+    ).join('')
     main.innerHTML=`<section class="reading guideMenu">
-      <small>About 5 minutes each</small><h1>Three paintings, one question</h1>
-      <p>Choose a question. We’ll show you three paintings, one at a time, and point out a detail to look for in each.</p>
-      ${resume()}${cards}
-      <div class="walkActions">${link('mirrors/ideas','Longer guide · Mirrors and spectatorship →')}${link('course','Explore the course →')}${link('notebook','My notebook →')}</div>
+      <h1>Picture guides</h1>
+      <p>Each guide explores one question on a single page. Allow about five minutes.</p>
+      ${cards}
       <details class="quiz"><summary>Try the artist quiz</summary><h2>Who made this?</h2><div id="quiz"></div></details></section>`
     quiz()
   }
-  return {setupMenu,begin,after,catalogue,suggest,finish,guides}
+  return {setupMenu,begin,after,catalogue,suggest,guide,guides}
 })()

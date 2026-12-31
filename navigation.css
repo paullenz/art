@@ -96,9 +96,9 @@ header nav{gap:14px}
 .guideCard p{font:15px/1.4 system-ui;margin:8px 0;color:#51483a}
 .guideCard span,.guideMenu summary{font:600 14px/1.5 system-ui;color:var(--red);cursor:pointer}
 .guideCard:hover{text-decoration:none}
-.guideCard:hover span{text-decoration:underline}
+.guideCard:hover h2{text-decoration:underline}
 .guideMenu .quiz{border-top:1px solid var(--line);padding-top:18px}
-.pictureLesson .plate img{max-height:46vh;height:auto}
+
 .reading.guideMenu,.reading.pictureLesson{margin-top:0;max-width:1040px}
 /* One compact header with the same five choices as the front page. */
 body>header{height:auto;min-height:72px;gap:8px;padding-block:10px;flex-wrap:nowrap}
@@ -184,3 +184,19 @@ header .search svg{width:18px}
 .discoverFilter{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:20px 0 26px;font:1rem/1.4 system-ui,sans-serif}
 .discoverFilter select{min-width:0;max-width:100%;text-overflow:ellipsis}
 @media(max-width:560px){.discoverFilter select{width:100%}}
+
+.guideLinks{display:flex;flex-wrap:wrap;gap:12px 24px;color:var(--red);font:16px/1.5 system-ui}
+.pictureLesson .guideIntro{margin:0 0 22px;font-size:clamp(19px,2vw,23px);line-height:1.45}
+.guidePicture{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,48px);padding:30px 0;border-top:1px solid var(--line)}
+.guidePicture figure{margin:0}
+.guidePicture img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain}
+.guidePicture figcaption{font:14px/1.5 system-ui;margin:10px 0 0;color:#554e42}
+.guidePicture figcaption a{color:var(--red);text-decoration:underline}
+.guidePicture h2{font-size:clamp(27px,3vw,34px);line-height:1.13;margin:0 0 12px}
+.guidePicture p{font-size:19px;line-height:1.55;margin:0}
+.guidePicture p+p{margin-top:14px}
+.pictureLesson .guideConclusion{font-size:clamp(21px,2.2vw,26px);line-height:1.42;border-top:1px solid var(--line);padding-top:24px;margin:0 0 26px;max-width:none}
+@media(max-width:760px){
+ .guidePicture{grid-template-columns:100%;gap:18px;padding:22px 0}
+ .guidePicture img{max-height:48vh}
+}

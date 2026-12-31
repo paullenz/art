@@ -1141,7 +1141,7 @@ function render(){
  else if(page==='connections')connectionsPage(l)
  else if(page==='discover')Discover.render(l)
  else if(page==='study'||page==='notebook')study()
- else if(page==='finish'&&['rooms','glass','thrones','patrons'].includes(l))ReaderNav.finish(l)
+ else if(page==='guide')ReaderNav.guide(l)
  else if(page==='compare')compare(l,r)
  else if(['gallery','artists','search','ideas'].includes(page)){
  query='';region='All regions'
