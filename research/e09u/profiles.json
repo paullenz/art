@@ -1,0 +1,790 @@
+{
+  "343": {
+    "name": "Mabel of Bury St Edmunds",
+    "aliases": "Mabel of St Edmund opus anglicanum embroidery",
+    "life": "documented 1239–56",
+    "city": "Bury St Edmunds and Westminster",
+    "region": "England",
+    "year": 1256,
+    "topics": [
+      "t0",
+      "t6"
+    ],
+    "relation": [
+      "Gold in the folds",
+      "Trace the part of a pattern that disappears when a bishop bends his arm.",
+      "334_1",
+      "343_1"
+    ],
+    "events": [
+      [
+        "1239",
+        "Royal commission for the shrine of Edward the Confessor."
+      ],
+      [
+        "1241",
+        "The chasuble is valued."
+      ],
+      [
+        "1243",
+        "A red silk standard for Westminster."
+      ],
+      [
+        "1256",
+        "A royal gift at Bury St Edmunds."
+      ]
+    ],
+    "opening": [
+      "The king needed advice about the value of a chasuble.",
+      "A later English garment stands in here for work known from accounts.",
+      "What did the woman who made the royal vestments get to choose?"
+    ],
+    "refs": {
+      "v0_0": [
+        "Valentina Grub · Payments and the Westminster standard",
+        "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/21038/Thesis-Valentina-Susanne-Grub-complete-version.pdf?isAllowed=y&sequence=3#page=72"
+      ],
+      "v0_1": [
+        "Valentina Grub · Exchequer records and the initial commission",
+        "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/21038/Thesis-Valentina-Susanne-Grub-complete-version.pdf?sequence=3#page=71"
+      ],
+      "v0_2": [
+        "Florilegium · The gift at Bury",
+        "https://journals.lib.unb.ca/index.php/flor/article/download/19198/20852/0#page=12"
+      ],
+      "w0_0": [
+        "V&A · Materials and techniques",
+        "https://www.vam.ac.uk/articles/a-z-opus-anglicanum"
+      ],
+      "w0_2": [
+        "Met · An English chasuble a century later",
+        "https://www.metmuseum.org/art/collection/search/466660"
+      ]
+    }
+  },
+  "344": {
+    "name": "Maria Ormani",
+    "aliases": "Maria di Ormanno degli Albizzi San Gaggio",
+    "life": "1428–c. 1470",
+    "city": "Florence",
+    "region": "Italy",
+    "year": 1453,
+    "topics": [
+      "t10",
+      "t35"
+    ],
+    "relation": [
+      "Names on paper",
+      "Read the curve of a nun’s name beside the folds of a letter.",
+      "341_1",
+      "344_1"
+    ],
+    "events": [
+      [
+        "1428",
+        "Born into the Albizzi family."
+      ],
+      [
+        "1434",
+        "Exile of her father and grandfather."
+      ],
+      [
+        "1438",
+        "Enters San Gaggio."
+      ],
+      [
+        "1449",
+        "Recorded copying a work on conscience."
+      ],
+      [
+        "1453",
+        "Dates her inscription in a breviary."
+      ]
+    ],
+    "opening": [
+      "A daughter of an exiled Florentine family gets a new surname by accident.",
+      "A ribbon of writing winds round her head.",
+      "The portrait has had an influence out of all proportion to its size."
+    ],
+    "refs": {
+      "u1_0": [
+        "Kathleen G. Arthur · Recovering Maria’s identity",
+        "https://ahnp.ub.uni-heidelberg.de/journals/mkhi/article/download/81812/75998#page=1"
+      ],
+      "w2_3": [
+        "Arthur · Silverpoint and the stages of decoration",
+        "https://ahnp.ub.uni-heidelberg.de/journals/mkhi/article/download/81812/75998#page=5"
+      ],
+      "u1_3": [
+        "Melissa Moreton · The colophon and hands in the volume",
+        "https://www.researchgate.net/figure/Colophon-within-scroll-around-portrait-of-San-Gaggio-nun-scribe-Maria-di-Ormanno-degli_fig2_375738291"
+      ],
+      "w2_2": [
+        "Biographical overview and references to Arthur",
+        "https://en.wikipedia.org/wiki/Maria_Ormani"
+      ]
+    }
+  },
+  "345": {
+    "name": "Sibylla von Bondorf",
+    "aliases": "Sibilla von Bondorff Poor Clares",
+    "life": "c. 1450–c. 1524",
+    "city": "Freiburg and Strasbourg",
+    "region": "Germany",
+    "year": 1478,
+    "topics": [
+      "t0",
+      "t15"
+    ],
+    "relation": [
+      "The space for a name",
+      "Pick a branch and see how far a written name will travel.",
+      "344_2",
+      "345_1"
+    ],
+    "events": [
+      [
+        "c.1450",
+        "Approximate birth date."
+      ],
+      [
+        "1478",
+        "Life of Francis made at Freiburg."
+      ],
+      [
+        "Later",
+        "Works in the Strasbourg community."
+      ],
+      [
+        "c.1524",
+        "Last years, date uncertain."
+      ]
+    ],
+    "opening": [
+      "Francis stands in for the trunk of a family tree.",
+      "In Munich he has attracted a congregation with long ears.",
+      "A note by a friar records the women for whom one of her books was made."
+    ],
+    "refs": {
+      "u2_1": [
+        "Badische Landesbibliothek · A signed picture and the communities",
+        "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/17784/file/BLB_Heiland-Justi_Sibilla_von_Bondorf.pdf#page=2"
+      ],
+      "w4_0": [
+        "British Library · Contents and decoration of Add MS 15710",
+        "https://searcharchives.bl.uk/catalog/032-002093395"
+      ],
+      "y2_0": [
+        "KdiH · Textual variants in the Munich leaves",
+        "https://kdih.badw.de/datenbank/handschrift/51/11/4"
+      ]
+    }
+  },
+  "346": {
+    "name": "Anna Rügerin",
+    "aliases": "Anna Rüger Augsburg Schönsperger",
+    "life": "active 1484",
+    "city": "Augsburg",
+    "region": "Germany",
+    "year": 1484,
+    "topics": [
+      "t16",
+      "t59"
+    ],
+    "relation": [
+      "Writing a name at the end",
+      "Follow a name through a line of type and round a portrait.",
+      "344_1",
+      "346_1"
+    ],
+    "events": [
+      [
+        "1467/68",
+        "Her mother marries the printer Johann Bämler."
+      ],
+      [
+        "1481",
+        "Thomas Rüger works with Johann Schönsperger."
+      ],
+      [
+        "22.VI.1484",
+        "Landrecht completed."
+      ],
+      [
+        "29.VII.1484",
+        "Book of forms and rhetoric dated."
+      ]
+    ],
+    "opening": [
+      "Two substantial books appeared thirty-seven days apart.",
+      "The city and printer are named in six lines at the end of a law book.",
+      "What could a capital letter tell us about her family?"
+    ],
+    "refs": {
+      "v3_0": [
+        "Berlin type repertory · Both editions and their extent",
+        "https://tw.staatsbibliothek-berlin.de/queries/editionlist.xql?id=of0830"
+      ],
+      "u3_0": [
+        "Staatsbibliothek zu Berlin · The type and its users",
+        "https://tw.staatsbibliothek-berlin.de/of0830"
+      ],
+      "x8_0": [
+        "The First Female Typographer · Family and colophons",
+        "https://stockholmstypografiskagille.se/typonyheter/the-first-female-typographer-ilt/"
+      ],
+      "u3_1": [
+        "Printing R-Evolution · Binding at Indersdorf",
+        "https://www.printingrevolution.eu/virtual-exhibition/how/"
+      ]
+    }
+  },
+  "347": {
+    "name": "Charlotte Guillard",
+    "aliases": "Carola Guillard Soleil d’Or Chevallon Rembolt",
+    "life": "c. 1485–1557",
+    "city": "Paris",
+    "region": "France",
+    "year": 1541,
+    "topics": [
+      "t16",
+      "t59"
+    ],
+    "relation": [
+      "The printer’s address",
+      "Augsburg ends with a date. Paris gives the sign to look for in the street.",
+      "346_1",
+      "347_1"
+    ],
+    "events": [
+      [
+        "1518",
+        "Succeeds Berthold Rembolt."
+      ],
+      [
+        "1520",
+        "Marries Claude Chevallon, following the BnF chronology."
+      ],
+      [
+        "1537",
+        "Resumes management in her own name."
+      ],
+      [
+        "1541",
+        "French Life of Jerome."
+      ],
+      [
+        "1546",
+        "Issues Jerome’s letters."
+      ],
+      [
+        "1557",
+        "Dies in Paris."
+      ]
+    ],
+    "opening": [
+      "The Golden Sun changed hands several times.",
+      "A life of Jerome offers its purchasers an unexpected range of extra reading.",
+      "The initials on a shield belong to a particular moment in a long career."
+    ],
+    "refs": {
+      "y0_2": [
+        "BnF · Names, dates and address",
+        "https://catalogue.bnf.fr/ark%3A/12148/cb14592871n"
+      ],
+      "y0_0": [
+        "Tarlton Law Library · Scale of production and an alternative marriage date",
+        "https://tarlton.law.utexas.edu/c.php?g=816420&p=6974663"
+      ],
+      "y0_3": [
+        "Florida · A device with Rembolt’s initials",
+        "https://web.uflib.ufl.edu/spec/rarebook/devices/rembolt1520.htm"
+      ],
+      "u4_2": [
+        "Gonville and Caius · Galen and the paper dispute",
+        "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/her-book/printers/charlotte-guillard-1557"
+      ],
+      "v4_1": [
+        "Library of Congress · Jerome’s letters in 1546",
+        "https://blogs.loc.gov/bibliomania/2024/05/03/tantalizingly-incomplete-charlotte-guillard-and-erasmus-of-rotterdam-in-1546/"
+      ]
+    }
+  },
+  "348": {
+    "name": "Yolande Bonhomme",
+    "aliases": "Yolanda Kerver Unicorn Licorne",
+    "life": "c. 1490–1557",
+    "city": "Paris",
+    "region": "France",
+    "year": 1539,
+    "topics": [
+      "t16",
+      "t59"
+    ],
+    "relation": [
+      "A shield between two beasts",
+      "Trade the lions for unicorns. What else would a bookseller have to change?",
+      "347_2",
+      "348_1"
+    ],
+    "events": [
+      [
+        "1522",
+        "Succeeds Thielman Kerver."
+      ],
+      [
+        "1523",
+        "Book of hours on vellum."
+      ],
+      [
+        "1526",
+        "Latin Bible."
+      ],
+      [
+        "1540",
+        "Gives evidence about the paper supply."
+      ],
+      [
+        "1552",
+        "Commissions church glass."
+      ],
+      [
+        "1557",
+        "Dies in Paris."
+      ]
+    ],
+    "opening": [
+      "The unicorns advertise a man who has been dead for seventeen years.",
+      "The printer gives her own name in red.",
+      "Her shop sign found another home in a church window."
+    ],
+    "refs": {
+      "u5_3": [
+        "BnF · Family, address and imprints",
+        "https://catalogue.bnf.fr/ark%3A/12148/cb12437659r"
+      ],
+      "u5_1": [
+        "Bridwell · A book of hours on vellum",
+        "https://bridwell.omeka.net/exhibits/show/fiftywomen/earlyprinters/bonhomme"
+      ],
+      "x9_2": [
+        "Bridwell · Woodcuts reused in the 1526 Bible",
+        "https://bridwell.omeka.net/exhibits/show/welcomeadditions/bibles/bonhomme"
+      ],
+      "v5_0": [
+        "SIEFAR · Production, paper and patronage",
+        "https://siefar.org/personnage/Yolande-Bonhomme/"
+      ]
+    }
+  },
+  "349": {
+    "name": "Cornelis Cort",
+    "aliases": "Cornelio Cort Giulio Romano",
+    "life": "c. 1533–1578",
+    "city": "Antwerp, Venice and Rome",
+    "region": "Low Countries",
+    "year": 1567,
+    "topics": [
+      "t16",
+      "t25"
+    ],
+    "relation": [
+      "An engraver and a letter writer",
+      "Which sitter makes the purpose of his hand clear?",
+      "341_1",
+      "349_2"
+    ],
+    "events": [
+      [
+        "c.1533",
+        "Born in the northern Netherlands."
+      ],
+      [
+        "1565–66",
+        "Works for Titian in Venice."
+      ],
+      [
+        "1571",
+        "Engraves the Martyrdom of Lawrence."
+      ],
+      [
+        "1578",
+        "Dies in Rome."
+      ]
+    ],
+    "opening": [
+      "An elephant has turned its back on the battle.",
+      "Titian found an engraver who could handle smoke.",
+      "A painter gives us a glimpse of the hand responsible."
+    ],
+    "refs": {
+      "y8_4": [
+        "Teeuwisse · Career and Italian commissions",
+        "https://www.teeuwisse.de/artist-index/cort-cornelis"
+      ],
+      "q3_0": [
+        "Met · Work published by Cock",
+        "https://www.metmuseum.org/art/collection/search/422814"
+      ],
+      "v6_0": [
+        "Met · Lawrence and the swelling line",
+        "https://www.metmuseum.org/art/collection/search/356246"
+      ],
+      "x4_0": [
+        "Met · Zama, another impression",
+        "https://www.metmuseum.org/art/collection/search/389779"
+      ]
+    }
+  },
+  "350": {
+    "name": "Philips Galle",
+    "aliases": "Philip Galle Philipp Galle Stradanus",
+    "life": "1537–1612",
+    "city": "Haarlem and Antwerp",
+    "region": "Low Countries",
+    "year": 1570,
+    "topics": [
+      "t16",
+      "t59"
+    ],
+    "relation": [
+      "Equipment under pressure",
+      "Choose one fragile object in the kitchen and one in the path of an elephant.",
+      "349_1",
+      "350_1"
+    ],
+    "events": [
+      [
+        "1537",
+        "Born in Haarlem."
+      ],
+      [
+        "After 1558",
+        "Engraves Bruegel’s Alchemist."
+      ],
+      [
+        "1560s",
+        "Publishes on his own account."
+      ],
+      [
+        "c.1570",
+        "Moves to Antwerp."
+      ],
+      [
+        "1590s",
+        "Publishes Nova Reperta."
+      ]
+    ],
+    "opening": [
+      "A family discovers how much an experiment has cost.",
+      "In another workshop sugar is being made into cones.",
+      "Galle changes jobs between the two pictures."
+    ],
+    "refs": {
+      "y3_4": [
+        "Teeuwisse · Training, publication and family",
+        "https://www.teeuwisse.de/artist-index/galle-philips"
+      ],
+      "v7_1": [
+        "Met · Bruegel, Galle and Cock",
+        "https://www.metmuseum.org/art/collection/search/366817?showOnly=openAccess"
+      ],
+      "q0_0": [
+        "Indiana University · Volcxken Diericx",
+        "https://space.artmuseum.indiana.edu/artists/16"
+      ],
+      "x3_0": [
+        "Met · Sugar refining, Collaert attribution",
+        "https://www.metmuseum.org/art/collection/search/659656"
+      ],
+      "x3_3": [
+        "Rijksmuseum · Alternative workshop attribution",
+        "https://www.rijksmuseum.nl/en/collection/object/Suikerraffinaderij--395508b1c0f03227234cdfe18575599e"
+      ],
+      "z7_2": [
+        "Sugar Machines · The olive mill comparison (journal access may be required)",
+        "https://doi.org/10.1093/ahr/121.2.403"
+      ],
+      "q1_3": [
+        "The American Yawp · Atlantic sugar and coerced labour",
+        "https://web.stanford.edu/dept/press/cgi-bin/yawp/chapter-02-making-an-atlantic-world.html"
+      ]
+    }
+  },
+  "351": {
+    "name": "Hieronymus Wierix",
+    "aliases": "Jerome Wierix Hieronymus Wiericz Nadal",
+    "life": "c. 1553–1619",
+    "city": "Antwerp",
+    "region": "Low Countries",
+    "year": 1586,
+    "topics": [
+      "t16",
+      "t15"
+    ],
+    "relation": [
+      "Time through a window",
+      "Which figures appear twice, and what happened between their appearances?",
+      "350_1",
+      "351_2"
+    ],
+    "events": [
+      [
+        "c.1553",
+        "Born in Antwerp."
+      ],
+      [
+        "1572–73",
+        "Enters the guild as a master’s son."
+      ],
+      [
+        "1586",
+        "Bearing the Body of Christ."
+      ],
+      [
+        "1587",
+        "Plantin complains about the brothers."
+      ],
+      [
+        "1593",
+        "Gospel images appear in Antwerp."
+      ]
+    ],
+    "opening": [
+      "A bearer looks for a signal to move.",
+      "Two women meet in a room with several views of the past and future.",
+      "The engraver supplied an alphabet to help readers get their bearings."
+    ],
+    "refs": {
+      "x0_3": [
+        "Met · Bearing the Body of Christ",
+        "https://www.metmuseum.org/art/collection/search/426212"
+      ],
+      "z0_0": [
+        "MSK Ghent · Identifying the Visitation",
+        "https://www.mskgent.be/en/collection/2014-g"
+      ],
+      "v8_0": [
+        "The Jesuitica Project · Wierix in Nadal’s programme",
+        "https://www.peeters-leuven.be/download_OA.php?id=9789042952003&name=The+Jesuitica+Project#page=100"
+      ],
+      "z3_0": [
+        "Biographical overview · Guild and Plantin correspondence",
+        "https://en.wikipedia.org/wiki/Hieronymus_Wierix"
+      ]
+    }
+  },
+  "352": {
+    "name": "Jan Wierix",
+    "aliases": "Johannes Johan Wierix Beck",
+    "life": "1549–c. 1615",
+    "city": "Antwerp, Delft and Brussels",
+    "region": "Low Countries",
+    "year": 1577,
+    "topics": [
+      "t16",
+      "t59"
+    ],
+    "relation": [
+      "Making a beard legible",
+      "Measure a few millimetres of beard against an entire group of mourners.",
+      "351_1",
+      "352_2"
+    ],
+    "events": [
+      [
+        "1549",
+        "Born in Antwerp."
+      ],
+      [
+        "1569",
+        "Work for Plantin."
+      ],
+      [
+        "1572–73",
+        "Registered as master."
+      ],
+      [
+        "1577",
+        "Stranding near Delft."
+      ],
+      [
+        "1579",
+        "Back in Antwerp."
+      ],
+      [
+        "c.1597",
+        "Study associated with Beck."
+      ]
+    ],
+    "opening": [
+      "A crowd is beginning to gather on a Dutch beach.",
+      "In a little silverpoint drawing a man turns above a ruff.",
+      "A print gives the sitter back his name."
+    ],
+    "refs": {
+      "z4_1": [
+        "Metalpoint Drawings in the Low Countries · Identification and dating",
+        "https://ora.ox.ac.uk/objects/uuid%3A7ff5e87d-8c3c-487f-8418-620c37496472/files/m81272ac2602761d67f47ab640a88823b#page=10"
+      ],
+      "z4_0": [
+        "Rijksmuseum · Engraved Beck, qualified attribution",
+        "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Hieronymus-Beck--114bd6b72e5ceb537587d92e48b2fdcc"
+      ],
+      "z5_0": [
+        "Biographical overview · Guild and Delft chronology",
+        "https://en.wikipedia.org/wiki/Johannes_Wierix"
+      ],
+      "q2_0": [
+        "Bowen and Imhof · Illustrated books for Plantin, list of plates",
+        "https://assets.cambridge.org/97805218/52760/frontmatter/9780521852760_frontmatter.pdf#page=7"
+      ],
+      "y5_0": [
+        "Maritime History Project · Stranding",
+        "https://mused.com/items/9192/whales-stranding-at-ter-heyde/"
+      ],
+      "y5_1": [
+        "FAMSF via AMICA · Dimensions and medium",
+        "https://luna.davidrumsey.com/amico1019369-46304.html"
+      ]
+    }
+  },
+  "353": {
+    "name": "Jan Sadeler I",
+    "aliases": "Johann Sadeler Jan Sadelèr Orlando di Lasso",
+    "life": "1550–1600",
+    "city": "Brussels, Antwerp, Munich and Venice",
+    "region": "Low Countries",
+    "year": 1585,
+    "topics": [
+      "t16",
+      "t59"
+    ],
+    "relation": [
+      "Music at court",
+      "Which folds survive when a sitter’s head is reduced to the size of a watch?",
+      "352_2",
+      "353_2"
+    ],
+    "events": [
+      [
+        "1550",
+        "Born in Brussels."
+      ],
+      [
+        "1572",
+        "Guild of Saint Luke in Antwerp."
+      ],
+      [
+        "1585",
+        "Prosapia after Maarten de Vos."
+      ],
+      [
+        "1593",
+        "Portrait of Lasso in Munich."
+      ],
+      [
+        "1600",
+        "Dies in Venice."
+      ]
+    ],
+    "opening": [
+      "An engraver and a composer share a patron.",
+      "The date of a death has to fit into an existing portrait.",
+      "In a stable the problem is finding room for three kings."
+    ],
+    "refs": {
+      "w10_2": [
+        "Web Gallery of Art · Metalwork, Antwerp and Bavaria",
+        "https://www.wga.hu/bio_m/s/sadeler/jan1/biograph.html"
+      ],
+      "w10_3": [
+        "Philadelphia Museum of Art · The family firm",
+        "https://www.philamuseum.org/exhibitions/the-sadelers-engravers-from-the-golden-age-of-antwerp-and-prague"
+      ],
+      "y6_0": [
+        "Real Academia · Signatures on Prosapia",
+        "https://www.academiacolecciones.com/estampas/inventario.php?id=C-47-078b"
+      ],
+      "y6_1": [
+        "Rijksmuseum · The sequence of virtues",
+        "https://www.rijksmuseum.nl/en/collection/object/Aanbidding-der-koningen-familie--91574489604033b785191d060d72682b"
+      ],
+      "y7_0": [
+        "Rijksmuseum · The musician at sixty-one",
+        "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Orlando-di-Lasso-op-61-jarige-leeftijd--aefdab11c5e1434390764fa2837e4dab"
+      ]
+    }
+  },
+  "354": {
+    "name": "Hendrick Goltzius",
+    "aliases": "Hendrik Goltz Four Disgracers",
+    "life": "1558–1617",
+    "city": "Haarlem and Rome",
+    "region": "Low Countries",
+    "year": 1588,
+    "topics": [
+      "t16",
+      "t17"
+    ],
+    "relation": [
+      "Hands at work",
+      "Try identifying an engraver from the cuff alone.",
+      "349_2",
+      "354_1"
+    ],
+    "events": [
+      [
+        "1558",
+        "Born near the present German–Dutch border."
+      ],
+      [
+        "1577",
+        "Moves to Haarlem."
+      ],
+      [
+        "1588",
+        "Draws his hand and engraves Icarus."
+      ],
+      [
+        "1589",
+        "The Great Hercules."
+      ],
+      [
+        "1590–91",
+        "Travels to Italy."
+      ],
+      [
+        "c.1600",
+        "Turns to oil painting."
+      ]
+    ],
+    "opening": [
+      "A hand drawn in pen looks as if it had been cut in copper.",
+      "A foot comes hurtling out of a circle.",
+      "Hercules displays an unexpected delicacy of touch."
+    ],
+    "refs": {
+      "y9_1": [
+        "Teylers Museum · The hand and Van Mander’s account",
+        "https://teylersmuseum.nl/nl/ontdek/topstukken/kunst/n-058/rechterhand"
+      ],
+      "x7_1": [
+        "Met · Career, travel and sculpture",
+        "https://www.metmuseum.org/de/essays/hendrick-goltzius-1558-1617"
+      ],
+      "v11_0": [
+        "Met · Icarus after Cornelis van Haarlem",
+        "https://www.metmuseum.org/art/collection/search/343580"
+      ],
+      "w11_0": [
+        "Met · The Great Hercules",
+        "https://www.metmuseum.org/art/collection/search/343586"
+      ],
+      "q4_1": [
+        "Kemper Art Museum · The horn and the club",
+        "https://www.kemperartmuseum.wustl.edu/research/artwork-essays/goltzius-hendrick-the-great-hercules-1589"
+      ]
+    }
+  }
+}

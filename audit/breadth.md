@@ -20,11 +20,11 @@ Use the individual figures in the depth register, excluding headings, introducti
 
 1. **No name match in the checked material.** The [name list](../research/e04/candidates.json) tests selected spellings in loaded artist and topic titles, chapters, guided readings and prompts, object titles and records, portrait entries and the syllabus. Search is case and accent insensitive. Check other spellings, course supplements, embedded captions and authority records manually before creating an ID. This is a candidate search, never proof of universal absence.
 2. **Examples of earlier mentions before a profile was added or considered.** Patinir appears in the northern material, Aertsen in the Hemessen chapter, Bassano in the El Greco chapter and Catena in the Venetian material. Use these references to connect the eventual profile. A name in an attribution dispute carries no presumption of authorship. The Jacopo Palma match in 30_16 concerns Palma Giovane, a different person from Palma Vecchio.
-3. **Profile without a period guided work.** 176 of 276 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e, twelve in E09f–g, twelve in E09h–i, twelve in E09j–k, twelve in E09l–m, twelve in E09n–o, twelve in E09p–q, six in E09r and twelve each in E09s and E09t. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
+3. **Profile without a period guided work.** 188 of 288 profiles dated 1250–1600 have no separate guided study. Ten predate E04a, six entered in E04a, five in E04b, six in E05, six in E06, six in E07, six in E08, six in E09, five in E09b, six in E09c, twelve in E09d–e, twelve in E09f–g, twelve in E09h–i, twelve in E09j–k, twelve in E09l–m, twelve in E09n–o, twelve in E09p–q, six in E09r and twelve each in E09s, E09t and E09u. Their existing records are listed below. Count a workshop or a pair of artists as one profile. An individual artwork can qualify by date even if its artist profile falls outside this group. Jan Brueghel’s Heidelberg is such a case.
 
 ## Research queue
 
-E09t complete. Continue at group 5. Use the [first-edition shortlist and review criteria](e09r.md) to select the next group. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
+E09u complete. Continue at group 7. Use the [first-edition shortlist and review criteria](e09r.md) to select the next group. The [Learning to See decision](../FOUNDATION-YEAR.md) pauses formal course production. These are leads with an object to investigate. Check attribution, reproduction terms and teaching usefulness on the current collection pages before publication. A record link alone confers no image rights.
 
 | Group | First investigations | What the new work can change |
 |---|---|---|
@@ -54,6 +54,7 @@ E09t complete. Continue at group 5. Use the [first-edition shortlist and review 
 | E09r · [Italy and Paris](e09r.md) | Margarito, Master of Saint Francis, Torriti, Honoré, Montbaston and Le Noir workshops. | Which parts of an object could different viewers see? How closely can a hand be identified? |
 | E09s · [Chapels and courts](e09s.md) | Six Tuscan and six northern profiles, from Ugolino di Nerio to the painter of the Wilton Diptych. | Who designed, supplied and finished the object? |
 | E09t · [From Barcelona to Ferrara](e09t.md) | Six Iberian and six northern Italian painters, from Borrassà to Bergognone. | What could a patron specify, and how did a workshop deliver it? |
+| E09u · [Whose name is on the page?](e09u.md) | Embroidery, manuscripts, printing and engraving from Mabel of Bury to Goltzius. | What work can we assign to a named maker, scribe or publisher? |
 
 Review [individual coverage](artist-depth.json) after each group. Look for an intelligible career, dated evidence, close visual discussion, useful comparisons and clear limits on attribution. Counts flag cases for reading. Avoid padding to match a target length.
 
@@ -66,7 +67,7 @@ Keep the ten pre-E04a gaps visible without scheduling them ahead of new artists.
 - Sculpture · Nicola Pisano 79_1–2 and Giovanni Pisano 80_1.
 - Textiles · Pieter van Aelst workshop 127_1–2 and Pannemaker 128_1–2.
 
-E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e, E09f–g, E09h–i, E09j–k, E09l–m, E09n–o, E09p–q, E09r, E09s and E09t also introduce profiles a177–a342 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
+E04a, E04b, E05, E06, E07, E08, E09, E09b, E09c, E09d–e, E09f–g, E09h–i, E09j–k, E09l–m, E09n–o, E09p–q, E09r, E09s, E09t and E09u also introduce profiles a177–a354 without standalone studies. Keep E10 deferred while formal course development is paused. New artists come first.
 
 ## Check after each publication
 

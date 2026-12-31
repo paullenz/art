@@ -2676,7 +2676,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 6,
-    "connections": 3,
+    "connections": 4,
     "id": "a334"
   },
   {
@@ -2746,7 +2746,7 @@
     "sections": 6,
     "inline_pairs": 2,
     "timeline_events": 5,
-    "connections": 2,
+    "connections": 4,
     "id": "a341"
   },
   {
@@ -2758,5 +2758,125 @@
     "timeline_events": 5,
     "connections": 2,
     "id": "a342"
+  },
+  {
+    "name": "Mabel of Bury St Edmunds",
+    "reading_words": 1266,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 3,
+    "id": "a343"
+  },
+  {
+    "name": "Maria Ormani",
+    "reading_words": 1247,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a344"
+  },
+  {
+    "name": "Sibylla von Bondorf",
+    "reading_words": 1312,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 2,
+    "id": "a345"
+  },
+  {
+    "name": "Anna Rügerin",
+    "reading_words": 1220,
+    "period_views": 1,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 4,
+    "id": "a346"
+  },
+  {
+    "name": "Charlotte Guillard",
+    "reading_words": 1231,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a347"
+  },
+  {
+    "name": "Yolande Bonhomme",
+    "reading_words": 1217,
+    "period_views": 1,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a348"
+  },
+  {
+    "name": "Cornelis Cort",
+    "reading_words": 1208,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 4,
+    "connections": 5,
+    "id": "a349"
+  },
+  {
+    "name": "Philips Galle",
+    "reading_words": 1217,
+    "period_views": 2,
+    "sections": 6,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 3,
+    "id": "a350"
+  },
+  {
+    "name": "Hieronymus Wierix",
+    "reading_words": 1210,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a351"
+  },
+  {
+    "name": "Jan Wierix",
+    "reading_words": 1210,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 6,
+    "connections": 3,
+    "id": "a352"
+  },
+  {
+    "name": "Jan Sadeler I",
+    "reading_words": 1230,
+    "period_views": 2,
+    "sections": 7,
+    "inline_pairs": 2,
+    "timeline_events": 5,
+    "connections": 2,
+    "id": "a353"
+  },
+  {
+    "name": "Hendrick Goltzius",
+    "reading_words": 1209,
+    "period_views": 3,
+    "sections": 7,
+    "inline_pairs": 3,
+    "timeline_events": 6,
+    "connections": 2,
+    "id": "a354"
   }
 ]

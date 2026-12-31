@@ -2927,6 +2927,137 @@
         "342_1",
         "342_2"
       ]
+    },
+    {
+      "id": "a343",
+      "name": "Mabel of Bury St Edmunds",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "343_1",
+        "343_2"
+      ]
+    },
+    {
+      "id": "a344",
+      "name": "Maria Ormani",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "344_1",
+        "344_2"
+      ]
+    },
+    {
+      "id": "a345",
+      "name": "Sibylla von Bondorf",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "345_1",
+        "345_2"
+      ]
+    },
+    {
+      "id": "a346",
+      "name": "Anna Rügerin",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "346_1"
+      ]
+    },
+    {
+      "id": "a347",
+      "name": "Charlotte Guillard",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "347_1",
+        "347_2"
+      ]
+    },
+    {
+      "id": "a348",
+      "name": "Yolande Bonhomme",
+      "views": 1,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "348_1"
+      ]
+    },
+    {
+      "id": "a349",
+      "name": "Cornelis Cort",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "349_1",
+        "349_2"
+      ]
+    },
+    {
+      "id": "a350",
+      "name": "Philips Galle",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "350_1",
+        "350_2"
+      ]
+    },
+    {
+      "id": "a351",
+      "name": "Hieronymus Wierix",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "351_1",
+        "351_2"
+      ]
+    },
+    {
+      "id": "a352",
+      "name": "Jan Wierix",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "352_1",
+        "352_2"
+      ]
+    },
+    {
+      "id": "a353",
+      "name": "Jan Sadeler I",
+      "views": 2,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "353_1",
+        "353_2"
+      ]
+    },
+    {
+      "id": "a354",
+      "name": "Hendrick Goltzius",
+      "views": 3,
+      "guided": 0,
+      "portraits": 0,
+      "records": [
+        "354_1",
+        "354_2",
+        "354_3"
+      ]
     }
   ],
   "possible_mentions": {
@@ -3134,6 +3265,8 @@
       "t59",
       "a215",
       "a216",
+      "a349",
+      "a350",
       "42_10",
       "catalogue",
       "records"
@@ -3143,6 +3276,7 @@
       "a214",
       "a216",
       "a217",
+      "a350",
       "42_10",
       "catalogue",
       "records"
@@ -3488,6 +3622,7 @@
       "a222",
       "a271",
       "a310",
+      "a349",
       "catalogue",
       "records"
     ],
@@ -3605,6 +3740,7 @@
       "a283",
       "a284",
       "a286",
+      "a350",
       "catalogue",
       "records"
     ],
