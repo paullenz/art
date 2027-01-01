@@ -91,11 +91,11 @@ const ReaderNav=(()=>{
   }
   let returnTo
   const choices=[
-    ['discover','Discover something','One picture and its story in two minutes'],
-    ['study','Picture guides','Three pictures to spend a little time with'],
-    ['ideas','Understand a subject','From the Renaissance to everyday life'],
-    ['course','Learn systematically','Start or resume the weekly course'],
-    ['gallery','Explore the collection','Browse pictures or find an artist'],
+    ['discover','Discover a picture','One work and its story in two minutes'],
+    ['study','Three pictures, one idea','Short illustrated guides'],
+    ['ideas','Explore a subject','From the Renaissance to everyday life'],
+    ['course','Take the course','Start or resume the weekly course'],
+    ['gallery','Browse the collection','Find an artist or artwork'],
     ['visits','Visit a gallery','Plan a visit to Oxford or London']
   ]
   function setupMenu(){
@@ -135,7 +135,7 @@ const ReaderNav=(()=>{
     [/manuscript|illumina|ivory|tapestr|books?/,'bookarts','Changing hands · books, ivory and tapestry'],
     [/manuscript|illuminat|women|female|embroider/,'imprints','Whose name is on the page?'],
     [/rooms?|interior|perspective/,'guide/rooms','How does a room become believable?'],
-    [/bruegel|harvest|seasons?/,'seasons','Bruegel · A year in six paintings'],
+    [/bruegh?el|harvest|seasons?/,'seasons','Bruegel · A year in six paintings'],
     [/durer|printmaking|engrav/,'prints','Dürer · The print room'],
     [/oil paint|glaze/,'t14','Oil, light and reflection'],
     [/caravaggio|cardsharps/,'threshold','Italy at the turn of 1600']
@@ -180,7 +180,7 @@ const ReaderNav=(()=>{
     $('#count').setAttribute('role','status')
     row.insertAdjacentHTML('afterend','<div id="subjectMatches"></div>')
     if(page==='ideas'){
-      heading.textContent='Understand a subject'
+      heading.textContent='Explore a subject'
       $('#results').before(Object.assign(document.createElement('h2'),{className:'topicHeading',textContent:'Movements, techniques and history'}))
     }
     if(page==='gallery')heading.insertAdjacentHTML('afterend','<div class="browseLinks">'+link('artists','Browse artists')+link('timeline','Timeline')+link('compare','Compare pictures')+'</div>')

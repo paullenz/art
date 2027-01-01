@@ -972,9 +972,9 @@ const Comparisons=(()=>{
    }
    input.oninput=refresh
    submit.onclick=()=>location.hash='compare/'+chosen.join('/')
-   select(0)
+   select(initial.length===1?1:0)
  }
- function index(){
+ function index(first){
    const prompts=availablePrompts()
    const state=history.state?.comparisons||{}
    main.innerHTML=`<section class="comparePage compareIndex"><h1>Compare two works</h1>
@@ -985,13 +985,13 @@ const Comparisons=(()=>{
    const tabs=[...main.querySelectorAll('.pairModes button')]
    const browser=$('.pairBrowser'),custom=$('.workPicker'),search=browser.querySelector('input')
    search.value=state.q||''
-   let mode=state.mode||0,limit=state.limit||12
+   let mode=state.mode??(first?2:0),limit=state.limit||12
    function refresh(){
      history.replaceState({...history.state,comparisons:{mode,q:search.value,limit}},'')
      tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===mode))
      browser.hidden=mode===2
      custom.hidden=!browser.hidden
-     if(mode===2)return picker(custom)
+     if(mode===2)return picker(custom,first?[first]:[])
      custom.replaceChildren()
      const terms=words(search.value)
      const filtered=(mode?prompts:readings).filter(k=>fits(cleanTitle([pairReadings[k]?.[0],...k.split('/').map(subject),comparisonNotes[k]].join(' ')),terms))
