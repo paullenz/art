@@ -70,35 +70,80 @@ const Explore=(()=>{
       ["An egg on a thread", "14_4", "discover/14_4"],
       ["A harbour for Utopia", "141_4", "discover/141_4"],
       ["The sleeping lion", "43_13", "discover/43_13"],
-      ["A visitor on a sunbeam", "47_2", "discover/47_2"]],
+      ["A visitor on a sunbeam", "47_2", "discover/47_2"],
+      ["Two pins and a length of linen", "47_1", "discover/47_1"],
+      ["A conversation round a corner", "6_12", "discover/6_12"],
+      ["A goblet with two tops", "138_3", "discover/138_3"],
+      ["Who brought the bathwater?", "154_2", "discover/154_2"],
+      ["The horse that needs to turn", "15_1", "discover/15_1"],
+      ["A fourth head among the shepherds", "25_4", "discover/25_4"],
+      ["How many dinners in one fish?", "42_4", "discover/42_4"],
+      ["A street that fits on a stage", "169_3", "discover/169_3"],
+      ["A curl cut in stone", "176_3", "discover/176_3"]],
     5:[['Visitors in the mirror','12_1','12_1'],['A blue sleeve','30_4','30_4'],['A goddess comes ashore','17_13','17_13'],
       ["A storm across the river", "29_3", "29_3"],
       ["A dome for Florence", "7_1", "7_1"],
       ["Jeremiah up close", "6_16", "6_16"],
       ["The weight of a body", "13_1", "13_1"],
       ["David after the fight", "9_1", "9_1"],
-      ["A painter at the spinet", "73_1", "73_1"]],
+      ["A painter at the spinet", "73_1", "73_1"],
+      ["Night falls on the flock", "82_1", "82_1"],
+      ["Climbing the Louvre by daylight", "164_2", "164_2"],
+      ["A skull on a shield", "43_17", "43_17"],
+      ["A boat on the Neckar", "70_2", "70_2"],
+      ["The midwife’s hands", "144_2", "144_2"],
+      ["An archangel weighs a soul", "173_4", "173_4"],
+      ["How to build a monster", "135_1", "135_1"],
+      ["The terrace by the water", "18_10", "18_10"],
+      ["Asleep against the tomb", "14_1", "14_1"]],
     10:[['A village on ice','42_25','guide/snow'],['The face in the crowd','17_5','guide/crowds'],['An uneasy truce','43_1','guide/animals'],
       ["A portrait in your pocket", "146_1", "guide/miniatures"],
       ["Where to seat Judas", "5_2", "guide/supper"],
       ["Who’s steering the horse?", "23_4", "guide/horses"],
       ["How to keep a flower", "20_5", "guide/flowers"],
       ["Three ways for an angel to arrive", "3_1", "guide/angels"],
-      ["A city worth living in", "4_10", "guide/city"]],
+      ["A city worth living in", "4_10", "guide/city"],
+      ["A throne for the Virgin", "0_1", "guide/thrones"],
+      ["How heavy is a dead man?", "16_8", "guide/weight"],
+      ["A fly and a missing face", "149_2", "guide/artifice"],
+      ["Across an empty square", "24_1", "guide/square"],
+      ["The instant before impact", "15_6", "guide/war"],
+      ["Is she expecting a child?", "14_9", "guide/secrets"],
+      ["Making the impossible work", "43_18", "guide/oddities"],
+      ["From a capital A to a human body", "43_31", "guide/drawing"],
+      ["How long can you hold that pose?", "165_4", "guide/stone"]],
     20:[['Who else is in the room?','12_1','discover/12_1','guide/glass','compare/12_1/48_1'],['The working year','42_23','guide/harvest','42_25','compare/42_1/42_25'],['Reading a portrait','44_4','discover/44_4','guide/faces','30_4'],
       ["The price of gold", "50_2", "discover/50_2", "guide/money", "compare/12_1/48_1"],
       ["Painting yourself at work", "68_1", "discover/68_1", "guide/self", "155_2"],
       ["How to look prosperous", "32_7", "discover/32_7", "guide/dress", "compare/30_4/32_7"],
       ["Finding shelter", "49_1", "discover/49_1", "guide/earth", "compare/18_11/18_2"],
       ["A room inside a wall", "10_7", "discover/10_7", "guide/columns", "28_2"],
-      ["Death calls on a knight", "44_7", "discover/44_7", "guide/death", "43_6"]],
+      ["Death calls on a knight", "44_7", "discover/44_7", "guide/death", "43_6"],
+      ["A forest upstairs at Hardwick", "168_1", "discover/168_1", "guide/buildings", "compare/167_2/168_2"],
+      ["When the tools lie idle", "43_38", "discover/43_38", "guide/tools", "43_11"],
+      ["Who gets a share of supper?", "33_13", "discover/33_13", "42_6", "compare/213_2/42_7"],
+      ["A mourner turns his head", "142_1", "discover/142_1", "6_14", "compare/142_2/142_4"],
+      ["Saint George on horseback", "137_2", "discover/137_2", "157_1", "compare/137_2/138_2"],
+      ["A hand held out", "162_2", "discover/162_2", "guide/touch", "157_3"],
+      ["Insects among the letters", "154_1", "discover/154_1", "198_1", "compare/194_1/198_2"],
+      ["A child on the road", "1_3", "discover/1_3", "guide/journeys", "135_2"],
+      ["Can you recognise a queen?", "150_2", "discover/150_2", "149_1", "compare/150_2/153_1"]],
     45:[['A season with Bruegel','42_25','guide/snow','a42','compare/42_1/42_25'],['The printmaker’s eye','43_1','guide/animals','a43','compare/43_11/43_13'],['Looking with Leonardo','22_100','guide/light','a22','compare/22_10/22_102'],
       ["Giotto and the gestures of grief", "2_7", "guide/grief", "a2", "compare/16_8/2_7"],
       ["Botticelli’s restless air", "17_12", "guide/wind", "a17", "compare/17_12/17_14"],
       ["Into the woods with Uccello", "15_7", "guide/woods", "a15", "compare/15_2/15_7"],
       ["Michelangelo’s readers and their hands", "27_5", "guide/books", "a27", "compare/27_4/27_5"],
       ["Titian takes flight", "30_7", "guide/flight", "a30", "compare/30_7/30_9"],
-      ["The far side of Bosch’s garden", "21_3", "guide/heaven", "a21", "compare/21_3/21_5"]]
+      ["The far side of Bosch’s garden", "21_3", "guide/heaven", "a21", "compare/21_3/21_5"],
+      ["Duccio leaves the shore", "1_1", "guide/water", "a1", "compare/1_1/1_9"],
+      ["Ghiberti and the knife above Isaac", "8_8", "guide/danger", "a8", "compare/7_4/8_8"],
+      ["Masaccio puts three moments on one wall", "10_3", "guide/time", "a10", "compare/10_3/10_5"],
+      ["Keeping watch with Mantegna", "16_2", "guide/sleep", "a16", "compare/16_2/2_6"],
+      ["Donatello’s two Davids", "9_8", "guide/heroes", "a9", "compare/9_8/9_1"],
+      ["The Limbourg brothers at the duke’s table", "83_2", "guide/food", "a83", "compare/83_1/83_2"],
+      ["Jean Fouquet at the French court", "155_1", "guide/kings", "a155", "compare/155_1/158_2"],
+      ["The Portinari family and Hugo van der Goes", "20_4", "guide/patrons", "a20", "compare/20_1/20_4"],
+      ["Pietro Lorenzetti and the father next door", "5_9", "guide/birth", "a5", "compare/5_9/81_1"]]
   }
   function trailLink(time,n,step,text){
     const route=walks[time][n][step+2]
@@ -106,10 +151,12 @@ const Explore=(()=>{
   }
   function wander(t){
     const time=Object.hasOwn(walks,t)?t:'10'
-    main.innerHTML=`<section class="wander"><small>Time to look</small><h1>Take a wander</h1><p>Choose one of 45 walks through the collection. The times are approximate. Linger as long as you like.</p>
+    // Put the latest additions first without renumbering journeys in browser history.
+    const cards=walks[time].map(([name,id],n)=>trailLink(time,n,0,`<div class="roomCard">${img(id,'')}<small>${artist(W[id]).title}</small><h3>${name} →</h3></div>`))
+    main.innerHTML=`<section class="wander"><small>Time to look</small><h1>Take a wander</h1><p>Choose one of ${Object.values(walks).flat().length} walks through the collection. The times are approximate. Linger as long as you like.</p>
       <div class="times">${Object.keys(walks).map(k=>`<a href="#wander/${k}" ${time===k?'aria-current="page"':''}>${k} min</a>`).join('')}</div>
       <h2>${({2:'One detail to notice',5:'Spend time with a work',10:'Three pictures, one idea',20:'Three short stops',45:'A guide, an essay and a comparison'})[time]}</h2>
-      <div class="roomCards">${walks[time].map(([name,id,...steps],n)=>trailLink(time,n,0,`<div class="roomCard">${img(id,'')}<small>${artist(W[id]).title}</small><h3>${name} →</h3></div>`)).join('')}</div></section>`
+      <div class="roomCards">${cards.slice(9).concat(cards.slice(0,9)).join('')}</div></section>`
   }
   let journey
   document.addEventListener('click',e=>{

@@ -3,7 +3,7 @@ const ReadingRoom=(()=>{
   const releases=[
     ['2027-01-01','editorial','29_3','How this site is made','Who ordered the storm? What we can learn from a Venetian collector’s study.'],
     ['2027-01-01','details','35_2','Guess the detail','Twelve close-ups. Can you place each one before seeing the whole picture?'],
-    ['2027-01-01','wander','44_4','Take a wander','Thirty new walks bring the choice to 45, from a fly on a frame to a journey through Bosch’s garden.'],
+    ['2027-01-01','wander','42_4','Take a wander','Choose from 90 walks, from a curl cut in stone to a meeting with Donatello’s two Davids.'],
     ['2027-01-01','a42/section/8','42_25','Bruegel, newly illustrated','See the two Towers of Babel together in the essay.'],
     ['2027-01-01','compare/42_1/42_25','42_1','How steep is that hill?','A new comparison of Bruegel’s harvesters and hunters.'],
     ['2026-12-31','threshold','355_1','Italy at the turn of 1600','From Arcimboldo’s imperial portrait to Caravaggio’s card players.'],
