@@ -95,6 +95,7 @@ const Wayfinding=(()=>{
     const reading=main.querySelector('.reading')
     const sections=[...main.querySelectorAll('.reading .passage h2[id^="part-"]')]
     if(!reading||sections.length<3)return
+    if(page==='a42')BruegelPlates.illustrate(sections)
     const id=entry(page).im||page
     const mins=Math.max(1,Math.round([...reading.querySelectorAll('.passage p')].reduce((n,p)=>n+p.textContent.trim().split(/\s+/).length,0)/220))
     const bar=document.createElement('div')
@@ -107,7 +108,14 @@ const Wayfinding=(()=>{
     if(W[id]&&!W[id].external){
       const button=document.createElement('button')
       button.textContent='View picture'
-      button.onclick=()=>show(id)
+      button.onclick=()=>{
+        const passage=sections[Math.max(0,current)].closest('.passage')
+        const pictures=page==='a42'?[...passage.querySelectorAll('.openPlate,.plate img[role=button]')]:[]
+        const distance=pic=>Math.abs(pic.getBoundingClientRect().top+pic.offsetHeight/2-innerHeight/2)
+        const nearest=pictures.sort((a,b)=>distance(a)-distance(b))[0]
+        if(nearest)nearest.click()
+        else show(id)
+      }
       bar.insertBefore(button,top)
     }
     reading.prepend(bar)
