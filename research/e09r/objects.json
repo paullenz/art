@@ -18,7 +18,11 @@
     ],
     "path": "plates/313_1.jpg",
     "sha256": "f1d28180f6f91472c5a29d5cf67dffdd56a9e1e783c977e23b0b68d7328d5d31",
-    "cc": "by/3.0"
+    "cc": "by/3.0",
+    "reading": [
+      "On either side of the throne broad dark bands turn eight little scenes into two tidy rows. Inside the compartments nothing stays tidy for long. A blade projects over a row of heads and a dark creature seems to have outgrown its allotted space.",
+      "In the middle the smallest gestures count. Against the expanse of Mary’s dress even the child’s raised fingers are easy to pick out."
+    ]
   },
   "313_2": {
     "title": "Saint Francis of Assisi",
@@ -39,7 +43,11 @@
     ],
     "path": "plates/313_2.jpg",
     "sha256": "446eddf85f7837729ffd67f110cbd3e7510f9ff7280c3e845a2817812254b891",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A cord drops from the waist in a long pale line, its knots just visible against the folds of brown. Then the cloth lifts clear of the toes. At the foot of a panel almost entirely given over to a habit the bare feet look very exposed.",
+      "The eyes in this version meet ours. An X-ray shows an earlier Francis looking up beneath the painted surface."
+    ]
   },
   "314_1": {
     "title": "The Deposition",
@@ -60,7 +68,11 @@
     ],
     "path": "plates/314_1.jpg",
     "sha256": "3e649fa8233af106583ca5af7ed7a023d925ca3f82ef7457508ed9f8169c66f0",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A little green platform raises one man just high enough to take Christ against his chest. On the far side of the blue upright a sloping ladder gives another man a foothold. Each support has been fitted into a different scrap of space.",
+      "At the foot of the cross a thin red line runs down the blue. It leads to the one patch of ground everyone has kept clear."
+    ]
   },
   "314_2": {
     "title": "Saint Francis displaying his wounds",
@@ -81,7 +93,11 @@
     ],
     "path": "plates/314_2.jpg",
     "sha256": "16a301a3dfac97a15e4a3761c822d09b706df685a187529c1eb76e04424e20b1",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The pages are almost square to us. Francis’s head turns a little to one side. It’s as if he could go on showing us the words while attending to something elsewhere in the church.",
+      "The red cross above the book and the dark marks on hands and feet are small enough to miss from a distance. Closer up they bring the injuries of the Crucifixion into the standing figure of a friar."
+    ]
   },
   "314_3": {
     "title": "Saint John the Evangelist",
@@ -102,7 +118,11 @@
     ],
     "path": "plates/314_3.jpg",
     "sha256": "e961ac7a221b439cdf28deab5a2c551992bab4ef6bc6d8040930d88815671f83",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The arch follows the curve of John’s head, leaving a narrow patch of gold on one side and a wide one on the other. His gaze crosses the wider space towards a neighbour who’s gone missing.",
+      "A roll lies diagonally across his chest. The pale cloak doubles back beneath it, turning a small bundle of writing into the centre of a great sweep of cloth."
+    ]
   },
   "315_1": {
     "title": "The Coronation of the Virgin",
@@ -123,7 +143,11 @@
     ],
     "path": "plates/315_1.jpg",
     "sha256": "3531775d8891a3388f28a7c4dca39466cf6a09ff477697b00848237bf514fd87",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Two figures share a circle of deep blue. Outside it the gold fills with curling stems. Follow a single curve outwards and it turns back on itself, carrying the eye round towards the throne again.",
+      "At the foot of the circle a row of windows breaks the gold. See how carefully the scene below fits between the openings, directly under the pair above."
+    ]
   },
   "315_2": {
     "title": "The apse of Saint John Lateran",
@@ -145,7 +169,11 @@
     "path": "plates/315_2.jpg",
     "sha256": "bedea8793c358e22b2ac9b56a71a7a935515db6462b05018331886d601411e38",
     "cc": "by-sa/2.5",
-    "attribution": "After Jacopo Torriti, remade in the nineteenth century"
+    "attribution": "After Jacopo Torriti, remade in the nineteenth century",
+    "reading": [
+      "A narrow cross rises between the two groups. Across all that gold its upright looks almost as slight as a thread. Above it a single face, set in a dark patch of sky, looks straight down the church.",
+      "The apse was remade in the nineteenth century. The photograph lets us compare the heights of the saints and find the smaller figures at their feet. Individual pieces of glass are much harder to date."
+    ]
   },
   "316_1": {
     "title": "Chastity and Lust · La Somme le roi",
@@ -167,7 +195,11 @@
     "path": "plates/316_1.jpg",
     "sha256": "9412971ab3fd43f789120b7273ef98f036954d8a7f32e286cfa73e3b4d9f602e",
     "cc": "",
-    "attribution": "Attributed to Master Honoré"
+    "attribution": "Attributed to Master Honoré",
+    "reading": [
+      "A narrow cross divides the gold into four tidy rectangles. The outstretched arm at the lower right almost defeats the arrangement. One figure has turned to go while the other still has hold of his coat.",
+      "Look up at the cloth dangling from the wrist above. In the space of a few inches a loose length of fabric has turned into a means of holding someone against his will."
+    ]
   },
   "316_2": {
     "title": "The death of the Virgin · Book of Hours",
@@ -189,7 +221,11 @@
     "path": "plates/316_2.jpg",
     "sha256": "7f6bc780cf5eb62f571db0c4e6ef430ebd593b6f25555799c6cff2f88a4e0f50",
     "cc": "",
-    "attribution": "Attributed to Master Honoré"
+    "attribution": "Attributed to Master Honoré",
+    "reading": [
+      "Start at the foot of the bed and follow the red coverlet towards Mary’s head. It bunches into folds just where the curve of the letter begins to close in. Above it, heads and haloes fill the remaining space.",
+      "At the bottom of the page a bird perches on a bare stem. After the crush inside the D there’s enough room in the margin for it to fly."
+    ]
   },
   "317_1": {
     "title": "A woman working at a desk · Roman de la Rose",
@@ -211,7 +247,11 @@
     "path": "plates/317_1.jpg",
     "sha256": "b40e6492e73171b006feb645a1d358e32b198aef47d9909de7fad90f7ceb6142",
     "cc": "by/4.0",
-    "attribution": "Montbaston workshop, attributed to Jeanne de Montbaston"
+    "attribution": "Montbaston workshop, attributed to Jeanne de Montbaston",
+    "reading": [
+      "The same ruled line supports a chair, a woman and her desk. Just past the foot of the desk it turns a corner and puts out leaves. A line the scribe could use to keep the writing straight has become a floor and a garden.",
+      "The woman has her eyes on the page. We have a better view of what she’s doing than of her face, a poor starting point for a confident identification."
+    ]
   },
   "317_2": {
     "title": "A nun gathering phalluses · Roman de la Rose",
@@ -233,7 +273,11 @@
     "path": "plates/317_2.jpg",
     "sha256": "8c787fb7b1f64a405e56780905684893819f37fbc5fa1aa3e013ae95a607f222",
     "cc": "by/4.0",
-    "attribution": "Montbaston workshop, attributed to Jeanne de Montbaston"
+    "attribution": "Montbaston workshop, attributed to Jeanne de Montbaston",
+    "reading": [
+      "From the end of the line of writing a stem curls down and out across the empty parchment. Beside it a second stem has sprouted a crop of phalluses. The nun is just tall enough to reach the lowest branch.",
+      "A few strokes were enough to tilt the basket so that we can see inside it. The joke depends on where the reader is sitting as much as on what grows on the tree."
+    ]
   },
   "318_1": {
     "title": "The Three Living and the Three Dead · Prayer Book of Bonne of Luxembourg",
@@ -255,7 +299,11 @@
     "path": "plates/318_1.jpg",
     "sha256": "647ceba7589de6a8d1c33c79dbd375f4d255f3b18541c44227499fa7e1fa5666",
     "cc": "",
-    "attribution": "Attributed to Jean Le Noir and workshop, possibly including Bourgot"
+    "attribution": "Attributed to Jean Le Noir and workshop, possibly including Bourgot",
+    "reading": [
+      "Close the book and the two groups will come face to face. Open it flat and a strip of parchment, two painted borders and the deep crease of the binding keep them apart.",
+      "The colour changes abruptly at the fold. The horses crowd together against red. Across the gap, against a deep blue, each of the dead has space to turn and speak."
+    ]
   },
   "318_2": {
     "title": "The Three Dead · detail",
@@ -277,6 +325,10 @@
     "path": "plates/318_2.jpg",
     "sha256": "22aca60b1358f5792f8d48e809733cc987deb7b3d33cd7ccfc13afb5c0255be1",
     "cc": "",
-    "attribution": "Attributed to Jean Le Noir and workshop, possibly including Bourgot"
+    "attribution": "Attributed to Jean Le Noir and workshop, possibly including Bourgot",
+    "reading": [
+      "A length of white cloth falls from the first figure’s head and trails on the ground. At the centre a second shroud has slipped from one shoulder. On the right the pale lines against the blue are the bones themselves.",
+      "The last head turns sharply towards its neighbours. With no lips left to move, the gap between the jaws does a surprisingly good job of suggesting speech."
+    ]
   }
 }
