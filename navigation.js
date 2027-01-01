@@ -7,22 +7,22 @@ const ReaderNav=(()=>{
       pictures:[
         ['5_9','A wall goes missing',
           'The white upright between the bed and the women coming in from the right seems to be part of the frame. Down at floor level, though, the women could easily walk round it.',
-          'Pietro Lorenzetti has given us a view rather like the one you get when you open the front of a dolls’ house. We can see the birth of Mary in the bedroom and the men waiting outside it. Nobody in the house enjoys quite that freedom.',
+          'Open the front of a dolls’ house and you get much the same view. We can see the birth of Mary in the bedroom and the men waiting outside it. Nobody in the house enjoys quite that freedom.',
           'The tiles in the waiting room on the left give us a rough measure of the house. Cover the bedroom for a moment. From the way the seated men fit between the walls, how big would you expect the adjoining room to be? Now uncover it and see how much of the house the bed alone occupies.'],
         ['10_7','The ceiling gives you a place to stand',
           'The curved ceiling above the cross is lined with square recesses. They get smaller as they recede. Trace the long edges of the rows towards one another and carry them on down past the cross.',
           'They converge low down, near the ledge where the two people kneel. That is roughly the height of your eyes if you stand in the church where Masaccio painted this fresco. The higher the ceiling seems to soar, the more precisely the painter has placed you on the floor.',
-          'You can test this at home. Stand up, look at the join between the ceiling and a side wall, then sit down without taking your eyes off it. Watch the angle change. Masaccio had to choose which of those two views his visitors would get.'],
+          'Stand up, look at the join between the ceiling and a side wall, then sit down without taking your eyes off it. How far does the angle change? Masaccio had to choose which of those two views his visitors would get.'],
         ['12_1','The room continues behind you',
           'The floorboards lead straight to the back wall. There, between the two heads, a small round mirror offers a view in the opposite direction.',
           'In the glass you can see the backs of the couple and, further away, two figures at a doorway. The visitors in the doorway occupy much the same position as we do in front of the painting.',
-          'Try to draw a plan of the room with the window on the left and the bed on the right. The near wall is the hard part. The mirror gives you evidence for a door, but a curved surface is a treacherous instrument for measuring the width of a room.']
+          'Draw the window on the left and the bed on the right. Where would you put the wall nearest us? The mirror gives you evidence for a door, but a curved surface is a treacherous instrument for measuring the width of a room.']
       ],
-      conclusion:'Lorenzetti gives you the freedom to look into two rooms at once. Masaccio finds you a particular spot in the church. Van Eyck goes a step further and gives you company there.'
+      conclusion:'In Lorenzetti’s house no one else can see as much as we can. Stand in front of Van Eyck’s mirror and we may already have company.'
     },
     thrones:{
       name:'How do you paint someone sitting down?',
-      intro:'Somewhere under all that cloth are Mary’s knees. Much depends on whether we can tell just where they are.',
+      intro:'Somewhere under all that cloth are Mary’s knees. Can you put a finger on each one?',
       pictures:[
         ['0_1','Gold lines trace a bend',
           'Below the child, fine gold strokes spread across the blue robe, turn a corner and run down towards Mary’s feet. The bend comes just where the thigh ends and the shin begins.',
@@ -33,30 +33,30 @@ const ReaderNav=(()=>{
           'A narrow line of gold winds across the blue. It changes direction just beneath the child’s bare feet, where the cloth runs over Mary’s knee and falls towards the platform.',
           'Three angels kneel on either side, one pair above another. We can see where Mary’s weight rests, but the angels have no visible steps beneath them. The throne gives us a clear sense of height while the angels seem free of gravity.'],
         ['2_10','Light falls across a lap',
-          'In Giotto’s painting look for two broad patches of lighter blue below the child. They come forward towards you. The darker fold between them seems to sink back.',
+          'In Giotto’s painting two broad patches of lighter blue seem to swell towards us below the child. The darker fold between them seems to sink back.',
           'Imagine a small ball placed on the cloth. Where would it settle? The hollow between the knees tells us as much about the shape of the body as the raised parts on either side.',
-          'Bring your eye down to the two kneeling angels in white. Their turned bodies offer another lesson in finding a joint through fabric. A knee makes an abrupt change in the direction of the cloth. A shoulder produces a gentler slope. Try tracing the difference with your finger.']
+          'The two kneeling angels in white have turned just far enough for us to see a knee interrupt the fall of the cloth. Trace that sharp turn with a finger, then the gentler slope over a shoulder.']
       ],
-      conclusion:'Cover the faces and look again. You can still make out the bend of a leg from a line of gold, the fall of a hem or a patch of light. Which woman seems to put most weight on her seat?'
+      conclusion:'Even with the faces covered we can still make out the bend of a leg from a line of gold, the fall of a hem or a patch of light. Which woman seems to put most weight on her seat?'
     },
     patrons:{
       name:'Finding a familiar face in a crowd',
-      intro:'Meet Tommaso Portinari, a Florentine banker in Bruges. Then try to pick him out in a family group.',
+      intro:'Can you pick Tommaso Portinari, a Florentine banker in Bruges, out of a family group after seeing him just once?',
       pictures:[
         ['19_7','A face to remember',
           'Hans Memling gives Portinari a dark background and a black coat. The edge of the coat is hard to find. The light on his face picks out every change in its outline.',
           'Follow the line from the bridge of the nose to the tip, then down past the thin lips to the chin. Pick one feature you think you could recognise on a much smaller scale.',
-          'His hands suggest a less reliable clue. Held together in prayer, they form a shape that you will meet over and over again in portraits made for devotional use. The gesture tells us what Portinari is doing. The line of his nose is a better clue to his identity.'],
+          'Portinari’s hands tell us he’s praying. We’ll meet that gesture in any number of devotional portraits. His nose may yet prove more useful.'],
         ['20_4','The banker takes his place',
-          'Look at the left panel, near the join with the central scene. The man kneeling in black with his hands together is Portinari again. His sons kneel behind him. The adults towering over the family are saints.',
+          'Near the inner edge of the left panel Portinari kneels in black, hands together. His sons kneel behind him. The adults towering over the family are saints.',
           'Portinari commissioned this altarpiece for a church in Florence. He has paid for a place close to the newborn Christ and accepted a striking reduction in size. In this company even an important banker comes quite low in the order of things.',
-          'Move your eye across the central panel to the family on the other side. The kneeling adults face inwards from opposite directions. If the central scene were hidden, the angle of their bodies and the direction of their prayer would still tell you roughly where to look for the child.'],
+          'The kneeling adults on opposite sides of the central panel face inwards. If the central scene were hidden, the angle of their bodies and the direction of their prayer would still tell you roughly where to look for the child.'],
         ['17_5','A face without a name',
           'At the far right a young man in a golden cloak turns to look straight at us. He is often identified as Botticelli himself. What would persuade you that the identification was right?',
-          'This time you have no agreed portrait beside the painting to help you. A glance out of the crowd is a very good way of attracting attention. It makes rather poor proof of a name.',
-          'Pick another spectator whose identity you would like to establish. Would an account of the commission help? It might tell you who ordered the picture while saying very little about who appeared in it. A second securely identified likeness would let you try the Portinari experiment again.']
+          'We have no agreed portrait to set beside this face. A glance out of the crowd is a good way of attracting attention and poor evidence for a name.',
+          'Would an account of the commission help us name any of the other spectators? It might tell you who ordered the picture while saying very little about who appeared in it. A second securely identified likeness would let you try the Portinari experiment again.']
       ],
-      conclusion:'With Portinari we can put a portrait alongside a family commission. In Botticelli’s crowd we have a memorable face and a suggestion. The difference lies in the evidence we can bring from outside the painting.'
+      conclusion:'I’d like to have a second likeness of the young man in Botticelli’s crowd. Even a nose as distinctive as Portinari’s is only useful if we have something to compare it with.'
     },
     glass:{
       name:'What can a mirror reveal?',
@@ -65,17 +65,17 @@ const ReaderNav=(()=>{
         ['12_1','A view from the doorway',
           'The man holds the woman’s hand in one of his own. The other is raised. He could be greeting somebody, making a promise or simply holding still while we look. Between the two faces, just above the hands, hangs a small round mirror.',
           'Who else could see the gesture? The bed, the window and the dog are easy to account for. The space on our side of the couple is much harder to describe.',
-          'The mirror gives us a view back towards the doorway. In the full painting the figures in the glass are barely more than points of colour. The detail below makes it easier to see who is there.'],
+          'In the full painting it’s hard to tell who else is in the room. The detail below takes us close enough to see past the couple.'],
         ['12_10','Two visitors in the glass',
           'Here they are again, this time with their backs to us. Between them, in the distance, are two tiny figures in a doorway. The curved glass has squeezed almost the entire room into a circle.',
           'Above the glass Van Eyck has written that he was here. It is tempting to give one of those visitors his name. But which one? A signature tells us who signed the painting. Neither face in the mirror is clear enough to settle the question.',
-          'Take a moment to reverse the view for yourself. You have been looking at a window on your left. Turn round in imagination to face the doorway and the window changes sides. Find the bright opening in the reflection and use it to get your bearings before counting heads.'],
+          'With the window on your left, imagine turning round to face the doorway. The window changes sides. Find the bright opening in the reflection and use it to get your bearings before counting heads.'],
         ['48_1','The street comes indoors',
           'In Petrus Christus’s shop the mirror has come down from the wall to the counter. Look beside the money at the lower right. Two people appear in the glass with a street behind them.',
           'Imagine leaning in to inspect the goldsmith’s wares. Your face would be very close to that mirror. Are you standing in the street with the passers-by or have you already stepped inside?',
-          'Compare the mirror with the pans of the balance hanging nearby. Both are small round things in a shop full of costly objects. One invites an exact measurement of weight. The other bends the street into such an extraordinary curve that it is hard to judge even the width of the road.']
+          'The goldsmith can weigh something very small in those round pans. In the little circle of glass alongside them we can’t even tell how wide the road is.']
       ],
-      conclusion:'Both mirrors widen the view. We can count people and place them in relation to a doorway or a counter. To find out who they were, or what they came to witness, we would need another kind of evidence.'
+      conclusion:'We can count the visitors and place them near a doorway or a counter. To find out who they were, or what they came to witness, we would need another kind of evidence.'
     }
   }
   articles.rooms.theme='Looking'
