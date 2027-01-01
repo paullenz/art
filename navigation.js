@@ -208,6 +208,7 @@ const ReaderNav=(()=>{
     if(page==='search')heading.insertAdjacentHTML('afterend','<p class="hint">Try a name, a subject or a date, such as “Annunciation before 1450”.</p>')
     const filters=document.createElement('details')
     filters.className='filters'
+    filters.open=page==='ideas'
     filters.innerHTML='<summary>Filters</summary>'
     const selects=Array.from(row.querySelectorAll('select'))
     filters.append(...selects)
