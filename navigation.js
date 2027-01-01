@@ -259,7 +259,8 @@ const ReaderNav=(()=>{
       const w=W[work]
       return `<div class="guidePicture">
         <figure><button type="button" class="enlargeLook" onclick="show('${work}')" aria-label="Enlarge ${w.title}">${img(work)}</button>
-          <figcaption>${label(w)} · ${link(work,w.title)} · ${objectFiles[work]?.[0]||w.year}
+          <figcaption>${label(w)} · ${link(work,work==='0_4'?'Santa Croce Crucifix':w.title)} · ${objectFiles[work]?.[0]||w.year}
+          ${work==='0_4'?'<br>This image shows the painting before the Florence flood of 1966 damaged its surface.':''}
           ${w.credit.includes('|')?'<br>'+reproductionCredit(work):''}</figcaption>
         </figure>
         <div><h2>${heading}</h2>${paragraphs.map(p=>'<p>'+p+'</p>').join('')}</div>
@@ -271,6 +272,7 @@ const ReaderNav=(()=>{
       ${pictures}
       <p class="guideConclusion">${article.conclusion}</p>
       ${article.sources?`<aside class="credit guideSources">Museum notes · ${article.sources.map(([name,url])=>outside(url,name)).join(' · ')}</aside>`:''}
+      ${id==='body'?link('compare/0_4/66_1','Compare Cimabue and Grünewald side by side →'):''}
       ${onward(id,article)}
       <div class="guideLinks">${link('study','← All picture guides')}
         ${id==='glass'?link('mirrors/ideas','Further reading on mirrors →'):''}

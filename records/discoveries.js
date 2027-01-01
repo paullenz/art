@@ -290,7 +290,7 @@ const discoveryReadings = [
     "His arms reach back towards the ridge that slopes down to Christ’s head. High above, the angels repeat his gesture in the open sky. Giotto gives grief the same shape on earth and in heaven."
   ], "discover/2_6", "Return to the same faces on the night of the arrest", 3],
   ["10_5", "Why are Adam and Eve leaving twice?", "Pick one ankle and find its twin across the dividing line.", [
-    "At first the four figures make quite a convincing procession. Then you notice the second doorway. The photograph puts two states of the same fresco side by side, either side of a restoration.",
+    "At first the four figures make quite a convincing procession. Then you notice the second doorway. These are two photographs of the same painting. On the left you see it before restoration and on the right you see it afterwards.",
     "In the earlier photograph clumps of leaves cover the naked figures. They were added after Masaccio’s time and removed during restoration. Their disappearance has changed the way we see the couple’s distress.",
     "The hands tell us why the later additions made such a difference. Adam covers his face, leaving his body exposed. Eve tries to cover her body and leaves her face in full view, her mouth open in distress.",
     "The leaves covered both bodies in much the same way. Their removal restores the difference between two instinctive responses to shame.",
@@ -835,11 +835,11 @@ const discoveryReadings = [
   ], "discover/10_7", "Stand below another cross in a church", 1],
   ["26_2", "How much can a front door tell you?", "Work out how far into this church you can actually see.", [
     "Put yourself in the position of the person just short of the open door. There are three possible entrances, but only one offers anything like a view into the church.",
-    "Try naming the first feature beyond the threshold that you can recognise with certainty. A photograph which can tell us the shape of an individual block under the pediment has almost nothing to say about the destination of the visitor.",
+    "Look at the stonework above the door. You can pick out the edges of individual blocks. Now look just inside the doorway. The shadows are so deep that it’s hard to tell even where the floor begins.",
     "It is tempting to take that central arch as a promise about the space beyond it. Try estimating the length of the building with the street on either side covered up.",
-    "There’s a further complication at San Satiro in Milan. The front in this photograph dates to the nineteenth century. Bramante’s famous solution to a shortage of space inside belongs to the fifteenth.",
-    "Behind the high altar a shallow construction creates the appearance of a choir extending well back into the building. Even a visitor who gets through the door has another problem of depth to solve.",
-    "The photograph gives us a precise record of the width and spacing of the entrances. The depth of the church is another matter. Even with the door open we have little sense of how far the nave extends."
+    "The church is Santa Maria presso San Satiro in Milan. The front shown here dates from the nineteenth century. The reason it features in a guide to Renaissance art lies out of sight, behind the altar.",
+    "In the fifteenth century Bramante had very little room there. He used perspective to make a shallow recess look like a long continuation of the church, with a vaulted ceiling stretching into the distance.",
+    "So there are two good places to misjudge the length of this church. From the street you can barely see inside. Once you’re in the church, you can see what looks like a great deal more space than there is."
   ], "discover/26_1", "Walk round a very different church by Bramante", 1],
   ["27_3", "Why do some people on the ceiling look upside down?", "Along the two long edges of this photograph, rows of seated figures face in opposite directions.", [
     "Along the bottom edge a row of people sit upright. Across from them, the figures on the opposite side hang head down. At the two short ends the seated figures turn sideways.",
@@ -881,7 +881,7 @@ const discoveryReadings = [
     "A window and a framed image have much the same outline when seen from across a dark room. One opens the wall onto a place beyond it. The other brings a separate scene into the story of the Annunciation.",
     "When you let the light back in, notice how quickly your attention jumps over their heads. A small opening in a dark room can compete successfully with an angel."
   ], "discover/12_4", "Follow a visitor through a high window", 1],
-  ["168_1", "Can you still spot a stag above this ruined fireplace?", "Start in the grass and climb the surviving ornament.", [
+  ["168_1", "Can you still spot a stag above this ruined fireplace?", "Look near the top of the white plaster, just above the raised decoration in the centre.", [
     "The great dark opening at the bottom still draws the eye. Follow the stone above it to the right until it meets the ragged break in the plaster.",
     "Trace that edge up and back. The missing piece takes away much of the middle of an elaborate surround. At the very top a small animal has escaped the general loss.",
     "The little stag is high above the point where the surround breaks away. Had the damage continued a little further upwards, the best clue to the subject of this decoration would have gone with it.",
@@ -1202,8 +1202,8 @@ const discoveryReadings = [
     "The repeated rooflines give the impression of several houses set one above another. The long rows of windows running across the front bring those separate blocks back together."
   ], "discover/167_2", "Compare the long glass front of Hardwick", 4],
   ["167_3", "Which house are we standing in?", "Ignore the distant windows for a moment and look at the edges of the photograph.", [
-    "Use the two uprights nearest the camera as the edges of a second picture. The far house fits neatly between them only if you are willing to lose part of its right side.",
-    "Beneath the roofline you can see a dark strip at the base. That strip is a better clue to the identity of the façade than the repeated initials high above it. The colonnade marks the entrance side.",
+    "We’re looking out from the ruins of Hardwick Old Hall. The building with the long rows of windows is Hardwick New Hall. The near wall on the right cuts off part of our view of it.",
+    "Look at the foot of the New Hall, just above the grass. The dark strip is a row of columns with a covered walkway behind them. That’s how we know we’re looking at the entrance side of the house.",
     "Both halls were being worked on in the early 1590s. The Old Hall continued in use after the New Hall could receive visitors. For a time a person looking across this stretch of land would have seen two inhabited houses.",
     "The contrast between a ruin and a complete building makes the interval between them look much longer than it was.",
     "Go back to the nearer stone. A wall with almost nothing left behind it can still make a very effective frame for someone else’s windows.",
@@ -1233,13 +1233,13 @@ const discoveryReadings = [
     "Pick a pale curve high on the right and trace the back of the horse until you meet a second animal travelling across it. Whose leg continues the line?",
     "The title gives the number as seven. The difficulty of matching a head to a body, even when we know the answer, gives the group much of its restless energy."
   ], "discover/43_6", "Count the hooves of the four horsemen", 5],
-  ["145_1", "Why is the lion so hard to see?", "Stand far enough back to lose the dots on the woman’s dress.", [
-    "Move towards the photograph until you can see the little dark marks in the white part of the skirt. Move away again. At a distance I lose the dark marks first, then the distinction between the two hands, then much of the lion.",
-    "The skirt persists as a brilliant vertical shape against the ground. A drawing made from the surviving contrasts alone might give the woman a quite disproportionate share of the original visual effect.",
-    "The museum has found traces of silver leaf. Imagine the change in fortunes if the light caught a metallic surface as the standard moved.",
-    "A standard is meant to move. A flash from a reflective surface could catch the eye each time the cloth changed direction, even if the surrounding colours were difficult to distinguish.",
+  ["145_1", "Why is the lion so hard to see?", "Find the woman in a white skirt at the wide end of the flag.", [
+    "Enlarge the picture and look for the dark spots on the woman’s white skirt. Now look at the whole flag again. At this size I lose the spots first, then the distinction between the two hands, then much of the lion.",
+    "The skirt still stands out against the dark fabric. If you drew just the shapes that are easy to see today, the woman would dominate the flag. Would she have caught your eye first when it was new?",
+    "The museum has found traces of silver leaf. Parts of the flag would once have shone when the sun caught them.",
+    "Imagine seeing the flag carried across a square on a windy day. Each time the cloth changed direction, a flash of silver might have drawn your eye away from the white skirt.",
     "A photograph fixes a single angle of light. It also records the surface after centuries of wear. The order in which we notice the figures today may be almost the reverse of the original one.",
-    "A few steps backwards can tell us what we would see across a square today. Recreating the first audience’s view takes a little more work."
+    "It’s easy to see why the lion almost disappears today. How much of it would have flashed into view with each gust of wind is harder to tell."
   ], "discover/173_4", "See how a pale wing holds its own against blue", 5],
   ["144_2", "Why are the midwife’s hands hanging limp?", "Compare the two women’s hands with the small body below.", [
     "Look for a pair of hands on the right of the child. They hang down from the sleeves of a woman wearing a great roll of white cloth on her head. The fingers are close to their destination.",
@@ -1425,8 +1425,8 @@ const discoveryReadings = [
     "Making the letters legible creates a second audience for the book. Someone close to the painted surface can read over the bishop’s shoulder and examine the script.",
     "The museum identifies the text as Psalm 109. The words tell us what the bishop is reading. The handwriting offers a possible clue to who painted him, though a resemblance between two samples is only a starting point for an attribution."
   ], "discover/153_2", "Follow a pen all the way to the page", 7],
-  ["12_2", "How do you find the lamb before you can see it?", "Shrink the picture until the individual faces disappear.", [
-    "Start as far away as the photograph allows. The outer ends of the lower row are full of travellers. Find a stretch of horizon that continues across a division between two panels, then follow the figures below it.",
+  ["12_2", "How do you find the lamb before you can see it?", "Look at the whole altarpiece before enlarging any of the faces.", [
+    "Begin at either end of the bottom row of the Ghent Altarpiece. You’ll find whole groups of travellers heading towards the centre. Find a stretch of horizon that continues across a division between two panels, then follow the figures below it.",
     "A rider could make good progress there. Go on until the crowds get so thick that the traveller would have to dismount. By now you should be able to locate the destination even if you cannot make out the animal standing on it.",
     "Use the converging groups as the sides of a funnel. Somewhere near its narrow end a small rectangle stands clear of the surrounding traffic.",
     "The title comes from the image of Christ as the Lamb of God. A creature small enough to stand on an altar has to hold the attention of a multitude spread across several panels.",
@@ -1481,13 +1481,12 @@ const discoveryReadings = [
     "A detail that seems to test the limits of the artist’s imagination may simply have been lost from this piece of paper.",
     "Anthony is easier to recognise. A few folds of familiar cloth suggest an ordinary human body underneath. The creatures tormenting him keep changing the rules about what can be joined to what."
   ], "discover/21_4", "See what happens when Anthony comes back to earth", 7],
-  ["157_4", "Could those hands carry that cross?", "Compare the end of the timber with the tips of the fingers.", [
-    "The end of the short timber presents a blunt rectangle to the light. It is one of the few places where the painter insists on the thickness of the cross. Run down the length of the other timber.",
-    "Halfway down, a hand closes over the wood with fingers so widely spread that most of the surface remains visible. The next hand trails towards the bottom of the canvas. Neither looks likely to splinter a nail.",
-    "Try gripping the edge of a table hard enough to take some of your weight. Notice the change in colour round the nails.",
-    "The Met reads the way Christ embraces the cross as a sign of his willingness to accept it. That interpretation rests on a distinction we make easily when watching another person move.",
-    "To steady a heavy object we spread our fingers and press against it. To draw something close we bring the arms in towards the chest. El Greco lets us see something of both gestures.",
-    "El Greco has allowed those long fingers to lie against the wood with something close to tenderness. The direction of the eyes offers a clue to where the effort has gone."
+  ["157_4", "Is Christ carrying the cross or embracing it?", "Look at the hand against his chest, then at the fingers resting lower down the wood.", [
+    "El Greco gives us a good view of the end of the crossbar, just above Christ’s shoulder. We can see how thick the timber is. If you had to carry it any distance, how would you get a grip on it?",
+    "The upper hand lies almost flat against the wood. The fingers spread out and the tips rest lightly on the surface. Lower down, the other hand hangs so loosely that we can see the gaps between the fingers.",
+    "Now look at the sweep of the blue sleeve. The arm draws the timber in towards Christ’s chest, much as you might draw someone close to you.",
+    "That gesture helps explain why the Metropolitan Museum of Art describes Christ as willingly accepting the cross. El Greco has found a way of showing what Christ feels about the burden he carries.",
+    "There’s one more detail worth following. The long beam leads up past his cheek. His eyes turn higher still, towards something beyond the top of the picture."
   ], "discover/5_4", "See how many hands it takes to lower a body", 7],
   ["176_3", "How deep is a curl cut in stone?", "Look just above the bridge of the young saint’s nose.", [
     "A curl comes down over the middle of the forehead and casts a dark shadow at its tip. The next curl turns away from the light a little sooner.",
