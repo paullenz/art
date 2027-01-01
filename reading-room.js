@@ -45,14 +45,14 @@ const ReadingRoom=(()=>{
     if(next.join()!==recent().join()){state.recent=next;write()}
   }
   function bookmark(page,h,i){
-    state.essay={page,title:h.textContent,part:i+1}
+    state.essay={at:Date.now(),page,title:h.textContent,part:i+1}
     write()
   }
   function resume(){
     const last=state.reading
     const other=last&&/^(guide|weekly|discover|compare)\/[A-Za-z0-9_/-]+$/.test(last.slug)&&!closedRoute(last.slug)?
       `<a class="resumeReading" href="#${last.slug}"><strong>Continue reading</strong><span>${htmlText(last.name)}</span><b>→</b></a>`:''
-    return essayResume()||other
+    return (last?.at||0)>(state.essay?.at||0)?other||essayResume():essayResume()||other
   }
   function essayResume(){
     const last=state.essay, o=entry(last?.page)
@@ -101,13 +101,18 @@ const ReadingRoom=(()=>{
   function suggestions(seed){
     const w=W[seed],choices=[],used=new Set([seed])
     function add(url,id,title,why,label){
-      if(!inPeriod(W[id])||W[id].external||used.has(id)||choices.length>=3)return
+      if(!inPeriod(W[id])||W[id].external||used.has(id)||choices.length>=9)return
       choices.push(card(url,id,title,why,label));used.add(id)
     }
     if(seed==='35_2'){
       add('discover/44_4','44_4','Can a closed book give away a secret?','Caravaggio lets us see a hidden card. Holbein gives us just the edge of a piece of paper sticking out of a book.','Look closer')
       add('guide/faces',ReaderNav.articles.faces.pictures[0][0],ReaderNav.articles.faces.name,'The cheat’s hand tells us more than his expression. Try looking away from the faces in these three portraits.','Picture guide')
       add('guide/wind','17_13',ReaderNav.articles.wind.name,'Follow the sweep of the card player’s feather into Botticelli’s painting, where even the hair tells you which way the wind blows.','Picture guide')
+    }
+    const trail=VisualTrails.trails.find(t=>t.pictures.some(([id])=>id===seed))
+    if(trail){
+      const j=trail.pictures.findIndex(([id])=>id===seed),i=Math.min(j,3)
+      add('trails/'+trail.slug+'/'+(i+1),trail.pictures[j===4?3:j+1][0],trail.title,trail.teaser,'Visual trail')
     }
     const story=Object.keys(pairReadings).find(k=>k.split('/').includes(seed))
     if(story){
@@ -118,25 +123,26 @@ const ReadingRoom=(()=>{
       if(!a.pictures.some(([id])=>id===seed))continue
       const other=a.pictures.find(([id])=>!used.has(id))
       if(other)add('guide/'+slug,other[0],a.name,'Follow '+w.title+' into a three-picture guide. '+(a.teaser||a.intro.split('. ')[0].replace(/[.]$/,'')+'.'),'Picture guide')
-      if(choices.length>=2)break
+      if(choices.length>=4)break
     }
     for(const [k,question] of Object.entries(comparisonNotes)){
-      if(choices.length===3)break
+      if(choices.length>=7)break
       if(!k.split('/').includes(seed))continue
       const other=k.split('/').find(id=>id!==seed)
       if(W[other]&&!w.external)add('compare/'+k,other,W[other].title,question,'Compare')
     }
-    if(choices.length<3)Explore.related(seed,add)
+    Explore.related(seed,add)
     const author=artist(w)
     const other=author.keys?.find(i=>!used.has(i)&&!W[i].external)
     if(other)add(other,other,W[other].title,'Explore another work from the '+author.title+' page. '+(Discover.items.find(([id])=>id===other)?.[2]||''),'Artist')
     const related=works.filter(x=>!x.external&&x.a!==w.a&&artist(x).city&&artist(x).city===author.city).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))
     for(const x of related.slice(0,3))add(x.id,x.id,x.title,author.title+' and '+artist(x).title+' both have ties to '+author.city+'.','Place')
     for(const x of works.filter(x=>!x.external&&x.a!==w.a).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))){
-      if(choices.length===3)break
+      if(choices.length>=7)break
       add(x.id,x.id,x.title,'See what '+artist(x).title+' was making around the same time as '+w.title+'.','In the same period')
     }
-    return '<section class="also"><h2>You might also enjoy</h2><div class="roomCards">'+choices.join('')+'</div></section>'
+    return `<section class="also"><h2>You might also enjoy</h2><div class="roomCards jrLead">${choices.slice(0,3).join('')}</div>
+      ${choices.length>3?`<details class="jrList"><summary>More connections (${choices.length-3})</summary><div class="roomCards">${choices.slice(3).join('')}</div></details>`:''}</section>`
   }
   function home(){
     const [id,question,prompt]=daily(),n=week(),a=weekly(n)
@@ -196,9 +202,9 @@ const ReadingRoom=(()=>{
     if(typeof MutationObserver==='undefined')return
     if(temporary)unavailable()
     if(['weekly','collection','updates'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
-    if((page==='weekly'||page==='guide')&&$('.pictureLesson')||page==='discover'&&$('.singleLook')||page==='compare'&&$('.pair')){
+    if(!history.state?.trail&&((page==='weekly'||page==='guide')&&$('.pictureLesson')||page==='discover'&&$('.singleLook')||page==='compare'&&$('.pair'))){
       const slug=page==='weekly'&&!l?issue(week()):location.hash.slice(1)
-      state.reading={slug,name:main.querySelector('h1').textContent}
+      state.reading={at:Date.now(),slug,name:main.querySelector('h1').textContent}
       write()
     }
     if(page==='notebook')main.querySelector('h1').insertAdjacentHTML('afterend',link('collection','Your collection →'))
@@ -240,6 +246,7 @@ const ReadingRoom=(()=>{
     if(route==='collection'){
       const y=scrollY
       collection()
+      Journeys.shelves()
       if(temporary)unavailable()
       scrollTo(0,y)
       const next=[...main.querySelectorAll('[data-save]')].find(x=>x.dataset.save===b.dataset.save)

@@ -7,10 +7,10 @@ const Explore=(()=>{
       ['Artists',primary.filter(o=>o.keys)],
       ['Artworks',primary.filter(o=>!o.kind)],
       ['Essays and subjects',primary.filter(o=>o.kind&&!o.keys)],
-      ['Comparisons and short readings',extras,true],
+      ['Ways to explore',extras,true],
       ['Mentioned in the text',hits.filter(o=>ranks.get(o)===3)]
     ].filter(([,items])=>items.length)
-    if(extras.some(([key,name])=>cleanTitle(name)===title||cleanTitle(previousTitles[key.slice(9)]||'')===title)){
+    if((!primary.some(o=>o.keys||cleanTitle(o.title)===title)&&extras.some(([key])=>/^(trails|wander|details)/.test(key)))||extras.some(([key,name])=>cleanTitle(name)===title||cleanTitle(previousTitles[key.slice(9)]||'')===title)){
       const i=groups.findIndex(g=>g[2])
       if(i>0)groups.unshift(...groups.splice(i,1))
     }
@@ -55,12 +55,6 @@ const Explore=(()=>{
     browse.append(ways)
     editions.after(browse)
     welcome.append(editions.firstElementChild)
-    editions.insertAdjacentHTML('beforeend',`<article class="quickStart"><h2>Follow your curiosity</h2>
-    <a href="#trails">Visual trails <span>Follow a detail through five works →</span></a>
-    <a href="#wander">Take a wander <span>Choose a visit from 2 to 45 minutes →</span></a>
-    <a href="#details/${DetailRoom.daily()}">Detail of the day <span>One new close-up each day →</span></a>
-    <a href="#details">Guess the detail <span>Start or continue a set of five →</span></a>
-    <a href="#discover">Discover a picture <span>Browse 200 short readings or surprise yourself →</span></a></article>`)
     const resume=$('.resumeReading')
     if(resume)welcome.after(resume)
   }
@@ -153,8 +147,12 @@ const Explore=(()=>{
   }
   function wander(t){
     const time=Object.hasOwn(walks,t)?t:'10'
+    if(t!==time)history.replaceState(history.state,'','#wander/'+time)
     // Put the latest additions first without renumbering journeys in browser history.
-    const cards=walks[time].map(([name,id],n)=>trailLink(time,n,0,`<div class="roomCard">${img(id,'')}<small>${artist(W[id]).title}</small><h3>${name} →</h3></div>`))
+    const cards=walks[time].map(([name,id,...stops],n)=>{
+      const k='wander/'+time+'/'+n,progress=Journeys.status(k)
+      return `<a href="#${k}"><div class="roomCard">${img(id,'')}<small>${artist(W[id]).title}</small><h3>${name} →</h3><span class="jrMeta">${progress||stops.length+(stops.length===1?' stop':' stops')}</span></div></a>`
+    })
     main.innerHTML=`<section class="wander"><small>Time to look</small><h1>Take a wander</h1><p>Choose one of ${Object.values(walks).flat().length} walks through the collection. The times are approximate. Linger as long as you like.</p>
       <div class="times">${Object.keys(walks).map(k=>`<a href="#wander/${k}" ${time===k?'aria-current="page"':''}>${k} min</a>`).join('')}</div>
       <h2>${({2:'One detail to notice',5:'Spend time with a work',10:'Three pictures, one idea',20:'Three short stops',45:'A guide, an essay and a comparison'})[time]}</h2>
@@ -174,10 +172,12 @@ const Explore=(()=>{
     const [t,n,s]=history.state.trail.split('/'),walk=walks[t]?.[n]
     if(!walk||location.hash!=='#'+walk[+s+2])return
     main.querySelectorAll(':scope > .walkBar,.pairBack,.pictureLesson>.guideLinks:first-child,.singleLook>.walkActions').forEach(node=>node.remove())
-    const next=+s+1
-    const onwards=walk[next+2]?trailLink(t,n,next,'Next · '+(entry(walk[next+2])?.title||ReaderNav.articles[walk[next+2].split('/')[1]]?.name||pairReadings[walk[next+2].slice(8)]?.[0]||'Continue')+' →'):link('wander/'+t,'Choose another walk →')
-    const previous=+s>0?trailLink(t,n,+s-1,'← Previous stop'):link('wander/'+t,'← '+walk[0])
+    const next=+s+1,k='wander/'+t+'/'+n
+    Journeys.progress(k,+s)
+    const onwards=walk[next+2]?trailLink(t,n,next,'Next stop →'):link(k+'/finish','Finish walk →')
+    const previous=+s>0?trailLink(t,n,+s-1,'← Previous stop'):link('wander/'+t,'← All walks')
     const bar=`<div class="walkProgress">${previous}<span>${next} of ${walk.length-2}</span>${onwards}</div>`
+    main.insertAdjacentHTML('afterbegin',`<div class="jrWalk"><a href="#${k}">${walk[0]} · Overview</a>${Journeys.saveButton(k)}</div>`)
     main.insertAdjacentHTML('afterbegin',bar)
     const end=main.querySelector('.pairReading,.guideConclusion,.discoveryText,.detailPage>.split')
     if(end&&!$('.detailPage .essayActions'))end.insertAdjacentHTML('afterend',bar)
@@ -1674,7 +1674,11 @@ const Explore=(()=>{
   function render(page,l){
     if(page==='details')DetailRoom.render(l)
     else if(page==='editorial')editorial()
-    else wander(l)
+    else{
+      const [,time,n,finish]=location.hash.split('/')
+      if(n&&Journeys.plan('wander/'+time+'/'+n,finish==='finish'))return
+      wander(l)
+    }
   }
   function after(page,l){
     if(typeof MutationObserver==='undefined')return
@@ -1684,5 +1688,5 @@ const Explore=(()=>{
     if(['wander','details','editorial'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
     trail()
   }
-  return {render,after,begin,results,illustrate,related,enlargeEssay,crop}
+  return {walks,trailLink,render,after,begin,results,illustrate,related,enlargeEssay,crop}
 })()

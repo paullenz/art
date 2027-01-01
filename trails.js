@@ -216,7 +216,7 @@ const VisualTrails=(()=>{
         ["261_2", [1, 26, 66, 73], "The two heads on their pillows"]
       ],
       steps:[
-        ["In a hurry to leave", "Joseph has nearly made it across the room. A hand reaches out from the tangle of bedclothes after him. Beside Mary, Joseph has settled down for a much longer stay. Look at the way his hands rest on his stick."],
+        ["In a hurry to leave", "Joseph has nearly made it across the room. A hand reaches out from the tangle of bedclothes after him. At the red bed a different Joseph has settled in beside Mary. His hands rest quietly on a stick."],
         ["How many visitors?", "There’s a great sweep of red blanket to spare in the Nativity. At the end of Mary’s life a whole company gathers round her. Even the letter enclosing the bed seems to lean in."],
         ["An opening just wide enough", "The curve of the letter lets us see the bed from the side. Two little figures at the tomb do us much the same kindness by drawing the curtains apart."],
         ["The next pillow", "From across the room Guillaume has the privacy of a curtained bed. Come close to the royal couple and you can see how little space separates the two pillows. The crowns have stayed on."]
@@ -471,7 +471,7 @@ const VisualTrails=(()=>{
         ["45_1", [19, 13, 40, 32], "Mary in profile"]
       ],
       steps:[
-        ["Two sittings with Luther", "Put the two chins level in your mind. In the first portrait we can see round the nose to the far cheek. The second gives Luther a cap and takes almost half his face away."],
+        ["Two views of Luther", "Put the two chins level in your mind. In the first portrait we can see round the nose to the far cheek. The second gives Luther a cap and takes almost half his face away."],
         ["The return of an eye", "Follow Luther’s forehead down over the bridge of his nose. On the young man there’s room for an eye beyond that line. Compare the patches of cheek beneath the two eyes."],
         ["Looking straight at us", "The young man’s mouth sits a little to one side of the space between his eyes. On Christ’s face the nose comes much closer to dividing the picture down the middle. Look where the pupils point."],
         ["Where the gaze goes", "Christ’s eyes lift towards the upper edge. Mary lowers hers, and the line from her forehead to the tip of her nose leads us down too. Open the whole painting to meet the child."]
@@ -670,26 +670,210 @@ const VisualTrails=(()=>{
     const ratio=width*box[2]/(height*box[3])
     return Explore.crop(id,box,alt).replace('style="','style="--ratio:'+ratio+';')
   }
+  const endings={
+  "hair": [
+    "portrait",
+    "The white linen at the start gave us a clean outline to follow. By the time we reach the bark of Winter we’re supplying much of that outline ourselves.",
+    "Watch the outline change as a sitter turns."
+  ],
+  "animals": [
+    "monster",
+    "The most reassuring creature here may be the lion. A dog among marching feet makes us anxious, while a great cat dozing beside a desk makes the room feel safe.",
+    "See what happens when a dragon fills the frame."
+  ],
+  "hands": [
+    "chess",
+    "A pointing finger can carry us across quite a distance. It can also keep us looking in one direction while something important happens in another.",
+    "Catch a card player using that distraction."
+  ],
+  "distance": [
+    "landscape",
+    "A distant town can occupy less space than the width of a column. The thickness of the masonry close to us makes the journey beyond it feel longer.",
+    "Look for a second story in the distance."
+  ],
+  "dinner": [
+    "trade",
+    "Think of the hands that had to work before anyone could sit down. The cleanest table here conceals the greatest amount of labour.",
+    "Meet some of the people who did the work."
+  ],
+  "glass": [
+    "portrait",
+    "At first a mirror lets us see the street behind us. At the end Francis turns a book outwards. We’ve moved from peering over a counter to being offered something to read.",
+    "See how much a shift of viewpoint can do to a face."
+  ],
+  "feet": [
+    "floor",
+    "Feet give us a surprisingly good idea of what the ground feels like. Even on stone, we can imagine a sharp point against the sole or the strain of taking a step.",
+    "Follow the ground out into the street."
+  ],
+  "doors": [
+    "bed",
+    "A doorway comes with a small social decision. We’ve been invited to see a good deal more of these rooms than a stranger standing on the threshold could politely inspect.",
+    "Step closer to the most private part of a room."
+  ],
+  "cloth": [
+    "fabric",
+    "The stripes that bent around an elbow at the start made the shape of the arm wonderfully clear. By the end, the loops of a ruff have almost disguised the shape of the neck.",
+    "Try the same experiment with the edge of a veil."
+  ],
+  "painters": [
+    "mark",
+    "The finished picture is only part of what these artists chose to show us. The angle of a support or a working hand lets us reconstruct the stretch of space between painter and picture.",
+    "Look beneath an artist’s palm for his name."
+  ],
+  "margins": [
+    "frame",
+    "An insect can persuade us that a page has a surface we could touch. A line of lettering can make that same surface seem to recede into a picture.",
+    "Follow a book’s edge into carved stone."
+  ],
+  "air": [
+    "peril",
+    "The dove hangs in an interval of clear air. By the end every patch of empty space looks precious. We’ve come to measure it by the number of people trying to get there.",
+    "Catch a figure just as the ground gives way."
+  ],
+  "bed": [
+    "red",
+    "A bed gives the body a familiar scale. Even the stone curtains of a grand tomb can bring us back to the small, everyday business of making room for somebody beside us.",
+    "Follow the folds across another bed."
+  ],
+  "fish": [
+    "animals",
+    "The easiest measure of the catch is the distance between people. A few arms can gather in the net. On the beach it takes a pair of runners to give us the length of a whale.",
+    "Judge the size of a lion by the dog beside it."
+  ],
+  "support": [
+    "arms",
+    "We can often feel the weight of a body most keenly where it loses support. Remember the arm that slips towards the earth and the empty space beneath the crucifix.",
+    "Look at the shapes left by an arm in the air."
+  ],
+  "arms": [
+    "support",
+    "David’s elbow opened a little triangle. By the baptism the gap beneath two hands has grown large enough to contain an entire descent from heaven.",
+    "See what happens when the arms have a load to carry."
+  ],
+  "garden": [
+    "fruit",
+    "The gardener and the glazier share a taste for order. Between their two grids Botticelli gives us the pleasure of a meadow where every step lands on something different.",
+    "Find a pear with a surprising second occupation."
+  ],
+  "fruit": [
+    "hair",
+    "A single pear was quite enough to suggest a nose. The last plate is so evenly arranged that we can turn it any way up. Somewhere between those two things a face ceased to be a face.",
+    "Find another face hidden in a tree."
+  ],
+  "mark": [
+    "margins",
+    "A name under a drawing tells us who made it. The little word in the boat does something more mischievous. It addresses us as though we were sitting there too.",
+    "Find more visitors among the letters."
+  ],
+  "ladder": [
+    "vault",
+    "A ladder gave us an easy route up the first picture. By the top of the window the intervals have narrowed and divided so often that our eyes have to choose a route of their own.",
+    "Follow the ribs of a dome to the light."
+  ],
+  "crowd": [
+    "throne",
+    "The councillors, saints and kneeling visitors all showed us where to look. The king in the final picture has lost his audience and acquired us in its place.",
+    "Compare the space given to a queen."
+  ],
+  "vault": [
+    "distance",
+    "A complete arch sets up such a strong expectation that even a broken spring of stone can make us see the curve continuing through the sky.",
+    "Look through five more openings."
+  ],
+  "battle": [
+    "crowd",
+    "A crowd that seemed to need every inch of a tapestry has shrunk to the size of a palm. The columns let us compare two accounts of an attack in the same building.",
+    "Stand back and look above the crowd."
+  ],
+  "fabric": [
+    "cloth",
+    "As the cloth retreats from the face, the finest line begins to count. A cord against a bare neck can be as emphatic as a hood cut deep in stone.",
+    "Find out how much an elbow can change a sleeve."
+  ],
+  "chess": [
+    "hands",
+    "Music, chess, cheating and weighing money all reward a steady hand. Our advantage as spectators is the freedom to look away from the hand everyone else is watching.",
+    "Follow a deliberate attempt to direct our gaze."
+  ],
+  "trade": [
+    "dinner",
+    "At the shoemaker’s counter each finished object sits neatly beside the next. In the harvest field a single untidy, sprawling body tells us what it costs to keep working.",
+    "Find out who gets to sit down to eat."
+  ],
+  "landscape": [
+    "distance",
+    "A few strokes of paint in a wood can set a whole journey in motion. In the final work it’s our own imagined movement that changes the view between the columns.",
+    "Test the depth of a view through an arch."
+  ],
+  "portrait": [
+    "hair",
+    "A far cheek, a second eye and a glimpse of the other side of a nose are tiny pieces of information. Take them away and we have turned a whole head.",
+    "Follow the line of a headdress."
+  ],
+  "kings": [
+    "bed",
+    "The gold at the start made it easy to pick out an important visitor. In the last room the person worth watching is carrying a jug. The baby needs water.",
+    "Join another gathering round a bed."
+  ],
+  "balance": [
+    "hands",
+    "The donors grew from figures small enough to overlook into people close enough for us to see the gaps between their fingers. Their gesture survived the change of scale.",
+    "Watch a single finger take charge of a picture."
+  ],
+  "floor": [
+    "landscape",
+    "Shoes, dancers and processions have been drawing lines for us across the ground. By the last picture a roof edge is enough to suggest the direction of a street.",
+    "See where a distant road leads."
+  ],
+  "monster": [
+    "doors",
+    "A dragon’s jaws first threatened to swallow us. By the end we’ve seen an ordinary rectangular opening become a place two people will never be able to enter again.",
+    "Stand on the threshold of a family gathering."
+  ],
+  "red": [
+    "cloth",
+    "A fold can keep the shape of an arm that’s moving away, or betray a knee hidden under a blanket. At the throne the cloth even tells us where the furniture ends.",
+    "Try reading the bend of a covered arm."
+  ],
+  "frame": [
+    "margins",
+    "The lock took a bite out of the first story. The last frame gives each figure a little room of its own. Those edges have organised almost everything we’ve seen.",
+    "Look for a visitor who ignores the border."
+  ],
+  "throne": [
+    "crowd",
+    "An empty chair arm made room for a queen. The stretch of air below the egg gives a sleeping child a much larger domain, right up to the ceiling.",
+    "See how an audience makes space for a ruler."
+  ],
+  "peril": [
+    "air",
+    "The last figure seems to have lost contact with the ground altogether. The little raised hand is enough to send our eyes upwards in search of the cause.",
+    "Follow the next movement into the air."
+  ]
+}
   let subject='All'
   function index(){
+    subject=history.state?.trailFilter||subject
     main.innerHTML=`<section class="visualTrails">
       <small>${trails.length} trails · Five works each</small><h1>Visual trails</h1>
       <p class="vtIntro">Choose a pair of pictures. At each turn one picture stays and a new one joins it. What catches your eye the second time?</p>
       <div class="vtFilters" role="group" aria-label="Filter trails by subject">
         ${['All',...Object.keys(subjects)].map(name=>`<button aria-pressed="${name===subject}">${name}</button>`).join('')}
       </div>
-      <div class="vtGrid">${trails.map(t=>`<a href="${path(t)}">
+      <div class="vtGrid">${trails.map(t=>`<a href="${path(t,Journeys.info('trails/'+t.slug).done?0:Journeys.info('trails/'+t.slug).step||0)}">
         <div class="vtPreview">${t.pictures.slice(0,2).map(pic=>{
           const [id,[,,w,h]]=pic,[width,height]=W[id].size||artworkSize[id]
           return `<div><div style="width:${Math.max(100,100*width*w/(height*h))}%">${fragment(pic)}</div></div>`
         }).join('')}</div>
-        <h2>${t.title} →</h2><p>${t.teaser}</p>
+        <span class="jrMeta">${Journeys.status('trails/'+t.slug)}</span><h2>${t.title} →</h2><p>${t.teaser}</p>
       </a>`).join('')}</div>
     </section>`
     const buttons=main.querySelectorAll('.vtFilters button')
     const cards=main.querySelectorAll('.vtGrid a')
     function filter(name){
       subject=name
+      history.replaceState({...history.state,trailFilter:name},'')
       buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===name)))
       cards.forEach((card,i)=>{card.hidden=name!=='All'&&!subjects[name].includes(trails[i].slug)})
     }
@@ -709,8 +893,22 @@ const VisualTrails=(()=>{
     const i=/^[1-4]$/.test(step)?Number(step)-1:0
     const [heading,prose]=t.steps[i],pair=t.pictures.slice(i,i+2)
     if(subject!=='All'&&!subjects[subject].includes(slug))subject='All'
-    const choices=subject==='All'?trails:trails.filter(item=>subjects[subject].includes(item.slug))
-    const next=choices[(choices.indexOf(t)+1)%choices.length]
+    const key='trails/'+slug
+    const [related,ending,reason]=endings[slug]
+    const next=trails.find(item=>item.slug===related)
+    if(step==='end'){
+      Journeys.progress(key,3,true)
+      main.innerHTML=`<section class="visualTrails vtStory">
+        <div class="vtTop"><a href="#trails">← Visual trails</a>${Journeys.saveButton(key)}</div>
+        <h1>${t.title}</h1><div class="jrFive">${t.pictures.map(([id],n)=>`<button aria-label="Enlarge ${htmlText(W[id].title)}">${img(id,'')}</button>`).join('')}</div>
+        <div class="vtCopy"><p>${ending}</p></div>
+        <h2>Revisit a pair</h2><div class="jrPairs">${t.steps.map(([title],j)=>`<a href="${path(t,j)}">${j+1}. ${title} →</a>`).join('')}</div>
+        <a class="vtMore" href="${path(next)}">Next trail · ${next.title} →<br>${reason}</a>
+        <details class="vtCredits"><summary>Image credits</summary>${t.pictures.map(([id])=>reproductionCredit(id)).join('')}</details></section>`
+      main.querySelectorAll('.jrFive button').forEach((el,j)=>el.onclick=()=>PictureViewer.works([t.pictures[j][0]]))
+      return
+    }
+    Journeys.progress(key,i)
     main.innerHTML=`<section class="visualTrails vtStory">
       <div class="vtTop"><a href="#trails">← Visual trails</a><small>Pair ${i+1} of 4</small></div>
       <h1>${t.title}</h1>
@@ -723,9 +921,9 @@ const VisualTrails=(()=>{
       <div class="vtSteps">
         <a href="${i?path(t,i-1):'#trails'}">${i?'← Previous':'← All trails'}</a>
         <div>${t.steps.map(([name],j)=>`<a href="${path(t,j)}" aria-label="Pair ${j+1} · ${name}" ${i===j?'aria-current="step"':''}>${j+1}</a>`).join('')}</div>
-        ${i<3?`<a class="vtNext" href="${path(t,i+1)}">Next pair →</a>`:'<a class="vtNext" href="#trails">Finish →</a>'}
+        ${i<3?`<a class="vtNext" href="${path(t,i+1)}">Next pair →</a>`:`<a class="vtNext" href="#${key}/end">All five →</a>`}
       </div>
-      ${i===3?`<a class="vtMore" href="${path(next)}">Next trail · ${next.title} →</a>`:''}
+      <div class="jrTools">${Journeys.saveButton(key)}<a href="#collection">Your collection →</a></div>
       <details class="vtCredits"><summary>Image credits</summary>${pair.map(([id])=>`<p>${W[id].title} · Detail and full view · ${reproductionCredit(id)}</p>`).join('')}</details>
     </section>`
     const toggle=main.querySelector('[data-whole]')
@@ -764,5 +962,5 @@ const VisualTrails=(()=>{
     main.querySelector('.detailPage>.split>article')?.insertAdjacentHTML('beforeend',
       `<a class="vtMore" href="${trail.href}">Visual trail · ${trail.title} →</a>`)
   }
-  return {render,after,forWork}
+  return {render,after,forWork,trails}
 })()

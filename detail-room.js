@@ -253,5 +253,10 @@ const DetailRoom=(()=>{
       }
     }
   }
-  return {render,shelf,daily}
+  function toggle(id){
+    if(!byId.has(id))return
+    state.saved=state.saved.includes(id)?state.saved.filter(k=>k!==id):[id,...state.saved]
+    save()
+  }
+  return {render,shelf,daily,details,toggle,saved:id=>state.saved.includes(id)}
 })()

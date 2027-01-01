@@ -1111,7 +1111,8 @@ function find(){
  let before=9999,after=0,active=0,terms=cleanTitle(query).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
  if(typeof ChapterText!=="undefined")ChapterText.search(terms.length)
  else StudyText.search(terms.length && ['Everything','Gallery','Work'].includes(category))
- const extras=shortMatches(query)
+ const routes=Journeys.search(cleanTitle(query))
+ const extras=routes.concat(shortMatches(query))
  const title=cleanTitle(query)
  const ranks=new Map()
  const patterns=terms.map(t=>new RegExp('(?:^|[^\\p{L}\\p{N}])'+t+'s?(?![\\p{L}\\p{N}])','u'))
@@ -1129,6 +1130,7 @@ function find(){
  if(!primary&&!patterns.every(pattern=>pattern.test(s)))return false
  ranks.set(o,name===title?0:matches(name)?1:primary?2:3)
  return true})
+ if(routes.some(row=>cleanTitle(row[1])===title))hits=hits.filter(o=>ranks.get(o)!==3)
  if(terms.length)hits.sort((a,b)=>ranks.get(a)-ranks.get(b))
  else hits.sort(category==='Artist'?(a,b)=>a.title.localeCompare(b.title):byDate)
  const total=hits.length+extras.length
@@ -1191,6 +1193,7 @@ function render(){
 
  if(route)positions[route]=scrollY
  if(closedRoute(location.hash))history.replaceState(null,'','#home')
+ Journeys.begin()
  Explore.begin()
  Wayfinding.begin()
  if(location.hash==='#today')history.replaceState(history.state,'','#discover/'+ReadingRoom.daily()[0])
@@ -1248,6 +1251,7 @@ function render(){
  Explore.after(page,l,r)
  VisualTrails.after(page)
  periodLinks()
+ Journeys.after(page,l)
  if(l==="workshop"||l==="seasons"||l==="antwerp"||l==="paintings"||l==="measure")paintingPassage(page,l)
 }
 ReaderNav.setupMenu()

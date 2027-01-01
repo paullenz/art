@@ -138,7 +138,91 @@ const PictureViewer=(()=>{
     resize.observe(area)
     return p
   }
+  const extra={
+    '12_1':[
+      [[36,18,28,24],'The two visitors','Look beyond the couple into the round mirror. Two tiny people stand in the doorway, almost exactly where we would have to stand to see the room like this.'],
+      [[0,75,36,25],'A way in','The wooden shoes lie at different angles. Try to get from the front of the room to the window without stepping over them.']],
+    '42_1':[
+      [[9,57,36,36],'A path made by work','Look for the man coming up through the wheat. He can walk here because the people bending over beside him have cut a passage through the field.'],
+      [[64,67,32,31],'Lunch under the tree','The sitters make a rough circle around the food. Compare the space they share with the ground occupied by the one man lying down beside them.']],
+    '35_2':[
+      [[24,0,34,48],'A signal','Above the young player’s shoulder the older man is holding up his fingers. The eyes go one way and the message goes the other.'],
+      [[48,9,47,43],'The feather','The striped player leans in towards his opponent. His feather sweeps back in the opposite direction, towards the hand with the hidden cards.']]
+  }
+  const guide=document.createElement('aside')
+  guide.className='jrGuide'
+  guide.hidden=true
+  guide.setAttribute('aria-label','Guided looking')
+  hint.after(guide)
+  function notes(id){
+    const d=DetailRoom.details.find(row=>row[0]===id)
+    const text=id==='12_1'?['The dog at the threshold','The little dog faces us while the couple look elsewhere. Follow the line up from its head to the mirror on the back wall. There are more visitors here than we might have expected.']:d?.slice(3)
+    return d?[[d[1],...text],...(extra[id]||[])]:[]
+  }
+  function savedNotes(){
+    const buttons=[]
+    for(const [id,items] of Object.entries(extra))items.forEach(([box,title],i)=>{
+      if(Journeys.info('note/'+id+'/'+(i+1)).saved)buttons.push(`<button data-note="${id}/${i+1}">${Explore.crop(id,box,title)}${title}</button>`)
+    })
+    return buttons.length?'<h2>Saved close-ups</h2><div class="dgSaved">'+buttons.join('')+'</div>':''
+  }
+  document.addEventListener('click',e=>{
+    const value=e.target.closest('[data-note]')?.dataset.note
+    if(!value)return
+    const [id,n]=value.split('/')
+    works([id])
+    showNote(id,+n)
+  })
+  function offer(id){
+    const list=notes(id)
+    if(!list.length)return
+    const button=document.createElement('button')
+    button.textContent=list.length>1?'Explore '+list.length+' details':'Look closer'
+    button.onclick=()=>showNote(id,0)
+    hint.replaceChildren(button)
+  }
+  function showNote(id,i){
+    const list=notes(id),[box,title,words]=list[i],k='note/'+id+'/'+i
+    const saved=()=>i?Journeys.info(k).saved:DetailRoom.saved(id)
+    hint.hidden=true
+    guide.hidden=false
+    guide.innerHTML=`<div><strong>${title}</strong></div><p>${words}</p><div><button data-crop>Detail</button><button data-full>Whole picture</button><button data-save-note></button>${list.length>1?'<button data-another>Next detail →</button>':''}<button data-hide>Hide notes</button></div>`
+    const p=panes[0],button=guide.querySelector('[data-save-note]')
+    function sync(){
+      button.textContent=saved()?'♥ Saved':'♡ Save detail'
+      button.setAttribute('aria-pressed',String(saved()))
+    }
+    button.onclick=()=>{
+      if(i)Journeys.update(k,{saved:!saved()})
+      else DetailRoom.toggle(id)
+      sync()
+      if(route==='details'&&location.hash==='#details/'+id){
+        const b=main.querySelector('.dgSave')
+        if(b){b.textContent=DetailRoom.saved(id)?'♥ Detail saved':'♡ Save detail';b.setAttribute('aria-pressed',String(DetailRoom.saved(id)))}
+      }
+    }
+    sync()
+    function zoom(){
+      if(p!==panes[0]||guide.hidden)return
+      render(p)
+      focusBox(p,box)
+    }
+    guide.querySelector('[data-crop]').onclick=zoom
+    guide.querySelector('[data-full]').onclick=fit
+    guide.querySelector('[data-hide]').onclick=()=>{guide.hidden=true;hint.hidden=false;hint.querySelector('button')?.focus()}
+    if(list.length>1)guide.querySelector('[data-another]').onclick=()=>showNote(id,(i+1)%list.length)
+    guide.scrollTop=0
+    guide.querySelector('[data-crop]').focus({preventScroll:true})
+    if(p.img.naturalWidth)zoom()
+    else p.img.addEventListener('load',zoom,{once:true})
+  }
+  function renderCollection(){
+    ReadingRoom.render('collection')
+    Journeys.shelves()
+  }
   function open(items){
+    guide.hidden=true
+    hint.hidden=false
     if(!dialog.open)origin={x:scrollX,y:scrollY,url:location.href,focus:document.activeElement}
     resize.disconnect()
     stage.replaceChildren()
@@ -157,9 +241,9 @@ const PictureViewer=(()=>{
     fit()
   }
   // A detail in the essay opens the complete picture. Find that passage again in one tap.
-  function focusBox(p){
-    if(!p.box||!p.width)return
-    const [x,y,w,h]=p.box
+  function focusBox(p,box=p.box){
+    if(!box||!p.width)return
+    const [x,y,w,h]=box
     p.z=clamp(.96*Math.min(p.area.clientWidth*100/(p.width*w),p.area.clientHeight*100/(p.height*h)))
     p.x=(.5-(x+w/2)/100)*p.width*p.z
     p.y=(.5-(y+h/2)/100)*p.height*p.z
@@ -167,7 +251,7 @@ const PictureViewer=(()=>{
   }
   detail.onclick=()=>{
     if(panes.length===2&&linked)together.click()
-    panes.forEach(focusBox)
+    panes.forEach(p=>focusBox(p))
   }
   function works(ids,blind,box,startDetail=false){
     ReadingRoom.seen(...ids)
@@ -175,6 +259,7 @@ const PictureViewer=(()=>{
       const w=W[id]
       return {box:ids.length===1?box:box?.[i],startDetail,alt:blind||undefined,title:blind?'Study picture':label(w)+' · '+w.title,src:w.path||id+'.webp'}
     }))
+    if(ids.length===1&&!blind)offer(ids[0])
   }
   together.onclick=()=>{
     linked=!linked
@@ -202,10 +287,11 @@ const PictureViewer=(()=>{
     stage.replaceChildren()
     panes=[];active=null
     if(origin?.url===location.href){
+      if(route==='collection'&&!guide.hidden)renderCollection()
       origin.focus?.focus({preventScroll:true})
       window.scrollTo({top:origin.y,left:origin.x,behavior:'instant'})
     }
   })
   window.addEventListener('hashchange',()=>{if(dialog.open)dialog.close()})
-  return {open,works}
+  return {open,works,savedNotes}
 })()
