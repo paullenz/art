@@ -117,29 +117,30 @@ const ReadingRoom=(()=>{
     const story=Object.keys(pairReadings).find(k=>k.split('/').includes(seed))
     if(story){
       const other=story.split('/').find(i=>i!==seed)
-      add('compare/'+story,other,pairReadings[story][0],'See '+w.title+' alongside '+W[other].title+' in this illustrated comparison.','Compare')
+      const reason=openingQuestions[story]||W[other].title+' · '+artist(W[other]).title
+      add('compare/'+story,other,pairReadings[story][0],reason,'Compare')
     }
     for(const [slug,a] of Object.entries(ReaderNav.articles)){
       if(!a.pictures.some(([id])=>id===seed))continue
       const other=a.pictures.find(([id])=>!used.has(id))
-      if(other)add('guide/'+slug,other[0],a.name,'Follow '+w.title+' into a three-picture guide. '+(a.teaser||a.intro.split('. ')[0].replace(/[.]$/,'')+'.'),'Picture guide')
+      if(other)add('guide/'+slug,other[0],a.name,a.teaser||a.intro.split('. ')[0]+'.','Picture guide')
       if(choices.length>=4)break
     }
     for(const [k,question] of Object.entries(comparisonNotes)){
       if(choices.length>=7)break
       if(!k.split('/').includes(seed))continue
       const other=k.split('/').find(id=>id!==seed)
-      if(W[other]&&!w.external)add('compare/'+k,other,W[other].title,question,'Compare')
+      if(W[other]&&!w.external)add('compare/'+k,other,pairReadings[k]?.[0]||W[other].title,question,'Compare')
     }
     Explore.related(seed,add)
     const author=artist(w)
     const other=author.keys?.find(i=>!used.has(i)&&!W[i].external)
-    if(other)add(other,other,W[other].title,'Explore another work from the '+author.title+' page. '+(Discover.items.find(([id])=>id===other)?.[2]||''),'Artist')
+    if(other)add(other,other,W[other].title,Discover.items.find(([id])=>id===other)?.[2]||author.title+' · '+(W[other].displayYear||objectFiles[other]?.[0]||'c. '+W[other].year),'Artist')
     const related=works.filter(x=>!x.external&&x.a!==w.a&&artist(x).city&&artist(x).city===author.city).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))
-    for(const x of related.slice(0,3))add(x.id,x.id,x.title,author.title+' and '+artist(x).title+' both have ties to '+author.city+'.','Place')
+    for(const x of related.slice(0,3))add(x.id,x.id,x.title,artist(x).title+' · '+author.city,'Place')
     for(const x of works.filter(x=>!x.external&&x.a!==w.a).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))){
       if(choices.length>=7)break
-      add(x.id,x.id,x.title,'See what '+artist(x).title+' was making around the same time as '+w.title+'.','In the same period')
+      add(x.id,x.id,x.title,artist(x).title+' · '+(x.displayYear||objectFiles[x.id]?.[0]||'c. '+x.year),'In the same period')
     }
     return `<section class="also"><h2>You might also enjoy</h2><div class="roomCards jrLead">${choices.slice(0,3).join('')}</div>
       ${choices.length>3?`<details class="jrList"><summary>More connections (${choices.length-3})</summary><div class="roomCards">${choices.slice(3).join('')}</div></details>`:''}</section>`

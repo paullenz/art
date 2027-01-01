@@ -29,7 +29,7 @@ const Explore=(()=>{
       const node=main.querySelector('.'+cls)
       if(node)tools.append(node)
     }
-    const first=$('.pairReading p')
+    const first=$('article.pairReading p')
     if(first){
       first.className='openingObservation'
       $('.pairQuestion').after(first)

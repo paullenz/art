@@ -1056,10 +1056,10 @@ Object.assign(pairReadings,{
 
 Object.assign(pairReadings,{
   "164_1/264_2": [
-    "Three doors under one window",
-    "At Écouen three arches open into the foot of the building. There ought, on the evidence of the two storeys above, to be a good deal more room in the middle one. Both times a tall central window rises above a pair of smaller neighbours. Down at ground level the three openings are on remarkably equal terms.",
-    "Across the courtyard of the Louvre you can play the same trick in reverse. Pick out the three rounded crowns against the roof. Each sits above a single arch at ground level. Between them the other arches go on at much the same intervals, as though whoever laid out the ground floor had heard nothing of the distinctions to be made upstairs.",
-    "That gives the person walking along the base of the Louvre a rather different experience of the building from the one we have across the court. At Écouen even the most short-sighted visitor has a pretty good idea where to go in.",
+    "A doorway straight ahead",
+    "Come up the path to Écouen keeping the great arched window exactly in front of you. At the end of the path you’ll have to make a slight adjustment. Straight ahead, between the two middle arches of the four at ground level, there’s a pier.",
+    "In the courtyard of the Louvre the same method of finding your way in works beautifully. Each of the three rounded crowns against the roof sits directly over a doorway. Halfway down the wall a tall window marks the spot and a little further down a round one does it again.",
+    "From well back in the court it’s the sweep of arches between the doors that catches the eye. Come closer and the distinction becomes clear. The openings with the grand, rounded tops are windows. The doors themselves are square across the top.",
     "a164"
   ],
   "164_2/167_2": [
@@ -1239,18 +1239,655 @@ Object.assign(pairReadings,{
   ]
 })
 
+Object.assign(pairReadings,{
+  "54_1/8_8": [
+    "The space above the knife",
+    "Very little of Ghiberti’s angel has managed to get into the picture. There’s a head, a shoulder, an urgent arm. The hand has come quite a long way out of the little curve of bronze allotted to heaven, though it still falls short of Abraham’s knife.",
+    "Gozzoli gives the sky scarcely more room. His magician Simon has got up above the heads of a crowd, above the scaffold, even above the wall at the back of the yard. With his arms spread wide he looks in some danger of hitting the frame.",
+    "In Simon’s story Peter’s prayer deprives the magician of the little demons keeping him aloft. In Isaac’s it takes a voice from heaven to save him. Both interventions would be difficult to show. Gozzoli gives us the consequences on the paving stones. Ghiberti leaves a few inches of clear air in which Abraham can still change his mind.",
+    "a54"
+  ],
+  "222_2/43_4": [
+    "Two visiting cards",
+    "On the bedroom floor, between a woman’s skirts and a wooden tub, lies a small tablet with a loop at the top. A similar one lies at the feet of the wedding party. Both bear Albrecht Dürer’s initials.",
+    "Of these two sheets, the one with the bigger, more legible Dürer monogram is by Marcantonio Raimondi.",
+    "The lettering in the Betrothal has the same delicate precision as the shading just behind the tablet. It’s particularly lovely where the lines come up to the toe of a shoe and break off, one after the other, leaving a little pool of light on the floor.",
+    "In Dürer’s woodcut of the Birth the tablet itself throws a good black shadow. The engraver copying another scene in the series had a choice of just how much of Dürer’s world to carry over into copper. He took even the little loop you could hang the artist’s name by.",
+    "a222"
+  ],
+  "245_1/246_1": [
+    "A lake on the outside",
+    "On a day when the high altar of Geneva Cathedral was closed, the congregation could see remarkably far. Beyond the men hauling in their net, past a small square tower on the shore, the mountains almost disappear into cloud. Konrad Witz painted the lake on the outside of the left wing.",
+    "It’s hard to get a sense of a hinge from a picture hanging in a museum.",
+    "The daylight coming in behind the paintings at St Wolfgang helps. Each of those tall rectangles, with two scenes one above the other, can come forward into the church. As the wings begin to turn, the daylight catches a different stretch of the gold inside. Eventually the two edges meet and the gold goes out.",
+    "For the people at Geneva that was the moment the weather on the lake came into view.",
+    "a245"
+  ],
+  "265_1/267_3": [
+    "The edge of the step",
+    "A strip of pale stone runs along the bottom of Andrea del Sarto’s altarpiece. It comes forward a little way beneath the Virgin and recedes again towards the saint in red. He has one foot on the step and the other on the ground below.",
+    "It would be a comfort to have something of the kind in Rosso’s painting of Moses. A man has gone down at the front and a second has fallen across him. An arm laid flat along the ground is almost the only indication we have of where the ground is. Try working out how far above it Moses has got his knee.",
+    "Up on her pedestal the Virgin is in quite a precarious position herself. She has a child on one hip and two more clinging to her skirts. That strip of stone steadies the whole group.",
+    "a265"
+  ],
+  "281_3/282_1": [
+    "A finger to keep the place",
+    "Gossaert’s writer in red has got as far as the bottom of the page. His pen is still touching the paper and two fingers of his other hand mark a place on the opposite leaf. He can afford a brief look up at us. He knows exactly where to begin again.",
+    "Jerome has had to leave his book propped open at an angle to make room on the desk for a skull. One hand is pressed to his temple. A finger of the other rests on the bare bone above an empty eye socket.",
+    "Two fingers, one on a living head, the other on a dead one. We could follow the argument without knowing a word of any of the languages in which Jerome was at home. Back at the other desk, I find I’ve stopped wondering what the young man does for a living. I want to know how old he was.",
+    "a281"
+  ],
+  "51_1/51_2": [
+    "A tune at the foot of the picture",
+    "Gentile da Fabriano sends the Magi and their retinue off on a winding road, now in sight, now lost behind a hill, until the horses are practically treading on the heels of the kings. The oldest visitor has just enough room to kneel.",
+    "At the foot of the Madonna there’s room for a whole choir. Tiny angels kneel just below the toes of her shoes. They have a scroll of music so long that several of them have to help hold it up.",
+    "One could explain the tiny horsemen at the top of the Adoration by the miles they still have to travel. The singers are nearer to us than anybody else in their picture. To get some idea of the scale of this Virgin and Child you have to imagine that the choir is our size.",
+    "a51"
+  ],
+  "235_2/238_3": [
+    "From the back of the cathedral",
+    "From here the most conspicuous thing about the high altar at Tarragona is a white horizontal line. It runs the width of the gold work and carries on a little way at either end. It belongs to the altar table much nearer the camera.",
+    "A trick of distance like that is easily forgotten when we see a retable photographed on its own. In the Tailors’ Chapel we’re close enough to make out quite small changes in the pattern of the gables. Each row of stories has a little roofline of its own. We can even see where the carvers had to make allowances for the tall figure in the middle.",
+    "Back in the long view a single spire does much of the work of that standing figure. High above the most legible scenes, it gives someone coming up the church a point to aim for.",
+    "a238"
+  ],
+  "223_1/223_3": [
+    "A change of arms",
+    "The child has changed arms on the journey from Siena to Orvieto. Much else has gone with him. His mother inclines her head the other way, a small bare foot finds a palm ready to receive it and the long diagonal across her lap runs in the opposite direction.",
+    "In a mirror the two groups would make a closer match. It would take more than a mirror to move the angels. In the Madonna del Bordone they hang in the air well above the back of the seat. At Orvieto they come over the top of it like two visitors leaning in for a better view. Between them Mary’s crown rises almost to the edge of the panel.",
+    "The faces of mother and child in both panels have been painted over. We have a better chance of seeing what Coppo changed between Siena and Orvieto by looking over Mary’s shoulder.",
+    "a223"
+  ],
+  "246_1/252_3": [
+    "Almost underfoot",
+    "There’s a splendid view of the town from the stable. Towers and battlements stretch away into the upper reaches of the carving. The baby takes some finding.",
+    "The little cross in front of the Bamberg altar makes a useful pointer. Just above it, between the kneeling figures, the child lies low in the folds of cloth. A pair of open hands above him gives us a measure of his size. People at the back are peering over one another’s shoulders to see what’s on the floor.",
+    "On the open altar at St Wolfgang the occupants of that strip along the bottom are small angels. Above their heads great swags of gold sweep up towards the Virgin at her coronation. Anyone used to finding Mary that way might be a long time coming down to the child beside her knee in Bamberg.",
+    "a252"
+  ],
+  "266_4/267_1": [
+    "Supper with the prior",
+    "Leonardo Buonafede once took exception to the faces in Rosso’s altarpiece, according to a story told about the painter. Some years later, at the Carthusian monastery outside Florence where he was prior, Buonafede had the opportunity to see his own face in a painting by Pontormo.",
+    "The monks have arrived at Emmaus rather late for supper. Two diners already have their backs to us. Through the interval between them we have an excellent view of Christ. Behind him the brothers peer round one another’s shoulders, some in such deep shadow that it takes a moment to count them.",
+    "In Rosso’s altarpiece the elderly St Jerome has squeezed so close to his neighbour that his nose almost grazes the younger man’s cheek. A few inches of Pontormo’s darkness between the two heads and we might never have wondered what they were saying to each other.",
+    "a266"
+  ],
+  "282_1/285_3": [
+    "Business as usual",
+    "Somebody is still writing. At the bottom right of The Calling of St Matthew a hand holds a pen against an open book. The page has almost disappeared under the elbow and red sleeve of the man bent over the table.",
+    "Gossaert’s sitter has been interrupted too. A few strokes of ink are drying under his pen while he gives us a level, appraising look. Letters have accumulated on either side of his head in bundles thick enough to suggest that we’d better come to the point.",
+    "The great gesture in Van Hemessen’s picture is Christ’s, high up against the sky, indicating the way out. But there’s a smaller one I like almost as much. An open palm has come up just short of the writer’s elbow. It’s the hand of a man suddenly able to walk away from a desk at which somebody else is going to have to stay.",
+    "a285"
+  ],
+  "52_1/53_1": [
+    "How tall is the throne?",
+    "There’s a convenient measure of height in Domenico Veneziano’s altarpiece. John the Baptist is barefoot. Starting at his toes it’s possible to count the steps up to Mary’s seat and get a fair idea of how high she would stand if she put the child down and came to join him.",
+    "In the picture by Masolino and Masaccio the painted step across the bottom looks equally promising. After that we’re in trouble. The blue folds go on for some time before we come to a pair of knees. Behind Mary’s shoulders an even larger expanse of red rises to the face of her mother, Anne.",
+    "A hand curves out over the child’s head. It belongs to his grandmother. The best measure of her size may be the ease with which, from somewhere well behind Mary, she can reach the very front of the picture.",
+    "a53"
+  ],
+  "137_1/137_2": [
+    "The two women in the street",
+    "The princess appears to be on her knees directly in the path of a horse. To judge by the creature nosing at the hem of her dress, there’s very little to worry about. The only casualty so far is the dragon stretched out on the paving stones.",
+    "In Burgkmair’s other street a young man lies flat on his back. Death has pinned him down. His companion looks as if she might just get away. Both arms are stretched out in front of her, the fingers of one hand almost at the edge of the print.",
+    "It takes a moment to see what has happened to her hair. It streams out behind her and ends in Death’s teeth. Of the two women, it’s the one in full flight who’s been caught.",
+    "a137"
+  ],
+  "225_1/225_2": [
+    "A dress for the occasion",
+    "Mary has a particularly fine new dress for her coronation. The pattern spreads right across her knees, and in places it takes a moment to distinguish it from the equally elaborate cloth behind her. Beside her the broad sweep of dark blue belongs to Christ.",
+    "Across on the central wall of the same chapel at Pedralbes, it’s the blue that helps us pick Mary out. She has visitors twice over in the lower row, once with the Magi and again among the angels. Even in this small photograph we can tell at a glance where the infant is being held.",
+    "Part of the pleasure of turning the corner into the Coronation is the exchange that has taken place. The child has grown up. Now it’s his mother who bows her head to receive something from his hands.",
+    "a225"
+  ],
+  "246_2/249_3": [
+    "A room apiece",
+    "John the Baptist has enough room under his canopy at Blaubeuren to tuck a lamb into the crook of his arm. A bare foot comes almost to the edge of his platform. His neighbour has a platform of her own and the two little roofs are as neatly matched as the pair of red bases below.",
+    "At St Wolfgang this neat division of the household into individual apartments breaks down in the middle of the shrine. Christ raises his hand in blessing. Mary kneels, already crowned. Between them a small gold globe catches the light, quite clear against the dark of the shrine.",
+    "There’s a whole strip of blue and gold partitioning the two saints at Blaubeuren. Just imagine the inconvenience of installing it here, between the hand giving the blessing and the woman receiving it.",
+    "a249"
+  ],
+  "267_1/268_1": [
+    "The interrupted reader",
+    "Bronzino’s young man has a thumb inside his book. Several pages have come up with it and a finger of the other hand rests beside the blue ribbon.",
+    "His face gives very little away about the interruption. His hands suggest we have a few minutes at most.",
+    "The old saint at the far right of Rosso’s altarpiece could be putting his book aside for the evening. His wrist has gone limp over the end of the green cover. The fingers droop in the direction of a second hand reaching out over the Virgin’s knee. For the moment he seems wholly taken up with his neighbour.",
+    "There are two readers here who have managed to carry on quite undisturbed. Down on the step, under the Virgin’s feet, a pair of small angels have got their heads together over the same page.",
+    "a267"
+  ],
+  "282_2/284_3": [
+    "A steady hand",
+    "The angel has tucked in so close behind Saint Luke that at first sight the saint seems to have grown a pair of wings. Down on the sloping desk two sleeves, one red and one gold, converge on the hand doing the drawing. Gossaert has gone to some trouble to show just how much help Luke is getting.",
+    "A young man wearing a wreath leans over the painter’s shoulder in Heemskerck’s studio. He’s full of suggestions. One hand sweeps out towards the model, the other points heavenwards. Neither comes anywhere near the brush.",
+    "There’s a small dividend for Luke in all this room to manoeuvre. He can keep his brush on the panel and turn his head for another look at Mary. His painted Virgin is already so like the woman sitting opposite that we can check the likeness for ourselves.",
+    "a282"
+  ],
+  "53_1/55_1": [
+    "A room above the water",
+    "Between the columns above the saints in Domenico Veneziano’s altarpiece there are treetops. It’s a little disconcerting to realise how close they must be. Their dark leaves come up immediately behind the brightly coloured masonry, as if the garden started on the other side of the wall.",
+    "Filippino Lippi gives us an excellent view out through a pair of arches behind the Virgin. We can go down to the water and up the opposite bank to the walls of a town. All this in a patch of the painting scarcely wider than Mary’s head.",
+    "A thin grey ledge cuts the entire view off at the bottom. Only when I follow that ledge across to Mary’s blue cloak do I feel how high above the water she and the baby are sitting.",
+    "a55"
+  ],
+  "137_2/143_3": [
+    "The man whose name you could cut off",
+    "Trim the sheet of the lovers quite neatly along the black line at the bottom of the picture and you’ll have a print by Hans Burgkmair. It says so on the wall. You’ll also have lost the name of Jost de Negker, the man who cut the blocks.",
+    "You’d have to be rather less scrupulous about the pavement to do the same thing to Saint George. Here the two names have got inside the picture together. Burgkmair has the space under the horse’s hind feet. De Negker signs in smaller letters near the hem of the princess’s dress.",
+    "It’s a modest bit of ground to claim, considering the work involved. Across the horse’s neck two long straight lines pass through row after row of mail. The slightest slip with the knife would have let the two patterns run into one another.",
+    "a143"
+  ],
+  "226_1/226_3": [
+    "A question of precedence",
+    "Near the foot of St James’s staff a tiny face looks up out of a white headdress. The kneeling figure has almost disappeared into the dark background. To reach the hand holding the staff we have to travel most of the way up the length of the saint’s body.",
+    "Across in the central scene of the Barcelona shoemakers’ altarpiece a man in a magnificent patterned robe has gone down on his knees. Even allowing for his extravagant headgear he occupies a surprising amount of the panel. On getting to his feet he’d be quite a match for the man standing over him. Anianus, the shoemaker of Alexandria, is being made a bishop. There are two saints to accommodate here. In the company of St James it’s easy to take kneeling as a permanent condition, the proper attitude of a tiny worshipper. For Anianus it marks the moment of his promotion.",
+    "a226"
+  ],
+  "247_1/251_3": [
+    "An occupied hand",
+    "The sandstone man in Strasbourg has his fingers across his mouth. One comes so close to his nose that it looks as though he might be about to rub it. Take the hand away and he’ll have to do something about the weight of his head.",
+    "At the foot of the sacrament house in Nuremberg there’s an apparently more pressing need for a spare hand. The bearded man has got one shoulder wedged under the stonework, his other shoulder well down and a knee on the floor. And yet he’s kept hold of his tools. One little handle comes to rest across his raised knee. It’s easier to imagine this man getting on with a job than to think of anything that might disturb the man in Strasbourg.",
+    "a247"
+  ],
+  "267_2/267_3": [
+    "How to let go",
+    "Halfway up the ladder a man in a yellow cloth has got his hand under Christ’s knee. It’s an awkward position in which to take much more weight. The foot below his hand dangles free and there’s a long way to go before it reaches the ground.",
+    "In Rosso’s painting of Moses a hand closes round a forearm with such force that the fingers sink into the flesh. Above the grip two muscular arms almost merge. Only a slight difference in the way they catch the light separates one from the other.",
+    "Much of that violence survives on the ladders, in the business of taking care of somebody. There’s a man stretching out an empty hand from the left. A moment will come when one of the others has to trust him with what he’s holding.",
+    "a267"
+  ],
+  "283_2/284_2": [
+    "White sleeves",
+    "The spinner’s thread all but disappears against the green of her skirt. It’s easier to work out what her hands are doing by looking at the two enormous white sleeves. One has to accommodate a turn of the wheel, the other the much smaller movements of the fingers feeding out the thread.",
+    "The Magdalene has drawn her arms in close. One hand covers the lid of the jar, the other rests flat on her lap. All the way from shoulder to wrist the dark sleeve nearest us is caught in a net of pearls.",
+    "Against a landscape that stretches away for miles the Magdalene seems to have folded herself into the smallest space she can comfortably occupy. The spinner, installed in a corner of a room with a bit of wall to spare behind her, could do with a wider picture.",
+    "a284"
+  ],
+  "55_1/56_1": [
+    "A baby just within reach",
+    "Filippino’s baby has found something to read. With one page beginning to turn, his other hand on the book and his legs out behind him, he’s well on the way to wriggling off his mother’s lap. One of her hands has slipped under his thigh just in time.",
+    "Signorelli sits the child up against a flat expanse of gold. The little figures in roundels behind him are as securely enclosed as coins in a case. He’s free to move. One foot has already come out so far that we get an almost uninterrupted view of the sole.",
+    "The room in Filippino’s picture has a window through which we can see for miles. Signorelli can dispense with the room altogether. Between the patterned gold behind the baby’s head and the toes turned towards us there’s all the depth he needs.",
+    "a56"
+  ],
+  "140_1/140_3": [
+    "A conversation without hands",
+    "Ambrosius and Hans Holbein have a small piece of unoccupied paper between their noses. Hans, on the right, looks across it with considerable interest. I’m much less sure that his brother is looking back at him. There’s just enough of a difference in the height of their eyes to leave the matter open.",
+    "Ten years earlier their father had painted two men deep in conversation. Peter has a foot in a basin and a hand to his head. Christ, kneeling in front of him with a towel, holds up a finger. Peter objects to his master washing his feet. We could probably have guessed which of them was doing the explaining.",
+    "Cover everything except the two faces. Suddenly there’s room for doubt about who spoke last. It’s one of the pleasures of the drawing that we never find out.",
+    "a140"
+  ],
+  "228_1/228_4": [
+    "The missing instruments",
+    "Six musicians surround the Virgin and Child. Take away their instruments and a patient observer could probably put quite a few of them back. The distance between the hands would help. So would the turn of a wrist and, in one case, the set of the lips.",
+    "How far would the same method get us with the crowd at Pentecost? The air is full of hands. Pairs of them rise above the heads at the back. Some of the people nearest Mary have drawn theirs in close to their faces. Mary herself holds both palms outwards, her fingers extended, leaving a conspicuous interval between them.",
+    "Pere Serra had given that stretch of the Virgin’s lap to the child in the picture from Tortosa. At Manresa there’s a moment of expectancy about those open hands. The white dove above her head is already on its way down.",
+    "a228"
+  ],
+  "247_2/248_2": [
+    "Which door at Ulm?",
+    "A visitor to Ulm Minster has a choice of doors. Either route takes you past Christ. He stands on the narrow pier in the middle, one foot well out to the side, with scarcely room for another step before the stone gives way to the dark of a doorway.",
+    "Niclaus Gerhaert’s crucifix was made for a cemetery. The church interior in the photograph is a later setting, but even here the outstretched arms claim a broad patch of air. It would take several people standing shoulder to shoulder to fill the space beneath them.",
+    "On the pier at Ulm, where a pair of outstretched arms would overlap the figures on either side, the gesture comes in close to the body. One hand directs attention to the wound in the side. The figure outside today is a copy of Hans Multscher’s original, now indoors.",
+    "a248"
+  ],
+  "267_4/274_3": [
+    "An elephant under a salamander",
+    "A pale elephant with two fine tusks might reasonably expect to be the most conspicuous animal in the room. At Fontainebleau it has competition from a very much smaller creature directly overhead. The salamander, the emblem of Francis I, has a gilded ledge to itself and a winged attendant on either side. Rosso and his collaborators put the elephant on one side of a picture frame and the salamander on the other. In this photograph the plume on the elephant’s forehead just brushes the gold moulding.",
+    "Cellini’s stag has thrust its head through the crowd of animals behind the reclining nymph. Higher up, the antlers break clear of the bronze arch altogether. It’s a pleasing piece of extravagance in a design for a doorway. Somebody had to find room for the tips.",
+    "a267"
+  ],
+  "283_3/288_2": [
+    "The donor’s distance",
+    "The man in white at the foot of the cross is quite close enough to help. He kneels on the bare ground, his long robe in great angular folds about him, so close to Christ that the fingers of the outstretched hand almost meet his. He’s the donor, admitted in paint to an event that took place some fifteen centuries before his birth.",
+    "In the woods Cephalus has caught Procris up against his chest. He leans over her, trying to see her face and attend to the wound at the same time. He was out hunting when he struck his wife by mistake.",
+    "Van Scorel’s donor has only to put out a hand to complete the chain of people supporting Christ. The few inches left between their fingers are enough to hold the centuries apart. Cephalus, for all his efforts, can’t undo the last few seconds.",
+    "a283"
+  ],
+  "62_1/62_2": [
+    "A roof on the move",
+    "Six gold crowns, three on either side of the arch, leave little doubt about the rank of the man sitting under it. Gentile Bellini has even worked out how much headroom a sultan needs. A narrow band of darkness separates the red top of Mehmed’s headdress from the curve of the stone.",
+    "There are arches enough to honour a dozen rulers in the façade of San Marco. At the scale of the procession below, a person standing in one of those doorways would be very difficult to pick out.",
+    "About halfway across the square a long red canopy is making its way through the crowd. Like the sultan’s arch it keeps a little clear space overhead, just enough to set what passes beneath it apart from the neighbours. It has the considerable advantage, on a day like this, of being portable.",
+    "a62"
+  ],
+  "156_2/156_3": [
+    "A king on all fours",
+    "The old king has nearly got down to the level of the child’s feet. To get any lower he’ll have to bend the arm that’s taking his weight. His hand lies flat against the uneven ground. Berruguete has picked out every finger against the gold.",
+    "Elsewhere on the same altarpiece in Valladolid a boy’s face comes about level with a grown man’s knee. Isaac has both hands behind his back. His father’s fingers are buried in his hair.",
+    "The two carvings have been photographed separately in the museum. There’s something to be said for bringing them back into one field of vision, particularly if you keep an eye on that outspread hand. The king has gone to considerable trouble to put himself in a position from which Isaac would dearly like to escape.",
+    "a156"
+  ],
+  "229_1/236_2": [
+    "The king’s buttons",
+    "Charles of Anjou is sitting so squarely in his chair that the first suggestion of movement comes from his clothes. A long fold sets off from one shoulder, crosses the chest and runs into a gathering of cloth at the opposite hip. It makes the torso seem to turn a little even as the king looks straight ahead.",
+    "Buttons make a surprisingly good guide to the bearing of the king in Girona. His dark cloak, drawn across the chest in a much shallower curve, falls away on either side to reveal a single row of them down the front of the tunic. Seen from below, they give us a plumb line against which to judge the tilt of that bearded face. The crown identifies his rank. The identity of the man beneath it, traditionally known as Saint Charlemagne, remains open to question.",
+    "a236"
+  ],
+  "247_2/260_2": [
+    "Between the ribs",
+    "It ought to be quite easy to pick out a rib on a body as lean and stretched as the one on the cross. In this light the broadest part of Christ’s chest has gone almost white. Further down, the shadow cast by one foot on the upright is dark enough to give the toes a second outline.",
+    "At Bar-le-Duc the sculptor has carried the darkness into the chest itself. There are places beside the breastbone where the ribs overhang an opening deep enough to swallow the light. Coming up from the corner of the photograph are several more slender bones, running across the others at an angle.",
+    "They belong to the hand René de Chalon presses to his chest. Lay a hand flat on your own breastbone. You can feel the ribs well enough. On René the fingers look in danger of slipping between them.",
+    "a260"
+  ],
+  "268_1/268_3": [
+    "Bronzino’s fingertips",
+    "Venus is holding an arrow. The shaft runs into a confusion of fingers high up on the left and there’s a much more absorbing encounter going on a little lower down.",
+    "In the portrait Bronzino has put a pale hand against a black sleeve and laid a single finger next to a blue ribbon on a green table. You could almost take a measurement from the end of the nail to the edge of the book.",
+    "With that degree of precision in mind it’s worth going back to the tangle of hands above the kiss. The old man is reaching across to take hold of a blue cloth.",
+    "Cupid appears to be losing one of his weapons in the course of a kiss.",
+    "a268"
+  ],
+  "284_3/286_2": [
+    "A chair for Saint Luke",
+    "Of all the things a painter might want in his studio I’d put a comfortable chair fairly high up the list. Heemskerck has given Saint Luke a block of carved stone with a projecting lion’s head just where a thigh might come to rest.",
+    "He’s perched well forward, his back bent, the long muscles of his neck showing as he peers across at the Virgin. Even the end of his cap has tipped over towards her.",
+    "Frans Floris has installed Luke in a splendid round chair with a high back. He can stretch his leg right out beneath the easel, to the mild inconvenience of the ox. It would take a long sitting to tire this painter out. Spare a thought for the man behind him, bent double over the grinding slab.",
+    "a286"
+  ],
+  "64_1/64_2": [
+    "A knee made to bend",
+    "Carpaccio draws a strip of light down the armoured thigh. At the knee the strip breaks into a scatter of small crescents, running across the joints in the steel. Off to the left he’s given a complicated little piece of armour a study of its own.",
+    "Christ’s knees in the Meditation are bare. One leg drops almost straight from the seat. The other turns inwards until the toes come to rest close to the first foot. An elbow has caught on the arm of the throne and a hand hangs over the edge.",
+    "There’s no need to suppose the drawing had anything to do with the making of this painting. It’s useful simply as a reminder of quite how many separate decisions Carpaccio had to take about the angle of a joint. Here they all have to add up to the impression that the sitter can no longer decide anything for himself.",
+    "a64"
+  ],
+  "156_2/159_1": [
+    "The evidence of a flying book",
+    "Halfway up the arch in Pedro Berruguete’s painting a book hangs in mid-air, the covers slightly parted. The people best placed to see its flight have obligingly drawn back to give us a clear view as well. Several other volumes are having a much worse time in the fire below.",
+    "In the Dominican account of the dispute with the Albigensians, the flames refused to consume Dominic’s text. Here, in a painting for a Dominican house, the verdict is on display in much the way a piece of evidence might be held up in court.",
+    "The interruption to Abraham’s sacrifice comes in a voice. In Alonso Berruguete’s carving we have to take the old man’s word for it. His head has gone so far back that you can see up the length of his throat. Down by his knee Isaac is still held fast, facing in entirely the wrong direction to see the change in his father’s face.",
+    "a159"
+  ],
+  "229_2/237_1": [
+    "How much of a tomb?",
+    "A single strip cut from the photograph of Cardinal de Braye’s monument, level with the bed, would make a tolerably complete tomb. A dead man lies between two attendants. We could even give a reasonable account of the curtains. We’d have lost the entire upper part in which the cardinal appears again, alive and kneeling.",
+    "The piece of the royal tombs from Poblet now in Madrid has much the same deceptive air of completeness. The little figures have a ledge to stand on and a row of canopies overhead. At either end a narrower tower of figures brings the procession to a satisfactory close.",
+    "Then there are those four sharp points of darkness along the bottom. They look for all the world like the tops of another row of arches. If there was room for somebody to stand under each one, we could be missing as much as we have.",
+    "a237"
+  ],
+  "248_2/260_1": [
+    "Something to show us",
+    "From his place between the doors at Ulm the Man of Sorrows can point to the wound in his side and keep his face turned out towards the people coming in. His hand has very little distance to travel. Most of the movement in this encounter is ours.",
+    "At Bar-le-Duc the dead prince holds his heart high above him. His head tips so far back that we can look up under the jaw. For a moment we share his line of sight all the way to the top of the carving.",
+    "It’s an odd intimacy. Outside Ulm Minster we’re being addressed directly by a figure of Christ, a copy of Multscher’s original. In front of a monument erected expressly to keep René de Chalon in people’s minds, we might have arrived quite unnoticed.",
+    "a248"
+  ],
+  "271_1/272_3": [
+    "A strip of sky in Florence",
+    "On the way down to the Arno a pigeon has the pavement almost to itself. Everyone else seems to have congregated towards the far end, in the shade or under a parasol. Even the bright patch of sun on the paving narrows to a point somewhere among those people.",
+    "At the Uffizi the two long buildings seem to sweep us along with them. The tempting thing to do in the courtyard of Palazzo Te is to turn off halfway across. From the crossing of the paths there’s a choice of doorways to either side, each with a little roof of its own.",
+    "The sky helps. Spread out over the low roofs in Mantua, it belongs equally to every side of the court. In Florence even the piece of sky left between the offices seems to be pointing us towards the river.",
+    "a272"
+  ],
+  "285_1/286_2": [
+    "Sitting for a portrait",
+    "The winged figure has obligingly turned the glass out towards us. A finger points to the face in it. The angle looks about right, the scale seems reasonable and the empty sockets are more or less where our eyes ought to be.",
+    "There’s an invitation to sit for a likeness in Frans Floris’s studio. Saint Luke has looked up from his work. We have a fine view of the painter, his chair and his assistant at the bench, but the easel is turned at such an angle that we have very little idea of what he’s making of his subject.",
+    "Van Hemessen lets us see the result of our sitting at once. It’s remarkably like the portrait he would have made of the last visitor, or the next. Even the splendid butterfly wings belong to somebody else.",
+    "a285"
+  ],
+  "65_2/65_8": [
+    "The colour of a black cap",
+    "If all we had of Luther were Cranach’s engraving of 1521, we might be reasonably confident that the friar wore a pale cap. There’s a little shading at the back, a few lines where the material has settled on the head and a considerable acreage of plain paper.",
+    "In the painted portrait from the workshop the black of the cap comes down almost to the eyebrows. The great dark mass of the coat rises to the chin. Between the two the face has the warmth of someone who’s just come in from the cold.",
+    "An engraver can make a perfectly good black. There’s a substantial sample of it in the corner behind Luther’s neck. Cranach has spent his ink there with such liberality that it’s worth wondering how much of a black cap we’d have been able to see against it.",
+    "a65"
+  ],
+  "159_2/160_1": [
+    "Below the platform",
+    "A flight of steps runs down one side of Pedro Berruguete’s painting. Once your eye reaches the foot of it, the little procession of men under guard leads almost the whole way across the foreground. It’s possible to follow the course of a sentence from the tribunal to the place of execution.",
+    "The picture puts Saint Dominic in the seat of judgement. It was painted centuries after his death. The impression that we’ve been given a particularly good view of an actual event deserves some suspicion.",
+    "Juan de Juni brings us as close to Christ’s burial as the two men at the ends of the tomb. Between them, along the side left open to us, his body lies exposed. We can see the wounds at close quarters. What we lose in that position is the comfort of the long view. There’s no route to follow away from the body.",
+    "a160"
+  ],
+  "230_3/233_2": [
+    "Room at the head",
+    "Two long robes trail across a very narrow shelf in front of John the Baptist’s tomb. The men bending over it have to reach so far in that their backs hide much of what they’re doing. John’s head is still just visible at the left, in the little space under the nearest man’s arm.",
+    "Cardinal Petroni’s attendants stand at opposite ends of his bed in Siena. Between them the curtain lifts in a long shallow arch. There’s a place at the middle of the bedside, exactly where we’d need to stand for an uninterrupted view.",
+    "In the bronze the two men have taken that place. There’s a moment when you want one of them to move over. Then you see how little room they have to do the job.",
+    "a233"
+  ],
+  "249_2/250_1": [
+    "Where the gold runs out",
+    "Halfway down the shrine at Blaubeuren a bare leg comes into the light. The robe has fallen open as far as the knee. A foot reaches right to the lip of the ledge. Among all those straight falls of gold the one leg gives John the Baptist an engaging air of having stepped out ahead of his companions.",
+    "Gregor Erhart’s Magdalene has two legs in full view and a much more uncertain footing. Long waves of hair fall from her shoulders past her hips. Some of the longest locks hang quite clear of her body. They would have been free to draw their dark, wavering lines against the light of a church.",
+    "The saint once hung aloft with angels supporting her. The rock and the fronts of her feet were added in the nineteenth century.",
+    "a250"
+  ],
+  "271_2/271_6": [
+    "Shadows in the Hall of the Horses",
+    "There’s no sign of a horse in the photograph of the ceiling of the Hall of the Horses. Yet the narrow strips of wall at the edges give us a surprisingly good idea of what to believe in the portrait of Morel Favorito.",
+    "On the wall a fluted gold upright casts a shadow to one side. The horse has turned his head a little towards us, bringing his nose out in front of the gold. Somewhere beyond his belly there’s a tree so far away we can see all of it between his legs.",
+    "Horse, tree and fluting are painted on plaster. Overhead, the ribs that cross and recross one another are made of timber.",
+    "One way to catch the room out would be to come back at a different time of day. The light on the timber will have moved. The stripes of light and shade beside the horse’s nose will be exactly where we left them.",
+    "a271"
+  ],
+  "284_2/287_1": [
+    "What to do with your hands",
+    "Mary Tudor has a flower to hold upright. The chair is deep, the armrest looks beautifully padded and there’s ample room to settle back. Yet that small red bloom stands well clear of her skirt. Set your own hand on your knee and let the wrist go slack. The flower would be pointing at the floor.",
+    "Heemskerck’s sitter has the advantage of an occupation. To turn the wheel with one hand and feed the thread with the other she has to hold her arms apart. She can look straight at us while she does it.",
+    "Even when the spinner sits perfectly still for her portrait we can reconstruct the movement, from the fingertips of one hand to the small spindle against her green skirt. I suspect Mary’s wrist would be the first to ache.",
+    "a287"
+  ],
+  "82_1/82_2": [
+    "The news reaches the flock",
+    "One shepherd has put up an arm. The other has disappeared into the folds of his own cloak. Below them a dog points its nose towards the light. Several sheep seem quite prepared to sleep through the announcement of the birth of Christ.",
+    "In this detail of Taddeo Gaddi’s fresco the messenger is out of sight. A broad shaft of light and the reactions of just a few of its recipients are enough to tell us which way the news has travelled.",
+    "A short walk away, in the friars’ dining room at Santa Croce, Gaddi had a whole wall on which to tell Christ’s story. Above the long table of the Last Supper a tree spreads its branches out on either side of the cross. A pale scroll takes us out along a branch to a figure holding its end. We can go back to the trunk and set off again, or wander off to the stories on either side of the tree. It’s an agreeable arrangement for men who could expect to be back in the same room for supper tomorrow.",
+    "a82"
+  ],
+  "161_1/201_1": [
+    "The last few feet of a journey",
+    "By the time the visitors reach the stable at Viseu there’s a good deal of traffic around the baby’s feet. The oldest king has come down on his knees. His hands are together in prayer and his face is so close to the little foot that a kick would catch him squarely on the chin.",
+    "Gabriel, announcing that there’s to be a baby in the first place, has stopped well short of Mary. Frei Carlos has left a patch of bright, patterned floor between the hem of the angel’s robe and the spreading blue of hers.",
+    "At the edge of this interval a fold of gold cloth is still curling up off the ground. Gabriel seems to have brought some of the weather in with him. Across the room Mary still has a hand on her book.",
+    "a201"
+  ],
+  "231_1/235_1": [
+    "Four flights up",
+    "From the patterned pavement in the Tailors’ Chapel at Tarragona it’s possible to make a respectable count of the storeys of the altarpiece. By the fourth we’re well on our way to the windows. Getting closer to the altar will improve our acquaintance with the figures at the bottom at some cost to our view of the neighbours upstairs.",
+    "The stories on the shrine of St Cerbone run along a single level. The row above, on the slope of the lid, has been reserved for figures in roundels. Once you’ve found a comfortable height for reading the little scenes below you could keep it for quite a while. For all its height, the Tarragona altarpiece has one advantage. We can get the lot into a single photograph. A visitor to Massa Marittima still has to turn the corner of the shrine.",
+    "a235"
+  ],
+  "249_4/250_3": [
+    "An extra pair of hands",
+    "The woman in the white hood has got a place right at the front. Above her, more heads are just visible under the blue lining of the Virgin’s cloak. Only the tips of Mary’s fingers show against the blue, a surprisingly delicate grip considering how many people are depending on her.",
+    "At Frauenstein Mary has sat down and acquired a lively child. He’s leaning forward over her knee with something round in his hands. With a baby that size to keep an eye on, she could do with some help.",
+    "It comes from two angels. Their wings rise behind the folds of gold and each has taken charge of an end of the cloak. On the right the cloth has sagged into a little hollow between the angel’s hands. In the Ravensburg carving it falls almost straight to the ground.",
+    "a250"
+  ],
+  "271_6/275_4": [
+    "A gap between the hooves",
+    "At a trot a horse puts a front foot to the ground together with the hind foot on the opposite side. The little bronze catches the instant when that diagonal pair has the whole weight of the animal. There’s light under the other two hooves.",
+    "The puzzle in this side view is getting the right legs together. At the back, the leg nearest us goes down to the base. At the front, the nearer leg bends and lifts. The clue in each case is a short stretch of uninterrupted outline where the legs cross.",
+    "Morel Favorito is standing so still that one foreleg almost entirely conceals the other. A touch of darkness separates the two. Move a little way to one side of the bronze and the puzzle would resolve itself. The painter in Mantua had to get that strip of shadow just right.",
+    "a275"
+  ],
+  "137_1/143_3": [
+    "Two impressions of the same calamity",
+    "A distant town is in danger of disappearing. In one impression of Lovers Surprised by Death you can see a row of windows beyond the arch on the right. In the warmer of the two you’d be hard put to count them.",
+    "Much nearer us, the little sprig of ornament beside the left-hand doorway survives in both. So do the dark slivers of shadow below the mouldings and the black edge of a wing. The losses seem curiously selective.",
+    "The Metropolitan Museum catalogues both sheets as impressions of the third state. The cutter may have left the blocks exactly as they were. Printing from several blocks allows for variations in the strength of each ink. Then there’s the paper, what’s happened to it in five hundred years and the business of photographing it. We’re comparing two prints and two photographs, and we can’t get the photographs out of the way.",
+    "a143"
+  ],
+  "163_1/163_2": [
+    "An empty pair of hands",
+    "It’s possible to keep a book pressed to your chest with one hand and still have a finger or two free to mark your place. An open book requires a steady hand, particularly if the person meant to read it happens to be standing in front of the picture. The two friars in Francisco Henriques’s panel at Évora manage both arrangements between them, with a hand to spare for a crucifix.",
+    "In the Entombment from the same church the distribution of work is harder to make out. A man bends low at Christ’s feet. Behind the pale length of the body several people have crowded in to help, and in the gloom their hands are easily lost against one another’s clothes.",
+    "One pair stands out against the darkness. High above the heads of the others a mourner has thrown both arms into the air. The hands we notice first are the ones reaching for nothing.",
+    "a163"
+  ],
+  "231_3/232_3": [
+    "The tree in the middle",
+    "On the front of St Cerbone’s shrine there’s a particularly useful tree. It grows about halfway along the middle panel, in a crowd of men and animals. To one side a whole bank of heads rises above a creature walking to the right. Across the trunk the ground seems to have broken up into little rocky shelves. Above it all the neatly clipped crown of the tree presses up against the top of the frame.",
+    "The serpent at Orvieto makes a long slow spiral round the trunk of a tree that stands almost exactly between Adam and Eve. Their hands converge in the shade of its branches.",
+    "If you were asked to divide Cerbone’s story into two photographs the tree would be an obvious place to cut. Do that in the garden and we’d lose the point of the story.",
+    "a232"
+  ],
+  "251_1/252_1": [
+    "A meeting in St Lorenz",
+    "It’s possible to see both works in one photograph. On the extreme left of the view of the Annunciation, a pale spire runs up beside a pillar. That’s the top of Adam Kraft’s sacrament house.",
+    "From close by, the stone tower seems to have room upon room piled up above the cupboard where the consecrated bread was kept. It takes a very tall photograph to get the base and the last curl of the spire into the same frame. In the wider view the church has absorbed almost the whole thing into the pattern of its masonry.",
+    "Veit Stoss had the advantage of being able to hang his two figures in front of the windows. The ring of roses around them cuts right across the long uprights of the church. Even at the size of a thumbprint it’s possible to make out the circle.",
+    "a251"
+  ],
+  "273_1/274_2": [
+    "Leg room at supper",
+    "Under the white cloth at the Last Supper a row of bare feet hangs in the dark. It takes a little time to match them up with the owners of the hands above. The dog has found a space of its own beside the great brass basin.",
+    "The long white hem has allowed Bassano to paint two pictures almost independently of one another. Only at the ends, where a knee comes forward under a fold of drapery, do we have to reckon with how much space a seated man takes up.",
+    "On the table of Francis I a similar muddle of legs was in full view of the diners. Land and Sea recline on Cellini’s salt cellar with their knees up, feet slipping past one another in the middle.",
+    "Between them, on the side nearest us, stands a little golden building. It held the pepper. Anyone who wanted some had to reach in among the knees.",
+    "a273"
+  ],
+  "288_2/288_3": [
+    "Before the arrows fly",
+    "The crossbow lies untouched beside the quiver. For now the men at Sebastian’s feet have their hands full with the ropes. One has twisted round to give us a grin.",
+    "In the Death of Procris Wtewael gives us a second clearing, with the same broken light on bare shoulders. A quiver sticks out behind the man’s back. He’s bent over the woman, one arm reaching right across her, the fingers of the other hand spread helplessly beside her neck.",
+    "Cephalus has mistaken his wife for game. By the time we come upon them the hunt is already over. In the picture of Sebastian the painter gives us time enough to see what’s coming and to study the faces of the men who mean to do it.",
+    "a288"
+  ],
+  "233_3/234_2": [
+    "A chalice and a doubtful rose",
+    "Faith has a chalice in one hand and a cross in the other. She holds them so far apart that there’s a clear patch of bronze all round the bowl of the cup. From some way off we can identify what she’s carrying.",
+    "Getting a clear view of a rose at Pisa is another matter. A small hand reaches across Mary’s chest. Her own hand comes up to meet it, the fingertips almost lost against the folds of her dress. In this photograph of the Madonna of the Rose it would be a brave botanist who ventured an identification.",
+    "Her other hand is in full view, the fingers spread out against a little leg. It’s much easier to see what’s keeping the child up than to tell what he’s got hold of.",
+    "a233"
+  ],
+  "253_2/253_3": [
+    "The distance to Bethlehem",
+    "Kneeling on a blue cushion, the King of France is almost nose to nose with an archangel’s shoulder. One enormous green wing rises above his head. Louis can see out past the edge of the page. We can only guess what he sees.",
+    "In another miniature from Louis’s prayer book an elderly king has got within touching distance of Christ. A little gold lid tilts back. The child leans out over Mary’s knee and extends a hand. The tips of his fingers are almost level with the lip of the vessel.",
+    "There’s an advantage to seeing the two paintings loose from the book, as they are today. Put the Adoration to the left of Louis and the king has something to look at. To take him all the way to Bethlehem we’d still have to persuade the archangel Michael to budge.",
+    "a253"
+  ],
+  "274_1/274_4": [
+    "The underside of a chin",
+    "The waves in the beard of Clement VII get longer and narrower as they approach the fastening of his cope. It would be quite difficult to say exactly where the chin ends. Below the beard a round clasp carries a second, minute image.",
+    "Medusa’s face appears almost square on to us. Her eyelids are lowered. For a moment, with the fingers of Perseus radiating above the forehead like an elaborate headdress, she too has the composure of a sitter for an official portrait.",
+    "What breaks the spell is the long irregular strand hanging down past the bronze arm. We can follow it nearly to the level of the hero’s chest. Cellini has given us a distressingly long time to consider what ought to be there beneath a head.",
+    "a274"
+  ],
+  "235_3/236_1": [
+    "The corner that’s gone",
+    "A small triangular roof fits over almost every group in the upper storeys of the Tailors’ altarpiece. Some of the people have the peak to themselves. In the more populous scenes a second row of heads goes up under the eaves. The angle of the roof is quite a good guide to where the last head will be.",
+    "One of the men in the Flagellation from Cornellà has lost his head, most of his chest and the whole space in which he might have raised an arm to strike Christ. The broken edge of the alabaster slopes up towards the surviving head on the right.",
+    "After a few minutes in the company of the reliefs at Tarragona it’s all too easy to carry that slope on up to a point.",
+    "The two altarpieces come from different churches and workshops. We have an excellent idea of what might fill the missing space. The shape of the space itself is another matter.",
+    "a236"
+  ],
+  "255_1/256_1": [
+    "Before the blow",
+    "One foot planted, the other heel coming off the ground, the man in pink has swung his arm well back. The pigs take no notice. In the November miniature of the Très Riches Heures the object of all this exertion is up in the branches. He’s getting down acorns for them to eat.",
+    "The turn of the body is horribly familiar in Antoine Caron’s painting of the massacres in Rome. Near the lower right a man has drawn his sword arm back over his head. An old man in pink twists round on the ground just far enough to see the blade coming.",
+    "The two men in pink are almost exactly the same colour. It’s the little turn of the face, chin raised towards something overhead, that makes it so unsettling to pass from one to the other.",
+    "a255"
+  ],
+  "274_1/282_4": [
+    "Before Perseus",
+    "The woman in blue is the mother of the man holding up Medusa’s head. She has yet to conceive him. Her father, warned that a grandson would kill him, has taken the precaution of shutting her away.",
+    "The view from Danaë’s prison is excellent. There are towers and domes to look at through the columns and a generous allowance of sky.",
+    "On the dark upright beside her head a few flecks of gold become visible. Jupiter has found a way in.",
+    "A visitor to the Loggia dei Lanzi in Florence could once have found the next instalment of the story much closer to eye level. Cellini provided a small bronze of Danaë with the infant Perseus for a niche in the pedestal. From there to the hand grasping Medusa’s hair is quite a distance for a child to grow.",
+    "a282"
+  ],
+  "237_1/238_1": [
+    "A face for the street",
+    "There’s a row of faces under the little arches below St George. Their chins hang down over the blank wall. This photograph, taken from somewhere close to the position of a person about to walk in at the door, gives us a far better view of several of them than we get of the saint.",
+    "Whoever carved the small standing figures from Poblet had room for the whole person. Several of them have books. In the row across the middle we can even make out the two open pages of a volume held out in front of its reader. It helps that the museum photograph puts us on a level with the little company. Put one of those readers where the heads hang in Barcelona and from the street we’d be lucky to see more than the bottom of his book.",
+    "a238"
+  ],
+  "256_1/256_3": [
+    "A square full of witnesses",
+    "Dionysius points into the sky. A little to the left a man has bent almost double to study something on the pavement. He’s in an excellent position to miss an eclipse.",
+    "There are good reasons for looking down. A little astronomical instrument rests on the step. Between the man intent on his calculations and the one with his head tipped back we have the beginnings of an argument about what’s happening to the sun.",
+    "Caron gives an equally prominent place to a raised arm in his Massacres. The man in the middle of the square holds up a severed head. Nearby, a row of men stand close together watching him, while another group has gathered opposite. The steps would make a fine place to give a public demonstration.",
+    "What takes a moment to sink in is how many people have come to see it.",
+    "a256"
+  ],
+  "274_1/288_3": [
+    "Above Sebastian’s head",
+    "A child flying head first through the branches is about to reach the crown of Sebastian’s head. The nearest obstacle is the saint’s own forearm. His elbow has gone up so high that the hand can curl back over his hair.",
+    "Perseus has one arm raised too. A gap opens up between the hero’s helmet and Medusa’s cheek. We can see the outline of both faces at once. He can hold her out for inspection as long as he pleases. In Wtewael’s painting the men at the foot of the tree are still busy. How much of the saint’s extravagant pose have they arranged for him? A rope hangs loose from the broken bough beside his other hand. The first arrow has yet to fly.",
+    "a288"
+  ],
+  "238_2/238_4": [
+    "Where the fire starts",
+    "One of the little faces peering out beneath Thecla has a tongue of fire curling over its head. Just above it the stone turns over in much the same way to make the hem of her skirt. Her dress looks perilously easy to set alight.",
+    "Under the belly of St George’s horse something long and curved lies almost flat, following the sweep of the frame so obligingly that it might have been put there to finish off the roundel. Just above the curve a set of toes curls up towards the rider’s boot.",
+    "In Barcelona it takes a second to pick the dragon out of the ornament. At Tarragona, once you’ve found the fire, it’s surprisingly difficult to decide where it stops.",
+    "a238"
+  ],
+  "257_3/258_2": [
+    "Two Pierres",
+    "Pierre Sala’s shirt is open at the neck. Fine lines of gold and black drop across the white linen and meet just before the edge of the picture cuts them off. Only the top of a broad gold curve shows below the little fastening.",
+    "Corneille de Lyon has allowed Pierre Aymeric rather more of his chest. Very little shirt shows through the dark cloth. There’s a hand where we might have expected to find a pendant, the four fingers lying so neatly together that they look almost as carefully arranged as Sala’s chains.",
+    "The odd thing is that the more closely wrapped of the two men seems the easier to approach. Aymeric looks straight at us. Sala, whose portrait comes from a little book of love, looks past us, beyond the margin of the page.",
+    "a257"
+  ],
+  "274_2/274_3": [
+    "The elbow of the nymph",
+    "At the right of Cellini’s bronze relief an elbow comes to rest just inside the curve of the arch. The nymph has propped herself up high enough to turn towards anyone approaching the gateway. Her other arm is much harder to account for among the animals.",
+    "Cellini made the salt cellar for Francis I at much the same time. Here the woman leans back so far that we can trace the whole length of the arm which takes her weight. Her hand comes down beside a little blue ornament, just clear of the building. A guest sitting opposite would have had a different set of details to enjoy.",
+    "A person walking through the gateway would have come directly underneath the nymph and out the other side. The view at the back of the bronze was the one thing no amount of walking would secure.",
+    "a274"
+  ],
+  "239_3/240_3": [
+    "Slightly off centre",
+    "The most conspicuous thing in the roof of the Hall of the Barons in Naples is a circle of daylight. Each of the long stone ribs ends at its rim. A mason could mark out the position of that opening with a straight edge and a pair of compasses.",
+    "The stonework at Vic belongs to an altarpiece. Two slender columns support a pointed arch high above Christ, with a small face just under the peak. The centre line of this little building goes straight down through a cross to the space between two angels.",
+    "It misses the face of Christ by the breadth of a cheek. His head has fallen to one side, towards the angel who has leant forward to receive him. The slight departure from the line gives the head its weight.",
+    "a240"
+  ],
+  "259_1/260_1": [
+    "The dead man on his feet",
+    "At Nantes the lion has his eyes open. His great shaggy head rises just high enough above the edge of the tomb for him to get a good look at anyone coming along the aisle. Behind him the Duke and Duchess of Brittany lie with their heads on cushions, their long robes spread over the dark slab.",
+    "There’s little of René de Chalon left to clothe. Of the three people commemorated here he seems the likeliest to move. Most of his weight has gone on to one leg. One knee crosses in front of the other and the whole upper part of the body turns towards the hand holding the heart. With his feet planted so close together it’s hard to believe he can hold that position for long.",
+    "a260"
+  ],
+  "275_1/276_5": [
+    "A seat in the middle",
+    "The street under the central arch of the Teatro Olimpico seems to run all the way to the other end of town. It’s a short stretch of stage scenery by Vincenzo Scamozzi. There are two more streets, setting off at angles through the doorways on either side. From the middle of the auditorium we get only a glimpse of those.",
+    "The photographer of Giambologna’s marble group has found an equally enviable position. In a single view we can see the direction in which all three heads are turned. The crouching man has raised an arm to protect his head and the woman high above him has flung hers out into the air. Between the two open hands is the tight grip of the man holding her up.",
+    "In the theatre our neighbour gets the better view of a side street. Beside the marble a spectator on the other side gets a clearer view of the man’s face, at the cost of losing sight of hers.",
+    "a276"
+  ],
+  "241_1/243_1": [
+    "Reading across the join",
+    "The man in red at the top left of the Hamburg altarpiece appears to have found a way of passing through walls. At the first broad division he’s pointing up at the sky. On the other side he’s already on the ground beside a tree. By the time he gets to the next division he’s made a man.",
+    "Following Mary across the open altarpiece at Bad Wildungen is a more complicated business. We’ve scarcely begun at the upper left with the Annunciation and the Nativity before we come to a table full of grown men at the Last Supper. For the visitors to the infant Christ we need to go back to the beginning and down a row.",
+    "It’s worth following the band of red and black flowers round the outside of Conrad’s painting. It turns in twice, giving each wing a border of its own. Even the decoration knows where to turn the page.",
+    "a241"
+  ],
+  "259_1/261_2": [
+    "Room for two",
+    "The Duke and Duchess of Brittany have quite a household attending them in their sleep. Angels look after the pillows. A dog and a lion have taken up positions at the foot of the bed. From above, the long diagonal of the duke’s cloak almost hides the interval between husband and wife.",
+    "Come down to pillow height at Saint-Denis and a space opens up between Henri II and Catherine de’ Medici. A pair of hands rises sharply above the nearer figure. Beyond the fingertips we can just make out a second pair, a little blurred, at much the same angle.",
+    "If you were to lean over the marble at Nantes until your cheek was level with the lion’s mane, some of that space might open up there too. As it is, the photographer has given us something close to an angel’s view.",
+    "a259"
+  ],
+  "276_1/276_2": [
+    "Vicenza in the shade",
+    "The round holes above the arches of the Basilica Palladiana might almost have been painted on. From the square they look like neat black dots. Inside the upper gallery one or two of them show up as bright discs of light.",
+    "The woman walking down the gallery gives us a measure of its depth. There’s room for several people abreast and, overhead, a succession of brick vaults. Between the big supports on the right of the photograph the daylight is almost too brilliant for the camera.",
+    "Outside again, the holes look surprisingly large beside the little stretches of flat stone immediately below them. These short horizontal spans, one on either side of an arch, could be made longer or shorter to suit the irregularities of the older building. Palladio could keep the great curves much the same all the way along the square.",
+    "a276"
+  ],
+  "241_1/252_2": [
+    "The space Gabriel came through",
+    "Towards the right of the lower row of Bertram’s paintings Gabriel has just arrived. A pair of wings takes up most of his half of the compartment. Mary has a reading desk in front of her and there’s a little gold ground still visible between the two faces. Next door she’s already in bed with the baby.",
+    "Veit Stoss gave this brief exchange a great circle of its own, suspended in St Lorenz in Nuremberg. The other episodes have shrunk to small round pictures dotted about the circumference like the hours on a clock.",
+    "The two people whose conversation we almost missed in Hamburg now have a church for an audience.",
+    "Between their faces, high in the photograph, there’s a glimpse of the vault of the church. A few steps to one side would send a whole building travelling through that small interval.",
+    "a252"
+  ],
+  "259_4/259_6": [
+    "The face we can’t see",
+    "From the front, Temperance has the advantage. The little clock sits squarely on her palm with its dial facing out towards the aisle. In the glare of the photograph it takes a moment to make out the hand.",
+    "Prudence has something circular to show us too. A piece of cloth hangs over her wrist and the rim of a mirror emerges above it. We’re on the wrong side of the glass to see what she sees. We’re also on the wrong side of her head to see the elderly man carved into the back of it.",
+    "That second face, often taken to stand for the experience of age, is one of the rewards of walking round the tomb at Nantes. No amount of enlarging this photograph will produce it.",
+    "a259"
+  ],
+  "277_1/278_1": [
+    "Just beyond the bend",
+    "One of the men on the way to Emmaus has an arm raised in the direction of the town. From where he stands it looks a short walk to the gate. From where we are there seems to be a good chance of taking the wrong road.",
+    "The pale track comes round the hill in a generous sweep. The slender trunk of a tree cuts across the bend. By the time the white line reappears beside the castle it’s quite difficult to be sure which side of the water we’re on.",
+    "Patinir gives Charon a clear stretch of river all the way to the horizon. Almost irresistibly the eye follows that blue into the distance.",
+    "The ferryman’s job is to get his passenger across. All the information that matters to either of them lies off to the sides.",
+    "a278"
+  ],
+  "241_2/242_1": [
+    "Where does Adam end?",
+    "In the top right corner of the group of six paintings, Adam has acquired a very respectable head of curly hair. Further down he’s still a work in progress. The pink of his belly shades into a brown mound continuous with the earth under his maker’s feet.",
+    "The ground beneath the child in Master Francke’s Adoration is almost the same warm colour. Here it’s possible to account for every inch of the new arrival. One knee is drawn up towards the chest. Even the tips of the angel’s great red wings, which come very close to brushing the baby, leave his outline intact. Adam’s body is still taking shape out of the earth. Francke’s infant, lying quite naked on it, seems scarcely to touch it.",
+    "a242"
+  ],
+  "261_1/262_2": [
+    "Around a heart",
+    "Below the urn commemorating Henri II three women stand back to back. A third profile emerges behind the nearest woman’s head, looking away towards the window. Their feet are so close together that it takes rather longer to sort them into pairs.",
+    "There’s no prospect of the bronze women on Anne de Montmorency’s monument treading on one another’s toes. Each has her own stretch of pedestal. Between them a great column rises in a spiral, dwarfing the figures around its base.",
+    "These are both monuments for a heart. The gold-coloured vessel above the Graces is a later replacement, yet it preserves something quite personal about the original arrangement. None of the women has to raise a hand. They carry the vessel on their heads.",
+    "a262"
+  ],
+  "277_2/283_2": [
+    "A traveller beside a jar",
+    "Between the Magdalene’s shoulder and the trunk of the tree there’s a sliver of country we can hardly see at all. More of it opens out on the other side of her head. There’s even room for a very small figure on a path, low down to the left of the gilded jar.",
+    "That’s about the scale on which Patinir gives us the Holy Family. Close to the bottom of his panel a man with a stick leads a donkey uphill. A little patch of white against the dark trees distinguishes Mary’s head. Judging by the height of the rocks ahead, most of the climb is still to come.",
+    "Van Scorel’s Magdalene can command our attention with the movement of an eyelid. But once you’ve found Mary almost by accident in Patinir’s landscape, it’s hard to resist peering past the jar to see who else might be there.",
+    "a283"
+  ],
+  "243_1/254_1": [
+    "An audience in the wings",
+    "The little girl in the Moulins triptych could be copying the woman kneeling in front of her. Hands together, elbows out a little, eyes turned towards the middle of the painting. A splendid length of red velvet takes up most of the space between them.",
+    "Imagine the diners at the Last Supper in Bad Wildungen turning to look across the frame at the Crucifixion. From the end of the table it’s a very short journey to the foot of the cross. By the bottom right corner Christ is already sitting in judgement.",
+    "At Moulins a glance across the frame takes no such liberties with time. The adults in the wings have been at their prayers for long enough, at any rate, for the little girl to have learnt what to do with her hands.",
+    "a254"
+  ],
+  "261_2/262_1": [
+    "Prayer in armour",
+    "Anne de Montmorency’s pillow has a tassel on the corner. Beside it the marble bulges gently outwards, as though the stuffing had been pushed to one end by the weight of his head. His hands rise at a sharp angle above his chest. Every finger has a little suit of armour of its own.",
+    "Henri II’s bare fingers are held in much the same position. A thumb stands out clear against the darkness behind it. The hands are so familiar as a sign of prayer that it’s easy to miss the effort involved in keeping them there.",
+    "Try it lying down. Even with your elbows resting comfortably beside you, you have to do a little work to keep your hands from sinking back on to your chest. Montmorency has the further inconvenience of a pair of metal gauntlets.",
+    "a262"
+  ],
+  "278_2/278_4": [
+    "Over the garden wall",
+    "Bathsheba has a pool with a wall round it, quite some distance from the palace. The men crossing the terrace in front of us are far too busy with one another to pay her much attention. To all appearances she has a good deal of privacy.",
+    "A few steps separate the two servants minding the donkey from Abraham and Isaac in the other landscape. A bank of rock, high enough to cut off the view from the path, screens the kneeling boy from the men below. It’s a short climb back to Abraham’s side if only they knew there was a reason to hurry.",
+    "The crucial measurement for Bathsheba is the height of the palace. Up by the clock tower, almost at the right edge of the panel, the man usually identified as David can see straight over her wall.",
+    "a278"
+  ],
+  "243_2/243_3": [
+    "A hand on the candle",
+    "When Mary dies, somebody has to help her hold the candle. Her fingers lie almost flat against it. The young man in red has brought one hand down to touch them and grips the shaft a little higher up with the other.",
+    "In the Nativity on the same altarpiece there’s a much smaller hand at Mary’s throat. The baby has pulled himself up towards her face. Her own fingers spread over his back and the white cloth wrapped round him. It’s difficult to tell how much of the effort of sitting up is his.",
+    "The paintings in Dortmund were cut down to fit a later setting, particularly severely in the case of the Death of Mary.",
+    "We can only guess how many people came to the bedside. What happens in the space between two pairs of hands has survived both times.",
+    "a243"
+  ],
+  "263_1/264_2": [
+    "Three into four",
+    "Of the three open arches high up in the courtyard in Lyon, the middle one seems the safest place to stop and admire the view. Either end of the gallery is about to disappear round a bend. To anyone looking up from below it’s a small miracle that the builders managed to fit a straight stretch in at all.",
+    "At Écouen three round-headed windows fit neatly under a triangle of stone. Three more occupy the floor below. And at ground level? Four arches. The broad central window has two quite modest openings under it, with a pier planted squarely between them.",
+    "In Lyon a single immense curve sweeps away beneath all three arches, leaving a door clear on the wall behind. De l’Orme had been asked to make a passage from one building to the other. There were people with business down in the yard who needed a passage too.",
+    "a263"
+  ],
+  "279_1/280_3": [
+    "A name taken off a painting",
+    "At a sale in Cologne in 1877 somebody paid 360 marks for a Dürer. There was a date on it, 1505, and the familiar monogram of Albrecht Dürer.",
+    "In 1950 a restorer removed both from the scene of Christ saying goodbye to his mother. The letters and the date were false.",
+    "The mark on the red cap in Jan Mostaert’s portrait takes a good deal more work to decipher. There’s a little circle of raised points just above the sitter’s forehead. Even enlarged on screen it’s hard to see what’s inside. The Rijksmuseum identifies a pilgrim badge associated with the shrine of the Virgin at Halle, south of Brussels.",
+    "The badge takes us to a place. We have no means of knowing from the portrait alone whether the man wearing it had been there himself or received it from somebody else. An object painted with such care is a considerable temptation to anyone who would like to give him a name.",
+    "a279"
+  ],
+  "244_1/244_3": [
+    "The child with the apple",
+    "An apple fits quite comfortably in Christ’s hand in the rose bower. His mother has hold of the other wrist. He’s sitting a little sideways on her lap with both feet pointing the same way, and a good deal seems to depend on the support of that one hand.",
+    "At the Last Judgement the two arms reach out in opposite directions. The red cloak falls open to show a broad expanse of bare chest. Far below him, people newly out of their graves are being separated and sent to opposite sides of the picture.",
+    "In the foreground of the Judgement a white-robed angel has taken a naked man by the arm. The man is struggling up from the ground, towards safety. The angel has much the same firm, unceremonious grip as the young woman among the roses.",
+    "a244"
+  ],
+  "280_2/280_3": [
+    "A dog in the way",
+    "The women in the house of Mary and Martha want to persuade Christ to stay away from Jerusalem. There’s time for an argument. Christ is sitting down. His mother, beside him under the window, has clasped her hands. Mary Magdalene has spread her skirts across the tiles and, in just the spot where anyone getting up would have to put a foot, the dog has gone to sleep.",
+    "Outside, in the painting of the farewell, a dog stands with its nose in the air, attending to the little party of men on the path. One of the men has turned to see how much longer they’ll have to wait.",
+    "Christ bends so far over his mother that their foreheads touch. One bare foot has come out from under his robe. There’s nothing in the way of his next step now.",
+    "a280"
+  ]
+})
+
 const Comparisons=(()=>{
  const readings=Object.keys(pairReadings)
  const canonical=k=>k.split('/').sort().join('/')
  const readingKey=new Map(readings.map(k=>[canonical(k),k]))
- const availablePrompts=()=>Object.keys(comparisonNotes).filter(k=>!readingKey.has(canonical(k))&&k.split('/').every(id=>inPeriod(W[id])&&!W[id].external))
+ const availablePrompts=()=>Object.keys(comparisonNotes).filter(k=>(openingQuestions[k]||!readingKey.has(canonical(k)))&&k.split('/').every(id=>inPeriod(W[id])&&!W[id].external))
  const names=ids=>[...new Set(ids.map(id=>artist(W[id]).title))].join(' · ')
  const words=q=>cleanTitle(q).split(' ').filter(Boolean)
  const subject=id=>artist(W[id]).title+' '+W[id].title+' '+W[id].year
  const fits=(text,terms)=>terms.every(w=>text.includes(w))
- function card(k){
-   const ids=k.split('/'),title=pairReadings[k]?.[0]||ids.map(i=>W[i].title).join(' / ')
-   return `<a class="comparisonCard" href="#compare/${k}"><div>${ids.map(id=>img(id,'')).join('')}</div><small>${names(ids)}</small><h2>${title}</h2></a>`
+ function card(k,question=false){
+   const ids=k.split('/'),title=(question&&openingQuestions[k])||pairReadings[k]?.[0]||ids.map(i=>W[i].title).join(' / ')
+   return `<a class="comparisonCard" href="#compare/${k}${question?'/question':''}"><div>${ids.map(id=>img(id,'')).join('')}</div><small>${names(ids)}</small><h2>${title}</h2></a>`
  }
  function picker(root,initial=[]){
    const chosen=initial.slice()
@@ -1314,8 +1951,8 @@ const Comparisons=(()=>{
    const prompts=availablePrompts()
    const state=history.state?.comparisons||{}
    main.innerHTML=`<section class="comparePage compareIndex"><h1>Compare two works</h1>
-   <p>Read a short story about two pictures, try a question on your own or choose any two works from the collection.</p>
-   <div class="pairModes"><button>With a story</button><button>With a question</button><button>Choose my own</button></div>
+   <p>Read about a pair, start with a question or put any two works from the collection side by side.</p>
+   <div class="pairModes"><button>Read a comparison</button><button>Start with a question</button><button>Choose my own</button></div>
    <div class="pairBrowser"><input type="search" aria-label="Search comparisons" placeholder="Find an artist or a work"><p class="hint" role="status"></p><div class="comparisonCards"></div><button class="morePairs">Show more ↓</button></div>
    <div class="workPicker" hidden></div></section>`
    const tabs=[...main.querySelectorAll('.pairModes button')]
@@ -1331,9 +1968,9 @@ const Comparisons=(()=>{
      custom.replaceChildren()
      const terms=words(search.value)
      const filtered=(mode?prompts:readings).filter(k=>fits(cleanTitle([pairReadings[k]?.[0],...k.split('/').map(subject),comparisonNotes[k]].join(' ')),terms))
-     $('.comparisonCards').innerHTML=filtered.slice(0,limit).map(card).join('')
+     $('.comparisonCards').innerHTML=filtered.slice(0,limit).map(k=>card(k,mode===1)).join('')
      $('.morePairs').hidden=limit>=filtered.length
-     $('.pairBrowser .hint').textContent=filtered.length?filtered.length+(filtered.length===1?' comparison':' comparisons')+(mode?' · A question to get you started':' · About two minutes each'):'No matches here. Try another name or choose a different list.'
+     $('.pairBrowser .hint').textContent=filtered.length?filtered.length+(filtered.length===1?' comparison':' comparisons')+(mode?' · Read the comparison when you’re ready':' · About two minutes each'):'No matches here. Try another name or choose a different list.'
    }
    tabs.forEach((t,i)=>t.onclick=()=>{mode=i;limit=12;refresh()})
    search.oninput=()=>{limit=12;refresh()}
@@ -1344,7 +1981,8 @@ const Comparisons=(()=>{
    const key=readingKey.get(canonical(ids.join('/')))
    const pair=section.querySelector('.pair')
    const title=section.querySelector('h1')
-   title.textContent=key?pairReadings[key][0]:names(ids)
+   const question=location.hash.split('/')[3]==='question'&&openingQuestions[canonical(ids.join('/'))]
+   title.textContent=question||(key?pairReadings[key][0]:names(ids))
    title.insertAdjacentHTML('beforebegin','<a class="pairBack" href="#compare">← All comparisons</a>')
    const note=section.querySelector('.pairQuestion')
    if(key)note.textContent=names(ids)
@@ -1389,7 +2027,10 @@ const Comparisons=(()=>{
    if(key){
      const [heading,...body]=pairReadings[key],dest=body.pop()
      const label=entry(dest)?.title||ReaderNav.articles[dest.slice(6)].name
-     section.insertAdjacentHTML('beforeend',`<article class="pairReading">${body.map(s=>'<p>'+s+'</p>').join('')}<a href="#${dest}">${label} →</a></article>`)
+     const text=body.map(s=>'<p>'+s+'</p>').join('')+`<a href="#${dest}">${label} →</a>`
+     section.insertAdjacentHTML('beforeend',question
+       ?`<details class="pairReading"><summary>Read the comparison</summary><h2>${heading}</h2>${text}</details>`
+       :`<article class="pairReading">${text}</article>`)
    }
    const source=document.createElement('details')
    source.className='pairSources'
