@@ -6,13 +6,13 @@ const ReaderNav=(()=>{
       intro:'A tiled floor, a vaulted ceiling and a mirror each give us a place to stand in a room that exists only in paint.',
       pictures:[
         ['5_9','A wall goes missing',
-          'Follow the white upright between the bed and the women coming in from the right. It reaches the arch like part of a frame. Look down at the floor, though, and the women seem quite able to walk round it.',
+          'The white upright between the bed and the women coming in from the right seems to be part of the frame. Down at floor level, though, the women could easily walk round it.',
           'Pietro Lorenzetti has given us a view rather like the one you get when you open the front of a dolls’ house. We can see the birth of Mary in the bedroom and the men waiting outside it. Nobody in the house enjoys quite that freedom.',
-          'Notice the tiled floor in the waiting room on the left. Cover the bedroom for a moment. From the way the seated men fit between the walls, how big would you expect the adjoining room to be? Now uncover it and see how much of the house the bed alone occupies.'],
+          'The tiles in the waiting room on the left give us a rough measure of the house. Cover the bedroom for a moment. From the way the seated men fit between the walls, how big would you expect the adjoining room to be? Now uncover it and see how much of the house the bed alone occupies.'],
         ['10_7','The ceiling gives you a place to stand',
-          'Look up into the barrel of the vault. The square recesses get smaller as they go back. Trace the long edges of the rows towards one another and carry them on down past the cross.',
+          'The curved ceiling above the cross is lined with square recesses. They get smaller as they recede. Trace the long edges of the rows towards one another and carry them on down past the cross.',
           'They converge low down, near the ledge where the two people kneel. That is roughly the height of your eyes if you stand in the church where Masaccio painted this fresco. The higher the ceiling seems to soar, the more precisely the painter has placed you on the floor.',
-          'Here is a small experiment you can do in a real room. Stand up, look at the join between the ceiling and a side wall, then sit down without taking your eyes off it. Watch the angle change. Masaccio had to choose which of those two views his visitors would get.'],
+          'You can test this at home. Stand up, look at the join between the ceiling and a side wall, then sit down without taking your eyes off it. Watch the angle change. Masaccio had to choose which of those two views his visitors would get.'],
         ['12_1','The room continues behind you',
           'The floorboards lead straight to the back wall. There, between the two heads, a small round mirror offers a view in the opposite direction.',
           'In the glass you can see the backs of the couple and, further away, two figures at a doorway. The visitors in the doorway occupy much the same position as we do in front of the painting.',
@@ -22,10 +22,10 @@ const ReaderNav=(()=>{
     },
     thrones:{
       name:'How do you paint someone sitting down?',
-      intro:'A long robe hides almost everything you need to see. Look for Mary’s knees in these three paintings.',
+      intro:'Somewhere under all that cloth are Mary’s knees. Much depends on whether we can tell just where they are.',
       pictures:[
         ['0_1','Gold lines trace a bend',
-          'Start below the child. Fine gold strokes spread out across the blue robe, turn a corner and run down towards Mary’s feet. Follow the change of direction and you can feel where a thigh ends and a shin begins.',
+          'Below the child, fine gold strokes spread across the blue robe, turn a corner and run down towards Mary’s feet. The bend comes just where the thigh ends and the shin begins.',
           'Four men fit into the arches underneath the seat. Cimabue has made the throne big enough to be a building, yet a few thin strokes tell us how a person sits on it.',
           'Where the robe meets Mary’s hand, the gold looks like a pattern worked into the surface of the cloth. Across her lap, those same fine lines reveal the shape of the body underneath.'],
         ['1_6','A throne seen from the front',
@@ -40,7 +40,7 @@ const ReaderNav=(()=>{
       conclusion:'Cover the faces and look again. You can still make out the bend of a leg from a line of gold, the fall of a hem or a patch of light. Which woman seems to put most weight on her seat?'
     },
     patrons:{
-      name:'Can you spot the man who paid for the painting?',
+      name:'Finding a familiar face in a crowd',
       intro:'Meet Tommaso Portinari, a Florentine banker in Bruges. Then try to pick him out in a family group.',
       pictures:[
         ['19_7','A face to remember',
@@ -63,11 +63,11 @@ const ReaderNav=(()=>{
       intro:'Two small mirrors show us people who would otherwise be just outside the picture.',
       pictures:[
         ['12_1','A view from the doorway',
-          'Look at the couple’s joined hands. The man raises his other hand. He could be greeting somebody, making a promise or simply holding still while we look. Between the two faces, just above the hands, hangs a small round mirror.',
+          'The man holds the woman’s hand in one of his own. The other is raised. He could be greeting somebody, making a promise or simply holding still while we look. Between the two faces, just above the hands, hangs a small round mirror.',
           'Who else could see the gesture? The bed, the window and the dog are easy to account for. The space on our side of the couple is much harder to describe.',
           'The mirror gives us a view back towards the doorway. In the full painting the figures in the glass are barely more than points of colour. The detail below makes it easier to see who is there.'],
         ['12_10','Two visitors in the glass',
-          'Here is the same wall close up. Find the couple again, now with their backs to us. Between them, in the distance, are two tiny figures in a doorway. The curved glass has squeezed almost the entire room into a circle.',
+          'Here they are again, this time with their backs to us. Between them, in the distance, are two tiny figures in a doorway. The curved glass has squeezed almost the entire room into a circle.',
           'Above the glass Van Eyck has written that he was here. It is tempting to give one of those visitors his name. But which one? A signature tells us who signed the painting. Neither face in the mirror is clear enough to settle the question.',
           'Take a moment to reverse the view for yourself. You have been looking at a window on your left. Turn round in imagination to face the doorway and the window changes sides. Find the bright opening in the reflection and use it to get your bearings before counting heads.'],
         ['48_1','The street comes indoors',
@@ -92,7 +92,7 @@ const ReaderNav=(()=>{
   let returnTo
   const choices=[
     ['discover','Discover something','One picture and its story in two minutes'],
-    ['study','Picture guides','Explore one question through three pictures'],
+    ['study','Picture guides','Three pictures to spend a little time with'],
     ['ideas','Understand a subject','From the Renaissance to everyday life'],
     ['course','Learn systematically','Start or resume the weekly course'],
     ['gallery','Explore the collection','Browse pictures or find an artist'],
@@ -311,7 +311,7 @@ const ReaderNav=(()=>{
       })
       document.title='Visit a gallery · The History of Looking'
     }
-    if(page==='course'&&!l)main.querySelector('.courseIntro')?.insertAdjacentHTML('beforebegin','<details class="courseBox"><summary>How do I check my work?</summary><p>Use the examples and marking guides to review your own answers. Private submission is available only to the course owner.</p></details>')
+    if(page==='course'&&!l)main.querySelector('.courseIntro')?.insertAdjacentHTML('beforebegin','<details class="courseBox"><summary>How do I check my work?</summary><p>You can compare your answers with worked examples and use the marking guides to see where your argument could be stronger. You won’t need to submit anything.</p></details>')
     if(page==='timeline'){
       document.title='Timeline · The History of Looking'
       $('.bar input').focus({preventScroll:true})
@@ -351,7 +351,7 @@ const ReaderNav=(()=>{
     ).join('')
     main.innerHTML=`<section class="reading guideMenu">
       <h1>Picture guides</h1>
-      <p>Each guide explores one question on a single page. Allow about five minutes.</p>
+      <p>Three works, one theme and about five minutes to spare.</p>
       <label class="discoverFilter">Browse by theme
         <select id="guideTheme"><option value="">All ${entries.length} guides</option>
           ${themes.map(t=>`<option>${t}</option>`).join('')}

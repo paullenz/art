@@ -81,7 +81,7 @@ const Discover=(()=>{
        "The elbow seems to rest on the very edge of the space we occupy. The man can keep his distance behind the stone and still give the impression of leaning out to meet us."
      ],
      'compare/30_4/32_7','Meet another sitter who turns towards you'],
-    ['311_2','How does a roomful of people print a page?', 'Two stacks of paper fill the foreground. The open pages on the left already carry columns of print.',
+    ['311_2','A day in the print shop', 'Two stacks of paper fill the foreground. The open pages on the left already carry columns of print.',
      [
        "The blank stack and the printed sheets sit side by side. Behind them four men divide the labour of getting words onto paper.",
        "Two people in the background work on opposite sides of a sloping case. In a workshop using movable type, each letter has to come from somewhere. A compositor picks out individual pieces of type and assembles a line. Think of the number of times the same hand has to go back for an e.",

@@ -519,10 +519,10 @@ function board(){
  <div class="row">${button(resume||1,!next?'Revisit week 1':progress.last||done?'Continue week '+resume:'Begin week 1')}<span>${done} of 24 Year One weeks complete</span></div>
  </div><a href="#32_7" aria-label="View Lorenzo Lotto’s Andrea Odoni"><span>Lorenzo Lotto, <i>Andrea Odoni</i> · 1527 ↗</span></a></div>
  <section><div class="courseIntro" style="margin-top:42px"><div><small>Year One · Terms 1 and 2</small><h2>How to use this course</h2></div>
- <div><p>Start with an object, try an explanation and see what survives the reading. By the end you should be able to analyse unfamiliar works, weigh a document against a picture and defend an interpretation against an informed objection.</p>
- <p>The current review covers Western Europe from 1250 to 1600. This first syllabus concentrates on Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work. Start the shared project notebook in week 8.</p>
+ <div><p>Each week begins with a work of art. You’ll have time to form your own impressions before reading what other people have made of it. Sometimes a letter or a bill will settle a question. Sometimes two historians will disagree and you’ll have to decide whose account fits the picture better.</p>
+ <p>The course covers Western Europe from 1250 to 1600, with most of our time spent in Italy and the Low Countries. Allow about two hours for the weekly core, or six to eight with independent reading and portfolio work.</p>
  <p>The <a href="#course/23">90-minute visual analysis in week 23</a> is one of six portfolio assignments. The <a href="#course/final">three-hour Year One final</a> has its own mark.</p>
- <p>Choose a research object you can visit twice if possible. Keep your first account so you can compare it with your revised argument. You can open the same research notebook in any lesson from Week 8 onwards.</p></div></div>
+ <p>In week 8 you’ll start a notebook about a work of your choice. If you can, pick something you can visit twice. Keep your first account so you can see how your thinking changes. The notebook stays with you from lesson to lesson.</p></div></div>
  ${sourceAuditPanel()}
  ${academicPractice.progression(assessment)}
  <details class="courseBox"><summary>Portfolio · six assignments and marking guide</summary>
