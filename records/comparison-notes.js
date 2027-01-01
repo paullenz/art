@@ -279,7 +279,7 @@ const comparisonNotes = {
   "38_2/40_1": "The white cloth gathers the weight of Christ. Find the brightest patch of the Infanta’s dress. How do the surrounding hands direct attention towards it?",
   "39_1/39_2": "Follow the gaze of a member of the Cornaro family. How much of the vision above the altar could he see from his box?",
   "40_1/40_2": "Compare Pareja’s stance with that of the painter beside the enormous canvas. Which man seems able to hold your gaze for longer?",
-  "42_1/44_1": "The grain has been cut in one part of the field and still stands in another. On the upper shelf between the ambassadors, look for an instrument small enough to hold in one hand. Which picture gives you a better chance of telling the time of day?",
+  "42_1/42_25": "Follow the path through the standing grain, then the line of trees beside the hunters. Where can you see how steeply the ground falls away?",
   "42_1/67_2": "Take the road into the distance in each painting. At what point does a traveller become too small for you to tell an ordinary pause from a crisis?",
   "42_22/42_23": "Look at what people carry away from the trees and fields. Which loads give the clearest indication of the work still to come?",
   "42_23/42_24": "Follow the people bringing in hay and the animals being driven home. At what bend do you lose sight of their destination?",

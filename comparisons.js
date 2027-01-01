@@ -1,12 +1,12 @@
 // The order in each reading is title, paragraphs, then a related route.
 // Both orientations of a pair share one reading.
 Object.assign(pairReadings,{
- "42_1/44_1":["Is it time for lunch?",
- "On the upper shelf between Holbein’s ambassadors sits an assortment of instruments for studying the heavens and telling the time. Look near the middle for a small pale object with several sloping faces. Each face of this sundial offers a surface on which a shadow can fall.",
- "It’s a beautifully compact solution to a practical problem, provided you know how to set it up and have a clear view of the sun. The men have posed indoors against a heavy green curtain. Working out the hour from what’s on that shelf would take a little ingenuity.",
- "A field in Bruegel’s Harvesters offers less sophisticated equipment. One tree is doing a very good job of marking out a patch of shade. Underneath it bowls have been handed round, a loaf is being cut and one man has already stretched out on his back.",
- "Further across the field people are still cutting grain. Even here there’s no universal agreement about the hour. But if you’d been sent out with another basket of food, you’d have a pretty good idea of how urgently it was needed.",
- "guide/time"],
+ "42_1/42_25":["How steep is that hill?",
+ "The man asleep under the tree in The Harvesters has chosen his spot well. There’s room to stretch his legs and a good solid trunk to lean against. It takes a moment to see quite how high up he is. Look just to the left of the trunk, above the standing grain. There’s a stretch of water in the distance, far below the field.",
+ "Try to follow a route from the sleeper to the water. A gap in the standing grain leads towards the far edge of the field, then vanishes. Beyond it you can pick up stretches of road among the fields, but the lie of the land between them is anyone’s guess.",
+ "In Hunters in the Snow you can feel the slope under your feet. Start with the dogs and follow the row of dark tree trunks down to the right. The gaps between the trunks narrow as you go. By the time you reach the last of them, you’re looking down on the roofs of houses. The people skating on the frozen ponds beyond are scarcely bigger than the birds perched in the branches overhead.",
+ "Both paintings belong to Bruegel’s series of the seasons. In summer a single tree gives us somewhere to stop and enjoy the view. In winter a whole row of them takes us down the hill.",
+ "guide/snow"],
  "1_1/1_9":["A fishing net and an open book",
  "The net is still in the water. You can see the threads crossing one another below the boat and the little fish caught among them. One fisherman still has his hands full. The other, in blue, has raised a hand to answer the man on the shore.",
  "Christ is calling Peter and Andrew to follow him. Duccio has chosen a particularly awkward moment to leave a job. Imagine how much easier it would be to walk away from an empty net.",
