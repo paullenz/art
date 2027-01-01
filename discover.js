@@ -43,12 +43,10 @@ const Discover=(()=>{
      'compare/7_4/8_8','See how a rival stages the same instant'],
     ['42_1','A little space under the pear tree', 'At midday under a pear tree, one man has secured an extravagant amount of space.',
      [
-       "In the shade of the pear tree the harvesters sit close enough to share their food. Beside them one man has stretched out at full length.",
-       "The people eating have bent their knees and tucked their feet out of one another’s way. The sleeper has a stretch of stubble to himself. His legs spread out into the open field.",
-       "Follow that leg back into the picture. A man carrying a load is coming towards us through a narrow opening in the grain. From where we stand we can see across the fields to the water. From where he stands he may have trouble seeing much beyond the next few yards.",
-       "The Harvesters belonged to a series of pictures of the seasons owned by the Antwerp merchant Nicolaes Jongelinck. A year could be followed round a room through the changing colour of the land and the work people did on it.",
-       "A year on the walls of a room, a midday break in the shade of one tree. Soon the meal will end, the sleeper will get up and the cutting will begin again.",
-       "The standing grain tells us how much cutting lies ahead. How much had to be cut to make room for one man to stretch out?"
+       "His companions have tucked their feet out of one another’s way. The sleeper has a stretch of stubble all to himself.",
+       "Just beyond him a man carrying a load comes towards us through a narrow opening in the grain. He can probably see very little of what lies ahead. We can see all the way to the water.",
+       "The Antwerp merchant Nicolaes Jongelinck owned a series of landscapes in which Bruegel followed the work of the year. Here you can tell how far the harvest has got by the amount of stubble.",
+       "Somebody had to cut quite a lot of grain to make room for that nap."
      ],
      'seasons','Follow the year through Bruegel’s landscapes'],
     ['44_1','What has gone wrong with the floor?', 'Among all the expensive objects belonging to Holbein’s ambassadors, the real puzzle lies on the floor.',
@@ -93,15 +91,12 @@ const Discover=(()=>{
      'imprints','Investigate whose name reached the page'],
     ['48_1','The street in the goldsmith’s shop', 'There are three people at the counter. The shop has a rather larger audience.',
      [
-       "At the right-hand end of the counter a little round mirror catches two men outside the shop.",
-       "Above the glass the shelves are packed and the three figures fill most of the space in front of them. You could forget there’s a whole town just behind you.",
-       "The mirror bulges towards us. A convex surface gathers a wide view into a small area, bending the lines of buildings as it goes.",
-       "The Met suggests that the customers might be Mary of Guelders and James II of Scotland. In 1449, the date on the painting, a goldsmith called Willem van Vleuten supplied a wedding gift for Mary. That coincidence gives us a possible story for the visit, though the couple’s identity remains open.",
-       "Beside the mirror the goldsmith has a balance for detecting minute differences in weight. Two instruments sit within reach of his hand, one for measuring precisely and one that makes distances difficult to judge.",
-       "Follow the curve of the mirror’s rim. Its owner could pick it up and turn it a few degrees. The people in the street would vanish. The rest of the painting could stay exactly as it is.",
-       "Jan van Eyck hung a mirror on the far wall of a bedroom. Petrus Christus brings his right up to the counter, where a customer leaning forward to inspect the goods might expect to see a reflection."
+       "At the right-hand end of the counter a little round mirror catches two men and a falcon. Behind them runs a street.",
+       "The shelves are so full and the customers so close that it comes as a surprise to find a whole town at our backs. The glass bulges towards us, squeezing the buildings into the curve of its rim.",
+       "The Met has a suggestion about the couple in the shop. In 1449, the date on the painting, Philip the Good commissioned a wedding gift for Mary of Guelders from the Bruges goldsmith Willem van Vleuten. Could these customers be Mary and James II of Scotland? The coincidence is tantalising. Their identities remain uncertain.",
+       "The goldsmith has two delicate instruments within reach. With his balance he can detect minute differences in weight. With a slight turn of the mirror he could make two men disappear."
      ],
-     'compare/12_1/48_1','Compare two mirrors facing different worlds'],
+     'compare/12_1/48_1','Compare the street at the counter with the doorway in Van Eyck’s mirror'],
     ['20_5','Why put the flowers in two different pots?', 'The patterned jar and the clear glass stand side by side in front of a bundle of straw.',
      [
        "The tall leaves on the left disappear into the mouth of a painted jar. We can only guess how far they reach down inside it.",
@@ -136,6 +131,29 @@ const Discover=(()=>{
   for(let i=0;i<Math.max(original.length,...groups.map(group=>group.length));i++){
     if(original[i])items.push([...original[i],originalThemes[i]])
     for(const group of groups)if(group[i])items.push(group[i])
+  }
+  // Keep companion pieces accessible in either order and offer a third work from both.
+  const beyondPair=new Map()
+  for(const [first,second,target,label] of [
+    ["12_3","47_1","43_21","Inspect the stitching on Dürer’s shirt"],
+    ["25_2","44_3","44_4","Read a slip of paper tucked into a closed book"],
+    ["68_1","73_1","43_38","Try drawing with your head held perfectly still"],
+    ["5_9","25_1","20_1","Where do you leave a gift for a newborn king?"],
+    ["10_7","28_1","26_1","Walk round a temple where the columns never meet a corner"],
+    ["4_11","4_10","42_26","Join the queue in a snowbound village"],
+    ["49_1","19_4","8_4","Follow Adam through several episodes on a single panel"],
+    ["3_1","17_18","3_2","Discover what was painted on the back of an Annunciation"],
+    ["6_14","142_2","2_7","Compare the grief of angels and mourners on the ground"],
+    ["149_2","149_1","150_2","Identify a queen in miniature by her hands"],
+    ["44_7","137_1","43_17","Find a skull among the trappings of a knight"],
+    ["42_6","42_7","66_7","Find the men bringing food to Saint Anthony"],
+    ["0_1","1_2","11_2","Look for a tiny Crucifixion at the foot of a throne"],
+    ["65_9","43_17","43_20","Consider what a prickly plant might tell us about a sitter"],
+    ["164_1","164_2","167_1","Count the storeys of a house with a surprise on its roof"],
+    ["21_4","135_1","21_1","Pick an owl out of a tree in another strange landscape"],
+    ["65_7","66_9","15_4","Find a fallen knight by the soles of his feet"]
+  ]){
+    for(const key of [first,second])beyondPair.set(key,['discover/'+target,label])
   }
   const ids=items.map(row=>row[0])
   let remaining=[],offset=0
@@ -194,6 +212,7 @@ const Discover=(()=>{
     const item=items.find(row=>row[0]===key)
     if(!item)return menu()
     const [id,title,prompt,reading,next,why]=item
+    const onward=beyondPair.get(id)
     if(!remaining.length)remaining=ids.slice()
     remaining=remaining.filter(x=>x!==id)
     save()
@@ -204,9 +223,12 @@ const Discover=(()=>{
       <figcaption>${label(W[id])} · ${link(id,W[id].title)} · ${objectFiles[id]?.[0]||W[id].year}
       ${W[id].credit.includes('|')?'<br>'+reproductionCredit(id):''}</figcaption></figure>
       <div class="discoveryText">${reading.map(text=>'<p>'+text+'</p>').join('')}
+      ${id==='48_1'?'<div class="credit"><a href="https://www.metmuseum.org/art/collection/search/459052">Who might the customers be? · The Met ↗</a></div>':''}
+      ${id==='12_1'?'<div class="credit"><a href="https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait">Van Eyck’s thumbprint · National Gallery ↗</a></div>':''}
+      ${['42_6','42_7'].includes(id)?'<div class="credit"><a href="https://feast-and-fast.fitzmuseum.cam.ac.uk/labels/the-thin-kitchen">The inscriptions on both kitchens · Fitzwilliam Museum ↗</a></div>':''}
       ${id==='43_8'?'<div class="credit"><a href="https://www.clevelandart.org/art/1993.9">How the news reached Dürer · Cleveland Museum of Art ↗</a></div>':''}
       ${id==='194_1'?'<div class="credit"><a href="https://www.metmuseum.org/art/collection/search/470309">Inside the queen’s book · The Met ↗</a></div>':''}
-      <div class="walkActions">${link(next,why+' →')}${link(id,'Artwork, sources and notes →')}</div></div></div></section>`
+      <div class="walkActions">${link(next,why+' →')}${onward?link(onward[0],onward[1]+' →'):''}${link(id,'Artwork, sources and notes →')}</div></div></div></section>`
     $('#surprise').onclick=()=>surprise(id)
   }
   const titleFor=key=>items.find(row=>'discover/'+row[0]===key)?.[1]

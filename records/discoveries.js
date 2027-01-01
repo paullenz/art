@@ -2,29 +2,24 @@
 // The second hundred adapt opening observations from the linked catalogue studies.
 const discoveryReadings = [
   ["12_1", "A late arrival in the Arnolfini Portrait", "Getting close enough to shake hands with either of these people would involve some delicate footwork.", [
-    "The dog stands squarely between us and the couple. Its head is raised and its eyes meet ours. To walk into this room we would have to step round it.",
-    "A pair of discarded pattens, the wooden overshoes on the left, narrows the route still further. Beyond them the floorboards run straight towards the far wall.",
-    "Examination beneath the surface shows that Van Eyck added both the dog and the footwear late in the painting. For much of its making, the way in was clear.",
-    "The dog is often read as a sign of fidelity. That association would have been familiar to many viewers, though it can’t settle the much disputed question of what occasion the picture records.",
-    "The couple are occupied with each other. The dog has noticed someone arriving.",
-    "In the round mirror on the back wall, two visitors stand in the doorway. They have the same obstacles ahead of them as we do."
-  ], "discover/48_1", "Find out who else is standing outside", 0],
-  ["12_3", "Margaret van Eyck at thirty-three", "Jan van Eyck finished this portrait of his wife on 15 June 1439. Margaret was thirty-three.", [
-    "The curious thing about the two great wings of linen is how little of them you would need to move to change Margaret’s expression.",
-    "On the left, the white edge runs close to her cheek. On the other side there is room for a sweep of hair, an ear almost lost in shadow and a strip of darkness. Follow the two sides down together. They reach the red dress at different heights.",
-    "The linen gives us a second way of reading the turn of the head. The small folds across the top even give us a measure of the curve of her forehead.",
-    "Margaret turns slightly towards our left. Her eyes still meet ours, which is why the turn is so easy to miss.",
-    "We know Margaret’s age and the day her husband finished painting her because he recorded both on the frame. The reproduction cuts off just before we get to the inscription.",
-    "The wording lets Margaret speak in the first person and introduces Jan as her husband. After the long, direct exchange of looks, the first voice we hear belongs to the sitter."
-  ], "discover/47_1", "See how a pin holds another headdress together", 0],
-  ["47_1", "Two pins and a great deal of linen", "What holds the headdress in shape? Two tiny marks in the linen above the woman’s forehead give us a clue.", [
-    "Two small dark points sit high on the white linen, one on either side of the crown. They are the heads of pins holding the folds in place.",
-    "The pin on the right lies just above a ridge in the cloth. A narrow band of shadow runs from there towards the temple, where the linen turns outwards to frame the face.",
-    "One length of white passes in front of another length of almost precisely the same white. The narrow shadow between them has to tell you which to lift first.",
-    "Where the linen turns back on itself beside the brow, two edges run almost parallel. The upper one catches the light, the lower one leaves a thin grey line. Between them is a measure of the thickness of the fabric.",
-    "The painter faces much the same difficulty as the person arranging the headdress. A shift of a few millimetres could change the shape of the opening around the eyes.",
-    "At the shoulder the linen falls loose. The difference between the crisp edge above her eyes and the soft folds below her chin gives some idea of the care that went into dressing her."
-  ], "discover/12_3", "Try a much wider arrangement of linen", 0],
+    "The dog is in the way. Step to the left to avoid it and you risk putting a foot in one of the wooden overshoes by the window.",
+    "For much of the time Van Eyck was painting this room, the way in was clear. Both the dog and the overshoes were late additions.",
+    "The dog has had a long career as a symbol of fidelity in accounts of this picture. Whether the couple are getting married here is still disputed. In the meantime there is the pleasure of seeing just how Van Eyck went about painting a small, shaggy dog.",
+    "Enlarge the picture until you can pick out individual hairs. Now look in the shadow by its leg. The National Gallery has spotted something there that belongs to the painter himself.",
+    "A thumbprint."
+  ], "discover/48_1", "See how much of a street will fit in a shop mirror", 0],
+  ["12_3", "Margaret van Eyck at thirty-three", "On 15 June 1439 Jan van Eyck finished painting his wife. We know the day because Margaret tells us.", [
+    "She has a remarkably steady gaze. Cover her eyes for a moment and it becomes much easier to see how far she has turned her head.",
+    "The white linen brushes her cheek on our left. On the other side there’s room for a sweep of hair and an ear almost lost in shadow. The two great wings of the headdress come down to meet the red dress at quite different heights.",
+    "To hear from Margaret you need a part of the portrait that falls just outside this reproduction. On the frame an inscription gives her age and the date the picture was finished.",
+    "The words are in the first person. For once we have a portrait in which the sitter gets to introduce the painter. He’s her husband."
+  ], "discover/47_1", "Find the two pins in another elaborate headdress", 0],
+  ["47_1", "Two pins and a great deal of linen", "Suppose you had to take this headdress apart at bedtime. Where would you begin?", [
+    "High above the woman’s forehead are two dark points, one on either side of the crown. Once the pins are out, which fold comes away first?",
+    "Start at the pin on the right. A ridge runs down towards the temple. Alongside it is a sliver of shadow, just enough to tell us which of two almost identical whites lies on top.",
+    "Beside the brow the edge of the linen makes a double line. Light catches the upper edge and the lower one casts a grey shadow. You could almost measure the thickness of the cloth.",
+    "At the shoulder it all falls loose. A few inches separate the linen as it would like to behave from the linen as this woman wants it."
+  ], "discover/12_3", "See how Margaret van Eyck wears her linen", 0],
   ["48_2", "Is there a fly on your screen?", "Could you brush the fly away without touching the portrait?", [
     "There is a perfectly good reason to leave a little space beneath a portrait. You might want to sign it. Petrus Christus has found a second use for the ledge.",
     "A fly has settled there. Its feet meet a strip of wood which seems to belong to the frame. The man, meanwhile, sits well behind that strip, in a little volume of warm red air. Follow the change in colour as you approach the corner behind his head.",
@@ -249,14 +244,12 @@ const discoveryReadings = [
     "The weather supplies a connection we can see. However far apart the figures sit or stand, the same light reaches them both.",
     "The man still leans on his staff and the woman still feeds her child. The flash gives these unhurried acts a precise moment, in the interval before the thunder reaches them."
   ], "discover/16_2", "Find another danger on its way from a city", 2],
-  ["42_25", "The hunters’ way home", "The hunters are level with the treetops further down the hill. Below them, small dark figures skate on the ice.", [
-    "A few steps separate the hunters from the roofs of the first houses, or so it seems until you notice how much of each roof we can see from above.",
-    "The bare trees give us a way to judge the slope. Each trunk meets the snow a little lower than the one before it. By the time we reach the last tree, we are looking down into a valley.",
-    "This winter panel is over a metre high. Even so, the tip of a finger could hide a distant skater. How much of the nearest dog would it cover?",
-    "On a phone the whole valley fits into a hand. Enlarging the ice restores some of the separate journeys going on below the hunters.",
-    "On the ice a few dark strokes are enough to set a skater sliding. Up here the dogs have to lift their feet clear of the snow with every step.",
-    "Bruegel lets us see the whole journey at once. Our eyes can cross to the frozen ponds in a second. The hunters still have the descent ahead of them."
-  ], "discover/42_1", "Spend a summer lunchtime on the ground", 2],
+  ["42_25", "The hunters’ way home", "How far is it to the first house? The hunters look almost close enough to step onto the roof.", [
+    "There’s a whole hillside missing from that calculation. The giveaway is how much roof we can see. We’re up level with the tops of trees growing further down the slope.",
+    "The trees on the left make a rough staircase. Start at the foot of the nearest trunk and drop from one patch of snow to the next. By the last trunk the ground has fallen away beneath us.",
+    "Down on the ponds a skater can go a long way on a single push. Watch one for a moment, then come back to the dogs. Every paw has to be lifted clear of the snow.",
+    "Our eyes have already made the trip down to the ponds and back. The last dog has barely started."
+  ], "discover/42_1", "Join the harvesters on their midday break", 2],
   ["49_1", "Can the same family be in two places at once?", "To the right of Mary’s shoulder, a small patch of blue appears between the dark trunks. Enlarge the picture to see who is travelling there.", [
     "A woman in blue rides a donkey along a pale track. At this scale the rider is little more than a few strokes of colour, but her blue stands out against the dark wood.",
     "The travellers belong to the story of the flight into Egypt. So do the mother and child in front of us. One of the advantages of telling a story in a landscape is that you can use the same piece of ground to separate two moments in a journey.",
@@ -585,30 +578,27 @@ const discoveryReadings = [
     "What first looks like a pause between the people and the buildings has given Perugino room to tell two more stories about authority.",
     "In the foreground a key passes between Christ and the kneeling Peter. Across the open paving the doorway of the temple gives that small gesture an architectural counterpart."
   ], "discover/28_1", "Watch a later crowd take possession of the steps", 6],
-  ["42_26", "A queue in Bethlehem", "The busiest spot in this snowy village is against a building on the left.", [
-    "Snow covers the roofs, there’s plenty of traffic on the ice and a queue has formed at one of the openings in the village. A newcomer could probably work out where to register by following everyone else.",
-    "The title promises Bethlehem. Look for a woman in blue riding a donkey, accompanied by a man with a conspicuous saw. Bruegel gives them little help in the way of a clear approach.",
-    "In Luke’s account an order to register sends Joseph and Mary to Bethlehem. An order on that scale would set many other people travelling too. Bruegel gives us the inconvenience of a whole population trying to get its business done.",
-    "The date on the panel is 1566. Snow, houses and winter clothes bring the experience of obeying a distant ruler into the world of the first viewers.",
-    "Children have found much more entertaining uses for the weather. For them the frozen water opens up a whole extra stretch of village.",
-    "The queue on the left is where the travellers need to go. Bruegel lets us find the business of registering a whole village first. Only then do we begin to pick out the two new arrivals whose journey gives the painting its name."
-  ], "discover/42_25", "Take the long way home through another snowy village", 6],
-  ["42_6", "Who gets turned away from a well-stocked kitchen?", "Which way is the thin man in the doorway on the left going?", [
-    "There is food overhead as well as on the table. Sausages hang from a beam almost within reach of the diners, and more food is cooking beside the hearth on the right.",
-    "See how often a curve repeats. A bulging sack, a cheek, a belly, a vessel and a piece of meat all seem to have been filled to much the same pressure.",
-    "At the top left, a man plants both hands against a thin visitor. Through the open door, in the gap between the visitor’s legs, there is a glimpse of the countryside outside.",
-    "The Fitzwilliam Museum identifies the visitor as a bagpiper. He might have offered music in return for a meal. His departure would leave the diners with all their provisions and one less reason to gather round a table.",
-    "The words printed below the scene give the dismissal a voice. We can already tell from the angle of the man’s body how much opportunity he has to answer.",
-    "The visitor is being pushed out. In the companion print a household with almost nothing to spare makes just as determined an effort to pull a stranger in."
-  ], "discover/42_7", "Visit the kitchen where the invitation goes the other way", 6],
-  ["42_7", "How keen is the guest to join this meal?", "Who has designs on the one well-fed man in the room?", [
-    "A few dishes stand far apart on the shelves at the right. Below them almost everyone at the table reaches towards the same bowl.",
-    "Elbows stick out at sharp angles. The legs of the stools are as slender as the legs of the people sitting on them. Even the dog under the table looks thin.",
-    "In the doorway a broad man braces himself against the frame. One of the people inside reaches out to draw him in. Judging by the way he leans back, the invitation has taken him by surprise.",
-    "The Fitzwilliam Museum identifies mussels and root vegetables among the food on offer. The verses below the picture give the struggle at the doorway a voice, in both French and Flemish.",
-    "The man’s broad outline is enough to tell us which kitchen he would fit into most comfortably. It leaves open whether the people reaching for him want his company or a share of his prosperity.",
-    "In the companion print, well-fed diners turn a thin man away. Here the direction of the struggle is reversed. The poorest household is the one most eager to share its meal."
-  ], "discover/42_6", "See who gets turned away from the other kitchen", 6],
+  ["42_26", "A queue in Bethlehem", "If you had just arrived in this village to register for the census, where would you go?", [
+    "Over on the left a crowd has gathered at a window. At least the next arrivals know where to queue.",
+    "Finding Mary and Joseph takes a little longer. She wears blue and rides a donkey. He has brought a saw large enough to advertise his trade from some distance away.",
+    "Luke tells us why the couple had to travel to Bethlehem. Bruegel seems to have wondered what would happen if everybody else turned up at much the same time.",
+    "He painted the panel in 1566. Anyone who had spent a winter in the Low Countries would have recognised one advantage of the weather he gave Bethlehem. The children have acquired a splendid stretch of extra ground to play on.",
+    "While the grown-ups wait their turn, the children have the run of the ice."
+  ], "discover/42_25", "Look down on the skaters from the hunters’ hillside", 6],
+  ["42_6", "No room at the table", "There’s a fine view of the countryside through a gap between a visitor’s legs.", [
+    "The visitor is on his way out, with a little assistance from a man who has planted both hands against him. The Fitzwilliam Museum identifies the departing musician as a bagpiper.",
+    "There can hardly be a shortage of food. Dinner is on the table, more is cooking by the hearth and a diner who fancied a sausage could almost reach up and help himself from the beam.",
+    "Everything seems to have been stuffed to much the same pressure. Follow the curve of a cheek, a sack, a belly, a cooking pot.",
+    "The insult printed below the scene, in French and Flemish, concerns the piper’s appearance. He’s far too thin to eat here.",
+    "One good dinner might have gone some way towards putting that right."
+  ], "discover/42_7", "Try the door of the other kitchen", 6],
+  ["42_7", "The reluctant guest", "For a man who has just been offered dinner, he’s putting up quite a fight.", [
+    "He’s got a good grip on the door frame. Someone inside is trying to haul him in. You can see what he’s been offered by following the arms of the diners to the one pot they’re fighting over.",
+    "The Fitzwilliam Museum gives us the menu. Mussels and root vegetables.",
+    "Even the furniture looks hungry. The legs of the stools are much the same width as the legs of the people sitting on them. Under the table there’s a dog with little prospect of scraps.",
+    "The verses beneath the engraving let the visitor speak for himself. He intends to eat in the fat kitchen for the rest of his life.",
+    "It’s worth going back to the outstretched arm at the door. Is its owner really so keen to feed another mouth? Or might a man as well fed as this one be expected to bring something to supper?"
+  ], "discover/42_6", "Find out who qualifies for dinner in the fat kitchen", 6],
   ["158_1", "Would you put these six panels in this order?", "The faces suggest one way of arranging these panels. The ground beneath them offers a second opinion.", [
     "At first the gathering has the reassuring order of a group photograph. Taller people have taken up positions at the back. Those prepared to kneel have come forward. Nearly everyone has a reasonable chance of being seen.",
     "Imagine sliding out one of the narrower of the six panels and putting it at the other end. The line of heads at the back would survive the move surprisingly well.",
@@ -1305,14 +1295,12 @@ const discoveryReadings = [
     "Cover a bright crescent with the end of a pencil. The ball seems to go flat before the rest of its outline has disappeared.",
     "The great feat of imagination here is getting a rider airborne. The little trick that makes a bubble round is something you could try with a scrap of white chalk."
   ], "discover/43_11", "Inspect a much quieter collection of equipment", 5],
-  ["42_4", "How many dinners fit inside one fish?", "In the boat at the bottom, the man on the left points up towards the great fish on the bank.", [
-    "The man in the broad hat is pointing something out to a child. Just beyond his fingertip floats a tiny word in capitals, ECCE, Latin for ‘look’.",
-    "The child points too, across the boat towards the man with a knife between his teeth. In his hands are two fish, one much smaller than the other.",
-    "On the bank a man cuts open a fish so large that a second man needs a ladder to climb on its back. Smaller fish spill from the cut and tumble out of its mouth.",
-    "The large lettering below the image gives the proverb that big fish eat little fish. A second line addresses a son. Suddenly the pointing fingers in the boat belong to a lesson being passed from one generation to the next.",
-    "The father can show his child what happens to a small fish. The one thing he cannot promise is that a bigger fish will stay safe.",
-    "The pattern starts again at the water’s edge on the right. There is no final count of the dinners inside this fish. Each new mouthful has a meal of its own."
-  ], "discover/42_6", "See how much food can fit inside one kitchen", 5],
+  ["42_4", "A lesson for a small fish", "In the boat at the bottom a man in a broad hat points up at the bank. A tiny word floats just beyond his finger. ECCE. Look.", [
+    "The child beside him is pointing too, in quite another direction. Across the boat a man with a knife between his teeth has two fish in his hands. One is small enough to fit inside the other.",
+    "On the bank the same demonstration is being conducted on a scale that requires a ladder. One man climbs onto the back of an enormous fish while another cuts its belly open. Out tumble the smaller fish.",
+    "Big fish eat little fish, says the proverb underneath. The next line addresses a son.",
+    "If I were the boy I’d have a question for my father. What good did being big do the fish on the bank?"
+  ], "discover/42_6", "See who gets to eat in Bruegel’s fat kitchen", 5],
   ["11_9", "How high should you hold a coin?", "The kneeling man in grey stretches a hand up towards the gold border of Lawrence’s robe.", [
     "One man kneels with his back to us. Another leans forward over a stick. A child stands in a gap between the adults. Their hands reach Lawrence at three different heights.",
     "Lawrence stands almost exactly in the middle of the group. His purse is on one side of his body and the hand that distributes the money is on the other.",
