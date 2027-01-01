@@ -18,7 +18,11 @@
     ],
     "path": "plates/331_1.jpg",
     "sha256": "87c3407857bf1dc2f9ca309b09e20f583b65f281f6e1d5c7ca8596d01402d5e6",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "At the top of the panel a man hauls on a net. Below him a second man leans over the side of a boat. By the time we reach the bottom another rescue is under way, this time with a fisherman on the receiving end.",
+      "Look at the space between the two red sleeves. Peter reaches with every inch of his body. Christ barely has to bend his wrist to meet him."
+    ]
   },
   "331_2": {
     "title": "Franciscan Altarpiece from Santa Clara, Vic",
@@ -39,7 +43,11 @@
     ],
     "path": "plates/331_2.jpg",
     "sha256": "b062abd54ce42c733b8e05684aa825efd87e7b32a75148beea04d1dbe306b45c",
-    "cc": "by-sa/4.0"
+    "cc": "by-sa/4.0",
+    "reading": [
+      "From a distance the top of the altarpiece looks like a little town with a high building at its centre. The gold roofs step down on either side until they reach a broad, almost level stretch of red and black.",
+      "Come closer to the band beneath the Crucifixion. Two groups in religious dress kneel facing one another. A sister looking up from the convent church would have recognised familiar clothes in the midst of all that gold."
+    ]
   },
   "332_1": {
     "title": "Saint George Killing the Dragon",
@@ -60,7 +68,11 @@
     ],
     "path": "plates/332_1.jpg",
     "sha256": "08e5df481d22d440bf72e14d91f10d00a96a8e20b2630531a30396161191d6a2",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A lamb grazes on the ledge beside the princess. Its nose is down near the hem of her pink dress. Follow the slope down from there to the white horse and suddenly there are hooves in the air and teeth below them.",
+      "The horse’s forelegs are drawn up together, well clear of the dragon. Its rider leans the other way, reaching into precisely the space the animal is trying to escape."
+    ]
   },
   "332_2": {
     "title": "Martyrdom of Saint Lucy at the Stake",
@@ -81,7 +93,11 @@
     ],
     "path": "plates/332_2.jpg",
     "sha256": "d3618d9fde745668302da848d8d1ec8dd8a57a11ba2d28360b68d90a1f038cda",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The wood under Lucy’s feet lies in a loose criss-cross heap. To the right the sticks are packed so closely together they make a little hearth. There’s already a glow beneath the pot.",
+      "Most of the people in the picture have their heads down. Lucy tips hers back. In the gold above her a little burst of blue and white comes through, just where the two curves of the frame meet."
+    ]
   },
   "333_1": {
     "title": "Virgin of the Councillors",
@@ -102,7 +118,11 @@
     ],
     "path": "plates/333_1.jpg",
     "sha256": "7f09308f807137fd6cd0c1f8a285b992cd9438b59024b33ffd92dd670994a8a9",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A wheel of dark blue cloth spreads out from Mary’s knees. Its edge almost meets the red gowns on either side. Between them a sliver of patterned floor tells us just how close the councillors have come to the throne.",
+      "Now look up. The stonework that seems so solid at shoulder height thins into lace above the singers, with daylight coming through the holes."
+    ]
   },
   "333_2": {
     "title": "Saint Baldiri",
@@ -123,7 +143,11 @@
     ],
     "path": "plates/333_2.jpg",
     "sha256": "4911d4e224fc543b1a8a0e90428666683f78c4e3e33d97cf50a1aef8c9dd6870",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A few black squares are enough to give Baldiri somewhere to stand. The ones nearest his feet are broad. Behind him they shrink abruptly and then the pavement runs up against a wall of pattern.",
+      "The palm curves away from his shoulder into that pattern. In this archive photograph it takes a moment to separate the gold of the leaf from the gold behind it. The open book on the other side is much easier to find."
+    ]
   },
   "334_1": {
     "title": "Consecration of Saint Augustine",
@@ -144,7 +168,11 @@
     ],
     "path": "plates/334_1.jpg",
     "sha256": "ab365ab41c247a987b328138b55790689c13d1b6857fbbb6046e9701777e99eb",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Count the hands around the mitre. They come in from either side, fingers just touching its edges. Below them Augustine’s own hands meet in prayer. His face sits squarely between the two gestures.",
+      "The book at the left gives us a different angle on the ceremony. Its reader has a page to follow and can afford to miss the very moment we’ve been brought here to see."
+    ]
   },
   "334_2": {
     "title": "Epiphany · Altarpiece of the Constable",
@@ -165,7 +193,11 @@
     ],
     "path": "plates/334_2.jpg",
     "sha256": "14c650a2082019a572ad58b77deb4fbbcaa385e31e6bfb7041157a49c381975f",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Under the rafters a man peers over a partition. Just below him the youngest visitor leans in, while the oldest has already sunk to his knees. Even a royal party has to wait its turn in this small building.",
+      "The child twists towards the kneeling king. His bare legs against Mary’s dark dress make a little patch of light among the weight of all those brocades."
+    ]
   },
   "335_1": {
     "title": "Saint Michael Triumphs over the Devil",
@@ -186,7 +218,11 @@
     ],
     "path": "plates/335_1.jpg",
     "sha256": "17a232ce67bd4e643617e00cc6436de18b5440d2e214e0299db94011f7d3925e",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The hilt of Michael’s sword nearly touches the upper edge of the painting. The blade points down past his face, leading us to the creature at his feet. A row of white teeth gleams beside the shining metal of his leg.",
+      "The red cloak already traces a great arc behind the angel. At its outer edge the cloth flies into little peaks and hollows, as if the blow had sent a wave through it before it fell."
+    ]
   },
   "335_2": {
     "title": "Saint Dominic of Silos Enthroned",
@@ -207,7 +243,11 @@
     ],
     "path": "plates/335_2.jpg",
     "sha256": "761cbd93bdff82d208b379544e1aee597fd897a9e89d742d9df43340f8eda20b",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Start down on the step, where a white cloth lies in a heap. Just above it the gold pattern of the vestment bends round a knee. A little higher up, almost the same colour runs in rigid straight lines along the throne.",
+      "The change from cloth to architecture is easiest to see in the shadows. Beneath the book they spread in soft patches. Under the little canopies on either side they cut sharply into the gold."
+    ]
   },
   "336_1": {
     "title": "Pietà with two donors",
@@ -228,7 +268,11 @@
     ],
     "path": "plates/336_1.jpg",
     "sha256": "d40f7833bea94adc4089cabc8c749a71d64baac0c170ae4eeb0811fc9c247a6a",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The cross is empty. Below its upright the blue of Mary’s cloak runs down behind Christ, spills over her knees and pools beneath his legs. Only his feet reach clear of it on the right.",
+      "His near arm dangles the other way. The fingertips come so close to the ground that you can almost measure how far his body has yet to go before she lays him down."
+    ]
   },
   "336_2": {
     "title": "Christ Blessing",
@@ -249,7 +293,11 @@
     ],
     "path": "plates/336_2.jpg",
     "sha256": "bb588765cb12e65625db01054e485910632ddd10f9eda1c55ee8fefee3d3fa6c",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Christ’s feet come right to the lip of a raised platform. On the floor below, the coloured bands of the pavement lead towards him, then stop against the step. Even the lion and ox stay outside that line.",
+      "Higher up, the division is less secure. A scroll curls out into the space under an arch and the little globe in Christ’s hand catches the light at the edge of his robe."
+    ]
   },
   "337_1": {
     "title": "A Muse (Calliope?)",
@@ -270,7 +318,11 @@
     ],
     "path": "plates/337_1.jpg",
     "sha256": "ac1a9380b2984e147961279017fa0a3551d40da914264cd137947e4694f7c60d",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The sitter rests one hand on her thigh. A fold of cloth below it rises in a ridge, breaks sharply and runs down to the floor in a series of shallow steps. The fabric seems quite capable of holding that pose without her.",
+      "Now look at the tails and fins. For all their hard, gleaming surfaces the fish seem the most supple things in the picture. Even the string of beads above her head swings in sympathy."
+    ]
   },
   "337_2": {
     "title": "Saint George and the Princess",
@@ -291,7 +343,11 @@
     ],
     "path": "plates/337_2.jpg",
     "sha256": "6caa9ae4f3151d0f4ff66b6f78b7e808d7d49c42eda86ea7ec4c67fe2856637b",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The join down the middle once marked the meeting of two organ doors. On one side the princess reaches towards the edge of the picture. On the other George twists in the saddle, with barely room for his horse to rear.",
+      "High above the princess a road winds back on itself again and again. Seen from down here, that hilltop refuge looks a very long way off."
+    ]
   },
   "338_1": {
     "title": "April · detail of the Triumph of Venus",
@@ -312,7 +368,11 @@
     ],
     "path": "plates/338_1.jpg",
     "sha256": "989894fed6c620f9436430891b715a6f827c54011f49c5d78c4c27df9c25b3eb",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "At the left edge a tangle of pale loops belongs to the car of Venus. Beside it, rabbits slip in and out of a thicket of legs and skirts. It’s hard to see where one companion ends and the next begins.",
+      "Above the musicians the three Graces have a stretch of sky to themselves. They stand close enough to touch, yet against that light you can follow the line of each separate limb."
+    ]
   },
   "338_2": {
     "title": "Saint Lucy",
@@ -333,7 +393,11 @@
     ],
     "path": "plates/338_2.jpg",
     "sha256": "cfd196ec6ee3bf96752abac6286c501dd78196ccbe7c23471fd45ad40e9a78f8",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Look at the hand holding the palm. Lucy closes her fingers firmly round the stem. Over on the right, it takes just a finger and thumb to hold a second stem, so thin you can see daylight between the two eyes growing from it.",
+      "The two eyes glance in different directions. Go back to Lucy’s own eyes, lowered beneath the fine arches of her brows. It’s surprisingly hard to tell what she’s looking at."
+    ]
   },
   "339_1": {
     "title": "The Portuense Altarpiece",
@@ -354,7 +418,11 @@
     ],
     "path": "plates/339_1.jpg",
     "sha256": "65fb9d3652d45975bc0d0eb2ae2c9e829bf8b91e4df2d92be8c5c714b95319a7",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The two men at the edges are nearly level with us. Between them, scenes the colour of bronze run round the foot of the throne. Their tiny figures move across the panels like actors on a stage.",
+      "Above, the red curtains have been drawn back. Here the three women sit so high that the arch over their heads seems to belong to a separate building. The child on Mary’s knee has the best view in the house."
+    ]
   },
   "339_2": {
     "title": "Pietà",
@@ -375,7 +443,11 @@
     ],
     "path": "plates/339_2.jpg",
     "sha256": "105fc358e9e35551b2f691c239e370a91b0bc79c29752a660bd06f3afbf5e660",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Mary rests one hand on Christ’s wrist. With the other she cups the back of his head in a twist of white cloth. Between her hands his chest catches the light. Only a short red cut interrupts that long stretch of pale skin.",
+      "Far away, three thin uprights break the skyline. The crowd below them has already begun to move off. Mary still has both hands full."
+    ]
   },
   "340_1": {
     "title": "The Bentivoglio Family before the Virgin",
@@ -396,7 +468,11 @@
     ],
     "path": "plates/340_1.jpg",
     "sha256": "5a5a35466a80adf962cf85b26ca95b8ab269c296325569e1420d96fefc467349",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The two nearest columns look like the sides of a doorway. Just inside, a row of faces turns towards the throne. Look at the space above their heads and the arch repeats itself, smaller each time, all the way to Mary.",
+      "The family breaks this tidy progression in one place. A little figure on either side steps so close to the stone inscription that the words seem to belong to the children."
+    ]
   },
   "340_2": {
     "title": "Allegory of the Court of Isabella d’Este",
@@ -417,7 +493,11 @@
     ],
     "path": "plates/340_2.jpg",
     "sha256": "08f410f4b7ae7e315ae076297c6759d0a3e0e48f0879f1be6c1f7b69e5847a11",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A clearing opens between the trees and the water. At first the people on the slope seem to have gathered in a single party. Then you notice how few of them face the same way.",
+      "Try following the man in armour towards the left. Beyond him, down by the bank, the figures grow smaller and the pace quickens. It takes a second look to see how much trouble is brewing on the water."
+    ]
   },
   "341_1": {
     "title": "Bartolomeo Bianchini",
@@ -438,7 +518,11 @@
     ],
     "path": "plates/341_1.jpg",
     "sha256": "1fa32ef74336de0ec065ad9eb2f765b1e981fda05cf556e0c39a6008a5b855e8",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The top edge of the paper rises and dips where it has been folded. Along the lower edge the fingers press it almost flat. It’s a small record of what has happened to the sheet since it left the writer’s hands.",
+      "Bianchini has lifted his eyes. His hand stays where it was, holding the page open at a comfortable reading distance. Our interruption need only last a moment."
+    ]
   },
   "341_2": {
     "title": "Federico Gonzaga",
@@ -459,7 +543,11 @@
     ],
     "path": "plates/341_2.jpg",
     "sha256": "2e15bff94c27487d7aa6abd6ce4458ed3a54afc218dbd06b139b24724e30ab02",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A fine red line runs round the black cap and dips towards one eye. The boy looks off to the right. The cap gives an air of jauntiness to a remarkably composed face.",
+      "Below the pendant his thumb touches a round gold object. The small hand, half lost in the shirt cuff, seems younger than the face above it."
+    ]
   },
   "342_1": {
     "title": "The Virgin and Child",
@@ -480,7 +568,11 @@
     ],
     "path": "plates/342_1.jpg",
     "sha256": "9ea95ef8c1c5fa76561f9513c0a25f1f96b4412b0a2dce4ff23a462d2629f7ac",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A dark hanging drops straight down behind Mary. It divides the view into two narrow windows, bright with sky. Look from one side to the other and the buildings seem to continue behind her.",
+      "Over the open book two hands meet. A string of red beads winds across the child’s legs towards Mary’s long fingers. Look how carefully she steadies him with her other hand."
+    ]
   },
   "342_2": {
     "title": "Madonna and Child, Saint Catherine of Siena and a Carthusian Monk",
@@ -501,6 +593,10 @@
     ],
     "path": "plates/342_2.jpg",
     "sha256": "6b5fe7ab03c3145ec4788016a114f2d4f523b6515f6176e8248ab46d5f0ca34f",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The monk’s joined hands enter at the bottom edge, level with the child’s bare legs. Between their faces the little boy’s fingers come within an inch of the monk’s nose. It would take only a tiny movement to close the gap.",
+      "Catherine leans over his shoulder. Her white veil and his hood come so close together that a thin strip of shadow has to tell us where one person ends and the other begins."
+    ]
   }
 }
