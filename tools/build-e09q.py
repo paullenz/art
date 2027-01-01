@@ -41,7 +41,7 @@ for(const key of Object.keys(profiles)){
  for(const k of a.keys){
   const o=objects[k]
   if(o.attribution) W[k].attribution=o.attribution
-  Object.assign(W[k],{displayYear:o.date,rights:o.rights,veneto:true,extra:[a.aliases,o.date,o.medium,o.museum,o.note].join(' ')})
+  Object.assign(W[k],{displayYear:o.date,rights:o.rights,veneto:true,reading:o.reading,extra:[a.aliases,o.date,o.medium,o.museum,o.note,...(o.reading||[])].join(' ')})
  }
 }
 for(const [l,r,title,prompt] of [

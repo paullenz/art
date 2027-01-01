@@ -1,14 +1,14 @@
 @307
 #The dog changes sides
 !307_1
-In 2012 the National Gallery of Art in Washington acquired a small piece of iron with three soldiers on it. One of the men is about to tread on a dog. His companion in the middle, back towards us, appears to be offering him something on the flat of his hand. The third man has moved a little way off to the left and is making an extravagant display of his elbows.
-The Gallery was in a particularly good position to judge the merits of the purchase. It already had a very good idea of what would happen if somebody rubbed ink into the surface of the iron, wiped most of it off again and put it through a press with a piece of damp paper.
+In 2012 the gallery acquired a small piece of iron. Three soldiers stand about on it. One has his elbows out, the next has his back to us and the third is taking a step over a dog intent on the scent of something in the grass.
+The curators already knew what would happen if somebody worked ink into the surface, wiped off the excess and put the iron through a press with damp paper.
 ^307_1
 !307_2
-Here is the paper. It came into the collection in 1979. The man with his elbows out has moved to the right. The dog, still engaged in a very close examination of the ground, is now on the left. The picture is a little under nine centimetres high.
+They’d had the result since 1979. On a sheet a little under nine centimetres high the man with his elbows out now brings up the right flank. The dog has crossed to the left without once lifting its nose.
 ^307_2
 ~307_1/307_2
-It is worth having both open together for the pleasure of a small discovery just below the extended hand. On the paper there is a D, a pine cone and an H. On the metal the D has its back to us. The H has survived the operation with its dignity intact.
+Below the outstretched hand on the paper sit a D, a pine cone and an H. On the metal the D has its back to us. The H has survived the operation with its dignity intact.
 #Before the paper
 Daniel Hopfer came from Kaufbeuren. In 1493 he became a citizen of Augsburg, where he was to hold office in the painters’ guild and on the city council. If we wanted an example of his professional qualifications for drawing soldiers we could hardly do better than his employment decorating armour for the emperor Maximilian I.
 ^q0_0
@@ -17,12 +17,12 @@ In Washington the iron has acquired a second occupation. An owner can part with 
 #What made the line?
 In an engraving the point of a cutting tool goes into the metal. An etcher can begin by covering the surface with a resistant ground and moving a needle through it with much of the freedom of a pen travelling across a sheet of paper. Acid bites into the metal wherever the covering has been disturbed. There is an interval in which it is possible to have done all the drawing and still have no permanent picture in the iron.
 ^n0_1
-Go back to the soldier whose back we can see. The little strokes under the shoulder blade change direction as they travel towards the waist. Across the legs the pattern becomes much more open. The long upright of the weapon goes through almost the entire height of the picture without making any concessions to the lively behaviour of the material on either side of it.
+On the soldier’s exposed back the little strokes under the shoulder blade change direction as they travel towards the waist. Across the legs the pattern becomes much more open. The long upright of the weapon goes through almost the entire height of the picture without making any concessions to the lively behaviour of the material on either side of it.
 ~307_2/43_10
 Dürer had an excellent opportunity to show how much information about metal a man could convey with a burin in Knight, Death and the Devil. Follow the junction between two pieces of armour on the knight. A change of direction over a tiny distance can take us round the lip of a plate and into the dark underneath it. Hopfer can give us an equally abrupt turn in a piece of cloth. Identifying the tool from the apparent freedom of one short line is a decidedly hazardous business.
 #Two more men
 !307_3
-There are now five soldiers and a dog has taken shelter in the middle. Somebody has brought a drum. At the far right a man with his hat tipped at an extraordinary angle is holding on to an upright which does a useful second job of bringing the procession to a halt at the edge of the sheet.
+This time there are five soldiers. A dog has taken shelter among their legs and somebody has brought a drum. At the far right a man in a precariously tilted hat holds his weapon upright, bringing the procession to a halt just inside the edge of the sheet.
 ^307_3
 At thirty-seven centimetres across, the New York sheet gives us almost three times the width of the Washington impression. The men have made excellent use of the extra space. From the first elbow to the last there is scarcely a break in the row of arms. At ground level there is space for several quite vigorous little plants.
 The Metropolitan Museum puts two names on the print. The invention is credited to Erhard Schön. The etching is Hopfer’s. For once we can put a little distance between the artist’s professional knowledge of military equipment and the remarkably well observed business of carrying it about. Credit for the way a figure throws his head back to balance the weight over his shoulder may have to go to a man in Nuremberg.
@@ -33,20 +33,20 @@ A customer with enough wall to accommodate the whole entertainment could put the
 Augsburg offered Hopfer a considerable market for patterns which could travel in the other direction too. His printed ornament made Italian decorative inventions available to craftsmen working on objects. A design could begin on a piece of metal, travel across the country on a sheet of paper and end its journey on the surface of another piece of metal.
 ^q0_0
 #The number in the corner
-In a second impression of the left half of the Feast in the Kemper collection the number 200 has appeared at the bottom left. It is tempting to take a number in the corner of a print as an indication of how many copies the artist had made. This particular number arrived over a century after the artist died.
+In a second impression of the left half of the Feast in the Kemper collection the number 200 has appeared at the bottom left. Did the artist print two hundred copies? In this case the number appeared more than a century after he died.
 In 1684 David Funck of Nuremberg published a collection from 230 plates by Hopfer and his sons. The number belongs to that enterprise. On the paper a cone and three digits occupy very little space between them. In the working life of the iron they are separated by the greater part of a century and a half.
 ^y0_0
-The dog in Washington offers one last small lesson in the business of dating prints. We can put the iron and the paper together on a screen with perfect confidence about the order in which the two surfaces did their work. The interval between the day on which Hopfer drew the dog and the morning on which somebody lifted this particular sheet off the plate is a much more difficult matter.
+The iron had to come first. What neither object tells us is how long the dog waited between the day Hopfer drew it and the morning somebody lifted this particular sheet off the plate.
 @308
 #An extra Christian name
 !308_1
-In the top left corner of a small engraving in Amsterdam there is a notice with the date 1543 and what looks like an extremely compressed group of capital letters. A good many cataloguers have managed to get an entire Christian name out of one of them. In the Rijksmuseum the man responsible for the plate is Hans Sebald Beham.
+At the top left of a small engraving in Amsterdam a notice bears the date 1543 and a knot of capital letters. The Rijksmuseum gets a whole Christian name out of one of them. Its artist is Hans Sebald Beham.
 ^308_1
-Hans presents a problem for anyone trying to match the print to a document in an archive. When the artist had the opportunity to write out his name at length he called himself Sebald Beham. The documents of his time do much the same. The art historian Alison Stewart has a particularly attractive explanation for the presence of the H. Try pronouncing the second half of Beham. There is a perfectly serviceable H there already.
+When Beham signed in full he called himself Sebald. So did his contemporaries. The art historian Alison Stewart suggests a simpler home for the H. Say the surname aloud. There’s an H in Beham already.
 ^q1_3
 For the first part of his career the initials read HSP. In Nuremberg a B could sound remarkably like a P. After his move to Frankfurt the last letter became a B. A print collector fortunate enough to own examples from both periods could have discovered something about the pronunciation of a name in Franconia without ever hearing a word spoken there.
 #An inconvenient tree
-The plate gives us a little more than eight centimetres from the top of the notice to the ground under Adam’s feet. Eve is standing on the other side of a tree. Between them a serpent makes its way upwards, finding some very convenient purchase among the bones of a human pelvis.
+From the notice down to Adam’s feet is a little over eight centimetres. Eve stands on the far side of a tree. Halfway up, the serpent finds a convenient foothold in a human pelvis.
 It takes a moment to establish quite how these bones are joined together. Start at the bottom. Two long straight lengths rise out of the vegetation. There are the complicated swellings where one bone meets another at the knee. Further up the legs cross. By the time we reach the ribs the thing which appeared to be supporting the whole structure has become the thing winding itself round it.
 ~308_1/43_1
 Dürer provides his Adam and Eve with a whole population of animals, some of them quite exceptionally well equipped to climb a tree. Beham has barely left room for the soles of four feet. He has, however, found space to tell us something about the future of the two extraordinarily handsome bodies. A person looking straight ahead at the face of either of the lovers can scarcely avoid looking into the eye socket of the skull.
@@ -58,39 +58,39 @@ In January 1525 the brothers and Georg Pencz were expelled from Nuremberg after 
 Consider just one of the jobs Sebald undertook in his new home in Frankfurt. In 1533 he supplied illustrations for a Bible for the publisher Christian Egenolff. He also found employment with Cardinal Albrecht of Brandenburg. A man’s difficulties with the Nuremberg authorities at the age of twenty-four are a very imperfect guide to the list of customers he could hope to acquire in his thirties.
 #Four pictures for a parable
 !308_2
-The Prodigal Son has found a job. He has also got a very good view. Beyond the tree against which he is leaning a considerable mass of rock rises out of the valley. A track takes us past it towards a distant settlement. At his feet a small pig is doing its best to get a share of the food available to the larger animals.
+The Prodigal Son has found a job with a view. A track winds past the rocks towards a distant settlement. Closer to home a piglet is trying to force its way in among the bigger animals for a share of the food.
 ^308_2
 In 1496 Dürer had put the young man down on his knees in a farmyard. The Toledo Museum of Art makes a telling comparison between the two solutions. In Dürer the son has come down almost to the level of the creatures he is obliged to feed. In Beham we can follow his thoughts out into the country to which he might return.
 ^n2_0
-The great difficulty of the episode for an illustrator is that practically nothing has to happen. The boy has run through his money and is about to come to his senses. A riotous evening and a tearful reception at home will look after themselves. For this part of a set of four engravings Beham had to find a way of making it interesting to watch somebody think.
+A riotous evening and a tearful homecoming offer an illustrator plenty to work with. Between them comes the moment when the boy, having run through his money, is about to come to his senses. For one of his set of four engravings Beham had to make it interesting to watch somebody think.
 ~308_2/285_3
 In the Calling of Matthew Jan van Hemessen has got as far as the moment at which a man with money in front of him receives an invitation to walk away from it. Follow the direction of the hand over the table. In the engraving the staff carries nearly all the weight of the man’s upper body. It would take a considerable effort to get him moving again.
 #Two dates for the same pigs
-The National Gallery of Victoria records a slightly eccentric arrangement of the figures in the date on its impression. There is a stop between the 3 and the 8 of 1538. The last figure deserves the closest inspection. In Washington the National Gallery of Art has the swineherd dated 1540. Its bibliography identifies a fifth state out of six in one important catalogue.
+In Melbourne the National Gallery of Victoria records a stop between the 3 and the 8 of 1538. Keep an eye on those last two digits. Washington’s swineherd is dated 1540, and the National Gallery of Art cites a catalogue that places its impression fifth in a sequence of six states.
 ^b3_0
 ^y1_0
 The collector who asks which state he has bought wants to know how far the engraver had got with alterations to the copper when this piece of paper went through the press. One can take a hundred impressions without changing the state. Alter a couple of figures in an inscription, pull one further proof and a collector may have excellent reasons for wanting that one as well. The impression reproduced here is described as an early state. The sheet in Melbourne has its own measurements and its own history of ownership. It would be unwise to borrow either for the one on the screen.
-The pigs are useful witnesses here. A short line accidentally left in the shadow of a snout is likely to survive a change to the lettering. Several such correspondences, well away from the inscription, make a much better case for the continued use of one plate than a general agreement about the number of animals.
+The best witnesses may be the pigs. A stray line in the shadow of a snout could easily survive a change to the lettering. Find enough such quirks in exactly the same places and the case for a single copper plate gets much stronger.
 #An independent business
 In 1540 Beham became a citizen of Frankfurt. Stewart makes a case for an unusually independent operation in the engravings. The scale of his production can lead us to imagine a roomful of employees. She thinks it likely that he could have printed a very large number of the plates himself.
 ^q1_3
-That makes some sense of the interest he took in the instruction of other people. In 1546 he published a little book on learning to paint and draw. Having put a great deal of effort into working out exactly how much of a knee it takes to make a convincing leg, there was a further living to be made out of explaining the procedure. He died in Frankfurt in 1550. The H has been keeping his cataloguers occupied ever since.
+In 1546 Beham found a further use for his hard-won knowledge of how much of a knee it takes to make a convincing leg. He published a short book on learning to paint and draw. He died in Frankfurt in 1550. The H has kept his cataloguers busy ever since.
 ^q1_0
 @309
 #Twenty-nine years old
-We know when Barthel Beham was born because somebody went to the trouble of making a medal of him. In 1531 Ludwig Neufahrer put the age of the sitter at twenty-nine. Counting backwards gives us 1502, near enough for most purposes, although it would be nice to know whether the two men met before or after the birthday.
+Count back twenty-nine years from the date on the medal and we get 1502, near enough for a birth year. It would still be useful to know whether the two men met before or after Beham’s birthday.
 ^q2_1
-There are very few people in the history of art whose ages we would be more pleased to recover by this particular means. Barthel had an exceptional interest in what could be got into a very small circle. In New York the Metropolitan Museum has an engraving in which he gives us four opportunities to look into the interior of a human head. The proprietor of a medal cabinet could have laid the whole sheet down in the space occupied by a couple of the larger specimens in his collection.
+The owner of a medal cabinet could have laid the engraving now in New York in the space occupied by a couple of the larger specimens. The four skulls in it turn through a range of angles no medal could accommodate.
 #The seam in the bone
 !309_1
-Begin with the back of the skull on the left. The seam goes up from either side and meets at a point. Another runs away from us over the top. There is an extraordinary tenderness about the way the little irregularities at the junctions of the bones have been followed one by one, as though the engraver had set himself the job of describing the stitching on a particularly expensive glove.
+On the back of the skull at the left two seams meet in a point. A third runs over the crown. Beham follows each tiny irregularity where the bones join with the care he might have given the stitching of an expensive glove.
 The next skull has rolled forward a little. The eyes have gone into shadow. The third has turned to the right and the fourth has been put on its side on the ledge above, in a position to show us an alarming amount of the underside of the jaw area. The whole performance takes place on a piece of paper measuring 5.4 by 7.6 centimetres.
 ^309_1
 ~309_1/281_3
 Joos van Cleve gave Jerome a skull as an aid to meditation. It helps a great deal in judging its size that we have the saint’s own head close by and a finger laid against the bone. Barthel has supplied us with an entire human body for comparison. It is disturbingly small.
 #Is the child asleep?
-Up on the ledge a child lies with one foot projecting over the edge and its head a little way back from us. An hourglass has been set beside its legs. Try to see whether the eyes are open. The position of the arm is singularly unhelpful. The artist has put considerably more effort into making the ball of one little foot intelligible than into settling the question of whether the child is alive.
-The Metropolitan Museum calls this Dead Child with Four Skulls. In the same collection a copy after Barthel goes under the name Sleeping Child with Four Skulls. A related print in Amsterdam also has a sleeping child in its Dutch title. There the catalogue can point to an inscription about the equality of everybody in death. Our New York impression, the first of three states according to the museum, leaves a particularly conspicuous stretch of empty wall behind the hourglass.
+The child lies on a ledge with an hourglass beside its feet. Are the eyes open? An arm gets in the way. We can see the ball of a tiny foot more clearly than the one detail that might settle whether the child is alive.
+The Metropolitan Museum calls this Dead Child with Four Skulls. A copy in the same collection goes by Sleeping Child with Four Skulls. A related Amsterdam print also has a sleeper in its Dutch title and an inscription about equality in death. In this New York impression, the first of three states, the wall behind the hourglass is blank.
 ^z3_1
 ^m1_1
 It makes a considerable difference to the experience of waiting for the sand to run out which of the descriptions we have read on the way into the room. In one case we may be measuring the time left to the sleeper. In the other the only person present with any appreciable time left is the owner of the print.
@@ -106,7 +106,7 @@ Leonhard von Eck was William’s chancellor. A painted portrait in New York come
 A reproduction is sometimes quite a considerable improvement on an original for the purposes of a historian. If a family kept a portrait in a room in which practically everybody could identify the sitter, a large inscription would take up space to very little purpose. A piece of paper setting out on a journey to a city in which the chancellor had never set foot could usefully carry its own introduction.
 #The hand in the fur
 !309_2
-In Warsaw a man generally identified as the goldsmith Jörg Herz has got one hand into the opening of his gown. The fingers close over a dark edge and pull it a little out of line. Above, the much lighter fur forms an enormous collar which extends almost from ear to ear by way of the bottom of the panel. The little shield in the corner is one of the few things which can hold its own against it.
+The Warsaw sitter, traditionally identified as the goldsmith Jörg Herz, pulls the edge of his gown out of line with one hand. Above it a sweep of pale fur travels from ear to ear by way of the bottom of the panel. Only the little shield in the corner can compete.
 ^309_2
 ~309_2/287_3
 Compare Mor’s Sir Thomas Gresham. The next time somebody draws a distinction between a portrait of a face and a portrait of a man’s possessions, try taking away the lower third of each picture. We lose a good deal of information about a man’s wardrobe. We also lose practically all our information about how tightly he grips something.
@@ -114,12 +114,12 @@ The greater length which Barthel allowed his sitters was one of the innovations 
 #The last journey
 In 1530 William IV had another use for the painter. The Legend of the True Cross belonged to a series of large historical and legendary subjects for the Munich residence. Figueiredo was tackling the history of the same piece of wood in a Portuguese monastery at about this time. In Bavaria it could take its place in the company of battles.
 ^q2_1
-Ten years later the duke paid for Barthel to go to Italy to study. He died on the journey in 1540. A painter whose age we can calculate with unusual confidence at twenty-nine had only another nine years in which to spend the considerable advantages of ducal patronage.
+Ten years later the duke paid for Barthel to study in Italy. He died on the journey in 1540, nine years after Neufahrer recorded his age on the medal.
 @310
 #A wedding present with a falling driver
-In 1535 Lienhard Hirsvogel married Sabine Welser of Augsburg. His present to his bride was a hall. It stood on the north side of a house in Nuremberg and measured sixteen metres by six and a little more. There was carved panelling, a way out towards the garden and, on looking up, the spectacle of a young man losing control of the vehicle in which the sun was supposed to travel across the sky.
+The wedding took place in 1535. On the north side of a Nuremberg house the new hall ran sixteen metres long and just over six wide. It had carved panelling and a way out to the garden. Above it all, Phaethon was falling out of the sky.
 ^b4_1
-Georg Pencz had been at work on the Fall of Phaethon in 1534. Ten years earlier it would have taken some foresight to predict that he would be decorating the houses of the most prosperous families in the city. Nine years earlier it would have taken a very considerable degree of optimism to suppose that he would be allowed to live there.
+Pencz was already at work on the ceiling in 1534. Nine years earlier he’d had good reason to wonder whether the city would even let him live there.
 #Permission to come home
 Pencz appears in the Nuremberg records in 1523. An acquaintance with the work of Dürer is easy to establish. The Städel considers it likely that he was a pupil. In January 1525 he and the two Behams were expelled in the course of an investigation into their beliefs. For Pencz there is a council decision of 16 November allowing him to return.
 ^q3_0
@@ -128,9 +128,9 @@ By 1532 he had the appointment of city painter. There is a particularly interest
 Consider the attraction of the ceiling as a piece of evidence. Giulio Romano at Mantua had a very good line in accidents involving the gods and considerable falls from a height. A painter who could bring off a similar piece of business in a room in Nuremberg is an excellent candidate for a visit to Mantua. We have to leave room for the possibility that the principal traveller was a drawing.
 #A better conducted procession
 !310_1
-In Washington the passenger is sitting very comfortably holding a standard. There is a sphinx for company and a pair of unicorns to draw the car. The woman bending forward to get a good grip on the rail is in a slightly less comfortable position. If the wheel comes much closer she is going to have to do something about the material trailing on the ground behind her.
+On the Washington sheet a woman sits comfortably holding a standard, with a sphinx for company. Her companion bends forward to grip the rail. If the wheel comes any closer she’ll have to do something about that trailing skirt.
 ^310_1
-In the Triumph of Chastity, one of six engravings after Petrarch’s Triumphs, practically everything seems designed to keep the wheels going round. A row of palm branches at the left inclines towards the right. The pointed ends of the horns carry the movement forward another couple of inches. And then we run into a perfectly circular building up a flight of steps.
+The Triumph of Chastity belongs to a set of six engravings after Petrarch. Palm branches incline to the right and the unicorns’ horns carry the movement forward. Then a flight of steps and a round building bring everyone up short.
 The Metropolitan Museum identifies the temple as that of Vesta and the women walking behind as Vestal Virgins. A visitor wishing to see the whole of the procession arrive at the temple would have to allow a good deal of time for the manoeuvre. There is barely room for the unicorns to turn.
 ^m2_2
 ~310_1/302_1
@@ -141,9 +141,9 @@ An earlier group marked IB presents an awkward choice. Accept the association of
 ^q3_0
 #A room of his own
 !310_2
-In Florence a young man has sat down in the corner of a room in 1544. The corner is remarkably important. On one side of his head the wall catches a warm yellow light. On the other the panelling is so dark that it takes a moment to pick up the moulding. A neatly folded piece of paper projects into the light beside his ear.
+In the portrait now in Florence, dated 1544, a young man sits in a corner. Warm yellow light falls on one wall. The panelling on the other is so dark it takes a moment to see the moulding. A folded piece of paper projects into the light beside his ear.
 ^310_2
-Now follow the line of buttons down the front of the doublet. It describes a gentle curve almost to the belt. At that point the movement takes a sharp turn along a dark diagonal towards the hand hanging down over the red fabric. Just beyond the elbow on that side is another piece of correspondence. The two small patches of white have quietly established the distance between the sitter’s head and his waist.
+The line of buttons curves gently down to the belt. A dark diagonal then takes us towards the hand resting on red cloth. Beyond the elbow a second letter marks the distance we’ve travelled from the first.
 ~310_2/268_1
 Bronzino’s young man has brought his reading to the front of the picture. It would be possible to reach across and turn a page for him. To get hold of either of the letters in Florence we should have to reach past the sitter. The painter has made us uncomfortably aware of the difference between admiring somebody’s books and interfering with his post.
 #What the city paid
@@ -154,31 +154,31 @@ A family sale allows the especially tantalising possibility that a chair or a co
 #A journey towards Königsberg
 On 12 September 1550 Pencz secured an appointment as painter to Duke Albrecht of Prussia. He died before he could make much of the opportunity. Even the town in which he died on the way to Königsberg is uncertain. The Städel gives Leipzig. The Nuremberg account preserves a competing claim for Breslau.
 ^q3_1
-It would be difficult to devise a neater warning about the journeys we have been tempted to arrange for him earlier in his career. Here we have a date, an employer, a proposed destination and a very good reason for travelling. We still cannot be entirely certain where he got to.
+For the journey towards Königsberg we have a date, an employer and a destination. Even here we lose track of Pencz on the road. The evidence for his earlier travels is thinner still.
 @311
 #The best seat in the house
 !311_1
-The man who cuts pictures into wood has got the window. It is a large one, with panes set diagonally in their leads, and he has drawn his bench right up to it. His bed is immediately behind him. From the relative positions of the pillow and the stool it looks as though he could get from one to the other without troubling to put on his shoes.
-Over the bed is a shelf with an impressive quantity of drinking equipment. The curtain is looped up out of the way. A large pair of shears hangs within reach. We could make a fairly bold attempt at furnishing the room from this picture. We are going to have considerably more difficulty establishing what is on the bit of wood in front of him.
+The window takes up most of one wall. Immediately behind the man on the stool is a pillow. He appears to have arranged things so that he can get from bed to work without troubling to put on his shoes.
+There’s an impressive collection of drinking vessels on the shelf. A curtain hangs behind the pillow. We could make a good stab at furnishing the room. What the man is cutting on the small block in his hand is harder to see.
 ^311_1
 The illustration is just under eight centimetres high. It comes from a book published in Frankfurt in 1568 in which people in a great range of occupations get a short opportunity to explain themselves to the reader. The woodcuts are by Jost Amman. The verses for the German reader were supplied by Hans Sachs of Nuremberg. In a particularly nice example of the opportunities available in that city, the poet was himself a shoemaker.
 ^q4_4
 #What he took away
-Follow the line of the man’s nose. At this scale a single slip of the hand would have done considerable damage to his appearance. A reader accustomed to drawing with a pen might suppose that the dangerous moment for the cutter came when he ran his knife down the middle of the line. That would have been an absolutely disastrous place to put it.
-In a woodcut the top of the nose has to stay at the surface of the block. The cutter takes away a little wood on the side of the line towards the cheek and a little more in front of the face. What remains standing between the two excavations takes the ink. Now count the little white diamonds in the window. Every one of them represents a separate occasion on which the man at the bench could have knocked out a piece of the glazing.
+Follow the line of the man’s nose. At this scale a single slip of the hand could have ruined his appearance. A reader accustomed to drawing with a pen might suppose that the dangerous moment for the cutter came when he ran his knife down the middle of the line. One confident stroke there and the nose would be gone.
+The top of the nose has to stay at the surface. Take a sliver of wood off towards the cheek and another in front of the face. The ridge between them will take the ink. Up in the window each pane gave the cutter another chance to knock out a bit of the glazing.
 Now imagine shifting the bench round until the man has his back to the window. Quite apart from putting his work in the shadow of his head he would lose a considerable advantage. A ridge of wood barely visible when seen from directly above will cast a little shadow. The window has a job to do in the picture which is quite independent of the agreeable pattern it makes on the page.
 #Who cut the cutter?
-Look down at the bottom right. There is a minute group of letters which can be read as IA. The entry for the picture in the Sandrart research catalogue proposes a distinction worth pursuing. Given the extraordinary number of illustrations issued under Amman’s name he probably supplied drawings to specialist cutters for a considerable proportion of them. The catalogue takes the initials here as an indication that this was one of the blocks he cut himself.
+At the bottom right the letters read IA. Given the number of pictures issued under Amman’s name he probably passed many of his drawings to specialist cutters. The Sandrart research catalogue reads these initials as a clue that he cut this particular block himself.
 ^311_1
-It would be a particularly happy discovery if the man who drew this illustration had actually got up from his own bench to inspect the posture of a colleague doing precisely the same job. The letters have rather less to say about the identity of the sitter. Even if we accept the argument about the cutting there is a considerable distance to travel before we can start identifying the furniture as Amman’s.
+It’s tempting to imagine Amman looking up from his own block to study a colleague at the next bench. The letters tell us little about the man on the stool, though. We’re a long way from being able to call that bed Amman’s.
 #A journey from Zurich
-Jost was born in Zurich in 1539, the son of a scholar. By 1561 he was in Nuremberg. Precisely where he got his instruction remains uncertain. One of the more interesting candidates for an employer is Virgil Solis, a man whose death in the following year left a considerable quantity of work to be done for the Frankfurt publisher Sigmund Feyerabend.
+Jost was born in Zurich in 1539, the son of a scholar. By 1561 he was in Nuremberg. Precisely where he got his instruction remains uncertain. One of the more interesting candidates for an employer is Virgil Solis, a man whose death in the following year left much work still to do for the Frankfurt publisher Sigmund Feyerabend.
 ^q4_1
 Solis had begun illustrations for a Bible published in 1564. The National Gallery of Art in Washington raises the possibility that the young Amman might have been employed cutting designs supplied by the older man. The subsequent connection with Feyerabend is much better established. Over the years the publisher obtained so much work from the artist that the Washington account comes close to putting him on the permanent staff.
 An attractive consequence of the geography of this business is that a reader in Frankfurt could acquire a book in which a poet and an illustrator in Nuremberg explained how the printer had made it.
 #Four men and a press
 !311_2
-The letter cases have taken the best of the daylight this time. Two men at the back are picking out letters, with the writing they are to reproduce held up in front of them. A compositor can assemble a line in a little stick held in one hand. In the foreground there is an excellent demonstration of how much more room it takes to print the result.
+This time the compositors have the window. At the back of the room two men pick out letters, with the copy propped in front of them. A line of type will fit into a composing stick held in one hand. Printing it takes most of the rest of the room.
 ^311_2
 Start on the right with the two rounded pads used to put the ink on the type. Come across to the man on the left taking a sheet off the points which keep it in position. A fresh sheet will go in its place. The hinged equipment in front of him allows the paper to be secured and then folded down on the inked surface. The whole thing can travel under the press. To get the necessary pressure somebody has to have room to pull the bar across.
 ~311_1/311_2
@@ -186,21 +186,21 @@ Compare the amount of space left empty under the cutter’s bench with the space
 A block cut to the right height could be locked up alongside the type. The illustration and the verse could therefore be printed together. For a publisher contemplating a book with 114 separate pictures, the opportunity to get the two jobs done in one pull was a very substantial attraction.
 ^311_2
 ~311_2/272_1
-Vasari found room on his title page for a considerable amount of information about the people responsible for a book. Amman gives us the men who picked the individual letters out of their boxes. One could read a great many title pages without ever coming across the name of a single one of them.
+Vasari’s title page tells us a good deal about the people who made his book. Amman gives us the men who picked the individual letters out of their boxes. One could read a great many title pages without ever coming across the name of a single one of them.
 #A suit of ink pads
 Twenty years later Amman devised a pack of playing cards. A copy of the book offered for sale at Christie’s retained all fifty-two illustrations, with colour and gold applied to the woodcuts. There were verses in Latin above the pictures and in German below them. Among the entertainments on offer was a fox teaching geese to read.
 ^cards
 The choice of suits must have given particular satisfaction to the people who produced the book. There were drinking vessels, there were handsomely bound books and there were the pads with which the young man in the print shop has been inking his type. One of the subjects on the cards was a working press.
-In the earlier book the ink pads occupy a minute part of a single page. They have to compete for attention with a large piece of machinery and four very busy men. In the later one a player who failed to recognise them at a glance stood a fair chance of losing money.
+In the earlier book the ink pads compete for attention with four busy men and a printing press. Twenty years later a player who failed to recognise them at a glance stood a fair chance of losing money.
 @312
 #A woman at a window
 !312_1
-In the left half of this little picture a young man has died by suicide outside the house of the woman who refused him. In the right half a group of men carry his body through the town. On the upper floor of the house a woman has come to the window to see what is passing in the street.
-The story of Iphis and Anaxarete comes towards the end of the fourteenth book of Ovid’s Metamorphoses. The reproduction here comes from a Frankfurt edition of 1581. The man whose name has followed the illustration from book to book, Virgil Solis of Nuremberg, had been dead for nineteen years.
+On the left Iphis has died by suicide outside the house of Anaxarete, who had refused him. On the right men carry his body through the town. Upstairs a woman comes to the window to see what’s passing in the street.
+Ovid tells their story towards the end of Book Fourteen of the Metamorphoses. This page comes from a Frankfurt edition of 1581. By then the design from Solis’s Nuremberg workshop had already appeared in another edition.
 ^312_1
-The part of the design which makes the two appearances of the young man possible is the corner of the house. Cover the foreground with a piece of paper up to the upright at the end of the wall. A perfectly intelligible funeral procession crosses a square. Slide the paper back towards the left. We are taken back in time by exactly the distance required to get round the corner.
+Cover the left side as far as the corner of the house. A funeral procession crosses a square. Slide the paper back and we travel back in time by exactly the distance it takes to get round a corner.
 #The length of a street
-Two quite different speeds of travel have to be accommodated in these few inches. The bearers need time to get the length of the bier across the opening between the houses. The woman upstairs has only to take a step towards the window. Notice how much clear paving the cutter has allowed us between the bottom of the steps and the procession. It would be possible to follow the men some distance with the eyes before they disappeared behind another building.
+The bearers need time to get the whole length of the bier across the opening between the houses. The woman upstairs has only to take a step. The empty stretch of paving lets us watch the procession for a few more moments before another wall cuts it off.
 The Centre for Early Modern Visual Culture reproduces the episode in a Frankfurt book of 1564 with a German text by Johann Spreng. Its description picks out the mother of Iphis following the bier. In a picture of this size grief has to be conveyed by quite economical means. The difference between a woman out for a walk and a woman accompanying her dead son to burial can come down to the distance at which she follows a group of men.
 ^y6_2
 ~312_1/292_2
@@ -213,7 +213,7 @@ Solis was quite prepared to describe himself as a painter. The Getty points out 
 In 1548 he had to borrow forty-eight gulden. In 1554 he bought a house and in 1558 another. His entry in the Deutsche Biographie suggests that by the time of his death at forty-eight he had achieved a considerable degree of prosperity despite the demands of a large family. A buyer of one little engraving participated in a business which could also supply a publisher with the material for an illustrated Bible and a metalworker with the design for a drinking cup.
 #A customer with a curved surface
 !312_2
-Urania stands in a setting which becomes wonderfully difficult to explain the longer one attends to it. At the top two great ends of material curl in towards the name of the muse. Follow one of them down the side. In places a second strip appears to have been passed through a slit in the first. At the bottom the whole contrivance comes to a point with a small face inside it.
+Above Urania two great curls turn in towards her name. Halfway down the frame one strip seems to pass through a slit in another. Below her feet the whole construction tapers to a point with a face inside it. What could you make such a thing out of?
 ^b2_0
 The Rijksmuseum has an impression just under nine centimetres high. The Dutch title draws attention to the frame of rolled ornament. Urania is the first of a set of nine. The prominent numeral at the top is particularly useful in a trade in which individual sheets of a set have a habit of going their separate ways.
 ~312_2/305_1
@@ -221,12 +221,12 @@ Francisco de Holanda had the whole sky in which to put his stars. Solis has allo
 There was an excellent commercial reason to supply so much invention at the edges. The Getty lists sword scabbards, jugs, furniture and jewellery among the destinations of the designs. A craftsman looking for an elegant way of turning a strip of metal back on itself could have got his money’s worth out of the top left corner alone.
 ^y5_0
 #What did the initials buy?
-Just above the little face at the foot of the frame the engraver has found space for a V and an S. In a different illustration, of Diana at her bath, the University of Glasgow points out the same device on the side of the pool. An excellent place to leave a name. An exceptionally poor guarantee that the person named did all the work.
+Just above the little face sit a V and an S. In a picture of Diana bathing, the University of Glasgow points out the same mark at the side of the pool. It’s an excellent way to find the workshop. Which hands inside it did the work is a harder question.
 ^q5_3
 The difficulty is the enormous variation in the handling of prints which carry the mark. Glasgow and the Getty both take it as evidence that the picture came from the business. For a customer who wanted the next eight Muses this might have been precisely the information required. For a collector anxious to distinguish the drawing of the master from the work of a particularly able assistant it leaves practically the entire enquiry ahead.
 #A business after death
 Solis died in 1562, probably during an outbreak of plague. The first Ovid with the workshop’s cuts appeared in 1563. Glasgow has a later edition of 1569 put out by the same group of publishers, Georg Corvinus, Sigmund Feyerabend and the heirs of Wygand Galli. Its title page makes a considerable fuss of another writer. Johannes Posthius had provided short verses in Latin and German to accompany the pictures.
 ^q5_3
 Imagine going into a bookshop intending to buy a translation of Ovid and coming out instead with a set of pictures and four lines of verse attached to each. A reader in the latter position has an excellent reason to linger over the corner of the building in the story of Iphis. Quite a substantial part of the telling has been left to the cutter.
-The Getty records the continued use of blocks and plates from the shop well into the 1650s. By then an owner could set a page of entirely new type beside a piece of wood which had already done nearly a century’s work. We can date a book from the information its publisher has thoughtfully supplied at the front. The age of the picture halfway through it is another matter altogether.
+The Getty traces the use of blocks and plates from the shop well into the 1650s. A printer could set a page of fresh type beside a piece of wood with nearly a century’s work behind it. The date at the front of a book can be a very poor guide to the age of a picture halfway through.
 ^y5_0

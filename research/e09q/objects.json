@@ -18,7 +18,11 @@
     ],
     "path": "plates/307_1.jpg",
     "sha256": "6e5c95d884270e5dbf84af2488d2e089162d097c877cf6fdafc79ec59f6ab53d",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Three weapons, three angles. The shaft on the left cuts across a pair of legs, the middle one stands straight up and the one on the right slopes down over a shoulder. They fill the gaps between the men.",
+      "On the iron, patches of dark and light make it hard to see where a line ends. Pick one of those shafts and follow it again on the paper impression."
+    ]
   },
   "307_2": {
     "title": "Three German Soldiers Armed with Halberds · impression",
@@ -39,7 +43,11 @@
     ],
     "path": "plates/307_2.jpg",
     "sha256": "067cf105f75bfedadafd01d9e83b61d38c46818f64e462d1ee9351f3d082a08a",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "On paper the white sky opens up around the feathers. The man on the left seems to have acquired enough plumage for all three hats. Against it you can just pick out the edge of a blade.",
+      "Down by his boot a dog bends its head, nose almost level with the bottom of the print. It’s the same dog that stands at the opposite end of the iron plate."
+    ]
   },
   "307_3": {
     "title": "Five German Soldiers",
@@ -61,7 +69,11 @@
     "path": "plates/307_3.jpg",
     "sha256": "69eae65c00502f9de0f2c77c1e75487298c7af9418dc081b7326950c487323ab",
     "cc": "",
-    "attribution": "Daniel Hopfer after Erhard Schön"
+    "attribution": "Daniel Hopfer after Erhard Schön",
+    "reading": [
+      "The second soldier from the left has an instrument at his lips. Beside him a drum hangs at an angle, its rim almost brushing a neighbour’s sleeve. The space between the men is shrinking fast.",
+      "At ground level there’s a little more freedom. Stalks of plants rise in the gaps and a dog threads its way under the drum. None of the five seems to have noticed."
+    ]
   },
   "308_1": {
     "title": "Adam, Eve and Death",
@@ -82,7 +94,11 @@
     ],
     "path": "plates/308_1.jpg",
     "sha256": "2e86e7ae55693534942b43d630e1267924bfd662b48ccd9f10439124b888507c",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The tree begins with two shins. They cross above the knees and for a moment the curve of a bone looks like another turn of the snake. Higher up, a ribcage occupies the dark gap between Adam and Eve.",
+      "Both reach over their heads. There, where a branch ought to spread out between their arms, a skull has come level with their faces."
+    ]
   },
   "308_2": {
     "title": "The Prodigal Son among the pigs",
@@ -103,7 +119,11 @@
     ],
     "path": "plates/308_2.jpg",
     "sha256": "97f2447f0735db0f7987b9dfd81934028bbbf642f93ffaf2c2a6d387712a40ae",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The pigs have pushed their heads together until all we see of several of them is a row of round backs. One little pig has found a way in below the others. The man has nowhere to put himself except against a tree.",
+      "Beyond his shoulder a road leads out of the shade into open country. The way home is already there, long before he takes it."
+    ]
   },
   "309_1": {
     "title": "Dead Child with Four Skulls",
@@ -124,7 +144,11 @@
     ],
     "path": "plates/309_1.jpg",
     "sha256": "9ab484261092e7b812c6daea01a7e2bda977d559dda283c57b8eef5596a4f082",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The nearest three skulls rest side by side. Try following the seam over the rounded one on the left to the same place on the next. A slight tilt brings two dark sockets into view. The fourth skull has rolled right over.",
+      "Above them the child’s head lies back, turned away. On this tiny sheet, the face we most want to see is the hardest to make out."
+    ]
   },
   "309_2": {
     "title": "Portrait traditionally called Jörg Herz",
@@ -145,7 +169,11 @@
     ],
     "path": "plates/309_2.jpg",
     "sha256": "fed1fcff3d69689617b37e913682fd4cd58f990bd15155087ceb0778a927592f",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A black hat cuts diagonally across a green field. The brim leaves a wedge of room for a painted shield. Down below, a bright little rectangle of paper comes into view just where the frame cuts across the hands.",
+      "Those clues invite a name. The traditional identification as Jörg Herz remains uncertain. What we can see clearly is the slight tug of his fingers bringing that enormous collar together."
+    ]
   },
   "310_1": {
     "title": "The Triumph of Chastity",
@@ -166,7 +194,11 @@
     ],
     "path": "plates/310_1.jpg",
     "sha256": "63f74ad5a2686536fd77a5a94eca45b42270cd1032680236a34d2bf1c4395e45",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The tall standard leans forward over the car. Above it a banner blows back the other way, unfurling just beneath the line of writing. The two edges nearly meet.",
+      "At the far end of the procession the round temple offers an open doorway. Look at the width of the team coming towards it. There’s scarcely room for one unicorn between those columns."
+    ]
   },
   "310_2": {
     "title": "Portrait of a young man",
@@ -187,7 +219,11 @@
     ],
     "path": "plates/310_2.jpg",
     "sha256": "63d9f144fcdfcd708fdcc9c608cc3d905cac25205e0f853c85a83cea53903438",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The brightest red in the room belongs to the sleeves. One arm bends sharply at the elbow, making a triangle of light between the sitter’s body and the wall. The other drops almost straight to his knee.",
+      "High up on the left a slip of paper casts a tiny shadow across the wood. It seems so loosely attached that a movement of the raised elbow might shake it free."
+    ]
   },
   "311_1": {
     "title": "The block cutter · Der Formschneider",
@@ -209,7 +245,11 @@
     "path": "plates/311_1.jpg",
     "sha256": "0d53875866bdb6ab125d7dc86fb3b5032820c0accb2885d41d26bc1bfdc40932",
     "cc": "",
-    "attribution": "Design by Jost Amman"
+    "attribution": "Design by Jost Amman",
+    "reading": [
+      "One heel is up. The toes barely touch the floor. Above the knee a striped sleeve comes across the body and the two hands meet just under the cutter’s nose. He’s turned his whole body towards a patch of wood smaller than his palm.",
+      "The initials near his foot have been taken as evidence that Amman cut the block. They leave the identity of the man in the picture open."
+    ]
   },
   "311_2": {
     "title": "The printing shop",
@@ -231,7 +271,11 @@
     "path": "plates/311_2.jpg",
     "sha256": "03aa2e7f056d04178b0774ee1bafec34441a3d7b5ca9bf1804c7902ebcd2ba7f",
     "cc": "",
-    "attribution": "Design by Jost Amman"
+    "attribution": "Design by Jost Amman",
+    "reading": [
+      "Two piles of paper sit on the nearest bench. On the left the sheets curl at the edges. On the right the corners line up in a neat block. Between the stacks a man bends over a single sheet.",
+      "His neighbour’s busy at the other end of the press. Far behind them, where the light comes through the diamond panes, two more workers have just enough room to stand."
+    ]
   },
   "312_1": {
     "title": "Iphis and Anaxarete",
@@ -253,7 +297,11 @@
     "path": "plates/312_1.jpg",
     "sha256": "45815f03f2059d6c5f492ebecf5cb2135b797d9f9cf2ab329959c39c8a97c635",
     "cc": "",
-    "attribution": "After a design from the workshop of Virgil Solis"
+    "attribution": "After a design from the workshop of Virgil Solis",
+    "reading": [
+      "The stones in the square are large enough to count. Follow their pattern towards the narrow opening at the right and the paving gives way to a procession already halfway across the street.",
+      "There’s only one open route for the bearers. Our eyes can take a shortcut through the wall to the left, where the earlier scene of Iphis’s death has drawn a crowd."
+    ]
   },
   "312_2": {
     "title": "Urania · first of the Nine Muses",
@@ -275,6 +323,10 @@
     "path": "plates/312_2.jpg",
     "sha256": "b9e291fd99d07d5e453e1b06a7520ba346ffb9082b276a98a21c3bf5de242e64",
     "cc": "",
-    "attribution": "Virgil Solis workshop"
+    "attribution": "Virgil Solis workshop",
+    "reading": [
+      "Urania’s stars form a loose arc above her head. Higher still a pair of carved curls turn inwards so tightly that there’s barely room for the letters of her name.",
+      "Her feet give the game away. A patch of rough ground with stones and plants seems to lie behind the frame, yet her toes come right up to its edge, as though she were about to step onto the ornament."
+    ]
   }
 }
