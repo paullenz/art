@@ -903,6 +903,157 @@ Object.assign(pairReadings,{
  'guide/birth']
 })
 
+// Close looking across plates, panels, pages and garments.
+Object.assign(pairReadings,{
+  "307_1/307_2": [
+    "The dog changes sides",
+    "Find the dog on the iron. Its nose nearly touches the edge, its tail curls up behind a soldier’s knee and the next boot to come down looks horribly close. On paper it’s escaped to the other end of the picture. Unfortunately the boot has gone with it.",
+    "Follow the soldier’s outstretched hand down to the little pine cone on the ground. There’s a letter on either side.",
+    "The H reads perfectly well on either surface. The D on the plate is backwards. To give a customer a legible signature Hopfer had to write part of his name the wrong way round. Now look at the man in the middle, palm up, turning to speak. Which hand has he just held out?",
+    "a307"
+  ],
+  "307_2/307_3": [
+    "The sound of five soldiers",
+    "In the group of three there’s so much sky between the men that each hat has room to grow in several directions at once. The soldier with his back to us can stretch out a hand without touching his neighbour.",
+    "Now two more men have arrived. A drum presses up against a sleeve. The men at either end face outwards as though the pressure in the middle were enough to propel them off the paper.",
+    "Try finding the dog again. With three soldiers it had a clear run at the ground. With five it’s down in the thicket of stockings and shoes. It seems a very poor place to be when somebody starts to beat that drum.",
+    "a307"
+  ],
+  "311_1/311_2": [
+    "Who gets the window?",
+    "The press occupies the darkest corner of the room. Right at the back two men have secured the window. In the other picture a man has a similar window all to himself.",
+    "The men at the back of the printing shop have to tell one tiny piece of type from another. The solitary worker has to leave a strip of wood fine enough to print the edge of a nose. A few feet further from the window and either job would be harder.",
+    "Follow the dark lines that hold the little panes in place. Every white space between them represents a separate cut in the wood. The man who got the window has had to pay for it in labour.",
+    "a311"
+  ],
+  "314_2/314_3": [
+    "Sandals and bare feet",
+    "The two arches seem close enough to join. At either side a little blue capital juts into the gold. Along the ground a dark green strip gives each saint just enough room to stand.",
+    "John’s mantle comes down in great scoops of cloth. You can lose the course of an arm altogether in those folds. Beside him Francis has a friar’s habit with a length of cord to hold it in place.",
+    "Down at their feet a few strokes are enough to finish dressing one man and identify the other. John has straps over his toes and round his ankles. Francis has a dark wound on each bare foot. The two men once belonged to the same altarpiece. How close they stood is another question.",
+    "a314"
+  ],
+  "315_1/315_2": [
+    "A throne or a cross?",
+    "Imagine standing in the middle of the nave in each church. At Santa Maria Maggiore two people share the best seat in the building. At Saint John Lateran the figures have drawn apart to make room for a cross.",
+    "At first the cross looks surprisingly slight. Look up from it and a great face appears in the dark blue of the sky. Look down and the deer are coming in to drink. Almost the entire height of the mosaic lies between them.",
+    "The Lateran apse was remade in the nineteenth century. These photographs are most useful at a distance. We can compare the placing of the figures across the curve of each church long after we’ve lost track of which pieces of glass Torriti’s team put there.",
+    "a315"
+  ],
+  "318_1/318_2": [
+    "When a skeleton starts talking",
+    "Six people have stopped to talk. On the left, three riders and their horses bunch up together. On the right, the three dead men stand well apart, each with a little blue space around the head.",
+    "Enlarge the blue page. A hand lifts towards a shoulder. A jaw drops open. The neat row of bodies has become a group of people who seem to be in the middle of saying something.",
+    "It’s worth going back to the riders at this point. In the margins birds come and go among the leaves. The men on horseback, for all the speed available to them, have come to a complete stop.",
+    "a318"
+  ],
+  "319_2/314_3": [
+    "Two ways to carry a message",
+    "Daniel holds one end of a strip of writing. The words travel across his red cloak, turning only a little as they go. His other hand seems to have caught the rhythm of the sentence.",
+    "John has something written down too. At least that’s what we infer from the roll he holds to his chest. We can see rather more of the cloth wrapped round his arm than we can of the thing he’s carrying.",
+    "Look at the space above their heads. A pointed roof bears down on Daniel. John has a whole arch to himself. The man with less room has found space for two lines of writing.",
+    "a319"
+  ],
+  "321_1/321_2": [
+    "A roof over a picture",
+    "The Strozzi Altarpiece has a little skyline of its own. Five peaks rise over the figures. Behind them we can see another painted gathering and, higher still, daylight coming through a real window.",
+    "At Orsanmichele a triangular gable rises over a single image. Try tracing its silhouette. The little points on the sides keep catching the light and breaking up the outline. There’s enough stone here to make a small building.",
+    "Two photographs on a screen can do a good deal to disguise a difference of scale. Look down at the rail in front of the shrine, then up through the openings around the picture. How far round it could a visitor walk before Mary disappeared from view?",
+    "a321"
+  ],
+  "324_2/315_1": [
+    "A crown at arm’s length",
+    "In Rome the blue circle is big enough to take in two people on a throne. On Gaddi’s panel the sides of the picture draw in so sharply above the couple that there’s scarcely room to raise an elbow.",
+    "See what happens to the space between the heads. In the mosaic a strip of dark blue separates the haloes. You can follow the movement of the crowning hand from well down the church.",
+    "On the panel the heads tip together under a canopy. The angels below have to look up to see what’s happening. Come close and even the tiny gap between two foreheads begins to feel generous.",
+    "a324"
+  ],
+  "326_1/326_2": [
+    "Where the weight falls",
+    "Cover the faces. In the round painting an arm hangs loose and the hand turns out towards the rim. In the taller picture the weight has slipped towards the upright wood. Look for the arms that keep the body from sliding any further.",
+    "Now uncover the faces. In the circle several heads incline towards Christ. In the narrower space John’s pale face comes so close to the dead man’s that the two cheeks almost touch.",
+    "It’s easy to see why these pictures might be kept together in a catalogue. The Louvre once gave the narrower panel to Jean Malouel and now tentatively associates it with the Limbourg brothers. How much of the likeness would any two painters have arrived at simply by trying to hold up a body?",
+    "a326"
+  ],
+  "327_1/327_2": [
+    "The man in the blue turban",
+    "In the crowd on the right a man has found a place from which to see over a bishop’s shoulder. It’s a good position for the execution. From a distance the blue cloth round his head almost disappears among the blues of the bishop’s robes.",
+    "The enlargement gives him back his face. The eyes look out so directly that for a moment it seems we might have caught him watching us. A little lower down, inside the circle of gold, the bishop’s eyes are almost shut.",
+    "Find those two pairs of eyes again in the whole scene. In the time it took us to go looking for one spectator the executioner has been holding an axe above his head.",
+    "a327"
+  ],
+  "330_2/330_1": [
+    "When the Wilton Diptych was shut",
+    "Shut the Wilton Diptych and the people go away. Depending on which side you hold uppermost, you have a shield with a helmet above it or a white hart lying in the grass. The animal wears a crown round its neck and a fine gold chain.",
+    "Open the panels and the hart has multiplied. Look at the blue clothes of the angels. Each wears a tiny version of Richard’s badge. The king kneeling opposite them has arrived among angels already wearing his emblem.",
+    "One animal large enough to fill a panel makes a splendid mark of ownership. A whole gathering of angels wearing it makes a much bigger claim for the owner.",
+    "a330"
+  ],
+  "336_1/336_2": [
+    "What the hands can hold",
+    "In the Pietà one hand drops towards the earth. The fingers bend a little just before they meet the cloth on the ground. Imagine trying to put something into that hand and keep it there.",
+    "In Christ Blessing the fingers of one hand are lifted, two of them almost straight. On the other side a globe rests so lightly in the palm that we can follow the curve of the fingers beneath it.",
+    "Gallego has given us two very different accounts of the weight of things. The woman on the ground struggles to support a single human body. On the throne Christ can hold the world in one hand.",
+    "a336"
+  ],
+  "338_1/340_2": [
+    "Where the party ends",
+    "Begin with the people sitting on the grass. In Cossa’s April the musicians have drawn up so close that a bow or a carelessly placed elbow might run into a neighbour. In Costa’s clearing two women have found room to stretch their legs.",
+    "In both pictures there’s water nearby. At the edge of April we catch part of the elaborate vehicle of Venus. The lovers and the little party making music belong to her season.",
+    "Costa lets us follow the bank a good deal further. By the ship, bodies are pitched at quite different angles from those of the people under the trees. How far do you have to move across the grass before you stop feeling like a guest?",
+    "a338"
+  ],
+  "342_1/342_2": [
+    "A change of address for a monk",
+    "Behind Mary and the child, in a narrow strip of open air beside the hanging, a tiny white habit gives away a monk. The church under construction is the Certosa di Pavia. At this distance we know his order more readily than we could ever know his face.",
+    "In the other painting a Carthusian has come so close we can see the shape of his nose. His fingers press together just below the legs of the child.",
+    "The second picture may once have hung in a cell at the Certosa. We don’t know the monk’s name. Try to imagine living with that face at eye level and seeing its owner across the church every day.",
+    "a342"
+  ],
+  "355_2/355_3": [
+    "How old is a season?",
+    "The most convincing wrinkle in Winter may be the one that runs down the neck. You can feel the effort of turning the head. Look higher and the same stretches of rough bark start to break into little shoots.",
+    "The other tree has had a very good year. There are grapes, apples, cherries and flowers enough to take us through several months. The straw is dry and the branches at the top are bare.",
+    "Give each tree back its place in an orchard for a moment. You might come across the first on a cold afternoon. For the second you’d have to keep coming back to the same tree, and on every visit remember exactly where you’d stood.",
+    "a355"
+  ],
+  "343_1/343_2": [
+    "When the priest turned round",
+    "The pot of flowers at the bottom of the back sits neatly between a standing woman and an angel. Look higher up. By the shoulders there’s room for a seat long enough to take two people with space between them.",
+    "On the front it’s the uppermost pair who run into trouble. The opening at the neck cuts between them and both heads have gone. The Met identifies the casualties of the sixteenth-century alterations as John the Baptist and John the Evangelist.",
+    "These are two views of one later English garment. The royal accounts describe a chasuble made by Mabel of Bury St Edmunds about a century earlier. They give us no comparable view of what happened to it when fashions changed.",
+    "a343"
+  ],
+  "344_2/344_1": [
+    "A signature with a face inside it",
+    "The big blue initial at the head of the right column invites us straight into the text. To find the person who copied it we have to go the other way, down past the last line and into the leaves.",
+    "In the enlargement the little strip of white has become a sentence. It bends round the nun and names her father just above her head. The word filia, daughter, explains what the name beside it is doing there.",
+    "Go back to the full page and see how little of it that word occupies. Read past it too quickly and an Albizzi daughter from Florence acquires the surname Ormani by which so many readers have known her.",
+    "a344"
+  ],
+  "332_1/337_2": [
+    "How far can a princess get?",
+    "In Martorell’s painting the lamb is still grazing. The princess stands on a patch of rock surrounded by the folds of her skirt. The horse has reared right up in front of her, separating her from the dragon.",
+    "Tura’s princess has picked up speed. An arm flies out and her clothes stream away behind her. Between the woman and the horse there’s a single, perfectly straight line.",
+    "That line was the meeting place of two organ doors in Ferrara Cathedral. While the instrument stood closed the woman could run only so far. Open the doors to play and the two halves of the chase would swing apart.",
+    "a337"
+  ],
+  "331_1/352_1": [
+    "A line across the water",
+    "The fishermen have got their nets out. Where the boats meet the surface, fine lines in the water stop against the hulls. Where Peter is going under, they carry straight on across his clothes.",
+    "In Jan Wierix’s print the lines come in from the open sea in long, curling ridges. The great whale nearest us has got almost clear of them. Only the tail still seems caught in the pattern of the waves.",
+    "There’s an anxious little interval in each picture where we can see just how far somebody has to go. For Peter it’s the last stretch to a hand on the bank. For the two men on the beach it’s the open sand between the fence and that enormous head.",
+    "a331"
+  ],
+  "347_2/348_1": [
+    "Lions, unicorns and two Paris printers",
+    "Two lions put their paws up to support a shield. At another Paris shop a pair of unicorns perform much the same service. Both devices give a bookseller plenty of room to advertise a name.",
+    "Beneath the smiling sun two Cs stand for Claude Chevallon. They take us to the years when Charlotte Guillard was married to him. In the other print Thielman Kerver’s name runs the whole width of the design. He’d been dead for seventeen years.",
+    "Look immediately below the unicorns. The name picked out in red belongs to Yolande Bonhomme, who printed the book. A returning customer could find the old shop by the unicorns and ask for the right person when they got there.",
+    "a348"
+  ]
+})
+
 const Comparisons=(()=>{
  const readings=Object.keys(pairReadings)
  const canonical=k=>k.split('/').sort().join('/')
