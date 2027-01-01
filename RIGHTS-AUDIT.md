@@ -398,3 +398,19 @@ The 47 new illustrations have source pages, credits, terms and local paths in th
 ## E09l–m · 31 December 2026
 
 The [44 illustrations](research/e09l/objects.json) have corresponding ledger entries in rights/gallery.tsv. The files comprise 38 public domain images, five CC0 files and one CC BY-SA 3.0 photograph of Danaë (282_4). The credit and licence travel with the resized image. The three details (277_5, 278_5, 279_4) refer to the dimensions of the whole work. The plate of the two parts of Heemskerck’s Luke counts as one view.
+
+### 1 January 2027 · Five illustrated artist essays
+
+The catalogue and scale comparisons still refer to the original external records. The essays now use the following independent files. The Nelli images are Sailko’s 2019 photographs. The earlier conservation photograph remains excluded. The Viseu image shows only the donor. The museum link leads to the complete work. The San Marco view includes the mount of the anonymous glass slide.
+
+Each WebP is resized and recompressed. Detail views crop the photograph on screen. The Kleiner photographs and their crops retain CC BY-SA 4.0. Each caption links to the source file and gives the applicable credit and terms.
+
+| WebP in plates/essays | Catalogue | Source and credit | Terms |
+|---|---|---|---|
+| supper.webp | 74_1 | [Sailko](https://commons.wikimedia.org/wiki/File:Plautilla_nelli%2C_ultima_cena%2C_1560_ca.%2C_da_s._caterina_al_cafaggio%2C_01.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| table.webp | 74_1 | [Sailko](https://commons.wikimedia.org/wiki/File:Plautilla_nelli%2C_ultima_cena%2C_1560_ca.%2C_da_s._caterina_al_cafaggio%2C_03.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| bishop.webp | 170_1 | [Museu Nacional Grão Vasco via Google Arts & Culture](https://commons.wikimedia.org/wiki/File:D._Miguel_da_Silva_%28pormenor_de_Cristo_em_Casa_de_Marta%2C_1535-40%2C_Gaspar_Vaz_-_MNGV%29.png) | Public domain, PD-Art |
+| library.webp | 171_1 | [KU Leuven. EuroPhot. GD018671](https://commons.wikimedia.org/wiki/File:Firenze._Convento_di_San_Marco_Bibliotheek%2C_GD018671.jpg) | Public domain, PD-anon-70-EU |
+| courtyard.webp | 171_2 | [Julian Lupyan](https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi%2C_Inner_Fa%C3%A7ade%2C_Florence%2C_Italy.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| bruni.webp | 174_1 | [Armin Kleiner](https://commons.wikimedia.org/wiki/File:Bernardo_Rossellino%2C_Monumental_tomb_for_Leonardo_Bruni%2C_1445-50%2C_Santa_Croce%2C_Florence.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| marsuppini.webp | 175_1 | [Armin Kleiner](https://commons.wikimedia.org/wiki/File:Desiderio_da_Settignano%2C_Memorial_Tomb_for_Carlo_Marsuppini%2C_1453-55%2C_Santa_Croce%2C_Florence.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
