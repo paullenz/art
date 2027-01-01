@@ -1674,9 +1674,9 @@ const [A,W,T]=[
    "title": "Gothic Europe",
    "im": "0_9",
    "link": "https://smarthistory.org/gothic-architecture-an-introduction",
-   "p": "How do you light a wall with a story? In a Gothic church, you can build much of the wall out of coloured glass.",
+   "p": "In a Gothic church the wall that tells the story can also let in the light.",
    "q": "Pointed arches, ribbed vaults and external supports helped builders open large areas of masonry to windows. A viewer might recognise a saint by colour or attribute long before the small episodes in the glass became legible. In Italy, broad areas of painted wall offered a very different experience of the same stories.",
-   "r": "Start with this later panel. Mentally set its pointed top into an arch. At what distance do you lose the faces but retain the pattern of blue, gold and red?"
+   "r": "Imagine the pointed top of this later panel set into an arch. At what distance do you lose the faces but retain the pattern of blue, gold and red?"
   },
   {
    "id": "t1",
@@ -1687,7 +1687,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/period-culture-style/medieval/gothic/late-gothic/",
    "p": "A painting in candlelight changes when you move. The gold can flare while the blue beside it remains almost still.",
    "q": "A panel maker prepared wood with glue and a white ground called gesso. On areas intended for gilding, a fine clay called bole could take the thin gold leaf. Burnishing polished it. Punches turned halos into fields of tiny changing reflections. Pigment bound in egg yolk dried quickly, rewarding small strokes laid close together.",
-   "r": "Zoom into the folds around Mary’s knees. Which highlights suggest a light in the scene, and which depend on the light in your room?"
+   "r": "The folds around Mary’s knees catch the light. Which highlights suggest a light in the scene, and which depend on the light in your room?"
   },
   {
    "id": "t2",
@@ -1698,7 +1698,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/period-culture-style/medieval/gothic/late-gothic/",
    "p": "A familiar image could carry authority precisely because it resembled another image made hundreds of miles away.",
    "q": "Trade, diplomacy, pilgrimage and conquest moved icons around the Mediterranean. In one influential arrangement the Virgin indicates the child with her hand. A painter could preserve that legible gesture while changing the intimacy of the two faces or the weight of the child.",
-   "r": "Find Mary’s supporting hand in the Madonna and Child. Compare the child’s answering gesture. What is public about this exchange and what feels private?"
+   "r": "Mary supports the child with one hand. Is his answering gesture meant for her or for us?"
   },
   {
    "id": "t3",
@@ -1708,7 +1708,7 @@ const [A,W,T]=[
    "im": "1_6",
    "link": "https://smarthistory.org/period-culture-style/medieval/gothic/late-gothic/",
    "p": "A city devoted to the Virgin kept finding new ways to picture its protector.",
-   "q": "Duccio’s cathedral altarpiece and Simone’s painting for the council palace put a heavenly court into different civic settings. Carved frames, textiles and gilding made these expensive objects part of a wider culture of ceremony. Pietro and Ambrogio Lorenzetti also used buildings to organise elaborate experiments with space.",
+   "q": "In Siena you could meet the heavenly court twice, in Duccio’s altarpiece in the cathedral and under Simone’s canopy in the council palace. Gilding and costly cloth belonged to the ceremonies of the city too. In the hands of Pietro and Ambrogio Lorenzetti even the buildings begin to tell us where we stand in relation to the figures.",
    "r": "Compare the throne here with Simone’s canopy. Which arrangement makes it easier to imagine the court getting up and moving?"
   },
   {
@@ -1718,7 +1718,7 @@ const [A,W,T]=[
    "title": "Painting into wet plaster",
    "im": "2_7",
    "link": "https://smarthistory.org/technique/fresco/",
-   "p": "The plaster sets the working day. Every patch of wall presents the painter with a deadline.",
+   "p": "How much of a wall can you paint before the plaster sets?",
    "q": "The team spreads a final coat of fresh plaster over just the area they hope to finish. Pigment applied in water becomes fixed as lime reacts with carbon dioxide. A day’s patch is a giornata. Work added to dry plaster with a binder can weather very differently. A damaged wall may preserve the underpainting better than the final colour.",
    "r": "Choose an outline where you would conceal a join. Would you risk starting a face just before the plaster dried?"
   },
@@ -1730,7 +1730,7 @@ const [A,W,T]=[
    "im": "2_10",
    "link": "https://smarthistory.org/giotto-arena-scrovegni-chapel-part-3-of-4/",
    "p": "What would it take for a painted figure to occupy a seat convincingly?",
-   "q": "This retrospective label groups experiments in weight, gesture and spatial setting before the fifteenth century. It has a drawback. Describing Giotto as the beginning of something can make it hard to see the medieval traditions he wanted to keep. Gold and differences of scale still tell us who matters.",
+   "q": "Art historians coined the term Proto-Renaissance for changes in the way painters suggested weight, movement and depth before the fifteenth century. Calling Giotto a forerunner can make it harder to see how much of the medieval tradition he chose to keep. Gold and differences of scale still tell us who matters.",
    "r": "Look through the openings in the throne. Compare the space available to the kneeling angels with the space Mary would need if she stood up."
   },
   {
@@ -1740,8 +1740,8 @@ const [A,W,T]=[
    "title": "Who paid for a painted city?",
    "im": "4_10",
    "link": "https://smarthistory.org/artist/ambrogio-lorenzetti/",
-   "p": "The audience for one of Europe’s most ambitious political paintings consisted, in the first instance, of nine men.",
-   "q": "Siena’s governing Nine held office for short terms. Ambrogio’s painted argument stayed in the room as successive groups came and went. Justice is easy to praise in the abstract. The test offered on the adjoining wall is whether people can travel, build and trade in safety.",
+   "p": "One of Europe’s most ambitious political paintings had an initial audience of nine men.",
+   "q": "Siena’s governing Nine held office for short terms. Ambrogio’s paintings stayed in the room as one group succeeded another. From the figure of Justice the Nine could turn to the adjoining wall to see what their government might mean for someone building a house or taking goods to market.",
    "r": "Pick a person in the street. What would have to be true of the government for that person to earn a living?"
   },
   {
@@ -1753,7 +1753,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/the-black-death/",
    "p": "This comfortable bedroom was painted six years before plague devastated Siena. What can a date tell us about the meaning of a picture?",
    "q": "Both Lorenzetti brothers disappear from the surviving record around the epidemic. The loss of people, patrons and workshop knowledge was immense. Attempts to explain every subsequent change of style as a reaction to plague have proved contentious. Solemn religious images were in demand well before 1348.",
-   "r": "Compare the household here with the setting in Simone’s Annunciation. Be wary of reading knowledge of an approaching catastrophe into either work."
+   "r": "Compare the household here with the setting in Simone’s Annunciation. What could either painter have known of what was coming?"
   },
   {
    "id": "t8",
@@ -1764,7 +1764,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/period-culture-style/medieval/gothic/",
    "p": "A fashion could cross a border in a book small enough to carry under an arm.",
    "q": "Illuminated manuscripts, portable altarpieces and artists in court service connected Paris, Prague, Burgundy and northern Italy. Around 1400 a taste for elongated bodies and sumptuous dress coexisted with close observation of plants and animals. Simone’s earlier career between Siena and Avignon helps explain how such connections formed.",
-   "r": "Look at this earlier canopy as a piece of travelling furniture. What would a goldsmith, a weaver and a painter each need to know to make it convincing?"
+   "r": "Think of this earlier canopy as a piece of travelling furniture. How would a weaver go about making the pattern that the painter has given it?"
   },
   {
    "id": "t9",
@@ -1775,7 +1775,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/lorenzo-ghiberti-gates-of-paradise-east-doors-of-the-florence-baptistery/",
    "p": "Two young Florentines had to fit an attempted killing, a rescue, two servants, a ram and a donkey into the same awkward frame.",
    "q": "The cloth merchants’ guild wanted bronze doors for Florence’s Baptistery. The trial subject was Abraham’s sacrifice of Isaac. Ghiberti and Brunelleschi left rival versions of the relief. Their accounts of the decision, transmitted through different voices, do not agree in every detail. Ghiberti obtained the commission.",
-   "r": "In Brunelleschi’s entry find the point where the angel actually touches Abraham. How many seconds remain before the knife reaches Isaac?"
+   "r": "Where does Brunelleschi’s angel catch Abraham? How much farther could the knife travel?"
   },
   {
    "id": "t10",
@@ -1786,7 +1786,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/donatello-david/",
    "p": "Antiquity could be studied in the street. A Roman sarcophagus offered a workshop full of poses.",
    "q": "Florentine sculptors had to make figures convincing from pavement level. Painters faced comparable questions about where the spectator stood. Roman models, optical experiments and rivalry for public commissions fed one another. Different workshops borrowed selectively.",
-   "r": "Look at David’s weight-bearing leg and the hip above it. Now compare the relaxed leg. Try the pose yourself."
+   "r": "Try standing like David. What happens to the hip above the leg carrying your weight?"
   },
   {
    "id": "t11",
@@ -1807,7 +1807,7 @@ const [A,W,T]=[
    "im": "8_5",
    "link": "https://smarthistory.org/lorenzo-ghiberti-gates-of-paradise-east-doors-of-the-florence-baptistery/",
    "p": "A few millimetres of bronze can accommodate a journey up a mountain.",
-   "q": "A mould built around wax retains a cavity when the wax is removed by heating. Molten metal fills that space. After cooling, the casting still needs painstaking finishing with tools. Ghiberti’s workshop could vary the projection of figures and the texture of their surfaces independently.",
+   "q": "Heat melts the wax out of a mould, leaving a hollow for the molten metal. Once the bronze has cooled, much of the work of finishing the surface by hand still lies ahead. Ghiberti’s workshop could vary the projection of figures and the texture of their surfaces independently.",
    "r": "Compare the shadows cast by figures nearest you with the faint marks in the distance. Where does sculpture become drawing?"
   },
   {
@@ -1828,8 +1828,8 @@ const [A,W,T]=[
    "title": "Oil, light and reflection",
    "im": "12_1",
    "link": "https://smarthistory.org/artist/jan-van-eyck/",
-   "p": "Jan van Eyck did not invent oil painting. He made it exceptionally hard to ignore.",
-   "q": "Drying oils give a painter time to blend transitions. Thin translucent layers can deepen a colour over a lighter base. Tiny touches of opaque paint can then return a sharp reflection to the surface. The balance of both matters more than a count of glazes.",
+   "p": "Long before Jan van Eyck, painters knew how to use oils. What does it take to make paint shine like polished brass?",
+   "q": "Drying oils give a painter time to blend transitions. Thin translucent layers can deepen a colour over a lighter base. A touch of opaque paint on top can put a window’s reflection back into the room.",
    "r": "Compare the broad soft light on fur with the abrupt white marks on brass. How much of the window can you reconstruct from its reflections?"
   },
   {
@@ -1841,7 +1841,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/masaccio-holy-trinity/",
    "p": "The same man appears three times in the same landscape. Where should you start?",
    "q": "In continuous narrative, a repeated costume or face carries us between episodes. In the Tribute Money the demand comes in the middle, the miraculous recovery of a coin at the left and the payment at the right. The arrangement was already centuries old when Masaccio used it.",
-   "r": "Hide the supporting hands in the central group. Can you still work out where to look next?"
+   "r": "Hide the gestures in the central group. Can you still work out where to look next?"
   },
   {
    "id": "t16",
@@ -1851,8 +1851,8 @@ const [A,W,T]=[
    "im": "16_7",
    "link": "https://smarthistory.org/technique/engraving/",
    "p": "One carved block could supply many homes with the same saint. It could also supply a distant workshop with a new pose.",
-   "q": "In a woodcut, raised surfaces take ink. In an engraving, incised grooves hold it after the surface is wiped. Damp paper under pressure picks up the lines in reverse. The trade in impressions loosened the connection between knowing an image and visiting the place where it was made.",
-   "r": "In this later engraving associated with Mantegna, look for patches of shadow. How many different greys can parallel strokes suggest?"
+   "q": "In a woodcut, raised surfaces take ink. In an engraving, incised grooves hold it after the surface is wiped. Damp paper under pressure picks up the lines in reverse. A buyer could take home an image made hundreds of miles away.",
+   "r": "How many shades of grey can you find among the parallel strokes in this later engraving associated with Mantegna?"
   },
   {
    "id": "t17",
@@ -1863,7 +1863,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/andrea-mantegna-dead-christ/",
    "p": "A body pointing towards you takes up surprisingly little space from top to bottom.",
    "q": "The apparent shortening of a form depends on its angle to the viewer. Artists can depart from strict projection to keep an important feature visible. Mantegna puts us at the foot of a slab and still manages to show us a face.",
-   "r": "Hold out a pencil sideways. Swing one end towards your eye. What would happen to the proportions of a body if the same change were applied without adjustment?"
+   "r": "Hold a pencil sideways at arm’s length and slowly turn one end towards you. How short does it look by the time you can see the end face on?"
   },
   {
    "id": "t18",
@@ -1873,7 +1873,7 @@ const [A,W,T]=[
    "im": "18_8",
    "link": "https://smarthistory.org/bellini-st-francis-in-the-desert-st-francis-in-ecstasy/",
    "p": "What colour is a shadow when the whole sky is a source of light?",
-   "q": "Oil painting gave Venetian workshops additional ways to soften the boundary between a figure and the air around it. In Bellini, distant buildings lose contrast while nearby stones retain a startling precision. This is a way of measuring distance without drawing a tiled floor.",
+   "q": "In Bellini’s landscapes we can pick out the edges of stones at our feet while buildings in the distance almost dissolve into the sky. Working in oils gave Venetian painters time to soften those boundaries. We can judge the distance to the town without a single paving stone to guide us.",
    "r": "Find the most distant patch of blue. Cover it, then uncover it. How much deeper does the valley become?"
   },
   {
@@ -1884,8 +1884,8 @@ const [A,W,T]=[
    "im": "17_12",
    "link": "https://smarthistory.org/sandro-botticelli-the-birth-of-venus/",
    "p": "An orange grove holds nine figures and remarkably little agreement about what they are doing together.",
-   "q": "Botticelli’s Primavera was recorded in a Medici household. Classical poets offer clues to individual episodes, particularly the transformation of Chloris into Flora. The occasion for the painting and the meaning of the whole are still debated. A plausible reading of one detail cannot settle the programme.",
-   "r": "Start with the blue figure at the right and look for flowers between figures. Then trace the gestures of the three dancers. Where does the direction of movement change?"
+   "q": "Botticelli’s Primavera was recorded in a Medici household. Classical poets offer clues to individual episodes, particularly the transformation of Chloris into Flora. The occasion for the painting and the meaning of the whole are still debated.",
+   "r": "From the blue figure on the right, follow the trail of flowers. Then follow the linked hands of the dancers. Where does the direction of movement change?"
   },
   {
    "id": "t20",
@@ -1895,7 +1895,7 @@ const [A,W,T]=[
    "im": "22_10",
    "link": "https://smarthistory.org/line/",
    "p": "Where exactly does the cheek stop and the shadow begin?",
-   "q": "The Italian word suggests smoke. Very gradual transitions in tone let an edge appear and disappear as the eye moves. In Leonardo’s hands this is particularly effective around a mouth or an eyelid, where a hard line might fix an expression too firmly.",
+   "q": "Sfumato takes its name from the Italian for smoke. In Leonardo’s faces the shading can be so gradual that the edge of a mouth or an eyelid is hard to pin down. A firmer outline might settle the expression.",
    "r": "Compare a cheek with the nearest sharply cut rock. Which edge could you trace confidently on transparent paper?"
   },
   {
@@ -1907,7 +1907,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/line/",
    "p": "A dining room in Milan appears to continue through its end wall.",
    "q": "The Dominican community at Santa Maria delle Grazie ate facing a painted meal. Receding lines draw attention to Christ. Around him the disciples react to the news that one of them will betray him. Leonardo’s work on a dry prepared wall began to deteriorate early.",
-   "r": "Start at either end and read the hands towards the centre. Which gestures ask a question and which seem to deny an accusation?"
+   "r": "Read along the table from either end, following the hands. Which gestures ask a question and which seem to deny an accusation?"
   },
   {
    "id": "t22",
@@ -1916,8 +1916,8 @@ const [A,W,T]=[
    "title": "At the edge of the garden",
    "im": "21_3",
    "link": "https://smarthistory.org/bosch-the-garden-of-earthly-delights",
-   "p": "What if a folding picture in a palace looked like an altarpiece but offered no straightforward model of behaviour?",
-   "q": "The Garden of Earthly Delights brings us to a deliberately uncertain boundary. A courtly viewer could examine the same painted bodies as a warning, a riddle or a source of pleasure. The open wings force the viewer to hold paradise and punishment in mind together.",
+   "p": "What would you expect to find inside a palace picture that opens like an altarpiece?",
+   "q": "Open the wings of The Garden of Earthly Delights and paradise and punishment come into view together. A courtier looking at the naked bodies in between might have found a warning, a riddle or a source of pleasure.",
    "r": "Pick one ordinary object in the right wing. Return to the centre and find something that might have become its instrument of punishment."
   }
  ]
