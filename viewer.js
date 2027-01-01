@@ -99,14 +99,20 @@ const PictureViewer=(()=>{
       change(p,p.z*Math.exp(-limit(e.deltaY*(e.deltaMode?16:1),160)*.0025),pt.x,pt.y)
     },{passive:false})
   }
+  // Zoom labels can change the available space. Apply the new fit after layout.
+  let resizeFrame
   const resize=new ResizeObserver(()=>{
+    cancelAnimationFrame(resizeFrame)
+    resizeFrame=requestAnimationFrame(refit)
+  })
+  function refit(){
     for(const p of panes){
       const w=p.width,h=p.height,x=p.x,y=p.y
       render(p)
       if(w&&h){p.x=x*p.width/w;p.y=y*p.height/h;render(p)}
     }
-  })
-  function makePane({src,title,alt,thumb,source,box},i){
+  }
+  function makePane({src,title,alt,thumb,source,box,startDetail},i){
     const frame=document.createElement('div')
     frame.className='viewPane'
     frame.innerHTML='<div class="viewArea" tabindex="0" role="group"><img draggable="false" alt=""></div><div class="viewLabel"><span></span><output></output></div>'
@@ -116,7 +122,11 @@ const PictureViewer=(()=>{
     frame.querySelector('span').textContent=title
     area.setAttribute('aria-label',title||'Picture '+(i+1))
     img.alt=alt||title
-    img.onload=()=>{render(p);if(p===active)detail.disabled=false}
+    img.onload=()=>{
+      render(p)
+      if(startDetail)focusBox(p)
+      if(p===active)detail.disabled=false
+    }
     img.onerror=()=>{
       if(thumb&&img.getAttribute('src')!==thumb){img.src=thumb;return}
       area.textContent='Picture unavailable. '
@@ -134,19 +144,20 @@ const PictureViewer=(()=>{
     stage.replaceChildren()
     detail.hidden=!items[0].box
     detail.disabled=true
-    linked=items.length===2
-    together.hidden=!linked
+    const pair=items.length===2
+    linked=pair&&!items[0].startDetail
+    together.hidden=!pair
     together.setAttribute('aria-pressed',String(linked))
-    stage.classList.toggle('two',linked)
+    stage.classList.toggle('two',pair)
     hint.textContent=linked?'Drag each picture separately. Turn off Zoom both to magnify just one.':'Double-tap or double-click to zoom. Drag to move.'
+    if(pair&&!linked)hint.textContent='Drag each picture separately. Fit shows both works in full.'
     panes=items.map(makePane)
     select(panes[0])
     if(!dialog.open){dialog.showModal();close.focus({preventScroll:true})}
     fit()
   }
   // A detail in the essay opens the complete picture. Find that passage again in one tap.
-  detail.onclick=()=>{
-    const p=active
+  function focusBox(p){
     if(!p.box||!p.width)return
     const [x,y,w,h]=p.box
     p.z=clamp(.96*Math.min(p.area.clientWidth*100/(p.width*w),p.area.clientHeight*100/(p.height*h)))
@@ -154,11 +165,15 @@ const PictureViewer=(()=>{
     p.y=(.5-(y+h/2)/100)*p.height*p.z
     render(p)
   }
-  function works(ids,blind,box){
+  detail.onclick=()=>{
+    if(panes.length===2&&linked)together.click()
+    panes.forEach(focusBox)
+  }
+  function works(ids,blind,box,startDetail=false){
     ReadingRoom.seen(...ids)
-    open(ids.map(id=>{
+    open(ids.map((id,i)=>{
       const w=W[id]
-      return {box,alt:blind||undefined,title:blind?'Study picture':label(w)+' · '+w.title,src:w.path||id+'.webp'}
+      return {box:ids.length===1?box:box?.[i],startDetail,alt:blind||undefined,title:blind?'Study picture':label(w)+' · '+w.title,src:w.path||id+'.webp'}
     }))
   }
   together.onclick=()=>{

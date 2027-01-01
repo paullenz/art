@@ -1195,7 +1195,8 @@ function render(){
  Wayfinding.begin()
  if(location.hash==='#today')history.replaceState(history.state,'','#discover/'+ReadingRoom.daily()[0])
  let [page,l,r]=ReaderNav.begin().split('/');page=page||'home';route=page;records=[]
- if(page==='wander'||page==='details'||page==='editorial')Explore.render(page,l)
+ if(page==='trails')VisualTrails.render(l,r)
+ else if(page==='wander'||page==='details'||page==='editorial')Explore.render(page,l)
  else if(page==='collection'||page==='weekly'||page==='updates')ReadingRoom.render(page,l)
  else if(page==='visits')lastFieldRoute=visits.render(l,r)
  else if(page==='course')course.render(l)
@@ -1245,6 +1246,7 @@ function render(){
  ReadingRoom.after(page,l,r)
  Wayfinding.after(page,l,r)
  Explore.after(page,l,r)
+ VisualTrails.after(page)
  periodLinks()
  if(l==="workshop"||l==="seasons"||l==="antwerp"||l==="paintings"||l==="measure")paintingPassage(page,l)
 }

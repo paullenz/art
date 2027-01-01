@@ -56,6 +56,7 @@ const Explore=(()=>{
     editions.after(browse)
     welcome.append(editions.firstElementChild)
     editions.insertAdjacentHTML('beforeend',`<article class="quickStart"><h2>Follow your curiosity</h2>
+    <a href="#trails">Visual trails <span>Follow a detail through five works →</span></a>
     <a href="#wander">Take a wander <span>Choose a visit from 2 to 45 minutes →</span></a>
     <a href="#details">Guess the detail <span>Start with a small piece of a picture →</span></a>
     <a href="#discover">Discover a picture <span>Browse 200 short readings or surprise yourself →</span></a></article>`)
@@ -1804,5 +1805,5 @@ const Explore=(()=>{
     if(['wander','details','editorial'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
     trail()
   }
-  return {render,after,begin,results,illustrate,related,enlargeEssay}
+  return {render,after,begin,results,illustrate,related,enlargeEssay,crop}
 })()

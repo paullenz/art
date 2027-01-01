@@ -1,6 +1,7 @@
 const ReadingRoom=(()=>{
   // Add dated entries at publication. These are release dates, not dates of artworks.
   const releases=[
+    ['2027-01-01','trails','47_1','Visual trails','Follow a pointing finger, a fold of cloth or a sleeping dog through five works.'],
     ['2027-01-01','editorial','29_3','How this site is made','Who ordered the storm? What we can learn from a Venetian collector’s study.'],
     ['2027-01-01','details','35_2','Guess the detail','One hundred close-ups. Can you place each one before seeing the whole picture?'],
     ['2027-01-01','wander','42_4','Take a wander','Choose from 90 walks, from a curl cut in stone to a meeting with Donatello’s two Davids.'],
