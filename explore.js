@@ -221,6 +221,114 @@ const Explore=(()=>{
       replace('How a governor','games','<button class="recall" onclick="BruegelPlates.enlarge(\'games\')">View Children’s Games again</button>')
       return
     }
+    // Build only the details for the essay being read.
+    switch(page){
+      case 'a5':
+        replace('The father in the','5_9',closeup('5_9',[0,39,33,57],'Joachim waits in the adjoining room'))
+        replace('An altar for an','5_8',closeup('5_8',[15,30,69,62],'The openings in the gilded frame'))
+        replace('Night work in Assis','5_2',closeup('5_2',[0,43,27,55],'The kitchen beside the table'))
+        break
+      case 'a7':
+        place('Who was the client',2,closeup('7_4',[10,48,39,43],'The servant bending over his foot'))
+        replace('A hole held up','7_1',closeup('7_1',[39,0,26,46],'The white lantern above the dome'))
+        break
+      case 'a8':
+        place('How to win a compet',2,'8_8','7_4')
+        replace('The education of a','8_7',recall('8_7'))
+        replace('What Vittorio did','8_4',closeup('8_4',[44,32,29,47],'The figures at the gate of Eden'))
+        break
+      case 'a9':
+        replace('The distance betwee','9_8',closeup('9_8',[26,0,53,36],'David’s face and the fall of his cloak'))
+        break
+      case 'a13':
+        replace('A son in the shop','13_1',closeup('13_1',[1,31,40,54],'The mourners gathered around Mary'))
+        replace('The man who had to','13_1',closeup('13_1',[61,29,24,29],'The man looking over a shoulder'))
+        break
+      case 'a24':
+        replace('A very long way','24_1',closeup('24_1',[35,51,26,39],'The keys against the pavement'))
+        place('What Raphael took',1,closeup('24_2',[3,0,94,54],'Perugino’s temple'),closeup('28_2',[5,0,90,54],'Raphael’s temple'))
+        break
+      case 'a25':
+        replace('A lesson with a','25_1',closeup('25_1',[59,49,37,50],'Water for the bath'))
+        place('Feeding two dining',2,closeup('25_3',[33,42,36,57],'Judas on the near side of the table'))
+        replace('How far does a','25_2',closeup('25_2',[20,24,56,44],'The line from chin to collar'))
+        break
+      case 'a45':
+        place('Teaching a contour',1,closeup('45_1',[19,13,40,32],'Mary in profile'),closeup('17_13',[46,6,17,24],'The turn of Venus’s head'))
+        break
+      case 'a48':
+        place('A fly and a frame',1,closeup('48_2',[21,77,58,13],'The fly on the painted ledge'),closeup('48_1',[62,62,37,32],'The mirror on the counter'))
+        break
+      case 'a49':
+        place('How to remove a',1,closeup('49_1',[62,25,30,29],'A distant glimpse of the travelling family'))
+        replace('A border in Cambrid','49_2',closeup('49_2',[76,28,24,26],'The landscape beside the house'))
+        break
+      case 'a50':
+        replace('Who is being invite','50_1',closeup('50_1',[9,9,79,52],'The headdress and the turn of the jaw'))
+        place('Reading and reckoni',1,closeup('50_2',[23,37,55,42],'The balance and the open book'),closeup('48_1',[31,55,45,29],'The goldsmith’s hands'))
+        replace('A portrait on top','50_1',recall('50_1'))
+        break
+      case 'a53':
+        replace('A shadow has a dire','53_1',closeup('53_1',[5,61,89,39],'The feet and the lines in the paving'))
+        break
+      case 'a55':
+        replace('Who keeps the palac','55_1',closeup('55_1',[0,0,37,46],'The distant landscape through the arcade'))
+        break
+      case 'a61':
+        place('Which Este is kneel',1,closeup('61_1',[11,37,55,51],'The kneeling donor and the child'))
+        break
+      case 'a62':
+        replace('An audience at a di','62_1',closeup('62_1',[12,5,76,52],'The turban beneath the arch'))
+        replace('The corporate portr','62_2',closeup('62_2',[31,46,46,37],'The procession across the square'))
+        break
+      case 'a63':
+        replace('A material history','63_2',closeup('63_2',[26,22,49,27],'The bridge of the nose'))
+        replace('Building an encount','63_1',closeup('63_1',[14,23,60,44],'The unequal widths of the cheeks'))
+        break
+      case 'a64':
+        place('A hand that can no',1,closeup('64_2',[39,58,40,37],'The second study of the foot and spur'))
+        place('Two hunts in one la',1,closeup('64_1',[54,35,30,28],'The chase beyond Christ’s hand'))
+        break
+      case 'a66':
+        replace('Closed: the body','66_5',closeup('66_5',[25,15,46,57],'The crossbeam and the outstretched hands'))
+        replace('How much weight can','66_1',closeup('66_1',[4,40,91,55],'Three passages of white'))
+        break
+      case 'a81':
+        replace('An argument measure','81_1',closeup('81_1',[13,27,69,51],'The folds across Anna’s lap'))
+        place('The space of an exc',1,closeup('81_2',[3,2,94,53],'The converging rooflines'))
+        replace('The journey of a li','81_1',closeup('81_1',[10,84,85,14],'The lettering beneath the bed'))
+        break
+      case 'a82':
+        place('Two ways of shieldi',1,closeup('82_1',[16,4,77,54],'A raised hand and a hidden face'))
+        replace('A meal with a diagr','82_2',closeup('82_2',[22,10,56,86],'The tree and the long table'))
+        break
+      case 'a144':
+        replace('An abbot takes off','144_1',closeup('144_1',[0,37,51,63],'The abbot’s staff and his hat'))
+        place('A road that comes t',1,closeup('144_1',[1,0,54,47],'The road from the town'))
+        break
+      case 'a145':
+        replace('The closest survivi','145_1',closeup('145_1',[1,1,38,72],'The maiden at the broad end of the standard'))
+        break
+      case 'a147':
+        place('How to arrive in ti',1,closeup('147_1',[12,30,73,48],'The meeting of the sleeves'))
+        replace('Looking down on the','147_2',closeup('147_2',[7,43,86,54],'Red figures at three distances'))
+        break
+      case 'a149':
+        place('A chain that goes',1,closeup('149_1',[19,42,62,38],'The two necklaces'))
+        place('The white of an eye',2,closeup('149_1',[30,19,33,24],'The eyes in visible light'),closeup('149_3',[30,19,33,24],'The same passage in infrared, distinct from the X-ray image discussed below'))
+        break
+      case 'a151':
+        replace('The air in the room','151_2',closeup('151_2',[29,57,42,32],'The pendant at the foot of the mount'))
+        place('Three experiments w',1,closeup('151_3',[31,26,38,41],'Curls against the blue'),closeup('151_1',[21,21,55,55],'Lace against the blue'))
+        break
+      case 'a152':
+        replace('A second supply of','152_1',closeup('152_1',[21,39,58,43],'The unfinished collar beneath the beard'))
+        break
+      case 'a156':
+        replace('An education in two','156_1',closeup('156_1',[25,63,46,33],'The feet at the edge of the block'))
+        place('A sacrifice seen fr',1,closeup('156_2',[12,16,76,58],'The bands of gold and Isaac’s back'))
+        break
+    }
     const details={
       a1:[['An education across','1_6',[0,15,46,67],'The angels beside the throne']],
       a10:[['An education among','10_7',[0,0,100,44],'The receding compartments of the vault']],
