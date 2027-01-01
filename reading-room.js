@@ -105,7 +105,7 @@ const ReadingRoom=(()=>{
       choices.push(card(url,id,title,why,label));used.add(id)
     }
     if(seed==='35_2'){
-      add('discover/44_4','44_4','Can a closed book give away a secret?','Caravaggio lets us see a hidden card. Holbein gives us just the edge of a piece of paper sticking out of a book.','Look closer')
+      add('discover/44_4','44_4',Discover.titleFor('discover/44_4'),'Caravaggio lets us see a hidden card. Holbein gives us just the edge of a piece of paper sticking out of a book.','Look closer')
       add('guide/faces',ReaderNav.articles.faces.pictures[0][0],ReaderNav.articles.faces.name,'The cheat’s hand tells us more than his expression. Try looking away from the faces in these three portraits.','Picture guide')
       add('guide/wind','17_13',ReaderNav.articles.wind.name,'Follow the sweep of the card player’s feather into Botticelli’s painting, where even the hair tells you which way the wind blows.','Picture guide')
     }

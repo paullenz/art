@@ -18,7 +18,11 @@
     ],
     "path": "plates/355_1.jpg",
     "sha256": "4d77aeff29e97dc1f1500473f87ad18827a8c70dd05f2a0b0853d542751026ec",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Begin at the bottom of the portrait where flowers lie across a green chest. You could lift the garland away and still have a perfectly respectable shoulder underneath. A little higher up it would be a mistake to remove the vegetables. One of them is doing duty as a muscle in the neck.",
+      "By the time you reach the cherries at the mouth, taking anything away would amount to surgery. Try finding the point on the journey up from the flowers where a piece of decoration first becomes indispensable to the body."
+    ]
   },
   "355_2": {
     "title": "Winter",
@@ -39,7 +43,11 @@
     ],
     "path": "plates/355_2.jpg",
     "sha256": "8e9bf7ba15a0a34c7a5cb5b3de007f08978c0faaa149e99e59d92ea5d015db68",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Trace the forehead down to the end of the nose, then carry on round the lips. Almost every break in the bark makes sense twice. The jagged edge of a broken branch gives the nose its length. A growth on the trunk makes a lower lip quite capable of sulking.",
+      "The strangest stretch of wood may be the smoothest. Along the side of the neck it has the taut, twisted look of a tendon brought out by the effort of turning a heavy head."
+    ]
   },
   "355_3": {
     "title": "Four Seasons in One Head",
@@ -60,7 +68,11 @@
     ],
     "path": "plates/355_3.jpg",
     "sha256": "c1c3ca2741def6daa872b089b584495e38b3e66fa88771b0d45659416c3ef070",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The branches at the top are bare. A little further down, a ripe apple sits among green leaves, grapes hang beside the temple and a pair of cherries dangles from a twig. There’s blossom again at the bottom, tucked into the straw.",
+      "An old tree can carry several years of damage at once. The harvest presents more of a puzzle. How many visits to an orchard would it take to gather the contents of this one head?"
+    ]
   },
   "356_1": {
     "title": "Madonna del Popolo",
@@ -81,7 +93,11 @@
     ],
     "path": "plates/356_1.jpg",
     "sha256": "085a450d44f996458837aa52b742d76297db1fb38a674e6db45a987f3b838556",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A woman in the lower left has dressed the children beautifully. Now she has the much harder job of getting them to look in the right direction. Follow her raised hand towards Mary, then Mary’s gesture towards the people on the ground.",
+      "There’s a route back up through a tumble of children and cloud on the right. Take it slowly and see where a pair of bare legs stops belonging to the crowd on earth and becomes the property of somebody in heaven."
+    ]
   },
   "356_2": {
     "title": "The Nativity",
@@ -102,7 +118,11 @@
     ],
     "path": "plates/356_2.jpg",
     "sha256": "b91f19b66a01aa57a21759bed95472bc53f68b25c66cbac7c18cccbcb3739cce",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The first thing Joseph can show his visitors is the back of Mary’s head. We have a much better view, down the slope of her arm to the little pool of blue cloth where the child lies.",
+      "Cover the child. The shaft of light on Mary’s cheek still tells us where to look, and so does the edge of the animal’s muzzle above the straw. Joseph points the way in. Once we’re inside, the light takes over."
+    ]
   },
   "357_1": {
     "title": "The Annunciation",
@@ -123,7 +143,11 @@
     ],
     "path": "plates/357_1.jpg",
     "sha256": "3932831b24830adaf746f5df40f6ffaaf39b5ec3880071193f739487974fe445",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The tiles between Gabriel and Mary are large enough to count. Beyond the desk they narrow into a dark stripe leading to a small patch of daylight. The room goes back much further than the encounter requires.",
+      "The empty stretch in front is about to acquire a use. If Mary rises to meet her visitor, she has a couple of strides in which to decide what to say."
+    ]
   },
   "357_2": {
     "title": "The Bargellini Altarpiece",
@@ -144,7 +168,11 @@
     ],
     "path": "plates/357_2.jpg",
     "sha256": "b10b6fc901c99cc4ade7dfffe6db3d658bafcc17b65c1fcda6581992af01564c",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Look through the gap between the columns for the distant towers. An entire city has been fitted into an opening scarcely wider than the wings of one of the children overhead.",
+      "Below, a woman in dark clothes kneels nearest the centre. The towers, the musician and her upturned face are stacked one above another. For a moment Bologna seems to be part of the household gathered round the Virgin."
+    ]
   },
   "358_1": {
     "title": "The Great Crucifixion",
@@ -165,7 +193,11 @@
     ],
     "path": "plates/358_1.jpg",
     "sha256": "cdee7fbadf9885a30132860331f2839eaa84c480909b471f873518821afa19d4",
-    "cc": "by/4.0"
+    "cc": "by/4.0",
+    "reading": [
+      "Find the patch of light behind Christ. It takes very little ink to keep that central figure clear of the crowd. Below, the engraver has to separate ropes, ladders, horses and people working at cross purposes.",
+      "Start at the foot of one ladder and follow the long straight edge through the confusion. Each time a figure gets in the way, the line has to start up again at precisely the right angle. What would happen to a straight line like that at a join in the paper?"
+    ]
   },
   "358_2": {
     "title": "The Last Communion of Saint Jerome",
@@ -186,7 +218,11 @@
     ],
     "path": "plates/358_2.jpg",
     "sha256": "dad8b0b73d2172f1de538aa216ed25366f170418de8875f70b5dbdc627cc3a3e",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A priest in blue and gold steps forward with the Host. To receive it Jerome has to rise, and between the two men’s faces there’s just enough space left for a third person to watch.",
+      "Look down at the cloth round Jerome’s knees. His body is slipping one way, the hands supporting him pull another. The priest has only a few inches left to travel. For the old man even that distance would be too much."
+    ]
   },
   "359_1": {
     "title": "The Bean Eater",
@@ -207,7 +243,11 @@
     ],
     "path": "plates/359_1.jpg",
     "sha256": "08db3d8ebd564132045b557772ca841621a56e819865bb94f750a9242c82daa5",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Try setting this table. A loaf, a bowl, a plate, a glass and a jug will take you most of the way. Leave very little space between the near edge and the bread. Somebody has to be sitting close enough to guard it with one hand.",
+      "The man’s other hand is occupied with his spoon. The glass stands so near the jug that their outlines almost merge. If he wants a drink he’ll have to surrender something."
+    ]
   },
   "359_2": {
     "title": "The Butcher’s Shop",
@@ -228,7 +268,11 @@
     ],
     "path": "plates/359_2.jpg",
     "sha256": "e38b56ac695e3d84c4ade8b71bfba5a59beab93f7ebaf2554c4f8facfbb68601",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "White aprons ought to make the butchers easy to count. There’s a particularly fine expanse of linen on the man with the scales. The white opposite him turns out to be part of a carcass.",
+      "Down below, a bent back makes a low arch over a sheep. Move your eye up through the levels of the shop and the same animal seems to be present at several stages of a day’s work."
+    ]
   },
   "35_2": {
     "title": "The Cardsharps",
@@ -249,7 +293,11 @@
     ],
     "path": "plates/35_2.jpg",
     "sha256": "388130ca63b9858c8102245b2cd3a664238b69a9c0a689096613a45b9e3500d6",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "There’s a board game lying idle at the near corner of the table. Its straight edges help us judge how far the player in stripes has leant forward. His arm stretches across the table and his weight has come down on the knuckles of his left hand.",
+      "Try sitting like that and reaching behind your back with the other hand. The further you reach, the harder you have to press down on the table. Even if you couldn’t see the spare cards, that braced arm might make you suspicious."
+    ]
   },
   "35_3": {
     "title": "The Musicians",
@@ -270,7 +318,11 @@
     ],
     "path": "plates/35_3.jpg",
     "sha256": "ee98d9ff959fd3e4d5e7233396d9cb74586d247292636186142aa9a203db0b73",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Start with the violin lying on the music at the bottom. Its scroll almost touches the back of the seated player. Now work your way up past his bare shoulder to the pegs of the lute, which seem perilously close to his chin.",
+      "There are four heads in the space above these instruments. One boy has his hands in the grapes, another holds up a piece of music and the lutenist is occupied with his strings. Who is going to move first to make room for the bow?"
+    ]
   },
   "35_4": {
     "title": "The Calling of Saint Matthew",
@@ -291,6 +343,10 @@
     ],
     "path": "plates/35_4.jpg",
     "sha256": "69c9553a390f9f63ba792c92a21b6b2d53230c42908140a56d80e7be1689df23",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Stand where the two men have come in, at the right. Start with the standing man’s back, lit across the shoulder, and look past it for the face partly hidden in the dark. It takes a moment to establish which of the two has his arm outstretched.",
+      "Across the room the response travels in stages. A boy turns on his stool, a bearded man points and the young man at the far left keeps counting. The light has reached the money before the news has reached him."
+    ]
   }
 }
