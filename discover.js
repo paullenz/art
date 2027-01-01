@@ -10,7 +10,7 @@ const Discover=(()=>{
        "The striped player leans forward, bracing himself against the table with one arm while the other reaches back. If his opponent glanced up, he would have a whole body to rearrange.",
        "From the boy’s seat the striped player’s back would hide the spare card. Caravaggio gives us just enough of a view round the table to see both halves of the deception."
      ],
-     'compare/359_1/35_2','Compare him with a man interrupted at lunch'],
+     'discover/44_4','What does a slip of paper give away in Holbein’s portrait?'],
     ['83_2','Why is there a battle at dinner?', 'Just below the blue arch, on the left, a pale horse raises its head above the guests in red hats.',
      [
        "The horse belongs to an army. Behind it, helmets and long weapons fill the space above the dinner table. Nobody at the feast seems in the least alarmed.",

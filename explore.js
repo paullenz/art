@@ -1,0 +1,272 @@
+// Reader-facing routes and presentation. All illustration references use the existing catalogue.
+const Explore=(()=>{
+  function results(hits,extras,ranks,title){
+    const primary=hits.filter(o=>ranks.get(o)<3||!ranks.has(o))
+    const people=items=>'<div class="artistMatches">'+items.map(a=>`<a class="tile" href="#${a.id}"><span>${a.title} →</span><small>${[a.life,a.city,a.keys.length+' '+(a.keys.length===1?'work':'works')].filter(Boolean).join(' · ')}</small></a>`).join('')+'</div>'
+    const groups=[
+      ['Artists',primary.filter(o=>o.keys)],
+      ['Artworks',primary.filter(o=>!o.kind)],
+      ['Essays and subjects',primary.filter(o=>o.kind&&!o.keys)],
+      ['Comparisons and short readings',extras,true],
+      ['Mentioned in the text',hits.filter(o=>ranks.get(o)===3)]
+    ].filter(([,items])=>items.length)
+    if(extras.some(([key,name])=>cleanTitle(name)===title||cleanTitle(previousTitles[key.slice(9)]||'')===title)){
+      const i=groups.findIndex(g=>g[2])
+      if(i>0)groups.unshift(...groups.splice(i,1))
+    }
+    return (groups.length>1?'<div class="resultJumps">'+groups.map(([name,items],i)=>`<button onclick="document.getElementById('match-${i}').focus();document.getElementById('match-${i}').scrollIntoView()">${name} · ${items.length}</button>`).join('')+'</div>':'')+
+      groups.map(([name,items,short],i)=>`<h2 class="topicHeading" tabindex="-1" id="match-${i}">${name} · ${items.length}</h2>${short?resultCards(items):name==='Artists'?people(items):grid(items)}`).join('')
+  }
+  function compare(){
+    const pair=$('.comparePage .pair')
+    if(!pair)return
+    const tools=document.createElement('details')
+    tools.className='pictureTools'
+    tools.innerHTML='<summary>Comparison tools</summary>'
+    const toggle=$('.layoutToggle')
+    if(window.matchMedia('(max-width:600px)').matches)toggle.click()
+    for(const cls of ['pairActions','workPicker','sharedZoom','compareTools']){
+      const node=main.querySelector('.'+cls)
+      if(node)tools.append(node)
+    }
+    const first=$('.pairReading p')
+    if(first){
+      first.className='openingObservation'
+      $('.pairQuestion').after(first)
+    }
+    const mirror=$('.comparePage>.mirrorPath')
+    if(mirror)pair.after(mirror)
+    pair.before(tools)
+    $('.enlargeHint')?.remove()
+    pair.querySelectorAll('.savePicture').forEach((button,i)=>{
+      const name=pair.querySelectorAll('figcaption')[i]?.textContent
+      button.title='Favourite · '+name
+      button.setAttribute('aria-label',button.title)
+    })
+  }
+  function home(){
+    const welcome=$('.welcome'),editions=$('.editions')
+    if(!welcome||!editions)return
+    const ways=$('.ways')
+    const browse=document.createElement('section')
+    browse.className='browseWays'
+    browse.innerHTML='<h2>Explore the collection</h2>'
+    browse.append(ways)
+    editions.after(browse)
+    welcome.append(editions.firstElementChild)
+    editions.insertAdjacentHTML('beforeend',`<article class="quickStart"><h2>Follow your curiosity</h2>
+    <a href="#wander">Take a wander <span>Choose a visit from 2 to 45 minutes →</span></a>
+    <a href="#details">Guess the detail <span>Start with a small piece of a picture →</span></a>
+    <a href="#discover">Discover a picture <span>Browse 200 short readings or surprise yourself →</span></a></article>`)
+    const resume=$('.resumeReading')
+    if(resume)welcome.after(resume)
+  }
+  // Each selection is a sequence of normal site links. Carry the walk only on explicit steps.
+  const walks={
+    2:[['A telltale hand','35_2','discover/35_2'],['A yellow cloak','2_6','discover/2_6'],['Under the pear tree','42_1','discover/42_1']],
+    5:[['Visitors in the mirror','12_1','12_1'],['A blue sleeve','30_4','30_4'],['A goddess comes ashore','17_13','17_13']],
+    10:[['A village on ice','42_25','guide/snow'],['The face in the crowd','17_5','guide/crowds'],['An uneasy truce','43_1','guide/animals']],
+    20:[['Who else is in the room?','12_1','discover/12_1','guide/glass','compare/12_1/48_1'],['The working year','42_23','guide/harvest','42_25','compare/42_1/42_25'],['Reading a portrait','44_4','discover/44_4','guide/faces','30_4']],
+    45:[['A season with Bruegel','42_25','guide/snow','a42','compare/42_1/42_25'],['The printmaker’s eye','43_1','guide/animals','a43','compare/43_11/43_13'],['Looking with Leonardo','22_100','guide/light','a22','compare/22_10/22_102']]
+  }
+  function trailLink(time,n,step,text){
+    const route=walks[time][n][step+2]
+    return `<a data-journey="${time}/${n}/${step}" href="#${route}">${text}</a>`
+  }
+  function wander(t){
+    const time=Object.hasOwn(walks,t)?t:'10'
+    main.innerHTML=`<section class="wander"><small>Time to look</small><h1>Take a wander</h1><p>How much time do you have? Allow a little longer if you like to linger over the pictures.</p>
+      <div class="times">${Object.keys(walks).map(k=>`<a href="#wander/${k}" ${time===k?'aria-current="page"':''}>${k} min</a>`).join('')}</div>
+      <h2>${({2:'One detail to notice',5:'Spend time with a work',10:'Three pictures, one idea',20:'Three short stops',45:'A guide, an essay and a comparison'})[time]}</h2>
+      <div class="roomCards">${walks[time].map(([name,id,...steps],n)=>trailLink(time,n,0,`<div class="roomCard">${img(id,'')}<small>${artist(W[id]).title}</small><h3>${name} →</h3></div>`)).join('')}</div></section>`
+  }
+  let journey
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[data-journey]')
+    journey=a&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.shiftKey&&!e.button?{hash:a.hash,key:a.dataset.journey}:null
+  },true)
+  function begin(){
+    if(journey?.hash===location.hash)history.replaceState({...history.state,trail:journey.key},'')
+    journey=null
+  }
+  function trail(){
+    if(!history.state?.trail)return
+    const [t,n,s]=history.state.trail.split('/'),walk=walks[t]?.[n]
+    if(!walk||location.hash!=='#'+walk[+s+2])return
+    main.querySelectorAll(':scope > .walkBar,.pairBack,.pictureLesson>.guideLinks:first-child,.singleLook>.walkActions').forEach(node=>node.remove())
+    const next=+s+1
+    const onwards=walk[next+2]?trailLink(t,n,next,'Next · '+(entry(walk[next+2])?.title||ReaderNav.articles[walk[next+2].split('/')[1]]?.name||pairReadings[walk[next+2].slice(8)]?.[0]||'Continue')+' →'):link('wander/'+t,'Choose another walk →')
+    const previous=+s>0?trailLink(t,n,+s-1,'← Previous stop'):link('wander/'+t,'← '+walk[0])
+    const bar=`<div class="walkProgress">${previous}<span>${next} of ${walk.length-2}</span>${onwards}</div>`
+    main.insertAdjacentHTML('afterbegin',bar)
+    const end=main.querySelector('.pairReading,.guideConclusion,.discoveryText,.detailPage>.split')
+    if(end&&!$('.detailPage .essayActions'))end.insertAdjacentHTML('afterend',bar)
+    else main.insertAdjacentHTML('beforeend',bar)
+  }
+  // Coordinates are percentages of the uncropped reproduction [left, top, width, height].
+  const details=[
+    ['35_2',[69,67,31,33],'Why keep a hand behind your back?','The spare cards','The boy in stripes keeps his extra cards behind his waist. We can see them because we have a seat at the side of the table. Try taking the seat opposite him.'],
+    ['12_1',[32,78,32,22],'Who has the best view of the visitors?','A dog between two people','The dog looks straight out of the picture. Higher up, the little convex mirror shows figures in the doorway where we seem to be standing.'],
+    ['42_25',[0,29,29,45],'Who has stayed behind?','Fire outside the inn','A small group gathers round a fire. The hunters walk on past. The patch of orange is easy to lose among those dark tree trunks.'],
+    ['17_13',[0,0,43,54],'Which way is the air moving?','Breath and roses','Follow the flowers from the mouths of the flying couple towards Venus. Her hair and the folds of the waiting cloak give the wind a second and a third direction.'],
+    ['44_1',[18,76,62,24],'What is lying across the floor?','A skull seen from the side','The long streak resolves into a skull from an oblique angle. Holbein asks us to move away from the very position that gives us such a good view of the men.'],
+    ['2_6',[12,0,67,37],'How many people do you need to paint a crowd?','Torches and weapons','Look at the number of poles rising above the heads. We fill in the bodies of the people holding them, even where Giotto has left very little room.'],
+    ['44_4',[0,78,42,22],'What is sticking out of the book?','A message on the table','The narrow white slip breaks the outline of the closed book. Look how near Holbein has brought it to our edge of the table.'],
+    ['42_1',[40,68,30,32],'Who has the most room to stretch?','A rest in the shade','One man has room to spread out under the tree. Compare the amount of space his legs occupy with the little patches of ground visible between the reapers.'],
+    ['42_2',[22,78,36,22],'What has somebody left at our feet?','A hat on the ground','There is just enough unoccupied floor to imagine stepping into the gathering. The hat makes us think about where to put a foot.'],
+    ['30_4',[18,44,69,56],'What comes closest to you?','A quilted sleeve','The elbow projects across the stone ledge. Trace the seams back towards the shoulder and see how far behind the sleeve the sitter’s face appears.'],
+    ['42_3',[36,66,37,27],'Are they pointing at the same thing?','Two hands in the boat','The man points up towards the enormous fish. The child’s arm runs almost along the boat, where another encounter with a fish is taking place.'],
+    ['22_100',[34,15,32,46],'Where do the edges of the room lead?','An opening in the back wall','Follow the lines of the ceiling towards the light. The head of Christ sits just where the architecture directs our attention.']
+  ]
+  function crop(id,box,label){
+    const [x,y,w,h]=box,[width,height]=W[id].size||artworkSize[id]
+    return `<span class="fragment" style="aspect-ratio:${width*w}/${height*h}"><img alt="${htmlText(label)}" loading="lazy" src="${W[id].path||id+'.webp'}" style="width:${10000/w}%;left:-${100*x/w}%;top:-${100*y/h}%"></span>`
+  }
+  function detailGame(key){
+    const n=Math.max(0,details.findIndex(d=>d[0]===key))
+    const [id,box,question,label,why]=details[n]
+    const next=(n+1)%details.length
+    const go=link('details/'+details[next][0],'Another detail →')
+    main.innerHTML=`<section class="detailGame"><small>Guess the detail · ${n+1} of ${details.length}</small>
+      <h1>${question}</h1><div class="mystery">${crop(id,box,'A detail from a work in the collection')}</div>
+      <div class="row"><button class="solid">Reveal the picture</button>${go}</div></section>`
+    $('.detailGame button').onclick=()=>{
+      ReadingRoom.seen(id)
+      $('.detailGame .row').remove()
+      $('.mystery').outerHTML=`<div class="answer"><div>${figure(id,true)}</div><article><h2 tabindex="-1">${label}</h2><p>${why}</p>${crop(id,box,label)}<div class="row">${link(id,'Explore the work →')} ${go}</div></article></div>`
+      $('.answer h2').focus({preventScroll:true})
+      $('.answer').scrollIntoView({block:'start'})
+    }
+  }
+  // Revisit a detail when the complete composition has already been shown.
+  function closeup(id,box,text){
+    return `<figure class="closeStudy"><button class="cropButton" onclick="show('${id}')" aria-label="View all of ${htmlText(W[id].title)}">${crop(id,box,text)}</button>
+      <figcaption>${text} · ${link(id,W[id].title)}<br>Detail · Select to see the full work</figcaption><aside class="credit">${reproductionCredit(id)}</aside></figure>`
+  }
+  function recall(id){
+    return `<button class="recall" onclick="show('${id}')">View ${W[id].title} again</button>`
+  }
+  function illustrate(page,sections){
+    const section=prefix=>sections.find(h=>h.textContent.startsWith(prefix))?.closest('.passage')
+    function place(prefix,n,...plates){
+      const block=section(prefix)
+      const anchor=block?.firstElementChild.querySelectorAll(':scope > p')[n-1]
+      if(!anchor)return
+      const gallery=document.createElement('div')
+      gallery.className='bruegelPlates'
+      for(const item of plates){
+        if(item instanceof Element)gallery.append(item)
+        else gallery.insertAdjacentHTML('beforeend',item.startsWith('<')?item:figure(item,true).replace('loading="eager"','loading="lazy"'))
+      }
+      anchor.after(gallery)
+      block.classList.add('illustrated')
+    }
+    function replace(prefix,key,html){
+      const block=section(prefix)
+      const src=W[key]?.path||(W[key]?key+'.webp':'plates/bruegel/'+key+'-sm.webp')
+      const plate=block?.querySelector('img[src="'+src+'"]')?.closest('figure')
+      if(!plate)return
+      const group=plate.parentElement
+      plate.outerHTML=html
+      if(group.matches('.bruegelPlates')&&!group.children.length)group.remove()
+    }
+    if(page==='a42'){
+      replace('Italy and the mountains','42_1','')
+      replace('A patron, seasonal','42_1',recall('42_1'))
+      replace('Who is entitled','42_1',closeup('42_1',[10,55,62,45],'Reapers and a man at rest'))
+      replace('Religious pictures','42_2',recall('42_2'))
+      replace('Looking in London','42_2',closeup('42_2',[66,7,34,27],'The spectator in spectacles'))
+      replace('Three people looking','42_2',closeup('42_2',[30,10,46,42],'The soldier and the whispered conversation'))
+      replace('A place left','42_2',closeup('42_2',[13,69,56,31],'The abandoned hat'))
+      replace('A place left','42_1',closeup('42_1',[39,72,30,28],'The sleeper’s legs'))
+      replace('The boy points','42_3',closeup('42_3',[34,65,40,30],'The two pointing hands'))
+      replace('The boy points','42_4',closeup('42_4',[11,69,49,27],'The word ECCE between the figures'))
+      replace('Marriage, Brussels','calvary','')
+      replace('Six paintings','42_22','')
+      replace('A house already','42_23',closeup('42_23',[17,57,41,34],'Figures in the hayfield'))
+      replace('The season we have lost','42_25',recall('42_25'))
+      replace('The food that had','42_23',closeup('42_23',[2,47,45,30],'The laden wagon'))
+      replace('The food that had','42_1',recall('42_1'))
+      replace('How a governor','games','<button class="recall" onclick="BruegelPlates.enlarge(\'games\')">View Children’s Games again</button>')
+      return
+    }
+    const additions={
+      a2:[['What holds a crowd',1,closeup('2_6',[5,9,90,52],'The heads beneath the torches')]],
+      a12:[['The people who paid',1,closeup('12_2',[20,6,60,46],'The central figures with the wings open')]],
+      a17:[['Buying a place',1,closeup('17_5',[12,25,72,61],'The kings and their company')],['The view above',1,closeup('17_12',[5,61,90,37],'The painted garden above the furniture')]],
+      a19:[['What has gone missing',1,closeup('19_7',[30,43,70,55],'Tommaso’s hands'),closeup('19_8',[0,44,70,56],'Maria’s hands')]],
+      a22:[['When is a commission',1,closeup('22_10',[32,38,64,43],'Paris · the pointing hand'),'22_102'],['An abandoned commission',1,closeup('22_4',[23,25,57,58],'The gathering around the child')],['The things he took',2,'22_101']],
+      a27:[['A job for a model',3,closeup('27_5',[7,12,86,64],'The Persian Sibyl’s sleeve')]],
+      a35:[['The evidence under',2,closeup('35_2',[64,60,36,40],'The hand, belt and cards')],['A window with',1,closeup('35_4',[44,0,56,64],'Window and raised hand')]],
+      a43:[['The Apocalypse,',1,'43_6'],['Melencolia,',1,'43_11'],['When a portrait travels',1,'43_30','43_21'],['The apple as',1,closeup('43_1',[23,12,56,51],'The reaching arm in the engraving'),'43_25']],
+      a44:[['London’s Steelyard',2,'44_4','44_5'],['A dance whose',1,'44_6','44_7']]
+    }
+    if(!additions[page])return
+    for(const args of additions[page])place(...args)
+    if(page==='a43'){
+      replace('Italy, a dialogue','43_1',recall('43_1'))
+      replace('An artist who taught','43_1',recall('43_1'))
+    }
+  }
+  // Pair a recognisable subject with a specific question. A title alone never supplies the answer.
+  const themes=[
+    [/self[- ]portrait/i,'270_1 43_22','Who is looking at whom? Compare the distance from the painter’s face to the nearest hand.'],
+    [/portrait|duke of|duchess|earl of|emperor |princess |king henry|lady with|lady in|elizabeth i\b|man with a|man in a/i,'30_4 12_0 44_4','How close does the sitter let you come? Start with the things between you and the face.'],
+    [/maestà|enthroned|coronation of the virgin/i,'0_1 2_10 4_4','Follow the edges of the throne. Where would you have to stand to see it from this angle?'],
+    [/madonna|virgin (and|with) (the )?child|holy family/i,'45_1 4_2 55_1','Who supports the child’s weight? Follow the hands, then see whether the child seems ready to move.'],
+    [/annunciation(?! to the shepherds)/i,'11_1 12_4 17_18','How much space is left between Gabriel and Mary? Look for the first thing that crosses it.'],
+    [/adoration of the (kings|magi)|epiphany/i,'17_5 42_2 22_4','Find a face in the crowd that looks away from the child. Where does its gaze take you?'],
+    [/nativity|adoration of the (child|shepherds)/i,'48_3 144_2 32_3','Who has the clearest view of the baby? Look at the gaps the artist leaves between the visitors.'],
+    [/flight into egypt|journey|pilgrim|travell?er/i,'49_1 1_10 135_2','A journey can be painted as a pause. What tells you how far these travellers still have to go?'],
+    [/lamentation|pietà|entombment|burial of christ|deposition|descent from the cross/i,'2_7 16_8 27_2','Compare the hands that carry the body with those that express grief. Can one gesture do both?'],
+    [/crucifix|calvary|carrying the cross/i,'66_1 0_4 2_5','What carries the weight of the body? Trace the pull from the shoulders down through the torso.'],
+    [/last supper|supper at emmaus|banquet|feast of|dinner|wedding at cana/i,'22_100 25_3 43_5','Which seat would give you the best view of the table? See how much the artist lets us see of the meal.'],
+    [/saint jerome|st jerome|scholar|reading|study of a reader/i,'43_13 18_11 18_2','What sort of setting allows someone to concentrate? Look for a distraction at the edge of the scene.'],
+    [/saint george|on horseback|horses?|battle of|cavalry|rider/i,'43_6 15_2 136_3','How do you make a horse move on a flat surface? Follow the gaps between the legs.'],
+    [/baptism|baptist baptising/i,'14_7 23_1','Look at what happens where water meets skin. How can you tell which part of the body is wet?'],
+    [/resurrection|risen christ/i,'14_1 146_2','Who has noticed that Christ is standing? Compare the movement of the bystanders with his stillness.'],
+    [/judg[e]?ment|apocalypse|hell panel/i,'19_1 13_4 244_3','How quickly can you find a single face in a multitude? Compare the way the crowd is divided into groups.'],
+    [/adam and eve|creation of|fall of man|garden of eden/i,'43_1 43_25','Look at the space between the two bodies. What role do the tree and its branches play in separating them?'],
+    [/landscape|river|mountain|valley|village|bridge at|panorama|view of |haymaking|winter|harvest|snow/i,'42_25 42_1 22_6','Follow a route from the foreground into the distance. Where does the artist let the path disappear?'],
+    [/saint sebastian|st sebastian/i,'16_1 301_1','Look at the angle of Sebastian’s body against the support. How far can he turn?'],
+    [/tomb|mourner|funerary|effigy/i,'239_1 230_3 229_2','What makes someone look still in stone? Compare the movement in the folds of clothing.'],
+    [/vault|ceiling|dome|cupola|great hall|chapel interior/i,'271_3 27_3 240_3','Imagine looking straight up. Which lines lead your eye back to the walls?'],
+    [/window|tracery|stained glass/i,'189_2 189_1 266_2','Follow the pattern across a window. Where does the structure of the opening determine the shape of the image?'],
+    [/flower|herb|botanical|plant|fruit|insect|pear\b/i,'20_5 198_1 199_1','How does the artist distinguish one leaf from the next? Look at the edge before you look at the colour.'],
+    [/music|concert|lute|singer/i,'35_3 228_2','Can you tell if the music has begun? Look at the players’ fingers and mouths.'],
+    [/mirror|reflection|arnolfini/i,'270_1 12_10','How much extra space can be squeezed into a curved reflection? Look for the most distorted edge.'],
+    [/st luke|saint luke|painter at work|artist in/i,'272_2 282_2','Where is the artist looking? Trace the distance between the model and the hand making the picture.'],
+    [/fish|draught of fishes|fishermen/i,'42_3 213_3 28_4','How much effort does it take to handle a catch? Look at the scale of the fish beside the hands.'],
+    [/skull|dance of death|vanitas/i,'44_1 43_17','How long before you notice the skull? Look at what else competes for your attention.'],
+    [/venus|diana|bacchus|nymph|mytholog/i,'17_13 30_9 17_14','What tells you that something extraordinary is happening? Follow the movement of hair and cloth.'],
+    [/triptych|altarpiece|retable|polyptych|predella|painted wing/i,'12_2 19_1 10_1','What happens at the edge of a panel? Follow a line across the frame and see where it continues.']
+  ]
+  function related(id,add){
+    const w=W[id]
+    for(const [pattern,targets,why] of themes){
+      if(!pattern.test(w.title))continue
+      const target=targets.split(' ').find(i=>inPeriod(W[i])&&!W[i].external&&W[i].a!==w.a)
+      if(target){add(target,target,W[target].title,why,'Look across the collection');break}
+    }
+    for(const t of library.ties){
+      if(!t.pics?.includes(id)||t.pics.length!==2||w.external)continue
+      const other=t.pics.find(i=>i!==id)
+      if(!inPeriod(W[other])||W[other].external||!comparisonNote(id,other))continue
+      add('compare/'+id+'/'+other,other,W[other].title,t.text,'Look together')
+    }
+  }
+
+  function render(page,l){
+    if(page==='details')detailGame(l)
+    else wander(l)
+  }
+  function after(page,l){
+    if(typeof MutationObserver==='undefined')return
+    if(page==='home')home()
+    if(page==='compare')compare()
+    if(page==='collection'&&l==='recent')main.querySelectorAll('h2')[1]?.scrollIntoView()
+    if(['wander','details'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
+    trail()
+  }
+  return {render,after,begin,results,illustrate,related}
+})()

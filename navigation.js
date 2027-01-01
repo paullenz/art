@@ -101,11 +101,29 @@ const ReaderNav=(()=>{
   function setupMenu(){
     const menu=document.getElementById('siteMenu')
     const toggle=menu.querySelector('summary')
-    menu.querySelector('nav').innerHTML=`
-      <div>${choices.map(([id,label])=>link(id,label)).join('')}</div>
-      <div>${link('timeline','Timeline')}${link('artists','Artists')}
-      ${link('compare','Compare two works')}${link('connections','Artist connections')}
-      ${link('collection','Your collection')}${link('notebook','My notebook')}${link('weekly','Weekly exploration')}${link('updates','What’s new')}</div>`
+    const groups=[
+      ['Discover',[['today','Picture of the day'],['weekly','Weekly exploration'],['details','Guess the detail'],['wander','Take a wander'],['discover','All discoveries'],['updates','What’s new']]],
+      ['Explore',[['artists','Artists'],['gallery','Artworks'],['timeline','Timeline'],['compare','Compare pictures'],['connections','Artist connections']]],
+      ['Learn',[['ideas','Subjects'],['study','Picture guides'],['course','Course'],['visits','Gallery visits']]],
+      ['Yours',[['collection','Your collection'],['collection/recent','Recently viewed'],['notebook','My notebook']]]
+    ]
+    const nav=menu.querySelector('nav')
+    nav.innerHTML=groups.map(([label,items])=>`<details class="navGroup"><summary>${label}</summary>${items.map(([key,title])=>link(key,title)).join('')}</details>`).join('')
+    menu.addEventListener('toggle',()=>{
+      if(!menu.open)return
+      const resume=ReadingRoom.resume()
+      const yours=nav.lastElementChild
+      yours.querySelector('.menuResume')?.remove()
+      if(resume){
+        const box=document.createElement('div')
+        box.innerHTML=resume
+        const a=box.firstElementChild
+        a.className='menuResume'
+        a.textContent='Continue reading'
+        yours.querySelector('summary').after(a)
+      }
+      for(const group of nav.children)group.open=innerWidth>=740
+    })
     document.addEventListener('click',event=>{
       if(menu.open&&(!menu.contains(event.target)||event.target.closest('a')))menu.open=false
     })

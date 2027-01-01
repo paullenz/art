@@ -1,6 +1,8 @@
 const ReadingRoom=(()=>{
   // Add dated entries at publication. These are release dates, not dates of artworks.
   const releases=[
+    ['2027-01-01','details','35_2','Guess the detail','Twelve close-ups. Can you place each one before seeing the whole picture?'],
+    ['2027-01-01','wander','44_4','Take a wander','Choose how long you have and follow a short route through the collection.'],
     ['2027-01-01','a42/section/8','42_25','Bruegel, newly illustrated','See the two Towers of Babel together in the essay.'],
     ['2027-01-01','compare/42_1/42_25','42_1','How steep is that hill?','A new comparison of Bruegel’s harvesters and hunters.'],
     ['2026-12-31','threshold','355_1','Italy at the turn of 1600','From Arcimboldo’s imperial portrait to Caravaggio’s card players.'],
@@ -113,7 +115,7 @@ const ReadingRoom=(()=>{
     for(const [slug,a] of Object.entries(ReaderNav.articles)){
       if(!a.pictures.some(([id])=>id===seed))continue
       const other=a.pictures.find(([id])=>!used.has(id))
-      if(other)add('guide/'+slug,other[0],a.name,'Follow '+w.title+' into a three-picture guide. '+(a.teaser||a.intro.split('. ')[0]+'.'),'Picture guide')
+      if(other)add('guide/'+slug,other[0],a.name,'Follow '+w.title+' into a three-picture guide. '+(a.teaser||a.intro.split('. ')[0].replace(/[.]$/,'')+'.'),'Picture guide')
       if(choices.length>=2)break
     }
     for(const [k,question] of Object.entries(comparisonNotes)){
@@ -122,6 +124,7 @@ const ReadingRoom=(()=>{
       const other=k.split('/').find(id=>id!==seed)
       if(W[other]&&!w.external)add('compare/'+k,other,W[other].title,question,'Compare')
     }
+    if(choices.length<3)Explore.related(seed,add)
     const author=artist(w)
     const other=author.keys?.find(i=>!used.has(i)&&!W[i].external)
     if(other)add(other,other,W[other].title,'Explore another work from the '+author.title+' page. '+(Discover.items.find(([id])=>id===other)?.[2]||''),'Artist')
@@ -210,7 +213,7 @@ const ReadingRoom=(()=>{
     }
     if(page==='compare'&&$('.pair')){
       seen(l,r)
-      main.querySelectorAll('.pair .plate figcaption').forEach((node,i)=>attach(node,[l,r][i]))
+      main.querySelectorAll('.pair .plate figcaption').forEach((node,i)=>node.insertAdjacentHTML('afterend',favourite([l,r][i])))
     }
     if(page==='weekly'||page==='guide'){
       main.querySelectorAll('.guidePicture figcaption').forEach(node=>attach(node,node.querySelector('a[href^="#"]')?.hash.slice(1)))
@@ -240,5 +243,5 @@ const ReadingRoom=(()=>{
       next?.focus({preventScroll:true})
     }
   })
-  return {seen,sync,unavailable,home,after,render,bookmark}
+  return {daily,resume,seen,sync,unavailable,home,after,render,bookmark}
 })()

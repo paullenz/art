@@ -29,7 +29,7 @@ const lastYear=1600
 $('#rangeEnd').textContent=lastYear
 const entry=id=>all.find(o=>o.id===id), link=(id,label)=>closedRoute(id)?(label||''):`<a href="#${id}">${label||entry(id).title}</a>`,label=o=>o.kind||o.attribution||artist(o).title
 const options=(list,val)=>list.map(x=>`<option ${x==val?'selected':''}>${x}</option>`).join('')
-function grid(list){return '<div class="grid">'+list.filter(inPeriod).map(o=>`<a class="tile" href="#${o.id}">${img(o.im||o.id)}<small>${o.id==="43_30"?"Possibly 1550–1600":(o.displayYear||o.year)} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
+function grid(list){return '<div class="grid">'+list.filter(inPeriod).map(o=>`<a class="tile" href="#${o.id}">${img(o.id==="t59"?"143_2":o.im||o.id)}<small>${o.id==="43_30"?"Possibly 1550–1600":(o.displayYear||o.year)} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
 function sourceCard(id,compact=false){
  const w=W[id], [date,material]=objectFiles[id]
  if(w.year<=1600)return `<span class="sourceOnly">${w.sourceType||(compact?'Date':'View at source')} · ${date}</span>`
@@ -1130,23 +1130,15 @@ function find(){
  else hits.sort(category==='Artist'?(a,b)=>a.title.localeCompare(b.title):byDate)
  const total=hits.length+extras.length
  $('#count').textContent=total+(total===1?' result':' results')
- const exact=extras.filter(([key,label])=>cleanTitle(label)===title||cleanTitle(previousTitles[key.slice(9)]||'')===title)
- const direct=hits.filter(o=>ranks.get(o)<3)
- const mentions=hits.slice(direct.length)
- const section=(name,html)=>html?'<h2 class="topicHeading">'+name+'</h2>'+html:''
  if(total&&!terms.length&&!extras.length)Wayfinding.browse(hits)
- else $('#results').innerHTML=!total?'No matches. Try fewer words or change the filters.':
-   resultCards(exact)+
-   (direct.length?grid(direct):'')+
-   resultCards(extras.filter(x=>!exact.includes(x)))+
-   (mentions.length?section('In the text',grid(mentions)):'')
+ else $('#results').innerHTML=total?Explore.results(hits,extras,ranks,title):'No matches. Try fewer words or change the filters.'
  if(focused)Array.from($('#results').querySelectorAll('.tile')).find(a=>a.hash===focused)?.focus({preventScroll:true})
 }
 function compare(left,right){
  if(inPeriod(W[left])&&!right)return Comparisons.index(left)
  if(!inPeriod(W[left])||!inPeriod(W[right])||left===right)return Comparisons.index()
  const ids=[left,right]
- const note=comparisonNote(...ids)
+ const note=ids.includes('35_2')&&ids.includes('44_4')?'A card behind a belt and a slip of paper inside a book. Which one was meant to catch your eye?':comparisonNote(...ids)
  main.innerHTML=`<section class="comparePage"><h1>Compare two works</h1><p class="lead pairQuestion"></p><div class="row sharedZoom"><label ${ids.every(id=>W[id].external)?'hidden':''}>Zoom <input aria-label="Zoom both works"  type="range" min="1" max="4" step=".1" value="1" oninput="document.querySelectorAll('.pair img').forEach(i=>{i.style.width=this.value*100+'%';i.style.height=this.value*54+'vh'});document.querySelectorAll('.pair figure div').forEach(d=>d.style.maxHeight='54vh')"></label></div><div class="pair">${ids.map((id,i)=>`<div><select aria-label="Selected work ${i+1}" hidden><option value="${id}">${W[id].title}</option></select>${figure(id,true)}</div>`).join('')}</div></section>`
  main.querySelector('.pairQuestion').textContent=note||'Choose one detail that both works share. What changes when you look from one to the other?'
  if(typeof WorkComparison!=='undefined' && typeof RelativeScale!=='undefined') WorkComparison.attach(ids,main.querySelector('section'))
@@ -1189,9 +1181,12 @@ function render(){
 
  if(route)positions[route]=scrollY
  if(closedRoute(location.hash))history.replaceState(null,'','#home')
+ Explore.begin()
  Wayfinding.begin()
+ if(location.hash==='#today')history.replaceState(history.state,'','#discover/'+ReadingRoom.daily()[0])
  let [page,l,r]=ReaderNav.begin().split('/');page=page||'home';route=page;records=[]
- if(page==='collection'||page==='weekly'||page==='updates')ReadingRoom.render(page,l)
+ if(page==='wander'||page==='details')Explore.render(page,l)
+ else if(page==='collection'||page==='weekly'||page==='updates')ReadingRoom.render(page,l)
  else if(page==='visits')lastFieldRoute=visits.render(l,r)
  else if(page==='course')course.render(l)
  else if(entry(page))detail(entry(page))
@@ -1239,6 +1234,7 @@ function render(){
  ReaderNav.after(page,l)
  ReadingRoom.after(page,l,r)
  Wayfinding.after(page,l,r)
+ Explore.after(page,l,r)
  periodLinks()
  if(l==="workshop"||l==="seasons"||l==="antwerp"||l==="paintings"||l==="measure")paintingPassage(page,l)
 }

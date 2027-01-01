@@ -2,6 +2,7 @@ const Wayfinding=(()=>{
   // Keep the published order of a story, even when entering from its second work.
   let pairs
   function compare(id,preferred){
+    if(id==='35_2')return '<div class="pairSuggestions">'+link('compare/35_2/44_4','Compare · Two pieces of paper →')+'</div>'
     if(!pairs){
       pairs=new Map()
       function add(key,story){
@@ -46,6 +47,7 @@ const Wayfinding=(()=>{
     const origin=history.state?.origin
     const detail=$('.detailPage')
     const pair=$('.pairBack')
+    if(history.state?.trail)return
     if(main.querySelector(':scope > .walkBar,:scope > .courseReturn,:scope > .fieldBack'))return
     if(!detail&&!pair&&!['subject','guide','discover','compare','connections'].includes(page))return
     const bar=document.createElement('div')
@@ -85,6 +87,7 @@ const Wayfinding=(()=>{
     const sections=[...main.querySelectorAll('.reading .passage h2[id^="part-"]')]
     if(!reading||!sections.length)return
     if(page==='a42')BruegelPlates.illustrate(sections)
+    Explore.illustrate(page,sections)
     const id=entry(page).im||page
     const mins=Math.max(1,Math.round([...reading.querySelectorAll('.passage p')].reduce((n,p)=>n+p.textContent.trim().split(/\s+/).length,0)/220))
     const bar=document.createElement('div')
@@ -99,7 +102,7 @@ const Wayfinding=(()=>{
       button.textContent='View picture'
       button.onclick=()=>{
         const passage=sections[Math.max(0,current)].closest('.passage')
-        const pictures=page==='a42'?[...passage.querySelectorAll('.openPlate,.plate img[role=button]')]:[]
+        const pictures=[...passage.querySelectorAll('.openPlate,.plate img[role=button],.cropButton,.recall')]
         const distance=pic=>Math.abs(pic.getBoundingClientRect().top+pic.offsetHeight/2-innerHeight/2)
         const nearest=pictures.sort((a,b)=>distance(a)-distance(b))[0]
         if(nearest)nearest.click()

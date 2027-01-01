@@ -1,0 +1,107 @@
+/* A grouped menu, with native disclosure controls at narrow widths. */
+#siteMenu nav{width:min(92vw,665px);align-items:start;gap:18px 36px;padding:20px 26px}
+#siteMenu .navGroup{border:0;margin:0;padding:0;min-width:0}
+#siteMenu .navGroup summary{font:22px Georgia,serif;min-height:34px;color:var(--red);justify-content:space-between}
+#siteMenu .navGroup summary:before{display:none}
+#siteMenu .navGroup summary:after{content:'+';font:18px system-ui}
+#siteMenu .navGroup[open] summary:after{content:'−'}
+#siteMenu .navGroup a{min-height:36px}
+@media(max-width:739px){
+ #siteMenu nav{grid-template-columns:1fr;gap:0;width:min(92vw,380px);padding:6px 20px}
+ #siteMenu .navGroup+.navGroup{border-top:1px solid var(--line)}
+ #siteMenu .navGroup summary{min-height:52px}
+ #siteMenu .navGroup a{min-height:44px;padding-left:12px}
+}
+.welcome{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+.welcome>article{padding:28px var(--pad) 32px 3vw;min-width:0}
+.welcome>article>a{display:block;text-decoration:none}
+.welcome>article>a:hover h3{text-decoration:underline}
+.welcome>article h3{font:normal clamp(24px,2.2vw,34px)/1.16 Georgia;margin:5px 0}
+.welcome>article p{margin:8px 0}
+.welcome>article>a small,.welcome>article>a span,.quickStart a span{display:block;color:var(--red);font:14px/1.45 system-ui;margin-top:10px}
+.welcome>article>a small{text-transform:none;letter-spacing:0}
+.welcome .editionArt{aspect-ratio:1.84;background:#eae4d8}
+.welcome .editionArt img{object-fit:contain}
+.quickStart h2,.browseWays h2{font:normal clamp(25px,2.4vw,35px) Georgia;margin:0 0 20px}
+.quickStart a{display:block;font:clamp(22px,2vw,28px) Georgia;border-top:1px solid var(--line);padding:18px 0;text-decoration:none}
+.quickStart a:hover span{text-decoration:underline}
+.quickStart a span{margin-top:4px}
+.browseWays{padding-block:28px;border-bottom:1px solid var(--line)}
+.browseWays .ways{padding:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.browseWays .ways a{border-top:1px solid var(--line)}
+.browseWays .ways a:first-child{display:none}
+@media(max-width:850px){
+ .welcome{display:block}
+ .welcome>article{padding:20px var(--pad)}
+ .browseWays .ways{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .welcome .hero{padding-top:22px;padding-bottom:43px}
+ .welcome .hero h1{font-size:clamp(46px,9vw,62px)}
+ .welcome .hero p{margin:10px 0}
+ .welcome .editionArt{aspect-ratio:1.55}
+}
+@media(max-width:560px){.browseWays .ways{grid-template-columns:1fr}.quickStart a{padding-block:14px}}
+.pictureTools{margin:12px 0;border:1px solid var(--line);padding:0 14px;font:15px system-ui;color:var(--red)}
+.pictureTools summary{padding:12px 0;cursor:pointer}
+.pictureTools[open]{padding-bottom:12px}
+.pictureTools .workPicker{color:#292821}
+.comparePage .openingObservation{font:clamp(18px,1.55vw,22px)/1.5 Georgia,serif;margin:12px 0;max-width:760px}
+.comparePage .pairQuestion{margin-block:9px}
+.comparePage .pair .savePicture{font:14px system-ui;padding:6px 10px;min-height:38px;margin:4px 0}
+.comparePage .pair.stacked{display:grid;grid-template-columns:minmax(0,1fr)}
+.comparePage .pair.stacked .detailWindow{max-height:62vh;height:auto;aspect-ratio:var(--aspect)}
+.comparePage .pair.stacked img{object-fit:contain}
+.resultJumps,.times{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 22px}
+.resultJumps button,.times a{font:14px system-ui;color:var(--red);padding:10px;border:1px solid var(--line)}
+.times a{padding:12px 19px;font-size:16px}
+.times [aria-current]{background:var(--red);color:#fff}
+#results .topicHeading{scroll-margin-top:20px}
+.walkProgress{display:flex;align-items:center;justify-content:space-between;gap:10px 22px;flex-wrap:wrap;background:#f1ece1;padding:14px var(--pad);font:15px/1.4 system-ui;color:var(--red)}
+.walkProgress span{margin-right:auto;color:#62584b}
+.walkProgress a:last-child{font-weight:600}
+.wander .roomCard small{margin-top:12px}
+.detailGame{max-width:1300px;margin-inline:auto}
+.detailGame h1{font-size:clamp(33px,4vw,55px);margin:12px 0 22px}
+.fragment{display:block;position:relative;overflow:hidden;width:100%;background:#e9e2d4}
+.fragment img,.passage figure .fragment img{position:absolute;display:block;max-height:none;max-width:none;height:auto;object-fit:fill}
+.mystery{max-width:min(100%,610px,65vh);margin-inline:auto}
+.detailGame>.row{justify-content:center}
+.answer{display:grid;grid-template-columns:1.45fr 1fr;gap:4vw;scroll-margin-top:16px}
+.answer h2{margin-top:0}
+.answer .fragment{max-width:340px}
+.cropButton{padding:0;border:0;width:100%;display:block;cursor:zoom-in}
+.recall{font-size:15px;color:var(--red)}
+.passage .closeStudy{margin:0 auto;max-width:570px}
+.passage .closeStudy figcaption{font:14px/1.45 system-ui;margin:10px 0 6px}
+.passage .closeStudy figcaption a{color:var(--red)}
+.passage .closeStudy .credit{font:13px/1.45 system-ui}
+.bruegelPlates:has(>.recall:only-child){display:block}
+@media(max-width:740px){
+ .comparePage:has(.pair) h1{font-size:32px}
+ .comparePage .openingObservation{line-height:1.36}
+ .answer{display:block}
+ .times a{font-size:14px;padding:11px}
+ .walkProgress{font-size:14px}
+}
+.answer figure.plate img{height:auto;max-height:68vh}
+.wander .roomCard img{object-fit:contain}
+.wander .roomCards>a{text-decoration:none}
+.wander .roomCards>a:hover h3{text-decoration:underline}
+@media(max-width:760px){
+ .wander .roomCard img{grid-row:1/3}
+ .wander .roomCard{gap:4px 14px}
+ .wander .roomCard small{margin:0;align-self:end}
+ .wander .roomCard h3{align-self:start}
+ .times{gap:4px}
+ .times a{flex:1;text-align:center;padding:13px 1px;font-size:13px}
+ .resultJumps{gap:6px}
+ .resultJumps button{padding:9px 7px}
+}
+.artistMatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px;margin:10px 0 24px}
+.artistMatches a.tile{display:block;border-left:3px solid var(--red);background:#f0ebdf;padding:12px 16px}
+.artistMatches a.tile span{font:23px/1.2 Georgia,serif}
+.artistMatches a.tile small{display:block;font:14px/1.5 system-ui;letter-spacing:0;text-transform:none;margin:6px 0 0}
+@media(min-width:761px) and (max-width:850px){
+ .welcome{display:grid;grid-template-columns:1fr 1fr}
+ .welcome>article{padding:20px}
+ .welcome .hero h1{font-size:44px}
+}
