@@ -204,18 +204,480 @@ const VisualTrails=(()=>{
         ["A fall becomes a crowd", "Icarus has room to throw out an arm. The falling angels keep getting in one another’s way. Find one hand and try to follow it all the way back to its owner."],
         ["Looking for a foothold", "In the crush of falling bodies there’s hardly a level surface to stand on. In the Flood everyone is trying to reach one. How much free space can you find on the rock?"]
       ]
+    },
+    {
+      slug:"bed", title:"At the bedside",
+      teaser:"Draw back the curtains on a birth, a death and a royal tomb.",
+      pictures:[
+        ["222_1", [0, 5, 97, 91], "Joseph pulling away from an outstretched arm"],
+        ["243_2", [0, 28, 92, 68], "The red cover on Mary’s bed"],
+        ["316_2", [4, 2, 65, 50], "A bed inside the initial"],
+        ["229_2", [11, 36, 77, 43], "The curtains drawn back at the tomb"],
+        ["261_2", [1, 26, 66, 73], "The two heads on their pillows"]
+      ],
+      steps:[
+        ["In a hurry to leave", "Joseph has nearly made it across the room. A hand reaches out from the tangle of bedclothes after him. Beside Mary, Joseph has settled down for a much longer stay. Look at the way his hands rest on his stick."],
+        ["How many visitors?", "There’s a great sweep of red blanket to spare in the Nativity. At the end of Mary’s life a whole company gathers round her. Even the letter enclosing the bed seems to lean in."],
+        ["An opening just wide enough", "The curve of the letter lets us see the bed from the side. Two little figures at the tomb do us much the same kindness by drawing the curtains apart."],
+        ["The next pillow", "From across the room Guillaume has the privacy of a curtained bed. Come close to the royal couple and you can see how little space separates the two pillows. The crowns have stayed on."]
+      ]
+    },
+    {
+      slug:"fish", title:"A very good catch",
+      teaser:"Watch a boat fill up, then see what the sea has left on the beach.",
+      pictures:[
+        ["331_1", [0, 18, 96, 77], "Peter reaching up from the water"],
+        ["245_1", [6, 36, 78, 53], "The boat approaching the figure in red"],
+        ["28_4", [6, 18, 87, 56], "The men hauling in the net"],
+        ["213_1", [0, 29, 92, 69], "The crowd around the catch"],
+        ["352_1", [6, 23, 92, 73], "The runners beside the stranded whale"]
+      ],
+      steps:[
+        ["Which way to shore?", "The little boat tilts steeply above Peter as he struggles in the water. In the green landscape it lies almost level. The man in red gives us somewhere to stand and watch it come in."],
+        ["Getting your back into it", "Pick out the bent figures in the boat. On the tapestry they’re close enough for us to see just how far over the side they have to lean. The birds have arrived in excellent time."],
+        ["Where the fish end up", "The birds have a clear view of the catch from the water’s edge. In the next picture we’d have to elbow our way through a crowd to get anywhere near the fish."],
+        ["A change of scale", "On the busy shore people bend down to see what’s on the ground. Follow the two runners past the fence in the print. It takes quite a walk to get from one end of this creature to the other."]
+      ]
+    },
+    {
+      slug:"support", title:"Who takes the weight?",
+      teaser:"A heavy urn, a limp arm and the effort of getting a man to his feet.",
+      pictures:[
+        ["261_1", [1, 0, 98, 100], "Three women supporting the urn"],
+        ["209_2", [14, 18, 66, 63], "The hands supporting Christ"],
+        ["288_2", [20, 23, 72, 60], "The hunter bending over Procris"],
+        ["31_10", [40, 38, 57, 56], "The men helping Lazarus out of his wrappings"],
+        ["247_2", [13, 13, 72, 51], "The body against the cross"]
+      ],
+      steps:[
+        ["Three backs", "Walk round the monument in your mind. Each woman takes a share of the weight above her. In the relief the load stretches sideways. See how far apart the bearers have to stand."],
+        ["A hand under the shoulder", "Look for the point where Christ’s shoulder comes to rest against another body. Procris still has someone bending over her, but one arm has slipped away towards the ground."],
+        ["A stirring in the limbs", "Procris’s arm hangs from the shoulder. Across the way Lazarus is beginning to bend his limbs again. The men leaning in have a new job to do as the wrappings come loose."],
+        ["Left hanging", "There are hands everywhere around Lazarus. Step back from the crucifix and look at the long uninterrupted space under each arm. The two ends of the wood now carry the weight."]
+      ]
+    },
+    {
+      slug:"arms", title:"The gap under an arm",
+      teaser:"Trace the little shapes of daylight made by elbows, wrists and fingers.",
+      pictures:[
+        ["23_2", [34, 18, 52, 32], "The triangle of air beneath David’s arm"],
+        ["210_1", [34, 17, 49, 60], "The splayed limbs"],
+        ["43_1", [23, 12, 56, 51], "The reaching arm in the engraving"],
+        ["234_2", [7, 4, 91, 45], "The space between the two hands"],
+        ["23_1", [22, 0, 61, 47], "The hands above Christ and the dove"]
+      ],
+      steps:[
+        ["A bronze triangle", "David has planted his hand firmly on his hip. A neat triangle opens up beside his waist. Try finding a gap with three such tidy sides among the sea monster’s outspread limbs."],
+        ["A branch with fingers", "The monster’s limbs divide into smaller and smaller points. Follow the long arm beside the tree in Dürer’s engraving. For a moment it’s surprisingly easy to lose a finger among the twigs."],
+        ["Almost touching", "Leave the tree and look at the small interval between the reaching hands. The stone carver has a delicate problem here. How much stone can come away before a little finger loses its support?"],
+        ["A canopy of hands", "Mary can reach her child without straightening her arm. Look high above the baptism for another pair of hands. There’s room beneath them for a bird, a shower of gold and a stretch of sky."]
+      ]
+    },
+    {
+      slug:"garden", title:"Where the flowers grow",
+      teaser:"Start with a spade and end with a garden made of glass.",
+      pictures:[
+        ["215_1", [0, 32, 56, 68], "The gardeners at work"],
+        ["51_2", [6, 44, 88, 54], "The plants around Mary’s seat"],
+        ["17_12", [5, 61, 90, 37], "The painted garden above the furniture"],
+        ["200_1", [0, 51, 45, 49], "The plant at the lower left"],
+        ["188_1", [8, 7, 36, 47], "Yellow flowers in the lattice"]
+      ],
+      steps:[
+        ["A bed prepared", "The gardeners have cut very straight edges into the ground. Below Mary’s blue robe the flowers grow in a strip so regular you could almost roll it up and carry it away."],
+        ["Walking on flowers", "Mary’s hem comes down to the edge of the flowers. Botticelli sends a whole party across them. Look for a bare foot and see how many blossoms survive between the toes and the next heel."],
+        ["A garden indoors", "There hardly seems an inch of bare earth in Primavera. At the wedding feast a whole patch of green has to make do with a corner beside a piece of furniture. Look low on the left."],
+        ["A plant at the window", "The little plant spreads unevenly towards the light. The glazier had a much more orderly planting scheme. Follow a diagonal across the window and see where the next yellow flower comes up."]
+      ]
+    },
+    {
+      slug:"fruit", title:"What became of the pear?",
+      teaser:"A piece of fruit acquires a face. A flower acquires a whole new geometry.",
+      pictures:[
+        ["199_1", [15, 54, 75, 45], "The pear and its bent stalk"],
+        ["355_1", [12, 10, 73, 52], "The fruit that forms the emperor’s face"],
+        ["188_2", [26, 20, 49, 56], "The leaves around the central medallion"],
+        ["203_2", [11, 12, 75, 66], "The flower inside the interlace"],
+        ["204_2", [22, 1, 56, 67], "One blue tree above the central star"]
+      ],
+      steps:[
+        ["The shape of a nose", "Turn the pear stalk upwards and let the broad end hang down. Arcimboldo has found a very good use for that bulge between the emperor’s cheeks."],
+        ["Round the middle", "Start at the emperor’s nose and work outwards through the fruit. The glazier starts with a little round centre too. A quarter turn would leave the leaves looking much as they do now."],
+        ["Weaving a ring", "The leaves sit comfortably inside their circle of glass. On the red ground a band keeps escaping from the central flower. Follow a single strand until it dives under another."],
+        ["Finding north", "It’s easy to lose your bearings in the interlace. On the plate a tree points straight out from the star. Turn the plate a little and another tree is ready to take its place."]
+      ]
+    },
+    {
+      slug:"mark", title:"Leave your mark",
+      teaser:"From a name under a hand to a word in the middle of a fishing trip.",
+      pictures:[
+        ["354_1", [24, 45, 57, 49], "The signature below the palm"],
+        ["348_1", [15, 19, 70, 53], "The printer’s device"],
+        ["311_2", [2, 11, 62, 63], "The type cases by the windows"],
+        ["198_1", [5, 54, 62, 41], "The black initial beside the insect"],
+        ["42_4", [4, 55, 70, 43], "The lettering between the figures in the boat"]
+      ],
+      steps:[
+        ["Who made this?", "The writing beneath the palm is fine enough to pass for another crease in the skin. The printer gives his mark a shield and a pair of supporters. You could recognise it from across the room."],
+        ["Behind the imprint", "A whole business fits inside that little device. Step inside the printing shop and see how much room the work takes up. The cases nearest the windows get the best of the daylight."],
+        ["Making a letter", "A worker at the case can reach for a ready-made letter. The great black initial on the page has the freedom of a pen stroke. Look at the thin line curling away from the heavy ink."],
+        ["A word goes boating", "The big initial tells us where to begin reading. Find the tiny word ECCE between the figures in the boat. It means ‘look’. The pointing hand tells us where."]
+      ]
+    },
+    {
+      slug:"ladder", title:"How to climb a picture",
+      teaser:"A ladder against a cross leads all the way to the top of a cathedral window.",
+      pictures:[
+        ["314_1", [20, 5, 72, 83], "The men at the ladder"],
+        ["225_1", [51, 7, 43, 44], "The ladder in the upper register"],
+        ["331_2", [5, 38, 90, 42], "Two tiers of small scenes"],
+        ["239_2", [27, 4, 48, 88], "The central division of the altarpiece"],
+        ["189_2", [22, 0, 56, 61], "The narrowing spaces at the apex"]
+      ],
+      steps:[
+        ["One rung at a time", "Look beneath the figure in yellow for a glimpse of the rungs against the blue cross. In the chapel painting the ladder leans into a corner. Open the whole scene to see how high above us he already is."],
+        ["Another storey", "Below the ladder a horizontal border cuts off the scene. Step down across it and a new story begins. The painted panels next door give us several places to stop on each level."],
+        ["A tall neighbour", "One row of little scenes sits neatly on another. Now follow the central strip of the carved altarpiece from bottom to top. The sculptor has made room for figures several times the height of their neighbours."],
+        ["Running out of room", "The carver can keep the compartments square almost to the top. Watch what happens to the glazier’s little pictures as the two sides of the great window begin to close in."]
+      ]
+    },
+    {
+      slug:"crowd", title:"Above the crowd",
+      teaser:"Follow the upward glance from a stone pedestal to a seat of honour.",
+      pictures:[
+        ["256_1", [8, 54, 47, 46], "The figures at the foot of the statue"],
+        ["357_2", [0, 4, 94, 93], "The figures gathered below the Virgin"],
+        ["333_1", [1, 33, 41, 64], "The councillors to the Virgin’s right"],
+        ["3_7", [7, 14, 84, 64], "The canopy above the council"],
+        ["229_1", [17, 4, 64, 56], "The king seated in judgement"]
+      ],
+      steps:[
+        ["Who can see the trouble?", "The statue has a splendid view of the violence below. In the altarpiece a man in a dark habit kneels with his back to us. Follow the turn of his head to find the figures high above her."],
+        ["A place in the front row", "The kneeling man has clear air above her head. The councillors gather so closely together that a face in the second row has to find a space between two heads in front."],
+        ["Room for one more", "Count the heads that fit between the nearest pair of uprights. Under the great canopy the company spreads out in both directions. The poles give us a handy measure of the crowd."],
+        ["An audience of one", "Look for the crowned figure at the centre of the company. Charles has a throne and a crown too. With all the attendants gone, the space immediately in front of him is ours."]
+      ]
+    },
+    {
+      slug:"vault", title:"What holds the roof up?",
+      teaser:"Look inside a dome and follow an arch until it gives way.",
+      pictures:[
+        ["263_2", [10, 2, 65, 63], "The chapel dome and its flanking towers"],
+        ["7_1", [39, 0, 26, 46], "The white lantern above the dome"],
+        ["200_2", [4, 1, 92, 94], "The two figures beneath the vault"],
+        ["234_1", [21, 18, 56, 67], "The three arches above the altar"],
+        ["214_2", [9, 7, 62, 80], "The columns beside the broken arcade"]
+      ],
+      steps:[
+        ["A roof on a roof", "Between the pointed towers a little lantern rises above the chapel. In Florence the white ribs run all the way up the red tiles to meet the lantern. Trace one down to see where the dome begins."],
+        ["Under the ribs", "The white strips on the skyline make the curve easy to follow from outside. Step into the painted room and look up. Here the lines of the ceiling seem to open like a fan above the two figures."],
+        ["Looking through the supports", "Behind the figures you can look between the slender uprights into another space. The striped arches give a much stronger impression of thickness. Watch a dark stripe turn the corner into shadow."],
+        ["Where an arch breaks", "The alternating stones carry your eye all the way over each opening. In the ruined building there’s a stretch you have to supply for yourself. Where would the curve have come down?"]
+      ]
+    },
+    {
+      slug:"battle", title:"In the thick of it",
+      teaser:"Find a single body in a battle that shrinks to the size of a medal.",
+      pictures:[
+        ["206_2", [14, 5, 57, 80], "The raised weapons and interlocking arms"],
+        ["197_1", [1, 12, 65, 62], "The press of fighting on the left"],
+        ["33_3", [19, 42, 58, 56], "The crowd closing around the fallen man"],
+        ["208_1", [25, 39, 50, 37], "The attack beneath Giuliano’s portrait"],
+        ["208_2", [24, 39, 51, 37], "The defence beneath Lorenzo’s portrait"]
+      ],
+      steps:[
+        ["An elbow in the way", "Choose a weapon and trace it back to the hand that holds it. The engraved outlines give you a sporting chance. Among the coloured threads a sleeve can disappear into a horse almost at once."],
+        ["A clearing in the fight", "The fighters leave scarcely a scrap of ground showing. Tintoretto opens up a patch of light at their feet. Follow the ring of leaning shoulders to the man stretched out inside it."],
+        ["A crowd in miniature", "The nearest backs cut off our view of the man on the ground. The medal gives us a little more height. Look past the first row of heads to the attack taking place inside the building."],
+        ["Two sides of an attack", "Use the columns to get your bearings as you turn from Giuliano’s side of the medal to Lorenzo’s. The building stays remarkably still while the little knots of people shift across the floor."]
+      ]
+    },
+    {
+      slug:"fabric", title:"A line around a face",
+      teaser:"Watch a hood draw back until there’s just a thread around a neck.",
+      pictures:[
+        ["239_1", [14, 2, 73, 60], "The mourner’s hood and folded drapery"],
+        ["223_2", [22, 5, 52, 65], "The folds framing the Virgin’s face"],
+        ["1_2", [32, 16, 33, 32], "The edge of the veil in Duccio"],
+        ["56_1", [9, 2, 64, 67], "The ornament beside Mary’s face"],
+        ["25_2", [20, 24, 56, 44], "The line from chin to collar"]
+      ],
+      steps:[
+        ["A fold above the brow", "The mourner’s hood comes so far forward that the eyes are almost in darkness. A bright band arches over Mary’s forehead. You can follow it even where the cloth turns away from the light."],
+        ["How close to the cheek?", "The broad band makes a firm corner beside the temple. Duccio brings a much finer edge down the side of the face. Try following it past the point where cheek and veil are nearly the same colour."],
+        ["Moving the pattern", "There’s a fine strip of decoration to follow along the veil. In the next painting the pattern spreads over the gold behind Mary. Look for the first little curl that touches her hair."],
+        ["The bare neck", "Follow the slope from the ear to the red dress. Giovanna’s profile gives us almost the whole length of the same slope. A slender dark cord crosses it on the way to the collar."]
+      ]
+    },
+    {
+      slug:"chess", title:"What the other hand is doing",
+      teaser:"From playing a tune to cheating at cards, a lot depends on the fingers.",
+      pictures:[
+        ["177_3", [3, 21, 63, 62], "Shepherds making music beneath a tree"],
+        ["228_2", [2, 19, 58, 72], "The players on the opposite side"],
+        ["219_1", [24, 39, 58, 61], "Hands over the chessboard"],
+        ["35_2", [64, 60, 36, 40], "The hand, belt and cards"],
+        ["50_2", [23, 37, 55, 42], "The balance and the open book"]
+      ],
+      steps:[
+        ["Getting a tune out of it", "The shepherds have settled themselves under a tree with plenty of room for their elbows. The angels have to fit one above another. Look at the angle each instrument makes across its player’s body."],
+        ["Whose turn is it?", "A player needs both hands to get a tune out of those strings. At the chessboard one hand is enough to move a piece. Spare a glance for the other hands waiting round the edge."],
+        ["Below the table", "Every move on the chessboard takes place in full view. Caravaggio gives us a privileged seat at the card game. We can see the fingers picking out a card behind the player’s back."],
+        ["A very delicate operation", "The card has to come out without disturbing its neighbours. The man weighing money has an equally good reason to keep his fingers steady. Look for the fine line hanging from them."]
+      ]
+    },
+    {
+      slug:"trade", title:"A day’s work",
+      teaser:"Start at a shoemaker’s counter and work back from a shop to a field.",
+      pictures:[
+        ["226_2", [7, 46, 56, 39], "The shoes on the counter"],
+        ["212_1", [0, 5, 96, 91], "A glimpse of the road through the stall"],
+        ["359_2", [47, 37, 47, 61], "The kneeling butcher"],
+        ["67_1", [0, 20, 99, 75], "The cow and the milkmaid"],
+        ["42_1", [10, 55, 62, 45], "Reapers and a man at rest"]
+      ],
+      steps:[
+        ["The goods out front", "Each shoe has a little space beside it so you can see the shape. The meat seller piles one cut on top of another. Find the narrow gap where you can still see the road outside."],
+        ["Behind the counter", "An animal’s head looks out from the stall at just about our height. In the butcher’s shop we have to look down past a white apron to see what the kneeling man is doing."],
+        ["Two views of a hide", "Long strips of meat hang beside the butcher. In the print the cow is still very much on her feet. Follow the changes in the direction of the little strokes over her ribs."],
+        ["A chance to sit down", "The milkmaid stands beside the cow with a pail. Under Bruegel’s tree a man has already found his place in the shade. His legs stretch out as the cutting goes on behind him."]
+      ]
+    },
+    {
+      slug:"landscape", title:"A long way behind you",
+      teaser:"Find a second story in the distance, then see how much can hide behind a column.",
+      pictures:[
+        ["49_1", [62, 25, 30, 29], "A distant glimpse of the travelling family"],
+        ["64_1", [54, 35, 30, 28], "The chase beyond Christ’s hand"],
+        ["29_3", [0, 24, 66, 74], "The man on the bank"],
+        ["55_1", [0, 0, 37, 46], "The distant landscape through the arcade"],
+        ["79_2", [15, 34, 74, 53], "The view between the columns"]
+      ],
+      steps:[
+        ["Tiny travellers", "There’s a little travelling party almost lost in the brown and green of the wood. Now look beyond the dangling hand in Carpaccio. Something much less leisurely is happening among the trees."],
+        ["From here to the bridge", "The chase is so far back that a hand in front could cover it. Giorgione gives us a man on the near bank. Use his height to judge the distance to the bridge."],
+        ["A strip of blue", "Try covering the figure on the bank with a finger. What’s left of the view? In the palace a column does the covering for us, leaving a sliver of blue beside it."],
+        ["One step sideways", "Move a little to the side in the palace and you might get a better view of the town. Imagine making the same move round the pulpit. Which of the columns would slide across another first?"]
+      ]
+    },
+    {
+      slug:"portrait", title:"Turn your head a little",
+      teaser:"See how much of a face can disappear with the slightest turn.",
+      pictures:[
+        ["65_1", [0, 0, 100, 71], "Luther as a monk"],
+        ["65_8", [0, 0, 100, 71], "Luther wearing a cap"],
+        ["63_1", [14, 23, 60, 44], "The unequal widths of the cheeks"],
+        ["63_2", [26, 22, 49, 27], "The bridge of the nose"],
+        ["45_1", [19, 13, 40, 32], "Mary in profile"]
+      ],
+      steps:[
+        ["Two sittings with Luther", "Put the two chins level in your mind. In the first portrait we can see round the nose to the far cheek. The second gives Luther a cap and takes almost half his face away."],
+        ["The return of an eye", "Follow Luther’s forehead down over the bridge of his nose. On the young man there’s room for an eye beyond that line. Compare the patches of cheek beneath the two eyes."],
+        ["Looking straight at us", "The young man’s mouth sits a little to one side of the space between his eyes. On Christ’s face the nose comes much closer to dividing the picture down the middle. Look where the pupils point."],
+        ["Where the gaze goes", "Christ’s eyes lift towards the upper edge. Mary lowers hers, and the line from her forehead to the tip of her nose leads us down too. Open the whole painting to meet the child."]
+      ]
+    },
+    {
+      slug:"kings", title:"Visitors for a baby",
+      teaser:"Follow a flash of gold into a crowd of kings and out into a busy bedroom.",
+      pictures:[
+        ["211_2", [23, 14, 61, 54], "The gilded head of Paris"],
+        ["51_1", [23, 36, 48, 46], "The crowns among the visitors"],
+        ["17_5", [12, 25, 72, 61], "The kings and their company"],
+        ["22_4", [23, 25, 57, 58], "The gathering around the child"],
+        ["25_1", [59, 49, 37, 50], "Water for the bath"]
+      ],
+      steps:[
+        ["Bright heads", "The gilding picks Paris’s head out against the dark bronze of his body. Among the visitors to the child, gold appears on so many heads that it takes a moment to sort crowns from haloes."],
+        ["Making way", "Look for the heads that have dropped below the level of the crowd. Botticelli lets us see the backs of the kneeling visitors. Their shoulders lead us up the steps to the child."],
+        ["The gap in the middle", "Botticelli leaves an approach to the family between the two groups. Leonardo’s visitors press in from every angle. Find the little patch of light that still belongs to mother and child."],
+        ["An everyday arrival", "The kings have travelled a long way to kneel beside a baby. In the bedroom the women nearest the baby have a bath to organise. Follow the stream from the jug to the basin."]
+      ]
+    },
+    {
+      slug:"balance", title:"Hands together",
+      teaser:"Two tiny donors grow to fill the picture. Watch what happens to their hands.",
+      pictures:[
+        ["336_1", [1, 44, 49, 51], "The two kneeling donors"],
+        ["61_1", [11, 37, 55, 51], "The kneeling donor and the child"],
+        ["19_7", [30, 43, 70, 55], "Tommaso’s hands"],
+        ["19_8", [0, 44, 70, 56], "Maria’s hands"],
+        ["220_1", [3, 43, 65, 55], "Catherine’s hand at her breast"]
+      ],
+      steps:[
+        ["How small can a person be?", "The kneeling pair scarcely reach the level of the great figures beside them. Look for the man in the patterned robe in the next painting. Compare his head with the child’s."],
+        ["A private audience", "The little donor’s joined hands point into a scene we can see. Memling comes so close to Tommaso that the hands nearly reach the edge. Whoever he’s addressing is outside the frame."],
+        ["Meeting halfway", "Imagine pushing the portraits together until the two dark edges touch. His fingers slope up to the right, hers to the left. How far apart would their fingertips be?"],
+        ["An open hand", "Maria’s fingers lie closely together below her necklace. Catherine spreads hers lightly across the edge of her dress. The little gaps let the colour of the dress show through."]
+      ]
+    },
+    {
+      slug:"floor", title:"A patch of pavement",
+      teaser:"Trace a tiled floor out into the street and join a procession in Venice.",
+      pictures:[
+        ["53_1", [5, 61, 89, 39], "The feet and the lines in the paving"],
+        ["222_2", [7, 50, 85, 48], "The pavement beneath the witnesses"],
+        ["4_10", [20, 53, 48, 37], "The dancers in the street"],
+        ["62_2", [31, 46, 46, 37], "The procession across the square"],
+        ["81_2", [6, 3, 90, 82], "The converging rooflines"]
+      ],
+      steps:[
+        ["A place to stand", "Start at a pair of feet and follow the nearest joint in the floor. The painted stripes lead us towards the throne. Among the wedding guests the shoes keep interrupting the lines."],
+        ["Room to dance", "At the betrothal everyone seems to have found a place and settled there. The dancers have persuaded a whole street to give them room. Try tracing the path of the chain across the ground."],
+        ["Keeping in line", "The dancers can pull their line into a curve by joining hands. In Venice the participants have to keep their distance. Find a corner where the procession starts to turn."],
+        ["A square in miniature", "Use the long lines of the square to carry your eye towards the buildings. In the mosaic a few steps and a handful of sloping roof edges have to do much of that work."]
+      ]
+    },
+    {
+      slug:"monster", title:"A mouth you could walk into",
+      teaser:"A dragon grows large enough to swallow a crowd. Then a doorway opens.",
+      pictures:[
+        ["332_1", [4, 25, 92, 72], "The horse rearing above the dragon"],
+        ["238_2", [19, 36, 68, 43], "The dragon beneath the horse"],
+        ["227_1", [41, 5, 59, 71], "The jaws of Hell"],
+        ["8_4", [44, 32, 29, 47], "The figures at the gate of Eden"],
+        ["10_5", [40, 0, 60, 75], "Adam and Eve"]
+      ],
+      steps:[
+        ["Under the horse", "Follow the white horse’s forelegs down to the creature on the ground. In the stone version the dragon has very little depth to retreat into. Its body curls back under the horse."],
+        ["A dangerous opening", "Look for the gap between the dragon’s jaws. The painter of Hell has enlarged that opening until a whole group of people can stand inside. See where the teeth come down above their heads."],
+        ["Getting out", "The people in the dark opening look towards the light. On the bronze door a figure overhead directs two people out of a gateway. This time leaving is the terrible part of the story."],
+        ["The walk away", "Find the narrow strip between the couple and the upright edge of the gate. Masaccio gives us that same moment from close enough to see what each of them does with their hands."]
+      ]
+    },
+    {
+      slug:"red", title:"The weight of cloth",
+      teaser:"Follow a loose end from a fleeing man’s arm to the foot of a throne.",
+      pictures:[
+        ["218_2", [6, 8, 69, 69], "The loop of cloth below the elbow"],
+        ["205_1", [0, 39, 68, 58], "The grey sleeve across Christ’s body"],
+        ["52_1", [14, 16, 71, 51], "Anne’s red mantle behind Mary"],
+        ["81_1", [13, 27, 69, 51], "The folds across Anna’s lap"],
+        ["224_2", [3, 12, 90, 88], "The folds at the base of the throne"]
+      ],
+      steps:[
+        ["Caught at the elbow", "A little loop of cloth swings free under Joseph’s arm. The grey sleeve across Christ’s body has come to rest. You can see where the folds flatten as they meet the body underneath."],
+        ["An arm around someone", "The grey arm runs diagonally across the man it supports. Step back from the three figures in the next painting. Anne’s red mantle wraps round the smaller blue shape almost as an arm would."],
+        ["Unfolding the red", "Anne’s red rises behind Mary on both sides. In the bedroom it spreads sideways over the bed. Follow the narrow bright ridges to find the shape of the knees below."],
+        ["Still falling", "The folds on the bed have room to run out gently. At the base of the throne a sharp change of level makes the cloth turn a corner. Look along the bottom for the letters."]
+      ]
+    },
+    {
+      slug:"frame", title:"Along the edge",
+      teaser:"A lock, a doorway and the small decisions that give a story its shape.",
+      pictures:[
+        ["195_2", [32, 27, 56, 57], "The carving around the lock"],
+        ["238_1", [19, 5, 66, 67], "The relief framed by stone tracery"],
+        ["83_1", [8, 6, 80, 67], "The arch and the flowering border"],
+        ["194_1", [18, 17, 33, 67], "The miniature on the left-hand page"],
+        ["5_8", [15, 30, 69, 62], "The openings in the gilded frame"]
+      ],
+      steps:[
+        ["An awkward hole", "The maker of the casket had to leave a space for the lock. Look at the figures pressed up against it. Above the doorway the carver has the opposite problem of filling the space left over by a curve."],
+        ["A flowering arch", "Follow the little points of stone above the horse. The painted arch on the page sprouts finer tendrils. See how far one of them can travel down the side before it meets the writing."],
+        ["When the edge runs out", "The first page has a garden’s worth of colour around its scene. On the open book look at the drawing above the red writing on the left. Where exactly does that crowd come to an end?"],
+        ["Neighbours", "The gutter of the book keeps the two pictures apart when the pages lie open. The gilded uprights give the saints their own spaces too. Look up to see which figures get a second storey."]
+      ]
+    },
+    {
+      slug:"throne", title:"A seat of honour",
+      teaser:"Start at a queen’s elbow and end beneath a suspended egg.",
+      pictures:[
+        ["287_1", [33, 21, 67, 60], "The expanse of upholstery beside Mary"],
+        ["224_1", [6, 17, 86, 51], "The Child on the Virgin’s knee"],
+        ["220_2", [1, 24, 98, 75], "The child resting a hand on a globe"],
+        ["80_1", [18, 5, 55, 44], "The Nativity above the arch"],
+        ["14_4", [12, 4, 77, 76], "The egg above Mary"]
+      ],
+      steps:[
+        ["Room to spare", "The padded arm of Mary Tudor’s chair extends towards us beyond her hand. The Virgin has company on her seat. Look for the point where the child’s weight comes down on her knee."],
+        ["A restless sitter", "The first child sits upright, fitted into the curve of an arm. Longhi’s child has one leg dangling over the edge and a hand resting on a globe. Where could he put his foot?"],
+        ["Where to lay the baby", "Follow the pale cloth over the carved edge beneath the child. In the stone Nativity there are bodies and folds everywhere. Start at the reclining mother to find the much smaller bundle."],
+        ["A quiet interval", "The carver has filled the space above the arch almost to the last corner. Piero leaves a great stretch of air above the sleeping child. In the middle of it hangs a single pale egg."]
+      ]
+    },
+    {
+      slug:"peril", title:"The instant before a fall",
+      teaser:"Watch a raised arm set off a chain of alarms.",
+      pictures:[
+        ["256_2", [21, 31, 58, 45], "The figure with a raised weapon"],
+        ["216_2", [26, 46, 63, 50], "The fallen strongbox"],
+        ["67_2", [39, 29, 60, 67], "The crowd around Saul"],
+        ["54_1", [14, 24, 63, 72], "Peter and the fallen magician"],
+        ["82_1", [3, 3, 93, 81], "A shepherd shielding his face"]
+      ],
+      steps:[
+        ["A blow about to land", "The man in yellow has lifted his weapon high above the fountain steps. In the print the struggle has already reached the ground. Look for the corner of the box poking out from beneath the fighters."],
+        ["What’s down there?", "The men press in from either side of the box. In the crowd around Saul the horses make it particularly difficult to see what’s happened. Look for a gap between their legs."],
+        ["Clearing the ground", "Saul nearly disappears among the onlookers. The painter gives the fallen magician an extraordinary amount of room. Even the people at the back have a good view of him."],
+        ["A warning from above", "Peter stands beside a man who has fallen. The shepherd is almost horizontal in the air. Look at the hand he’s flung up to shield his face. Open the whole scene to see what has startled him."]
+      ]
     }
   ]
+  const subjects={
+  "Faces and gestures": [
+    "hair",
+    "hands",
+    "feet",
+    "portrait",
+    "balance",
+    "arms"
+  ],
+  "Daily life": [
+    "dinner",
+    "bed",
+    "chess",
+    "trade",
+    "glass",
+    "painters"
+  ],
+  "Nature": [
+    "animals",
+    "garden",
+    "fish",
+    "fruit",
+    "landscape",
+    "monster"
+  ],
+  "Buildings and spaces": [
+    "distance",
+    "doors",
+    "vault",
+    "floor",
+    "ladder"
+  ],
+  "Storytelling": [
+    "battle",
+    "peril",
+    "air",
+    "kings",
+    "crowd",
+    "support",
+    "throne"
+  ],
+  "Materials and patterns": [
+    "margins",
+    "mark",
+    "cloth",
+    "red",
+    "frame",
+    "fabric"
+  ]
+}
   const path=(t,i=0)=>'#trails/'+t.slug+'/'+(i+1)
   function fragment([id,box,alt]){
     const [width,height]=W[id].size||artworkSize[id]
     const ratio=width*box[2]/(height*box[3])
     return Explore.crop(id,box,alt).replace('style="','style="--ratio:'+ratio+';')
   }
+  let subject='All'
   function index(){
     main.innerHTML=`<section class="visualTrails">
-      <small>Five works in each trail</small><h1>Visual trails</h1>
+      <small>${trails.length} trails · Five works each</small><h1>Visual trails</h1>
       <p class="vtIntro">Choose a pair of pictures. At each turn one picture stays and a new one joins it. What catches your eye the second time?</p>
+      <div class="vtFilters" role="group" aria-label="Filter trails by subject">
+        ${['All',...Object.keys(subjects)].map(name=>`<button aria-pressed="${name===subject}">${name}</button>`).join('')}
+      </div>
       <div class="vtGrid">${trails.map(t=>`<a href="${path(t)}">
         <div class="vtPreview">${t.pictures.slice(0,2).map(pic=>{
           const [id,[,,w,h]]=pic,[width,height]=W[id].size||artworkSize[id]
@@ -224,6 +686,15 @@ const VisualTrails=(()=>{
         <h2>${t.title} →</h2><p>${t.teaser}</p>
       </a>`).join('')}</div>
     </section>`
+    const buttons=main.querySelectorAll('.vtFilters button')
+    const cards=main.querySelectorAll('.vtGrid a')
+    function filter(name){
+      subject=name
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===name)))
+      cards.forEach((card,i)=>{card.hidden=name!=='All'&&!subjects[name].includes(trails[i].slug)})
+    }
+    buttons.forEach(b=>b.onclick=()=>filter(b.textContent))
+    filter(subject)
   }
   function panel(pic){
     const [id,,alt]=pic,w=W[id]
@@ -237,7 +708,9 @@ const VisualTrails=(()=>{
     if(!t)return index()
     const i=/^[1-4]$/.test(step)?Number(step)-1:0
     const [heading,prose]=t.steps[i],pair=t.pictures.slice(i,i+2)
-    const next=trails[(trails.indexOf(t)+1)%trails.length]
+    if(subject!=='All'&&!subjects[subject].includes(slug))subject='All'
+    const choices=subject==='All'?trails:trails.filter(item=>subjects[subject].includes(item.slug))
+    const next=choices[(choices.indexOf(t)+1)%choices.length]
     main.innerHTML=`<section class="visualTrails vtStory">
       <div class="vtTop"><a href="#trails">← Visual trails</a><small>Pair ${i+1} of 4</small></div>
       <h1>${t.title}</h1>

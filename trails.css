@@ -50,3 +50,8 @@
  .vtSteps div{grid-column:1/3;grid-row:2;justify-content:center}
  .vtSteps>a:first-child{border:1px solid var(--line)}
 }
+
+.vtFilters{display:flex;flex-wrap:wrap;gap:8px;margin:-10px 0 28px}
+.vtFilters button{font:15px/1.2 system-ui;min-height:44px;padding:9px 13px}
+.vtFilters button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:white}
+.vtGrid a[hidden]{display:none}
