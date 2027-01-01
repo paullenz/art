@@ -1262,10 +1262,10 @@ function gothicRoom(){
  const pair=(heading,people,detail,l,r,action)=>`<h2>${heading}</h2><p>${detail}</p>${grid(people.map(n=>A[n]))}<p>${link('compare/'+l+'/'+r,action+' →')}</p>`
  main.innerHTML=`<section><small>Gothic workshops · England and France</small><h1>From the floor to the scaffold</h1>
  <p>How much of a window can you see from the choir? What can you tell about a roof by looking at the empty floor beneath it? Six accounts of the people who made things to be seen from a distance.</p>
- ${pair('The glaziers’ board',[188,189],'At Rouen a flower has to fit against a border. At York the company of heaven has to fit beneath an arch.','189_2','188_3','Compare the last few feet of glass with a repeating pattern')}
+ ${pair('The glaziers’ board',[188,189],'The glazier’s pattern ends where the stonework begins. At Rouen the awkward bit is the flower beside the border. At York a whole company of heavenly figures has to fit under the arch.','189_2','188_3','Glass at the edge of the window')}
  ${pair('How much room is there?',[190,192],'A carpenter has to span twenty metres without a column. An alabaster carver has five centimetres of depth in which to stage an arrest.','190_1','79_2','Look under the roof at Westminster and the pulpit at Pisa')}
  <p>${link('compare/192_3/79_1','Compare the Nottingham burial with the Nativity in Pisa →')}</p>
- ${pair('What the royal accounts bought',[193,191],'One queen ordered her own tomb. Another needed two effigies. Compare a plaster copy of an English bronze with a fragment of a French marble.','193_1','191_1','Look for the missing sceptre and crown')}
+ ${pair('What the royal accounts bought',[193,191],'One queen ordered her own tomb. Another had two effigies made. What survives here is a plaster cast of an English bronze and a fragment of a French marble.','193_1','191_1','The missing sceptre and crown')}
  <div class="row">${link('compare/189_2/190_1','Where the stonework ends')}${link('t0','Gothic Europe')}${link('t12','Relief and casting')}${link('gallery','Gallery')}</div></section>`
 }
 
@@ -1273,9 +1273,9 @@ function bookRoom(){
  const pair=(heading,people,detail,l,r,action)=>`<h2>${heading}</h2><p>${detail}</p>${grid(people.map(n=>A[n]))}<p>${link('compare/'+l+'/'+r,action+' →')}</p>`
  main.innerHTML=`<section><small>Books, ivory and tapestry · 1310–1596</small><h1>Changing hands</h1>
  <p>A queen leaves a book to a king. A merchant sells the same war several times. An emperor gives his grandfather’s handwriting collection to a painter with a remarkable eye for insects.</p>
- ${pair('What happens when you open it?',[194,195],'In Paris an illuminator puts a queen inside a letter. An ivory carver has to leave a place for a lock.','194_1','195_1','Set a page of prayer beside a box of secrets')}
+ ${pair('What happens when you open it?',[194,195],'A Parisian illuminator could fit a queen inside a letter. On an ivory box the carver had to plan the scene around the lock.','194_1','195_1','A prayer book and an ivory box')}
  ${pair('Two dukes of Burgundy',[196,197],'A book ordered for one duke passes to his son. The city of Bruges gives the younger man a set of tapestries. How can we tell which pieces have survived?','196_1','197_1','Find the gateway and the tent')}
- ${pair('Thirty years between the pen and the brush',[198,199],'Start with Georg Bocskay’s black and gold writing. Follow Joris Hoefnagel into the spaces left around it and on to the alphabet he added.','198_1','199_3','Compare the scribe’s flourish with the painter’s ruled lines')}
+ ${pair('Thirty years between the pen and the brush',[198,199],'Georg Bocskay left generous spaces around his black and gold script. Decades later Joris Hoefnagel filled them and added an alphabet of his own.','198_1','199_3','The flourish and the ruled line')}
  <div class="row">${link('gothicwork','Gothic workshops')}${link('t26','Patronage')}${link('gallery','Gallery')}</div></section>`
 }
 
@@ -1283,8 +1283,8 @@ function iberiaRoom(){
  const pair=(heading,people,detail,l,r,action)=>`<h2>${heading}</h2><p>${detail}</p>${grid(people.map(n=>A[n]))}<p>${link('compare/'+l+'/'+r,action+' →')}</p>`
  main.innerHTML=`<section><small>Iberia · 1299–1567</small><h1>From Cervera to Évora</h1>
  <p>Who could travel? A painter took vows in Portugal. A book went to Lisbon five centuries after its scribe broke his leg in Catalonia. A potter could send a dish to Florence and face restrictions on leaving his own town.</p>
- ${pair('Two painters from the north',[200,201],'A royal cupboard and a monastic altar call for quite different sizes of picture. Find the smaller scenes hidden inside each one.','200_2','201_1','Compare a visit to Mary in Castile and one near Évora')}
- ${pair('Animals at the edges',[202,203],'The Cervera Bible preserves the names of three men. In Granada the surviving clue to the scale of an industry is a lion cut in half.','202_2','203_1','Compare a double page with a silk repeat')}
+ ${pair('Two painters from the north',[200,201],'Small scenes are tucked away in both the paintings for a royal cupboard and those for a monastic altar.','200_2','201_1','Two visits to Mary, in Castile and near Évora')}
+ ${pair('Animals at the edges',[202,203],'Three men left their names in the Cervera Bible. A weaver in Granada left a different sort of evidence. A lion cut in half offers a clue to the scale of silk production in Granada.','202_2','203_1','Animals in the Bible and on silk')}
  ${pair('A second order',[204,205],'A queen specifies the finish of her dishes. Several versions of a favourite painting differ in the placement of one hand. How much could the customer choose?','204_2','204_3','Compare two dishes almost exactly the same size')}
  <p>${link('compare/205_1/160_1','See how Morales and Juan de Juni support the body of Christ →')}</p>
  <div class="row">${link('bookarts','Books, ivory and tapestry')}${link('a161','Vasco Fernandes')}${link('a162','Jorge Afonso')}${link('gallery','Gallery')}</div></section>`
@@ -1294,7 +1294,7 @@ function bronzeRoom(){
  const pair=(heading,people,detail,l,r,action)=>`<h2>${heading}</h2><p>${detail}</p>${grid(people.map(n=>A[n]))}<p>${link('compare/'+l+'/'+r,action+' →')}</p>`
  main.innerHTML=`<section><small>Italian workshops · Florence, Padua, Ravenna and Mantua</small><h1>Who made the bronze?</h1>
  <p>One man made the model. Another poured the metal. A third may have fitted the inkpot several centuries later. Start with two brothers in Florence and a silver cross whose makers had to agree where to divide the work.</p>
- ${pair('The Pollaiuolo brothers',[206,207],'The order for the cross names three men. The final payment names two. A painting made by the brothers has kept art historians busy dividing up six archers.','206_2','206_3','Compare the fighters with the archers')}
+ ${pair('The Pollaiuolo brothers',[206,207],'Three men are named in the commission for the cross, only two in the record of the final payment. Deciding which brother painted which of the six archers has proved trickier still.','206_2','206_3','An archer needs room for his elbow')}
  ${pair('An emperor for a prince',[208,211],'A Florentine medal went to the Ottoman sultan. In Mantua a family of collectors acquired its own Roman emperors.','208_4','211_3','Compare two imperial portraits')}
  ${pair('The contents of a desk',[209,210],'One creature balances on two hooves. The other lies flat on its stomach. Which one could be made with half a mould?','209_1','210_1','Put Pan beside the sea monster')}
  <p>${link('compare/208_1/208_2','Turn over the medal of the Pazzi conspiracy →')}</p>
@@ -1307,8 +1307,8 @@ function marketRoom(){
  <p>What was a day’s painting worth? We have a price for the clothes in a portrait, an advertisement for land above a butcher’s stall and an inventory of 1,607 copper plates. Follow the money from a market to a kitchen and into a print shop.</p>
  ${pair('Who is cooking?',[212,213],'A cook has barely enough room to hold a spit. In a second kitchen there is enough food for a banquet and nobody to take it to the table.','212_4','213_2','Compare the two kitchens')}
  <p>${link('compare/42_6/42_7','See who gets through the door in Bruegel’s kitchens →')}</p>
- ${pair('A change of hands',[214,215],'Two prints after Pieter Bruegel. The man who etched the trees in one employed somebody else to engrave the wheat in the other.','214_3','215_2','Compare the lines in wood and straw')}
- ${pair('The woman in the doorway',[216,217],'Follow a publisher from a tiny figure in an imaginary street to a portrait with a date. How secure is the identification?','216_1','217_1','Look for Volcxken Diericx')}
+ ${pair('A change of hands',[214,215],'The man who etched Bruegel’s trees hired someone else to engrave the wheat in another of Bruegel’s designs.','214_3','215_2','Wood and straw in print')}
+ ${pair('The woman in the doorway',[216,217],'Could the tiny figure in an imaginary street be the publisher Volcxken Diericx? A dated portrait offers a chance to check.','216_1','217_1','The figure in the street and the portrait')}
  <div class="row">${link('a42','Pieter Bruegel')}${link('t59','Print and trade')}${link('a68','Catharina van Hemessen')}${link('gallery','Gallery')}</div></section>`
 }
 
@@ -1329,7 +1329,7 @@ function earlyRoom(){
  const pair=(heading,people,detail,l,r,action)=>`<h2>${heading}</h2><p>${detail}</p>${grid(people.map(n=>A[n]))}<p>${link('compare/'+l+'/'+r,action+' →')}</p>`
  main.innerHTML=`<section><small>Siena and Barcelona · 1260–1400</small><h1>Before 1400</h1>
  <p>Two Madonnas in Siena have acquired new faces. An abbess in Barcelona ordered paintings in oil and got fresco. How much of the original commission can we still see?</p>
- ${pair('Two dates in Siena',[223,224],'One painting gives the year 1261. The other appears to be forty years older. Start by looking at the parts the later painters left alone.','223_1','224_1','Compare the two thrones')}
+ ${pair('Two dates in Siena',[223,224],'The date 1261 survives on one painting. The other may be forty years older, though later painters have worked on it too.','223_1','224_1','What survives of the two thrones?')}
  ${pair('Father and son',[225,226],'The abbess and the shoemakers had quite different ideas about the stories they wanted told. The Bassas worked for both in 1346.','225_1','226_1','From a private cell to a guild chapel')}
  ${pair('The tailor’s sons',[227,228],'Look for two small helmets at the foot of one picture and a very small organ in the other.','227_3','228_1','Compare the royal family and the musicians')}
  <div class="row">${link('a0','Cimabue')}${link('a1','Duccio')}${link('t3','The Sienese school')}${link('t4','Painting into wet plaster')}${link('gallery','Gallery')}</div></section>`
@@ -1341,14 +1341,14 @@ function sculptureRoom(page){
  main.innerHTML=`<section><small>Sculpture and building · ${italy?'Italy · 1265–1368':'Crown of Aragon · 1336–1457'}</small><h1>${italy?'The sculptors’ Italy':'The king and his sculptors'}</h1>
  ${italy?`
  <p>A king lends a sculptor to a city. A cathedral loses its master of works to the enemy. In a small town in Tuscany a bishop has trouble persuading the congregation to get up in the morning.</p>
- ${pair('The last visitors',[229,230],'Two cardinals lie in state. A pair of young men will keep the curtains open for as long as you need.','229_2','230_3','Compare the two beds')}
- ${pair('How far can a story travel?',[231,232],'Walk round a box in Massa Marittima or across the front of a cathedral in Orvieto.','231_3','232_3','Look for the animals')}
- ${pair('Two generations in Pisa',[233,234],'A family of sculptors worked in gold, bronze and marble. Follow a fold from a seated woman to a standing mother.','233_3','234_2','Compare the cloth')}
+ ${pair('The last visitors',[229,230],'The cardinals lie in state on beds beneath curtains. The sculptors included the young men who hold the curtains back.','229_2','230_3','The view between the curtains')}
+ ${pair('How far can a story travel?',[231,232],'The story on the box at Massa Marittima continues round the corner. In Orvieto it stretches across the cathedral façade.','231_3','232_3','Animals on the shrine and the façade')}
+ ${pair('Two generations in Pisa',[233,234],'Gold, bronze and marble all passed through this family’s workshops. The same problem recurs whenever a sculptor has to suggest the shape of a knee beneath heavy cloth.','233_3','234_2','Faith seated and the Virgin standing')}
  <p>${link('stonearagon','Cross to the workshops of the Crown of Aragon →')}</p>`:`
  <p>One royal commission kept several generations busy. Follow a shipment of alabaster from the quarries to the coast and find out who got paid for carving it.</p>
- ${pair('The king’s order',[235,236],'Two men shared the commission for the royal tombs. For a closer look at their workshops start with two altarpieces.','235_3','236_1','Compare two reliefs')}
- ${pair('Who collected the money?',[237,238],'A father worked under slavery. His son received compensation when he underpriced a job. Both transactions survive in the accounts.','237_1','238_1','Look at the small heads')}
- ${pair('From a choir stall to a castle',[239,240],'A sculptor who learnt his craft as a child and a builder whose colleagues finished the great hall after his death.','239_3','240_3','Compare two vaults')}
+ ${pair('The king’s order',[235,236],'The sculptors shared a commission for the royal tombs. Their altarpieces give us a closer view of how each workshop carved figures in relief.','235_3','236_1','Depth and shadow in two reliefs')}
+ ${pair('Who collected the money?',[237,238],'The accounts record the father’s work while he was enslaved. Years later, when his son set too low a price for a job, the accounts show an extra payment to him.','237_1','238_1','Small faces above a doorway')}
+ ${pair('From a choir stall to a castle',[239,240],'The sculptor began learning his craft as a child. The builder left a great hall for his colleagues to finish. In both buildings some of the most intricate work is overhead.','239_3','240_3','Figures among the vault ribs')}
  <p>${link('stoneitaly','Visit the Italian workshops →')}</p>`}
  <h2>Across the Mediterranean</h2><p>${link('compare/232_4/238_1','Two stories above and beside doorways →')}</p>
  <div class="row">${link('before1400','Before 1400')}${link('bronzes','Who made the bronze?')}${link('gallery','Gallery')}</div></section>`
@@ -1360,14 +1360,14 @@ function northernRoom(page){
  main.innerHTML=`<section><small>Northern workshops · ${painted?'Hamburg to the Alps':'The Rhine, Ulm and Nuremberg'}</small><h1>${painted?'When the wings open':'The weight of a carving'}</h1>
  ${painted?`
  <p>A painting on the back of a door can be the most frequently seen part of an altarpiece. Start in Hamburg with two very different ways of telling a story.</p>
- ${pair('Two churches in Hamburg',[241,242],'The world comes into existence in a series of small compartments. A few streets away a company of merchants commissions the murder of an English archbishop in paint.','241_2','242_1','Look for the shepherds')}
- ${pair('Visitors at the bedside',[243,244],'A new frame costs a painting more than half its surface. In Cologne a visiting painter pays to have a picture opened.','243_2','244_1','Compare two mothers')}
- ${pair('Out on the lake and inside the shrine',[245,246],'A fishing boat on a closed wing in Geneva and the lavish display behind two sets of doors at St Wolfgang.','245_1','246_1','Compare two states of an altar')}
+ ${pair('Two churches in Hamburg',[241,242],'Only a few streets separated a painted account of the Creation, divided into small compartments, from the scenes of an English archbishop’s murder that Hamburg merchants commissioned.','241_2','242_1','How far away are the shepherds?')}
+ ${pair('Visitors at the bedside',[243,244],'More than half of one painting was lost when it was cut to fit a new frame. In Cologne we even know of a visiting painter who paid to see an altarpiece opened.','243_2','244_1','Two mothers at the Nativity')}
+ ${pair('Out on the lake and inside the shrine',[245,246],'Visitors to Geneva could see a fishing boat when the altarpiece was shut. At St Wolfgang the full display lay behind two sets of doors.','245_1','246_1','What the wings conceal')}
  <p>${link('northcarving','Follow the carvers south →')}</p>`:`
  <p>Look for a warranty against the weather, a misleading monogram and the man kneeling under twenty metres of masonry.</p>
- ${pair('Two men above the visitor',[247,248],'One figure has come in from a cemetery. A copy stands in for another at the entrance to Ulm Minster.','247_2','248_2','Compare the two viewpoints')}
+ ${pair('Two men above the visitor',[247,248],'The cemetery cross has come indoors. At the entrance to Ulm Minster a copy still gives visitors the original view from below.','247_2','248_2','Looking up at Christ')}
  ${pair('Father and son',[249,250],'The Erhart workshops in Ulm and Augsburg supplied churches with figures large enough to shelter a congregation in miniature.','249_4','250_3','Who holds the cloak?')}
- ${pair('Opposite problems in one choir',[251,252],'In Nuremberg one man builds up from the floor. Another hangs nearly a tonne of carving over the congregation.','251_1','252_1','Look up in St Lorenz')}
+ ${pair('Opposite problems in one choir',[251,252],'Nearly a tonne of carving hangs over the congregation in St Lorenz. Nearby another carving rises from the floor of the church.','251_1','252_1','How the carvings stay in place')}
  <p>${link('northwings','Return to the painted wings →')}</p>`}
  <h2>Inside two shrines</h2><p>${link('compare/246_2/249_2','St Wolfgang and Blaubeuren · find the floor under each figure →')}</p>
  <div class="row">${link('before1400','Before 1400')}${link('stoneitaly','Italian sculpture')}${link('prints','Dürer’s print room')}${link('gallery','Gallery')}</div></section>`
@@ -1379,14 +1379,14 @@ function frenchRoom(page){
  main.innerHTML=`<section><small>France and its neighbours · ${faces?'Books, portraits and ceremonies':'The Loire, Lorraine and the royal houses'}</small><h1>${faces?'Faces at court':'Building for the living and the dead'}</h1>
  ${faces?`
  <p>A sitter remembers to write on the back of a portrait. A collector cuts up a book. Follow the clues which allow us to put names to faces and pages back in order.</p>
- ${pair('In the company of saints',[253,254],'The queen takes her own prayer book into a picture. The Duke of Bourbon has a personal introduction to the Virgin.','253_1','254_1','Compare the introductions')}
+ ${pair('In the company of saints',[253,254],'The queen brings her prayer book with her. The Duke of Bourbon has someone to introduce him to the Virgin.','253_1','254_1','An audience with the Virgin')}
  ${pair('Painting for a crowd',[255,256],'An illuminator takes over a book left unfinished for decades. A designer of royal entries finds a use for a Roman square.','255_1','256_1','From a wood to a public square')}
- ${pair('People passing through Lyon',[257,258],'One man has his portrait put into a book of love poems. Another leaves unusually helpful instructions for the future owners of his likeness.','257_3','258_2','Two men with names')}
+ ${pair('People passing through Lyon',[257,258],'The two men are both called Pierre. One chose a book of love poems for his portrait. The other left unusually precise instructions for the people who would own his.','257_3','258_2','Two portraits of Pierre')}
  <p>${link('frenchstone','Follow Jean Perréal’s design to Nantes →')}</p>`:`
  <p>Begin with four formidable women at a tomb in Nantes. End in Paris with a column that survived the demolition of the queen’s house.</p>
- ${pair('What becomes of a prince?',[259,260],'In Nantes angels look after a pair of cushions. In Bar-le-Duc the Prince of Orange has work to do after his death.','259_1','260_1','Standing and lying down')}
- ${pair('Two hearts in one church',[261,262],'The heart of the king and that of the constable were entrusted to the same religious community in Paris. Compare the jobs their families gave the sculptors.','261_1','262_2','Look at the bearers')}
- ${pair('From a courtyard to a dome',[263,264],'Two architects with experience of Rome find ways to keep a well accessible and put a staircase in the right place.','263_1','264_2','Look beneath the windows')}
+ ${pair('What becomes of a prince?',[259,260],'Angels tend the cushions beneath the heads of the dead in Nantes. At Bar-le-Duc the sculptor chose to show the Prince of Orange on his feet.','259_1','260_1','Two ways of remembering the dead')}
+ ${pair('Two hearts in one church',[261,262],'The families of the king and the constable entrusted their hearts to the same religious community in Paris. Each family commissioned a monument to hold the vessel containing the heart.','261_1','262_2','The women carrying the vessels')}
+ ${pair('From a courtyard to a dome',[263,264],'For two architects who had studied in Rome, the plans turned on practical details. A well had to remain accessible and a staircase needed room.','263_1','264_2','The masonry beneath the windows')}
  <p>${link('frenchfaces','Return to the painters →')}</p>`}
  <h2>A commission for two trades</h2><p>${link('compare/257_2/259_1','Jean Perréal and Michel Colombe · from a painted couple to a tomb →')}</p>
  <div class="row">${link('bookarts','Books and their makers')}${link('northwings','Painted wings')}${link('gallery','Gallery')}</div></section>`
@@ -1398,14 +1398,14 @@ function italianRoom(page){
  main.innerHTML=`<section><small>Sixteenth-century Italy · ${figures?'Painters and patrons':'Commissions and workshops'}</small><h1>${figures?'Figures in Florence and Parma':'From table to town square'}</h1>
  ${figures?`
  <p>Several of these painters once shared a workshop. Two shared a particularly exacting customer. Follow them from the entrance court of a Florentine shrine to a room reflected in a hand mirror.</p>
- ${pair('How to carry a body',[265,266],'One mother has the use of a ledge, a sheet and both hands. The other is in some danger of collapsing herself.','265_4','266_1','Follow the hands')}
- ${pair('The company we keep',[267,268],'A hospital official takes offence at the faces of his saints. A young Florentine allows us a glimpse of a rather disreputable companion behind his curtain.','267_1','268_1','Look over their shoulders')}
- ${pair('On a curved surface',[269,270],'A dome in Parma and a little convex panel in Vienna make very different demands on the person looking up or down at them.','269_1','270_1','Find the edge of each painting')}
+ ${pair('How to carry a body',[265,266],'A sheet stretched over a ledge helps one mother support her son. In the other work the mother herself seems about to fall.','265_4','266_1','Whose hands take the weight?')}
+ ${pair('The company we keep',[267,268],'A hospital official objected to the faces Rosso gave his saints. In a portrait of a young Florentine it takes a moment to spot the face half hidden by the curtain.','267_1','268_1','Faces in the shadows')}
+ ${pair('On a curved surface',[269,270],'The dome in Parma curves away from anyone standing beneath it. The little panel in Vienna bulges towards you.','269_1','270_1','Where the room begins to bend')}
  <p>${link('compare/266_4/267_1','Leonardo Buonafede · the witness and the dissatisfied customer →')}</p>
  <p>${link('italianplaces','Visit the workshops and public squares →')}</p>`:`
  <p>Start with a horse in Mantua and finish with seven streets in a theatre in Vicenza. Along the way there is a fine supper and a very distinguished object in which to keep the salt.</p>
  ${pair('A prince at work and at leisure',[271,272],'Federico Gonzaga required a place to entertain guests. Cosimo de’ Medici wanted somewhere to put the offices of government.','271_1','272_3','Walk into the two courtyards')}
- ${pair('What belongs on a table?',[273,274],'A basin is on the floor and a temple has been put among the condiments. Two artists give us reason to take the equipment for dinner seriously.','273_1','274_2','Inspect the metalwork')}
+ ${pair('What belongs on a table?',[273,274],'Under the supper table, between the diners’ legs, sits a basin. The little temple among the condiments on Cellini’s salt cellar is easier to spot.','273_1','274_2','What fits on a salt cellar?')}
  ${pair('The moving spectator',[275,276],'The view of an abduction in Florence changes as we walk round it. At Vicenza the view down a street depends on our seat in the theatre.','275_1','276_5','Choose a place to stand')}
  <p>${link('compare/271_6/275_4','Morel Favorito and a bronze horse for a collector →')}</p>
  <p>${link('italianfigures','Return to Florence and Parma →')}</p>`}
@@ -1419,14 +1419,14 @@ function lowRoom(page){
  main.innerHTML=`<section><small>The Low Countries · Sixteenth century</small><h1>${roads?'Roads, rivers and rooms':'Inside the painter’s studio'}</h1>
  ${roads?`
  <p>A river crossing, a walk before supper and an unusually well supplied writing desk. Follow six painters from the great distances of a landscape to a few inches of paper.</p>
- ${pair('A stranger on the way',[277,278],'One passenger has to choose a landing. Two walkers have yet to discover who has joined them.','277_1','278_1','Follow the travellers')}
- ${pair('A question of identity',[279,280],'A badge in a hat offers a clue to the identity of a sitter. A signature on a painting in Amsterdam once led collectors badly astray.','279_1','280_3','Inspect the evidence')}
+ ${pair('A stranger on the way',[277,278],'We can see both banks of the river before the passenger chooses where to land. On the road to Emmaus we may recognise the stranger before his companions do.','277_1','278_1','What the travellers can see')}
+ ${pair('A question of identity',[279,280],'Collectors once trusted a misleading signature on a painting in Amsterdam. How much trust should we put in the badge on a sitter’s hat?','279_1','280_3','A badge and a signature')}
  ${pair('Two busy desks',[281,282],'Jerome has made space for a skull. A man with a good deal of correspondence is running out of room for his elbows.','281_3','282_1','Read over their shoulders')}
  <p>${link('lowstudios','Inside the painter’s studio →')}</p>`:`
  <p>What did a painter need to bring back from Italy? In Haarlem, Antwerp and Utrecht there were customers for a convincing Jerusalem, a studio full of people and a forest in the rain.</p>
- ${pair('A lesson in Haarlem',[283,284],'Scorel brought his experience of Rome to Haarlem. Heemskerck could study the results before making the journey himself.','283_2','284_2','Compare the hands')}
+ ${pair('A lesson in Haarlem',[283,284],'Heemskerck had already seen something of Rome before he went there. In Haarlem he could study the paintings Scorel made after his return.','283_2','284_2','The Magdalene and the spinner')}
  ${pair('Two Antwerp workshops',[285,286],'An angel holds up a mirror. A painter turns from his easel. Where have they left room for us?','285_1','286_2','Stand in front of the painter')}
- ${pair('Keeping still',[287,288],'A queen rests her arm on the upholstery. In Utrecht a saint is still being manoeuvred into position.','287_1','288_3','Trace the line of an arm')}
+ ${pair('Keeping still',[287,288],'The queen can rest her arm on the upholstery. The saint in Utrecht has little say in where his arm goes.','287_1','288_3','An arm at rest and an arm restrained')}
  <p>${link('lowroads','Roads, rivers and rooms →')}</p>`}
  <h2>Three studios for St Luke</h2><p>${link('compare/282_2/284_3','Gossaert and Heemskerck · help with the drawing →')}</p><p>${link('compare/284_3/286_2','Heemskerck and Floris · where is the model? →')}</p>
  <div class="row">${link('italianfigures','Florence and Parma')}${link('gallery','Gallery')}</div></section>`
@@ -1439,18 +1439,18 @@ function courtRoom(page){
   <p>A portrait arrives with a poem explaining the emperor’s moustache. A painter keeps a brotherhood waiting for its altarpiece. In Rome a pair of card cheats make an introduction to a cardinal. Six careers cross the last decades of the century.</p>
   ${pair('Close to a ruler',[355,356],'An emperor receives a portrait from Milan. The Duke of Urbino gets a view into a stable that he will eventually send to Spain.','355_1','356_2','Follow the gifts')}
   ${pair('The family school',[357,358],'Two of the three Carracci cousins fill the lower steps of an altar with people on their knees.','357_2','358_2','Find a place among the witnesses')}
-  ${pair('An interruption at the table',[359,35],'One man has seen us. Another is too interested in his cards to notice the workings of a fraud.','359_1','35_2','Watch the hands')}
+  ${pair('An interruption at the table',[359,35],'We seem to have interrupted one man at his table. We could watch the card game for quite a while before the young player noticed us, or the men cheating him.','359_1','35_2','Hands at the table')}
   <div class="row">${link('imprints','Whose name is on the page?')}${link('gallery','Gallery')}</div></section>`
   return
  }
  if(page==='imprints'){
   main.innerHTML=`<section><small>Embroidery, manuscripts and print · 1250–1600</small><h1>Whose name is on the page?</h1>
   <p>One woman survives in the royal accounts. Another wound her name round a portrait. By the sixteenth century a single sheet might credit a designer, an engraver and a publisher. Follow twelve careers through the clues their work has left behind.</p>
-  ${pair('A name and a likeness',[343,344],'No surviving garment here can be given to Mabel. The later English chasuble shows what her royal customers were buying. Maria tells us in her own words what she did.','343_1','344_1','Inspect cloth and parchment')}
-  ${pair('Finding a name',[345,346],'A tree bears an entire family. Six lines at the end of a law book introduce the woman who printed it.','345_1','346_1','Follow the names')}
-  ${pair('Two shops in the rue Saint-Jacques',[347,348],'Rival devices, a shared problem with paper and the continuing usefulness of a dead husband’s name.','347_2','348_1','Identify the two shops')}
-  ${pair('Working for Hieronymus Cock',[349,350],'Two engravers who worked for the Antwerp publisher tackle an army of elephants and a household in financial trouble.','349_1','350_1','Find a space in the crowd')}
-  ${pair('The Wierix brothers',[351,352],'A meeting of cousins in a doorway and a rush to see a whale on a Dutch beach. In each picture a small group in the distance changes the story.','351_2','352_1','Look beyond the foreground')}
+  ${pair('A name and a likeness',[343,344],'Maria tells us in her own words what she did. Mabel’s work is harder to picture. The English chasuble is a later example of the embroidery her royal customers bought. None of the garments here can be attributed to her.','343_1','344_1','Evidence on cloth and parchment')}
+  ${pair('Finding a name',[345,346],'A whole family appears in the branches of a tree. At the back of a law book, six lines identify the woman who printed it.','345_1','346_1','Names in a tree and in a colophon')}
+  ${pair('Two shops in the rue Saint-Jacques',[347,348],'The shops competed for business and faced a common problem with paper. A husband’s name could still help sell books after his death.','347_2','348_1','The printers’ devices')}
+  ${pair('Working for Hieronymus Cock',[349,350],'How much detail can an engraver fit on a plate before the scene becomes hard to read? Cock’s commissions ranged from an army of elephants to a household in financial trouble.','349_1','350_1','Space in a crowded print')}
+  ${pair('The Wierix brothers',[351,352],'The cousins meeting in a doorway are easy to spot, as is the whale on a Dutch beach. In both prints a much smaller gathering in the distance changes the story.','351_2','352_1','The groups in the distance')}
   ${pair('A musician and a hand',[353,354],'Jan Sadeler names his fellow court servant. Hendrick Goltzius gives us a self-portrait without a face.','353_2','354_1','Follow the hatching')}
   <div class="row">${link('retables','From Barcelona to Ferrara')}${link('gallery','Gallery')}</div></section>`
   return
@@ -1460,10 +1460,10 @@ function courtRoom(page){
   <p>Two hundred florins for an altarpiece, woodwork extra. A painter’s protest over his pay. A mother’s complaint about the colour of her son’s hair. Follow twelve artists through the decisions that went into a picture.</p>
   ${pair('The hazards of sainthood',[331,332],'A fisherman sinks into the water. A rider drives a lance into a dragon whose scales stand proud of the paint.','331_1','332_1','Follow the lines of action')}
   ${pair('Office holders',[333,334],'Five councillors want their faces remembered. A new bishop sits still for the most delicate part of a ceremony.','333_1','334_1','Find the most important face')}
-  ${pair('A place for the people who paid',[335,336],'A knight and a couple at prayer get remarkably close to the action.','335_1','336_1','Measure the gap')}
+  ${pair('A place for the people who paid',[335,336],'The people who paid for these pictures appear at prayer, a knight in one and a couple in the other. There is barely a gap between them and the events they contemplate.','335_1','336_1','Where the donors kneel')}
   ${pair('The cost of invention',[337,338],'A Muse holds a branch of cherries. A saint displays a much stranger crop.','337_1','338_2','Inspect the stems')}
-  ${pair('Below the throne',[339,340],'One painter makes room for a port. The other has eleven children to accommodate.','339_1','340_1','Look under the seats')}
-  ${pair('Reading at the window',[341,342],'A folded letter and an open prayer book share a convenient position at the edge of the picture.','341_1','342_1','Read over a shoulder')}
+  ${pair('Below the throne',[339,340],'Beneath the seats the painters have found room for a view of a port in one picture and eleven children in the other.','339_1','340_1','The view beneath the seats')}
+  ${pair('Reading at the window',[341,342],'The folded letter and the open prayer book lie so close to the picture’s edge that we almost have a reader’s view of them.','341_1','342_1','How much can we read?')}
   <div class="row">${link('chapels','Chapels and courts')}${link('gallery','Gallery')}</div></section>`
   return
  }
@@ -1471,9 +1471,9 @@ function courtRoom(page){
   main.innerHTML=`<section><small>Tuscany and the northern courts · c. 1315–1440</small><h1>Chapels and courts</h1>
   <p>Who gets the credit for a picture? Meet two brothers working on different surfaces in the same chapel, a designer whose altarpiece goes by another man’s name and a grocer who supplied a crucial clue in Dijon.</p>
   ${pair('A hand without a child',[319,320],'A boy tugs at a veil. A later painter decides what to put in an empty space.','319_1','320_1','Follow the hands')}
-  ${pair('The Cione brothers',[321,322],'Andrea presides over an intimate ceremony. Turn to the wall on the left for Nardo’s immense crowd.','321_1','322_1','Enter the Strozzi chapel')}
+  ${pair('The Cione brothers',[321,322],'In the Strozzi chapel you need only turn to the left to go from Andrea’s intimate ceremony to the immense crowd painted by his brother Nardo.','321_1','322_1','Two walls of the Strozzi chapel')}
   ${pair('Working above the spectator',[323,324],'How do you keep a story together across the walls of a chapter house or a choir?','323_1','324_1','Look past the windows')}
-  ${pair('The duke’s blue',[325,326],'Two household painters shared a consignment of precious colour. One decorated carved wood, the other painted stone.','325_1','326_1','Compare the cloaks')}
+  ${pair('The duke’s blue',[325,326],'A single consignment of expensive blue went to two painters in the duke’s household. They used it on carved wood and on stone.','325_1','326_1','Blue on two cloaks')}
   ${pair('A blade and a wheel',[327,328],'A court painter takes us to an execution. A sculptor turns a weapon into a jewel.','327_1','328_1','Find the instruments of martyrdom')}
   ${pair('Close to the king',[329,330],'A drawing could travel between workshops. A king’s badge could travel all the way to heaven.','329_1','330_1','Inspect the royal profiles')}
   <div class="row">${link('earlygold','Gold on wood, walls and parchment')}${link('gallery','Gallery')}</div></section>`
@@ -1484,8 +1484,8 @@ function courtRoom(page){
   <p>How close could you get to a picture? The friars in a choir saw a different painting from the people in the nave. A princess could hold an entire landscape in her hand.</p>
   <p>${link('compare/313_2/314_2','Begin with two portraits of Francis →')}</p>
   ${pair('Two sides of an altar',[313,314],'A friar opens his book. Three prisoners kneel under a sword. Who could see these small incidents from the floor of a church?','313_1','314_1','Follow the hands')}
-  ${pair('Gold at two distances',[315,316],'A Roman mosaicist has a whole apse to fill. A Parisian illuminator has the inside of a letter. Both need room for a deathbed.','315_1','316_2','Find the two beds')}
-  ${pair('Families in the book trade',[317,318],'A widow continues a business in Paris. A daughter works alongside her father. Can we put a name to the painter of a particular page?','317_1','318_1','Look outside the frame')}
+  ${pair('Gold at two distances',[315,316],'How much space do you need around a deathbed? In Rome the mosaicist had the sweep of an apse at his disposal. In Paris the mourners had to fit inside a letter.','315_1','316_2','Who stands closest to the bed?')}
+  ${pair('Families in the book trade',[317,318],'In Paris a widow kept a business going after her husband’s death. A daughter worked beside her father. Knowing who ran a workshop still leaves us with the puzzle of who painted a particular page.','317_1','318_1','Evidence beyond the painted border')}
   <div class="row">${link('a194','Jean Pucelle')}${link('a81','Pietro Cavallini')}${link('gallery','Gallery')}</div></section>`
   return
  }
@@ -1494,17 +1494,17 @@ function courtRoom(page){
   <p>A dog changes direction. A date changes on a copperplate. A cut made for one book goes on earning its keep in another. Follow a design from the bench to the reader.</p>
   <p>${link('compare/307_1/307_2','Begin with the original iron plate and its impression →')}</p>
   ${pair('What a mark can tell us',[307,308],'Hopfer borrowed a pine cone from Augsburg. Sebald Beham left a set of initials which gave him an extra name.','307_2','308_1','Find the marks')}
-  ${pair('A change of scale',[309,310],'Two engravers who left Nuremberg under a cloud went on to paint for the people who governed cities.','309_2','310_2','Inspect the hands')}
-  ${pair('Pages for Frankfurt',[311,312],'A block cutter sees himself in print. A publisher puts a dead artist back to work.','311_2','312_1','Follow a block into a book')}
+  ${pair('A change of scale',[309,310],'Both engravers went on to paint for city governments after leaving Nuremberg under a cloud.','309_2','310_2','Hands in the paintings')}
+  ${pair('Pages for Frankfurt',[311,312],'A block cutter appears in print himself. Elsewhere a publisher finds a fresh use for an artist’s work after his death.','311_2','312_1','From woodblock to printed page')}
   <div class="row">${link('prints','Dürer in print')}${link('portugalcourt','The king’s painters and sculptors')}${link('gallery','Gallery')}</div></section>`
   return
  }
  if(page==='portugalcourt'){
   main.innerHTML=`<section><small>Portugal · Sixteenth century</small><h1>The king’s painters and sculptors</h1>
   <p>In 1533 a monastery required three altarpieces. Three painters were available. Which of them signed for the work, and what did the others promise to do?</p>
-  ${pair('A contract between friends',[301,302],'An execution at Tomar and an imperial procession at Coimbra both have a witness in a very good position to obstruct our view.','301_1','302_1','Look over their shoulders')}
+  ${pair('A contract between friends',[301,302],'At the execution in Tomar and the imperial procession in Coimbra, we see much of the ceremony over somebody else’s shoulder.','301_1','302_1','What the witnesses hide')}
   ${pair('Who belongs to the royal family?',[303,304],'A disputed marriage in Lisbon and a signed likeness of a king who was eleven years old.','303_1','304_1','Follow the feet')}
-  ${pair('From a page to a palace chapel',[305,306],'One artist fits the heavens into a book. Another builds a miniature façade four and a half metres high.','305_1','306_3','Look towards the light')}
+  ${pair('From a page to a palace chapel',[305,306],'The heavens fit inside a book. The miniature façade in the palace chapel stands four and a half metres high.','305_1','306_3','Light on the page and in the chapel')}
   <div class="row">${link('a161','Vasco Fernandes in Viseu')}${link('spanishcourt','From court to cathedral')}${link('gallery','Gallery')}</div></section>`
   return
  }
@@ -1512,14 +1512,14 @@ function courtRoom(page){
  main.innerHTML=`<section><small>${britain?'Tudor England':'Spain'} · Sixteenth century</small><h1>${britain?'Who sat for this portrait?':'From court to cathedral'}</h1>
  ${britain?`
  <p>Six artists, one surviving signature written twice and a soldier in search of a name. What can we establish about the person on either side of the easel?</p>
- ${pair('Gold on oak',[289,290],'A queen against red and a man against a blue that has almost entirely disappeared.','289_1','290_1','Look behind the sitters')}
- ${pair('The evidence of lace',[291,294],'Two women have taken great care with their appearance. Neither portrait comes with a secure signature.','291_2','294_2','Inspect the ruffs')}
+ ${pair('Gold on oak',[289,290],'The red behind the queen still sets off her silhouette. Almost all the blue behind the man has disappeared.','289_1','290_1','What remains of the backgrounds')}
+ ${pair('The evidence of lace',[291,294],'Neither portrait has a secure signature. The painters have left us a remarkably detailed record of the lace each woman wore.','291_2','294_2','The construction of a ruff')}
  ${pair('Father and son',[292,293],'From a road outside Bruges to the whole of England in a single generation.','292_3','293_1','Find the women on the maps')}
  <p>${link('spanishcourt','From court to cathedral →')}</p>`:`
  <p>A little girl becomes a ruler. A painting leaves its altar for a royal collection. Follow six artists between the palace and the church.</p>
  ${pair('Isabel and her sister',[295,296],'An absence in the later portrait has a family history.','295_1','296_1','Find Isabel in both pictures')}
- ${pair('The high altar',[297,299],'The panel in Madrid once occupied the bottom of a much larger structure in Valencia. A surviving ensemble at Astorga puts the distance from the floor into perspective.','297_1','299_1','Estimate the viewing distance')}
- ${pair('Shepherds arrive',[298,300],'Two men from opposite ends of Spain bring visitors to the manger in very different light.','298_1','300_3','Look into the shadows')}
+ ${pair('The high altar',[297,299],'The panel now in Madrid once sat at the foot of a much larger altarpiece in Valencia. At Astorga the panels are still together, so we can judge how far a worshipper had to look up.','297_1','299_1','The view from the church floor')}
+ ${pair('Shepherds arrive',[298,300],'The shepherds arrive at the manger in quite different light in these paintings from opposite ends of Spain.','298_1','300_3','What remains visible in shadow?')}
  <p>${link('tudorfaces','Who sat for this portrait? →')}</p>`}
  <div class="row">${link('lowstudios','Inside the painter’s studio')}${link('gallery','Gallery')}</div></section>`
 }
