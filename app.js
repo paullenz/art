@@ -85,11 +85,11 @@ function figure(id,compact=false){
  return `<figure class="plate"><div>${img(id).replace('loading="lazy"',`width="${width}" height="${height}" loading="eager"`).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${route===id?w.title:link(id,w.title+' →')} · ${objectFiles[id]?.[0]||"c. "+w.year}<br>${W[id]?.contributors?W[id].contributors.map(([aid,role])=>link(aid,entry(aid).title+' · '+role)).join(' / '):id==='177_3'?link('a177','Giulio')+' and '+link('a180','Domenico Campagnola'):link('a'+w.a,label(w))}</figcaption><aside class="credit">${reproductionCredit(id)}</aside>${recordFor(id,compact===true)}</figure>`
 }
 let scale=1
-function show(id){$('#viewer').innerHTML=img(id).replace('loading="lazy"','loading="eager"');scale=1;$('dialog').showModal();$('#viewer').scrollTo(0,0)}
+function show(id){ReadingRoom.seen(id);$('#viewer').innerHTML=img(id).replace('loading="lazy"','loading="eager"');scale=1;$('dialog').showModal();$('#viewer').scrollTo(0,0)}
 function zoom(step){scale=Math.max(1,Math.min(6,scale+step));$('#viewer img').style.cssText='width:'+scale*100+'%;height:'+scale*100+'%'}
 let filter='All entries',records=[],positions={},store={}
 try{store=JSON.parse(localStorage.looking1||'{}')}catch{}
-function save(id,key,value){store[id]={...store[id],[key]:value};try{localStorage.looking1=JSON.stringify(store)}catch{$('#status').textContent='Storage unavailable. These changes last until you reload.'}}
+function save(id,key,value){store[id]={...store[id],[key]:value};try{localStorage.looking1=JSON.stringify(store)}catch{ReadingRoom.unavailable()}if(key==='Favourite')ReadingRoom.sync(id)}
 function home(){
  if(route==='timeline'&&history.state?.timelineFilter)filter=history.state.timelineFilter
  main.innerHTML=`<div class="hero"><small>Western European art · <span>1250–${lastYear}</span></small><h1>The History<br><i>of Looking</i></h1><p>A free illustrated guide. Spend two minutes with a picture or follow a course at your own pace.</p><a class="row" href="#timeline"><span class="down">↓</span> Explore the timeline</a><a class="caption" href="#17_12">Sandro Botticelli, Primavera · c. 1482 →</a></div><div class="bar"><strong>1250</strong><input type="range" min="1250" max="${lastYear}" value="1250" aria-label="Jump to year" oninput="jump(+this.value)"><span>${lastYear} &nbsp; |</span><select aria-label="Entry type" onchange="filter=this.value;events();$('.bar').scrollIntoView()">${options(['All entries','Artist','Movement','Technique','History','Work'],filter)}</select><select aria-label="Jump to period" onchange="jump(+this.value);this.selectedIndex=0"><option disabled selected>Jump to</option>${options([1250,1300,1350,1400,1425,1450,1475,1500,1510,1520,1527,1540,1550,1560,1576,1600])}</select></div><section class="events"></section>`
@@ -122,7 +122,7 @@ function scrollYear(){if(!records.length)return
  $('.bar strong').textContent=$('.bar input').value=item.dataset.y}
 addEventListener('scroll',scrollYear,{passive:true})
 function notebook(id){
- let buttons=['Favourite','Studied','Seen in person'].map(k=>`<button class="${store[id]?.[k]?'solid':''}" onclick="save('${id}','${k}',this.classList.toggle('solid'))">${k}</button>`).join('')
+ let buttons=['Favourite','Studied','Seen in person'].map(k=>`<button data-mark="${k}" data-entry="${id}" class="${store[id]?.[k]?'solid':''}" onclick="save('${id}','${k}',this.classList.toggle('solid'))">${k}</button>`).join('')
  return `<details><summary>Study notes &amp; bookmarks</summary><div class="row">${buttons}</div><textarea aria-label="Private note" placeholder="What did you notice?" oninput="save('${id}','note',this.value)"></textarea><div id="status" class="hint">Saved automatically in this browser on this device.</div></details>`
 }
 const essays=library.chapters, connections=library.ties.filter(c=>[...c.ids,...(c.pics||[])].every(id=>!unpublished.has(id)))
@@ -1191,7 +1191,8 @@ function render(){
  if(closedRoute(location.hash))history.replaceState(null,'','#home')
  Wayfinding.begin()
  let [page,l,r]=ReaderNav.begin().split('/');page=page||'home';route=page;records=[]
- if(page==='visits')lastFieldRoute=visits.render(l,r)
+ if(page==='collection'||page==='weekly'||page==='updates')ReadingRoom.render(page,l)
+ else if(page==='visits')lastFieldRoute=visits.render(l,r)
  else if(page==='course')course.render(l)
  else if(entry(page))detail(entry(page))
  else if(page==='commons')archivePage(l)
@@ -1236,6 +1237,7 @@ function render(){
  document.title=(['course','visits','mirrors','prints', 'paintings','measure','antwerp','seasons','veneto','circulation','gothicwork','bookarts','iberia','bronzes','markets','workshopsitaly','before1400','stoneitaly','stonearagon','northwings','northcarving','frenchfaces','frenchstone','italianfigures','italianplaces','lowroads','lowstudios','threshold','imprints','retables','chapels','earlygold','printshops','portugalcourt','tudorfaces','spanishcourt'].includes(page)?$('main h1').textContent:entry(page)?.title||'Western Europe')+' · The History of Looking'
  scrollTo(0,entry(window.previous)&&!entry(page)&&page!=='mirrors'?positions[page]||0:0);window.previous=page;scrollYear()
  ReaderNav.after(page,l)
+ ReadingRoom.after(page,l,r)
  Wayfinding.after(page,l,r)
  periodLinks()
  if(l==="workshop"||l==="seasons"||l==="antwerp"||l==="paintings"||l==="measure")paintingPassage(page,l)

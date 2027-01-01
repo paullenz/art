@@ -27,17 +27,6 @@ const Wayfinding=(()=>{
     return '<div class="pairSuggestions">'+(target?action(target):link('compare/'+id,'Choose a work to compare →'))+
       (more.length?'<details><summary>Other comparisons ('+more.length+')</summary>'+more.map(action).join('')+'</details>':'')+'</div>'
   }
-  function highlights(){
-    const wind=ReaderNav.articles.wind
-    const items=[
-      ['discover/35_2','Two minutes',Discover.items.find(x=>x[0]==='35_2')[1],['35_2']],
-      ['compare/12_1/48_1','Compare two works',pairReadings['12_1/48_1'][0],['12_1','48_1']],
-      ['guide/wind','Picture guide',wind.name,[wind.pictures[0][0]]]
-    ]
-    $('.welcome').insertAdjacentHTML('afterend',`<section class="highlights"><div><h2>Where to start</h2><a href="#gallery">${publishedArtists.length} artists · ${works.length} works →</a></div>
-      <div class="picks">${items.map(([url,label,title,ids])=>`<a href="#${url}"><div>${ids.map(i=>img(i,'')).join('')}</div><small>${label}</small>${title}</a>`).join('')}</div></section>`)
-  }
-
   let pending,watch,controller
   document.addEventListener('click',e=>{
     const a=e.target.closest('main a[href^="#"]')
@@ -94,7 +83,7 @@ const Wayfinding=(()=>{
   function reader(page){
     const reading=main.querySelector('.reading')
     const sections=[...main.querySelectorAll('.reading .passage h2[id^="part-"]')]
-    if(!reading||sections.length<3)return
+    if(!reading||!sections.length)return
     if(page==='a42')BruegelPlates.illustrate(sections)
     const id=entry(page).im||page
     const mins=Math.max(1,Math.round([...reading.querySelectorAll('.passage p')].reduce((n,p)=>n+p.textContent.trim().split(/\s+/).length,0)/220))
@@ -121,9 +110,13 @@ const Wayfinding=(()=>{
     reading.prepend(bar)
     const start=main.querySelector('.essayActions button')
     if(start)start.textContent='Read essay · ~'+mins+' min ↓'
-    let current=-1
+    let current=-1,remembered=-1
     function update(){
       const i=Math.max(0,sections.findLastIndex(h=>h.getBoundingClientRect().top<=95))
+      if(remembered!==i&&sections[i].getBoundingClientRect().top<innerHeight*.6&&reading.getBoundingClientRect().bottom>100){
+        remembered=i
+        ReadingRoom.bookmark(page,sections[i],i)
+      }
       if(current!==i){
         current=i
         select.selectedIndex=i
@@ -133,6 +126,10 @@ const Wayfinding=(()=>{
     controller=new AbortController()
     window.addEventListener('scroll',update,{passive:true,signal:controller.signal})
     update()
+    const [,part,n]=location.hash.split('/')
+    if(part==='section'&&sections[Number(n)-1]&&!history.state?.place){
+      requestAnimationFrame(()=>{if(reading.isConnected)readPart(sections[n-1].id.slice(5))})
+    }
   }
   function after(page,l,r){
     if(typeof MutationObserver==='undefined')return
@@ -141,7 +138,7 @@ const Wayfinding=(()=>{
       if(a.hash==='#'+active)a.setAttribute('aria-current','location')
       else a.removeAttribute('aria-current')
     }
-    if(page==='home')highlights()
+    if(page==='home')ReadingRoom.home()
     if(page==='timeline'){
       const toggle=document.createElement('button')
       toggle.className='timelineToggle'

@@ -105,7 +105,7 @@ const ReaderNav=(()=>{
       <div>${choices.map(([id,label])=>link(id,label)).join('')}</div>
       <div>${link('timeline','Timeline')}${link('artists','Artists')}
       ${link('compare','Compare two works')}${link('connections','Artist connections')}
-      ${link('notebook','My notebook')}</div>`
+      ${link('collection','Your collection')}${link('notebook','My notebook')}${link('weekly','Weekly exploration')}${link('updates','What’s new')}</div>`
     document.addEventListener('click',event=>{
       if(menu.open&&(!menu.contains(event.target)||event.target.closest('a')))menu.open=false
     })
