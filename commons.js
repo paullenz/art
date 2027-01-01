@@ -83,21 +83,11 @@ function viewLarge(list,start){
  function draw(step){
   index=(index+step+list.length)%list.length
   const w=list[index]
-  const pic=document.createElement('img')
-  pic.alt=w.title
-  pic.onerror=()=>{
-   if(!pic.isConnected)return
-
-   if(pic.getAttribute('src')!==w.thumb)pic.src=w.thumb
-   else viewer.innerHTML='<p class="viewer-error">'+sourceLink(w.source,'Open the original on Wikimedia Commons')+'</p>'
-  }
-  viewer.replaceChildren(pic)
-  pic.src=w.large||w.thumb
-  scale=1
-  viewer.scrollTo(0,0)
+  PictureViewer.open([{src:w.large||w.thumb,title:w.title,thumb:w.thumb,source:w.source}])
   caption.innerHTML=`<b>${index+1} / ${list.length}</b> · ${htmlText(w.artist)} · ${sourceLink(w.source,w.title)}${' · '+htmlText(archiveDate(w))}${archiveQualification(w)}<br>${htmlText(w.by)} · ${sourceLink(w.license||w.source,w.lic)}${heritageNotice(heritageFiles.has(w.file))}`
  }
  function key(e){
+  if(e.defaultPrevented)return
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
    e.preventDefault()
    draw(e.key==='ArrowRight'?1:-1)
@@ -111,7 +101,6 @@ function viewLarge(list,start){
   viewer.replaceChildren()
  },{once:true})
  draw(0)
- dialog.showModal()
 }
 // Show images only with a recorded, recognized reuse status; unverified items remain discoverable at source.
 const reviewFiles=new Set(["Pulpito di Donatello e Michelozzo - Duomo di Prato.jpg", "Taddei Tondo.JPG", "Bosch - Haywain Triptych (1512-1515).jpg", "The Haywain Triptych, 干草车.jpg"])

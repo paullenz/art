@@ -171,7 +171,7 @@ const Explore=(()=>{
   }
   // Revisit a detail when the complete composition has already been shown.
   function closeup(id,box,text){
-    return `<figure class="closeStudy"><button class="cropButton" onclick="show('${id}')" aria-label="View all of ${htmlText(W[id].title)}">${crop(id,box,text)}</button>
+    return `<figure class="closeStudy"><button class="cropButton" onclick="PictureViewer.works(['${id}'],false,[${box}])" aria-label="View all of ${htmlText(W[id].title)}">${crop(id,box,text)}</button>
       <figcaption>${text} · ${link(id,W[id].title)}<br>Detail · Select to see the full work</figcaption><aside class="credit">${reproductionCredit(id)}</aside></figure>`
   }
   function recall(id){
@@ -250,16 +250,10 @@ const Explore=(()=>{
     "Desiderio_da_Settignano%2C_Memorial_Tomb_for_Carlo_Marsuppini%2C_1453-55%2C_Santa_Croce%2C_Florence.jpg"
   ]
 }
-  function enlargeEssay(key){
+  function enlargeEssay(key,box){
     const [id,,,,,title,alt]=essayPhotos[key]
     ReadingRoom.seen(id)
-    const picture=new Image()
-    picture.alt=title+' · '+alt
-    picture.src='plates/essays/'+key+'.webp'
-    $('#viewer').replaceChildren(picture)
-    scale=1
-    $('dialog').showModal()
-    $('#viewer').scrollTo(0,0)
+    PictureViewer.open([{title,alt,box,src:'plates/essays/'+key+'.webp'}])
   }
   function essayPhoto(key,box,caption,existing){
     const [id,width,height,author,terms,title,alt,file]=essayPhotos[key]
@@ -275,7 +269,7 @@ const Explore=(()=>{
       ? `<span class="fragment" style="aspect-ratio:${width*w}/${height*h}"><img alt="${caption}" loading="lazy" src="${src}" style="width:${10000/w}%;left:-${100*x/w}%;top:-${100*y/h}%"></span>`
       : `<img src="${src}" width="${width}" height="${height}" alt="${alt}" loading="${existing?.closest('.split')?'eager':'lazy'}">`
     const credit=sourceLink('https://commons.wikimedia.org/wiki/File:'+file,author)
-    const button=`<button type="button" class="openPlate${box?' cropButton':''}" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" onclick="Explore.enlargeEssay('${key}')" aria-label="Enlarge photograph · ${title}">${image}</button>`
+    const button=`<button type="button" class="openPlate${box?' cropButton':''}" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" onclick="Explore.enlargeEssay('${key}',${JSON.stringify(box||null)})" aria-label="Enlarge photograph · ${title}">${image}</button>`
     const info=`<aside class="credit">${credit} · ${box?'Cropped detail':'Resized'} · ${licence} · ${sourceLink(W[id].rights,key==='bishop'?'Complete painting at source':'View at source')}</aside>`
     if(existing){
       existing.querySelector('.viewWork').outerHTML=button

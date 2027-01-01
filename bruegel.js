@@ -10,13 +10,8 @@ const BruegelPlates=(()=>{
     calvary:['The Procession to Calvary','1564',vienna,'Pieter_Bruegel_d._%C3%84._007.jpg',523,'A crowd winds across a rocky landscape beneath a windmill perched high on a crag.']
   }
   function enlarge(key){
-    const picture=new Image()
-    picture.alt=supplements[key][0]+' · '+supplements[key][2]
-    picture.src='plates/bruegel/'+key+'.webp'
-    $('#viewer').replaceChildren(picture)
-    scale=1
-    $('dialog').showModal()
-    $('#viewer').scrollTo(0,0)
+    const [title,,museum]=supplements[key]
+    PictureViewer.open([{title:title+' · '+museum,src:'plates/bruegel/'+key+'.webp'}])
   }
   function plate(key){
     if(W[key])return figure(key,true).replace('loading="eager"','loading="lazy"')

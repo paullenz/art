@@ -1,0 +1,38 @@
+dialog[open]{display:flex;flex-direction:column;background:#141411;color:#f8f5eb;overscroll-behavior:contain;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+dialog #controls{height:auto;flex:none;gap:8px;padding:8px;flex-wrap:wrap}
+dialog #controls button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:6px 12px;font:15px system-ui;border:1px solid #646357;border-radius:5px;touch-action:manipulation}
+dialog #controls [hidden]{display:none}
+dialog #controls button[data-zoom]{font:24px/1 system-ui}
+dialog #controls button[data-close]{margin-left:12px}
+dialog #controls [aria-pressed=true]{background:#eee4ce;color:#25221a}
+dialog #controls [aria-pressed=true]:hover{color:#642918}
+dialog :focus-visible{outline:2px solid #ecd39b;outline-offset:-3px}
+dialog #viewer{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);overflow:hidden;gap:8px}
+#viewer.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+#viewer .viewPane{display:flex;flex-direction:column;min-height:0;min-width:0}
+#viewer .viewArea{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;user-select:none;-webkit-touch-callout:none;cursor:zoom-in;text-align:center}
+#viewer .viewArea.magnified{cursor:grab}
+#viewer .viewArea.magnified:active{cursor:grabbing}
+#viewer .viewArea img{position:absolute;top:50%;left:50%;max-width:none;max-height:none;pointer-events:none;transform-origin:center;will-change:transform}
+.viewLabel{display:flex;align-items:center;justify-content:center;gap:12px;padding:7px 12px;font:16px/1.25 Georgia,serif}
+.viewLabel span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.viewLabel output{font:14px system-ui;color:#e9cd97;white-space:nowrap}
+.two .chosen .viewLabel{background:#373327}
+.viewHint{font:13px/1.35 system-ui;text-align:center;color:#d0ccb9;padding:3px 12px 9px}
+.collection-view .viewHint,.collection-view .viewLabel{display:none}
+.collection-view .viewer-credit{height:auto;max-height:22dvh}
+.comparePage .openBoth{background:#763428;color:#fffaf2;border-color:#763428;margin:4px 0 0}
+@media(orientation:portrait){
+  #viewer.two{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:550px){
+  dialog #controls,.collection-view #controls{gap:4px;padding:6px 3px}
+  dialog #controls button,.collection-view #controls button{padding:5px 7px;font-size:14px}
+  dialog #controls button[data-close]{margin-left:2px}
+  .viewLabel{font-size:15px;padding:6px 9px}
+}
+@media(max-height:475px){
+  dialog #controls{padding-block:3px}
+  .viewHint{display:none}
+  .viewLabel{font-size:14px;padding:4px}
+}

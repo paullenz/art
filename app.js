@@ -84,9 +84,12 @@ function figure(id,compact=false){
  let [width,height]=W[id].size||artworkSize[id], w=W[id]
  return `<figure class="plate"><div>${img(id).replace('loading="lazy"',`width="${width}" height="${height}" loading="eager"`).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${route===id?w.title:link(id,w.title+' →')} · ${objectFiles[id]?.[0]||"c. "+w.year}<br>${W[id]?.contributors?W[id].contributors.map(([aid,role])=>link(aid,entry(aid).title+' · '+role)).join(' / '):id==='177_3'?link('a177','Giulio')+' and '+link('a180','Domenico Campagnola'):link('a'+w.a,label(w))}</figcaption><aside class="credit">${reproductionCredit(id)}</aside>${recordFor(id,compact===true)}</figure>`
 }
-let scale=1
-function show(id){ReadingRoom.seen(id);$('#viewer').innerHTML=img(id).replace('loading="lazy"','loading="eager"');scale=1;$('dialog').showModal();$('#viewer').scrollTo(0,0)}
-function zoom(step){scale=Math.max(1,Math.min(6,scale+step));$('#viewer img').style.cssText='width:'+scale*100+'%;height:'+scale*100+'%'}
+function show(id){
+ if(!W[id]||W[id].external)return
+ const blind=main.querySelector('.coursePair .blind img[src="'+(W[id].path||id+'.webp')+'"]')
+ PictureViewer.works([id],blind?.alt)
+}
+
 let filter='All entries',records=[],positions={},store={}
 try{store=JSON.parse(localStorage.looking1||'{}')}catch{}
 function save(id,key,value){store[id]={...store[id],[key]:value};try{localStorage.looking1=JSON.stringify(store)}catch{ReadingRoom.unavailable()}if(key==='Favourite')ReadingRoom.sync(id)}
@@ -1145,6 +1148,13 @@ function compare(left,right){
  Comparisons.detail(ids,$('.comparePage'))
  // An image opened at its source cannot respond to our controls.
  const embedded=ids.map((id,i)=>W[id].external?null:i+1).filter(Boolean)
+ if(embedded.length===2){
+  const both=document.createElement('button')
+  both.className='openBoth'
+  both.textContent='View both full screen'
+  both.onclick=()=>PictureViewer.works(ids)
+  main.querySelector('.pair').before(both)
+ }
  if(embedded.length===1){
   const slider=main.querySelector('input[aria-label="Zoom both works"]')
   const fit=main.querySelector('[data-fit]')
