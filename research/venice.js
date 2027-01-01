@@ -36,8 +36,8 @@ A.push(...[
    ]
   ],
   "p": "A few weeks after Giorgione died, one of the most formidable collectors in Italy tried to buy a nocturnal scene by him. Her agent found two. Neither owner would sell.",
-  "q": "Begin with the two conspicuously broken columns in The Tempest. How much of a ruin would you have to see before you felt entitled to invent a disaster?",
-  "r": "Now look at the thin bridge. Someone who lived here could walk from one side of the picture to the other. Can you find the route?"
+  "q": "The two broken columns in The Tempest look like the remains of a disaster. Yet there is hardly enough masonry here to reconstruct a building, let alone what happened to it.",
+  "r": "The town looks close enough to walk to. There is even a bridge. Where would you put your foot next if you were the man on the bank?"
  },
  {
   "id": "a30",
@@ -83,8 +83,8 @@ A.push(...[
    ]
   ],
   "p": "A boy sent down from the mountains to learn a trade in Venice lived long enough to paint an emperor, his son and the pope who crowned the emperor.",
-  "q": "Try following the blue from Ariadne’s skirt into the sky. At what point does a rich piece of cloth begin to look like an opening through the picture?",
-  "r": "Then follow the red cloth behind the airborne god. Work out where he will land. How much room has the painter left for the encounter?"
+  "q": "The blue of Ariadne’s skirt is almost as intense as the sky. A great sweep of red cloth marks the path of the god who has just caught sight of her.",
+  "r": "Bacchus has left the chariot. The awkward question, given how close he already is to Ariadne, is where he is going to land."
  },
  {
   "id": "a31",
@@ -171,8 +171,8 @@ A.push(...[
    ]
   ],
   "p": "Andrea Odoni has quite a collection of sculpture. Given the choice of what to do with his hands while having his portrait painted, he has elected to hold two more things.",
-  "q": "Look at the hand against the fur. Give your eye time to adjust to the darkness. Can you make out the small cross?",
-  "r": "Now follow the other arm. Is Odoni asking for your opinion, inviting your admiration or proposing an exchange? Try the gesture yourself."
+  "q": "One hand almost disappears against the fur. Give your eye a moment to adjust and a small cross comes into view.",
+  "r": "The other arm reaches out towards us. Is Odoni asking for your opinion, inviting your admiration or proposing an exchange?"
  },
  {
   "id": "a33",
@@ -214,8 +214,8 @@ A.push(...[
    ]
   ],
   "p": "A man lies naked on the ground. The instruments intended to maim him have broken. Directly above him another man is hurtling towards the pavement head first.",
-  "q": "Start at the very back of the crowd and find a place where you could see what is happening. Who has already taken it?",
-  "r": "Look for the executioner showing the damaged implement to his superior. Whose testimony would you trust if the saint above the crowd were invisible?"
+  "q": "The best places to see what has happened are already taken. Even the people at the back of the crowd are trying to get a better view.",
+  "r": "The executioner has a piece of evidence to offer his superior. He holds up the broken implement. From down here, how much of the miracle could either man have seen?"
  },
  {
   "id": "a34",
@@ -260,8 +260,8 @@ A.push(...[
    ]
   ],
   "p": "On a July day in 1573 a painter had to explain why, at the Last Supper, one of the servants appeared to be suffering from a nosebleed.",
-  "q": "Try looking at the banquet through the middle arch alone. Then let your eyes travel down the two staircases. How far does the jurisdiction of a sacred story extend?",
-  "r": "In The Wedding at Cana try to identify the bridal couple without consulting a key. What made you settle on those two?"
+  "q": "Through the middle arch alone the meal looks quite orderly. Much of the trouble starts on the two staircases.",
+  "r": "At The Wedding at Cana you can spend quite some time looking for the two people who are getting married. Who would you take for the hosts?"
  }
 ]);
 T.push(...[
@@ -1045,7 +1045,7 @@ Object.assign(library.chapters,{
    "!34_7",
    "The Benedictines of San Giorgio Maggiore ordered The Wedding at Cana for their refectory. At nearly ten metres across it made a second assembly visible beyond the place where the monks ate. The Louvre records the removal in 1797 and the painting’s arrival in Paris the next year. Its current height on a crowded museum wall makes the division of labour in the composition easy to overlook. At the refectory table there would have been a plausible line from the real preparation of a meal to the painted servers reaching for vessels.",
    "^v26Can",
-   "Above the head of Christ, the balustrade carries an extraordinary amount of work. At the level of the balustrade there is a quite extraordinary amount of work going on. Men lean over, lift and cut. Below them the guests have assembled in gorgeous clothes and the musicians are performing. In the Gospel the servants who drew the water know where the wine has come from. The official in charge of the feast, who is supposed to be an expert on the subject, has no idea.",
+   "Just above Christ’s head, men lean over the balustrade, lifting and cutting. Below them the guests have assembled in gorgeous clothes and the musicians are performing. In the Gospel the servants who drew the water know where the wine has come from. The official in charge of the feast, who is supposed to be an expert on the subject, has no idea.",
    "That distribution of knowledge is a good reason to spend time with the young men at the edges of Veronese’s banquets. The most important event in the room may already have passed through their hands.",
    "#An understandable mistake",
    "!34_2",

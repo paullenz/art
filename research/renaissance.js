@@ -309,8 +309,8 @@ A.push(...[
    ]
   ],
   "p": "There are dozens of people in the School of Athens. Try finding one who is listening. Raphael can make the act of taking in somebody else’s idea as absorbing as the act of announcing it.",
-  "q": "Follow the group bent over the geometrical demonstration on the right. Each face gives you a different estimate of how difficult the problem is.",
-  "r": "At the edge of the wedding a disappointed suitor is snapping a rod across his knee. Follow the curve of backs from this little outbreak of violence to the quiet business of putting on a ring."
+  "q": "On the right a group of young men bend over a geometrical demonstration. Each face gives you a different estimate of how difficult the problem is.",
+  "r": "At the edge of the wedding a disappointed suitor is snapping a rod across his knee. A curve of backs leads from this little outbreak of violence to the quiet business of putting on a ring."
  }
 ]);
 T.push(...[

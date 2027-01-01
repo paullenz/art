@@ -51,6 +51,7 @@ const Explore=(()=>{
     const browse=document.createElement('section')
     browse.className='browseWays'
     browse.innerHTML='<h2>Explore the collection</h2>'
+    ways.insertAdjacentHTML('beforeend','<a href="#timeline"><span>Timeline</span><small>Explore art from 1250 to 1600</small></a>')
     browse.append(ways)
     editions.after(browse)
     welcome.append(editions.firstElementChild)
@@ -190,7 +191,40 @@ const Explore=(()=>{
       replace('How a governor','games','<button class="recall" onclick="BruegelPlates.enlarge(\'games\')">View Children’s Games again</button>')
       return
     }
+    const details={
+      a1:[['An education across','1_6',[0,15,46,67],'The angels beside the throne']],
+      a10:[['An education among','10_7',[0,0,100,44],'The receding compartments of the vault']],
+      a11:[['Who came along','11_1',[16,27,73,58],'Mary and Gabriel beneath the arcade']],
+      a14:[['How he taught','14_7']],
+      a15:[['The battle after','15_4',[0,56,60,44],'A fallen soldier among the lances']],
+      a20:[['Two scales','20_4',[26,34,46,53],'The shepherds and the child']],
+      a21:[['The outside','21_3',[0,10,76,50],'The horizon across the panels']],
+      a28:[['What was the School','28_1',[64,49,24,32],'A lesson in geometry']],
+      a30:[['A duke waiting','30_9',[0,0,39,69],'Ariadne, the departing ship and the stars']],
+      a32:[['The collector receives','32_7',[15,31,60,47],'The objects in Odoni’s hands']],
+      a34:[['The kitchen at Cana','34_7',[24,26,54,34],'At work above the banquet']],
+      a68:[['What can an inscription','68_1']],
+      a72:[['The work of two hands','72_1',[0,62,86,38],'The king’s hands']],
+      a73:[['Music without','73_1',[53,51,47,36],'Hands at the keyboard']]
+    }
+    for(const [prefix,key,box,label] of details[page]||[])
+      replace(prefix,key,box?closeup(key,box,label):recall(key))
     const additions={
+      a0:[['What the workshop',1,'0_9']],
+      a1:[['Taking the cathedral',2,'1_3','1_9']],
+      a3:[['What Mary told',1,closeup('3_7',[13,15,72,39],'The canopy above the council')]],
+      a4:[['Does a dancer',1,closeup('4_10',[20,53,48,37],'The dancers in the street')]],
+      a6:[['The colour of an old',2,'6_16','6_13']],
+      a10:[['On either side',1,closeup('10_5',[40,0,60,75],'Adam and Eve')]],
+      a11:[['Who came along',2,'10_7']],
+      a14:[['What a ruler',2,closeup('14_7',[22,16,64,45],'The dove above Christ'),closeup('14_4',[16,3,72,58],'The egg above Mary')]],
+      a15:[['The anecdote',1,closeup('15_2',[0,45,61,49],'The cord between the princess and the dragon')]],
+      a16:[['A description short',1,'13_1',closeup('16_8',[12,53,77,47],'The feet and the edge of the slab')]],
+      a18:[['How much light',1,closeup('18_8',[0,10,48,53],'The donkey and the distant town')]],
+      a29:[['The man at the left',2,closeup('29_3',[0,38,44,61],'The man on the bank')]],
+      a65:[['The writing below',1,closeup('65_1',[0,0,100,71],'Luther as a monk'),closeup('65_8',[0,0,100,71],'Luther wearing a cap')]],
+      a68:[['Two young women',2,closeup('68_1',[0,25,52,58],'The painter’s hand at the easel')]],
+      a73:[['A tiny easel',1,closeup('68_1',[0,25,52,58],'The brush against the canvas'),closeup('73_1',[50,0,49,43],'The easel in the background')]],
       a2:[['What holds a crowd',1,closeup('2_6',[5,9,90,52],'The heads beneath the torches')]],
       a12:[['The people who paid',1,closeup('12_2',[20,6,60,46],'The central figures with the wings open')]],
       a17:[['Buying a place',1,closeup('17_5',[12,25,72,61],'The kings and their company')],['The view above',1,closeup('17_12',[5,61,90,37],'The painted garden above the furniture')]],
@@ -201,6 +235,9 @@ const Explore=(()=>{
       a43:[['The Apocalypse,',1,'43_6'],['Melencolia,',1,'43_11'],['When a portrait travels',1,'43_30','43_21'],['The apple as',1,closeup('43_1',[23,12,56,51],'The reaching arm in the engraving'),'43_25']],
       a44:[['London’s Steelyard',2,'44_4','44_5'],['A dance whose',1,'44_6','44_7']]
     }
+    if(page==='a1')replace('Taking the cathedral','1_9','')
+    if(page==='a6')replace('The colour of an old','6_16','')
+    if(page==='a16')replace('A description short','16_8','')
     if(!additions[page])return
     for(const args of additions[page])place(...args)
     if(page==='a43'){
@@ -241,7 +278,148 @@ const Explore=(()=>{
     [/venus|diana|bacchus|nymph|mytholog/i,'17_13 30_9 17_14','What tells you that something extraordinary is happening? Follow the movement of hair and cloth.'],
     [/triptych|altarpiece|retable|polyptych|predella|painted wing/i,'12_2 19_1 10_1','What happens at the edge of a panel? Follow a line across the frame and see where it continues.']
   ]
+  const further={
+    "6_10":["6_16", "How much of Jeremiah’s expression is still legible when you step back far enough to see his neighbour?"],
+    "6_12":["6_13", "Come round to Daniel’s side. From below, the brim of his hat almost draws a second eyebrow."],
+    "6_15":["6_11", "Follow David down from the angels to the ground beneath his feet. How much room has the sculptor allowed him?"],
+    "11_9":["139_3", "Fra Angelico gives Lawrence a crowd to attend to. How does he make himself known when he stands alone?"],
+    "16_5":["271_5", "From one Gonzaga room to another, the horses have grown large enough to keep the visitors company."],
+    "21_4":["277_4", "Two painters set out to distract Anthony. Which makes it harder for us to find the saint?"],
+    "23_3":["314_2", "Thomas wants to touch the evidence. Francis has wounds of his own to show."],
+    "24_3":["28_1", "How do you get a roomful of famous men to share a wall? Look for the figures who appear to be listening."],
+    "26_2":["10_7", "Masaccio faced a related problem in Florence. How far can you make a wall appear to recede?"],
+    "27_1":["23_2", "One David has yet to throw the stone. The other already has a head to stand over. What happens to the shoulders?"],
+    "31_27":["28_3", "Two popes in red. How much of the office would you recognise if you covered each face?"],
+    "33_5":["271_3", "Look up in Mantua. What keeps the people on a painted ceiling from falling into the room?"],
+    "34_8":["34_7", "A different invitation to dinner. How far down the table do you have to look to find the people getting married?"],
+    "34_2":["42_2", "Kneeling is easy enough. How do you make sure you have chosen the right person to kneel to?"],
+    "29_12":["29_3", "Find the bank where the earlier figure sat. What does the standing man do to the balance of the two sides?"],
+    "81_2":["81_1", "Compare the space allowed to a baby at home and at the Temple. Who is entitled to hold the child?"],
+    "44_5":["44_4", "Two merchants, two arrangements of hands and paper. Which man seems more willing to let us read?"],
+    "65_6":["301_1", "How much attention does an executioner need to pay to his victim? Follow the eyes as well as the weapons."],
+    "66_2":["2_6", "The crowd closes in twice. Watch what happens to the small clearance around Christ’s face."],
+    "137_3":["212_4", "Who would you put in charge of this kitchen? Compare the room given to the cook and the provisions."],
+    "138_3":["204_3", "Imagine wrapping a flat pattern round a vessel. Where would you hide the join?"],
+    "139_2":["139_1", "What happens to the folds of a bishop’s robes when he sits down?"],
+    "139_3":["66_3", "From wood to a painted wing. Which object would identify Lawrence at the greatest distance?"],
+    "139_4":["139_3", "Two deacons can dress very much alike. Look at what each carries."],
+    "169_1":["169_2", "How does a long procession get across a sheet of paper? Look for the first break in the line."],
+    "169_3":["43_38", "Serlio gives us the construction. Dürer lets us see the apparatus and the person trying to use it."],
+    "27_7":["27_5", "Compare the twist of the model’s bare back with the elbow that pushes out of the Persian Sibyl’s sleeve."],
+    "143_2":["143_1", "Two groups of three. What makes the women and the men look as though they belong to the same series?"],
+    "145_2":["145_1", "A standard has spectators on both sides. Which parts of the design can survive a reversal?"],
+    "21_6":["277_1", "Bosch gives his traveller a road. Patinir puts his passenger in a boat. How much choice does either have about the destination?"],
+    "149_3":["149_1", "Return to the painted face. Which lines from the infrared image can you still see?"],
+    "157_3":["157_1", "A gift of sight and a gift of cloth. Watch how El Greco brings the two people within reach of one another."],
+    "158_4":["158_1", "Find the knights in the full assembly. Does their place in the group change your idea of their importance?"],
+    "160_2":["160_1", "Follow the weight of the body from Joseph’s hands to the people helping him."],
+    "165_3":["275_2", "Imagine trying to see a fountain from the opposite side of a busy square. What survives the distance?"],
+    "167_3":["167_2", "Now face the wall squarely. How much depth has disappeared along with the oblique view?"],
+    "168_3":["168_2", "Find the deer again in the forest. How far does the room seem to extend beyond its wall?"],
+    "170_1":["212_1", "How far into the house must you look before you find the sacred story among the provisions?"],
+    "170_2":["161_3", "Compare two Portuguese images of Peter. Which of the signs of office occupies the most space?"],
+    "170_3":["161_3", "What can be left out of a full-length image of Peter before we lose the means to recognise him?"],
+    "171_1":["11_1", "Leave the library for the painted architecture of the same convent. How does the light get between the columns?"],
+    "171_2":["26_4", "A courtyard and a cloister. Count the intervals as the arcade turns the corner."],
+    "172_2":["35_3", "What does a singer do in the breath before a note? Look at the mouths in Caravaggio’s group."],
+    "172_3":["233_1", "When a door tells a story, how do we know which scene to read first?"],
+    "173_3":["173_6", "Compare the shape of a wrapped child with a baby free to move in its mother’s arms."],
+    "173_4":["15_2", "Michael and George both have an adversary underfoot. Which part of the creature would still be dangerous?"],
+    "173_5":["173_1", "Two treatments of the same act of adoration. Measure the distance between the mother’s face and the child."],
+    "8_10":["233_2", "Follow John’s story from his arrest to the burial. How much room does a bronze door allow the mourners?"],
+    "174_2":["24_1", "Compare Pienza with Perugino’s painted square. Which building would you walk towards first?"],
+    "176_1":["28_3", "A sculptor can let us walk round an elderly sitter. How does Raphael suggest the back of a head from a single position?"],
+    "176_3":["141_1", "How young is the boy? Try judging from the shape of his cheeks before looking at his clothes."],
+    "43_2":["43_1", "Two impressions from one plate. Compare the darkest patches between the trees before judging the difference in tone."],
+    "43_12":["43_11", "Find the numbered square in both impressions. Which fine marks survive most clearly?"],
+    "43_16":["212_1", "Follow the provisions to market. What happens to the people when the produce takes up almost the whole picture?"],
+    "43_25":["43_1", "Compare the space occupied by a reaching arm on the painted panels and on one small engraved sheet."],
+    "43_29":["43_28", "Turn the panel round. What changes when the family fleeing a burning city gives way to a mother and child?"],
+    "43_30":["43_21", "Put the father beside his son. Which differences in dress would still be apparent if you covered both faces?"],
+    "43_32":["43_34", "Follow the line as the viewpoint changes. At what point is it hardest to tell which part comes towards you?"],
+    "43_33":["43_31", "Draw a letter at arm’s length, then imagine reading it high on a wall. Which stroke needs most help?"],
+    "43_34":["43_32", "Now put the scaffolding back. Which part of the curve would you draw first?"],
+    "43_35":["43_36", "Dürer moves from a flat construction to a shape you could fold. Which edges would meet?"],
+    "43_36":["43_35", "Back on the flat page, how many of the construction lines would you keep in a finished design?"],
+    "43_37":["43_38", "Replace the little spectator in the diagram with a working draughtsman. What must stay still?"],
+    "43_41":["43_40", "Look for a measurement that can be carried from the front of the body to the back."],
+    "43_42":["43_43", "Take the horizontal divisions away. Which landmarks on the body let you put them back?"],
+    "43_43":["43_42", "Put the rules back across the figure. Which one would you use to locate the elbows?"],
+    "43_44":["43_45", "Compare the outlines at the shoulders and hips. Where does a small change in measurement have the largest effect?"],
+    "43_45":["43_43", "Which differences in proportion are easiest to judge without a scale?"],
+    "43_46":["43_47", "Reunite the two pairs. Which of the four men has a clear view of what the others are reading?"],
+    "43_47":["43_46", "Follow the line of the books across the two panels. Who has to look over a shoulder?"],
+    "42_12":["187_3", "From a ship at anchor to a whole city on the water. How do the masts help us judge the size of a harbour?"],
+    "42_13":["42_3", "Bruegel gives the magician and the great fish some unlikely company. Find a creature whose legs seem borrowed."],
+    "42_14":["42_10", "How does a crowd advertise its own foolishness? Look for the figure most convinced of being sensible."],
+    "42_15":["42_18", "Which of these virtues would be easier to recognise without the word underneath?"],
+    "42_16":["259_5", "How much of the business of justice can a single sword convey?"],
+    "42_17":["259_4", "What has keeping time to do with self-control? Look for the device that regulates movement."],
+    "42_18":["42_17", "Two virtues preside over a great deal of activity. What business carries on behind them?"],
+    "42_19":["285_1", "What does a mirror let the owner see, and what does it let us see instead?"],
+    "177_2":["30_9", "A boy carried into the air and a god springing out of a chariot. What has happened to the weight of each body?"],
+    "182_2":["18_3", "How does a figure addressing us directly establish the distance between his face and ours?"],
+    "187_2":["6_14", "Compare two jobs for an angel. How far can the hands alone tell us what each one is doing?"],
+    "203_3":["229_3", "From real silk to a curtain carved in stone. Find the point where the fabric is being pulled."],
+    "204_1":["204_2", "Replace a coat of arms with a star. How does the pattern at the rim lead back to the centre?"],
+    "208_5":["208_4", "A procession on one face of a medal and a single profile on the other. Which gives the stronger impression of power?"],
+    "212_2":["212_1", "Try finding the notice again among the great slabs of meat. What is the most expensive thing for sale?"],
+    "216_3":["216_2", "How much of the joke about money can you recover before reading a word?"],
+    "218_2":["222_1", "Follow Joseph’s garment into another version of the story. At what point will the fabric come free?"],
+    "218_3":["218_1", "Move from the printed life to the carving. What might somebody writing with a chisel in hand have noticed?"],
+    "222_4":["256_1", "How do you follow one person through a scene of widespread violence? Start with a single outstretched arm."],
+    "227_1":["227_2", "Come close enough to see how the rescue takes place. Whose hand has the better grip?"],
+    "227_4":["227_3", "Find the kneeling figures again. How much of their rank survives the change in scale beside the Virgin?"],
+    "229_3":["229_2", "Step back from the curtains. How much of the figure on the tomb has been revealed?"],
+    "230_1":["229_4", "A shrine and a canopy both mark out a privileged space. From which sides can a visitor see in?"],
+    "230_2":["229_1", "How much company does a ruler need? Compare the effect of a seated king on his own."],
+    "230_4":["230_3", "Locate the sarcophagus in the monument. Which details would a visitor on the floor have been able to see?"],
+    "232_1":["232_2", "Walk up to the first pier. How close must you get before the individual stories become legible?"],
+    "233_4":["203_2", "Imagine making this interlace one thread at a time. Where does the pattern begin to repeat?"],
+    "234_1":["234_2", "What size would the Madonna seem to someone standing inside the little church?"],
+    "240_1":["240_2", "Follow a single support up to the point where it spreads into the roof."],
+    "242_3":["2_6", "In Giotto’s crowd, which gesture first gives away the danger?"],
+    "250_2":["250_1", "Follow the hands back to the whole figure. Does the direction of her gaze seem different from a distance?"],
+    "251_2":["251_1", "How much of that tower does the kneeling figure appear to carry?"],
+    "251_4":["251_5", "Find a single figure in the crowded relief. How far back could you stand and still pick them out?"],
+    "254_3":["254_2", "Turn the panel round. Would you read the inscription differently after looking at the face?"],
+    "256_2":["256_1", "Use the avenue to find your bearings. Where does the eye end up if it follows the road out of the crowd?"],
+    "259_2":["259_3", "From the helmet to the dragon. How many of Fortitude’s attributes belong to a soldier?"],
+    "259_3":["259_2", "Return to the face beneath the helmet. What expression would you have chosen for Fortitude?"],
+    "259_5":["42_16", "Bruegel brings a crowd to the administration of justice. Who gets to carry a weapon?"],
+    "261_4":["14_1", "Where does the labour of getting up show in a body that has conquered death?"],
+    "262_3":["262_2", "How much space is given to the pedestal when a monument commemorates just the heart?"],
+    "265_3":["233_2", "How do you tell the rest of John’s story after the execution? Look at the figures who take charge of the body."],
+    "268_2":["282_3", "A single child and three royal siblings. Who looks most at ease in formal clothes?"],
+    "273_3":["157_1", "Two travellers stop to help a stranger. How far must each one reach to make contact?"],
+    "273_4":["34_7", "A crowded Temple and a wedding feast. How does each painter keep a long line of people from hiding the action?"],
+    "275_2":["165_3", "A fountain has to work for people on the move. Which parts would you lose first as you walked round it?"],
+    "275_3":["278_3", "A mountain becomes a body, a hillside becomes a place of work. Where does the landscape give the game away?"],
+    "277_5":["277_1", "The little boat is easy to lose in the landscape. Which stretch of water would you steer for?"],
+    "278_5":["278_2", "Follow David’s line of sight back across the whole scene. How much can he see from there?"],
+    "279_4":["279_1", "What else about the sitter would you want to know before trying to identify him from the badge?"],
+    "282_3":["268_2", "Compare the three children with Bia on her own. How much room does each child have to move?"],
+    "285_4":["42_8", "A surgeon and an alchemist at work. Which tools would persuade you to trust the operator?"],
+    "292_1":["43_8", "How do you describe an animal to someone who has never seen one? Look at the marks used for skin."],
+    "306_1":["232_1", "Stand far enough back to see the whole entrance, then look for the smallest figure you can still distinguish."],
+    "307_1":["307_2", "Follow one halberd from the iron plate to the printed sheet. Which way does it lean after printing?"],
+    "307_3":["307_1", "How much more crowded does the group become when there are five men instead of three?"],
+    "311_1":["311_2", "From the block cutter’s bench to the press. Which part of the job needs a second pair of hands?"],
+    "314_3":["43_46", "Find John beside Peter. How much of his identity depends on the book?"],
+    "315_2":["315_1", "Imagine looking up at both mosaics from the floor. Which colours would let you pick out a head?"],
+    "318_2":["318_1", "Now put the living back into the encounter. Who is looking directly at the dead?"],
+    "319_2":["6_13", "Daniel reappears in Dijon. How old does each sculptor think a prophet should look?"],
+    "321_2":["251_1", "Two structures small enough to fit inside a church borrow the forms of much larger buildings. Where would you put a door?"],
+    "326_2":["326_1", "How do you arrange a body across a circle? Follow the line from Christ’s shoulders to his feet."],
+    "330_2":["330_1", "Open the diptych and look for the white hart again. Who wears it now?"],
+    "336_2":["18_3", "Two images of Christ giving a blessing. Compare the distance between the raised hand and the face."],
+    "340_2":["24_4", "Two stories for Isabella d’Este’s rooms. Which figures help you distinguish one side of the argument from the other?"]
+  }
   function related(id,add){
+    if(further[id]){
+      const [target,why]=further[id]
+      add(target,target,W[target].title,why,'Look closer')
+    }
     const w=W[id]
     for(const [pattern,targets,why] of themes){
       if(!pattern.test(w.title))continue

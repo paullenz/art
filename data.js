@@ -798,7 +798,7 @@ const [A,W,T]=[
    ],
    "p": "Begin at the horizon. It runs almost continuously across the first two panels. Only when you look down do you realise quite how strange the journey from one landscape to the next has been.",
    "q": "Jheronimus van Aken borrowed his professional name from his town. He belonged to a painters’ family and a prestigious religious confraternity. The earliest secure sighting of the Garden is in a Brussels palace in 1517. We have no surviving instruction sheet from its patron.",
-   "r": "Pick a fruit and judge its size against the person carrying it. In the right wing try the same experiment with a musical instrument. Bosch makes familiar things alarming by altering their scale and use. The date of the triptych may extend beyond our 1500 boundary.",
+   "r": "A fruit in the middle panel takes several people to carry it. By the time we reach the right wing, a man is caught in the strings of an enormous harp.",
    "keys": [
     "21_3",
     "21_5",
