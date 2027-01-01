@@ -274,17 +274,22 @@ const VisualTrails=(()=>{
     }
     main.querySelector('[data-both]').onclick=()=>PictureViewer.works(pair.map(pic=>pic[0]),false,whole?undefined:pair.map(pic=>pic[1]),!whole)
   }
+  function forWork(id){
+    const t=trails.find(t=>t.pictures.some(([k])=>k===id))
+    if(!t)return null
+    const i=Math.min(t.steps.length-1,t.pictures.findIndex(([k])=>k===id))
+    return {href:path(t,i),title:t.title}
+  }
   function after(page){
     if(page==='trails'){
       document.title=main.querySelector('h1').textContent+' · The History of Looking'
       return
     }
     if(!W[page])return
-    const t=trails.find(t=>t.pictures.some(([k])=>k===page))
-    if(!t)return
-    const i=Math.min(3,t.pictures.findIndex(([k])=>k===page))
+    const trail=forWork(page)
+    if(!trail)return
     main.querySelector('.detailPage>.split>article')?.insertAdjacentHTML('beforeend',
-      `<a class="vtMore" href="${path(t,i)}">Visual trail · ${t.title} →</a>`)
+      `<a class="vtMore" href="${trail.href}">Visual trail · ${trail.title} →</a>`)
   }
-  return {render,after}
+  return {render,after,forWork}
 })()

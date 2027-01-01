@@ -3,7 +3,7 @@ const ReadingRoom=(()=>{
   const releases=[
     ['2027-01-01','trails','47_1','Visual trails','Follow a pointing finger, a fold of cloth or a sleeping dog through five works.'],
     ['2027-01-01','editorial','29_3','How this site is made','Who ordered the storm? What we can learn from a Venetian collector’s study.'],
-    ['2027-01-01','details','35_2','Guess the detail','One hundred close-ups. Can you place each one before seeing the whole picture?'],
+    ['2027-01-01','details','35_2','Guess the detail','Explore five details at a time. Watch the picture open out and save the ones you love.'],
     ['2027-01-01','wander','42_4','Take a wander','Choose from 90 walks, from a curl cut in stone to a meeting with Donatello’s two Davids.'],
     ['2027-01-01','a42/section/8','42_25','Bruegel, newly illustrated','See the two Towers of Babel together in the essay.'],
     ['2027-01-01','compare/42_1/42_25','42_1','How steep is that hill?','A new comparison of Bruegel’s harvesters and hunters.'],
@@ -158,6 +158,7 @@ const ReadingRoom=(()=>{
     ${list.length?shelf(list,true):'<p>Choose ♡ Favourite on a picture to save it here. <a href="#discover">Discover a picture →</a></p>'}
     <div class="roomHead"><h2>Recently viewed pictures</h2>${ids.length?'<button data-clear="recent">Clear recent pictures</button>':''}</div>
     ${ids.length?shelf(ids.map(i=>W[i]),true):'<p class="hint">The last 18 pictures you open will appear here.</p>'}
+    ${DetailRoom.shelf()}
     ${state.essay||state.reading?'<button data-clear="essay">Clear reading position</button>':''}</section>`
   }
   function edition(slug){
@@ -245,5 +246,5 @@ const ReadingRoom=(()=>{
       next?.focus({preventScroll:true})
     }
   })
-  return {daily,resume,seen,sync,unavailable,home,after,render,bookmark}
+  return {today,daily,resume,seen,sync,unavailable,home,after,render,bookmark}
 })()
