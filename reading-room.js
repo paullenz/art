@@ -2,7 +2,7 @@ const ReadingRoom=(()=>{
   // Add dated entries at publication. These are release dates, not dates of artworks.
   const releases=[
     ['2027-01-01','editorial','29_3','How this site is made','Who ordered the storm? What we can learn from a Venetian collector’s study.'],
-    ['2027-01-01','details','35_2','Guess the detail','Twelve close-ups. Can you place each one before seeing the whole picture?'],
+    ['2027-01-01','details','35_2','Guess the detail','One hundred close-ups. Can you place each one before seeing the whole picture?'],
     ['2027-01-01','wander','42_4','Take a wander','Choose from 90 walks, from a curl cut in stone to a meeting with Donatello’s two Davids.'],
     ['2027-01-01','a42/section/8','42_25','Bruegel, newly illustrated','See the two Towers of Babel together in the essay.'],
     ['2027-01-01','compare/42_1/42_25','42_1','How steep is that hill?','A new comparison of Bruegel’s harvesters and hunters.'],
