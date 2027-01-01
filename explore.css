@@ -105,3 +105,9 @@
  .welcome>article{padding:20px}
  .welcome .hero h1{font-size:44px}
 }
+
+.editorial .methodText{max-width:68ch;margin:2rem auto;font-size:clamp(18px,1.5vw,21px)}
+.editorial h2{font-size:clamp(28px,3vw,42px);margin:1.6em 0 .45em}
+.editorial article h2{margin-top:0}
+.editorial p a{text-decoration:underline;text-underline-offset:.2em;color:var(--red)}
+.editorial .methodText .row{margin-block:2rem}

@@ -1069,7 +1069,7 @@ function reviewNote(id){
  if(!row)return ''
  const [range,title,body,...sources]=row
  const links=sources.map(([url,label])=>'<div class="reading-link">'+outside(url,label)+'</div>').join('')
- return '<details class="auditNote" style="overflow-wrap:anywhere"><summary>Sources · '+title+'</summary><p>'+body+'</p>'+links+'<p class="hint">Selected claims checked 29 December 2026 · '+outside('https://github.com/paullenz/art/blob/main/ACADEMIC-AUDIT.md','Audit '+range)+' · '+link('about','Editorial method')+'</p></details>'
+ return '<details class="auditNote" style="overflow-wrap:anywhere"><summary>Sources · '+title+'</summary><p>'+body+'</p>'+links+'<p class="hint">Selected claims checked 29 December 2026 · '+outside('https://github.com/paullenz/art/blob/main/ACADEMIC-AUDIT.md','Audit '+range)+' · '+link('editorial','Editorial method')+'</p></details>'
 }
 function detail(o){
  let a=o.kind?o:A[o.a],id=o.im||o.id,w=W[id],owner=artist(w),second=o.keys?.find(k=>k!==id),n=topics.indexOf(o)
@@ -1185,7 +1185,7 @@ function render(){
  Wayfinding.begin()
  if(location.hash==='#today')history.replaceState(history.state,'','#discover/'+ReadingRoom.daily()[0])
  let [page,l,r]=ReaderNav.begin().split('/');page=page||'home';route=page;records=[]
- if(page==='wander'||page==='details')Explore.render(page,l)
+ if(page==='wander'||page==='details'||page==='editorial')Explore.render(page,l)
  else if(page==='collection'||page==='weekly'||page==='updates')ReadingRoom.render(page,l)
  else if(page==='visits')lastFieldRoute=visits.render(l,r)
  else if(page==='course')course.render(l)

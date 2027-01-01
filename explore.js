@@ -64,11 +64,41 @@ const Explore=(()=>{
   }
   // Each selection is a sequence of normal site links. Carry the walk only on explicit steps.
   const walks={
-    2:[['A telltale hand','35_2','discover/35_2'],['A yellow cloak','2_6','discover/2_6'],['Under the pear tree','42_1','discover/42_1']],
-    5:[['Visitors in the mirror','12_1','12_1'],['A blue sleeve','30_4','30_4'],['A goddess comes ashore','17_13','17_13']],
-    10:[['A village on ice','42_25','guide/snow'],['The face in the crowd','17_5','guide/crowds'],['An uneasy truce','43_1','guide/animals']],
-    20:[['Who else is in the room?','12_1','discover/12_1','guide/glass','compare/12_1/48_1'],['The working year','42_23','guide/harvest','42_25','compare/42_1/42_25'],['Reading a portrait','44_4','discover/44_4','guide/faces','30_4']],
-    45:[['A season with Bruegel','42_25','guide/snow','a42','compare/42_1/42_25'],['The printmaker’s eye','43_1','guide/animals','a43','compare/43_11/43_13'],['Looking with Leonardo','22_100','guide/light','a22','compare/22_10/22_102']]
+    2:[['A telltale hand','35_2','discover/35_2'],['A yellow cloak','2_6','discover/2_6'],['Under the pear tree','42_1','discover/42_1'],
+      ["A fly on the frame", "48_2", "discover/48_2"],
+      ["The owl in the bark", "21_1", "discover/21_1"],
+      ["An egg on a thread", "14_4", "discover/14_4"],
+      ["A harbour for Utopia", "141_4", "discover/141_4"],
+      ["The sleeping lion", "43_13", "discover/43_13"],
+      ["A visitor on a sunbeam", "47_2", "discover/47_2"]],
+    5:[['Visitors in the mirror','12_1','12_1'],['A blue sleeve','30_4','30_4'],['A goddess comes ashore','17_13','17_13'],
+      ["A storm across the river", "29_3", "29_3"],
+      ["A dome for Florence", "7_1", "7_1"],
+      ["Jeremiah up close", "6_16", "6_16"],
+      ["The weight of a body", "13_1", "13_1"],
+      ["David after the fight", "9_1", "9_1"],
+      ["A painter at the spinet", "73_1", "73_1"]],
+    10:[['A village on ice','42_25','guide/snow'],['The face in the crowd','17_5','guide/crowds'],['An uneasy truce','43_1','guide/animals'],
+      ["A portrait in your pocket", "146_1", "guide/miniatures"],
+      ["Where to seat Judas", "5_2", "guide/supper"],
+      ["Who’s steering the horse?", "23_4", "guide/horses"],
+      ["How to keep a flower", "20_5", "guide/flowers"],
+      ["Three ways for an angel to arrive", "3_1", "guide/angels"],
+      ["A city worth living in", "4_10", "guide/city"]],
+    20:[['Who else is in the room?','12_1','discover/12_1','guide/glass','compare/12_1/48_1'],['The working year','42_23','guide/harvest','42_25','compare/42_1/42_25'],['Reading a portrait','44_4','discover/44_4','guide/faces','30_4'],
+      ["The price of gold", "50_2", "discover/50_2", "guide/money", "compare/12_1/48_1"],
+      ["Painting yourself at work", "68_1", "discover/68_1", "guide/self", "155_2"],
+      ["How to look prosperous", "32_7", "discover/32_7", "guide/dress", "compare/30_4/32_7"],
+      ["Finding shelter", "49_1", "discover/49_1", "guide/earth", "compare/18_11/18_2"],
+      ["A room inside a wall", "10_7", "discover/10_7", "guide/columns", "28_2"],
+      ["Death calls on a knight", "44_7", "discover/44_7", "guide/death", "43_6"]],
+    45:[['A season with Bruegel','42_25','guide/snow','a42','compare/42_1/42_25'],['The printmaker’s eye','43_1','guide/animals','a43','compare/43_11/43_13'],['Looking with Leonardo','22_100','guide/light','a22','compare/22_10/22_102'],
+      ["Giotto and the gestures of grief", "2_7", "guide/grief", "a2", "compare/16_8/2_7"],
+      ["Botticelli’s restless air", "17_12", "guide/wind", "a17", "compare/17_12/17_14"],
+      ["Into the woods with Uccello", "15_7", "guide/woods", "a15", "compare/15_2/15_7"],
+      ["Michelangelo’s readers and their hands", "27_5", "guide/books", "a27", "compare/27_4/27_5"],
+      ["Titian takes flight", "30_7", "guide/flight", "a30", "compare/30_7/30_9"],
+      ["The far side of Bosch’s garden", "21_3", "guide/heaven", "a21", "compare/21_3/21_5"]]
   }
   function trailLink(time,n,step,text){
     const route=walks[time][n][step+2]
@@ -76,7 +106,7 @@ const Explore=(()=>{
   }
   function wander(t){
     const time=Object.hasOwn(walks,t)?t:'10'
-    main.innerHTML=`<section class="wander"><small>Time to look</small><h1>Take a wander</h1><p>How much time do you have? Allow a little longer if you like to linger over the pictures.</p>
+    main.innerHTML=`<section class="wander"><small>Time to look</small><h1>Take a wander</h1><p>Choose one of 45 walks through the collection. The times are approximate. Linger as long as you like.</p>
       <div class="times">${Object.keys(walks).map(k=>`<a href="#wander/${k}" ${time===k?'aria-current="page"':''}>${k} min</a>`).join('')}</div>
       <h2>${({2:'One detail to notice',5:'Spend time with a work',10:'Three pictures, one idea',20:'Three short stops',45:'A guide, an essay and a comparison'})[time]}</h2>
       <div class="roomCards">${walks[time].map(([name,id,...steps],n)=>trailLink(time,n,0,`<div class="roomCard">${img(id,'')}<small>${artist(W[id]).title}</small><h3>${name} →</h3></div>`)).join('')}</div></section>`
@@ -434,8 +464,41 @@ const Explore=(()=>{
     }
   }
 
+  function editorial(){
+    main.innerHTML=`<section class="editorial">
+      <small>Editorial method</small>
+      <h1>How this site is made</h1>
+      <p class="lead">The History of Looking is a free guide to Western European art from 1250 to 1600. Its starting point is a question you can often settle for yourself. What can you actually see in the picture?</p>
+      <div class="split">
+        ${figure('29_3',true)}
+        <article>
+          <h2>Who ordered the storm?</h2>
+          <p>There’s a flash of lightning over the town in Giorgione’s <i>Tempest</i>. You can check that by enlarging the painting. To find out who paid for it, you’ll need more than a good view of the sky.</p>
+          <p>In 1530 Marcantonio Michiel recorded the picture in Gabriele Vendramin’s study in Venice. That gives us an owner and a date. Did Vendramin commission it? He might have bought it from someone else, or received it as a gift.</p>
+          <p>The Gallerie dell’Accademia favours a reading of the picture as a celebration of the Vendramin family. That interpretation depends on the idea that Vendramin commissioned it. The difference between those two claims is easy to lose in a short caption.</p>
+          <p>${outside('https://www.gallerieaccademia.it/opera/la-tempesta/','Read the museum entry in Italian')}<br>${link('t26','Who paid for Venice’s pictures? →')}</p>
+        </article>
+      </div>
+      <div class="methodText">
+        <h2>Who writes the site?</h2>
+        <p>Paul Lenz directs the project and sets its editorial priorities. OpenAI’s ChatGPT and Codex have done much of the research, drafting, editing and checking, as well as building the site. AI can misread a source, miss a detail in a picture or repeat a plausible mistake when asked to check its own work.</p>
+        <p>The site has had no independent scholarly peer review. If you’re writing an essay, follow the references and cite the evidence you’ve read.</p>
+        <h2>Where the evidence comes from</h2>
+        <p>Museum catalogues and collection records are useful for dates, materials, dimensions and changes of attribution. Conservation reports can tell us what lies under the paint. A contract might say what a patron wanted. The finished work can show how far the artist departed from it.</p>
+        <p>Look for <b>Sources</b> notes beside particular passages and <b>Sources &amp; further reading</b> in essays. Coverage varies. A general reading list gives you a way into a subject. It may leave an individual claim unaccounted for.</p>
+        <p>Image credits refer to the reproduction. Select a detail to see the whole work where available. Two pictures shown side by side can be very different sizes in a gallery.</p>
+        <h2>What gets checked?</h2>
+        <p>Internal reviews compare selected statements with their sources. Does the record name the artist or the workshop? Does a payment date tell us when work began, or only when money changed hands? A dated check applies to the claims identified in that note. Many passages still await that scrutiny.</p>
+        <p>Separate automated checks test things such as whether a comparison opens the intended pair of pictures. They can catch a broken link and still miss a mistaken attribution.</p>
+        <h2>Spotted a mistake?</h2>
+        <p>${outside('https://github.com/paullenz/art/issues','Report a correction on GitHub')}. Include the page address, the words or image in question and, if you have one, a source we can check. Reports are public.</p>
+        <div class="row">${link('home','← Home')} ${link('wander','Take a wander →')}</div>
+      </div>
+    </section>`
+  }
   function render(page,l){
     if(page==='details')detailGame(l)
+    else if(page==='editorial')editorial()
     else wander(l)
   }
   function after(page,l){
@@ -443,7 +506,7 @@ const Explore=(()=>{
     if(page==='home')home()
     if(page==='compare')compare()
     if(page==='collection'&&l==='recent')main.querySelectorAll('h2')[1]?.scrollIntoView()
-    if(['wander','details'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
+    if(['wander','details','editorial'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
     trail()
   }
   return {render,after,begin,results,illustrate,related}

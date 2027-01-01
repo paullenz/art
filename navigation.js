@@ -102,7 +102,7 @@ const ReaderNav=(()=>{
     const menu=document.getElementById('siteMenu')
     const toggle=menu.querySelector('summary')
     const groups=[
-      ['Discover',[['today','Picture of the day'],['weekly','Weekly exploration'],['details','Guess the detail'],['wander','Take a wander'],['discover','All discoveries'],['updates','What’s new']]],
+      ['Discover',[['today','Picture of the day'],['weekly','Weekly exploration'],['details','Guess the detail'],['wander','Take a wander'],['discover','All discoveries'],['updates','What’s new'],['editorial','How this site is made']]],
       ['Explore',[['artists','Artists'],['gallery','Artworks'],['timeline','Timeline'],['compare','Compare pictures'],['connections','Artist connections']]],
       ['Learn',[['ideas','Subjects'],['study','Picture guides'],['course','Course'],['visits','Gallery visits']]],
       ['Yours',[['collection','Your collection'],['collection/recent','Recently viewed'],['notebook','My notebook']]]
