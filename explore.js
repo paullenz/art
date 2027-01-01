@@ -543,6 +543,341 @@ const Explore=(()=>{
         replace("An author gives his occu",'272_1',closeup('272_1',[15,27,64,43],"Vasari’s name on the title page"))
         replace("The painter’s patron sai",'272_2',closeup('272_2',[1,11,76,77],"Luke at the easel"))
         break
+      case 'a295':
+        replace("A precarious arrangement",'295_1',closeup('295_1',[31,30,40,41],"The loop of flowers between the girls"))
+        replace("An unexpected piece of c",'295_2',closeup('295_2',[1,56,98,43],"Bernard and Francis beside Sebastian"))
+        break
+      case 'a344':
+        replace("Where the sentence start",'344_1',closeup('344_1',[18,14,62,67],"The nun and the curling strip of white"))
+        replace("A job before the portrai",'344_2',closeup('344_2',[5,1,85,50],"The opening lines and the painted border"))
+        break
+      case 'a302':
+        replace("The man with the striped",'302_1',closeup('302_1',[33,24,55,68],"The striped jacket in the path of the horse"))
+        replace("What is painted on the t",'302_2',closeup('302_2',[12,29,75,48],"Lowering the body into the tomb"))
+        break
+      case 'a244':
+        replace("A private performance",'244_1',closeup('244_1',[8,11,82,62],"The angels and the child in the garden"))
+        replace("A council with visitors",'244_2',closeup('244_2',[26,30,49,66],"The company around Mary"))
+        place("The distribution of blue",1,closeup('244_1',[17,12,70,78],"Mary’s blue mantle in the garden"),closeup('244_3',[11,10,36,55],"The intercessor in the Last Judgement"))
+        break
+      case 'a337':
+        replace("The price of a comfortab",'337_1',closeup('337_1',[1,32,96,52],"The arms of the throne and the cushion"))
+        replace("What the congregation sa",'337_2',closeup('337_2',[48,14,51,82],"The mounted saint on the right"))
+        break
+      case 'a255':
+        replace("Seventy years late for w",'255_1',closeup('255_1',[6,58,88,41],"The swineherd and the pigs beneath the trees"))
+        replace("The new owners",'255_2',closeup('255_2',[7,32,87,39],"The donors kneeling on their brackets"))
+        break
+      case 'a353':
+        replace("Following a star indoors",'353_1',closeup('353_1',[1,1,68,46],"The rays descending from the star"))
+        replace("A man who worked for his",'353_2',closeup('353_2',[1,0,98,44],"The inscription over the composer"))
+        break
+      case 'a282':
+        replace("Miscellaneous letters",'282_1',closeup('282_1',[3,62,93,36],"Papers and hands on the desk"))
+        replace("An angel takes a hand",'282_2',closeup('282_2',[40,44,56,53],"The angle of Luke’s drawing board"))
+        break
+      case 'a298':
+        replace("A visitor on his knees",'298_1',closeup('298_1',[8,31,83,65],"The visitor bending towards the child"))
+        replace("A family tree",'298_2',closeup('298_2',[8,47,68,51],"Adam lifting himself from the ground"))
+        break
+      case 'a184':
+        replace("Fifty ducats",'184_1',closeup('184_1',[14,7,66,50],"The sitter above the keyboard"))
+        place("A page the right way up",1,closeup('184_1',[1,55,65,44],"The music turned towards us"))
+        break
+      case 'a335':
+        replace("The knight who brought a",'335_1',closeup('335_1',[1,9,97,59],"Michael’s sword above the red cloak"))
+        replace("A contract with a differ",'335_2',closeup('335_2',[11,20,80,56],"The seated saint and his book"))
+        break
+      case 'a343':
+        replace("What a congregation saw",'343_1',closeup('343_1',[12,58,77,38],"The angel and the curling band on the back"))
+        replace("An expensive front",'343_2',closeup('343_2',[9,5,82,41],"The wings below the neckline on the front"))
+        break
+      case 'a265':
+        replace("An unpopular name for a",'265_1',closeup('265_1',[22,53,56,45],"The pedestal and the figures at Mary’s feet"))
+        replace("A tailor’s son",'265_2',closeup('265_2',[14,33,84,62],"The linen and the baby by the fire"))
+        break
+      case 'a321':
+        replace("Two presentations",'321_1',closeup('321_1',[22,22,56,56],"Christ between the two kneeling figures"))
+        replace("The grain market",'321_2',closeup('321_2',[12,27,76,56],"The framed image within the tabernacle"))
+        break
+      case 'a259':
+        replace("The resting place",'259_1',closeup('259_1',[3,12,53,56],"Angels at the heads of the effigies"))
+        replace("The woman with a dragon",'259_2',closeup('259_2',[2,1,96,78],"The crest above Fortitude’s face"))
+        break
+      case 'a252':
+        replace("An accident in the choir",'252_1',closeup('252_1',[22,21,55,65],"The wreath suspended in the church"))
+        replace("An interruption to the r",'252_2',closeup('252_2',[20,35,59,53],"Gabriel and Mary inside the ring"))
+        break
+      case 'a266':
+        replace("The family chapel",'266_1',closeup('266_1',[0,31,97,64],"The bearers beneath Christ"))
+        replace("The width of a window",'266_2',closeup('266_2',[2,34,96,58],"The window between Gabriel and Mary"))
+        break
+      case 'a273':
+        replace("An attribution by a cat",'273_1',closeup('273_1',[21,36,69,60],"The tablecloth and the floor below"))
+        replace("The people left standing",'273_2',closeup('273_2',[1,11,44,74],"The servant arriving with a cloth"))
+        break
+      case 'a313':
+        replace("A bishop in a hurry",'313_1',closeup('313_1',[61,21,19,30],"The kneeling men beside the throne"))
+        replace("A figure the width of a",'313_2',closeup('313_2',[8,2,86,47],"The hands and the habit"))
+        break
+      case 'a306':
+        replace("The king beside the door",'306_1',closeup('306_1',[11,12,75,55],"The carving over the west doorway"))
+        replace("Who made the king?",'306_2',closeup('306_2',[7,24,67,63],"The recumbent king beneath the canopy"))
+        break
+      case 'a275':
+        replace("Three people in search o",'275_1',closeup('275_1',[10,51,78,48],"The man crouching at the base"))
+        replace("A public water supply",'275_2',closeup('275_2',[5,54,92,45],"The figures around the foot of the fountain"))
+        break
+      case 'a341':
+        replace("The address on the outsi",'341_1',closeup('341_1',[27,69,71,29],"The letter facing the spectator"))
+        replace("A mother in a hurry",'341_2','')
+        place("A mother in a hurry",3,closeup('341_1',[8,10,87,89],"Bianchini with the letter"),closeup('341_2',[6,6,87,90],"Federico with the chain"))
+        break
+      case 'a268':
+        replace("A book with nothing in i",'268_1',closeup('268_1',[0,68,69,31],"The fingers marking the page"))
+        replace("A child in white",'268_2',closeup('268_2',[18,47,69,50],"The chain against Bia’s dress"))
+        break
+      case 'a283':
+        replace("The man who had been the",'283_1',closeup('283_1',[27,23,46,54],"The distant city in the central panel"))
+        replace("An inventory in Haarlem",'283_2',closeup('283_2',[31,42,47,51],"The jar in the Magdalene’s hands"))
+        break
+      case 'a322':
+        replace("The most difficult place",'322_1',closeup('322_1',[8,61,85,35],"The ranks at the front of Paradise"))
+        replace("A woman alone at the foo",'322_2',closeup('322_2',[7,45,87,38],"The figures at the foot of the cross"))
+        break
+      case 'a230':
+        replace("A useful little picture",'230_1',closeup('230_1',[26,16,57,79],"The figures beneath the pointed gable"))
+        replace("An emperor in pieces",'230_2',closeup('230_2',[40,22,59,66],"The figures across the museum wall"))
+        break
+      case 'a291':
+        replace("A white diagonal",'291_1',closeup('291_1',[0,19,59,61],"The staff and the edge of the picture"))
+        replace("A lady in a ruff",'291_2',closeup('291_2',[12,5,77,61],"The ruff framing the sitter’s face"))
+        break
+      case 'a338':
+        replace("The agreeable occupation",'338_1',closeup('338_1',[13,24,71,73],"The couple beneath the trees"))
+        replace("A very small harvest",'338_2',closeup('338_2',[12,8,78,62],"Lucy’s red sleeves and the palm"))
+        break
+      case 'a264':
+        replace("An order for two prisone",'264_1',closeup('264_1',[6,39,82,56],"The figures between the columns"))
+        replace("The king might come to s",'264_2',closeup('264_2',[23,12,55,77],"The central bays of the north front"))
+        break
+      case 'a289':
+        replace("A small failure of symme",'289_1',closeup('289_1',[19,30,62,52],"The brooch and the queen’s hands"))
+        replace("A very wet soldier",'289_2',closeup('289_2',[24,2,75,63],"The ship behind Luttrell"))
+        break
+      case 'a346':
+        replace("The line that would not",'346_1',closeup('346_1',[2,26,96,56],"The third line from the bottom"))
+        break
+      case 'a183':
+        replace("A bowl of blue",'183_1',closeup('183_1',[23,12,54,46],"Enamelled figures against blue glass"))
+        replace("A second drink",'183_2',closeup('183_2',[12,38,74,60],"The stem and the spreading foot"))
+        break
+      case 'a274':
+        replace("The problem with a good",'274_1',closeup('274_1',[21,0,74,50],"The head held above Perseus"))
+        replace("Dinner with the king of",'274_2',closeup('274_2',[0,0,100,78],"The figures at either end of the table"))
+        break
+      case 'a292':
+        replace("An improbable local resi",'292_1',closeup('292_1',[5,50,91,48],"The animal stretched across the road"))
+        replace("The difficulty with blow",'292_2',closeup('292_2',[13,25,72,65],"The encounter at the table"))
+        break
+      case 'a284':
+        replace("A second appearance",'284_1',closeup('284_1',[38,4,61,75],"The Colosseum beyond the painter"))
+        replace("A working woman",'284_2',closeup('284_2',[2,45,80,53],"The wheel and the sitter’s hands"))
+        break
+      case 'a303':
+        replace("A second marriage",'303_1',closeup('303_1',[14,17,76,59],"The couple beneath the canopy"))
+        replace("The width of a message",'303_2',closeup('303_2',[73,4,26,87],"Mary on the narrow right wing"))
+        break
+      case 'a342':
+        replace("A dog in the distance",'342_1',closeup('342_1',[0,10,34,47],"The distant path beside Mary"))
+        replace("A visitor in white",'342_2',closeup('342_2',[40,41,59,58],"The kneeling man in the white hood"))
+        break
+      case 'a285':
+        replace("What the glass ought to",'285_1',closeup('285_1',[35,20,61,57],"The face in the mirror"))
+        replace("An awkward picture for t",'285_2',closeup('285_2',[13,30,68,66],"The little space left for writing"))
+        break
+      case 'a323':
+        replace("From a town hall to a me",'323_1',closeup('323_1',[2,26,62,64],"The stories painted beneath the arch"))
+        replace("A family at the foot of",'323_2',closeup('323_2',[5,69,90,30],"The three donors at the foot of the panel"))
+        break
+      case 'a329':
+        replace("A book made of wood",'329_1',closeup('329_1',[15,4,60,76],"Two studies of the turn of a head"))
+        replace("A street full of timber",'329_2',closeup('329_2',[2,19,88,75],"The crowd around the cross"))
+        break
+      case 'a231':
+        replace("A complaint about the se",'231_1',closeup('231_1',[9,35,80,42],"The reliefs across the front of the shrine"))
+        replace("How to tell which way to",'231_2',closeup('231_2',[15,5,68,64],"The roundels above the compartments"))
+        break
+      case 'a304':
+        replace("A chair for a growing bo",'304_1',closeup('304_1',[4,38,89,61],"The king beside his chair"))
+        replace("A dog takes an interest",'304_2',closeup('304_2',[1,38,67,61],"The dog’s muzzle at Sebastião’s hand"))
+        place("Two collections",2,closeup('304_1',[22,2,64,44],"The young king beside the curtain"),closeup('304_2',[20,2,63,44],"Sebastião in armour"))
+        break
+      case 'a328':
+        replace("A wheel small enough to",'328_1',closeup('328_1',[7,22,87,56],"Catherine’s hand and the edge of the wheel"))
+        replace("A different sort of appo",'328_2',closeup('328_2',[8,7,81,61],"The seated figure inside the frame"))
+        place("How to turn a sitter",3,closeup('328_1',[2,0,96,94],"Catherine in stone"),closeup('328_2',[11,10,76,54],"Philip in shades of grey"))
+        break
+      case 'a324':
+        replace("The biography of a piece",'324_1',closeup('324_1',[14,18,66,65],"The painted wall behind the arch"))
+        replace("The inside of a mantle",'324_2',closeup('324_2',[4,10,92,44],"The crowning of the Virgin"))
+        break
+      case 'a253':
+        replace("The queen’s company",'253_1',closeup('253_1',[5,12,88,62],"The queen and the saints around her"))
+        replace("A king takes off his hat",'253_2',closeup('253_2',[4,53,75,45],"The crown and helmet at the king’s feet"))
+        place("A second king on his kne",3,closeup('253_2',[6,16,76,76],"Louis kneeling on the cushion"),closeup('253_3',[6,34,77,64],"The king offering his gift"))
+        break
+      case 'a315':
+        replace("Room for two",'315_1',closeup('315_1',[28,20,45,49],"The two figures on a shared throne"))
+        replace("An old face in a new chu",'315_2',closeup('315_2',[23,7,58,41],"The face above the cross"))
+        break
+      case 'a358':
+        replace("Three pieces of copper",'358_1',closeup('358_1',[3,6,94,86],"The great cross above the crowd"))
+        replace("Five years over an altar",'358_2',closeup('358_2',[12,42,75,49],"The figures gathered for Communion"))
+        break
+      case 'a258':
+        replace("Another man in Lyon",'258_1',closeup('258_1',[0,43,59,56],"The green triangle inside the elbow"))
+        replace("A helpful customer",'258_2',closeup('258_2',[13,8,75,51],"Aymeric beneath the black cap"))
+        place("Black against black",1,closeup('153_1',[0,34,98,65],"Stripes across the sleeves of Francis I"),closeup('258_1',[2,34,96,65],"Light along the black sleeves"))
+        break
+      case 'a301':
+        replace("An occupational hazard",'301_1',closeup('301_1',[54,3,45,95],"The archer with his back to us"))
+        replace("The visitors at the door",'301_2',closeup('301_2',[35,45,61,52],"The kneeling king and his gift"))
+        break
+      case 'a308':
+        replace("An extra Christian name",'308_1',closeup('308_1',[1,0,57,42],"The inscription above Adam"))
+        replace("Four pictures for a para",'308_2',closeup('308_2',[51,6,48,63],"The landscape beyond the pigs"))
+        break
+      case 'a260':
+        replace("An appointment with a de",'260_1',closeup('260_1',[13,0,81,63],"The raised arm above the ribcage"))
+        replace("The distance between two",'260_2',closeup('260_2',[26,0,52,82],"The surviving strands across the neck"))
+        break
+      case 'a233':
+        replace("The man who went into th",'233_1',closeup('233_1',[1,13,48,80],"The company on the left"))
+        replace("The end of the story",'233_2',closeup('233_2',[6,30,90,53],"The body across the lower lobes"))
+        break
+      case 'a310':
+        replace("A better conducted proce",'310_1',closeup('310_1',[3,20,57,67],"The passenger beneath the standard"))
+        replace("A room of his own",'310_2',closeup('310_2',[10,1,80,48],"The corner of the room behind the sitter"))
+        break
+      case 'a339':
+        replace("The view under a chair",'339_1',closeup('339_1',[20,45,60,51],"The narrow opening beneath the throne"))
+        replace("A priest’s distance",'339_2',closeup('339_2',[8,29,84,65],"Christ across Mary’s lap"))
+        break
+      case 'a240':
+        replace("The merchants’ floor",'240_1',closeup('240_1',[4,9,69,89],"The shafts reflected in the floor"))
+        replace("The missing capital",'240_2',closeup('240_2',[4,0,52,97],"The spiral running into the vault"))
+        break
+      case 'a270':
+        replace("A hand of considerable p",'270_1',closeup('270_1',[3,51,94,48],"The hand against the curved edge"))
+        replace("A finger in a Roman chur",'270_2',closeup('270_2',[5,49,91,49],"John’s gesture across the foreground"))
+        break
+      case 'a309':
+        replace("The seam in the bone",'309_1',closeup('309_1',[2,39,54,60],"The seam across the back of the skull"))
+        replace("The hand in the fur",'309_2',closeup('309_2',[20,48,64,51],"Fingers closing on the edge of the gown"))
+        break
+      case 'a186':
+        replace("A tree at the end of an",'186_1',closeup('186_1',[1,4,60,59],"The arms beside the tree"))
+        replace("Half a judgement",'186_2',closeup('186_2',[0,0,71,54],"The hand entering at the upper left"))
+        break
+      case 'a350':
+        replace("A kitchen experiment",'350_1',closeup('350_1',[1,39,50,59],"The experiment in the lower corner"))
+        replace("Another furnace",'350_2',closeup('350_2',[21,32,64,57],"The men cutting the cane"))
+        break
+      case 'a245':
+        replace("The laundry",'245_1',closeup('245_1',[9,28,57,31],"The far bank beyond the boat"))
+        replace("An order for water",'245_2',closeup('245_2',[5,15,87,59],"The vessels held out for the king"))
+        break
+      case 'a277':
+        replace("A passenger with a decis",'277_1',closeup('277_1',[1,22,56,66],"The boat and the rocky passage"))
+        replace("Seventeen centimetres",'277_2',closeup('277_2',[14,51,65,48],"The travellers beneath the crags"))
+        break
+      case 'a267':
+        replace("An unhappy customer",'267_1',closeup('267_1',[19,49,63,50],"The angels below the throne"))
+        replace("A job involving ladders",'267_2',closeup('267_2',[0,0,99,58],"The men working above the ladders"))
+        place("The space between two bl",3,closeup('267_2',[0,51,56,45],"The mourner at Volterra"),closeup('267_3',[2,51,78,46],"The fallen figure at the well"))
+        break
+      case 'a248':
+        replace("The occupation of Hans M",'248_1',closeup('248_1',[2,41,93,57],"The soldiers around the tomb"))
+        replace("The spare man at the doo",'248_2',closeup('248_2',[14,12,72,69],"Christ between the doors"))
+        break
+      case 'a236':
+        replace("A family wedding",'236_1',closeup('236_1',[2,2,97,65],"The figures in relief"))
+        replace("The king in the museum",'236_2',closeup('236_2',[13,5,59,62],"The king’s mantle and belt"))
+        break
+      case 'a312':
+        replace("A woman at a window",'312_1',closeup('312_1',[39,4,60,76],"The procession between the houses"))
+        replace("A customer with a curved",'312_2',closeup('312_2',[1,20,93,58],"Urania among the columns"))
+        break
+      case 'a327':
+        replace("A prison with a serving",'327_1',closeup('327_1',[1,9,39,89],"The prison at the left"))
+        replace("Where the axe will fall",'327_2',closeup('327_2',[2,31,86,68],"The tilted head of Saint Denis"))
+        break
+      case 'a330':
+        replace("The king’s tailor has be",'330_1',closeup('330_1',[55,21,44,70],"The badges on the angels’ robes"))
+        replace("Outside the audience cha",'330_2',closeup('330_2',[52,29,47,66],"The white hart at rest"))
+        place("Outside the audience cha",3,closeup('330_2',[1,35,48,63],"Richard’s shield"),closeup('318_1',[27,52,59,39],"The two small shields in Bonne’s prayer book"))
+        break
+      case 'a279':
+        replace("A medal on a red cap",'279_1',closeup('279_1',[4,60,88,39],"The sitter’s hand beside his sword"))
+        replace("Three visitors",'279_2',closeup('279_2',[2,32,82,64],"The visitors waiting behind the kneeling king"))
+        break
+      case 'a334':
+        replace("A very long wait for a b",'334_1',closeup('334_1',[6,16,81,66],"The vestments around the central figure"))
+        replace("A king on his knees",'334_2',closeup('334_2',[4,25,91,69],"The visitors beneath the roof"))
+        break
+      case 'a269':
+        replace("The advantage of a dome",'269_1',closeup('269_1',[13,11,71,64],"The figures circling the light"))
+        replace("Another account of a bir",'269_2','')
+        place("Another account of a bir",3,closeup('269_2',[18,28,57,54],"Mary’s hands in the Florence painting"),closeup('269_3',[38,21,53,43],"The pool of light in Dresden"))
+        break
+      case 'a347':
+        replace("A lion at the foot of th",'347_1',closeup('347_1',[23,32,54,23],"The lion beneath the desk"))
+        replace("The sun has a face",'347_2',closeup('347_2',[15,11,68,61],"The sun at the centre of the device"))
+        break
+      case 'a246':
+        replace("The expensive part",'246_1',closeup('246_1',[27,10,48,82],"The carved shrine between the wings"))
+        replace("The space above the head",'246_2',closeup('246_2',[13,6,68,73],"The opening above the central figures"))
+        place("Two studies",1,closeup('246_3',[24,12,74,80],"The visitor at Augustine’s desk"),closeup('43_13',[19,24,80,73],"The lion in Jerome’s study"))
+        break
+      case 'a319':
+        replace("The child who caught a v",'319_1',closeup('319_1',[14,6,79,58],"The child’s hand on the cloth"))
+        replace("Reading from the roof",'319_2',closeup('319_2',[4,1,92,63],"Daniel beneath the pointed frame"))
+        place("A family business in Sie",2,closeup('319_1',[21,8,51,42],"Ugolino’s band of pale cloth"),closeup('1_2',[32,16,33,32],"The edge of the veil in Duccio"))
+        break
+      case 'a251':
+        replace("A building for a piece o",'251_1',closeup('251_1',[0,6,100,64],"The spire rising into the vault"))
+        replace("An introduction to the c",'251_2',closeup('251_2',[5,17,89,73],"The figure crouched beneath the platform"))
+        break
+      case 'a349':
+        replace("The rear of an elephant",'349_1',closeup('349_1',[1,3,43,63],"The elephant moving away from us"))
+        replace("A hand in a cloak",'349_2',closeup('349_2',[12,9,71,53],"The sitter’s face and collar"))
+        break
+      case 'a326':
+        replace("A painter on the wrong s",'326_1',closeup('326_1',[14,13,69,63],"The faces around Christ in the round panel"))
+        replace("A picture that has chang",'326_2',closeup('326_2',[5,22,62,68],"The strip of loss on the left"))
+        break
+      case 'a351':
+        replace("Who is carrying the weig",'351_1',closeup('351_1',[2,46,34,45],"The implements at the bearer’s side"))
+        replace("An open door and a round",'351_2',closeup('351_2',[25,38,60,41],"The meeting below the window"))
+        break
+      case 'a278':
+        replace("A conversation outside a",'278_1',closeup('278_1',[1,20,60,77],"The travellers beneath the castle"))
+        replace("A king at a window",'278_2',closeup('278_2',[29,21,67,75],"The garden beside the palace"))
+        break
+      case 'a320':
+        replace("The missing baby",'320_1',closeup('320_1',[23,26,53,61],"Mary’s hands above the ledge"))
+        replace("Thirty-five centimetres",'320_2',closeup('320_2',[6,29,90,68],"The figures on either side of the cross"))
+        break
+      case 'a237':
+        replace("A row of men in Madrid",'237_1',closeup('237_1',[11,5,76,55],"The row beneath the arches"))
+        replace("An exceptionally destruc",'237_2',closeup('237_2',[0,42,99,57],"The space below the royal tombs"))
+        break
+      case 'a257':
+        replace("Two purchases in 1993",'257_1','')
+        replace("Two purchases in 1993",'257_2','')
+        place("Two purchases in 1993",2,closeup('257_1',[10,3,82,80],"The sitter facing right"),closeup('257_2',[9,4,80,77],"The sitter facing left"))
+        break
       case 'a5':
         replace('The father in the','5_9',closeup('5_9',[0,39,33,57],'Joachim waits in the adjoining room'))
         replace('An altar for an','5_8',closeup('5_8',[15,30,69,62],'The openings in the gilded frame'))
