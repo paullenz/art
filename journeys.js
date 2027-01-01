@@ -148,7 +148,7 @@ const Journeys=(()=>{
   })
   function stop(path){
     const [p,id,other]=path.split('/')
-    if(p==='compare')return [id,pairReadings[id+'/'+other]?.[0]||W[id].title+' and '+W[other].title,'Compare']
+    if(p==='compare')return [id,(pairReadings[id+'/'+other]||pairReadings[other+'/'+id])?.[0]||W[id].title+' and '+W[other].title,'Compare']
     if(p==='guide'){const g=ReaderNav.articles[id];return [g.pictures[0][0],g.name,'Picture guide']}
     if(p==='discover')return [id,Discover.items.find(row=>row[0]===id)?.[1]||W[id].title,'Look closely']
     const o=entry(p)

@@ -1054,6 +1054,191 @@ Object.assign(pairReadings,{
   ]
 })
 
+Object.assign(pairReadings,{
+  "164_1/264_2": [
+    "Three doors under one window",
+    "At Écouen three arches open into the foot of the building. There ought, on the evidence of the two storeys above, to be a good deal more room in the middle one. Both times a tall central window rises above a pair of smaller neighbours. Down at ground level the three openings are on remarkably equal terms.",
+    "Across the courtyard of the Louvre you can play the same trick in reverse. Pick out the three rounded crowns against the roof. Each sits above a single arch at ground level. Between them the other arches go on at much the same intervals, as though whoever laid out the ground floor had heard nothing of the distinctions to be made upstairs.",
+    "That gives the person walking along the base of the Louvre a rather different experience of the building from the one we have across the court. At Écouen even the most short-sighted visitor has a pretty good idea where to go in.",
+    "a164"
+  ],
+  "164_2/167_2": [
+    "The view from the landing",
+    "From the lawn at Hardwick you can see grass almost up to the sills of the lowest windows. The glass goes on up the building in such prodigious quantities that it seems reasonable to expect a splendid view of the grounds from practically anywhere inside.",
+    "There’s a small difficulty with this assumption. Imagine climbing the stair in the Louvre photograph. For much of the ascent a window more than tall enough to stand in gives you a view of the sky. With each step the bottom of the window sinks a little further below your eyes. By the time you reach the landing you might be able to see someone in the court.",
+    "The camera has lost even the sky in the glare. What it does record beautifully is the light grazing the edges of the coffers overhead. A window can do quite a lot for a staircase before it gives anyone a view.",
+    "a167"
+  ],
+  "166_1/166_2": [
+    "A great many windows for one room",
+    "A perfectly plausible way of dividing up the Louvre would be to give each of those grand windows a room of its own. A particularly fortunate occupant might get two. There’s even a strip of solid masonry between each pair to take the end of a partition.",
+    "The surprise of the plans is how far you can travel along the inside of the window wall without meeting anything of the kind. On the plan at the left, beside the words LA COVRT, a whole procession of little black blocks bounds one long white space. Turn the corner and the divisions come thick and fast.",
+    "The elevation gives the occupants of that long room an advantage we can easily miss on the plan. With so many sources of light along one side, they could walk quite a distance without ever getting very far from a window.",
+    "a166"
+  ],
+  "166_1/167_1": [
+    "The room above the roof",
+    "From the lawn at Wollaton the most conspicuous windows in the house appear to belong to a second house someone has put on the roof. There’s a clear stretch of sky on either side of them. The towers at the corners have to compete with a building further away.",
+    "Du Cerceau gives us the Louvre from an impossible position, equally well placed to see the tops of the chimneys and the bottoms of the doors. Three rises along the roofline are enough to give an exceptionally long building a middle and two ends. Drop a line from the summit of any one of them and you arrive at a doorway.",
+    "Try that with the high windows at Wollaton. The line crosses a succession of roofs before it gets down to the lawn. Some of the pleasure of that apparently symmetrical front comes from trying to work out how far back into the house we’re looking.",
+    "a167"
+  ],
+  "166_1/263_1": [
+    "What holds up the gallery?",
+    "A remarkably small amount of the courtyard at Lyon is available for building on. There are windows to keep clear on both sides, people need to get through below and the two ends of the new gallery have to meet the old buildings where they happen to be.",
+    "The big curve of stone sweeping up from the left does most of its travelling in the air. Above it three little arches sit side by side. They look as comfortably settled as any three openings along the Louvre.",
+    "On du Cerceau’s sheet a ruler laid under the row of upper windows could stay there almost from end to end. The photograph at Lyon gives some idea of the ingenuity that can go into getting even a short stretch of level floor. The easiest line to draw on an elevation may be the one the builder had most trouble with.",
+    "a263"
+  ],
+  "166_2/166_3": [
+    "A few steps up",
+    "Near the end of the long hall on the left-hand plan a handful of fine parallel lines run across the room. At this scale they look scarcely more consequential than the strokes the printer used to shade a wall. They are steps.",
+    "The drawing of the tribunal puts us down on the floor facing them. Anyone standing by the fireplace has gained a few precious inches over the people who have stayed below. An arch curves over the place where you would stand, with a coat of arms suspended above it.",
+    "It’s tempting to give all the credit for the grandeur of this end of the room to the architecture surrounding the fireplace. The plan suggests an experiment. Take away those few lines. The arms would still be visible from the back of a crowd. How much of the person beneath them would survive?",
+    "a166"
+  ],
+  "178_1/179_2": [
+    "A blue thread",
+    "A narrow blue edging does a surprising amount of work in Palma’s painting. It dips under the woman’s breast, turns a corner and climbs towards her shoulder. All the way round, however much the white material gathers and creases, we know where it ends. On the other side of her neck blonde hair almost dissolves into warm skin.",
+    "Diana’s engraving of the birth of John the Baptist has a whole household’s linen to keep in order. Over the bed a great weight of cloth has been hauled up and caught at one point. Further down, the edge of a much lighter covering hangs over the side. Both are made of the same paper.",
+    "The distance a line travels without interruption gives a clue to the weight of the cloth. The great swoops of the bed hanging would take a generous movement of the arm to trace. Palma gets much of that sweep into a few inches of blue.",
+    "a178"
+  ],
+  "179_1/179_2": [
+    "The swimmer’s improbable luggage",
+    "Horatius has gone into the river with his sword and shield. He has managed to keep both clear of the water. Quite how much swimming he can do in this position is a question Diana leaves to those of us on the bank.",
+    "The current is running magnificently. Long black strokes rise over one another, divide and curl back, leaving ribbons of white paper between them. The pattern goes on almost undisturbed under the swimmer. Cover the bridge and a stretch of it might pass for a particularly sumptuous piece of cloth.",
+    "There’s plenty of real cloth in the engraving of the birth of John. The bed curtains have much the same alternation of dark and light. Here, though, a whole series of folds runs back to a single fastening. We can tell where the pull comes from. In the river it seems to come from everywhere at once.",
+    "a179"
+  ],
+  "186_1/186_2": [
+    "An arm’s length",
+    "Apollo’s fingers are still just within reach of Daphne. By the time our eyes have travelled the short distance up her arm to her hand, she is already beyond his reach. The fingers disappear among the leaves. A few inches lower down, the edge of her body is still quite distinct against the tree.",
+    "Schiavone puts much the same difficulty in our way in the surviving right half of the Judgement of Paris. Several bodies crowd together and a patch of shade that begins on one seems to belong, a little further along, to somebody else. It takes a moment to sort out the limbs.",
+    "Usually we can settle a doubt like that by going back to a shoulder and following the arm again. With Daphne we could go on looking indefinitely. Somewhere along that short journey we have to decide when to start calling it a branch.",
+    "a186"
+  ],
+  "188_1/188_2": [
+    "A lead line goes past a flower",
+    "The periwinkles make it quite easy to get the hang of this window. Each little yellow flower has a compartment much to itself. A dark line swells out to let it in, narrows above it and swells again for the next one up. Half close your eyes and the flowers go, leaving a very serviceable pattern behind.",
+    "Almost the same framework survives in the neighbouring panel from Saint-Ouen. It takes a little longer to see what has happened inside it. Pale leaves spread towards the edges of the glass. The eye can travel quite a distance along the black curves without picking up any of the fine drawing alongside them.",
+    "The small coloured centres give the game away. Around one the dark lines close into a circle, around the other they make four little lobes. Even at a distance at which the plants are all but invisible, the two windows have different flowers.",
+    "a188"
+  ],
+  "191_1/191_2": [
+    "At the height of a face",
+    "Marie looks straight ahead. It’s an easy thing to say of a head photographed at eye level against grey. Put her back on the double tomb from which this fragment comes and we have to reconsider where ‘ahead’ might have been, and what a visitor standing beside her could have seen of the other cheek.",
+    "The Magdalene has kept her feet. The long fall of cloth from her head to the ground establishes an upright against which the slightest inclination of her face tells. Her hands and the vessel they hold give her downward glance somewhere to go.",
+    "The photographer has done Marie the considerable kindness of coming face to face with her. Try tipping the screen until she lies back. The smooth underside of the chin and the two substantial rolls of hair beside the cheeks suddenly seem rather important to the likeness.",
+    "a191"
+  ],
+  "196_1/197_3": [
+    "Getting through the gate",
+    "Two women have come to the window above the gates of paradise. They have a better view of the arrivals than we do. At ground level it takes a moment to distinguish the white gowns of the visitors from the white gowns of the angels there to greet them. A blue wing helps.",
+    "An arch frames the family argument in the tapestry of Troy. Andromache and Priam want Hector to stay. Immediately below them the horses and armed men are packed so close that it’s difficult to imagine anyone getting through, still less turning a horse round.",
+    "From a few feet away the pale dresses in the miniature form a loose chain leading to the gate. The weavers had a great expanse of wall at their disposal and contrived to leave Hector scarcely an inch of room. Everyone seems to have a claim on him.",
+    "a196"
+  ],
+  "197_1/197_2": [
+    "The missing tent",
+    "Of all the things one might hope would survive a tapestry of the Trojan War, a few square inches of tent fabric would probably come fairly low down the list. Spend a minute with the fragment showing Achilles, Agamemnon and Hector and you may begin to miss it.",
+    "The men are close enough to touch. In the gaps left by lost threads the white of the modern background cuts through a beard and into the space between faces. There’s very little to tell us how far we are from the fighting.",
+    "In the larger tapestry the conference at Achilles’ tent has to share the field with a battle. Now the shelter earns its keep. An edge of fabric can separate an encounter in which men have come to talk from one in which they are trying to kill each other. A museum can supply the names on a label. It takes a rather larger piece of weaving to supply the pause.",
+    "a197"
+  ],
+  "198_1/199_3": [
+    "Two ways of growing an M",
+    "The small birds have found a perch just above the letter M. It’s a useful place to sit if you want to compare the two versions of the letter, the fine construction overhead and the solid black character below. Even the narrowest stroke of the finished M has had space allowed for it in advance.",
+    "On the page with the sprig of hyssop, the large loops of gold writing seem to have enjoyed the run of the parchment. The plant fits into the strip left at the top, its stem making a long shallow bow over the flourishes.",
+    "There was a considerable interval between the penman and the gardener. Bocskay wrote in 1561–62. Hoefnagel came to the page about thirty years later. The empty space above that writing had been there for a generation before anyone decided it was just the right shape for a stem.",
+    "a199"
+  ],
+  "202_2/203_1": [
+    "Room for a pair of lions",
+    "The lions on the silk come in pairs. Between their noses a slender plant rises from a fork in the pattern. A little way below, another pair is getting started. The cut across the bottom of the cloth is ours, as far as the pattern is concerned. It has every intention of going on.",
+    "A page of the Cervera Bible comes with a very definite bottom. On the red page two long-necked animals have taken the upper corners. Their feet find room in the broad part of the border and their necks rise into the narrow space left beside the point of the writing. Further down, quite different creatures have to fit the spaces that remain.",
+    "Both designs get a good deal of pleasure out of doubling an animal. The silk lets us anticipate the next pair. In the book we can see the next page already, across the fold, and the rules have changed.",
+    "a202"
+  ],
+  "208_4/211_3": [
+    "The cut of an emperor’s shoulder",
+    "There is just enough daylight between the end of Mehmed’s nose and the lettering for the two to stay clear of one another. Below his chin the letters have room to spare. At the back of his head the turban comes up against them again. Somewhere in the course of reading round the medal we have traced most of the sitter’s profile.",
+    "Antoninus Pius has the luxury of empty space on every side. His hair breaks into it in little tufts. Down at the shoulders a fold of the cloak sweeps across the chest and doubles back, giving the bust a handsome curved lower edge.",
+    "It’s worth looking back at the bottom of Mehmed’s portrait. The shoulder has been cut on a long slant that brings it neatly inside the circle. For all the attention we give a likeness from the neck up, a good deal of the business of getting an emperor onto a medal goes on below the collar.",
+    "a211"
+  ],
+  "209_1/209_3": [
+    "The age of the world",
+    "The globe on Atlas’s shoulders is about three hundred years younger than the figure carrying it. The Met dates the sphere to the nineteenth century. It’s a useful piece of information to have before admiring the precise fit between the bent arm, the bowed head and the burden.",
+    "Pan has his own awkward piece of luggage slung over a shoulder. The arm on that side goes up to steady it. Under the other arm he has tucked a great ribbed vessel, and his body swings out sideways to make room. You can almost feel the vessel slipping if he relaxes his grip.",
+    "With Pan it’s easy to imagine that the sculptor began with a problem of balance and worked out what each limb would have to do. Atlas raises the reverse possibility. Given a body already bent under a weight, how big a world could a later owner persuade it to carry?",
+    "a209"
+  ],
+  "210_3/210_4": [
+    "The missing arm",
+    "Mercury seems to have mislaid most of his right arm. From the back we can follow the slope of the shoulder to a small bulge just below it. There the outline of the figure turns in towards the waist. His other arm is easy to account for, right down to the fingers against his thigh.",
+    "Cleopatra faces us. One arm hangs out from her side, the fingers quite free of the thigh. The other makes a sharp angle and brings the hand in close against her body. A little wedge of grey background between arm and waist keeps the whole movement legible.",
+    "If we could turn Mercury a fraction on his base, a sliver of daylight might open up on that side too. The photographs give us a curious freedom to compare two bronzes in minute detail while withholding the very first thing we’d want to do in a room with them. Take half a step to one side.",
+    "a210"
+  ],
+  "211_1/211_2": [
+    "The top of a boy’s head",
+    "Antico has given the boy with the thorn a splendid head of golden hair and arranged matters so that we get a very good view of it. For a look at his face we’d have to get down somewhere near his foot. The boy himself has an excellent view of the sole.",
+    "Paris sits up, one leg stretched a little ahead of the other. The light catches his curls in a narrow halo. A second, much smaller spot of gold has come to rest in his hand. It’s quite possible to see his face and the apple at the same time, and rather hard to resist looking from one to the other for some indication of what he’s going to decide.",
+    "Set beside Paris, the boy’s concentration seems almost enviable. His difficulty is extremely local, and he knows precisely where to look.",
+    "a211"
+  ],
+  "214_1/214_2": [
+    "A little sky under an arch",
+    "In the Baths of Diocletian a second curve appears inside the big arch on the left, and beyond that another patch of open sky. With very little encouragement we can supply a succession of vaulted spaces going back into the print. The broken right-hand pier is harder to complete. A tuft of growth has got in just where a firm edge would be useful.",
+    "In the unidentified ruins the most complete opening stands well off to one side. It gives us a clear idea of the thickness of the wall and a splendidly unimpeded view through it. The much grander central remains offer a choice of possible continuations.",
+    "Cock has given us just enough intact masonry to encourage a little amateur rebuilding. One difficulty becomes apparent quite soon. It’s considerably easier to finish the curve of an arch than to decide what, if anything, stood behind it.",
+    "a214"
+  ],
+  "214_2/217_1": [
+    "Premises to let",
+    "The most promising premises among the Roman ruins have a wide opening at ground level, a handsome architectural surround and what looks like a considerable depth of shade within. It would be prudent to enquire about the roof.",
+    "Across the imaginary street in the Four Winds print there’s a whole run of openings like that. The nearest is large enough to walk into. Further along they shrink so rapidly that a doorway becomes a dark upright stroke with just a sliver of light beside it. We go on reading these marks as entrances long after we’ve lost the means of checking.",
+    "The great detached arch in the ruins has much the same outline. Sky shows through almost the whole of it. A little patch of darkness, so easily supplied with a few strokes, turns out to have been doing a surprising amount of work in furnishing the street with interiors.",
+    "a217"
+  ],
+  "214_3/215_2": [
+    "The grain of the wood",
+    "There’s a tree in Cock’s landscape that seems to be turning round to have a look behind it. A dark seam runs up the trunk, twists away and comes into view again higher up. The little strokes on either side keep changing direction as they follow it. Even with the crown hidden there would be plenty of movement left in the tree.",
+    "The harvesters in Summer are working their way across a field of much straighter material. At the edge of the cut each stalk ends abruptly. A little further on, a whole armful bends together. Where the stalks are gathered tight it becomes nearly impossible to pick out a single one.",
+    "Enlarge the bundle until it fills as much of the screen as the trunk. The same close-set strokes that gave the tree a solid, twisting body now describe something a pair of hands could pull apart.",
+    "a215"
+  ],
+  "214_3/42_6": [
+    "Two offers of food",
+    "A line of Latin runs across the foot of the wooded landscape. The first few words, ‘Non in solo pane’, give us bread before most of us will have found either of the two small figures at the lower left. The Devil has taken Christ into the wilderness. There is a great deal of wilderness.",
+    "Nobody needs a caption to find the food in The Fat Kitchen. It’s hanging from the ceiling. There’s barely room at the table for another dish, let alone another diner. Over by the door a thin musician is being bundled out of the house.",
+    "Once you’ve spotted him, the kitchen begins to look rather different. The people nearest us have so much to eat that it takes an effort to notice the one person who might be hungry. In the landscape it takes much the same effort to find the one person who could turn stones into bread.",
+    "a214"
+  ],
+  "217_2/217_3": [
+    "The other side of the tomb",
+    "A small figure in a broad hat is disappearing through an arch beyond the freestanding tomb. The passage looks a little narrow but there ought to be room to follow him. On the way we’d get a view along the soles of the effigy’s feet and, round the next corner, a look at the far side of the monument.",
+    "The wall tomb puts a stop to that excursion. Almost everything on offer has been brought round to the front. The little projecting supports below the figure throw such emphatic shadows that you could make a reasonable guess at how far they stick out.",
+    "Both monuments are proposals on paper. One pleasure of the freestanding design is precisely what the draughtsman has allowed us to miss. We can work out a route to the other side as easily as if we were already in the building. The print is as far as we get.",
+    "a217"
+  ],
+  "219_3/221_2": [
+    "The doctor’s stick",
+    "It takes a moment to notice what’s odd about the stick in the physician’s hand. A little below his fist a snake winds round it. Once you’ve seen the coils it becomes difficult to imagine that Lucia Anguissola’s sitter simply wanted something to lean on.",
+    "There’s a temptation to give Morigia’s spectacles the same sort of authority. They seem good evidence for a life spent with books. Enlarge the lenses, though, and the clearest information they supply is about the room. A window has found its way into the glass, its bright panes tipped at an angle in his hand.",
+    "The serpent gets us a considerable way towards a profession, even if the traditional identification of the doctor as Pietro Manna remains uncertain. From the spectacles alone we’d be hard put to distinguish a man who wrote books from one who had just put down a letter.",
+    "a219"
+  ],
+  "221_3/221_5": [
+    "Where to sign a sword",
+    "The straight line of gold lettering above Morigia has room for a name, a good deal of Latin and a date. The painter has set aside a strip of darkness for it. A reader can start at the left and proceed in tolerable comfort.",
+    "On Judith’s sword Fede Galizia has to get her name in before the blade sweeps away. The letters begin close to the guard, just beyond the fingers. Further along, a narrow streak of light picks out the cutting edge. It would be easy, seeing the whole painting from across a room, to take the gold marks for another glint on the metal.",
+    "Come close enough to read them and you find yourself studying Judith’s grip. The jewelled bracelet is barely a hand’s breadth from the signature. In the portrait we can read about the painter quite independently of the sitter. Here we owe the legibility of her name to the steadiness of Judith’s hand.",
+    "a221"
+  ]
+})
+
 const Comparisons=(()=>{
  const readings=Object.keys(pairReadings)
  const canonical=k=>k.split('/').sort().join('/')
