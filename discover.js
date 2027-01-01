@@ -155,6 +155,8 @@ const Discover=(()=>{
   ]){
     for(const key of [first,second])beyondPair.set(key,['discover/'+target,label])
   }
+  // The two hands lead either to another encounter or to a painter studying her own grip.
+  beyondPair.set('27_4',['discover/68_1','Try holding a brush still long enough to paint your own hand'])
   const ids=items.map(row=>row[0])
   let remaining=[],offset=0
   try{
