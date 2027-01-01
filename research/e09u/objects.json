@@ -19,7 +19,11 @@
     "path": "plates/343_1.jpg",
     "sha256": "ac89ed93fc53ecfc7930282259536e191c40f53c89aa2f5b8844b5bdebe5b0a3",
     "cc": "",
-    "attribution": "Unknown English embroiderers · later comparison, no attribution to Mabel"
+    "attribution": "Unknown English embroiderers · later comparison, no attribution to Mabel",
+    "reading": [
+      "Begin at the narrow end, with the pot between two standing figures. Above it a king kneels. Higher still, a long bench stretches across almost the full width of the cloth. The scenes grow wider as the garment spreads over the shoulders.",
+      "This is a later English embroiderer’s solution to the problem Mabel faced. How do you tell a story on a surface that changes shape every time the wearer moves?"
+    ]
   },
   "343_2": {
     "title": "Comparison · English chasuble, front",
@@ -41,7 +45,11 @@
     "path": "plates/343_2.jpg",
     "sha256": "dea71f754c50f248e4f0331ace69da81ee5a9055e47d81081dff95ddd6b8525b",
     "cc": "",
-    "attribution": "Unknown English embroiderers · later comparison, no attribution to Mabel"
+    "attribution": "Unknown English embroiderers · later comparison, no attribution to Mabel",
+    "reading": [
+      "The curve at the neck cuts deep into the topmost pair of figures. Lower down there’s room for legs, books and a gold stem that twists up the middle between the two seats.",
+      "Turn back to the other view and the same red cloth seems much broader. The difference owes something to a later cutting down of this anonymous vestment. Neither photograph shows work we can assign to Mabel."
+    ]
   },
   "344_1": {
     "title": "The scribe and her inscription",
@@ -63,7 +71,11 @@
     "path": "plates/344_1.jpg",
     "sha256": "cd6290c0343b95b3b1bda665b24b2b04ce503da3dab15543815f735825a679f7",
     "cc": "",
-    "attribution": "Maria di Ormanno degli Albizzi, scribe · painting uncertain"
+    "attribution": "Maria di Ormanno degli Albizzi, scribe · painting uncertain",
+    "reading": [
+      "The band of writing widens as it rounds each bend. Where it passes over the veil the letters run almost level, just long enough to pick out the word for daughter.",
+      "Inside the loop the little face is remarkably still. The checks behind it give us a measure of how few brushstrokes a painter needed for the eyes and mouth. Maria signed the writing. The painter may have been someone else."
+    ]
   },
   "344_2": {
     "title": "Breviary · the whole leaf",
@@ -85,7 +97,11 @@
     "path": "plates/344_2.jpg",
     "sha256": "009ddb44163d6fcd1209b03297e962696e65d8de409141df2ebc1a7aef7ad1d0",
     "cc": "by-sa/4.0",
-    "attribution": "Maria di Ormanno degli Albizzi, scribe · painting uncertain"
+    "attribution": "Maria di Ormanno degli Albizzi, scribe · painting uncertain",
+    "reading": [
+      "The blue rule dividing the columns runs straight down until it meets the lower border. Continue on the same line and you arrive at the nun’s head. A figure so easily missed in the margin occupies the very centre of the page’s width.",
+      "Look back up at the blocks of red writing. The colour that helps a reader find a place in the text spills out into great twists of foliage all round it."
+    ]
   },
   "345_1": {
     "title": "Tree of the Franciscan family",
@@ -106,7 +122,11 @@
     ],
     "path": "plates/345_1.jpg",
     "sha256": "6844c5f8b8f54e7f466eb78dfcea18b5cf867153e6d87290c271f8a9ea70b935",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The cord round Francis’s waist hangs almost straight to his toes. Follow it upwards and it gives you a centre line through a page crowded with scrolls, branches and little black hoods.",
+      "Now compare his open hands with the hands above him, fastened to the cross. The two figures span the tree at different heights, one gesture answering the other."
+    ]
   },
   "345_2": {
     "title": "Francis addresses the animals",
@@ -127,7 +147,11 @@
     ],
     "path": "plates/345_2.jpg",
     "sha256": "7fa7af85a5f9d040cea720877b9a7521d3cc40dce6c47946806c2c8d15e951f6",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A rope belt falls down the front of each habit, almost to the ground. On the opposite side of the page the animals climb in little jumps, one pair of ears above another, until the highest nose almost reaches Francis’s hand.",
+      "Up in the branches the fruit is striped red and gold. For all the tempting things within reach, the little heads below are turned towards the speaker."
+    ]
   },
   "346_1": {
     "title": "Sachsenspiegel · closing lines",
@@ -149,7 +173,11 @@
     "path": "plates/346_1.jpg",
     "sha256": "acf13e38cf94876b664efa8a6ddc892dde176896b445078c821af6b95eb8b73a",
     "cc": "",
-    "attribution": "Printed by Anna Rügerin"
+    "attribution": "Printed by Anna Rügerin",
+    "reading": [
+      "Look down the right edge of this little block of print. For five lines the letters crowd close to the margin. On the sixth they stop abruptly, leaving a space of almost half a line after the date.",
+      "Tiny red marks break up the dense black strokes. One picks out the printer’s surname on the fourth line. You can find her before you’ve deciphered a word of the law."
+    ]
   },
   "347_1": {
     "title": "Louis Lasseré, Life of Saint Jerome",
@@ -171,7 +199,11 @@
     "path": "plates/347_1.jpg",
     "sha256": "01ea609fecf643eb26ec7f80490dec0590c9a75b16ff6759c08fa334eead915e",
     "cc": "",
-    "attribution": "Soleil d’Or · Guillard and Chevallon family press"
+    "attribution": "Soleil d’Or · Guillard and Chevallon family press",
+    "reading": [
+      "The little picture has a narrow strip of ornament down each side. Take those strips as the edges of a column and see how far the paragraph underneath overshoots them. Every scrap of width is needed to advertise the contents.",
+      "At the foot of the page the date stands alone. The woman who printed the book gets less room for her first name than the year gets for four digits."
+    ]
   },
   "347_2": {
     "title": "The Golden Sun · printer’s device",
@@ -193,7 +225,11 @@
     "path": "plates/347_2.jpg",
     "sha256": "24b8d034dbede78e0dc8b78659e5a644caeb74e4eeb2bcc73b1dcd22ba8f892e",
     "cc": "",
-    "attribution": "Soleil d’Or · Guillard and Chevallon family press"
+    "attribution": "Soleil d’Or · Guillard and Chevallon family press",
+    "reading": [
+      "The sun looks out, the lions look in. Between their paws two small Cs nestle beneath a much larger mark. They help place this version of the device in the years of Claude Chevallon, Charlotte Guillard’s second husband.",
+      "There’s another pair of supporters outside the oval. Their elbows and knees bend so obligingly with the scrolls that it takes a moment to see how much of the frame is human."
+    ]
   },
   "348_1": {
     "title": "Preparations for Communion · colophon",
@@ -215,7 +251,11 @@
     "path": "plates/348_1.jpg",
     "sha256": "93fa356e6cb84619f9459ef45f5ccf82c36a0ac1e1fd59f6aa510eef3551d0d2",
     "cc": "",
-    "attribution": "Printed by Yolande Bonhomme"
+    "attribution": "Printed by Yolande Bonhomme",
+    "reading": [
+      "The unicorns face each other across a tree. Each has a foreleg up against the shield, each tilts a horn towards a top corner. Between the horns almost every inch of sky has filled up with flowers and leaves.",
+      "Now drop down below the animals’ hooves. The red letters of the imprint have an expanse of bare paper beneath them. Even the smallest page has room for a change of pace."
+    ]
   },
   "349_1": {
     "title": "The Battle of Zama",
@@ -236,7 +276,11 @@
     ],
     "path": "plates/349_1.jpg",
     "sha256": "ea220f64efe7e1f62769f1ee382b3e8d85a8830b4c21fb26eac2ee13c920750a",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Over the crowd on the left, a thicket of spears tips towards the elephants. The men are packed too close together to count, yet the thin white gaps between the shafts let you follow individual weapons well above their owners.",
+      "At ground level even that little bit of light is in short supply. A fallen man disappears under a horse and the next rider is already bearing down."
+    ]
   },
   "349_2": {
     "title": "Hans Speckaert, Portrait of Cornelis Cort",
@@ -258,7 +302,11 @@
     "path": "plates/349_2.jpg",
     "sha256": "05c13fe51cfd65a88765a9aa154fde0cbc0271ed434496bcd63381a77d1cd705",
     "cc": "",
-    "attribution": "Hans Speckaert"
+    "attribution": "Hans Speckaert",
+    "reading": [
+      "Hans Speckaert has put his own name in a patch of shadow beside the sitter’s shoulder. The man who turns to meet us is identified as the engraver Cornelis Cort.",
+      "The light picks out three edges against the dark cloak. First a narrow white collar, then the curve of a thumb, then the cuff. By the time you get to the sleeve the pale paint fills a whole corner."
+    ]
   },
   "350_1": {
     "title": "The Alchemist",
@@ -279,7 +327,11 @@
     ],
     "path": "plates/350_1.jpg",
     "sha256": "963c7a13f46411b7f1ea056c26af2a18024f0cbd3c94f1d039ac27708a7f1481",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A pair of bellows points towards the furnace. At the other side of the room a man points from a great open book. Between these two sources of encouragement the alchemist leans in so close that his face almost meets the apparatus.",
+      "The woman at the centre has opened her purse as wide as the scholar’s book. Of the two, hers gives a much shorter account of how the experiment is going."
+    ]
   },
   "350_2": {
     "title": "Saccharum · sugar refining",
@@ -301,7 +353,11 @@
     "path": "plates/350_2.jpg",
     "sha256": "5ed22d386f2ed85a75e1f1be1037d3aa0bb14905e14eadb962cb4c9541dbd7cd",
     "cc": "",
-    "attribution": "Published by Philips Galle after Stradanus"
+    "attribution": "Published by Philips Galle after Stradanus",
+    "reading": [
+      "A cone lies on its side at the bottom right. The dark circle at its broad end gives away the hollow inside. These are moulds, ready to give a liquid the shape of a loaf.",
+      "Beyond the arches the field workers are scarcely larger than the moulds. The print Galle published shows us far more about the equipment in the refinery than about the people who supplied it with cane."
+    ]
   },
   "351_1": {
     "title": "Bearing the Body of Christ",
@@ -322,7 +378,11 @@
     ],
     "path": "plates/351_1.jpg",
     "sha256": "55abd97f008e222b448e34a62fbe5310f583b39183585cf08de527301e9b8ad2",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The hat comes within an inch of the upper edge. At the bottom Christ’s arm goes on past the last engraved line. The bearers have brought him so close that the sheet can no longer contain him.",
+      "Behind his shoulder a young man lowers his eyes. Beside him a woman presses her palms together. Neither has a hand free to steady that swinging arm."
+    ]
   },
   "351_2": {
     "title": "The Visitation",
@@ -343,7 +403,11 @@
     ],
     "path": "plates/351_2.jpg",
     "sha256": "842216f19b6759c9dc394b3d128c88f771282f87d2a46ec2fe079cfa6a947c05",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "At the foot of the steps the light changes. Beyond the arch a second room opens up, bright enough to see a group gathered round a baby. The two women in front of us have yet to witness that birth.",
+      "In this plate from Nadal’s Gospel series the little round picture high on the wall takes us back to the Annunciation. The first event is almost the last one we find."
+    ]
   },
   "352_1": {
     "title": "Three Beached Whales",
@@ -364,7 +428,11 @@
     ],
     "path": "plates/352_1.jpg",
     "sha256": "94aa71760ac806ef2be9b0e7eedb3ec384adce84292e3e565eb86dabfab28217",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The nearest whale has come to rest between two small blocks of writing. A flipper points into the gap. At the other end the tail still overlaps the white curl of a breaking wave.",
+      "Trace that curl up the coast. Each long ridge breaks into smaller crests and each crest leaves room for a dark shape in the water. There’s much more life offshore than the title suggests."
+    ]
   },
   "352_2": {
     "title": "Hieronymus Beck",
@@ -385,7 +453,11 @@
     ],
     "path": "plates/352_2.jpg",
     "sha256": "daae286ebaef559ea14b830a7a650f178a0abeeaefc7f0893cdd185055300540",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The ruff opens into a row of little loops behind the ear. At the front it all but disappears under the beard. The angle of the collar tells us where the shoulders are facing before we notice how faintly they’ve been drawn.",
+      "The head turns back towards us. A few darker strokes at the corners of the eyes give the glance a direction precise enough to be reversed when the likeness went into print."
+    ]
   },
   "353_1": {
     "title": "Prosapia · Adoration of the Magi",
@@ -406,7 +478,11 @@
     ],
     "path": "plates/353_1.jpg",
     "sha256": "baf45cd035502e829dce4c81d9f1763fbc00abe96147af31e309f683a89ab448",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "Follow the shaft of light from the star. It leads into a crush of heads and shoulders. A king has had to kneel, bend forward and bring his face almost level with the child’s hand to get any closer.",
+      "Down on the ground a box stands open at an angle. Its lid points back towards the kneeling man, taking us from the gift to the giver."
+    ]
   },
   "353_2": {
     "title": "Orlando di Lasso at sixty-one",
@@ -427,7 +503,11 @@
     ],
     "path": "plates/353_2.jpg",
     "sha256": "62736f072cd73f664871b378a20f3afd0c758438738aa1d72e37370c69aa3e55",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The pale dome of Lasso’s head rises into a dark field of lines. At the left the strokes have to do two jobs. They make a shadow behind the head and carry a few words about the sitter’s life and death.",
+      "Lower down the chain runs beside a row of buttons. A different rhythm takes over as the thin links give way to lines of closely spaced lettering."
+    ]
   },
   "354_1": {
     "title": "The artist’s right hand",
@@ -448,7 +528,11 @@
     ],
     "path": "plates/354_1.jpg",
     "sha256": "3fba717e9c28117ac53db50a6658969f0ca3d9a8878df25610e71f1c4b60b811",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "A narrow white cuff anchors the wrist at the corner. From there the hand opens into a fan, with great wedges of blank paper between the fingers. One finger points up so steeply that its nail nearly touches the top edge.",
+      "Look back at the dark wrist. The little diamond shapes between the crossing strokes widen as they approach the light. At the brightest points the paper does all the work."
+    ]
   },
   "354_2": {
     "title": "Icarus",
@@ -469,7 +553,11 @@
     ],
     "path": "plates/354_2.jpg",
     "sha256": "722a99bda97fc9701eca5262a78cc64ef4a1ae1ac8c5307f56e141fdcddb2dc4",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "The sole of the foot is almost level with the top of the circle. Inside the ring of letters the body is still turning, one hand flung behind the head and the other reaching down for something to break the fall.",
+      "In the gap below his back a tiny figure sails along on wings. That gliding speck gives us both the height Icarus has lost and the distance he still has to go."
+    ]
   },
   "354_3": {
     "title": "The Great Hercules",
@@ -490,6 +578,10 @@
     ],
     "path": "plates/354_3.jpg",
     "sha256": "11bc5a8ea6f082bc53aa63e2ee397ec0bf35b110e5aa77a4cfb35702621979bc",
-    "cc": ""
+    "cc": "",
+    "reading": [
+      "From the head of the club to the toes, almost every inch of this giant seems to bulge. Then look at the dark shapes just behind him. A scrap of landscape opens between his legs and a second contest gets under way beside his knee.",
+      "The smaller versions of Hercules have their hands full. The enormous one can afford to let an arm hang almost loose, a souvenir of one victory resting in his fingers."
+    ]
   }
 }
