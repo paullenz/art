@@ -93,7 +93,11 @@ Here, as in Duccio’s London Annunciation, an upright separates speaker and lis
 
 function guidedReading(id,study){
  const order=Object.keys(study.group), pos=order.indexOf(id)
- const cite=p=>p.replace(/\[(\d+)\]/g,(_,n)=>'<a class="more" target="_blank" rel="noopener" href="'+study.refs[n-1][1]+'" title="'+study.refs[n-1][0]+'">['+n+']</a>')
+ // Keep each number with the word or punctuation it follows, including consecutive references.
+ const cite=p=>p.replace(/ *\[(\d+)\]/g,(_,n,offset)=>{
+  const [title,url]=study.refs[n-1].map(htmlText)
+  return (offset?'&nbsp;':'')+`<a class="studyCitation" target="_blank" rel="noopener" href="${url}" title="${title}" aria-label="[${n}] ${title} (opens in a new tab)">[${n}]</a>`
+ })
  const nav=(i,label)=>order[i]?link(order[i],label+' · '+W[order[i]].title):''
  return '<div class="italianReading"><small>'+study.label+' · '+(pos+1)+' of '+order.length+'</small><h2>'+study.heading+'</h2>'+
  study.paragraphs.map(p=>'<p>'+cite(p)+'</p>').join('')+

@@ -160,10 +160,22 @@ Object.assign(aliases,{Verrocchio:23,Perugino:24,'Pietro Vannucci':24,Ghirlandai
 Object.assign(aliases,{"Giorgione":29,"Titian":30,"Sebastiano del Piombo":31,"Lorenzo Lotto":32,"Tintoretto":33,"Paolo Veronese":34,"Veronese":34,"Lotto":32,"Jacopo Robusti":33,"Tiziano Vecellio":30,"Sebastiano Luciani":31})
 for(const name of Object.keys(aliases))if(aliases[name]>=23)delete library.people[name]
 const people=library.people
-const namePattern=new RegExp('\\b('+[...Object.keys(aliases),...Object.keys(people)].sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}])','gu')
+// Match the whole name before considering an artist's shorter alias. A namesake
+// must not consume the first link to the actual artist later in the essay.
+aliases['Michelangelo Merisi']=35
+const namesakes=new Set([
+ 'Leonardo di Mazzeo','Leonardo Bruni','Leonardo di ser Giovanni','Leonardo Loredan',
+ 'Leonardo Tomeo','Leonardo Buonafede','Vittorio Ghiberti','Cione Ghiberti',
+ 'Ridolfo del Ghirlandaio','Agostino di Duccio','angel Raphael','archangel Raphael',
+ 'Angel Raphael','Archangel Raphael','Raphael Sadeler'
+])
+const namePattern=new RegExp('\\b('+[...namesakes,...Object.keys(aliases),...Object.keys(people)].sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}])','gu')
 function outside(url,title){return `<a href="${url}" target="_blank" rel="noopener">${title} ↗</a>`}
-function annotate(s,id,seen=new Set()){
+function annotate(s,id,seen=new Set(),section){
  return s.replace(namePattern,name=>{
+  if(namesakes.has(name))return name
+  // Jan Sadeler's brother and, in Michelangelo's opening section, his nephew.
+  if(id==='a353'&&name==='Raphael'||id==='a27'&&section===1&&name==='Leonardo')return name
   let dest=people[name]||'a'+aliases[name]
   if(dest===id||seen.has(dest))return name
   seen.add(dest)
@@ -214,7 +226,8 @@ function essayRoute(id){
  if(i<0)return ''
  return `<div role="navigation" aria-label="${name} essays"><small>${title} · Essay ${i+1} of ${route.length}</small><div class="row">${i?link(route[i-1],'← '+entry(route[i-1]).title):''}${i+1<route.length?link(route[i+1],'Next · '+entry(route[i+1]).title+' →'):link('ideas','Explore all ideas →')}</div></div>`
 }
-// Match the passage itself so a reordered chapter keeps its evidence beside it.
+// Match a distinctive phrase in the passage so a new opening or a reordered
+// chapter keeps its evidence beside the claim.
 const evidenceNotes={
  "a7": [
   [
@@ -227,9 +240,9 @@ const evidenceNotes={
    ]
   ],
   [
-   "Think about a single load",
+   "reversing the hoist without turning the oxen round",
    "How the hoist reversed",
-   "The Vinci museum explains how changing the gearing reversed the winch while the oxen stayed yoked. The estimate of time saved is a thought experiment. No timed journey is recorded here.",
+   "The Vinci museum explains how changing the gearing reversed the winch while the oxen stayed yoked.",
    [
     1,
     "Museo Leonardiano · Three-speed winch, screw and gearing"
@@ -277,7 +290,7 @@ const evidenceNotes={
    ]
   ],
   [
-   "At the hospital of the Innocenti",
+   "roundels of swaddled children in 1487",
    "When did the children arrive?",
    "The conservators date the commission to 1487. Gentilini goes further. In the paragraph beginning “Per lo spedale degli Innocenti” he dates installation in the existing openings to August that year.",
    [
@@ -310,8 +323,8 @@ const evidenceLinks=[
  "https://opificiodellepietredure.cultura.gov.it/attivita/andrea-della-robbia-tondi-con-putti-1487-ospedale-degli-innocenti-firenze/"
 ]
 function passageEvidence(id,line){
- const note=evidenceNotes[id]?.find(row=>line.startsWith(row[0]))
- if(!note)return ''
+ const note=evidenceNotes[id]?.find(([phrase])=>line.includes(phrase))
+ if(!note||essays[id].lines.filter(s=>s.includes(note[0])).length!==1)return ''
  const [,title,body,...sources]=note
  return '<details class="auditNote"><summary>Sources · '+title+'</summary><p>'+body+'</p>'+sources.map(([key,label])=>'<div class="reading-link">'+outside(evidenceLinks[key],label)+'</div>').join('')+'</details>'
 }
@@ -328,7 +341,7 @@ function chapters(o){
   }else if(line.startsWith('~')){
    let [l,r]=line.slice(1).split('/')
    html+='<div class="reading-link">'+link('compare/'+l+'/'+r,'Compare '+W[l].title+' with '+W[r].title+' →')+'</div>'
-  }else html+='<p>'+annotate(line,o.id,seen)+'</p>'+passageEvidence(o.id,line)
+  }else html+='<p>'+annotate(line,o.id,seen,parts.length+1)+'</p>'+passageEvidence(o.id,line)
  }
  flush()
  let ties=tiesFor(o.id)
@@ -1113,7 +1126,6 @@ function detail(o){
  ${essays[o.id]?(typeof ChapterText==='undefined'?chapters(o):ChapterText.display(o)):'<h2>Subjects and artists from this period</h2>'+grid([...related,...others].slice(0,4))}
  ${o.keys?`<h2 class="selected-heading">${o.id==='a183'?'Anonymous comparisons':'Selected works'}</h2><div class="row"><select aria-label="Gallery order" onchange="sortGallery('${o.id}',this.value)">${options(['Curated order','By date','By title'])}</select><a href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(o.title)}" target="_blank" rel="noopener">Explore more on Commons ↗</a></div><div id="selected">${grid(o.keys.map(k=>W[k]))}</div>${o.noArchive?'':archiveShell(o.id)}`:''}
  <div class="row">${n>0?link(topics[n-1].id,'← '+topics[n-1].title):''} ${link('timeline','Timeline')} ${n>=0&&topics[n+1]?link(topics[n+1].id,topics[n+1].title+' →'):''}</div></section>`
- if(lookingGuides[o.id])initLooking(main.querySelector('.guided'))
  if(o.keys&&!o.noArchive)loadArchive(o)
  $('textarea').value=store[o.id]?.note||''
 }

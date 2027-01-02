@@ -189,8 +189,6 @@ On the title page of the Basel Utopia you meet two men called Hans before you re
 Johann Froben had at his disposal a border designed in 1516. He could use it again in 1518 around a fresh setting of type. Ambrosius’s new work and his brother’s earlier design thus reached a reader together. They could do so without the two young men sitting down together to plan a book. A bound volume is excellent evidence for a working relationship with the same printing house and much less decisive evidence for a shared afternoon at a drawing table.
 ^study13_141_0
 The Bavarian State Library’s digital copy preserves the sequence in which the reader can examine these choices. From the ornate frame round the title we pass to a view over a whole country. We know who cut the frame. The title page gives us no such assurance about the cutter of the map.
-^r9BaselVerso
-^r9HermCatalogue
 ^study13_141_2
 #Fifty-four towns
 More gave his island fifty-four towns built to a common plan. The Library of Congress reproduces the 1518 map and singles out the capital, Amaurot, on the Anyder. Suppose Froben had asked Ambrosius for a picture from which a traveller could distinguish each town from its neighbours. The better the Utopians had succeeded in making their settlements alike, the more trouble the draughtsman would have had meeting that request.

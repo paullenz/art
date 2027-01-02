@@ -4,6 +4,7 @@
 
 /* Keep the artwork, caption and credit in normal flow at all widths. */
 .split article{min-width:0}
+.italianReading .studyCitation{display:inline;white-space:nowrap;color:var(--red);font:600 .76em/1 system-ui,sans-serif;vertical-align:.22em;padding:.25em .1em;text-underline-offset:.15em}
 .split figure.plate{position:static;display:flow-root;min-width:0}
 .split .plate img{height:auto}
 .split .plate figcaption,.split .plate .credit{overflow-wrap:anywhere}

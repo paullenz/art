@@ -314,9 +314,13 @@ const Explore=(()=>{
       block.classList.add('illustrated')
     }
     function replace(prefix,key,html){
-      const block=section(prefix)
       const src=W[key]?.path||(W[key]?key+'.webp':'plates/bruegel/'+key+'-sm.webp')
-      const plate=block?.querySelector('img[src="'+src+'"]')?.closest('figure')
+      // A unique picture can identify its own slot even when a heading changes.
+      // Use the heading to distinguish recurrences. Never guess between matches.
+      const blocks=sections.filter(h=>!prefix||h.textContent.startsWith(prefix))
+      const matches=blocks.flatMap(h=>[...h.closest('.passage').querySelectorAll('img[src="'+src+'"]')])
+      if(matches.length!==1)return
+      const plate=matches[0].closest('figure')
       if(!plate)return
       const group=plate.parentElement
       plate.outerHTML=html
@@ -999,7 +1003,7 @@ const Explore=(()=>{
         replace("A hand in a cloak",'349_2',closeup('349_2',[12,9,71,53],"The sitter’s face and collar"))
         break
       case 'a326':
-        replace("A painter on the wrong s",'326_1',closeup('326_1',[14,13,69,63],"The faces around Christ in the round panel"))
+        replace(null,'326_1',closeup('326_1',[14,13,69,63],"The faces around Christ in the round panel"))
         replace("A picture that has chang",'326_2',closeup('326_2',[5,22,62,68],"The strip of loss on the left"))
         break
       case 'a351':
@@ -1011,7 +1015,7 @@ const Explore=(()=>{
         replace("A king at a window",'278_2',closeup('278_2',[29,21,67,75],"The garden beside the palace"))
         break
       case 'a320':
-        replace("The missing baby",'320_1',closeup('320_1',[23,26,53,61],"Mary’s hands above the ledge"))
+        replace(null,'320_1',closeup('320_1',[23,26,53,61],"Mary’s hands above the ledge"))
         replace("Thirty-five centimetres",'320_2',closeup('320_2',[6,29,90,68],"The figures on either side of the cross"))
         break
       case 'a237':
@@ -1048,7 +1052,7 @@ const Explore=(()=>{
         replace("Joseph has brought his s",'281_2',closeup('281_2',[0,5,47,66],"Joseph looking up from his reading"))
         break
       case 'a357':
-        replace("The laundry basket",'357_1',closeup('357_1',[38,58,35,41],"The basket beside the desk"))
+        replace(null,'357_1',closeup('357_1',[38,58,35,41],"The basket beside the desk"))
         replace("A different address in B",'357_2',closeup('357_2',[0,21,69,68],"The figures gathered below the Virgin"))
         break
       case 'a288':
@@ -1087,7 +1091,7 @@ const Explore=(()=>{
         replace("The other side of a cros",'247_2',closeup('247_2',[13,13,72,51],"The body against the cross"))
         break
       case 'a355':
-        replace("A difficult present",'355_1',closeup('355_1',[12,10,73,52],"The fruit that forms the emperor’s face"))
+        replace(null,'355_1',closeup('355_1',[12,10,73,52],"The fruit that forms the emperor’s face"))
         replace("A cold wind in Vienna",'355_2',closeup('355_2',[15,12,76,58],"The profile in the gnarled trunk"))
         break
       case 'a333':

@@ -98,9 +98,10 @@ const ReadingRoom=(()=>{
     return `<section class="newWork"><div class="roomHead">${full?'<h1>What’s new</h1>':'<h2>'+title+'</h2><a href="#updates">All updates →</a>'}</div>
       <div class="roomCards">${list.map(([date,url,id,name,why])=>card(url,id,name,why,pretty(date))).join('')}</div></section>`
   }
-  function suggestions(seed){
+  function suggestions(seed,offered=new Set()){
     const w=W[seed],choices=[],used=new Set([seed])
     function add(url,id,title,why,label){
+      if(url.startsWith('compare/')&&offered.has(id))return
       if(!inPeriod(W[id])||W[id].external||used.has(id)||choices.length>=9)return
       choices.push(card(url,id,title,why,label));used.add(id)
     }
@@ -114,7 +115,10 @@ const ReadingRoom=(()=>{
       const j=trail.pictures.findIndex(([id])=>id===seed),i=Math.min(j,3)
       add('trails/'+trail.slug+'/'+(i+1),trail.pictures[j===4?3:j+1][0],trail.title,trail.teaser,'Visual trail')
     }
-    const story=Object.keys(pairReadings).find(k=>k.split('/').includes(seed))
+    const story=Object.keys(pairReadings).find(k=>{
+      const pair=k.split('/')
+      return pair.includes(seed)&&!pair.some(id=>offered.has(id))
+    })
     if(story){
       const other=story.split('/').find(i=>i!==seed)
       const reason=openingQuestions[story]||captionTitle(W[other])+' · '+label(W[other])
@@ -218,7 +222,13 @@ const ReadingRoom=(()=>{
     if(W[page]&&inPeriod(W[page])){
       seen(page)
       attach(main.querySelector('.detailPage > h1'),page)
-      main.insertAdjacentHTML('beforeend',suggestions(page))
+      // Use the remaining space for fresh suggestions, even when the same
+      // comparison is listed in reverse order or under Other comparisons.
+      const offered=new Set([Wayfinding.returnPartner(page)])
+      for(const a of main.querySelectorAll('.pairSuggestions a[href^="#compare/"]')){
+        for(const id of a.hash.split('/').slice(1,3))if(id!==page)offered.add(id)
+      }
+      main.insertAdjacentHTML('beforeend',suggestions(page,offered))
     }
     if(page==='discover'&&$('.singleLook')){
       seen(l)

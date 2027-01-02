@@ -5,13 +5,16 @@ const read = path => fs.readFileSync(path, 'utf8')
 const page = read('index.html')
 const context = vm.createContext({window:{}, document:{addEventListener(){}}, URL, location:{hash:''}})
 for (const [,path] of page.matchAll(/<script src="([^"?]+)/g)) {
-  if (path === 'app.js') break
+  // The catalogue and comparison data are loaded before the browser navigation controls.
+  if (path === 'navigation.js') break
   vm.runInContext(read(path), context, {filename:path})
 }
 const {A,W,library,readingFiles,guidedWorks,comparisonNotes,comparisonNote} =
   vm.runInContext('({A,W,library,readingFiles,guidedWorks,comparisonNotes,comparisonNote})', context)
-const raw = read('records/comparison-notes.js').split('const comparisonNotes = ')[1].split('\nfunction comparisonNote')[0]
-assert.equal(Object.keys(JSON.parse(raw)).length, (raw.match(/^\s*"[^"]+"\s*:/gm)||[]).length, 'Duplicate pair key')
+for(const name of ['comparisonNotes','openingQuestions']){
+  const raw = read('records/comparison-notes.js').split('const '+name+' = ')[1].split('\n}')[0]+'\n}'
+  assert.equal(Object.keys(JSON.parse(raw)).length, (raw.match(/^\s*"[^"]+"\s*:/gm)||[]).length, 'Duplicate pair key')
+}
 const key = (a,b) => [a,b].sort().join('/')
 const pairs = new Set(Object.keys(comparisonNotes))
 for (const [id,study] of Object.entries(guidedWorks)) if (study.pair) pairs.add(key(id,study.pair))

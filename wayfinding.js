@@ -1,8 +1,16 @@
 const Wayfinding=(()=>{
+  // A comparison used to reach this picture already has a return link. Match
+  // either picture order and keep the original hash (including /question) there.
+  function returnPartner(id){
+    if(history.state?.trail||location.hash.split('/')[0]!=='#'+id)return
+    const [kind,left,right]=(history.state?.origin?.hash||'').split('/')
+    if(kind==='#compare'&&left&&right)return left===id?right:right===id?left:undefined
+  }
   // Keep the published order of a story, even when entering from its second work.
   let pairs
   function compare(id,preferred){
-    if(id==='35_2')return '<div class="pairSuggestions">'+link('compare/35_2/44_4','Compare · Two pieces of paper →')+'</div>'
+    const back=returnPartner(id)
+    if(id==='35_2'&&back!=='44_4')return '<div class="pairSuggestions">'+link('compare/35_2/44_4','Compare · Two pieces of paper →')+'</div>'
     if(!pairs){
       pairs=new Map()
       function add(key,story){
@@ -19,9 +27,9 @@ const Wayfinding=(()=>{
       for(const [i,d] of Object.entries(guidedWorks))if(d.pair&&comparisonNote(i,d.pair))add(i+'/'+d.pair)
       for(const t of library.ties)if(t.pics?.length===2&&t.text)add(t.pics.join('/'))
     }
-    const options=[...(pairs.get(id)?.values()||[])]
+    const options=[...(pairs.get(id)?.values()||[])].filter(x=>x.other!==back)
     const best=options.find(x=>x.story&&x.other===preferred)||options.find(x=>x.story)
-    const prompt=preferred&&preferred!==id&&inPeriod(W[preferred])&&comparisonNote(id,preferred)
+    const prompt=preferred&&preferred!==back&&preferred!==id&&inPeriod(W[preferred])&&comparisonNote(id,preferred)
     const target=best||(prompt?{key:id+'/'+preferred,other:preferred}:options.find(x=>comparisonNote(id,x.other)))
     const action=x=>link('compare/'+x.key,x.story?'Compare · '+x.story+' →':'Compare with '+W[x.other].title+' →')
     const more=options.filter(x=>x.story&&x!==best)
@@ -86,6 +94,8 @@ const Wayfinding=(()=>{
     const reading=main.querySelector('.reading')
     const sections=[...main.querySelectorAll('.reading .passage h2[id^="part-"]')]
     if(!reading||!sections.length)return
+    // On a first visit the chapter arrives after the detail page.
+    reading.querySelectorAll('.guided[data-guide]').forEach(initLooking)
     if(page==='a42')BruegelPlates.illustrate(sections)
     Explore.illustrate(page,sections)
     const id=entry(page).im||page
@@ -239,5 +249,5 @@ const Wayfinding=(()=>{
     }
     box.append(more)
   }
-  return {begin,after,compare,browse}
+  return {begin,after,compare,returnPartner,browse}
 })()
