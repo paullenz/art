@@ -124,7 +124,7 @@ const [A,W,T]=[
    ],
    "p": "The message is visible. Raised gold letters stream from Gabriel towards Mary, who draws her head back as if words could push her across the panel.",
    "q": "Simone had already painted the Virgin presiding over Siena’s council chamber. Here, in a cathedral commission signed with his brother-in-law Lippo Memmi, the same sovereign figure has been interrupted while reading. A finger keeps her place in the book.",
-   "r": "Gabriel’s cloak is still airborne. The lilies between the figures stand absolutely upright. Compare that instant of arrival with the formality of the civic canopy. Simone’s ability to make expensive surfaces carry a story travelled with him to the papal court in Avignon.",
+   "r": "Back in the Annunciation, Gabriel’s cloak is still airborne. The lilies between the figures stand absolutely upright. Compare that instant of arrival with the formality of the civic canopy. Simone’s ability to make expensive surfaces carry a story travelled with him to the papal court in Avignon.",
    "keys": [
     "3_1",
     "3_7",
