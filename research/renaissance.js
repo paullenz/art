@@ -334,7 +334,7 @@ T.push(...[
   "im": "28_5",
   "p": "On 6 May 1527 imperial troops broke into Rome. The man who had to escape from the Vatican appears in this portrait as a cardinal standing on our left beside his cousin Leo X.",
   "q": "The attack scattered people whose livelihoods depended on the papal court. Following individual careers complicates the familiar story of a golden age ending in a single morning.",
-  "r": "Find the hand gripping the chair. Who appears to have access to the pope and who can actually see what he is reading?"
+  "r": "Find the other cardinal’s hand gripping the chair. Who appears to have access to the pope and who can actually see what he is reading?"
  }
 ]);
 Object.assign(W, {
@@ -1310,7 +1310,7 @@ Object.assign(library.chapters, {
    "^reny7_1",
    "The old basilica contained a revered tomb, altars, monuments and the obligations of centuries. Building took possession of the site by stages. Caradosso’s medal of 1506 shows a dome between two towers and compresses the lateral parts of the building into an orderly front. Its relief made the new church imaginable in the palm of a hand while only the first work was in progress. Compare the medal in the National Gallery of Art with the photograph of Saint Peter’s. The medal publicises an intended church. The façade and dome in the photograph record the accumulated choices of later builders, including decisions about the length of the nave and the relation of its front to the crossing.",
    "^r7Medal",
-   "Bramante died in 1514, a year after Julius. Raphael was among those who took on responsibility for the building. Michelangelo came to it much later. Others transformed the approach, extended the nave, built the façade and shaped the square. The photograph shows the accumulated outcome. Try pointing to the part which a visitor in 1514 would have recognised from this position.",
+   "Bramante died in 1514, a year after Julius. Raphael was among those who took on responsibility for the building. Michelangelo came to it much later. Others transformed the approach, extended the nave, built the façade and shaped the square. Try pointing to the part which a visitor in 1514 would have recognised from this position.",
    "^renm4_0",
    "In Milan the architect had contrived to give a congregation metres of space which did not exist. In Rome he left the people who came after him massive pieces of construction to which their most imaginative proposals would have to conform. Both are very effective ways of determining what a person will see long after the architect has gone."
   ],
@@ -1569,7 +1569,7 @@ Object.assign(library.chapters, {
   "lines": [
    "#A Medici family portrait",
    "!28_5",
-   "The cardinal is Giulio de’ Medici. In a few years he will sit in the central chair himself, under the name Clement VII. By the time he flees to the fortress in May 1527 the man in red examining an illuminated book will have been dead for more than five years. The painter will have been dead for seven.",
+   "The cardinal on our left is Giulio de’ Medici. In a few years he will sit in the central chair himself, under the name Clement VII. By the time he flees to the fortress in May 1527 the man in red examining an illuminated book will have been dead for more than five years. The painter will have been dead for seven.",
    "The metal bell and the magnifying lens suggest a world in which somebody can summon assistance and inspect an exceptionally expensive object in peace. The remarkable thing about the next stage of the story is how little of the structure supporting that peace had to go wrong before it collapsed.",
    "^renz7_2",
    "#The portrait at arm’s length",

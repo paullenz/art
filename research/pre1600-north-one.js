@@ -198,7 +198,7 @@ const northern=topic('The Northern Renaissance: images across borders',1500,'Mov
 const history=topic('Print, trade and religious change, 1450–1600',1517,'History','42_1',
  'How could a printer, a merchant and a religious reformer use the same technology to communicate with entirely different audiences?',
  'The growth of printing increased the possibilities for publishing designs, likenesses, texts and arguments. City institutions, patrons, publishers and confessional conflicts gave those possibilities particular forms.',
- 'Place a repeatable image beside a unique painted panel. Which claims about their audiences are established by the object and which would still require documentary evidence?',
+ 'How much could you tell about the first owners of a print and a painted panel before you went looking for a bill of sale?',
  [42,43,44,65,66,67,68,69,70,127,129],['p1600NPrint','p1600NEtch','p1600NRef','p1600NSculpt','p1600BFish','p1600DMet','p1600NGrand'],[
  '#A workshop connected to a wider public',
  'How many people saw a picture printed a hundred times? One impression could pass through a dozen hands or sit unsold in a shop. Portable images had circulated in Western Europe long before the sixteenth century. Printing allowed more impressions from a single matrix and made it easier to illustrate books in quantity. The books could still be expensive and their readers could disagree about what they saw. Edition sizes, sales, reprints and traces of use each give us part of the story.',

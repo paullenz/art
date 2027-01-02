@@ -274,7 +274,7 @@ T.push(...[
   "link": "https://www.nationalgallery.org.uk/media/16259/vol-34-essay-1-2013.pdf#page=22",
   "p": "How much thinking can a painter do with a loaded brush? In 1557 a Venetian writer took up the cause of colour in a dispute over who could claim to have perfected Italian painting.",
   "q": "Begin with the sleeve. What colour would you mix first if you wanted to paint it, and which part might have changed since Titian left it?",
-  "r": "Compare an altarpiece on wooden panels, a façade painted on plaster and a banquet on canvas. What determined the choice of surface?"
+  "r": "Why paint an altarpiece on wood, a façade on plaster and a banquet on canvas?"
  },
  {
   "id": "t26",
@@ -1091,7 +1091,7 @@ Object.assign(library.chapters,{
    "The National Gallery’s technical studies of early Titian give us a way of testing these suggestions. Cross-sections record the order in which materials accumulated at a tiny sample point. Infrared images sometimes recover drawing underneath. An X-ray can disclose a wholesale change in the arrangement of a figure. Each answers a different question. None supplies a film of the sitting.",
    "^tech",
    "#A pink beginning",
-   "The National Gallery publishes an infrared view of the portrait as figure 102 in its technical catalogue. Titian swept a few long curves round the arm. In that first arrangement the shoulder seam sat lower and more cloth spilled over the parapet. A shift of the seam sounds like a decision for a tailor. On the canvas it changes the interval between the man’s face and the great roll of fabric that comes out to meet us. The little exposed triangle of shirt has to do its work in the space left over.",
+   "The National Gallery publishes an infrared view of A Man with a Quilted Sleeve as figure 102 in its technical catalogue. Titian swept a few long curves round the arm. In that first arrangement the shoulder seam sat lower and more cloth spilled over the parapet. A shift of the seam sounds like a decision for a tailor. On the canvas it changes the interval between the man’s face and the great roll of fabric that comes out to meet us. The little exposed triangle of shirt has to do its work in the space left over.",
    "^v25r0",
    "Figure 108 offers the relevant sample. The sample comes from a passage of the sleeve that looks lavender. A first layer contains lead white and red lake, a pink beginning for what the eye might put down as a blue garment. Higher up in the sample the investigators found ultramarine, red lake and lead white in different proportions. A single answer to the question about mixing the colour has become a set of instructions about what must go on first.",
    "The authors think some of the red lake near the surface has faded. They propose a more purple doublet. Red stripes in the threads that gather the satin have become very hard to see. Here they allow for the possibility of wear as well as fading. The first loss could change the name we give the colour. The second might change our judgement of how closely Titian attended to the construction of a piece of clothing.",

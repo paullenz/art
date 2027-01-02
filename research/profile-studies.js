@@ -3,11 +3,11 @@
 const prompts=[
  'What does the throne tell us about the weight of the sitter?',
  'How much of a family likeness can a city commission?',
- 'What happens to the founders of a hospital when the wings of the altarpiece open?',
+ 'What happens to the founders of the hospital at Beaune when the wings of their altarpiece open?',
  'Who could have learnt from a work under construction in a public square?',
  'How much can a painter learn by looking at another artist’s finished wall?',
  'Can two versions of a subject tell us who shared designs within a family?',
- 'What does a patron acquire when a painter leaves the work unfinished?',
+ 'What did the canons of San Donato have to put on their altar when Leonardo left his Adoration unfinished?',
  'How did a painting bound for Tuscany come to hang on a pillar in Gdańsk?'
 ]
 const groups=new Map()
