@@ -43,6 +43,8 @@ for(const key of Object.keys(profiles)){
   if(i===259) W[k].contributors=[['a257','design'],['a259','carving and workshop']]
   if(i===262) W[k].contributors=[['a264','architecture'],['a262',k==='262_1'?'effigy':'bronze figures with Martin Lefort']]
   if(o.attribution) W[k].attribution=o.attribution
+  if(o.recordLabel) objectFiles[k][4][0]=o.recordLabel
+  if(o.relatedRecords) objectFiles[k].push(...o.relatedRecords)
   Object.assign(W[k],{displayYear:o.date,rights:o.rights,veneto:true,courtShop:true,extra:[a.aliases,o.date,o.medium,o.museum,o.note].join(' ')})
  }
 }

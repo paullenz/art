@@ -7,7 +7,7 @@ A parishioner in Hamburg could once have seen this great expanse of pictures dis
 ^12.2
 #The tradesman
 Bertram called himself a painter on the two occasions on which he made provision for his death. In 1390 he had in mind a journey to Rome. Twenty years later he was still in a position to make another will. By then he was a senior officer of the association to which the painters of Hamburg belonged.
-The civic accounts pick him up in 1367 and carry on paying him for work of various kinds for twenty years. At which point the evidence dries up with extraordinary thoroughness. The accounts themselves are missing for more than thirty years. It is worth knowing which of the two, the painter or the evidence of his employment, has disappeared.
+From 1367 the civic accounts record twenty years of payments to him for all manner of work. Did the city then stop employing him? For more than thirty years the accounts themselves are missing.
 The accounts also tell us something about Bertram’s standing in the town. Alongside payments for his paintings we find him extending credit and standing surety for other people.
 ^12.2
 #An orderly creation
@@ -36,7 +36,7 @@ Try writing two labels for the first little picture of the Creation. In the pari
 The change has had one particularly happy consequence. A person trying to understand how Bertram worked can go along the row comparing the way he turns a foot, the interval he allows between a pair of eyes, the number of strokes he needs to describe a feather. That person can take all morning. Few congregations would have welcomed a stranger who proposed to conduct such an investigation behind the back of the officiating priest. Whether the person in the museum ever experiences the surprise of finding a familiar company of painted figures replaced by a company of carved ones is another question.
 #A mouse beneath the trees
 ~241_3/43_1
-Dürer’s Adam and Eve gives us another opportunity to count the animals. There is a considerable advantage to an engraver in being able to draw a black line of almost indefinite fineness. He can keep a creature in reserve until you get very close to the paper. Find the mouse. Now take the reproduction down to a size at which you could hold it in one hand. How many of Bertram’s animals are still individually recognisable at the same scale? A big bright silhouette against gold is a remarkably economical way of describing a bird to a congregation.
+In Dürer’s Adam and Eve the engraver’s fine black line lets him keep an animal in reserve until you come very close to the paper. How large does the image have to be before you spot the mouse? Shrink both pictures to the size of a sheet you could hold in one hand. How many of Bertram’s animals can you still recognise? A big bright silhouette against gold is an economical way of describing a bird to a congregation.
 @242
 #The wrong Thomas
 !242_3
@@ -85,7 +85,7 @@ Go up the hill to the shepherds and then across to Taddeo Gaddi’s shepherds in
 In 1721 somebody in Dortmund had a problem with an old painting. There was to be a handsome new setting for it in the Marienkirche and the picture was the wrong size. The solution was to make the picture fit.
 Less than half of the central panel survived the operation. It is a sobering figure to have in mind when admiring the wonderfully intimate arrangement of the people round the bed of the dying Virgin. Some of the credit for getting us this close to the bed belongs to the people who took the saw to the painting.
 ^24.1
-Look at the man in blue at the left edge. Try to account for the rest of him. There is a little sloping desk, a book, and just enough of a reader to establish that the business of attending a death involves reading as well as prayer. The painter, rather more fortunate than some of the participants, has managed to survive in person, after a fashion. His signature is tucked away on a book.
+At the left edge a sloping desk, a book and what is left of a man in blue tell us that reading had a place alongside prayer at a deathbed. How far beyond the edge would the rest of the reader extend? The painter has fared rather better than some of the mourners. His signature survives, tucked away on a book.
 #A man from Soest?
 Conrad’s name has done a good deal of travelling on his behalf. The Latin inscription recorded at Bad Wildungen identifies the painter by reference to Soest. His domestic arrangements bring us back to Dortmund. He married Gertrud von Münster there in 1394. The biographical dictionary gives Dortmund itself as his probable place of birth and puts his death after 1425. A name of this kind is a treacherous basis for drawing up an itinerary.
 ^2.4
@@ -107,11 +107,11 @@ There was more to lose in Dortmund than the margins of three paintings. The back
 ^24.1
 #The least expensive reconstruction
 Take a strip of paper the width of the central panel as it survives. Fold it in half. On the usual arrangement of a pair of shutters each wing would have to cover half the middle when the altar was closed. Now remember that the central painting has lost more than half its original extent. The measurements of the present rectangles are going to be very poor guides to the movements of the original doors.
-There is a much simpler reconstruction which costs us almost nothing. Write Annunciation and Coronation together on one side of the paper. On the other put the birth of Christ and the arrival of the kings on either side of the death of Mary. Turn it over.
+A sheet of paper will do for a rough reconstruction. Write Annunciation and Coronation on one side. On the other put the death of Mary between the birth of Christ and the arrival of the kings. Turn it over.
 On one face a young woman receives a visitor with news about a son and is eventually crowned in heaven. On the other she lies in bed twice, once at the beginning of her son’s earthly life and once at the end of her own. The moment immediately following the death has to wait for somebody to close the altar. A visitor who saw the wings open in church could supply that missing piece of the story from the last occasion on which they were shut.
 ^24.1
 Once we know what the exterior carried, even the order of importance of the paintings becomes less obvious. The damaged pair which one might be inclined to hurry past on a museum visit could have been the aspect of the altar which a regular worshipper knew best. The loss in 1721 is measurable in centimetres. The disappearance of that rhythm of concealment and disclosure takes a bit more working out.
-There is a curious economy here. Closing the doors can bring two events separated by an entire lifetime to within the width of a hinge.
+Close the doors and two events a lifetime apart come within the width of a hinge.
 #A second visit
 ~243_1/241_1
 Apply the same test to Wildungen and Hamburg. Which scene would you most regret losing as the wings swung round? It becomes apparent why a painter might put so much effort into a scene which anyone with the requisite authority could make disappear in a minute. There would be days on which it was the only part of the job anybody saw. The two painted sides of a shutter had to appeal to an audience which might know one of them almost by heart.
@@ -122,7 +122,7 @@ Duccio has enough room at the Nativity for a second appearance of the baby, bein
 #The price of admission
 Albrecht Dürer seems to have been sufficiently pleased with Master Stefan’s picture to pay to have it opened a second time. The sums he entered were three white pennies and two white pennies.
 ^31.1
-The entry is wonderfully economical. It supplies a city, a Christian name and a work with moving parts worth spending money to see. Generations of local historians have been engaged in supplying the surname and the picture. The established identification with Lochner and the great altarpiece of the city patrons is quite reasonable. It is useful to try writing a museum label using only the information for which Dürer actually paid.
+Dürer gives us a city, a Christian name and a work with moving parts worth paying to see. Generations of local historians have supplied the surname and the picture. The usual identification with Lochner and the great altarpiece of the city patrons is plausible. A museum label based on Dürer’s entry alone would be very short indeed.
 ^20.0
 According to the Wallraf-Richartz-Museum, it was in 1823 that Dürer’s entry was linked to the picture now in the cathedral. The next operation was to collect round that picture other paintings which looked sufficiently like it to be by the same person. Imagine that a receipt should turn up tomorrow identifying Dürer’s picture beyond any doubt as a different altar. A perfectly good group of closely related paintings might have to acquire a new name overnight. They would still have as much in common with one another as they had the day before.
 ^31.3
@@ -173,8 +173,8 @@ In the fifth chapter of Luke the fishermen have had a dreadful night and caught 
 The Geneva museum’s guide puts the passages within reach of one another. Do the same with the boat, the net, the half-submerged figure and the position of the man in red. A painter working for a church dedicated to Peter had good reasons to make the spectator think of more than one occasion on which Peter got into difficulties on a lake.
 ^4.2
 #The bottom of the lake
-Look between the near shore and the boat. You can see down into the shallows, across to a figure coming through the water and, a little further out, the wavering marks made by things above the surface. There are at least three depths available in a very narrow strip of paint.
-It takes a considerable effort to notice how strange the red figure is in these surroundings. Try finding the point at which his weight comes to rest. The boat, the bank and the distant buildings have been most conscientiously located. The footing of the one person capable of dispensing with support remains a particularly interesting question.
+In the narrow strip between the near shore and the boat we look down into the shallows, across to a figure coming through the water and a little further out to the wavering reflections on its surface.
+The boat, the bank and even the distant buildings are easy to place. Where exactly does the weight of the figure in red come to rest? The one person whose footing is so hard to establish is the one who can dispense with support.
 #A citizen of Basel
 The painter entered the Basel guild called Zum Himmel in June 1434. He acquired citizenship the following January. An international council of the Church was in session in the city. Among the people who could find employment there was a man who could make a good job of the walls of the municipal granary. Witz received payment for just such work in 1441–42. The paintings are lost.
 Three years later the signature on the Geneva work identifies him with Basel. Very soon afterwards the records refer to his wife as a widow. These ten extraordinarily productive years occupy a quite disproportionate part of what we know of his life.
@@ -209,7 +209,7 @@ Pacher’s customers could get him to promise in writing to do his very best. At
 The promise applied particularly to the group in the shrine. For their 1,200 Hungarian gulden the patrons also had to buy a monumental housing with a front that opened. There are two sets of wings, pictures to occupy the different surfaces exposed to view and, behind the lot, a three-dimensional assembly of people in extremely expensive clothes.
 ^5.3
 #Two orders in a year
-By 1467 Pacher was established as a master and citizen at Bruneck, now Brunico, in the Puster Valley. There is no comparably satisfactory evidence for his childhood or his apprenticeship. It is tempting to draw a line on the map from the place where a man worked back to the nearest painter whose pictures he might have admired. A journey made in this fashion can acquire the full authority of a period of formal instruction in a remarkably short time.
+By 1467 Pacher was a master and citizen of Bruneck, now Brunico, in the Puster Valley. His childhood and apprenticeship are much harder to trace. On a map it takes a moment to get from Bruneck to the nearest painter whose work Pacher might have admired. In a biography that imaginary journey can all too quickly become a formal apprenticeship.
 In 1471 he undertook work for Gries, near Bolzano, and for St Wolfgang, on the other side of the mountains. Both commissions involved a Coronation of the Virgin. A portion of the Gries work survives, including the principal scene. The St Wolfgang undertaking occupied much of the ensuing decade. A man could have two sets of customers waiting for the same ceremony to take place.
 ^5.9
 #The space above the heads
@@ -257,7 +257,7 @@ The man one meets in these letters has an unexpectedly modern problem. There is 
 !247_1
 The Strasbourg museum has a small bust in pink sandstone of a man who appears to be having a splendidly private thought. He is so deeply engaged in it that the suggestion has been made that we are looking at the sculptor himself.
 Try the pose. Bring one hand up to your mouth. You can keep it there with the help of a little muscular effort in the shoulder. Now use the other arm to support the elbow. Quite suddenly you can imagine staying in this position for a very long time.
-The curve of the arm coming up from below is particularly important. Cover it and the hand at the mouth acquires a rather different character. The man might be on the point of saying something behind it. With the weight of the head securely settled on its little tower of supports there is a good chance of his keeping the thought to himself.
+Hide the curve of the arm coming up from below. Behind the hand at his mouth the man might be about to say something. Give him back his little tower of supports and, with the weight of his head so comfortably settled, he looks quite capable of keeping the thought to himself.
 ^6.1
 #A very attractive identification
 Did Gerhaert carve the bust? Whose face did he carve? Strasbourg catalogues it as an attribution and discusses the suggestion of a self-portrait. These are useful degrees of hesitation to retain when you find a reproduction headed simply ‘Self-portrait’.
@@ -298,7 +298,7 @@ The enterprise which took shape there accommodated apprentices and journeymen in
 A signature tells us who was prepared to take responsibility. It is considerably less informative on the subject of who painted a particular ear.
 #A second Multscher
 Hans’s brother Heinrich was a sculptor too and worked in the business. Adelhaid’s family, the Kitzins, can be traced in the trade in Ulm as far back as 1370. A newcomer who married into that household stood to learn a good deal about the trade in Ulm. The name of the man who had paid promptly on the last occasion might be almost as useful as a good design for a Virgin.
-There is a curious consequence for the history of painting. Find a carving which appears to have a particularly close relation to a figure on a painted wing and we have several explanations ready to hand. A painter might have used a model made by Hans. Heinrich could have worked from a drawing which was also available at the next bench. A third person could have supplied both men with a pattern. A resemblance which establishes a connection between the two products of a business can make it harder to isolate the work of the proprietor.
+Find a carving which appears to have a particularly close relation to a figure on a painted wing and we have several explanations ready to hand. A painter might have used a model made by Hans. Heinrich could have worked from a drawing which was also available at the next bench. A third person could have supplied both men with a pattern. A resemblance which establishes a connection between the two products of a business can make it harder to isolate the work of the proprietor.
 ^13.0
 #Getting up
 Look again at the Resurrection. Christ has taken a seat on the edge of his tomb. Directly below his knees two guards have folded up in a most uncomfortable fashion. The one at the right has a splendid red and black garment. Follow one of the broad black strips until it disappears under a fold. How far round has the man had to turn to get his head into its present position?
@@ -343,7 +343,7 @@ The photograph has been taken on the central axis. Begin by looking at the two w
 The attribution of the shrine figures to Erhart and his circle has been important in attempts to put his career back together. The figures are associated with the completion of the Blaubeuren altar around 1494. The National Gallery of Art in Washington describes how they have been used to study the carved heads in the choir stalls at Ulm. One of the other points of reference is a signed crucifix at Schwäbisch Hall. The name is on the loincloth.
 ^8.0
 How secure is each starting point? If we identify A by its resemblance to B and B by its resemblance to C, we have a particular interest in how C acquired its name. Otherwise a sufficiently large family of remarkably similar people can be made to supply its own references.
-Look at the five adults in the shrine. Mary has a floor of her own a good way above the floor provided for the others. The child on her arm can consequently look down on a magnificent collection of adult heads. Now drop to the much smaller figures below. A single frame can accommodate several quite independent systems of measurement.
+Of the five adults in the shrine, Mary alone has a floor of her own a good way above the floor provided for the others. The child on her arm can consequently look down on a magnificent collection of adult heads. Now drop to the much smaller figures below. A single frame can accommodate several quite independent systems of measurement.
 #Two tenants
 !249_3
 A saint with a crozier and John the Baptist occupy the pair of spaces to the left. John is particularly easy to locate by the lamb. Compare the amount of trouble the two men have taken with their hair.
@@ -390,7 +390,7 @@ The identification of a surviving Virgin of Mercy with the middle of this commis
 !250_3
 For two ways of fitting a crowd under a cloak, compare the Virgin of Mercy at Frauenstein in Upper Austria with the one from Ravensburg, now in Berlin. At Frauenstein Mary has sat down. This has brought her knees out towards us and provided a seat for a child who would have made it very difficult for the standing mother in Berlin to keep both hands on her cloak.
 ~250_3/249_4
-Begin at the bottom. In Berlin a continuous piece of cloth comes down almost vertically to the ground. At Frauenstein steps occupy the same position. The two small congregations have acquired an excellent view across the steps of the people on the opposite side. Now find the edge of the cloak and see who is helping to hold it up.
+In Berlin a continuous piece of cloth comes down almost vertically to the ground. At Frauenstein steps occupy the same position. The two small congregations have acquired an excellent view across the steps of the people on the opposite side. Now find the edge of the cloak and see who is helping to hold it up.
 The local church history associates the gift with the Emperor Maximilian and the carving with Gregor. It also records a document of 1514 concerning the church’s finances. A document about the affairs of a small pilgrimage church and an identification of its benefactor in a story about a statue are two different kinds of evidence. The imperial connection is an important part of the way the image has been understood at Frauenstein.
 ^39.0
 #What held her up?
@@ -436,7 +436,7 @@ There was a practical limit to the number of people who could be installed here 
 #An introduction to the contractor
 !251_2
 At St Lorenz look underneath the projecting platform. A bearded man in working clothes has come down on one knee. His shoulders are pressed against the underside of the structure, his head thrust forward. The church identifies him as Kraft. There are two fellow workers to help with the load.
-On the usual identification the man who earned the commission has arranged to be seen on a level with the knees of his customers. There is a very considerable advantage in the position. Hundreds of pieces of difficult carving further up the tower can only be inspected at a formidable angle. The visitor who wants a good look at the master has merely to bend down.
+If the identification is right, the master has put himself level with his customers’ knees. To inspect the carving farther up the tower a visitor has to crane back at a formidable angle. To meet the man responsible you need only bend down.
 ^10.0
 !251_3
 Now go round to the side. The difference in the direction of the thighs becomes wonderfully clear. One provides a shelf for a hand and the other goes almost straight down to the pavement. See how much of the impression of effort is supplied by the narrow intervals left between the elbows and the body.

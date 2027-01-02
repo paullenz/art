@@ -301,13 +301,13 @@
   },
   "35_3": {
     "title": "The Musicians",
-    "sort": 1595,
-    "date": "c. 1595",
+    "sort": 1597,
+    "date": "1597 (The Met)",
     "medium": "Oil on canvas",
     "museum": "Metropolitan Museum of Art, New York · 52.81",
     "dimensions": "92.1 × 118.4 cm",
     "note": "A winged figure at the edge of the group",
-    "record": "https://www.metmuseum.org/art/collection/search/435844?od=on&searchField=Gallery",
+    "record": "https://www.metmuseum.org/art/collection/search/435844",
     "rights": "https://commons.wikimedia.org/wiki/File:The_Musicians_MET_DP-687-001.jpg",
     "license": "Public domain",
     "credit": "Metropolitan Museum of Art, New York via Wikimedia Commons",
@@ -330,7 +330,7 @@
     "date": "1599–1600",
     "medium": "Oil on canvas",
     "museum": "Contarelli Chapel, San Luigi dei Francesi, Rome",
-    "dimensions": "Approx. 3.4 × 3.2 m",
+    "dimensions": "322 × 340 cm (height × width)",
     "note": "Left wall of the chapel",
     "record": "https://smarthistory.org/caravaggio-calling-of-st-matthew/",
     "rights": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
@@ -347,6 +347,13 @@
     "reading": [
       "Of the two men who’ve come in on the right, the nearer has his back to us, the light falling across his shoulder. Two hands point into the room, one well above the other. It takes a moment to work out which belongs to whom.",
       "Across the room the response travels in stages. A boy turns on his stool, a bearded man points and the young man at the far left keeps counting. The light has reached the money before the news has reached him."
+    ],
+    "recordLabel": "Smarthistory · the painting in the chapel",
+    "relatedRecords": [
+      [
+        "Web Gallery of Art · dimensions",
+        "https://www.wga.hu/html/c/caravagg/04/23conta.html"
+      ]
     ]
   }
 }

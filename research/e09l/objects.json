@@ -137,7 +137,7 @@
     "date": "c. 1535–40",
     "medium": "Oil on panel",
     "museum": "Boston, Isabella Stewart Gardner Museum",
-    "dimensions": "56.2 × 69.2 cm",
+    "dimensions": "46.2 × 69.2 cm",
     "note": "Attributed to Herri met de Bles",
     "record": "https://www.gardnermuseum.org/experience/collection/10940",
     "rights": "https://commons.wikimedia.org/wiki/File:Herri_met_de_Bles_-_Story_of_David_and_Bathsheba.jpg?uselang=en",
@@ -203,7 +203,7 @@
     "date": "c. 1535–40",
     "medium": "Oil on panel",
     "museum": "Boston, Isabella Stewart Gardner Museum",
-    "dimensions": "56.2 × 69.2 cm overall",
+    "dimensions": "46.2 × 69.2 cm overall",
     "note": "Attributed to Herri met de Bles",
     "record": "https://www.gardnermuseum.org/experience/collection/10940",
     "rights": "https://commons.wikimedia.org/wiki/File:Herri_met_de_Bles_-_Story_of_David_and_Bathsheba.jpg?uselang=en",
@@ -512,7 +512,7 @@
     "medium": "Oil on panel",
     "museum": "Munich, Alte Pinakothek",
     "dimensions": "114.3 × 95.4 cm",
-    "note": "Jan Gossaert",
+    "note": "This photograph cuts through the inscription along the lower edge. Open the Munich record to see the full signature and date.",
     "record": "https://www.sammlung.pinakothek.de/en/artwork/7yxYmBnxYm",
     "rights": "https://commons.wikimedia.org/wiki/File:Danae_%281527%29.JPG",
     "license": "CC BY-SA 3.0",
@@ -525,7 +525,14 @@
     "path": "plates/282_4.jpg",
     "sha256": "5a5b47fc608902d34a6cd72a066c3e16b02837bd9e1398c3ac1af7c1c554c636",
     "attribution": "Jan Gossaert",
-    "cc": "by-sa/3.0"
+    "cc": "by-sa/3.0",
+    "recordLabel": "Alte Pinakothek · complete painting",
+    "relatedRecords": [
+      [
+        "CODART · the inscription",
+        "https://canon.codart.nl/artwork/danae/"
+      ]
+    ]
   },
   "283_1": {
     "title": "Entry into Jerusalem · Lokhorst triptych",
@@ -861,11 +868,11 @@
     "title": "Sir Thomas Gresham · one of a pair",
     "sort": 1560,
     "date": "c. 1560–65",
-    "medium": "Oil on panel transferred to canvas",
-    "museum": "Amsterdam, Rijksmuseum",
-    "dimensions": "88 × 75.5 cm",
-    "note": "Anthonis Mor",
-    "record": "https://www.rijksmuseum.nl/en/collection/object/Portraits-of-Sir-Thomas-Gresham-and-Anne-Fernely--ed6e9ab33c8c528e45d65c088bea4e0f",
+    "medium": "Oil on panel",
+    "museum": "Amsterdam, Rijksmuseum · SK-A-3118",
+    "dimensions": "90 × 75.5 cm",
+    "note": "Anthonis Mor · The companion portrait shows Gresham’s wife, Anne Fernely.",
+    "record": "https://www.rijksmuseum.nl/en/collection/object/Portraits-of-Sir-Thomas-Gresham-and-Anne-Fernely--e30f1a5ceb82903580f76182d1406873",
     "rights": "https://commons.wikimedia.org/wiki/File:Portretten_van_Sir_Thomas_Gresham_en_Anne_Fernely_Rijksmuseum_SK-A-3118.jpeg",
     "license": "CC0",
     "credit": "Rijksmuseum via Wikimedia Commons",
@@ -877,7 +884,14 @@
     "path": "plates/287_3.jpg",
     "sha256": "46edf4f9c219e0c2d2c223b720224b423d58678d5eeb23da853fb6485edc967d",
     "attribution": "Anthonis Mor",
-    "cc": ""
+    "cc": "",
+    "recordLabel": "Rijksmuseum · Sir Thomas Gresham (SK-A-3118)",
+    "relatedRecords": [
+      [
+        "Rijksmuseum · Anne Fernely, companion portrait (SK-A-3119)",
+        "https://www.rijksmuseum.nl/en/collection/object/Portraits-of-Sir-Thomas-Gresham-and-Anne-Fernely--ed6e9ab33c8c528e45d65c088bea4e0f"
+      ]
+    ]
   },
   "287_4": {
     "title": "Jan van Scorel",

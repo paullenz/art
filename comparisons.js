@@ -1342,7 +1342,7 @@ Object.assign(pairReadings,{
   ],
   "246_2/249_3": [
     "A room apiece",
-    "John the Baptist has enough room under his canopy at Blaubeuren to tuck a lamb into the crook of his arm. A bare foot comes almost to the edge of his platform. His neighbour has a platform of her own and the two little roofs are as neatly matched as the pair of red bases below.",
+    "John the Baptist has enough room under his canopy at Blaubeuren to tuck a lamb into the crook of his arm. A bare foot comes almost to the edge of his platform. The saint beside him has a separate platform and the two little roofs are as neatly matched as the pair of red bases below.",
     "At St Wolfgang this neat division into separate apartments breaks down in the middle of the shrine. Christ raises his hand in blessing. Mary kneels, already crowned. Between them a small gold globe catches the light, quite clear against the dark of the shrine.",
     "There’s a whole strip of blue and gold partitioning the two saints at Blaubeuren. Just imagine the inconvenience of installing it here, between the hand giving the blessing and the woman receiving it.",
     "a249"
@@ -1721,7 +1721,7 @@ Object.assign(pairReadings,{
   "257_3/258_2": [
     "Two Pierres",
     "Pierre Sala’s shirt is open at the neck. Fine lines of gold and black drop across the white linen and meet just before the edge of the picture cuts them off. Only the top of a broad gold curve shows below the little fastening.",
-    "Corneille de Lyon has allowed Pierre Aymeric rather more of his chest. Very little shirt shows through the dark cloth. There’s a hand where we might have expected to find a pendant, the four fingers lying so neatly together that they look almost as carefully arranged as Sala’s chains.",
+    "We see rather more of Pierre Aymeric’s chest. Very little shirt shows through the dark cloth. There’s a hand where we might have expected to find a pendant, the four fingers lying so neatly together that they look almost as carefully arranged as Sala’s chains.",
     "The odd thing is that the more closely wrapped of the two men seems the easier to approach. Aymeric looks straight at us. Sala, whose portrait comes from a little book of love, looks past us, beyond the margin of the page.",
     "a257"
   ],
@@ -1886,7 +1886,7 @@ const Comparisons=(()=>{
    return credits.join(credits.some(s=>s.includes(' · '))?' / ':' · ')
  }
  const words=q=>cleanTitle(q).split(' ').filter(Boolean)
- const subject=id=>artist(W[id]).title+' '+W[id].title+' '+W[id].year
+ const subject=id=>[artist(W[id]).title,label(W[id]),W[id].title,W[id].displayYear].join(' ')
  const fits=(text,terms)=>terms.every(w=>text.includes(w))
  function card(k,question=false){
    const ids=k.split('/'),title=(question&&openingQuestions[k])||pairReadings[k]?.[0]||ids.map(i=>W[i].title).join(' / ')
@@ -1911,7 +1911,7 @@ const Comparisons=(()=>{
        for(const [id] of matches.slice(n,n+16)){
          const button=document.createElement('button')
          button.type='button'
-         button.innerHTML=`${W[id].external?'<small>Source only</small>':img(id,'')}<span>${captionTitle(W[id])}<small>${W[id].attribution||artist(W[id]).title} · ${W[id].year}</small></span>`
+         button.innerHTML=`${W[id].external?'<small>Source only</small>':img(id,'')}<span>${captionTitle(W[id])}<small>${W[id].attribution||artist(W[id]).title} · ${W[id].displayYear}</small></span>`
          button.onclick=()=>{
            chosen[active]=id
            if(!chosen[1-active])select(1-active)

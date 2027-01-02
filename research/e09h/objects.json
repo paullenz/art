@@ -380,7 +380,7 @@
     "medium": "Oil on panel",
     "museum": "Paris, Louvre",
     "dimensions": "16.5 × 14 cm",
-    "note": "Corneille de Lyon",
+    "note": "The Louvre credits the workshop of Corneille de Lyon. On the back, Pierre Aymeric names Corneille and records where and when the portrait was painted.",
     "record": "https://collections.louvre.fr/ark%3A/53355/cl010065671",
     "rights": "https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Pierre_Aymeric.jpg",
     "license": "CC BY-SA 4.0",
@@ -392,7 +392,7 @@
     ],
     "path": "plates/258_2.jpg",
     "sha256": "27f6f688869908d2099ad5244b385e63228dec2b84b42bd8feb8418ecbc219c0",
-    "attribution": "Corneille de Lyon",
+    "attribution": "Workshop of Corneille de Lyon",
     "cc": "by-sa/4.0"
   },
   "258_3": {
@@ -639,13 +639,13 @@
   },
   "261_2": {
     "title": "Henri II and Catherine de’ Medici · recumbent figures",
-    "sort": 1560,
-    "date": "1560–72",
+    "sort": 1583,
+    "date": "Commissioned in 1583",
     "medium": "Marble",
     "museum": "Basilica of Saint-Denis",
     "dimensions": "Measurements unverified",
-    "note": "Germain Pilon and collaborators · tomb designed by Primaticcio",
-    "record": "https://www.saint-denis-basilique.fr/decouvrir/le-tombeau-d-henri-ii-et-de-catherine-de-medicis",
+    "note": "Germain Pilon · Henri II and Catherine de’ Medici wear crowns and coronation robes. The recumbent figures on the earlier tomb designed by Primaticcio are a separate pair.",
+    "record": "https://pop.culture.gouv.fr/notice/palissy/PM93000177",
     "rights": "https://commons.wikimedia.org/wiki/File:Henri_II_et_Catherine_de_M%C3%A9dicis.JPG",
     "license": "CC BY-SA 3.0",
     "credit": "Roi Boshi via Wikimedia Commons",
@@ -656,17 +656,28 @@
     ],
     "path": "plates/261_2.jpg",
     "sha256": "a781997554a24fc9ddabe3ff59f037a63cb239fed16eca30cdf8d169d12bcc49",
-    "attribution": "Germain Pilon and collaborators · tomb designed by Primaticcio",
-    "cc": "by-sa/3.0"
+    "attribution": "Germain Pilon",
+    "cc": "by-sa/3.0",
+    "recordLabel": "French heritage register · commission of 1583 (PM93000177)",
+    "relatedRecords": [
+      [
+        "Web Gallery of Art · the figures in coronation robes",
+        "https://www.wga.hu/html_m/p/pilon/henri2a4.html"
+      ],
+      [
+        "Basilica of Saint-Denis · the earlier tomb",
+        "https://www.saint-denis-basilique.fr/decouvrir/le-tombeau-d-henri-ii-et-de-catherine-de-medicis"
+      ]
+    ]
   },
   "261_3": {
     "title": "Valentine Balbiani reclining",
     "sort": 1573,
-    "date": "after 1573",
+    "date": "Commissioned in 1573",
     "medium": "Marble",
     "museum": "Paris, Louvre",
     "dimensions": "83 × 191.5 × 49 cm",
-    "note": "Germain Pilon",
+    "note": "René de Birague commissioned the monument to his wife from Germain Pilon in April 1573. A further agreement followed in April 1574.",
     "record": "https://collections.louvre.fr/ark%3A/53355/cl010091271",
     "rights": "https://commons.wikimedia.org/wiki/File:Valentine_Balbiani_Pilon_Louvre_MR1643.jpg",
     "license": "Public domain",

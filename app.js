@@ -38,7 +38,7 @@ const captionTitles={
 }
 const captionTitle=o=>captionTitles[o.id]||o.title
 const options=(list,val)=>list.map(x=>`<option ${x==val?'selected':''}>${x}</option>`).join('')
-function grid(list){return '<div class="grid">'+list.filter(inPeriod).map(o=>`<a class="tile" href="#${o.id}">${img(o.id==="t59"?"143_2":o.im||o.id)}<small>${o.id==="43_30"?"Possibly 1550–1600":(o.displayYear||o.year)} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
+function grid(list){return '<div class="grid">'+list.filter(inPeriod).map(o=>`<a class="tile" href="#${o.id}">${img(o.id==="t59"?"143_2":o.im||o.id)}<small>${o.displayYear||o.year} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
 function sourceCard(id,compact=false){
  const w=W[id], [date,material]=objectFiles[id]
  if(w.year<=1600)return `<span class="sourceOnly">${w.sourceType||(compact?'Date':'View at source')} · ${date}</span>`
@@ -81,17 +81,24 @@ function reproductionCredit(id){
 }
 function imageRegister(){
  const records=works.filter(w=>w.year>=1250&&w.year<=1600&&!w.external).sort(byDate)
- return '<details id="register" style="overflow-wrap:anywhere"><summary>Image credits by date · 1250–1600 ('+records.length+')</summary><ol>'+records.map(w=>'<li>'+w.year+' · '+link(w.id,htmlText(w.title))+'<br>'+reproductionCredit(w.id)+'</li>').join('')+'</ol></details>'
+ return '<details id="register" style="overflow-wrap:anywhere"><summary>Image credits by date · 1250–1600 ('+records.length+')</summary><ol>'+records.map(w=>'<li>'+htmlText(w.displayYear)+' · '+link(w.id,htmlText(w.title))+'<br>'+reproductionCredit(w.id)+'</li>').join('')+'</ol></details>'
+}
+function figureCredit(w){
+ if(w.id==='177_3')return link('a177','Giulio')+' and '+link('a180','Domenico Campagnola')
+ if(!w.contributors)return link('a'+w.a,label(w))
+ const parts=w.contributors.map(([aid,role])=>link(aid,entry(aid).title+' · '+role))
+ if(w.captionMaker)parts.unshift(htmlText(w.captionMaker))
+ return parts.join(' / ')
 }
 function figure(id,compact=false){
  if(!inPeriod(W[id]))return ''
  if(W[id].external){
  const w=W[id], guidance=heritageGuidance.get(id)
  const terms=guidance?heritageNotice(true)+' · '+sourceLink(guidance[1],guidance[0]+' image permissions'):''
- return `<figure class="plate"><a class="viewWork" href="${w.rights}" target="_blank" rel="noopener">${sourceCard(id,compact)}${compact===true?'Open image at source':'View '+w.title+' at source'} ↗</a><figcaption>${link(id,compact===true?w.title+' ↗':'Object record · '+w.title)}<br>${W[id]?.contributors?W[id].contributors.map(([aid,role])=>link(aid,entry(aid).title+' · '+role)).join(' / '):id==='177_3'?link('a177','Giulio')+' and '+link('a180','Domenico Campagnola'):link('a'+w.a,label(w))}</figcaption><aside class="credit">${w.sourceNote||'Images remain with the credited source. Open the view in a new tab to compare.'}${terms}</aside>${recordFor(id,compact===true)}</figure>`
+ return `<figure class="plate"><a class="viewWork" href="${w.rights}" target="_blank" rel="noopener">${sourceCard(id,compact)}${compact===true?'Open image at source':'View '+w.title+' at source'} ↗</a><figcaption>${link(id,compact===true?w.title+' ↗':'Object record · '+w.title)}<br>${figureCredit(w)}</figcaption><aside class="credit">${w.sourceNote||'Images remain with the credited source. Open the view in a new tab to compare.'}${terms}</aside>${recordFor(id,compact===true)}</figure>`
  }
  let [width,height]=W[id].size||artworkSize[id], w=W[id]
- return `<figure class="plate"><div>${img(id).replace('loading="lazy"',`width="${width}" height="${height}" loading="eager"`).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${route===id?w.title:link(id,w.title+' →')} · ${objectFiles[id]?.[0]||"c. "+w.year}<br>${W[id]?.contributors?W[id].contributors.map(([aid,role])=>link(aid,entry(aid).title+' · '+role)).join(' / '):id==='177_3'?link('a177','Giulio')+' and '+link('a180','Domenico Campagnola'):link('a'+w.a,label(w))}</figcaption><aside class="credit">${reproductionCredit(id)}</aside>${recordFor(id,compact===true)}</figure>`
+ return `<figure class="plate"><div>${img(id).replace('loading="lazy"',`width="${width}" height="${height}" loading="eager"`).replace('<img','<img tabindex="0" role="button" onkeydown="if(event.key===\'Enter\')this.click()" onclick="show(\''+id+'\')"')}</div><figcaption>${route===id?w.title:link(id,w.title+' →')} · ${objectFiles[id]?.[0]||"c. "+w.year}<br>${figureCredit(w)}</figcaption><aside class="credit">${reproductionCredit(id)}</aside>${recordFor(id,compact===true)}</figure>`
 }
 function show(id){
  if(!W[id]||W[id].external)return
@@ -116,7 +123,7 @@ function home(){
 function events(){
  history.replaceState({...history.state,timelineFilter:filter},'')
  let list=filter==='Work'?works.slice().sort(byDate):topics.filter(o=>filter==='All entries'||o.kind===filter)
- $('.events').innerHTML=list.map(o=>`<div class="event" data-y="${o.year}"><div class="year">${o.displayYear||o.year}</div><a href="#${o.id}">${img(o.im||o.id)}</a><div><small>${label(o)}${o.city?' &nbsp; / &nbsp; '+o.city:''}</small><h2>${link(o.id)}</h2><p>${o.p||o.attribution||'From the collection of works by '+artist(o).title+'.'}</p><a class="more" href="#${o.id}">Explore ${o.keys?'artist':(o.kind||'work').toLowerCase()} →</a></div></div>`).join('')
+ $('.events').innerHTML=list.map(o=>`<div class="event" data-y="${o.year}"><div class="year${o.displayYear&&String(o.displayYear).length>4?' qualified':''}">${o.displayYear||o.year}</div><a href="#${o.id}">${img(o.im||o.id)}</a><div><small>${label(o)}${o.city?' &nbsp; / &nbsp; '+o.city:''}</small><h2>${link(o.id)}</h2>${o.kind?(o.p?'<p>'+o.p+'</p>':''):'<p>'+htmlText(objectFiles[o.id]?.[2]||'')+'</p>'}<a class="more" href="#${o.id}">Explore ${o.keys?'artist':(o.kind||'work').toLowerCase()} →</a></div></div>`).join('')
  records=[...document.querySelectorAll('.event')];scrollYear()
 }
 function jump(y){let e=records.find(x=>+x.dataset.y>=y)||records.at(-1);e.scrollIntoView();scrollYear()}
@@ -1153,7 +1160,7 @@ function find(){
  if(category!=='Everything'&&(category==='Ideas'?!T.includes(o):category==='Gallery'?!!o.kind:category!==(o.kind||'Work')))return false
  if(region!=='All regions'&&region!==(a.region|| (a.id==='a37'?'Mughal India':north?'Northern Europe':'Italy')))return false
  if(active&&(!o.keys||active<Number(o.ev[0][0].match(/\d{4}/)?.[0]||o.year)||active>+(o.life.match(/\d{4}/g).at(-1))))return false
- let s=norm([o.title,o.year,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,typeof ChapterText==="undefined"?o.extra:ChapterText.extra(o),a.region||(a.id==='a37'?'mughal india':north?'northern europe burgundy netherlandish':'italian italy'),o.keys?.map(k=>W[k].title)].join(' '))
+ let s=norm([o.title,o.displayYear||o.year,o.attribution,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,typeof ChapterText==="undefined"?o.extra:ChapterText.extra(o),a.region||(a.id==='a37'?'mughal india':north?'northern europe burgundy netherlandish':'italian italy'),o.keys?.map(k=>W[k].title)].join(' '))
  if(o.year>=before||o.year<=after)return false
  if(!terms.length)return true
  const name=cleanTitle(o.title),by=cleanTitle(a.title)
@@ -1440,7 +1447,7 @@ function frenchRoom(page){
  <p>A sitter remembers to write on the back of a portrait. A collector cuts up a book. Follow the clues which allow us to put names to faces and pages back in order.</p>
  ${pair('In the company of saints',[253,254],'The queen brings her prayer book with her. The Duke of Bourbon has someone to introduce him to the Virgin.','253_1','254_1','An audience with the Virgin')}
  ${pair('Painting for a crowd',[255,256],'An illuminator takes over a book left unfinished for decades. A designer of royal entries finds a use for a Roman square.','255_1','256_1','From a wood to a public square')}
- ${pair('People passing through Lyon',[257,258],'Pierre Sala chose a book of love poems for his portrait. Pierre Aymeric wrote on the back of his, telling us who painted it, where and when.','257_3','258_2','Two men called Pierre')}
+ ${pair('People passing through Lyon',[257,258],'Pierre Sala chose a book of love poems for his portrait. Pierre Aymeric wrote on the back of his, naming Corneille and giving the place and the year.','257_3','258_2','Two men called Pierre')}
  <p>${link('frenchstone','Follow Jean Perréal’s design to Nantes →')}</p>`:`
  <p>Begin with four formidable women at a tomb in Nantes. Follow Jean Bullant to Paris to find the column that survived the demolition of the queen’s house.</p>
  ${pair('What becomes of a prince?',[259,260],'Angels tend the cushions beneath the heads of the dead in Nantes. At Bar-le-Duc the sculptor chose to show the Prince of Orange on his feet.','259_1','260_1','Two ways of remembering the dead')}

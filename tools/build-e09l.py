@@ -42,6 +42,8 @@ for(const key of Object.keys(profiles)){
   const o=objects[k]
   if(k==='277_4') W[k].contributors=[['a277','landscape'],['a50','principal figures']]
   if(o.attribution) W[k].attribution=o.attribution
+  if(o.recordLabel) objectFiles[k][4][0]=o.recordLabel
+  if(o.relatedRecords) objectFiles[k].push(...o.relatedRecords)
   Object.assign(W[k],{displayYear:o.date,rights:o.rights,veneto:true,lowRooms:true,extra:[a.aliases,o.date,o.medium,o.museum,o.note].join(' ')})
  }
 }

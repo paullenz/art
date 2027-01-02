@@ -560,9 +560,9 @@
     "date": "c. 1395–99",
     "medium": "Egg tempera on oak",
     "museum": "National Gallery, London · NG4451",
-    "dimensions": "Each painted field approx. 36.8 × 26.7 cm",
+    "dimensions": "Each panel 46 × 29 cm painted surface, 53 × 37 cm including frame",
     "note": "Richard II before the Virgin and Child",
-    "record": "https://www.nationalgallery.org.uk/paintings/english-or-french-the-wilton-diptych?trk=article-ssr-frontend-pulse_little-text-block",
+    "record": "https://www.nationalgallery.org.uk/paintings/english-or-french-the-wilton-diptych",
     "rights": "https://commons.wikimedia.org/wiki/File:Wilton_Diptych.jpg",
     "license": "Public domain",
     "credit": "National Gallery, London via Wikimedia Commons",
@@ -577,6 +577,13 @@
     "reading": [
       "Bring the two panels together in your mind until they almost touch. The king and his three sponsors would be looking straight across at the Virgin and Child. With the diptych opened flat, their gazes have to travel sideways across the hinge.",
       "The flag makes the crossing easier. Its pole belongs among the angels. The cross on the white cloth gives the kneeling king an interest in it too. Harder to see at this size is the little island in the orb at the top."
+    ],
+    "recordLabel": "National Gallery · the diptych",
+    "relatedRecords": [
+      [
+        "National Gallery · 2024 catalogue and measurements",
+        "https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/the-wilton-diptych"
+      ]
     ]
   },
   "330_2": {
@@ -585,7 +592,7 @@
     "date": "c. 1395–99",
     "medium": "Egg tempera on oak",
     "museum": "National Gallery, London · NG4451",
-    "dimensions": "Each painted field approx. 36.8 × 26.7 cm",
+    "dimensions": "Each panel 46 × 29 cm painted surface, 53 × 37 cm including frame",
     "note": "The royal arms and the white hart",
     "record": "https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/the-wilton-diptych",
     "rights": "https://commons.wikimedia.org/wiki/File:Wilton_diptych2.jpg",
@@ -602,6 +609,7 @@
     "reading": [
       "A chain curls through the grass under the folded legs of the white hart. Follow it up to the gold at the neck. The animal wears a crown as a collar.",
       "The neighbouring shield has suffered badly. Both surfaces faced out when the diptych was shut. What looks like the back of a painting was also the first thing its owner saw."
-    ]
+    ],
+    "recordLabel": "National Gallery · 2024 catalogue and measurements"
   }
 }

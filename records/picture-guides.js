@@ -71,7 +71,7 @@ const pictureGuides = {
       [
         "42_26",
         "A village gathering",
-        "The crowd at the door on the left is a queue. Where are the people we’ve come to Bethlehem to see?",
+        "On the left, villagers queue at the inn window beneath the wreath. Where are the people we’ve come to Bethlehem to see?",
         "Look for a saw against the pale end of a barrel. The man carrying it has a woman in blue riding behind him. She’s well wrapped up against the cold. They’ve still got to find a way past the carts."
       ],
       [

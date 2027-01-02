@@ -58,6 +58,8 @@ for(const key of [355,356,357,358,359,35]){
  for(const k of a.keys){
   const o=objects[k]
   if(o.attribution) W[k].attribution=o.attribution
+  if(o.recordLabel) objectFiles[k][4][0]=o.recordLabel
+  if(o.relatedRecords) objectFiles[k].push(...o.relatedRecords)
   Object.assign(W[k],{displayYear:o.date,rights:o.rights,veneto:true,reading:o.reading,extra:[a.aliases,o.date,o.medium,o.museum,o.note,...(o.reading||[])].join(' ')})
  }
 }

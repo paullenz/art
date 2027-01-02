@@ -88,7 +88,8 @@ The 1344 commission was for the Gabella, Siena’s municipal tax office. It is t
 Here, as in Duccio’s London Annunciation, an upright separates speaker and listener. Which is easier to establish in each picture, what the column supports or what it prevents us seeing?`)
  objectFiles['2_10'][0]='c. 1300–05 (Uffizi) or 1310 (WGA)'
  objectFiles['3_1'][1]='Tempera and gold on wood · 184 × 210 cm (Uffizi Italian record) or 184 × 168 cm (English record)'
- objectFiles['4_5'][1]='Tempera on panel · 130 × 152 cm'
+ objectFiles['4_5'][3]+=' The Pinacoteca’s collection page and its 2024 report give different measurements for this panel.'
+ objectFiles['4_5'].push(['Musei Nazionali di Siena · 2024 report, inventory 88, p. 50','https://www.pinacotecanazionalesiena.it/wp-content/uploads/2025/07/Report-MuseiNazionaliSiena-2024-LR.pdf#page=26'])
 })()
 
 function guidedReading(id,study){

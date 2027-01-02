@@ -348,7 +348,7 @@ const Journeys=(()=>{
     hero.style.backgroundImage='linear-gradient(90deg,#11110ef0,#16140e9e 55%,#11110e40),url("'+(w.path||id+'.webp')+'")'
     const caption=hero.querySelector('.caption')
     caption.href='#'+id
-    caption.textContent=artist(w).title+', '+w.title+' · '+(objectFiles[id]?.[0]||'c. '+w.year)+' →'
+    caption.textContent=label(w)+', '+w.title+' · '+(objectFiles[id]?.[0]||'c. '+w.year)+' →'
 
     const [k,box,q]=DetailRoom.details.find(row=>row[0]===DetailRoom.daily())
     const list=VisualTrails.trails

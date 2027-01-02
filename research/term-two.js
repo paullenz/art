@@ -242,7 +242,7 @@ Object.assign(objectFiles,{
  '12_10':['1434','Oil on oak · detail of NG186','National Gallery, London','The enlarged view includes the inscription and mirror. Compare their size with the woman’s face before judging what a distant viewer could read.','londonRoom','campbell'],
  '13_1':['Before 1443','Oil on panel · 204.5 × 261.5 cm','Museo Nacional del Prado, Madrid','Made for the crossbowmen’s chapel in Leuven. Look for the small emblems in the tracery of the upper corners.','descent'],
  '20_2':['After 1475, by 1482','Oil on panel · 147.8 × 122.5 cm overall','Groeningemuseum, Bruges · 0000.GRO0204.I','The restorers found evidence of a curtain. Earlier trimming of the panel limits any reconstruction of its complete form.','death','curtain'],
- '20_4':['In Florence by May 1483','Oil on panel · triptych','Uffizi, Florence','Painted in Bruges for Tommaso Portinari. The documented journey to Sant’Egidio in Florence gives a date of arrival, leaving the date of execution less precise.','arrival','carriers'],
+ '20_4':['c. 1476–78','Oil on panel · triptych','Uffizi, Florence','Painted in Bruges for Tommaso Portinari. The Uffizi flower guide dates the painting to about 1476–78. The triptych had reached Sant’Egidio in Florence by May 1483.','arrival','carriers'],
  '25_4':['c. 1485','Tempera on panel · detail','Sassetti Chapel, Santa Trinita, Florence','The three shepherds at the right of the Adoration. Compare with the whole panel to recover the directions of their gestures.','sassetti'],
  '25_7':['c. 1485','Tempera on panel · 167 × 167 cm','Sassetti Chapel, Santa Trinita, Florence','The central altarpiece of the chapel decorated for Francesco Sassetti. The shepherds on the right are the group shown separately in week 16.','sassetti']
 })
