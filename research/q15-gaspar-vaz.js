@@ -107,7 +107,7 @@ The documents published by Viterbo record that a Gaspar Vaz served as godfather 
 ^cat170_13
 ^cat170_0
 The Viseu museum regards António’s work as belonging to another moment of Portuguese painting, notably in its handling of elongated figures and more theatrical expression. A family workshop can therefore point beyond a master’s repertory. The son might occupy some of the same locations and serve similar devotional needs while creating a noticeably different body. Without specific evidence of the lessons given in the house it would be mistaken to interpret every difference as a deliberate departure from his father.
-How much of Gaspar Vaz’s working life can we now recover independently of Grão Vasco? We can follow him from the great altars of Viseu Cathedral to a group of much smaller paintings in the region and, thanks to a colleague’s complaint, to work for a monastery. The museums give us enough to make the journey, even where they cannot tell us how the painters divided a particular job. A regional style may have been the work of many hands. We can still pick out some of them.
+How much of Gaspar Vaz’s working life can we now recover independently of Grão Vasco? We can follow him from the great altars of Viseu Cathedral to a group of much smaller paintings in the region and perhaps, thanks to a colleague’s complaint, to work for a monastery. The museums give us enough to make the journey, even where they cannot tell us how the painters divided a particular job. A regional style may have been the work of many hands. We can still pick out some of them.
 ^cat170_0
 ^cat170_1`.split('\n'),
  ['t58','t28','t16'],
