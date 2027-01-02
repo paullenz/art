@@ -44,7 +44,7 @@ for(const key of Object.keys(profiles)){
   Object.assign(W[k],{displayYear:o.date,rights:o.rights,veneto:true,iberian:true,extra:[a.aliases,o.date,o.medium,o.museum,o.note].join(' ')})
  }
 }
-library.ties.push({ids:['a200','a201'],type:'Two Flemish painters in Iberia',text:'Trace the floor from a doorway to a seated woman. What tells you the visitor has only just arrived?',group:4,pics:['200_2','201_1']})
+library.ties.push({ids:['a200','a201'],type:'Two Flemish painters in Iberia',text:'Trace the floor from the doorway to Mary in each painting. What tells you the visitor has only just arrived?',group:4,pics:['200_2','201_1']})
 })()
 '''
 dest='records/e07-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'

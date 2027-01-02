@@ -1291,7 +1291,7 @@ library.ties.push(...[
   ],
   "group": 1,
   "type": "The German merchants’ warehouse",
-  "text": "Both worked on the Fondaco dei Tedeschi. Compare their use of a turning sitter and a conspicuously expensive garment.",
+  "text": "Both worked on the Fondaco dei Tedeschi. In their portraits compare the turn of each sitter and the conspicuously expensive clothes.",
   "pics": [
    "29_1",
    "30_4"
@@ -1335,7 +1335,7 @@ library.ties.push(...[
   ],
   "group": 2,
   "type": "A cardinal orders two altarpieces",
-  "text": "Giulio de’ Medici ordered the Transfiguration and The Raising of Lazarus for Narbonne. Only one went to France."
+  "text": "Giulio de’ Medici ordered the Transfiguration and The Raising of Lazarus for Narbonne. Only one of the originals went to France."
  },
  {
   "ids": [
@@ -1423,6 +1423,6 @@ library.ties.push(...[
   ],
   "group": 4,
   "type": "The ends of a table",
-  "text": "Compare the distances between the central diners and the ends of the room in two paintings made for monastic meals."
+  "text": "Leonardo’s Last Supper and Veronese’s Feast in the House of Levi were both painted for monastic meals. How far is it from the diners in the middle to the ends of each room?"
  }
 ]);

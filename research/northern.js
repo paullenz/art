@@ -17,7 +17,7 @@ artistPage(47,'Robert Campin','c. 1375–79 to 1444','Tournai','Northern Europe'
  '!47_1','#A door opened after the event','In the Mérode Triptych a donor sees into Mary’s room through an open door. The Met proposes that the central scene preceded the order for the wings. If so, a little piece of joinery inside the image solves a historical problem outside it. How do you grant a new customer access to a sacred scene that already exists?',
  'The addition of further figures on the left changes the answer again. Compare the view available to the kneeling man with the view of the woman behind him. The order of their appearance in the finished composition can tempt us to imagine that their places were reserved from the beginning.',
  '!47_2','#A workshop is a claim about people','Both Rogier van der Weyden and Jacques Daret are documented in connection with Campin’s workshop. A register can put a person in a place. It cannot take the further step of identifying that person’s brush in the tiny figure travelling towards Mary on rays of light. Write the extra premise you would need to make such an attribution.'],
- ['t14','t31','t15'],['A textile between two faces','Compare a fold around the cheek with the fabric in Rogier’s painting. Where is the sharpest edge, and how far is it from an eye?','13_1'])
+ ['t14','t31','t15'],['A textile between two faces','Compare the fold round the woman’s cheek in the portrait with the linen in Rogier’s Descent. Where is the sharpest edge, and how far is it from an eye?','13_1'])
 const christus='https://www.metmuseum.org/essays/petrus-christus-active-by-1444-died-147576'
 artistPage(48,'Petrus Christus','active by 1444–1475/76','Bruges','Northern Europe','Petrus_Christus',
  [['1444','Purchases citizenship in Bruges'],['1446','Portrait of a Carthusian'],['1449','Signs and dates A Goldsmith in his Shop']],
@@ -32,7 +32,7 @@ artistPage(48,'Petrus Christus','active by 1444–1475/76','Bruges','Northern Eu
  '!48_1','#A fly and a frame','In the Carthusian portrait the fly is small enough to be brushed away. To imagine brushing it away is to grant the painted ledge a place on our side of the picture. The monastic sitter meanwhile occupies a room that recedes to a corner behind him.',
  'Compare the convex mirror in the shop. One device projects an insect towards the spectator. The other admits a street behind the spectator. Which would survive the loss of the outermost centimetre of the image?',
  '~48_1/48_2','#After Van Eyck','Jan van Eyck died in 1441. The citizenship record places Christus in Bruges in 1444. Calling Christus a successor is a proposition about artistic opportunities and surviving pictures. Making him a pupil would require evidence for an earlier encounter. Similar handling of small reflections cannot on its own provide that missing date.'],
- ['t14','t31','t16'],['Two convex mirrors','Who is admitted by the reflection in the shop and who appears in the room behind the Arnolfini couple? Compare what the spectator can establish about the visitors.','12_1'])
+ ['t14','t31','t16'],['Two convex mirrors','Who appears in the mirror on the shop counter and who in the mirror behind the Arnolfini couple? What can we tell about the visitors?','12_1'])
 artistPage(49,'Gerard David','c. 1455–1523','Bruges','Northern Europe','Gerard_David',
  [['1484','Enters the Bruges painters’ guild'],['1494','Death of Hans Memling changes the Bruges market'],['c. 1512–15','The Rest on the Flight into Egypt'],['c. 1520','Virgin and Child']],
  [['The Rest on the Flight into Egypt',1514,'About 1512–15','Oil on wood','Metropolitan Museum of Art, New York, 49.7.21','436101',[1193,1550],null,'Look into the trees for a second appearance of the travelling family.',met(436101),metCredit],
@@ -61,7 +61,7 @@ artistPage(50,'Quinten Massys','1465/6–1530','Leuven and Antwerp','Northern Eu
  '!50_1','#Reading and reckoning','In the Louvre panel the woman keeps her hand on the page of her book as she turns her eyes to the scales in the man’s hand. An exchange can draw a reader away from a sacred text without making the book an accidental prop. The photograph here shows the framed painting at an angle. For exact alignment of the two gazes and the small marks around the mirror, the institution’s straight-on photograph and details are better evidence than this reproduction.',
  'Compare the balance and mirror in the shop painted by Petrus Christus in 1449. A small reflective surface can make a viewer ask who else is present. A scale can invite a judgement about fairness. For each object distinguish its use in the business from its usefulness to an interpreter.',
  '~48_1/50_2','#Finding the same artist','The names Quentin Matsys, Quinten Massijs and Quentin Massys occur in different catalogues. Search by the date and the objects in the composition as well as by surname. A change of spelling is poor evidence for a change of maker.'],
- ['t14','t31','t22'],['Balances and mirrors','Follow the shift from a professional serving clients to two people sharing a counter. Who gets to check a measurement?','48_1','50_2'])
+ ['t14','t31','t22'],['Balances and mirrors','Follow the shift from a goldsmith serving clients to two people sharing a counter. Who gets to check a measurement?','48_1','50_2'])
 A[50].q+=' Other spellings include Quentin Matsys and Quinten Massijs.'
 
 })()

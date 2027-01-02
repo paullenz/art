@@ -1692,7 +1692,7 @@ library.ties.push(...[
   ],
   "group": 1,
   "type": "A shared panel",
-  "text": "Leonardo contributed to Verrocchio’s Baptism. Compare the turn of the angel’s head with the turn away from the landscape in Ginevra’s portrait.",
+  "text": "Leonardo contributed to Verrocchio’s Baptism. Compare the way the angel on the far left turns his head with the way Ginevra turns away from the landscape.",
   "pics": [
    "23_1",
    "22_7"
@@ -1783,7 +1783,7 @@ library.ties.push(...[
   ],
   "group": 2,
   "type": "Julius II",
-  "text": "Raphael painted the living pope looking down. Michelangelo worked for decades on the project that would commemorate his death. Which figure seems the more difficult to approach?",
+  "text": "Raphael painted Julius II looking down. Michelangelo worked for decades on the pope’s tomb. There it’s Moses who turns his head. Which of the two men seems the more difficult to approach?",
   "pics": [
    "27_6",
    "28_3"

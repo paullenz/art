@@ -86,5 +86,5 @@ c.lines=[
  '^cranPortrait',
  ...c.lines
 ]
-library.ties.push({ids:['a65','a44'],type:'The authority of a printed likeness',text:'Compare the written text beneath Luther with Holbein’s inscription on Wedigh. Which parts of the likeness can be read without identifying the subject?',group:4,pics:['65_8','44_4']},{ids:['a65','a129'],type:'Court employment',text:'Compare Cranach’s connection to the Saxon electors with Van Orley at the Habsburg court. Which evidence establishes the designer’s role and which the producer’s?',group:4,pics:['65_4','129_3']})
+library.ties.push({ids:['a65','a44'],type:'The authority of a printed likeness',text:'Compare the lines beneath Luther with the gold lettering on either side of Wedigh’s head. Which parts of the likeness can be read without identifying the subject?',group:4,pics:['65_8','44_4']},{ids:['a65','a129'],type:'Court employment',text:'Cranach served the Saxon electors and Van Orley the Habsburg court. How far does a court appointment help us say who designed a work or who made it?',group:4,pics:['65_4','129_3']})
 })()

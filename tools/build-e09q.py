@@ -47,12 +47,12 @@ for(const key of Object.keys(profiles)){
 for(const [l,r,title,prompt] of [
 
  ['308_2','285_3','A change of fortune','Which figure could still walk away with a purse?'],
- ['309_2','287_3','What a collar costs','Which material would be harder for a second painter to copy?'],
+ ['309_2','287_3','What a collar costs','Which would you rather have to paint, the thick fur collar or the little folds in the ruff?'],
  ['310_1','302_1','Two processions','How much of the road remains visible between the legs?'],
- ['312_2','305_1','Drawing the sky','How does a star help to identify a subject?'],
- ['308_1','309_1','Two brothers','Locate the first unmistakable piece of bone.'],
+ ['312_2','305_1','Drawing the sky','The stars help us name Urania. What are they doing in Holanda’s picture of the second day of Creation?'],
+ ['308_1','309_1','Two brothers','Where do you first notice bone in each print?'],
  ['310_2','309_2','Hands in a portrait','Which sitter has more room to move his elbows?'],
- ['311_2','312_1','Under the press','Which parts of this story need type to make them legible?']
+ ['311_2','312_1','Under the press','How much of the story of Iphis could a printer tell with the woodblock alone?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()
 '''

@@ -47,16 +47,16 @@ for(const key of Object.keys(profiles)){
 for(const [l,r,title,prompt] of [
 
  ['265_4','266_1','Moving the body','Which pair of hands is still available to comfort someone?'],
- ['266_4','267_1','Buonafede and two painters','Find the prior and look at the saints he objected to.'],
+ ['266_4','267_1','Buonafede and two painters','The Uffizi identifies the prior among the monks at Emmaus. In Rosso’s altarpiece we can see the faces said to have upset him.'],
  ['266_3','268_1','Unexpected company','Who has caught sight of the spectator?'],
- ['269_1','270_1','Curved surfaces','Which curve belongs to the support?'],
+ ['269_1','270_1','Curved surfaces','Which curves are painted and which belong to the surface underneath?'],
  ['267_4','274_3','Made for Fontainebleau','What happens to a frame when an animal outgrows it?'],
- ['271_3','269_1','Trouble overhead','What is travelling downwards?'],
- ['272_3','276_5','A distant city','How far can a person actually walk?'],
- ['273_2','266_4','Two suppers at Emmaus','Who else could have seen the recognition?'],
+ ['271_3','269_1','Trouble overhead','Looking up, what can you see coming down towards you?'],
+ ['272_3','276_5','A distant city','How far could you walk down each of these streets?'],
+ ['273_2','266_4','Two suppers at Emmaus','Who else could see the moment when the two diners recognised Christ?'],
  ['274_1','275_1','Neighbours in the loggia','Which heads can we see at the same time?'],
- ['271_6','275_4','Horses for collectors','How do you recognise a particular horse?'],
- ['274_3','263_2','A bronze at Anet','Which part of the sculpture would have been legible above a gate?']
+ ['271_6','275_4','Horses for collectors','Could you recognise a horse by the way it stands or moves?'],
+ ['274_3','263_2','A bronze at Anet','Imagine the bronze over a gateway at Anet. How much could you make out from the ground?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()
 '''

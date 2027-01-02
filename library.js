@@ -957,7 +957,7 @@ const library={
     "a2"
    ],
    "type": "Training debated",
-   "text": "Later accounts name Cimabue as Giotto’s master. Dante confirms their relative fame while the apprenticeship itself remains undocumented.",
+   "text": "Later accounts name Cimabue as Giotto’s master. Dante tells us how Giotto’s fame overtook Cimabue’s. The apprenticeship itself remains undocumented.",
    "pics": [
     "0_1",
     "2_10"
@@ -1176,7 +1176,7 @@ const library={
     "a15"
    ],
    "type": "Workshop",
-   "text": "Paolo di Dono, later known as Uccello, worked as a boy in the shop producing Ghiberti’s first bronze doors. Follow a crowd from metal into paint.",
+   "text": "Paolo di Dono, later known as Uccello, worked as a boy in the shop producing Ghiberti’s first bronze doors. Compare the three men in bronze with the crowd in paint.",
    "pics": [
     "8_7",
     "15_4"
@@ -1199,7 +1199,7 @@ const library={
     "a11"
    ],
    "type": "Shared circle",
-   "text": "Michelozzo partnered Donatello on sculpture and rebuilt San Marco for Cosimo de’ Medici, where Angelico directed the painting. These were separate commissions.",
+   "text": "Michelozzo partnered Donatello on sculpture. For Cosimo de’ Medici he rebuilt San Marco, where Angelico directed the painting. These were separate commissions.",
    "pics": null,
    "group": 1
   },
@@ -1209,7 +1209,7 @@ const library={
     "a16"
    ],
    "type": "Influence",
-   "text": "Donatello’s decade in Padua put his work at the Santo within reach of the young Mantegna. Look at the sharply described edges of bodies and drapery.",
+   "text": "Donatello’s decade in Padua put his work at the Santo within reach of the young Mantegna. Compare the sharp edges of bodies and drapery in Mantegna’s Saint Sebastian and a different sculpture, Donatello’s Florentine David.",
    "pics": [
     "9_8",
     "16_1"
@@ -1222,7 +1222,7 @@ const library={
     "a10"
    ],
    "type": "Documented contact",
-   "text": "Donatello was present at a payment to Masaccio in Pisa in 1426. Donatello and Michelozzo had established a base there while working on the Brancacci tomb for Naples. The record places the men together without establishing joint authorship.",
+   "text": "Donatello was present at a payment to Masaccio in Pisa in 1426. Donatello and Michelozzo had established a base there while working on the Brancacci tomb for Naples. The payment record places Donatello and Masaccio together without establishing joint authorship.",
    "pics": [
     "9_8",
     "10_7"
@@ -1271,7 +1271,7 @@ const library={
     "a15"
    ],
    "type": "Parallel experiments",
-   "text": "The tomb-like space of the Trinity and Uccello’s painted equestrian monument both address viewers standing on a church floor. Their solutions to the spectator’s height differ.",
+   "text": "The tomb-like space of the Trinity and Uccello’s painted equestrian monument both address viewers standing on a church floor. How much of each scene do we see from below?",
    "pics": [
     "10_7",
     "15_1"
@@ -1284,7 +1284,7 @@ const library={
     "a14"
    ],
    "type": "Parallel commissions",
-   "text": "Both inherited projects begun by other painters. Angelico worked on a Deposition begun by Lorenzo Monaco. Piero took over the Bacci chapel after Bicci di Lorenzo’s death.",
+   "text": "Both inherited unfinished projects. Angelico worked on a Deposition begun by Lorenzo Monaco. Piero took over the Bacci chapel after Bicci di Lorenzo’s death.",
    "pics": null,
    "group": 4
   },
@@ -1317,7 +1317,7 @@ const library={
     "a19"
    ],
    "type": "Training debated",
-   "text": "Memling knew Rogier’s designs intimately. Employment in his workshop is often proposed but cannot be demonstrated from surviving records.",
+   "text": "Memling knew Rogier’s designs intimately. Employment in Rogier’s workshop is often proposed but cannot be demonstrated from surviving records.",
    "pics": [
     "13_4",
     "19_1"
@@ -1353,7 +1353,7 @@ const library={
     "a20"
    ],
    "type": "Shared circle",
-   "text": "Joos van Wassenhove stood surety for Hugo in Ghent. He is usually identified with Justus of Ghent, employed at the court of Piero’s patron Federico da Montefeltro.",
+   "text": "Joos van Wassenhove stood surety for Hugo in Ghent. Joos is usually identified with Justus of Ghent, employed at the court of Piero’s patron Federico da Montefeltro.",
    "pics": null,
    "group": 1
   },
@@ -1399,7 +1399,7 @@ const library={
     "a22"
    ],
    "type": "Shared successor",
-   "text": "The monks of San Donato a Scopeto turned to Botticelli’s former associate Filippino Lippi after Leonardo left his Adoration unfinished. Compare two Florentine ways of constructing a crowd.",
+   "text": "The monks of San Donato a Scopeto turned to Botticelli’s former associate Filippino Lippi after Leonardo left his Adoration unfinished. Compare Leonardo’s crowd with the one Botticelli painted for a different commission.",
    "pics": [
     "17_5",
     "22_4"
@@ -1432,7 +1432,7 @@ const library={
     "a20"
    ],
    "type": "Shared patrons",
-   "text": "Tommaso Portinari and Maria Baroncelli appear as a couple in Memling’s devotional portraits and with their children on Hugo’s triptych. Find Tommaso again on the left wing.",
+   "text": "Memling painted a pair of devotional portraits of Tommaso Portinari and Maria Baroncelli. On Hugo’s triptych the couple appear with their children. Find Tommaso again on the left wing.",
    "pics": [
     "19_7",
     "20_4"
@@ -1471,7 +1471,7 @@ const library={
     "a11"
    ],
    "type": "Artistic comparison",
-   "text": "Pietro gave the birth of Mary a recognisable household. Angelico later used the architecture of a real convent to bring the Annunciation into the daily lives of his fellow friars. This is a comparison across generations.",
+   "text": "Pietro gave the birth of Mary a recognisable household. Generations later Angelico used the architecture of a real convent to bring the Annunciation into the daily lives of his fellow friars.",
    "pics": [
     "5_9",
     "11_1"

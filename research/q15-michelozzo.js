@@ -129,7 +129,7 @@ Consider a group of stones lying in the Piazza San Lorenzo. Ferretti found a rec
 Michelozzo went to Carrara in 1451 and 1452 to choose marble for the lantern and give instructions for the preparation of the blocks. In the summer of 1452 he was replaced as master by Antonio Manetti. Paid employment could end abruptly even at this level. A subsequent absence of several years on work abroad ended in difficulties serious enough for his son Niccolò to go to his assistance. Back in Florence he could count on the resources of his family. When he died on 7 October 1472 he was buried at San Marco.
 ^cat171_0
 Of the two great buildings associated with his name on the Via Larga, it was the house of the Medici that offered the more obvious model to families with ambitions for a palace of their own. The quieter invention at San Marco deserves as much attention. The trustees had wanted to make books available and the friars had to keep them safe. The chains did a good deal to keep a manuscript in one place. It took an architect of some imagination to make that place one in which a reader might want to spend the day.`.split('\n'),
- ['t10'],['Rooms at San Marco','The library columns marked off places where readers sat. Angelico gives Mary an entire bay. Compare the way a column can define a place to sit in a building and in a painting.','11_1'])
+ ['t10'],['Rooms at San Marco','The library columns marked off places where readers sat. In the Annunciation, Fra Angelico gives Mary an entire bay.','11_1'])
  for(const id of A[171].keys){
   Object.assign(W[id],{external:true,sourceType:'VIEW AT SOURCE',sourceNote:'Photograph at the museum. Reproduction permission has not been established.',attribution:id==='171_1'?'Michelozzo':'Generally attributed to Michelozzo'})
   delete W[id].path
@@ -138,7 +138,7 @@ Of the two great buildings associated with his name on the Via Larga, it was the
  A[171].reference=refs[0][1]
  library.ties.push(
   {ids:['a171','a9'],group:1,type:'The partners’ tax returns',text:'The joint business included three tombs at different stages of completion. The partners declared their receipts and explained why they owned a mule together.'},
-  {ids:['a171','a8'],group:1,type:'A debt for Saint Matthew',text:'Michelozzo worked on the bronze with Ghiberti. Payment for this work still figured in his tax declaration five years later.'},
+  {ids:['a171','a8'],group:1,type:'A debt for Saint Matthew',text:'Michelozzo worked with Ghiberti on the bronze Saint Matthew. When Michelozzo filed his tax return five years later, he was still owed money for the work.'},
   {ids:['a171','a7'],group:4,type:'Where the arcade turns',text:'Compare the last column before a change of direction with one in the middle of an uninterrupted run of arches.',pics:['171_2','7_6']}
  )
 })()

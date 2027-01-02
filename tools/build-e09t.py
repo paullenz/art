@@ -46,9 +46,9 @@ for(const key of Object.keys(profiles)){
 }
 for(const [l,r,title,prompt] of [
 
- ['331_2','334_1','Collective commissions','Read the tiny figures on the cope beside the full assembly at Vic.'],
+ ['331_2','334_1','Collective commissions','The edges of Augustine’s cope are crowded with tiny figures. How do they compare with the gathering at Vic?'],
  ['332_1','337_2','The options open to a princess','Which princess has the better escape route?'],
- ['333_2','334_2','An expensive surface','Follow the pattern behind the deacon and across a king’s back.'],
+ ['333_2','334_2','An expensive surface','What happens to a pattern like the one behind the deacon when it has to fit a king’s back?'],
  ['335_1','336_1','Making the patrons small','Would there be room for a standing donor?'],
  ['337_1','338_2','A sprig in the hand','At what point does the stem stop looking botanical?'],
  ['341_1','342_1','Things to read','Who can see the words on the paper?']

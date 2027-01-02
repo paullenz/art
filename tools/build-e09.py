@@ -51,7 +51,7 @@ for(const key of Object.keys(profiles)){
  }
 }
 library.ties.push({ids:['a212','a213'],type:'A space for the cook',text:'What would have to move before Aertsen’s cook could put down her spit in Beuckelaer’s kitchen?',group:4,pics:['212_4','213_2']})
-library.ties.push({ids:['a215','a216'],type:'Following an engraver',text:'Find the credits in two engravings after Bruegel issued on either side of the death of Cock.',group:4,pics:['215_1','216_2']})
+library.ties.push({ids:['a215','a216'],type:'Following an engraver',text:'Find the credits on these two engravings after Bruegel. Spring bears the date 1570, the year Hieronymus Cock died. The Battle about Money is dated after 1570.',group:4,pics:['215_1','216_2']})
 })()
 '''
 dest='records/e09-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'

@@ -47,7 +47,7 @@ for(const key of Object.keys(profiles)){
  }
 }
 library.ties.push({ids:['a223','a228'],type:'A seat for the child',text:'Follow the folds underneath the child. How does each painter keep him from sliding off?',group:4,pics:['223_1','228_1']})
-library.ties.push({ids:['a224','a225'],type:'The shape of a greeting',text:'Compare the distance between two heads at the beginning and end of Mary’s story.',group:4,pics:['224_3','225_2']})
+library.ties.push({ids:['a224','a225'],type:'The shape of a greeting',text:'How far is Mary’s head from Gabriel’s at the Annunciation, and from Christ’s at the Coronation?',group:4,pics:['224_3','225_2']})
 })()
 '''
 dest='records/e09c-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'

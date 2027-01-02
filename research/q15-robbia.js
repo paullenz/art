@@ -249,7 +249,7 @@ In a tax declaration of 1470 Andrea reported that his uncle claimed a considerab
 The conditional in Andrea’s declaration matters. We have neither a settlement of the debt nor a reliable measure of affection between the two men. What Luca offers us is an unusually explicit account of what he thought the transmission of a craft was worth. He died in February 1482. The liberty to do something quite different with a model of a mother and child was one part of the inheritance that his pupil had long since exercised.
 ~172_1/173_1
 ^cat172_0`.split('\n'),
- ['t9','t10'],['The door as a frame','Follow the contours of a quatrefoil and a square. How much of the setting does each sculptor have to build inside it?','8_7','172_3'])
+ ['t9','t10'],['The door as a frame','Follow the quatrefoil around Ghiberti’s Flagellation and a square on the sacristy door. How much of the setting has to fit inside each frame?','8_7','172_3'])
  registerArtist(173,'Andrea della Robbia','1435–1525','Florence','Italy','Andrea_della_Robbia',
  [['1445','Carries a loan from Luca to Maso di Bartolomeo.'],['1455','Receives an order for a Madonna from Bartolomeo Serragli.'],['1465','Marries Giovanna Paoli.'],['1481','Recorded at La Verna.'],['1487','Ten infants for the Innocenti.'],['1498','Sanctioned for support of Savonarola.'],['1522–24','Plans, revises and revokes a division of the family property.'],['1525','Dies in Florence.']],
  [

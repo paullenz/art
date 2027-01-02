@@ -40,7 +40,7 @@
  pair("a11",13,"^sanMarcoStairs","11_1/10_7","Look through the arches here and in Masaccio’s Trinity. Masaccio draws the eye to a cross on the centre line of a vault. Angelico puts a column almost exactly where a visitor seeking that central figure would look. The action has to be assembled across two openings.",["r7Trinity"])
  pair("a15",33,"London, Florence and Paris now have one panel ea","15_4/15_6","In London a fallen man lies among broken shafts on a conspicuously open stretch of ground. In Paris the horses press almost to the bottom edge. To see how the troops are deploying you have to look above their heads, where the lances fan out.",["r6Gordon","edSan"])
  revise("a0","a1",{"type":"Commission and attribution","text":"A turned throne and ranks of angels connect these pictures visually. The Florentine commission for the Rucellai Madonna names a Sienese painter."})
- revise("a3","a4",{"type":"Cathedral programme","text":"Simone Martini and Lippo Memmi’s Annunciation of 1333 and Ambrogio Lorenzetti’s Presentation of 1342 belonged to the Marian altarpieces in Siena Cathedral."})
+ revise("a3","a4",{"type":"Cathedral programme","text":"Siena Cathedral’s Marian altarpieces included the Annunciation that Simone Martini and Lippo Memmi painted in 1333 and Ambrogio Lorenzetti’s Presentation of 1342."})
  revise("a7","a8",{"type":"Rivals and colleagues","text":"The Bargello preserves their rival trials for the Baptistery doors. The two men later held office together on the cathedral dome.","pics":["7_4","8_8"]})
  revise("a10","a11",{"type":"Painted openings","text":"Look at the space a visitor might imagine entering in Masaccio’s Trinity and Angelico’s Annunciation."})
  revise("a10","a14",{"type":"A vertical axis","text":"The dove of the Holy Spirit offers a precise way to compare the central axes of the Trinity and the Baptism."})
@@ -122,11 +122,11 @@
  revise("a0","a5",{"type":"The weight of the cross","text":"What supports the body in the Santa Croce Crucifix and in the Deposition in the lower church at Assisi?"})
  revise("a1","a3",{"type":"Two audiences for Mary","text":"Start at the outer edge of the gathering in the Rucellai Madonna and the civic Maestà. How far is it from the nearest figure to the throne?"})
  revise("a1","a4",{"type":"The foot of the throne","text":"Compare the Rucellai Madonna with Ambrogio’s Maestà in Massa Marittima. Neither picture is Duccio’s high altarpiece for Siena Cathedral."})
- revise("a1","a5",{"type":"Two births","text":"How does the painter open the front of a building while keeping the room inside it legible?"})
+ revise("a1","a5",{"type":"Two births","text":"How does each painter open the front of a building and still let us see how far the room goes back?"})
  revise("a2","a3",{"type":"The king as employer and subject","text":"Robert of Anjou appears in two different kinds of evidence, a record of employment and a painted argument about succession."})
  revise("a2","a5",{"type":"Lowering and mourning","text":"Follow the hands nearest Christ’s head in Giotto’s Lamentation and Pietro’s Deposition. How much of the body still needs supporting?"})
- revise("a3","a5",{"type":"Siena Cathedral altars","text":"Compare the separation of the flanking saints from the Annunciation with the view across three adjoining fields in Pietro’s interior."})
- revise("a4","a5",{"type":"Family","text":"Ambrogio and Pietro Lorenzetti were brothers. Kinship alone cannot tell us which employees or premises they shared."})
+ revise("a3","a5",{"type":"Siena Cathedral altars","text":"In the Annunciation the flanking saints stand apart from the central scene. In Pietro’s interior we can see across all three panels."})
+ revise("a4","a5",{"type":"Family","text":"Ambrogio and Pietro Lorenzetti were brothers. Kinship alone cannot tell us whether they shared employees or premises."})
  Object.assign(library.sources,{
   "edDuomoDon": [
     "Florence Cathedral · Donatello on Ghiberti’s North Door",
@@ -171,7 +171,7 @@
  revise("a7","a9",{"type":"One room, two commissions","text":"Brunelleschi designed the Old Sacristy at San Lorenzo. Donatello worked on its bronze doors and coloured stuccoes."})
  revise("a8","a9",{"type":"The Baptistery workshop","text":"Donatello worked on Ghiberti’s first set of bronze doors for the Florentine Baptistery."})
  revise("a7","a11",{"type":"Arches in use","text":"Compare Brunelleschi’s Foundling Hospital arcade with the painted arches of Angelico’s San Marco Annunciation. Similar forms alone cannot establish a shared patron."})
- revise("a12","a21",{"type":"Two court records","text":"Philip the Good’s employment of Jan and Philip the Handsome’s order from Bosch belong to different generations of Burgundian patronage."})
+ revise("a12","a21",{"type":"Two court records","text":"Philip the Good employed Jan. Philip the Handsome ordered a painting from Bosch. The two court records belong to different generations of Burgundian patronage."})
  revise("a83","a51",{"type":"Courtly crowds","text":"Locate the duke at his New Year feast and the first king arriving before the child. What makes a high-ranking person recognisable among so many richly dressed companions?","pics":["83_2","51_1"]})
  Object.assign(library.sources,{
   "edAnna": [
@@ -215,9 +215,9 @@
   ]
 })
 
- revise("a17","a20",{"type":"Ghirlandaio between two commissions","text":"Ghirlandaio connects a Florentine colleague with a painter whose work travelled from Bruges. How do the grounds for the two connections differ?"})
+ revise("a17","a20",{"type":"Ghirlandaio between two commissions","text":"Ghirlandaio connects his Florentine colleague Botticelli with Hugo van der Goes, whose work travelled from Bruges. How do the grounds for the two connections differ?"})
  revise("a24","a25",{"type":"A contract in Rome","text":"Ghirlandaio and Perugino shared a contract for the Sistine walls. Compare the bystanders in the square with the visitors approaching a bed in Ghirlandaio’s Florentine Birth of the Virgin."})
- revise("a17","a24",{"type":"A Roman commission","text":"Botticelli and Perugino contracted for the Sistine wall paintings in 1481. Compare the intervals between heads in a grove and in a public square."})
+ revise("a17","a24",{"type":"A Roman commission","text":"Botticelli and Perugino contracted for the Sistine wall paintings in 1481. Compare the intervals between heads in Perugino’s painted square with those in the grove of Botticelli’s Primavera."})
  Object.assign(library.sources,{
   "ecLeo": [
     "Louvre · Isabella d’Este, portrait drawing",
@@ -271,9 +271,9 @@
     "https://www.nationalgallery.org.uk/paintings/titian-portrait-of-gerolamo-barbarigo"
   ]
 })
- revise("a18","a29",{"type":"A tradition about training","text":"The porphyry sarcophagus below the throne at Castelfranco adds height to the separation between the Virgin and the two saints. Does a familiar arrangement of figures tell us who trained its painter?"})
+ revise("a18","a29",{"type":"A tradition about training","text":"At Castelfranco a porphyry sarcophagus under the throne raises the Virgin still higher above the two saints. Does a familiar arrangement of figures tell us who trained its painter?"})
  revise("a29","a31",{"type":"An early collector’s testimony","text":"A Venetian visitor credited more than one artist with The Three Philosophers. How far can we follow his account when looking at the surface?"})
- revise("a30","a33",{"type":"A very short apprenticeship?","text":"Compare Titian’s Assumption with Tintoretto’s Miracle of the Slave. Could the younger painter have studied the public example without working as an apprentice?"})
+ revise("a30","a33",{"type":"A very short apprenticeship?","text":"Compare Titian’s Assumption with Tintoretto’s Miracle of the Slave. Could the younger painter have studied the Assumption in public without serving an apprenticeship in Titian’s shop?"})
  revise("a31","a33",{"type":"A crowd witnesses a miracle","text":"Follow Christ’s pointing hand in Sebastiano’s Raising of Lazarus and the gestures of the onlookers in Tintoretto’s Miracle of the Slave. Who understands the event first?"})
  Object.assign(library.sources,{
   "edMet435580": [
@@ -318,11 +318,11 @@
   ]
 })
  revise("a129","a127",{"type":"Between paper and loom","text":"What survives of a design when the column changes position and the king still has to kneel? Compare the two Met records before assigning a hand to either object."})
- revise("a66","a43",{"type":"One altarpiece, different responsibilities","text":"Jakob Heller’s Frankfurt altarpiece brought work by both artists into one ensemble. A shared destination does not demonstrate an apprenticeship or a shared workshop."})
+ revise("a66","a43",{"type":"One altarpiece, different responsibilities","text":"Jakob Heller’s Frankfurt altarpiece brought work by both artists into one ensemble. A shared destination does not demonstrate an apprenticeship or a shared workshop. Dürer’s engraving here was a separate undertaking."})
  revise("a66","a65",{"type":"A saint in armour","text":"Compare the space allotted to Saint Maurice in Grünewald’s panel and in the painting the Met gives to Cranach and his workshop."})
  revise("a66","a21",{"type":"Finding a creature","text":"Look for the moment when a contour resolves into an animal. Compare the branches of The Owls’ Nest with the attack at Isenheim."})
  revise("a144","a140",{"type":"An abbot and an order","text":"Compare one abbot in the painted Visitation with the ranks of Dominicans on Holbein’s shutters. How do we know where each figure belongs?"})
- revise("a49","a136",{"type":"Making a second version","text":"In Bruges, what could be carried from one painting into another? Compare the outlines with those that a printer could repeat by inking a block again."})
+ revise("a49","a136",{"type":"Making a second version","text":"In Bruges, what could David carry from one painting of the Virgin and Child into another? Compare their outlines with those that a printer could repeat by inking a block again."})
  // Supplemental Met object metadata. Preserve the order of existing numbered references.
  for (const [chapter,keys] of Object.entries({
   "a142": [
@@ -354,11 +354,11 @@
     "https://www.persee.fr/doc/rvart_0035-1326_1990_num_88_1_347834"
   ]
 })
- revise("a153","a150",{"type":"Dressing two rulers","text":"Compare the space allowed to two rulers’ clothes. The miniature belongs here because of its attribution history. It cannot stand as a secure sample of Teerlinc’s handling."})
+ revise("a153","a150",{"type":"Dressing two rulers","text":"Compare the space allowed to two rulers’ clothes. The miniature was once attributed to Levina Teerlinc. We cannot safely judge her handling from it."})
  revise("a154","a153",{"type":"Books at work","text":"The royal librarian and the apothecary both sit near an open book. Which details invite a visitor to look over the sitter’s shoulder?"})
  revise("a153","a154",{"type":"Father and son in royal service","text":"Father and son both used the name Janet. Follow the hands in the portraits of the king and the apothecary. How far can a gesture identify the painter?"})
  revise("a155","a153",{"type":"How wide should a king be?","text":"Compare the gap between the curtains around Charles VII with the span of the sleeves of Francis I."})
- revise("a157","a156",{"type":"Reconstructing a viewpoint","text":"How far to one side could you move before losing the gesture? Compare a carved figure finished on three sides with a horse turning on a flat panel."})
+ revise("a157","a156",{"type":"Reconstructing a viewpoint","text":"How far to one side could you move before losing the gesture? Compare a carved figure finished on three sides with a horse turning on a flat canvas."})
  revise("a158","a155",{"type":"Who belongs to the picture?","text":"Compare a single head set apart on the frame at Melun with the faces that press together in the Saint Vincent Panels. Where does a viewer find a possible identity?"})
  revise("a165","a164",{"type":"A church screen and a palace","text":"Compare the shallow space available for figures on a church screen with the reliefs above the windows of a palace. Which gestures could still be read from across a courtyard?"})
  revise("a168","a167",{"type":"Two halls at Hardwick","text":"Compare the stag inside Hardwick Old Hall with the tiers of windows in the New Hall. Use the room descriptions to locate the forest scenes in the second house."})

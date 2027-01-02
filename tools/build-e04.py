@@ -42,7 +42,7 @@ W['177_3'].extra+=' Domenico Campagnola'
 A[180].keys.push('177_3')
 for(const k of A[179].keys)W[k].attribution='Diana Scultori after Giulio Romano'
 library.ties.push({ids:['a178','a180'],type:'The Assumption',text:'How much sky separates the apostles from the Virgin in a painted altarpiece and an engraving?',group:4,pics:['178_2','180_2']})
-library.ties.push({ids:['a178','a182'],type:'Completing a commission',text:'Bordone’s Presentation followed a storm scene left unfinished by Palma. Compare the fellowship’s ordered reception of the fisherman with the witnesses to another miracle in Palma’s Assumption.',group:4,pics:['178_2','182_1']})
+library.ties.push({ids:['a178','a182'],type:'Completing a commission',text:'Bordone’s Presentation followed a storm scene left unfinished by Palma. Compare the people watching the doge receive the fisherman with the witnesses to another miracle in Palma’s Assumption.',group:4,pics:['178_2','182_1']})
 })()
 '''
 dest='records/e04-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'

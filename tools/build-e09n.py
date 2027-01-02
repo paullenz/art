@@ -47,15 +47,15 @@ for(const key of Object.keys(profiles)){
 for(const [l,r,title,prompt] of [
 
  ['44_3','290_1','Edges of a cap','Where does the black of the cap touch the skin?'],
- ['291_2','294_2','Two uncertain hands','How does the painter make the last loop of lace disappear into shadow?'],
+ ['291_2','294_2','Two uncertain hands','Where can you still make out the last fold of each ruff?'],
  ['291_1','293_2','Equipment for service','What would each soldier need to change before travelling on foot?'],
  ['295_2','288_3','Witnesses to Sebastian','Who could intervene to save the saint?'],
  ['287_1','296_2','Royal furniture','How much weight is the sitter putting on the chair?'],
  ['297_2','291_1','The uses of armour','Which parts of the metal could act as a mirror?'],
  ['298_2','299_2','An ascent','What is holding Mary up?'],
- ['300_2','288_3','At close range','How far does the executioner have to stand from his victim?'],
+ ['300_2','288_3','At close range','How close to their victims do the executioners need to be?'],
  ['289_1','290_1','Colour behind a head','How easily can you distinguish the hair from the paint behind it?'],
- ['297_1','299_1','The high altar','Where in a tall altarpiece would a worshipper have the best view of the bread?']
+ ['297_1','299_1','The high altar','How high could you hang the Last Supper before the congregation lost sight of the bread?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()
 '''

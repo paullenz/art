@@ -65,10 +65,10 @@ for(const [l,r,title,prompt] of [
 
  ['355_3','354_3','Assembling a body','Try taking away a bunch of grapes and then a single muscle.'],
  ['356_2','353_1','Visitors after dark','Which route through the stable leads most directly to the child?'],
- ['357_2','340_1','A family in Bologna','Measure the space claimed by a single kneeling donor against a whole household.'],
+ ['357_2','340_1','A family in Bologna','How much room does one kneeling woman take up compared with a whole household?'],
  ['358_2','351_1','Supporting a man','Whose hand keeps the weight from shifting sideways?'],
- ['35_3','356_1','Listening to music','Identify a distracted ear in each company.'],
- ['35_4','357_1','A call across a room','Trace the obstacles in the way of an answer.']
+ ['35_3','356_1','Listening to music','Who’s listening to the music and whose attention has wandered?'],
+ ['35_4','357_1','A call across a room','What stands between Matthew and the man calling him? What lies between Mary and the angel?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()
 '''

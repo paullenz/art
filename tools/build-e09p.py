@@ -48,12 +48,12 @@ for(const [l,r,title,prompt] of [
 
  ['301_2','161_1','Guests at the manger','Who can see the child through the crowd?'],
  ['302_1','283_1','Entering Jerusalem','What kind of reception awaits each rider?'],
- ['303_2','162_1','The space between Gabriel and Mary','Which objects lie in the path of the messenger?'],
- ['304_2','296_2','A sword at court','How far does the hilt carry the elbow out from the waist?'],
+ ['303_2','162_1','The space between Gabriel and Mary','In the triptych Gabriel has a wing to himself and Mary has the other. What lies between them in each picture?'],
+ ['304_2','296_2','A sword at court','How far from his waist does Sebastião hold the hilt of his sword? Where does Philip’s hand come to rest?'],
  ['305_2','276_1','An extra arch','How much room does the designer allow the piers?'],
- ['306_2','262_1','A soldier in repose','Where does the sculptor let the body sink into the support?'],
+ ['306_2','262_1','A soldier in repose','How deeply has each man’s head sunk into his pillow?'],
  ['301_1','302_1','Two witnesses','What can the men with their backs to us see that we cannot?'],
- ['303_1','304_1','A step forward','How much of the ruler’s or bridegroom’s authority depends on his footing?'],
+ ['303_1','304_1','A step forward','Would the young king or the bridegroom look quite so important with his feet together?'],
  ['305_1','306_3','Looking upwards','Where does the light enter the design?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()

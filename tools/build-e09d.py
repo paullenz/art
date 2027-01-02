@@ -51,7 +51,7 @@ for(const key of Object.keys(profiles)){
 library.ties.push({ids:['a231','a239'],type:'Grief on a small scale',text:'How far can a figure project from the side of a tomb?',group:4,pics:['231_3','239_1']})
 library.ties.push({ids:['a232','a238'],type:'Carving a border',text:'Trace the edges of the story and find the people who live outside it.',group:4,pics:['232_4','238_1']})
 library.ties.push({ids:['a235','a238'],type:'Two altars at Tarragona',text:'Compare the space for a figure in the middle of each retable.',group:4,pics:['235_2','238_3']})
-library.ties.push({ids:['a237','a239'],type:'Poblet dispersed',text:'What does a solitary figure lose when a group breaks up?',group:4,pics:['237_1','239_1']})
+library.ties.push({ids:['a237','a239'],type:'Poblet dispersed',text:'Imagine the solitary mourner in a row like this one. What has he lost by standing alone?',group:4,pics:['237_1','239_1']})
 })()
 '''
 dest='records/e09d-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'

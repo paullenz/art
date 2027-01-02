@@ -91,7 +91,7 @@ registerArtist(169,'Mayken Verhulst','1518 or c. 1520–late 1590s (dates vary)'
  '^cat169_0',
  '^cat169_14'
  ],
- ['t16','t15'],['Documented family connection','The artists were related by marriage. Compare the arrangement of labour and movement without inferring an apprenticeship from the visual resemblance.','42_1','169_2'])
+ ['t16','t15'],['Documented family connection','Bruegel married Mayken Verhulst’s daughter. Compare the arrangement of people at work in his harvest and the caravan print Verhulst published. A resemblance alone cannot establish an apprenticeship.','42_1','169_2'])
 for(const id of A[169].keys){
  W[id].attribution=id==='169_3'?'Serlio · published by Mayken Verhulst':'After Pieter Coecke van Aelst · published by Mayken Verhulst'
 }

@@ -111,7 +111,7 @@ Vaz’s achievements emerge in a different light once he is treated as an artist
 ^cat170_0
 ^cat170_1`.split('\n'),
  ['t58','t28','t16'],
- ['A regional workshop in two churches','Vaz collaborated with Fernandes on the cathedral ensembles. The works paired here test how a saint remains recognisable when the format and commission change.','161_3','170_2'])
+ ['A regional workshop in two churches','The museum credits Vaz with work on the predellas for Fernandes’s cathedral pictures. How do you recognise Saint Peter when the format and the commission change?','161_3','170_2'])
  for(const id of A[170].keys){
   Object.assign(W[id],{external:true,sourceType:'VIEW AT SOURCE',sourceNote:note,attribution:'Gaspar Vaz · museum attribution'})
   delete W[id].path
@@ -119,8 +119,8 @@ Vaz’s achievements emerge in a different light once he is treated as an artist
  }
  A[170].reference=refs[0][1]
  library.ties.push(
-  {ids:['a170','a162'],group:1,type:'Service, training and the 1515 deed',text:'The property record identifies two painter witnesses; the witness clause in Viterbo’s edition places Vaz in Afonso’s service. The museum locates his training in Lisbon. Neither record sets out the curriculum of a formal apprenticeship.',pics:['170_1','162_1']},
-  {ids:['a170','a43'],group:4,type:'Prints used in Fontelo',text:'The Viseu museum relates Mary in the Fontelo picture to Melencolia I and proposes the Prodigal Son for the distant buildings. The particular engravings are linked in the study and the reviewed connection. No substitute image is used for either source print.',})
+  {ids:['a170','a162'],group:1,type:'Service, training and the 1515 deed',text:'The property deed names two painters as witnesses. In Viterbo’s edition it places Vaz in Afonso’s service. The museum locates Vaz’s training in Lisbon. Neither source sets out what Vaz learnt or the terms of any apprenticeship.',pics:['170_1','162_1']},
+  {ids:['a170','a43'],group:4,type:'Prints used in Fontelo',text:'The Viseu museum relates Mary in the Fontelo picture to Dürer’s Melencolia I and proposes his Prodigal Son for the distant buildings. Both engravings are linked here.',})
  // The original comparisons for these two links used unrelated views. Keep
  // their text and route identity, but correct the visual targets.
  const sacrifice=library.ties.find(t=>t.ids.join('/')==='a156/a7'&&t.type==='The moment of reprieve')
@@ -128,7 +128,7 @@ Vaz’s achievements emerge in a different light once he is treated as an artist
  const refectory=library.ties.find(t=>t.ids.join('/')==='a82/a74'&&t.type==='Refectory pictures')
  if(refectory){
   delete refectory.pics
-  refectory.text='Compare two Florentine religious communities through the linked refectory images. Gaddi’s selected chapel detail is not his refectory fresco; Nelli’s painting remains source-only.'
+  refectory.text='Both Florentine communities ate in sight of the Last Supper. The Santa Maria Novella link takes us to Nelli’s painting. For Gaddi’s, look at the far wall of the dining room at Santa Croce.'
  }
  // Preserve the original biographies and clarify the differing accounts at source.
  library.sources.q15vdeed=refs[16]

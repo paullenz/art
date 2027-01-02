@@ -50,11 +50,11 @@ for(const [l,r,title,prompt] of [
  ['243_2','242_1','A bed at Bethlehem','How far can the child see?'],
  ['244_2','248_3','A visit from the kings','Follow the hands of the oldest visitor.'],
  ['245_3','244_2','Presenting a gift','Who is still holding the vessel?'],
- ['246_2','249_2','A canopy for five','Trace a vertical from each head to the ground.'],
+ ['246_2','249_2','A canopy for five','Trace a line straight down from each of the larger heads to the ground.'],
  ['247_2','248_2','Public sculpture','Where would a visitor stand?'],
  ['249_4','250_3','A sheltering cloak','Who holds the edges up?'],
  ['251_1','252_1','Across the choir','Which way does the weight travel?'],
- ['250_1','252_1','In the air','What would you see from directly below?']
+ ['250_1','252_1','In the air','Imagine the Magdalene hanging from the vault again. What would you see from directly below in each case?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()
 '''

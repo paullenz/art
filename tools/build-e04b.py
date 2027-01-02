@@ -39,7 +39,7 @@ for(const key of ['187','183','184','185','186']){
   Object.assign(W[k],{displayYear:o.date,rights:o.rights,veneto:true,circulation:true,extra:[a.aliases,o.date,o.medium,o.museum,o.note].join(' ')})
  }
 }
-library.ties.push({ids:['a187','a181'],type:'A Venetian bridge',text:'How much space does a crossing occupy in the view of the whole city and in the account of a miracle?',group:4,pics:['187_3','181_1']})
+library.ties.push({ids:['a187','a181'],type:'A Venetian bridge',text:'How much space does a bridge occupy in the view of the whole city and in the account of a miracle?',group:4,pics:['187_3','181_1']})
 })()
 '''
 dest='records/e04b-'+hashlib.sha256(code.encode()).hexdigest()[:16]+'.js'

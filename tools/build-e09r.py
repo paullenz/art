@@ -46,9 +46,9 @@ for(const key of Object.keys(profiles)){
 }
 for(const [l,r,title,prompt] of [
 
- ['313_1','315_1','Seating arrangements','Which figure has the right to crown the other?'],
+ ['313_1','315_1','Seating arrangements','Where does Christ sit as a child? Where does he sit to crown his mother?'],
  ['314_1','0_4','Getting down from a cross','Where would a ladder fit?'],
- ['316_1','317_2','Two pictures of lust','Compare the manacle with the basket. Which image offers the reader a choice of responses?'],
+ ['316_1','317_2','Two pictures of lust','Lust has a manacle in her hand. The nun has a basket. Which picture leaves you more room to make up your own mind?'],
  ['317_1','318_1','Life in a border','Can a bird and a chair stand on the same line?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()

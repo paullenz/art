@@ -46,13 +46,13 @@ for(const key of Object.keys(profiles)){
 }
 for(const [l,r,title,prompt] of [
 
- ['319_1','320_1','The absent child','Which fingers are occupied?'],
- ['322_2','323_2','Holding the cross','Trace the upright from the hands to the ground.'],
- ['324_1','325_2','A journey with obstacles','Who gets to travel on horseback?'],
- ['325_1','326_1','Ducal purchases','Find the blue that separates two faces.'],
- ['326_1','327_1','Two painters at Champmol','Study the fall of the head towards the shoulder.'],
+ ['319_1','320_1','The absent child','What does Mary do with her hands when she has no child to hold?'],
+ ['322_2','323_2','Holding the cross','How far down can you follow the upright of the cross?'],
+ ['324_1','325_2','A journey with obstacles','Who gets to ride and who has to walk?'],
+ ['325_1','326_1','Ducal purchases','How close does the blue of Mary’s cloak come to her face in the Visitation and the Pietà?'],
+ ['326_1','327_1','Two painters at Champmol','Which shoulder does Christ’s head fall towards?'],
  ['328_2','329_1','Reading a pose','Which head could be set above an open book?'],
- ['329_2','330_1','Crowds and courts','Follow the highest line of heads.']
+ ['329_2','330_1','Crowds and courts','What sort of line do the heads at the back of each crowd make?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()
 '''

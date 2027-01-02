@@ -46,11 +46,11 @@ for(const key of Object.keys(profiles)){
 }
 for(const [l,r,title,prompt] of [
 
- ['349_1','352_1','Room for a body','Find the patch of sand that separates people from the nearest huge animal.'],
- ['343_1','353_1','Visitors bearing gifts','Track the journey of the kneeling king from the doorway to the child.'],
- ['345_2','343_2','Places for angels','Follow the wings out towards the fruit and the embroidery.'],
- ['346_1','348_1','The last lines','Read just the red marks. Which printer gives you more information?'],
- ['350_2','346_1','Locating a workshop','Choose the evidence you could use to put a place of work on a map.'],
+ ['349_1','352_1','Room for a body','How much room is there between the men and the nearest elephant? How close have the runners come to the whale?'],
+ ['343_1','353_1','Visitors bearing gifts','How close does the kneeling king come to the child? On the English embroidery, made long after Mabel’s time, he’s halfway up the back.'],
+ ['345_2','343_2','Places for angels','In the miniature the angels have a place among the fruit. Where is there room for wings on the later English embroidery?'],
+ ['346_1','348_1','The last lines','There are whole words in red on the Paris page. How much can you pick out from the little red strokes in the Augsburg printing?'],
+ ['350_2','346_1','Locating a workshop','Which workplace could you put on a map from the clues on the page?'],
  ['354_2','349_1','Falling through space','How close can a falling body get to the lettering?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})
 })()

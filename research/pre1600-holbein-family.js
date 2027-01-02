@@ -93,5 +93,5 @@ work(8,'The Island of Utopia',1518,'1518 · Basel edition of Thomas More’s Uto
 'Imagine that all we possessed of Hans the Younger ended in the same year. We should be trying to judge his career without the English portraits, without the Ambassadors and without much of his work for printers. There is no reason to invent a comparable future for Ambrosius. There is a very good reason to compare the brothers on the evidence available by 1519.',
 '^cat141_0'],
 ['Two generations of portraits','Set a boy painted in Basel beside the Augsburg drawing of the Holbein brothers. What turns separate studies into an apparent conversation?','140_1'])
-library.ties.push({ids:['a141','a44'],type:'Brothers in Basel',text:'Compare two young men painted a year apart. Which architectural details would you use to tell the brothers’ work apart?',group:4,pics:['141_3','44_2']})
+library.ties.push({ids:['a141','a44'],type:'Brothers in Basel',text:'Only a year separates these portraits of young men. Which architectural details would you use to tell the brothers’ work apart?',group:4,pics:['141_3','44_2']})
 })()

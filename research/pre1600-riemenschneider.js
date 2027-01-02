@@ -51,5 +51,5 @@ works,refs.concat(works.map(w=>[w[4]+' · '+w[0],w[9]])),
 '#A seat on the council',
 'Riemenschneider served on Würzburg’s council and held office as mayor in 1520–21. During the Peasants’ Revolt of 1525 the prince-bishop wanted to bring his troops into the city. The council resisted. Riemenschneider was imprisoned in the aftermath. Accounts of torture require more caution than the fact of his imprisonment. He died in 1531.',
 'About thirty years separate the carving of the Seated Bishop from the confrontation in Würzburg. That is a long way back to look for a political opinion in the troubled face of a seated bishop. How did a man who made his living supplying churches acquire enough standing in the city to help decide against its ecclesiastical ruler? Part of the answer lies in Anna’s house.',
-'^cat139_0'],['t58','t59'],['Reconstructing a shrine','Compare the turn of the seated bishop with the carved company at Isenheim. What evidence would place an isolated figure back in a group?','66_7'])
+'^cat139_0'],['t58','t59'],['Reconstructing a shrine','Compare the turn of the seated bishop with the company carved by Niclaus of Haguenau at Isenheim. What evidence would place an isolated figure back in a group?','66_7'])
 })()
