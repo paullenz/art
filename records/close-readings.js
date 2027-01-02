@@ -10,10 +10,10 @@
   ],
   "285_3": [
     "An arm in a green sleeve shoots out from behind the woman in a white headdress. The fingertips reach almost to the first storey of the building across the way. On the far side of the picture Christ raises his hand a little higher still.",
-    "Both gestures are wonderfully clear against the pale stone and sky. Lower down, a hand emerges between a red scarf and a beard, palm upwards, the fingers spread. The wrist is hidden. There are so many people leaning in from either side that for a moment the hand seems to belong to nobody."
+    "Both gestures are wonderfully clear against the pale stone and sky. Lower down, a hand emerges between a red scarf and a beard, the fingers spread. The wrist is hidden. There are so many people leaning in from either side that for a moment the hand seems to belong to nobody."
   ],
   "282_2": [
-    "Luke has stepped out of his shoes. One is still caught on the edge of the platform beneath his desk, the other lies flat on the patterned floor.",
+    "Luke has stepped out of his shoes. One is still caught on the edge of the platform beneath his desk and the other lies flat on the patterned floor.",
     "They’re the only things down here in much disorder. Under the desk a book leans neatly against one of the posts, its clasps fastened. A little further to the left, over the next strip of paving, a cloud carrying the Virgin has come to rest just short of the floor."
   ],
   "284_3": [
@@ -37,7 +37,7 @@
   ],
   "286_2": [
     "There’s a white feather on the floor between Luke’s chair and the little earthenware jug. It lies at an angle to the grain of the boards. The barbs have parted in several places.",
-    "Floris gives the wood almost as much attention. A line of dark nail heads crosses the boards just below the tip of the feather. A second row, nearer to us, disappears under the hem of the painter’s robe."
+    "Floris gives the wood almost as much attention. A line of dark nail heads crosses the boards level with the tip of the feather. A second row, nearer to us, disappears under the hem of the painter’s robe."
   ],
   "285_1": [
     "The two sides of a butterfly ought to match. Here the wing on our right is so much brighter that it’s worth checking. The long pale compartments come round the curve in much the same order on either side of the head. On the left the yellow has sunk almost to brown. It’s the difference between a wing turned to catch the light and one folded back into shade. The whole figure seems to be turning with it."
@@ -59,32 +59,32 @@
     "Between those rows the carvers have had to contrive a tall, narrow shelter for Mary. Its tip rises so far above her that it almost divides the retable in two. On either side, the little buildings crowd up against one another like houses in a street."
   ],
   "238_3": [
-    "The tips of the two outer spires catch the light from the tall windows behind them. The middle spire goes on up into the gloom of the vault, where a small cross stands clear of the stone.",
+    "The two outer spires reach just above the tops of the tall windows behind them. The middle spire goes on up into the gloom of the vault, where a small cross stands clear of the stone.",
     "The gold and colour reach only part of the way up the great expanse of bare wall. A closer photograph might give a much better account of the carving and very little idea of the height of the church."
   ],
   "201_1": [
-    "At the left edge of the photograph a musician with a lute has almost been cut in half. A second player sits a little further back, and a third figure with tall red wings holds a book open. All three have been fitted in on the far side of a column.",
-    "Gabriel has a room almost to himself. One wing rises against the wall and the other spreads into the darkness close to the white dove. It’s just possible to see a little of the landscape through the arches beyond the musicians."
+    "At the left edge of the photograph a musician with a lute has almost been cut in half. A second player sits a little further back, and a third figure with tall red wings holds a book open. All three have been fitted in on the far side of a column. It’s just possible to see a little of the landscape through the arches beyond them.",
+    "Gabriel has a room almost to himself. One wing rises against the wall and the other spreads into the darkness close to the white dove."
   ],
   "51_2": [
     "It takes a while for the blue of Mary’s skirts to subside. One fold comes down over a knee, opens out and turns a corner just above the grass. A little further along the hem has turned right over, showing a deep pink lining.",
-    "At either side of the seat a tiny musician has found a ledge scarcely wider than a windowsill. Behind them the dark leaves of a hedge make the fine edges of their wings easier to see. A garden has sprung up in the narrow interval between the blue and the gold."
+    "At either side of the seat a tiny musician has found a ledge scarcely wider than a windowsill. Behind them is a dark hedge. A garden has sprung up in the narrow interval between the blue and the gold."
   ],
   "52_1": [
     "The angel at the top has a difficult corner to manage. There’s room for a head, two hands and a little of each wing under the curved top of the panel. A red cloth hangs down into the picture from those hands. Two more angels, one on either side, have taken hold of it.",
     "The arrangement makes an excellent canopy. Without the three attendants it might be hard to tell where the patterned hanging stops and Saint Anne’s red cloak begins."
   ],
   "53_1": [
-    "John the Baptist has an unusually articulate elbow. His arm comes clear of the dark skin he’s wearing, bends sharply against a strip of red and takes us across the nearest column to the open palm of his hand. It’s a courteous introduction to the woman and child sitting at the top of the steps.",
+    "John the Baptist has an unusually articulate elbow. His bare arm bends sharply against the dark pelt, just below the strip of red, and takes us across the nearest column to the open palm of his hand. It’s a courteous introduction to the woman and child sitting at the top of the steps.",
     "His face, meanwhile, is turned towards us. Everybody else seems to have settled into the company of saints. John has business on our side of the frame."
   ],
   "56_1": [
     "In each of the top corners there’s a head in profile. The two face inwards, across a narrow border full of creatures doing their best to keep clear of the curling stems. Just below, a row of small bodies stretches and twists inside round frames.",
-    "Mary’s brown hair covers a generous stretch of the pattern. A little figure still has room to swing an arm quite close to her forehead. She’s attending to a far more delicate movement, the pressure of a small hand against the tips of her fingers."
+    "Mary’s brown hair covers a generous stretch of the pattern. A little figure still has room to swing an arm quite close to her forehead. Mary’s attention is on a much smaller movement, the brush of the baby’s hand against her fingertips."
   ],
   "62_1": [
-    "A length of red and gold fabric hangs over the stone in front of Mehmed. Its top edge is remarkably straight. The curved pattern continues down to the very edge of the painting and gives every appearance of carrying on below it.",
-    "That makes a curious double arrangement. The sultan has withdrawn into the darkness on the far side of a parapet. The richly patterned fabric seems to have been hung out on our side for inspection."
+    "A length of red and gold fabric hangs over the stone in front of Mehmet. Its top edge is remarkably straight. The curved pattern continues down to the foot of the painting and gives every appearance of carrying on below it.",
+    "The sultan has withdrawn into the darkness on the far side of the parapet. The richly patterned fabric seems to have been hung out on our side for inspection."
   ],
   "64_2": [
     "The head in the top corner gives us a second chance to see how the helmet works. A little round fastening catches the light and a line of studs runs away from it towards the cheek. Under that rigid edge the young man’s mouth is slightly open.",
@@ -126,7 +126,7 @@
     "The folds of Mary’s clothes make a long slope across the relief. The infant appears twice, high up in the manger and down below at his bath."
   ],
   "79_2": [
-    "A column, an arch and a projecting ledge intervene before you reach the first fold of a carved garment. Imagine a speaker up there. Which would catch your eye first, a moving hand or an outline cut in stone?"
+    "A column, an arch and a projecting ledge intervene before you reach the first fold of a garment in the carved panels. Imagine a speaker up there. Which would catch your eye first, a moving hand or an outline cut in stone?"
   ],
   "83_1": [
     "Paul, Jean and Herman came from Nijmegen. If two patches of blue on this page match exactly, how much does that tell us about who painted them? The brothers could have shared a supply of colour. Their patron might simply have liked it."
@@ -147,7 +147,7 @@
     "Christ is blindfolded, his hands bound. Each man crowding round him seems to be moving in a different direction. Christ himself can scarcely move."
   ],
   "138_2": [
-    "Follow the weapon up from the dragon’s mouth, past George’s helmet and its extraordinary spray of feathers. High above the fight, a whole town stands on a rock."
+    "Follow the weapon up from the dragon’s mouth to George’s hand. The extraordinary spray of feathers on his helmet takes us on up to a whole town perched on a rock."
   ],
   "141_2": [
     "The boy has turned just far enough for us to see the curve of his further cheek beyond his nose."

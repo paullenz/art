@@ -956,7 +956,7 @@ const Explore=(()=>{
         break
       case 'a327':
         replace("A prison with a serving",'327_1',closeup('327_1',[1,9,39,89],"The prison at the left"))
-        replace("Where the axe will fall",'327_2',closeup('327_2',[2,31,86,68],"The tilted head of Saint Denis"))
+        replace("Where the axe will fall",'327_2',closeup('327_2',[2,31,86,68],"The tilted head of a condemned man"))
         break
       case 'a330':
         replace("The king’s tailor has be",'330_1',closeup('330_1',[55,21,44,70],"The badges on the angels’ robes"))
