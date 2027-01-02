@@ -117,7 +117,7 @@ function home(){
    events()
  }else{
    $('.bar').remove()
-   $('.hero').insertAdjacentHTML('afterend','<a href="pilot/italy.html" style="display:block;padding:1.1rem 5%;text-align:center;background:#f3ecdf;color:#653420;font:1.15rem/1.45 Georgia,serif;text-decoration:underline;text-underline-offset:4px">Italy, 1600–1650 · Six painters in Rome →</a>')
+   $('.hero').insertAdjacentHTML('afterend','<a href="pilot/italy.html" style="display:block;padding:1.1rem 5%;text-align:center;background:#f3ecdf;color:#653420;font:1.15rem/1.45 Georgia,serif;text-decoration:underline;text-underline-offset:4px">Italy, 1600–1650 · Twelve painters in Italy →</a>')
    $('.events').remove()
  }
 }
