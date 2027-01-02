@@ -208,7 +208,7 @@ const history=topic('Print, trade and religious change, 1450–1600',1517,'Histo
  'In Nuremberg Dürer learnt goldsmithing and painting, met humanist scholars and got to know the book trade and its demanding customers. In Bruegel’s Antwerp publishers could draw on a busy port’s connections to find buyers abroad. How much control did Dürer and Bruegel each have over the design, the making of the block or plate and the sale of the finished print?',
  '^p1600DMet',
  '^p1600NEtch',
- 'Who gets the credit in the lettering below Big Fish Eat Little Fish, and whose drawing survives? An established name might help a publisher sell a sheet. The lettering survives. We’re left to guess how many extra copies it sold.',
+ 'Who gets the credit in the lettering below Big Fish Eat Little Fish, and whose drawing survives? A famous name might help a publisher. Whether it sold a single extra copy of this fish is anybody’s guess.',
  '^p1600BFish',
  '#Pictures in a religious argument',
  'The challenge Martin Luther and his followers posed to Roman Catholic authority took different forms as Protestant communities developed. People argued over pictures and used pictures to make their arguments public. There was no universal Protestant policy towards painting and sculpture. Practices varied across places and periods, while Catholic reformers also questioned how sacred subjects should be represented. The political situation of a city and the institutions responsible for particular buildings could determine whether a sculpture remained, was moved or was destroyed.',
