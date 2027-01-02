@@ -610,7 +610,7 @@ Object.assign(pairReadings,{
  "guide/grief"],
  "213_2/42_7":["Getting through to the kitchen",
  "A great cut of meat has been laid across the vegetables. There’s a cauliflower beside it, grapes spilling out of a basket and a bird hanging down from above. Before you could do any cooking in Joachim Beuckelaer’s kitchen you’d have to find somewhere to put the chopping board.",
- "A meal is already being served in the next room. Through the little opening on the right we can just make out Christ at supper with the disciples at Emmaus. They recognise him when he breaks bread. Even when we know where to look, the gleam of a cabbage leaf can be quite a distraction.",
+ "Through the little opening on the right we can just make out Christ standing between two disciples. At Emmaus they will recognise him when he breaks bread. Even when we know where to look, the gleam of a cabbage leaf can be quite a distraction.",
  "In the engraving after Bruegel there’s scarcely room to move between the hearth and the table. A child lifts a pot so high that its head all but disappears inside. Several adults have got their hands into the same dish. At the doorway a remarkably well-fed visitor seems anxious to get away.",
  "Coming from Beuckelaer’s picture, you catch a cruel joke in The Thin Kitchen. The one thing in plentiful supply is room on the shelves.",
  "guide/food"],
