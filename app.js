@@ -1285,16 +1285,16 @@ function venetoRoom(){
  <p>${link('circulation','Five more lives · From the Murano furnace to the court at Mechelen →')}</p><p>In Venice a painter could spend years competing for a wall in a room his teacher had already decorated. An engraver might inherit a copperplate with half the picture already on it. Start with a pair of artists or go straight to the pictures.</p>
  ${row('A bridge too narrow and a stair too wide',[181,182],'Mansueti and Bordone both worked for the Scuola Grande di San Marco. Here another Venetian fellowship has brought its procession to a standstill. Compare the space a crowd leaves for a relic with the space it leaves for a fisherman.','181_1','182_1')}
  ${row('A family of engravers',[177,180],'The Campagnolas share a print of musicians. Look for the boundary between their hands, then find out what happens when Domenico has to make light fall between trees in woodcut.','177_3','180_1')}
- ${row('Who has a name?',[178,179],'We have several signatures for an engraver who travelled from Mantua to Rome and a great many guesses about a woman holding flowers. Compare the work done by hands in the two pictures.','178_1','179_2')}
+ ${row('Who has a name?',[178,179],'We have several signatures for an engraver who travelled from Mantua to Rome and a great many guesses about a woman holding flowers.','178_1','179_2')}
  <div class="row">${link('t25','Venetian colour')}${link('t26','Patronage')}${link('t16','The printed image')}${link('gallery','Gallery')}</div></section>`
 }
 
 function circulationRoom(){
  main.innerHTML=`<section><small>Murano · Venice · Bergamo · Mechelen</small><h1>Glass, music and a city on paper</h1>
  <p>A furnace small enough for a single invention. A print large enough to cover a wall. Between them, three books whose owners have stopped reading.</p>
- <h2>Two women called Marietta</h2><p>One is named as an inventor in a Venetian order. The other painted portraits in the orbit of Tintoretto. The goblets are anonymous comparisons and the Florentine self-portrait is an attribution.</p>
+ <h2>Two women called Marietta</h2><p>One is named as an inventor in a Venetian order. The other painted portraits in the orbit of Tintoretto. We don’t know who made the two goblets shown for comparison. The self-portrait in Florence is attributed to Marietta Robusti.</p>
  ${grid([A[183],A[184]])}
- <p>${link('compare/183_1/181_1','Compare two Venetian crowds on glass and canvas →')}</p>
+ <p>${link('compare/183_1/181_1','Compare two crowds on glass and canvas →')}</p>
  <h2>Who gets to read the book?</h2><p>A lawyer closes a volume, an abbess holds hers open and a musician offers us a page we can sing.</p>
  ${grid([A[185]])}
  <p>${link('compare/184_1/185_1','Compare the madrigal with the abbess’s book →')}</p>
@@ -1310,9 +1310,9 @@ function gothicRoom(){
  main.innerHTML=`<section><small>Gothic workshops · England and France</small><h1>From the floor to the scaffold</h1>
  <p>How much of a window can you see from the choir? What can you tell about a roof by looking at the empty floor beneath it? Six accounts of the people who made things to be seen from a distance.</p>
  ${pair('The glaziers’ board',[188,189],'The glazier’s pattern ends where the stonework begins. At Rouen the awkward bit is the flower beside the border. At York a whole company of heavenly figures has to fit under the arch.','189_2','188_3','Glass at the edge of the window')}
- ${pair('How much room is there?',[190,192],'A carpenter has to span twenty metres without a column. An alabaster carver has five centimetres of depth in which to stage an arrest.','190_1','79_2','Look under the roof at Westminster and the pulpit at Pisa')}
+ ${pair('How much room is there?',[190,192],'A carpenter has to span twenty metres without a column. In the Taking of Christ a carver has just over five centimetres of alabaster in which to stage an arrest.','190_1','79_2','Look under the roof at Westminster and the pulpit at Pisa')}
  <p>${link('compare/192_3/79_1','Compare the Nottingham burial with the Nativity in Pisa →')}</p>
- ${pair('What the royal accounts bought',[193,191],'One queen ordered her own tomb. Another had two effigies made. What survives here is a plaster cast of an English bronze and a fragment of a French marble.','193_1','191_1','The missing sceptre and crown')}
+ ${pair('What the royal accounts bought',[193,191],'Philippa of Hainault arranged for her own tomb. Jeanne d’Évreux ordered effigies of her daughters. A fragment of one daughter’s marble effigy appears here beside a plaster cast of an English bronze.','193_1','191_1','The missing sceptre and crown')}
  <div class="row">${link('compare/189_2/190_1','Where the stonework ends')}${link('t0','Gothic Europe')}${link('t12','Relief and casting')}${link('gallery','Gallery')}</div></section>`
 }
 
@@ -1331,7 +1331,7 @@ function iberiaRoom(){
  main.innerHTML=`<section><small>Iberia · 1299–1567</small><h1>From Cervera to Évora</h1>
  <p>Who could travel? A painter took vows in Portugal. A book went to Lisbon five centuries after its scribe broke his leg in Catalonia. A potter could send a dish to Florence and face restrictions on leaving his own town.</p>
  ${pair('Two painters from the north',[200,201],'Small scenes are tucked away in both the paintings for a royal cupboard and those for a monastic altar.','200_2','201_1','Two visits to Mary, in Castile and near Évora')}
- ${pair('Animals at the edges',[202,203],'Three men left their names in the Cervera Bible. A weaver in Granada left a different sort of evidence. A lion cut in half offers a clue to the scale of silk production in Granada.','202_2','203_1','Animals in the Bible and on silk')}
+ ${pair('Animals at the edges',[202,203],'Three men left their names in the Cervera Bible. On a piece of silk probably woven in Granada, a lion cut in half helps us work out the size of the pattern.','202_2','203_1','Animals in the Bible and on silk')}
  ${pair('A second order',[204,205],'A queen specifies the finish of her dishes. Several versions of a favourite painting differ in the placement of one hand. How much could the customer choose?','204_2','204_3','Compare two dishes almost exactly the same size')}
  <p>${link('compare/205_1/160_1','See how Morales and Juan de Juni support the body of Christ →')}</p>
  <div class="row">${link('bookarts','Books, ivory and tapestry')}${link('a161','Vasco Fernandes')}${link('a162','Jorge Afonso')}${link('gallery','Gallery')}</div></section>`
@@ -1376,7 +1376,7 @@ function earlyRoom(){
  const pair=(heading,people,detail,l,r,action)=>`<h2>${heading}</h2><p>${detail}</p>${grid(people.map(n=>A[n]))}<p>${link('compare/'+l+'/'+r,action+' →')}</p>`
  main.innerHTML=`<section><small>Siena and Barcelona · 1260–1400</small><h1>Before 1400</h1>
  <p>Two Madonnas in Siena have acquired new faces. An abbess in Barcelona ordered paintings in oil and got fresco. How much of the original commission can we still see?</p>
- ${pair('Two dates in Siena',[223,224],'The date 1261 survives on one painting. The other may be forty years older, though later painters have worked on it too.','223_1','224_1','What survives of the two thrones?')}
+ ${pair('Two dates in Siena',[223,224],'One painting bears the date 1261. On the other, the faces have been repainted and the inscription reads 1221. Is the panel really forty years older?','223_1','224_1','What survives of the two thrones?')}
  ${pair('Father and son',[225,226],'The abbess and the shoemakers had quite different ideas about the stories they wanted told. The Bassas worked for both in 1346.','225_1','226_1','From a private cell to a guild chapel')}
  ${pair('The tailor’s sons',[227,228],'Look for two small helmets at the foot of one picture and a very small organ in the other.','227_3','228_1','Compare the royal family and the musicians')}
  <div class="row">${link('a0','Cimabue')}${link('a1','Duccio')}${link('t3','The Sienese school')}${link('t4','Painting into wet plaster')}${link('gallery','Gallery')}</div></section>`
@@ -1408,7 +1408,7 @@ function northernRoom(page){
  ${painted?`
  <p>A painting on the back of a door can be the most frequently seen part of an altarpiece. Start in Hamburg with two very different ways of telling a story.</p>
  ${pair('Two churches in Hamburg',[241,242],'A few streets apart, two painters in Hamburg had to work out how to show a human being coming into the world. One began with a patch of bare earth.','241_2','242_1','Adam and the newborn Christ')}
- ${pair('Visitors at the bedside',[243,244],'More than half of one painting was lost when it was cut to fit a new frame. In Cologne we even know of a visiting painter who paid to see an altarpiece opened.','243_2','244_1','Two mothers at the Nativity')}
+ ${pair('Visitors at the bedside',[243,244],'In Dortmund more than half the scene of Mary’s death was lost when the panel was cut to fit a new frame. In Cologne we even know of a visiting painter who paid to see an altarpiece opened.','243_2','244_1','Mary at the Nativity and in the rose bower')}
  ${pair('Out on the lake and inside the shrine',[245,246],'Visitors to Geneva could see a fishing boat when the altarpiece was shut. At St Wolfgang the full display lay behind two sets of doors.','245_1','246_1','What the wings conceal')}
  <p>${link('northcarving','Follow the carvers south →')}</p>`:`
  <p>Look for a warranty against the weather, a misleading monogram and the man kneeling under twenty metres of masonry.</p>
