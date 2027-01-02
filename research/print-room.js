@@ -20,8 +20,8 @@ function printRoom(){
  <p>Follow a white gap between two hairs in <a href="#43_15">Frederick’s beard</a>. Find another in the mane of a horse in <a href="#43_6">The Four Horsemen</a>. In which case could the cutter have made the white line with a stroke of the tool? Sketch a cross-section through each surface and mark where the ink would sit.</p>
  </article></div>
  <h2>Who paid for the journey?</h2>
- <p>Begin in <a href="#a43">Dürer’s Venice letters</a> with <i>The amethyst and the dish of fish</i>. Then open <a href="#t59">the print trade</a> at <i>The bishop’s pass</i>. Keep a running account for one of the journeys. Give gifts their own column. Which would have cost the most to replace with money?</p>
- <p>Take that question to Antwerp. In the account of <a href="#a42">Bruegel</a>, look for the names associated with <i>Big Fish Eat Little Fish</i>. Who could sell a sheet and who could take credit for the invention?</p>
+ <p>For <a href="#a43">Dürer’s Venice letters</a>, look in section 13 of his biography, <i>The amethyst and the dish of fish</i>. You’ll find <i>The bishop’s pass</i> in section 20 of the essay on <a href="#t59">the print trade</a>. Keep a running account for one of the journeys. Give gifts their own column. Which would have cost the most to replace with money?</p>
+ <p>Take that question to Antwerp. In section 5 of <a href="#a42">Bruegel’s biography</a>, look for the names associated with <i>Big Fish Eat Little Fish</i>. Who could sell a sheet and who could take credit for the invention?</p>
  <h2>Sixteen designs, eighteen impressions</h2>${grid(Array.from({length:18},(_,i)=>W['43_'+(i+1)]))}</section>`
  const frame=$('#sheets'),slider=$('#reveal'),choice=$('#design'),align=$('#align')
  function reveal(){

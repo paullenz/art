@@ -20,7 +20,7 @@ function antwerpRoom(){
  #fishRoom button:focus-visible{outline:3px solid #b96938;outline-offset:2px}
  </style><small><a href="#gallery">Gallery</a> / Antwerp</small>
  <h1>Who drew the fish?</h1>
- <p class="lead">Bruegel signed a drawing in 1556. A year later an engraving gave the credit for invention to Bosch. Put the two sheets side by side and look along the lower edge.</p>
+ <p class="lead">Bruegel signed a drawing in 1556. A year later an engraving gave the credit for invention to Bosch. Look along the lower edge of each sheet.</p>
  <div class="controls" id="fishDetails" role="group" aria-label="Choose a detail">${details.map(([t])=>'<button>'+t+'</button>').join('')}</div>
  <div class="controls"><button id="flipFish">Mirror drawing</button><button id="bothFish">Compare two prints</button></div>
  <p id="fishNote" aria-live="polite"></p>

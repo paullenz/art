@@ -97,12 +97,12 @@ const Wayfinding=(()=>{
     sections.forEach((h,i)=>select.add(new Option((i+1)+'. '+h.textContent,h.id)))
     select.onchange=()=>readPart(select.value.slice(5))
     top.onclick=()=>{main.focus({preventScroll:true});scrollTo(0,0)}
+    const picturesIn=h=>h.closest('.passage').querySelectorAll('.openPlate,.plate img[role=button],.cropButton,.recall')
+    let button
     if(W[id]&&!W[id].external){
-      const button=document.createElement('button')
-      button.textContent='View picture'
+      button=document.createElement('button')
       button.onclick=()=>{
-        const passage=sections[Math.max(0,current)].closest('.passage')
-        const pictures=[...passage.querySelectorAll('.openPlate,.plate img[role=button],.cropButton,.recall')]
+        const pictures=[...picturesIn(sections[Math.max(0,current)])]
         const distance=pic=>Math.abs(pic.getBoundingClientRect().top+pic.offsetHeight/2-innerHeight/2)
         const nearest=pictures.sort((a,b)=>distance(a)-distance(b))[0]
         if(nearest)nearest.click()
@@ -123,6 +123,7 @@ const Wayfinding=(()=>{
       if(current!==i){
         current=i
         select.selectedIndex=i
+        if(button)button.textContent=picturesIn(sections[i]).length?'View picture':'Main picture'
         status.textContent=(i+1)+' / '+sections.length
       }
     }

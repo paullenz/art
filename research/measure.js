@@ -9,7 +9,7 @@ function measureRoom(){
  ]
  main.innerHTML=`<section class="bench"><small><a href="#gallery">Gallery</a> / Albrecht Dürer</small>
  <h1>Drawing with a thread</h1>
- <p class="lead">In 1525 Dürer showed two men how to draw a lute. A fitting in the wall took the place of the eye. Try it from above.</p>
+ <p class="lead">In a woodcut of 1525 Dürer shows two men drawing a lute. A fitting in the wall took the place of the eye. Try it from above.</p>
  <div class="benchPair"><div>
  <svg viewBox="0 0 520 355" role="img" aria-labelledby="projTitle projDesc"><title id="projTitle">A view from above the table</title><desc id="projDesc"></desc>
  <defs><pattern id="units" width="52" height="52" x="52" y="16" patternUnits="userSpaceOnUse"><path d="M0 52V0H52" fill="none" stroke="#d3cab7" stroke-width="1.5"/></pattern></defs>
@@ -28,7 +28,7 @@ function measureRoom(){
  </article></div>
  <h2>Nine views from the 1525 book</h2>${links(39,38,37,31,33,32,34,35,36)}
  <h2>A change of proportions</h2>
- <p><a href="#compare/43_40/43_45">Look at A I beside E I</a>. Take the distance from crown to chin as a fraction of the standing height in each view. Now <a href="#a43/measure">try the same test with Eve</a>.</p>
+ <p><a href="#compare/43_40/43_45">Look at A I beside E I</a>. Take the distance from crown to chin as a fraction of the standing height in each view. Now <a href="#a43/measure">read about A I, then Eve</a>.</p>
  ${links(40,41,42,43,44,45)}
  <h2>Who speaks beneath each figure?</h2>
  <div class="benchPair"><div class="apostlePair">${[46,47].map(n=>'<a href="#43_'+n+'">'+img('43_'+n)+'</a>').join('')}</div>

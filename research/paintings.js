@@ -22,8 +22,8 @@ function paintingRoom(){
  <div id="panelActions" class="row"></div>
  <p id="scaleNote" class="hint"></p></article></div>
  <h2>Reading the letters</h2>
- <p>Begin with <a href="#a43/paintings">The first grey hair in Dürer’s biography</a> and the news he sent to Nuremberg. Follow a merchant’s order for fifty beads in <a href="#t26/paintings">Who paid for Venice’s pictures?</a> and compare the painter’s account of his success with the <a href="#prints">print room</a>.</p>
- <h2>Twelve views</h2><p>The Washington panel appears twice. The Madrid pair is shown together. London’s portrait of the painter’s father is catalogued as a probable copy.</p>
+ <p>In a single letter to Nuremberg, Dürer reported his success in Venice and the discovery of <a href="#a43/paintings">his first grey hair</a>. Follow a merchant’s order for fifty beads in <a href="#t26/paintings">Who paid for Venice’s pictures?</a> The <a href="#prints">print room</a> takes up the question of who paid for Dürer’s travels.</p>
+ <h2>Twelve views</h2><p>Two views show opposite sides of the Haller panel in Washington. One view brings together the Madrid panels of Adam and Eve. London’s portrait of the painter’s father is catalogued as a probable copy.</p>
  ${grid([19,24,23,20,21,22,30,27,26,28,29,25].map(n=>W['43_'+n]))}</section>`
  const choice=$('#sequence'),btn=$('#turnPanel')
  let face=0
