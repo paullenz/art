@@ -1980,12 +1980,29 @@ const Comparisons=(()=>{
    $('.morePairs').onclick=()=>{limit+=12;refresh()}
    refresh()
  }
+ // For pairs with very long credits, keep the full attributions beside the pictures.
+ const shortHeadings={
+   '167_2/167_3':'Two views of Hardwick New Hall',
+   '167_2/168_1':'Hardwick Old Hall and New Hall',
+   '168_1/168_3':'The stag above the fire and the deer among the trees',
+   '196_1/197_1':'The gateway and the tent',
+   '215_1/216_2':'Spring and The Battle about Money',
+   '216_2/42_10':'The Battle about Money and The Festival of Fools',
+   '229_4/249_1':'The high altars in Rome and Blaubeuren',
+   '236_3/237_1':'Tarragona and Poblet',
+   '246_2/249_2':'St Wolfgang and Blaubeuren',
+   '272_3/276_5':'The Uffizi and the Teatro Olimpico',
+   '317_1/318_1':'Evidence beyond the painted border',
+   '343_1/344_1':'Evidence on cloth and parchment',
+   '343_2/345_1':'The chasuble and the Franciscan family tree',
+   '343_2/345_2':'Angels in embroidery and paint'
+ }
  function detail(ids,section){
    const key=readingKey.get(canonical(ids.join('/')))
    const pair=section.querySelector('.pair')
    const title=section.querySelector('h1')
    const question=location.hash.split('/')[3]==='question'&&openingQuestions[canonical(ids.join('/'))]
-   title.textContent=question||(key?pairReadings[key][0]:names(ids))
+   title.textContent=question||(key?pairReadings[key][0]:shortHeadings[canonical(ids.join('/'))]||names(ids))
    title.insertAdjacentHTML('beforebegin','<a class="pairBack" href="#compare">← All comparisons</a>')
    const note=section.querySelector('.pairQuestion')
    if(key)note.textContent=names(ids)
