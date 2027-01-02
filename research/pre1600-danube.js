@@ -67,7 +67,7 @@ work(430256,'Double Goblet with Acanthus-Leaves',1520,'Undated · early 16th cen
 'In an etching the artist draws through a resistant coating on a metal plate. Acid bites into the exposed metal and the resulting grooves hold ink. Look back at the deepest shadows inside the porch. The Met points to passages where the etched lines have run together and suggests that the plate may have been made in haste. The goblet is a useful check on that argument. Dense black is also something a printmaker might want. Where exactly do you see evidence that control of the line has been lost?',
 '^cat138_6',
 '#A town above a fight','!138_2',
-'George has brought his weapon down into the open mouth of the dragon. Follow it back up towards the knight. An extravagant eruption of feathers continues the movement upwards. Beyond the helmet, high above the fight, is a group of buildings perched on a rock. It takes some determination to get back to the saint once you begin exploring the ridge.',
+'George has brought his weapon down into the open mouth of the dragon. Just beyond the extravagant eruption of feathers on his helmet a group of buildings perches on a rock. It takes some determination to get back to the saint once you begin exploring the ridge.',
 '~138_2/137_2',
 'How far could you trim Altdorfer’s sheet from the top before you touched the horse? In Burgkmair’s print the architecture comes right down behind the rider. In Altdorfer’s print an entire community seems to be living above the danger. That is one reason to hesitate before describing the upper part of the sheet as background. The town gives us an idea of what might be at stake down below.',
 '^cat138_5',
