@@ -36,3 +36,34 @@ dialog #viewer{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1
   .viewHint{display:none}
   .viewLabel{font-size:14px;padding:4px}
 }
+
+/* Shortcuts sit beside the passage or photograph they illustrate. */
+button.lookAction{display:inline-flex;align-items:center;gap:.55em;border:1px solid #b9a494;border-radius:3px;background:#fffaf2;color:#763428;font:500 15px/1.35 system-ui;padding:9px 14px;min-height:44px;max-width:100%;text-align:left;white-space:normal;cursor:pointer;margin:10px 0}
+button.lookAction:before{content:"";width:15px;height:15px;flex:none;border:1.5px solid currentColor;border-radius:50%;background:radial-gradient(circle,currentColor 0 2.5px,transparent 3px)}
+button.lookAction:hover,button.lookAction:focus-visible{border-color:#763428;background:#f5eada;color:#592617}
+.discover .discoveryText button.lookAction{margin:0 0 1em}
+.comparePage .openBoth+button.lookAction{margin:4px 0 0 8px;vertical-align:middle}
+.guidePicture button.lookAction{margin-top:16px}
+#viewer .viewArea svg{position:absolute;left:50%;top:50%;pointer-events:none;max-width:none;max-height:none;transform-origin:center}
+dialog .viewObservation{color:#eee4ce;text-align:center;padding:6px 14px 12px;font:17px/1.4 Georgia,serif;background:#282721;max-height:21dvh;overflow:auto}
+dialog #controls [data-study]{color:#ffdf9e;border-color:#ad905e}
+@media(max-width:600px){
+ .comparePage .openBoth+button.lookAction{display:flex;margin:8px 0}
+ dialog #controls [data-study]{order:1}
+ dialog .viewObservation{font-size:16px;padding:6px 12px 9px}
+}
+@media(max-height:450px){
+ dialog .viewObservation{font:14px/1.2 system-ui;padding:4px 10px}
+ dialog #controls [data-study]{font-size:13px;padding-inline:6px}
+}
+
+/* Keep the paragraph in view during zooming, even in portrait orientation. */
+dialog .viewReading{flex:none;color:#f8f5eb;background:#282721;border:0;border-top:1px solid #46443e;padding:0;margin:0}
+dialog .viewReading summary{color:#ffdf9e;text-align:center;font:15px/1.4 system-ui;cursor:pointer;padding:9px 10px}
+dialog .viewReading>div{max-height:25dvh;overflow:auto;overscroll-behavior:contain;padding:0 18px 8px}
+dialog .viewReading p{margin:0 auto .7em;max-width:68ch;color:inherit;text-align:left;font:18px/1.45 Georgia,serif}
+dialog .viewReading[open]~.viewHint,dialog .viewReading[open]~.viewObservation,dialog:has(.jrGuide:not([hidden])) .viewReading{display:none}
+@media(max-height:500px){
+ dialog .viewReading summary{font-size:14px;padding:5px 10px}
+ dialog .viewReading p{font-size:16px}
+}

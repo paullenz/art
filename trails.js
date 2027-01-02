@@ -895,15 +895,18 @@ const VisualTrails=(()=>{
     if(subject!=='All'&&!subjects[subject].includes(slug))subject='All'
     const key='trails/'+slug
     const [related,ending,reason]=endings[slug]
-    const next=trails.find(item=>item.slug===related)
     if(step==='end'){
       Journeys.progress(key,3,true)
+      const own=Object.values(subjects).find(group=>group.includes(slug))
+      const fresh=trails.filter(item=>!Journeys.info('trails/'+item.slug).at)
+      const next=fresh.find(item=>item.slug===related)||fresh.find(item=>own?.includes(item.slug))||fresh[0]
+      const suggestion=next?`<a class="vtMore" href="${path(next)}">Next trail · ${next.title} →<br>${next.slug===related?reason:next.teaser}</a>`:''
       main.innerHTML=`<section class="visualTrails vtStory">
         <div class="vtTop"><a href="#trails">← Visual trails</a>${Journeys.saveButton(key)}</div>
         <h1>${t.title}</h1><div class="jrFive">${t.pictures.map(([id],n)=>`<button aria-label="Enlarge ${htmlText(W[id].title)}">${img(id,'')}</button>`).join('')}</div>
         <div class="vtCopy"><p>${ending}</p></div>
         <h2>Revisit a pair</h2><div class="jrPairs">${t.steps.map(([title],j)=>`<a href="${path(t,j)}">${j+1}. ${title} →</a>`).join('')}</div>
-        <a class="vtMore" href="${path(next)}">Next trail · ${next.title} →<br>${reason}</a>
+        ${suggestion}
         <details class="vtCredits"><summary>Image credits</summary>${t.pictures.map(([id])=>reproductionCredit(id)).join('')}</details></section>`
       main.querySelectorAll('.jrFive button').forEach((el,j)=>el.onclick=()=>PictureViewer.works([t.pictures[j][0]]))
       return
@@ -946,7 +949,7 @@ const VisualTrails=(()=>{
     main.querySelector('[data-both]').onclick=()=>PictureViewer.works(pair.map(pic=>pic[0]),false,whole?undefined:pair.map(pic=>pic[1]),!whole)
   }
   function forWork(id){
-    const t=trails.find(t=>t.pictures.some(([k])=>k===id))
+    const t=trails.find(t=>t.pictures.some(([k])=>k===id)&&!Journeys.info('trails/'+t.slug).at)
     if(!t)return null
     const i=Math.min(t.steps.length-1,t.pictures.findIndex(([k])=>k===id))
     return {href:path(t,i),title:t.title}

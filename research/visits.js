@@ -99,7 +99,7 @@ const visits=(()=>{
  const routeTo=id=>'visits/'+city(id)+'/'+id
  const room=id=>id==='12_1'?'Gallery C · Level 0 · ticketed at last check':(city(id)==='oxford'?'Gallery ':'Room ')+stops[id].room+' · Level 2'
  const routeNames={short:'20 min',core:'75 min',long:'2 hours'}
- const heading=id=>artist(W[id]).title+' · '+label(id)
+ const heading=id=>(W[id].attribution||artist(W[id]).title)+' · '+label(id)
  const when=()=>date()>'2027-01-25'?'Room information is over a month old. Check each museum link before travelling.':'Locations can change. Check the museum links on the day.'
  const fieldNames={before:'Before the visit',seen:'What I could see',after:'On reflection'}
  const fields=id=>Object.entries(fieldNames).map(([k,name])=>`<label>${name}<textarea data-field="${k}" rows="3" placeholder="${k==='before'?'What do you expect to see?':k==='seen'?'Where were you standing? What caught your eye?':'What, if anything, has changed your mind?'}"></textarea></label>`).join('')
@@ -530,7 +530,7 @@ const visits=(()=>{
    <p>Compare the whole photograph here with the detail on the museum page. What has the photographer left outside the frame? At home, try the same test on the edge of Francis’s shelter in New York.</p>
    <div class="fieldLinks">${link('compare/18_11/18_8','Compare Jerome and Francis')}${link('visits/london/16_2','Try the two London gardens')}</div></div>`
   if(id==='12_1')return `<div class="courseBox"><h3>Five more minutes · a change of mind</h3>
-   <p>Sketch the angle of the woman’s glance with one line. Add a second line showing the earlier direction reported in the ${outside(ng+'paintings/jan-van-eyck-the-arnolfini-portrait','National Gallery account of the underdrawing')}. Name which of your lines you could draw from the painting alone.</p>
+   <p>Which way is the woman looking? In ${outside(ng+'paintings/catalogues/campbell-1998/the-arnolfini-portrait','Lorne Campbell’s National Gallery catalogue, figure 13')} you can see the drawing beneath the paint. Campbell places the first pair of eyes lower on her face and sees her gaze shift towards the man as Van Eyck paints. How much of that change could you have guessed from the finished portrait?</p>
    <div class="fieldLinks">${link('compare/12_10/48_1','Two mirrors and a doorway')}${link('t31','Bruges and its customers')}</div></div>`
   return ''
  }

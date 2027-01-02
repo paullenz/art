@@ -10,7 +10,7 @@ const Wayfinding=(()=>{
   let pairs
   function compare(id,preferred){
     const back=returnPartner(id)
-    if(id==='35_2'&&back!=='44_4')return '<div class="pairSuggestions">'+link('compare/35_2/44_4','Compare · Two pieces of paper →')+'</div>'
+    if(id==='35_2'&&back!=='44_4'&&!ReadingRoom.visited('compare/35_2/44_4'))return '<div class="pairSuggestions">'+link('compare/35_2/44_4','Compare · Two pieces of paper →')+'</div>'
     if(!pairs){
       pairs=new Map()
       function add(key,story){
@@ -27,9 +27,9 @@ const Wayfinding=(()=>{
       for(const [i,d] of Object.entries(guidedWorks))if(d.pair&&comparisonNote(i,d.pair))add(i+'/'+d.pair)
       for(const t of library.ties)if(t.pics?.length===2&&t.text)add(t.pics.join('/'))
     }
-    const options=[...(pairs.get(id)?.values()||[])].filter(x=>x.other!==back)
+    const options=[...(pairs.get(id)?.values()||[])].filter(x=>x.other!==back&&!ReadingRoom.visited('compare/'+x.key))
     const best=options.find(x=>x.story&&x.other===preferred)||options.find(x=>x.story)
-    const prompt=preferred&&preferred!==back&&preferred!==id&&inPeriod(W[preferred])&&comparisonNote(id,preferred)
+    const prompt=preferred&&preferred!==back&&preferred!==id&&inPeriod(W[preferred])&&comparisonNote(id,preferred)&&!ReadingRoom.visited('compare/'+id+'/'+preferred)
     const target=best||(prompt?{key:id+'/'+preferred,other:preferred}:options.find(x=>comparisonNote(id,x.other)))
     const action=x=>link('compare/'+x.key,x.story?'Compare · '+x.story+' →':'Compare with '+W[x.other].title+' →')
     const more=options.filter(x=>x.story&&x!==best)

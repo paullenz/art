@@ -49,7 +49,10 @@ function subjectPage(key){
 function onward(id,article){
  const key=pathFor(id),[name,,,,,essay,,group]=paths[key]
  const choices=group.split(' ')
- const next=choices.length===1?'faces':choices[(choices.indexOf(id)+1)%choices.length]
+ const i=choices.indexOf(id)
+ const fresh=slug=>slug!==id&&!ReadingRoom.visited('guide/'+slug)
+ const next=choices.slice(i+1).concat(choices.slice(0,i),choices.length===1?['faces']:[]).find(fresh)
+   ||Object.keys(ReaderNav.articles).find(slug=>fresh(slug)&&ReaderNav.articles[slug].theme===article.theme)
  const work=W[article.pictures[2][0]],painter=artist(work)
  // Some guides finish with a print or fresco without a dedicated passage.
  // Keep the link to that artist and offer a discussion of an earlier picture.
@@ -63,8 +66,8 @@ function onward(id,article){
    ?['In the essay · '+painter.title,target.url,target.heading]
    :['Meet the artist',painter.id,painter.title]
  return `<nav class="nextReads" aria-label="Keep exploring"><h2>Keep exploring</h2>${[
- ['Another guide','guide/'+next,ReaderNav.articles[next].name],
- further,artistLink,
+ ...(next?[['Another guide','guide/'+next,ReaderNav.articles[next].name]]:[]),
+ ...[further,artistLink].filter(([,url])=>!ReadingRoom.visited(url)),
  ['More on this subject','subject/'+key,name]
  ].map(([label,key,title])=>`<a href="#${key}"><small>${label}</small>${title} →</a>`).join('')}</nav>`
 }
@@ -140,7 +143,7 @@ const pairReadings={
  '12_1/48_1':['Two views in the glass',
  'A shopkeeper has a professional interest in passers-by. One of them might come in. Petrus Christus puts a little round mirror at the edge of the counter, close enough for us to see two men outside and the fronts of buildings across the way.',
  'Jan van Eyck hangs his mirror on the far wall. By the time we reach it we have already passed the dog, the joined hands and most of the furniture. The glass sends us all the way back again, past the backs of the couple to two people standing in a doorway.',
- 'Both painters have managed to get two more people into an already crowded picture. What I like about the shop is that the world outside seems quite prepared to carry on without us. At the back of the bedroom there is the awkward possibility that we are standing in somebody’s way.',
+ 'Both painters have managed to get two more people into an already crowded picture. What I like about the shop is that the world outside seems quite prepared to carry on without us. In the mirror at the back of Van Eyck’s reception room there is the awkward possibility that we are standing in somebody’s way.',
  'guide/glass']
 }
 // Offer an easy first encounter with a long essay, keeping the full text and sources intact.

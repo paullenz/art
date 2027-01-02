@@ -7,6 +7,50 @@ const PictureViewer=(()=>{
   const together=controls.querySelector('[data-together]')
   const detail=controls.querySelector('[data-detail-view]')
   const hint=dialog.querySelector('.viewHint')
+  const action=controls.querySelector('[data-study]')
+  const reading=document.createElement('details')
+  reading.className='viewReading'
+  reading.hidden=true
+  hint.before(reading)
+  function alongside(ids){
+    reading.hidden=true
+    reading.open=false
+    reading.replaceChildren()
+    if(!ids)return
+    const [page,a,b]=location.hash.slice(1).split('/')
+    let title,paragraphs
+    if(page==='compare'&&a&&b&&ids.every(id=>id===a||id===b)){
+      const pair=pairReadings[a+'/'+b]||pairReadings[b+'/'+a]
+      title='Read the comparison'
+      paragraphs=pair?.slice(1,-1)
+    }else if(page==='discover'&&a===ids[0]){
+      title='Read about this picture'
+      paragraphs=[...main.querySelectorAll('.discoveryText > p')].map(p=>p.textContent)
+    }else if(page==='guide'||page==='weekly'){
+      title='Read the guide'
+      paragraphs=[...main.querySelectorAll('.guidePicture')].filter(f=>ids.includes(f.querySelector('img')?.dataset.picture))
+        .flatMap(f=>[...f.querySelectorAll('p')].map(p=>p.textContent))
+    }
+    if(!paragraphs?.length)return
+    const summary=document.createElement('summary'),body=document.createElement('div')
+    summary.textContent=title
+    body.tabIndex=0
+    body.setAttribute('role','region')
+    body.setAttribute('aria-label',title)
+    for(const text of paragraphs){
+      const p=document.createElement('p')
+      p.textContent=text
+      body.append(p)
+    }
+    reading.append(summary,body)
+    reading.hidden=false
+  }
+  const caption=document.createElement('div')
+  caption.className='viewObservation'
+  caption.hidden=true
+  caption.setAttribute('role','status')
+  hint.before(caption)
+  let studySpec,studying=false
   const limit=(x,max)=>Math.max(-max,Math.min(max,x))
   const clamp=z=>Math.max(1,Math.min(8,z))
   let panes=[],active,linked=false,origin
@@ -18,19 +62,28 @@ const PictureViewer=(()=>{
     const {area,img,z}=p
     const w=area.clientWidth,h=area.clientHeight
     if(!img.naturalWidth||!w||!h)return
-    const fit=Math.min(w/img.naturalWidth,h/img.naturalHeight)
-    p.width=img.naturalWidth*fit
-    p.height=img.naturalHeight*fit
+    const sideways=p.turn===90
+    const iw=sideways?img.naturalHeight:img.naturalWidth,ih=sideways?img.naturalWidth:img.naturalHeight
+    const fit=Math.min(w/iw,h/ih)
+    p.width=iw*fit
+    p.height=ih*fit
     p.x=limit(p.x,Math.max(0,(p.width*z-w)/2))
     p.y=limit(p.y,Math.max(0,(p.height*z-h)/2))
-    img.style.width=p.width+'px'
-    img.style.height=p.height+'px'
+    img.style.width=img.naturalWidth*fit+'px'
+    img.style.height=img.naturalHeight*fit+'px'
     img.style.transform='translate(-50%,-50%) translate('+p.x+'px,'+p.y+'px) scale('+z+')'
+    if(p.turn)img.style.transform+=' rotate('+p.turn+'deg)'
+    if(p.overlay){
+      p.overlay.style.width=img.style.width
+      p.overlay.style.height=img.style.height
+      p.overlay.style.transform=img.style.transform
+    }
     p.readout.textContent=+(z.toFixed(2))+'×'
     area.classList.toggle('magnified',z>1)
   }
   // Preserve the point under the pointer, even when the pinch midpoint moves.
   function change(p,z,x=0,y=0,dx=0,dy=0){
+    p.preset=null
     const ratio=clamp(z)/p.z
     p.x=x+(p.x-x)*ratio+dx
     p.y=y+(p.y-y)*ratio+dy
@@ -38,14 +91,66 @@ const PictureViewer=(()=>{
     render(p)
     if(linked)for(const other of panes)if(other!==p){
       // Share magnification, allowing the reader to align unrelated details independently.
+      other.preset=null
       const k=p.z/other.z
       other.x*=k;other.y*=k;other.z=p.z
       render(other)
     }
   }
+  function resetStudy(){
+    studying=false
+    caption.hidden=true
+    caption.textContent=''
+    hint.hidden=!guide.hidden
+    action.textContent=studySpec?.label||''
+    for(const p of panes){
+      p.turn=0
+      if(p.detailPhoto){
+        p.detailPhoto=false
+        p.img.src=p.src
+      }
+      p.overlay?.remove()
+      p.overlay=null
+      p.preset=null
+    }
+  }
   function fit(){
+    resetStudy()
     for(const p of panes){p.z=1;p.x=p.y=0;render(p)}
   }
+  function inspect(){
+    if(!studySpec)return
+    if(studying){
+      if(studySpec.mode==='lines'){
+        // Leave the painting in exactly the same place when hiding the lines.
+        resetStudy()
+      }else fit()
+      return
+    }
+    studying=true
+    reading.open=false
+    guide.hidden=hint.hidden=true
+    caption.textContent=studySpec.note
+    caption.hidden=false
+    if(linked)together.click()
+    const angle=studySpec.mode==='quarter'?90:studySpec.mode==='turn'?180:0
+    action.textContent=studySpec.mode==='lines'?'Hide lines':angle?'Turn back':panes.length===2?'Both pictures in full':'Whole picture'
+    for(const p of panes){
+      p.turn=angle
+      const photo=LookingTools.detailPhoto(p.id,studySpec)
+      if(photo){
+        p.detailPhoto=true
+        p.img.src=photo.src
+      }
+      if(studySpec.mode==='lines'){
+        p.overlay=LookingTools.diagram(p.id)
+        if(p.overlay)p.area.append(p.overlay)
+      }
+      render(p)
+      focusBox(p,photo?.box||studySpec.boxes[p.id])
+    }
+  }
+  action.onclick=inspect
   function gestures(p){
     const a=p.area,points=new Map()
     let lastTap,start
@@ -109,25 +214,33 @@ const PictureViewer=(()=>{
     for(const p of panes){
       const w=p.width,h=p.height,x=p.x,y=p.y
       render(p)
-      if(w&&h){p.x=x*p.width/w;p.y=y*p.height/h;render(p)}
+      if(p.preset)focusBox(p,p.preset)
+      else if(w&&h){p.x=x*p.width/w;p.y=y*p.height/h;render(p)}
     }
   }
-  function makePane({src,title,alt,thumb,source,box,startDetail},i){
+  function makePane({id,src,title,alt,thumb,source,box,startDetail},i){
     const frame=document.createElement('div')
     frame.className='viewPane'
     frame.innerHTML='<div class="viewArea" tabindex="0" role="group"><img draggable="false" alt=""></div><div class="viewLabel"><span></span><output></output></div>'
     const area=frame.firstChild,img=area.firstChild
-    const p={frame,area,img,box,z:1,x:0,y:0,readout:frame.querySelector('output')}
+    const p={id,src,frame,area,img,box,z:1,x:0,y:0,readout:frame.querySelector('output')}
     p.readout.setAttribute('aria-live','off')
     frame.querySelector('span').textContent=title
     area.setAttribute('aria-label',title||'Picture '+(i+1))
     img.alt=alt||title
     img.onload=()=>{
       render(p)
-      if(startDetail)focusBox(p)
+      if(p.preset)focusBox(p,p.preset)
+      else if(startDetail)focusBox(p)
       if(p===active)detail.disabled=false
     }
     img.onerror=()=>{
+      if(p.detailPhoto){
+        p.detailPhoto=false
+        p.preset=studySpec.boxes[id]
+        img.src=src
+        return
+      }
       if(thumb&&img.getAttribute('src')!==thumb){img.src=thumb;return}
       area.textContent='Picture unavailable. '
       if(source)area.insertAdjacentHTML('beforeend',sourceLink(source,'View at source'))
@@ -182,6 +295,8 @@ const PictureViewer=(()=>{
     hint.replaceChildren(button)
   }
   function showNote(id,i){
+    resetStudy()
+    reading.open=false
     const list=notes(id),[box,title,words]=list[i],k='note/'+id+'/'+i
     const saved=()=>i?Journeys.info(k).saved:DetailRoom.saved(id)
     hint.hidden=true
@@ -220,7 +335,12 @@ const PictureViewer=(()=>{
     ReadingRoom.render('collection')
     Journeys.shelves()
   }
-  function open(items){
+  function open(items,spec){
+    alongside(items.every(item=>item.id&&!item.box&&!item.blind)?items.map(item=>item.id):null)
+    studySpec=spec
+    action.hidden=!spec
+    action.disabled=false
+    action.textContent=spec?.label||''
     guide.hidden=true
     hint.hidden=false
     if(!dialog.open)origin={x:scrollX,y:scrollY,url:location.href,focus:document.activeElement}
@@ -242,24 +362,37 @@ const PictureViewer=(()=>{
   }
   // A detail in the essay opens the complete picture. Find that passage again in one tap.
   function focusBox(p,box=p.box){
-    if(!box||!p.width)return
-    const [x,y,w,h]=box
+    if(!box)return
+    p.preset=box
+    if(!p.width)return
+    let [x,y,w,h]=box
+    if(p.turn===90)[x,y,w,h]=[100-y-h,x,h,w]
+    if(p.turn===180)[x,y]=[100-x-w,100-y-h]
     p.z=clamp(.96*Math.min(p.area.clientWidth*100/(p.width*w),p.area.clientHeight*100/(p.height*h)))
     p.x=(.5-(x+w/2)/100)*p.width*p.z
     p.y=(.5-(y+h/2)/100)*p.height*p.z
     render(p)
   }
   detail.onclick=()=>{
+    resetStudy()
     if(panes.length===2&&linked)together.click()
     panes.forEach(p=>focusBox(p))
   }
-  function works(ids,blind,box,startDetail=false){
+  function works(ids,blind,box,startDetail=false,spec){
     ReadingRoom.seen(...ids)
     open(ids.map((id,i)=>{
       const w=W[id]
-      return {box:ids.length===1?box:box?.[i],startDetail,alt:blind||undefined,title:blind?'Study picture':label(w)+' · '+w.title,src:w.path||id+'.webp'}
-    }))
+      return {id,blind,box:ids.length===1?box:box?.[i],startDetail,alt:blind||undefined,title:blind?'Study picture':label(w)+' · '+w.title,src:w.path||id+'.webp'}
+    }),blind||box?undefined:spec||LookingTools.find(ids))
     if(ids.length===1&&!blind)offer(ids[0])
+  }
+  function study(ids,spec){
+    works(ids,false,undefined,false,spec)
+    inspect()
+  }
+  function note(id){
+    works([id])
+    showNote(id,0)
   }
   together.onclick=()=>{
     linked=!linked
@@ -271,7 +404,7 @@ const PictureViewer=(()=>{
   for(const btn of controls.querySelectorAll('[data-zoom]'))btn.onclick=()=>change(active,active.z*Number(btn.dataset.zoom))
   close.onclick=()=>dialog.close()
   dialog.addEventListener('keydown',e=>{
-    if(e.ctrlKey||e.metaKey||e.altKey||!active)return
+    if(e.ctrlKey||e.metaKey||e.altKey||!active||reading.contains(e.target))return
     const p=active
     if(['+','=','-','_'].includes(e.key))change(p,p.z*('+='.includes(e.key)?1.5:1/1.5))
     else if(e.key==='0')fit()
@@ -293,5 +426,5 @@ const PictureViewer=(()=>{
     }
   })
   window.addEventListener('hashchange',()=>{if(dialog.open)dialog.close()})
-  return {open,works,savedNotes}
+  return {open,works,savedNotes,study,note}
 })()

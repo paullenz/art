@@ -5,8 +5,8 @@ const discoveryReadings = [
     "The dog is in the way. Step to the left to avoid it and you risk putting a foot in one of the wooden overshoes by the window.",
     "For much of the time Van Eyck was painting this room, the way in was clear. Both the dog and the overshoes were late additions.",
     "The dog has had a long career as a symbol of fidelity in accounts of this picture. Whether the couple are getting married here is still disputed. In the meantime there is the pleasure of seeing just how Van Eyck went about painting a small, shaggy dog.",
-    "Enlarge the picture until you can pick out individual hairs. Now look in the shadow by its leg. The National Gallery has spotted something there that belongs to the painter himself.",
-    "A thumbprint."
+    "Enlarge the picture until you can pick out individual hairs. Van Eyck softened the edge of the shadow by the dog’s hind leg. Where he smudged the paint, the National Gallery found a mark left by the painter himself.",
+    "The print of a finger or thumb."
   ], "discover/48_1", "See how much of a street will fit in a shop mirror", 0],
   ["12_3", "Margaret van Eyck at thirty-three", "On 15 June 1439 Jan van Eyck finished painting his wife. We seem to have Margaret’s word for it.", [
     "She has a remarkably steady gaze. Cover her eyes for a moment and it becomes much easier to see how far she has turned her head.",
@@ -627,11 +627,11 @@ const discoveryReadings = [
     "The Isenheim Altarpiece opened in stages. The museum at Colmar associates these panels with major feasts, particularly those of the Virgin.",
     "A moment earlier all three kinds of light had been hidden. It took someone in the church to swing the wings open."
   ], "discover/30_7", "See Titian lift a figure into golden light", 7],
-  ["44_4", "Three words upside down", "Before you try to read the slip of paper in Hermann von Wedigh’s book, come round to his side of the table.", [
+  ["44_4", "Three words upside down", "Before you try to read the slip of paper in this man’s book, come round to his side of the table.", [
     "It helps to turn the picture upside down. The long flourish at the corner of the slip belongs to a capital V. There are three words in all.",
     "Veritas odium parit. Telling the truth breeds hatred.",
-    "The Met traces the line to Terence. There’s a friendlier half to the saying, about the advantages of flattery. Wedigh has kept that part to himself.",
-    "Turn him the right way up again. The next person to glance down and read the warning is likely to be Wedigh."
+    "The Met traces the line to Terence. There’s a friendlier half to the saying, about the advantages of flattery. Our man has kept that part to himself.",
+    "Turn him the right way up again. His ring bears the arms of the Wedigh family. The date and his age, in gold on either side of his head, suggest he’s Hermann von Wedigh III. And who’s most likely to glance down and read the warning? Wedigh himself."
   ], "discover/44_5", "Read the address on a merchant’s letter", 0],
   ["44_5", "Where to deliver the letter", "Derick Berck has his thumb on the letter. There’s just enough showing to tell the messenger where to go.", [
     "The Met makes out the Steelyard in London, where German merchants did business. Look how many lines it takes to get a letter to the right man.",

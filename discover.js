@@ -163,7 +163,8 @@ const Discover=(()=>{
   function surprise(exclude){
     if(!remaining.length)remaining=ids.slice()
     const pool=remaining.filter(id=>id!==exclude)
-    const choices=pool.length?pool:ids.filter(id=>id!==exclude)
+    const fresh=pool.filter(id=>!ReadingRoom.visited('discover/'+id))
+    const choices=fresh.length?fresh:pool.length?pool:ids.filter(id=>id!==exclude)
     location.hash='discover/'+choices[Math.floor(Math.random()*choices.length)]
   }
   function card([id,title]){
@@ -202,8 +203,14 @@ const Discover=(()=>{
   function render(key){
     const item=items.find(row=>row[0]===key)
     if(!item)return menu()
-    const [id,title,prompt,reading,next,why]=item
+    const [id,title,prompt,reading,next,why,theme]=item
     const onward=beyondPair.get(id)
+    const options=[[next,why],onward].filter(row=>row&&!ReadingRoom.visited(row[0]))
+    if(!options.length){
+      const fresh=items.filter(row=>row[0]!==id&&!ReadingRoom.visited('discover/'+row[0]))
+      const other=fresh.find(row=>W[row[0]].a===W[id].a)||fresh.find(row=>row[6]===theme)
+      if(other)options.push(['discover/'+other[0],other[1]])
+    }
     if(!remaining.length)remaining=ids.slice()
     remaining=remaining.filter(x=>x!==id)
     save()
@@ -214,12 +221,13 @@ const Discover=(()=>{
       <figcaption>${label(W[id])} · ${link(id,W[id].title)} · ${objectFiles[id]?.[0]||W[id].year}
       ${W[id].credit.includes('|')?'<br>'+reproductionCredit(id):''}</figcaption></figure>
       <div class="discoveryText">${reading.map(text=>'<p>'+text+'</p>').join('')}
+      ${id==='44_4'?'<div class="credit"><a href="https://www.metmuseum.org/art/collection/search/436658">The ring and the inscription · The Met ↗</a></div>':''}
       ${id==='48_1'?'<div class="credit"><a href="https://www.metmuseum.org/art/collection/search/459052">Who might the customers be? · The Met ↗</a></div>':''}
-      ${id==='12_1'?'<div class="credit"><a href="https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait">Van Eyck’s thumbprint · National Gallery ↗</a></div>':''}
+      ${id==='12_1'?'<div class="credit"><a href="https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait">The print in the shadow · National Gallery catalogue ↗</a></div>':''}
       ${['42_6','42_7'].includes(id)?'<div class="credit"><a href="https://feast-and-fast.fitzmuseum.cam.ac.uk/labels/the-thin-kitchen">The inscriptions on both kitchens · Fitzwilliam Museum ↗</a></div>':''}
       ${id==='43_8'?'<div class="credit"><a href="https://www.clevelandart.org/art/1993.9">How the news reached Dürer · Cleveland Museum of Art ↗</a></div>':''}
       ${id==='194_1'?'<div class="credit"><a href="https://www.metmuseum.org/art/collection/search/470309">Inside the queen’s book · The Met ↗</a></div>':''}
-      <div class="walkActions">${link(next,why+' →')}${onward?link(onward[0],onward[1]+' →'):''}${link(id,'Artwork, sources and notes →')}</div></div></div></section>`
+      <div class="walkActions">${options.map(([url,text])=>link(url,text+' →')).join('')}${link(id,'Artwork, sources and notes →')}</div></div></div></section>`
     $('#surprise').onclick=()=>surprise(id)
   }
   const titleFor=key=>items.find(row=>'discover/'+row[0]===key)?.[1]

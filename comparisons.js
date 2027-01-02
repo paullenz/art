@@ -243,8 +243,8 @@ Object.assign(pairReadings,{
  "It takes a little effort to get past the butcher’s stock to that small act of generosity. After the bare path in the print, all this food raises a practical question. Who will get to eat it?",
  "guide/food"],
  "258_1/258_2":["A hand tucked into a coat",
- "At first glance Corneille de Lyon seems to have used much the same few ingredients twice. A dark coat, a flat black cap, a strip of pale linen at the throat and a green background. One man has a neatly trimmed beard. The other is clean-shaven.",
- "At the bottom of Pierre Aymeric’s portrait four fingers emerge from the dark folds of his coat. Follow the line of the thumb and you can work out how the cloth crosses his chest. The hand is almost the only way of telling where one dark surface ends and another begins.",
+ "At first glance it looks as though one painter has used much the same few ingredients twice. A dark coat, a flat black cap, a strip of pale linen at the throat and a green background. One man has a neatly trimmed beard. The other is clean-shaven.",
+ "On the back of his portrait Pierre Aymeric named Corneille de Lyon as his painter. The Louvre attributes the picture to Corneille’s workshop. At the bottom of the painting four fingers emerge from the dark folds of Aymeric’s coat. Follow the line of the thumb and you can work out how the cloth crosses his chest. The hand is almost the only way of telling where one dark surface ends and another begins.",
  "The other sitter has opened up a whole triangle of green between his elbow and his waist. One hand holds a pair of gloves. We can make out the pale cuff of his shirt and the folds of cloth gathered round the wrist.",
  "Crop both pictures just below the chin and it’s the choice of cap that distinguishes the two outlines. Let the hands back in and we can tell which man has drawn his coat round him and which has made room to move.",
  "guide/dress"],
@@ -858,7 +858,7 @@ Object.assign(pairReadings,{
  '10_7/12_1':['Where would you stand?',
  'Somewhere below the feet of the man on the cross is an excellent place from which to admire Masaccio’s ceiling. The rows of square recesses narrow so sharply towards the back of the chapel that we can almost feel our heads tipping back to follow them.',
  'The ceiling in the Arnolfini Portrait is easy to overlook. A chandelier hangs from it, a bed crowds up against it and there is a much more tempting object a little further down the wall. The round mirror between the couple shows two more people at the entrance to the room.',
- 'Imagine asking someone inside each painting to point to us. In the chapel the long edges of the vault would help them judge the height of our eyes. In the bedroom one of the couple could simply look in the glass. The rather unnerving thought is that they might already have done so.',
+ 'Imagine asking someone inside each painting to point to us. In the chapel the long edges of the vault would help them judge the height of our eyes. In Van Eyck’s room one of the couple could simply look in the glass. The rather unnerving thought is that they might already have done so.',
  'guide/rooms'],
  '9_8/9_1':['What became of the giant?',
  'Both young men have a hand at the hip. Both have a head at their feet. It is quite possible to spend some time with Donatello’s marble David before noticing the second of these facts. The folds of his robe run almost to the ground and the curls below them seem at first to belong to the same cascade of stone.',
@@ -1997,6 +1997,30 @@ const Comparisons=(()=>{
    '343_2/345_1':'The chasuble and the Franciscan family tree',
    '343_2/345_2':'Angels in embroidery and paint'
  }
+ // Keep a bronze beside another bronze when the reader has already seen
+ // every pair by the sculptor. Use catalogue descriptions for other media too.
+ function medium(id){
+   return objectFiles[id]?.[1]?.toLowerCase().match(/\b(?:bronze|marble|terracotta|woodcut|etching|engraving|oil|tempera|fresco|vellum|embroid\w+|tapestry|stained glass|chalk|ink)\b/)?.[0]
+ }
+ function suggestedPair(ids,key){
+   const subject=pairReadings[key]?.at(-1)
+   const media=ids.map(medium).filter(Boolean)
+   let next,highest=-1,nearest=Infinity
+   for(const k of readings){
+     if(k===key||ReadingRoom.visited('compare/'+k))continue
+     const pair=k.split('/')
+     const score=pair.reduce((n,id)=>n+(ids.includes(id)?5:ids.some(i=>W[i].a===W[id].a)?2:0),0)
+       +(subject&&pairReadings[k].at(-1)===subject?1:0)
+       +(media.length&&pair.some(id=>media.includes(medium(id)))?0.5:0)
+     const distance=Math.min(...ids.flatMap(i=>pair.map(j=>Math.abs(W[i].year-W[j].year))))
+     if(score>highest||score===highest&&distance<nearest){
+       highest=score
+       nearest=distance
+       next=k
+     }
+   }
+   return next
+ }
  function detail(ids,section){
    const key=readingKey.get(canonical(ids.join('/')))
    const pair=section.querySelector('.pair')
@@ -2057,13 +2081,9 @@ const Comparisons=(()=>{
    source.innerHTML='<summary>Image credits and object records</summary>'
    source.append(noteBox)
    section.append(source)
-   const related=readings.filter(k=>k!==key).map(k=>{
-     const other=k.split('/')
-     const score=other.reduce((n,id)=>n+(ids.includes(id)?5:ids.some(i=>W[i].a===W[id].a)?2:0),0)
-     return {k,score}
-   }).sort((a,b)=>b.score-a.score)
-   const next=related[0].score?related[0].k:readings[(readings.indexOf(key)+1)%readings.length]
-   section.insertAdjacentHTML('beforeend','<div class="continuePair"><small>Another comparison</small>'+card(next)+link('compare','All comparisons →')+'</div>')
+   const next=suggestedPair(ids,key)
+   const suggestion=next?'<small>Another comparison</small>'+card(next):''
+   section.insertAdjacentHTML('beforeend','<div class="continuePair">'+suggestion+link('compare','All comparisons →')+'</div>')
    if(key){
      const back=document.createElement('button')
      back.className='returnPicture'

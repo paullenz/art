@@ -288,7 +288,7 @@ const Journeys=(()=>{
     const a=catalog().get(k)
     const t=VisualTrails.forWork(a.id)
     if(t)return `<a class="vtMore" href="${t.href}">Follow ${W[a.id].title} on a visual trail · ${t.title} →</a>`
-    const w=W[a.id],same=[...catalog()].find(([key,b])=>key!==k&&b.stops&&W[b.id].a===w.a&&b.id!==a.id)
+    const w=W[a.id],same=[...catalog()].find(([key,b])=>key!==k&&b.stops&&!info(key).at&&W[b.id].a===w.a&&b.id!==a.id)
     return same?`<a class="vtMore" href="#${same[0]}">More by ${artist(w).title} · ${same[1].name} →</a>`:`<a class="vtMore" href="#wander/${a.time}">Another ${a.time}-minute walk →</a>`
   }
   const tags={
@@ -369,7 +369,8 @@ const Journeys=(()=>{
 
     const [k,box,q]=DetailRoom.details.find(row=>row[0]===DetailRoom.daily())
     const list=VisualTrails.trails
-    const t=list.slice(day%list.length).concat(list.slice(0,day%list.length)).find(t=>t.pictures.slice(0,2).every(([v])=>![id,daily,k].includes(v)))
+    const options=list.slice(day%list.length).concat(list.slice(0,day%list.length)).filter(t=>t.pictures.slice(0,2).every(([v])=>![id,daily,k].includes(v)))
+    const t=options.find(t=>!info('trails/'+t.slug).at&&!main.querySelector('.also a[href^="#trails/'+t.slug+'/"]'))||options.find(t=>!info('trails/'+t.slug).at)||options[0]
     const html=`<section class="jrFeatures">
       <article><a href="#details/${k}"><small>Detail of the day</small><div class="jrCrop">${Explore.crop(k,box,'A detail to identify').replace('style="','style="--ratio:'+((W[k].size||artworkSize[k])[0]*box[2]/((W[k].size||artworkSize[k])[1]*box[3]))+';')}</div><h2>${q} →</h2></a>
       <a href="#details">Guess the detail · A set of five →</a></article>
@@ -391,12 +392,15 @@ const Journeys=(()=>{
       const heading=[...main.querySelectorAll('.detailPage>h2')].find(h=>h.textContent==='Subjects and artists from this period')
       const grid=heading?.nextElementSibling
       if(grid?.matches('.grid')){
-        const group=document.createElement('details')
-        group.className='jrList'
-        group.innerHTML='<summary>Subjects and artists from this period</summary>'
-        group.append(grid)
+        for(const a of grid.querySelectorAll('a.tile'))if(ReadingRoom.visited(a.hash))a.remove()
         heading.remove()
-        $('.also').append(group)
+        if(grid.childElementCount){
+          const group=document.createElement('details')
+          group.className='jrList'
+          group.innerHTML='<summary>Subjects and artists from this period</summary>'
+          group.append(grid)
+          $('.also').append(group)
+        }else grid.remove()
       }
     }
     if(page==='collection')shelves()

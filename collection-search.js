@@ -36,7 +36,51 @@ const CollectionSearch=(()=>{
  const women=new Set([68,72,73,74,145,149,150,169,179,183,184,216,218,219,220,221,317,318,343,344,345,346,347,348].map(id=>'a'+id))
  // Securely identified works for a “by women” query. Omit objects shown
  // for comparison, contested attributions and artists represented by a sitter.
- const byWomenIds=new Set('68_1 72_1 73_1 74_1 179_1 179_2 218_1 218_2 219_1 219_2 219_3 219_4 220_1 220_2 220_3 221_1 221_2 221_3 221_4 221_5 344_1 344_2 345_1 345_2 346_1 347_1 347_2 348_1'.split(' '))
+ const byWomenIds=new Set('68_1 72_1 73_1 74_1 179_1 179_2 218_1 218_2 219_1 219_2 219_3 219_4 220_1 220_2 220_3 221_1 221_2 221_3 221_4 221_5 344_1 344_2 345_1 345_2 346_1 347_1 348_1'.split(' '))
+ // A picture displayed on a profile is not necessarily by that artist.
+ // For explicit "by …" searches use the maker credit, excluding sitters,
+ // former attributions, source designs, examples and publisher credits.
+ const separateCredit={
+  '127_2':'Bernard van Orley · Pieter van Aelst the Younger workshop',
+  '149_1':'','149_2':'','149_3':'','150_1':'','150_2':'',
+  '169_1':'','169_2':'','169_3':'Serlio',
+  '183_1':'','183_2':'','193_1':'','197_1':'','197_2':'','197_3':'',
+  '218_3':'','219_1':'Sofonisba Anguissola',
+  '229_4':'Arnolfo di Cambio · Pietro','230_2':'Tino di Camaino and workshop',
+  '232_1':'Lorenzo Maitani','232_2':'Lorenzo Maitani and cathedral workshop',
+  '234_2':'Andrea Pisano','237_2':'Frederic Marès',
+  '248_2':'','315_2':'','326_2':'French school',
+  '343_1':'','343_2':'','349_2':'Hans Speckaert',
+  '344_1':'Maria Ormani · Maria di Ormanno degli Albizzi','344_2':'Maria Ormani · Maria di Ormanno degli Albizzi',
+  '347_1':'Charlotte Guillard','347_2':''
+ }
+ function makerWords(o,aliases){
+  // Keep names separate. Michel Colombe and Jean Perréal must not match
+  // "Jean Colombe", and "Michelangelo" alone means Buonarroti.
+  const separate=Object.hasOwn(separateCredit,o.id)
+  const credit=separate?separateCredit[o.id]:label(o).split(/\b(?:after|published by|commissioned by|formerly attributed to)\b/i)[0]
+  const makers=credit.split(' · ').map(makeSet)
+  const profile=artist(o),last=tokens(profile.title).at(-1)
+  if(o.a===192)makers.push(makeSet(profile.title))
+  if(!separate&&makers.some(set=>set.has(last)))makers.push(...aliases.map(makeSet))
+  for(const [id,role] of o.contributors||[]){
+   if(role==='design'&&/\bafter\b/i.test(label(o)))continue
+   if(/^(?:painting|engraving|carving and workshop|script|illumination|architecture|design|joint commission|joint attribution|principal figures|landscape|effigy|etching|bronze figures with Martin Lefort)$/.test(role))makers.push(makeSet(entry(id).title))
+  }
+  return makers
+ }
+ // Resolve abbreviated date ranges in documentary evidence such as
+ // "documented 1239–56" and "active 1509–55" before testing a year.
+ function profileYears(o){
+  const years=(o.life||'').replace(/(\d{4})\s*[–/-]\s*(\d{2})\b/g,(_,first,end)=>first+'–'+first.slice(0,2)+end).match(/\d{4}/g)?.map(Number)||[]
+  // An event can describe the history of the picture after the artist's
+  // death. Avoid treating the last event as a death date.
+  const recorded=Number(String(o.ev?.[0]?.[0]).match(/\d{4}/)?.[0])
+  const start=years.length>1?years[0]:Math.min(years[0]||o.year,o.year)
+  const finish=years.at(-1)||o.year
+  const active=recorded&&recorded>=start&&recorded<=finish?recorded:start
+  return [start,finish,active]
+ }
  const regionFor=a=>a.region||(['a6','a12','a13','a19','a20','a21'].includes(a.id)?'Northern Europe':'Italy')
  let rows,lexicon,more,titles
  function index(){
@@ -75,8 +119,10 @@ const CollectionSearch=(()=>{
    const body=makeSet(text)
    const titleWords=makeSet(title)
    const parts=work?[material,place,by,a.city,copy,description]:[a.city,copy]
-   const section=artistPage?'Artists':work?'Artworks':'Essays and subjects'
-   return {o,title:tokens(title).join(' '),titleWords,priority,meta,body,parts,section,location,work,artistPage}
+   const section=artistPage?'Artists':work?'Pictures':'Essays and subjects'
+   const makers=work?makerWords(o,names.get(o.a)||[]):null
+   const years=artistPage?profileYears(o):null
+   return {o,makers,years,title:tokens(title).join(' '),titleWords,priority,meta,body,parts,section,location,work,artistPage}
   })
   for(const term of [...plurals,'perspective','renaissance','grisaille','triptych','tapestry','altarpiece','fresco','portraiture','Uffizi','Rijksmuseum','watercolour','manuscript','etching','sculpture','colour','tempera','bronze','Prado','Venice','Louvre'])remember(term)
   // The short readings have their own titles. Include their actual content as
@@ -100,7 +146,7 @@ const CollectionSearch=(()=>{
  }
  function parse(raw){
   let from=0,to=9999,active=0,dated=false
-  let plain=raw.toLowerCase()
+  let plain=raw.toLowerCase().trim()
    .replace(/\b(?:da\s*vinci|di vinci|de vinci)\b/g,'da vinci')
    .replace(/\bvaneyck\b/g,'van eyck')
    .replace(/\bmichel angelo\b/g,'michelangelo')
@@ -120,20 +166,23 @@ const CollectionSearch=(()=>{
     from=(c-1)*100+1;to=c*100;dated=true;return ' '
    })
   if(/^\s*\d{4}\s*$/.test(plain)){from=to=Number(plain);dated=true;plain=''}
-  const female=/\b(?:women|woman|female)\s+(?:artists?|painters?|makers?)\b|\bart by women\b/
-  const byWomen=/\bby (?:women|a woman|female)(?:\s+(?:artists?|painters?))?\b/.test(plain)&&!/^art by /.test(plain)
-  if(byWomen)plain=plain.replace(/\bby (?:women|a woman|female)(?:\s+(?:artists?|painters?))?\b/,' ')
+  const female=/\b(?:women|woman|female)\s+(?:artists?|painters?|makers?)\b/
+  const byWomen=/\bby (?:women|a woman|female)(?:\s+(?:artists?|painters?))?\b/.test(plain)
+  if(byWomen)plain=plain.replace(/^art by /,'by ').replace(/\bby (?:women|a woman|female)(?:\s+(?:artists?|painters?))?\b/,' ')
   const womenOnly=female.test(plain)
   if(womenOnly)plain=plain.replace(female,' ')
   let words=tokens(plain)
   // A title such as “Painting in Venice” takes precedence over a format filter.
   const literal=words.length>1&&titles.has(cleanTitle(raw))
+  const credited=!literal&&plain.trim().match(/^(?:(?:art|(?:art)?works?|pictures?|paintings?|prints?|engravings?|drawings?|sculptures?|portraits?)\s+)?by\s+(.+?)(?:\s+(?:in|from|at)\s+.+)?$/)
+  const maker=credited?tokens(credited[1]):[]
+  if(maker.length&&/^art by /.test(plain))words=words.filter(w=>w!=='art')
   const paintingOnly=!literal&&/\bpaintings? (?:of|by|in|from)\b|\bpaintings\s*$/.test(plain)
-  const workOnly=byWomen||paintingOnly||!literal&&/\b(?:(?:art)?works?|pictures?) (?:of|by|in|from)\b|\b(?:artworks|pictures)\s*$/i.test(plain)
+  const workOnly=!!maker.length||byWomen||paintingOnly||!literal&&/\b(?:(?:art)?works?|pictures?) (?:of|by|in|from)\b|\b(?:artworks|pictures)\s*$/i.test(plain)
   const artistOnly=womenOnly||!literal&&/\b(?:artists?|painters?) (?:in|from|active)\b|\b(?:artists?|painters?)\s*$/i.test(plain)
   if(!literal&&(words.length>1||workOnly||artistOnly))words=words.filter(w=>!['painting','work','works','artwork','artworks','picture','artist','painter'].includes(w))
   words=[...new Set(words)]
-  return {words,from,to,active,dated,workOnly,artistOnly,womenOnly,byWomen,paintingOnly,begin:words.slice(0,-1),last:words.at(-1)||''}
+  return {words,maker,from,to,active,dated,workOnly,artistOnly,womenOnly,byWomen,paintingOnly,begin:words.slice(0,-1),last:words.at(-1)||''}
  }
  function within(row,q){
   const {o,artistPage,work,location}=row
@@ -143,11 +192,13 @@ const CollectionSearch=(()=>{
   if(region!=='All regions'&&region!==location&&!(region==='Northern Europe'&&['Low Countries','Germany','France','England'].includes(location)))return false
   if(q.workOnly&&!work||q.artistOnly&&!artistPage||q.womenOnly&&!women.has(o.id))return false
   if(q.byWomen&&!byWomenIds.has(o.id))return false
+  if(q.maker.length&&!row.makers.some(person=>has(person,q.maker)))return false
+  if(q.maker.length===1&&q.maker[0]==='michelangelo'&&o.a===35)return false
   if(q.paintingOnly&&!/\b(?:oils?|tempera|fresco|paint(?:ed|ing)?|mural|distemper|watercolou?r|gouache|pigments?)\b/i.test(row.parts[0]))return false
   if(q.active){
-   const yrs=o.life?.match(/\d{4}/g)||[]
-   const start=artistPage&&/active in/i.test(query)?o.ev?.[0]?.[0]?.match(/\d{4}/)?.[0]:null
-   return artistPage&&q.active>=+(start||yrs[0]||o.year)&&q.active<=+(yrs.at(-1)||o.year)
+   if(!artistPage)return false
+   const [first,last,recorded]=row.years
+   return q.active>=(/active in/i.test(query)?recorded:first)&&q.active<=last
   }
   return o.year>=q.from&&o.year<=q.to
  }
@@ -242,7 +293,10 @@ const CollectionSearch=(()=>{
  function tile(item,group){
   const {o,row,why}=item
   const reason=why?'<span class="searchReason">'+htmlText(why)+'</span>':''
-  if(group==='Artists')return `<a class="tile" href="#${o.id}"><span>${o.title} →</span><small>${[o.life,o.city,o.keys.length+' '+(o.keys.length===1?'work':'works')].filter(Boolean).join(' · ')}</small>${reason}</a>`
+  if(group==='Artists'){
+   const context=catalogueHeadings[o.id]||o.keys.length+' '+(o.keys.length===1?'picture entry':'picture entries')
+   return `<a class="tile" href="#${o.id}"><span>${o.title} →</span><small>${[o.life,o.city,context].filter(Boolean).join(' · ')}</small>${reason}</a>`
+  }
   const [href,title,by,id]=row||[o.id,o.title,[o.displayYear||o.year,label(o)].join(' · '),o.id==='t59'?'143_2':o.im||o.id]
   return `<a class="tile" href="#${href}">${img(id,'')}<small>${htmlText(by)}</small><span>${htmlText(title)}</span>${reason}</a>`
  }
@@ -250,7 +304,7 @@ const CollectionSearch=(()=>{
  const stateKey=()=>JSON.stringify([route,category,region,query])
  function results(hits,routes){
   const groups=[]
-  for(const name of ['Artists','Artworks','Essays and subjects','Ways to explore','Mentioned in the text']){
+  for(const name of ['Artists','Pictures','Essays and subjects','Ways to explore','Mentioned in the text']){
    const list=name==='Ways to explore'?routes:hits.filter(x=>x.section===name)
    if(!list.length)continue
    let priority=list[0].score
@@ -310,7 +364,11 @@ const CollectionSearch=(()=>{
    }
   }
   count.textContent=total+(total===1?' result':' results')+(correction?' for “'+correction+'”':'')
-  box.innerHTML=total?results(hits,routes):'<div class="searchEmpty"><h2>No matches</h2><p>Try a surname, part of a title or a shorter phrase.</p><button type="button" data-reset-search>Clear search and filters</button></div>'
+  // A named sitter or historical figure can still have a useful profile
+  // even when there is no picture credited to that person.
+  const profile=!total&&q.maker.length&&category==='Everything'&&region==='All regions'&&rows.find(r=>r.artistPage&&has(r.titleWords,q.maker))
+  box.innerHTML=total?results(hits,routes):profile?
+   '<div class="searchEmpty"><h2>No matching pictures credited to this artist</h2>'+link(profile.o.id,'Read about '+profile.o.title+' →')+'</div>':'<div class="searchEmpty"><h2>No matches</h2><p>Try a surname, part of a title or a shorter phrase.</p><button type="button" data-reset-search>Clear search and filters</button></div>'
   if(focused)[...box.querySelectorAll('.tile')].find(a=>a.hash===focused)?.focus({preventScroll:true})
  }
  document.addEventListener('click',event=>{
