@@ -1054,7 +1054,7 @@ Object.assign(library.chapters,{
    "^r7Darius",
    "^darius",
    "#What the tribunal wanted to know",
-   "On 18 July 1573 Paolo was questioned about a Last Supper painted for the Dominican refectory of Santi Giovanni e Paolo. A fire had destroyed the previous painting by Titian. The new canvas stretched across nearly thirteen metres. Large enough, as the officials had noticed, to accommodate armed Germans, a fool with a parrot and a servant whose nose was bleeding.",
+   "On 18 July 1573 Paolo was questioned about a Last Supper painted for the Dominican refectory of Santi Giovanni e Paolo. A fire had destroyed the previous painting by Titian. The new canvas was just over thirteen metres wide. Large enough, as the officials had noticed, to accommodate armed Germans, a fool with a parrot and a servant whose nose was bleeding.",
    "%",
    "One early exchange concerned the suggestion that the dog might be replaced with Mary Magdalene. Paolo explained his difficulty in terms of the composition. A dog occupies a low horizontal patch of pavement. A kneeling woman has a head which must go somewhere, a face capable of attracting attention and an important relationship to the man seated immediately above her. Try making the substitution.",
    "The examiners were particularly interested in the licence a painter might claim to introduce incidental figures. Paolo invoked the liberties taken by poets and madmen. He could also be painstakingly literal about his trade. When there was space to spare he filled it with inventions. A patron who paid for a vast canvas expected to receive a great deal of painting.",
@@ -1269,7 +1269,7 @@ Object.assign(lookingGuides,{
     400,
     221,
     "A second entrance",
-    "Walk up these stairs in imagination. How much of the central table can you see from the bottom?"
+    "Choose one of the two staircases and climb it in imagination. How much of the central table can you see from the bottom?"
    ]
   ]
  ]

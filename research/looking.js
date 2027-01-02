@@ -234,8 +234,8 @@ Object.assign(library.chapters, {
       "#A conversation conducted with hands",
       "!22_10",
       "The little Baptist kneels with his hands together. Mary’s right hand gathers him in. Her left hangs out over the other infant, Christ, whose raised fingers answer the kneeling child. Between the hovering hand and the blessing, the angel points back across the picture.",
-      "Trace the upper surface of Mary’s projecting hand from the wrist to the knuckles. Beyond the fingers there is scarcely anything solid against which to measure their reach. The tips catch a little light while the underside withdraws into shadow. We read an interval of air between the hand and the child’s head without needing to know its size.",
-      "Foreshortening conceals some of the length of the fingers. The gradual shading underneath, Leonardo’s sfumato, tells us which way the palm faces. Flatten all the values to a single silhouette and you will discover just how odd a shape that familiar gesture makes.",
+      "Follow Mary’s left hand from wrist to knuckles. Beyond the fingers there’s scarcely anything solid to measure against. The tips catch a little light while the underside withdraws into shadow.",
+      "Foreshortening conceals some of the length of the fingers. How much does the gradual shading of the palm, Leonardo’s sfumato, tell us about the gesture? Reduce the hand to a silhouette and see what an odd shape it makes.",
       "The angel offers a useful contrast. One long projecting finger travels across a dark interval. Its destination matters a great deal. A slight ambiguity in the expression of the person pointing is something we can live with. An ambiguous direction would change the relationships of the whole group.",
       "^lookc21",
       "#A fingerprint above a shoulder",
@@ -466,18 +466,18 @@ const lookingGuides={
  [116,393,145,172,'Arrest','Go down again. Follow the torches and the crush of heads to the struggle in the garden.'],
  [433,230,63,91,'At the column','Cross to the sunlit courtyard near the centre. The exposed figure is hemmed in by raised arms.'],
  [724,438,114,111,'Out through the gate','Move to the lower right, beside the kneeling donor. The dark cross passes across the crowd.'],
- [551,27,93,57,'The distant hill','Follow the road uphill to three crosses on the skyline. Look down the right edge for the episodes still to come.']
+ [551,27,93,57,'The distant hill','Follow the road uphill to the higher group of three crosses on the skyline. Look down the right edge for the episodes still to come.']
  ]],
  t17:['16_8',[
  [304,542,371,210,'The nearest plane','Start with the two soles. Notice how the toes overlap and how little of the tops of the feet you can see.'],
  [265,303,355,289,'The length of the legs','Follow the folds from the ankles to the pelvis. Which part of the legs can you picture but barely see?'],
- [226,165,360,170,'The rise of the chest','Find the small interval between the chest and the chin. Which hides part of the throat?'],
+ [226,165,360,170,'The rise of the chest','How much of the throat can you still see between the chest and the chin?'],
  [336,37,227,164,'The head and its support','Look at the pillow behind the head. Imagine lowering the head until it rests directly on the slab. What would disappear?']
  ]],
  t20:['22_10',[
  [427,599,91,73,'Cloth against cloth','Trace the pale strip curling over the angel’s shoulder. Notice where it keeps a clean edge.'],
  [422,518,67,78,'The angel’s cheek','Start at the mouth and move towards the ear. Where does the shadow begin?'],
- [334,548,81,49,'The hovering hand','Compare the lit knuckles with the underside of the hand. Which edge tells you most about the direction of the palm?'],
+ [334,548,81,49,'The hovering hand','Compare Mary’s lit knuckles with the underside of her hand. Which edge tells you most about the direction of the palm?'],
  [72,303,135,102,'The distant landscape','Look from the dark rocks to the pale forms behind. Find a crisp edge and a gradual transition in the same opening.']
  ]]
 }

@@ -290,10 +290,10 @@ Object.assign(lookingGuides,{
  [266,217,148,115,'A private enquiry','Follow Peter’s head towards John. Can you isolate Judas by following the nearest elbow back up to its owner?'],
  [520,190,174,103,'A finger and two hands','Thomas raises a finger. Philip brings his hands towards his chest. Imagine exchanging the two gestures.'],
  [336,291,137,57,'A shared dish','Look at the interval between the reaching hands of Judas and Christ. How close are they to touching anything?'],
- [404,295,183,52,'An offering','Compare the two palms of Christ above the table. Which hand seems ready to receive, and which to offer?']
+ [404,295,183,52,'An offering','Compare Christ’s hands above the table. Which seems ready to receive, and which to offer?']
  ]],
  t22:['21_3',[
- [50,337,146,117,'The first couple','Trace the gap between Adam and Eve. What links them? Check what the small animal on the left has in its mouth.'],
+ [50,337,146,117,'The first couple','Trace the gap between Adam and Eve. What links them? Just outside the lower left corner of the marked area, can you make out what the little animal has in its mouth?'],
  [323,178,319,130,'Round the pool','Follow one circuit of riders. Where might a rider leave the procession?'],
  [258,340,76,67,'A fragile enclosure','Find the pair within the transparent globe. What supports them from below?'],
  [235,261,140,84,'Birds at the water','Use the nearest person to estimate how large one of these birds would be.'],

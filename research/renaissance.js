@@ -1569,7 +1569,7 @@ Object.assign(library.chapters, {
   "lines": [
    "#A Medici family portrait",
    "!28_5",
-   "The cardinal on our left is Giulio de’ Medici. In a few years he will sit in the central chair himself, under the name Clement VII. By the time he flees to the fortress in May 1527 the man in red examining an illuminated book will have been dead for more than five years. The painter will have been dead for seven.",
+   "The cardinal on our left is Giulio de’ Medici. In a few years he will sit in the central chair himself, under the name Clement VII. By the time he flees to the fortress in May 1527 the man in red with the illuminated book will have been dead for more than five years. The painter will have been dead for seven.",
    "The metal bell and the magnifying lens suggest a world in which somebody can summon assistance and inspect an exceptionally expensive object in peace. The remarkable thing about the next stage of the story is how little of the structure supporting that peace had to go wrong before it collapsed.",
    "^renz7_2",
    "#The portrait at arm’s length",
@@ -1626,7 +1626,7 @@ Object.assign(lookingGuides, {
     166,
     208,
     "Learning by watching",
-    "Start with the man bent over the tablet. Trace the rising arc of heads above him. Which student seems ready to explain the demonstration to somebody else?"
+    "At the bottom right, find the man bending over a tablet. Follow the rising arc of heads above him. Which student seems ready to explain the demonstration to somebody else?"
    ],
    [
     494,
