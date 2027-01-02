@@ -195,7 +195,7 @@ const discoveryReadings = [
     "The familiar title, The Birth of Venus, can leave us looking for an event that has already happened. As the Uffizi points out, what we see is the next episode, the goddess arriving on land.",
     "The open cloak gives us some idea how different Venus will look a moment later.",
     "Follow the wind. It blows the hair towards the land and gives the cloak a life of its own. The two bodies at the left barely need the sea at all.",
-    "The wind is still blowing. Somewhere between the rim and the beach Venus is going to have to shift her weight to the other foot."
+    "Somewhere between the rim and the beach Venus is going to have to shift her weight to the other foot."
   ], "discover/17_14", "See what it takes to wake the god of war", 2],
   ["18_8", "How deserted is this desert?", "From Saint Francis’s retreat among the rocks we can still see the town.", [
     "Bellini has given him somewhere to read, a little shelter from the weather and a surprising amount of carpentry.",
@@ -214,14 +214,14 @@ const discoveryReadings = [
   ["22_6", "The cost of a line", "How far can Leonardo get on a single dip of the pen?", [
     "That depends very much on which side of this valley he’s drawing.",
     "On the steep bank to the right the pen keeps having to change its mind. A ledge ends, a clump of vegetation intervenes, another piece of rock starts up at a different angle. Quite short distances take a great many strokes.",
-    "An inscription dates the sheet to 5 August 1473. It is tempting to imagine Leonardo looking out over a valley on that summer day, recording the view in a single sitting.",
+    "An inscription dates the sheet to 5 August 1473.",
     "The date gives us a firmer answer to when than to where. A drawing can bring together a bank seen close at hand and a prospect studied from a different stretch of the path.",
     "Out on the plain a single movement of the hand can cover what looks like half a mile. Leave a little clean paper between two lines and there is room for water, air or a stretch of level ground.",
     "The pen has bounded across an entire field in the time it took to negotiate a crack in the rock."
   ], "discover/4_11", "Look across a landscape divided into working fields", 2],
   ["29_3", "Before the thunder", "A man leans on a staff. Across the water a woman feeds a child. Which of them has noticed the lightning?", [
     "There’s no obvious move towards shelter on either bank.",
-    "Look for a way of bringing the two adults together. There is a bridge, but it is a long way behind them. The foreground offers a clear view across the interval and little help in negotiating it.",
+    "Look for a way of bringing the two adults together. There is a bridge, but it is a long way behind them.",
     "Cover the sky. You still have the problem of explaining the relationship between these people. What you lose is the expectation that something quite definite is about to happen.",
     "In 1530 Marcantonio Michiel saw the painting in the collection of Gabriele Vendramin. His short account begins with a landscape and a storm.",
     "We may never settle what connects the two people. We can be fairly sure what both are about to hear."
@@ -256,7 +256,7 @@ const discoveryReadings = [
     "Uncover the faces. In that crush Giotto has managed to reserve a sliver of space for two men to look straight at one another. Is the kiss still to come?"
   ], "discover/19_4", "Find the arrest in Memling’s crowded Jerusalem", 3],
   ["2_7", "Which mourner moves like an angel?", "Most of the mourners have their hands full. One man has flung his arms behind him.", [
-    "Mary supports Christ’s head. Another mourner holds his feet. Two figures with their backs to us bend over the body, shutting off our view of much of the space between them.",
+    "Mary supports Christ’s head. Another mourner holds his feet.",
     "The angels have the whole sky to move in. One hurtles head first towards the ground, another flings out both arms, and a third twists round in flight.",
     "Two of the people closest to us are almost as hard to read as they would be in a real crowd. We have the slope of a shoulder and the bend of a back to go on.",
     "Above them a man leans so far forward that it seems only the backward sweep of his arms keeps him on his feet. His sleeves spread out like wings.",
@@ -404,7 +404,7 @@ const discoveryReadings = [
   ], "discover/13_1", "See how many people it takes to lower this body", 4],
   ["135_3", "Picking up the censer", "Before anyone can swing this censer, there’s the small matter of sorting out the chains.", [
     "Incense goes inside. The smoke comes out through the elaborate openwork above. The long chains allow the person swinging the censer to keep a sensible distance from the heat.",
-    "Lift one chain too soon and the whole thing will tip. Which loops on the floor would tighten first?",
+    "Lift one chain too soon and the whole thing will tip.",
     "An engraver could have drawn the censer hanging in use, its chains stretched into straight lines. Laying them down gives each length of metal a chance to twist, overlap and cast a shadow.",
     "At each crossing Schongauer has to decide which link goes underneath. He leaves a gap in its outline just wide enough for the next link to pass in front. A single line carried too far could solder two links together.",
     "Go back to the top and imagine all the chains pulled tight. How much of the small Gothic building in the middle would you still be able to see?"
@@ -516,14 +516,14 @@ const discoveryReadings = [
   ["17_12", "The flowers between two women", "A few flowers have escaped from a woman’s mouth. By the next figure there are enough to cover a dress.", [
     "Start on the right of Botticelli’s garden. The blue cheeks of the west wind bulge. The trees bend and the woman he catches turns her head back even as her feet carry her away.",
     "The little trail from her lips appears to lead straight into the flowered cloth beside her.",
-    "In the story of Chloris and Flora these two women can be read as successive appearances of one person. Botticelli lets the flowers make the crossing between them.",
+    "In the story of Chloris and Flora these two women can be read as successive appearances of one person.",
     "In Ovid’s Fasti, Flora looks back on the time when she was Chloris. She tells of the west wind’s pursuit of her and the garden that came into her possession. The woman telling the story knows what became of the frightened figure running away.",
     "Over on the left three women have linked hands to dance. How lightly their fingers touch after that uncomfortable grip on the right."
   ], "discover/17_13", "Watch another gust blow Venus towards the shore", 6],
   ["21_3", "A precarious seat in the garden", "Pick a rider circling the pool. How secure is that seat?", [
     "From a distance one smoothly rounded back leads into the next. Together the animals make a remarkably neat ring.",
     "In a larger view, the riders come apart into small groups. More than one person balances on a single animal.",
-    "Below the procession the fruit has got out of hand. A berry that would normally disappear into a mouth can occupy several people. Birds have acquired a similar advantage over their human neighbours.",
+    "Below the procession the fruit has got out of hand. A berry that would normally disappear into a mouth can occupy several people.",
     "On the left wing a few figures stand well apart in a green landscape. Our eyes can travel a long way between one body and the next. In the middle panel almost every such interval has filled up.",
     "Go back to your rider. At what distance does the danger of falling off disappear into the pleasure of a pattern?"
   ], "discover/42_1", "Find a place to lie down after the festivities", 6],
@@ -576,7 +576,7 @@ const discoveryReadings = [
     "Pass the flame from left to right and the shadow cast by the frame will change sides. The shadow on the stone will stay where Duccio painted it.",
     "The Met records candle burns on the lower edge of the frame. At some point a flame came rather too close.",
     "Just behind the painted stone, the child reaches up to Mary’s veil. His fingers press the cloth against her face, giving us another, more intimate measure of distance.",
-    "The whole object is roughly the size of a sheet of writing paper. Imagine holding it close enough for your thumb to rest on the frame, almost within reach of that other hand."
+    "Imagine holding the panel close enough for your thumb to rest on the frame, almost within reach of that other hand."
   ], "discover/0_1", "Move back far enough to see an entire throne", 7],
   ["3_6", "Three days looking for a twelve-year-old", "Mary has found her son in Jerusalem. He’s standing there with his arms folded.", [
     "There’s just room between them for Mary to put out a hand.",
@@ -621,7 +621,7 @@ const discoveryReadings = [
   ], "discover/28_4", "See how a weaver breaks up a reflection", 7],
   ["30_7", "Red above the high altar", "How small can you make the picture and still follow the gesture of the man in red with his back to us?", [
     "At the foot of the altarpiece he’s thrown his arms up. We can look over his shoulder to see what has startled him.",
-    "The red turns up again high above him in Mary’s dress. Her arms open out too. Carry the movement higher still and you meet the figure bending down from the top.",
+    "The red turns up again high above him in Mary’s dress. Her arms open out too.",
     "The people at ground level have a much less satisfactory view than ours. A shelf of cloud and a crowd of small bodies hang directly over their heads.",
     "Titian painted the Assumption for the high altar of the Frari in Venice. Someone entering the church could see the great blocks of colour long before they could distinguish the expression on a single face.",
     "Across the length of the church the eye can travel up several metres of painted wood panel in an instant. Come closer and the rising diagonal of red becomes a man stretching after someone passing out of reach."
@@ -681,7 +681,7 @@ const discoveryReadings = [
     "How readily we furnish the rest of the room on the evidence of two tiny marks."
   ], "discover/44_3", "Give another scholar a room to work in", 0],
   ["43_30", "A crack in the king’s collection", "Four versions of a portrait survive. Which one did Charles I own?", [
-    "In about 1639 Abraham van der Doort took stock of the king’s pictures. He noted the old man’s black cap, the colour of his gown and the way his sleeves hide both hands. An excellent description, with one drawback. A good copy would fit it too.",
+    "In about 1639 Abraham van der Doort took stock of the king’s pictures. He noted the black cap and the sleeves hiding both hands. An excellent description, with one drawback. A good copy would fit it too.",
     "Fortunately van der Doort carried on. The reddish background, he added, was ‘all crackt’.",
     "Today you could examine the picture quite closely and miss the crucial evidence. Someone has covered the cracks.",
     "The National Gallery describes the reddish paint as a single thick application that cracked while drying. Both the method and the colour raised doubts about the attribution. The Gallery considers this a likely copy of a lost portrait.",
@@ -690,7 +690,7 @@ const discoveryReadings = [
   ], "discover/149_2", "Find clues on the back of a miniature", 0],
   ["148_1", "A cap in the middle of a sentence", "Try reading round the rim of this miniature while keeping the young duke upright.", [
     "His rank is spelt out on the left. Follow the letters upwards and you run straight into Henry’s cap.",
-    "On the far side the writing heads downhill again. The cap does the work of a punctuation mark.",
+    "On the far side the writing heads downhill again.",
     "A second inscription runs straight across the blue. The head interrupts it too, but the two ends sit on a horizontal line. It takes much less effort to connect them.",
     "The two arrangements give the miniature different characters. Read around the edge and it has something of the formality of a medal. Read across the centre and we are face to face with a boy.",
     "Give the miniature a quarter turn in your imagination. The letters come obligingly upright. The duke, unfortunately, goes over on his side."
@@ -704,14 +704,14 @@ const discoveryReadings = [
     "Meanwhile, there she is at eighteen. Perhaps her name was just too obvious to write down."
   ], "discover/149_2", "See the back of this miniature", 0],
   ["152_1", "Which would you paint first?", "The beard or the collar?", [
-    "The beard ends in a long point on our left. Enlarge it until you can see the fine hairs beside the slanting lines of the collar.",
-    "A brush loaded with white has two ways past the beard. Steer round every last hair or paint straight over the ends.",
+    "Enlarge the pointed end of the beard on our left until you can see the lines of the collar.",
+    "With a brushful of white you could steer round every last hair.",
     "Paint over the ends and you’d have to come back with a fine brush to put them in again. Who could tell afterwards which way you’d done it?",
     "Move outwards until the little ring above the frame comes back into view. The face that filled your screen has become something a person could carry.",
     "At that smaller scale the few lines beneath the chin already suggest the shape of a collar. The face is clear enough to recognise before the clothes have acquired much colour."
   ], "discover/150_2", "Inspect a collar in full splendour", 0],
   ["153_2", "An interruption", "Call Guillaume Budé’s name. How much of him turns towards you?", [
-    "A thin line crosses the blue at the left and almost disappears against a black sleeve. It emerges below his fingers as the point of a quill touching the page.",
+    "The point of Budé’s quill is still touching the page.",
     "The Met translates the thought in Budé’s book. Getting what you want is a pleasure. A greater achievement is to learn to want only what you need.",
     "A royal librarian could have surrounded himself with shelves of possessions. Budé has room for one open volume, a pen and a moment to consider what he has written.",
     "His face has turned towards us. One hand keeps the book open. The other has scarcely stirred.",
@@ -726,7 +726,7 @@ const discoveryReadings = [
   ], "discover/20_5", "Sort living flowers from painted ones", 0],
   ["150_2", "Two queens in a drawer", "Suppose you had to send someone to fetch this miniature of Elizabeth from a drawer containing several more. What instructions would you give?", [
     "The gold bars get smaller as they climb the dark rolls of cloth at her shoulders. A useful clue, if your messenger has good eyesight.",
-    "A pale line runs down from the ruff on our right. Would you risk calling it fur?",
+    "A pale line runs down from the ruff on our right.",
     "Follow that line down to the folded hands. All that glitter comes to rest on a few almost horizontal fingers.",
     "An early keeper of Charles I’s pictures, Abraham van der Doort, could record something we lose when we see the portrait as a disc against a plain background. He had a white ivory box to describe as well.",
     "For a person looking through a collection, the first clue to the sitter might have been the feel of the container before the lid was even opened.",
@@ -748,8 +748,8 @@ const discoveryReadings = [
     "Follow the carpet in the other direction, as someone coming into the church might, and you encounter the end of his life before the beginning."
   ], "discover/27_2", "See the mother holding her grown son", 1],
   ["13_6", "Directions for a late arrival", "Where in this crowded church is Mass being said?", [
-    "For a baptism I’d send you to the left. To visit a dying parishioner, to the right. For Mass we’ll need to get past the crowd.",
-    "The cross would make an excellent landmark if it didn’t get in the way. Peer past the upright to find the priest at the altar, far back in the middle panel.",
+    "There’s a baptism in progress on the left and a deathbed on the right. Both are easier to find.",
+    "Peer past the upright of the cross to find the priest at the altar, far back in the middle panel.",
     "At Mass the priest raises the consecrated bread. In the painting that small pale object and the body on the cross appear along much the same line of sight.",
     "For the worshippers the connection between them was central to the sacrament. The scale of the cross makes the connection visible even from a position far behind the people standing closest to the altar.",
     "Down below, the congregation seems to be getting on with a lifetime’s business from birth to death.",
@@ -764,7 +764,7 @@ const discoveryReadings = [
   ], "discover/26_1", "Walk round a very different church by Bramante", 1],
   ["27_3", "Which way up is the ceiling?", "Turn the photograph until everyone sitting along one wall is upright. What have you done to the people opposite?", [
     "At the two short ends there are still people sitting sideways. Even a quarter turn only transfers the difficulty to somebody else.",
-    "You could turn a book with this photograph in it. In the chapel you have to turn yourself. The Vatican plan shows where the painted seats lie in relation to the walls.",
+    "The Vatican plan shows where the painted seats lie in relation to the walls.",
     "The scenes along the centre of the ceiling change direction too. The long sides of the room provide a steady guide to the arrangement, even as individual figures turn.",
     "The curved surface of the vault changes the experience again. The great seated prophets and sibyls occupy the transition between wall and ceiling. From below they seem to sit above us on the sides of a building.",
     "A photograph that spreads both sides out on a flat page trades that experience for something useful. We can compare figures facing each other across the chapel without moving our heads.",
@@ -778,9 +778,9 @@ const discoveryReadings = [
     "Follow the light from the lamp into the smoky air and see how much company the servants have overhead."
   ], "discover/22_100", "Move round to the long side of Leonardo’s table", 1],
   ["81_1", "Is that a table or a tray?", "The meal has arrived. Has anyone put it down yet?", [
-    "Below the great expanse of red bedcover there’s a much smaller piece of striped cloth. Follow a stripe to the point where it turns over the edge.",
+    "In the middle of the picture, follow a stripe on the cloth under the plates until it turns over the edge.",
     "A hand comes close to the plates. Just below, a woman’s head seems almost to support the meal.",
-    "There is scarcely room to fit a table leg beneath the cloth without running into a woman. A tray would explain the position of the hands. We can see the meal far more clearly than the support.",
+    "We can see the meal far more clearly than what’s supporting it.",
     "The scene is the birth of Mary. Food for the mother and water for the baby have to arrive in the room together. Several people have their hands occupied carrying or offering things.",
     "A tray would make this a moment in the delivery of a meal. A table would suggest that the room has already been arranged for it. The distinction changes how long we expect the women to stay.",
     "We can see exactly where the cloth bends. As for what’s underneath, a table could hide its legs very nicely in this crowd."
@@ -792,7 +792,7 @@ const discoveryReadings = [
     "The woman with the child has both arms occupied. The woman at the back may have done just as much to make this bath possible."
   ], "discover/25_1", "Follow the water into another busy household", 1],
   ["161_2", "The brightest thing in the room", "An angel has come to visit Mary. Why do we keep looking over their heads?", [
-    "Make the picture small enough for the shadows to run together. A white sleeve rises on the left. A red dress breaks at the knee and trails across the floor.",
+    "Make the picture small enough for the shadows to run together. A white sleeve and a red dress still stand out.",
     "That’s enough to see two people kneeling. Above them, one bright rectangle seems to demand just as much attention.",
     "Put a fingertip over that bright patch. How much more room do the figures below seem to have for their conversation?",
     "In a larger view the bright rectangle resolves into buildings beyond the room. Other small patches of light higher up belong to pictures hanging inside it.",
@@ -858,18 +858,18 @@ const discoveryReadings = [
   ], "discover/15_7", "Send the dogs back into the trees", 2],
   ["43_10", "A knight in a narrow lane", "What’s the turning circle of a lance?", [
     "The shaft runs out of the picture at the upper right. We have to allow for a length of weapon we can’t even see.",
-    "Follow it back through the branches to the rider. A fine weapon in the open. What if it catches in a tree?",
+    "Follow it back through the branches to the rider’s hand.",
     "A horse can bend its neck and adjust its footing from one step to the next. A long straight shaft has to turn all at once. A small movement at the rider’s hand describes a much wider arc at the tip.",
     "Down by the horse’s feet the dog can turn in an instant and get under almost anything.",
     "Which of the three has the easiest journey to the distant buildings? My money’s on the dog."
   ], "discover/44_7", "Find out what armour leaves exposed", 2],
   ["43_29", "What are the travellers missing behind them?", "Hide the sky. How much of a hurry would you say these people were in?", [
-    "Lot looks down the road ahead. One daughter has a great blue bundle balanced on her head and every reason to keep her neck steady.",
-    "The other carries a box and what look like provisions on a stick. Who’s got time to admire the sky?",
-    "Look for the small horizontal patches of colour at the foot of the great columns of smoke. A city has become a narrow strip of land.",
+    "Lot looks down the road ahead. One daughter balances a great blue bundle on her head.",
+    "The other carries a box and what look like provisions on a stick.",
+    "Uncover the sky. At the foot of those great columns of smoke are a few small patches of colour. A city has become a narrow strip of land.",
     "In Genesis the family is warned to flee without looking back. Lot’s wife disobeys and becomes a pillar of salt. The direction in which these travellers look is a matter of survival.",
     "Dürer gives the spectator a freedom denied to the people on the road. We can keep returning to the burning city, looking for the very thing they have been told to put behind them.",
-    "When you put the sky back, try keeping your own eyes on the road."
+    "Now try keeping your own eyes on the road."
   ], "discover/29_3", "Wait for another sky to break open", 2],
   ["18_10", "How do you get onto this terrace?", "A man in brown appears to have joined the children on the terrace. Try finding his feet.", [
     "The white balustrade cuts across his body at just the height to make the question difficult.",
@@ -900,8 +900,8 @@ const discoveryReadings = [
     "Painters call the apparent shortening of an object pointing towards us foreshortening. The spoon presents a harder test than the arm. Even seen end on, an arm has a cuff, a wrist and fingers to help us follow it.",
     "Usually it’s the child who sits waiting with an open mouth. Here we seem to be on the receiving end."
   ], "discover/47_1", "See what a pin does to fine linen", 2],
-  ["67_2", "Losing sight of Paul", "Somewhere ahead of us a man’s life has just changed. We have an uninterrupted view of a horse’s nose.", [
-    "The riders have come to a halt. Armed men on either side of the horse make a second screen. Above their weapons a great wall of bare rock cuts off the sky.",
+  ["67_2", "Losing sight of Paul", "Somewhere ahead of us a man’s life has just changed. It’s much easier to see the horse.", [
+    "Beyond the horse there are still the armed men to see past, and behind them a wall of bare rock.",
     "The title promises a conversion. So far the experience is more like arriving late at the scene of an accident.",
     "In the story told in Acts, a light from heaven interrupts the journey of Saul, later known as Paul, to Damascus. His companions experience the interruption without understanding it in quite the way he does.",
     "Suppose the crowd parted and we had a perfect view. We might see a fallen rider and the light that brought him down. How would we know what he now believed?"
@@ -953,7 +953,7 @@ const discoveryReadings = [
   ], "discover/17_12", "Follow a different pursuit across Botticelli’s garden", 3],
   ["26_3", "Two sorts of water", "There’s water on the far side of the window and a little on Christ’s cheek.", [
     "The long-stemmed vessel on the ledge seems perilously close to Christ’s shoulder.",
-    "A slight movement might knock it over. Yet how can we tell how far apart they are inside the room?",
+    "Close enough to knock it over?",
     "The Brera draws attention to the tears on Christ’s face. They are difficult to pick out in a small reproduction. A drop is most easily seen where it changes the way the light falls on the skin.",
     "It’s a short trip across the painted surface from a bead of moisture on a cheek to the far shore. Think how far your eye would have to refocus to make it in life.",
     "Cover the opening completely. The air seems to go out of the picture. Even the little stretch of skin between the neck and shoulder feels more tightly confined.",
@@ -972,7 +972,7 @@ const discoveryReadings = [
     "Try it again from the shoulders. The confusion lasts only a second or two, long enough to catch yourself in the act of making sense of what you see."
   ], "discover/43_23", "Untangle a dispute in a forest of fingers", 3],
   ["162_2", "How long does it take to open your hands?", "Start at the left. How many hands are free to answer the angel?", [
-    "Three dark veils make a row of little arches. The woman on the left has both hands full looking after an elaborate object.",
+    "The woman on the left has both hands full looking after an elaborate object.",
     "In the middle the fingers meet in prayer. On the right two hands open towards the messenger.",
     "The title names three saints, Clare, Agnes and Colette. Their similar habits tell us more readily what they have in common than which name belongs to each face.",
     "A distinctive object can help with an identification. Here the vessel also does something more immediate. It keeps one woman’s hands occupied at a moment when her companions are free to respond to the visitor.",
@@ -981,14 +981,14 @@ const discoveryReadings = [
   ], "discover/3_1", "Follow a message towards a single listener", 3],
   ["43_23", "Keeping count in the Temple", "Six older men, a boy and a considerable surplus of hands. Can you find a pair for everyone?", [
     "At the lower left, two hands rest one on top of the other on a closed book.",
-    "Across at the right a hand keeps the pages of another book apart. Has the reader just found his place, or is he saving it?",
+    "Across at the right a hand keeps the pages of another book apart.",
     "Luke tells us that the twelve-year-old Jesus sat among the teachers in the Temple, listening and asking questions. Dürer brings the participants so close together that we have little sense of the building around them.",
     "A hand laid across a book can hold a place in a written argument. A finger set against another finger keeps a place in an argument being made aloud.",
     "For all the books the learned men have brought, the boy seems perfectly well equipped with ten fingers."
   ], "discover/27_4", "Measure the distance between two much quieter fingers", 3],
   ["163_2", "Who has room to move at the tomb?", "There’s a sword in the way of the mourners.", [
     "At the foot of the tomb a man bends over the pale rim, his sleeve almost touching Christ’s legs. Watch what would happen behind him if he turned to take more of the weight.",
-    "A sword hangs at his belt, the hilt projecting behind him. Even a small turn of his body would carry it towards the people crowded at his back.",
+    "A sword hangs at his belt, the hilt projecting behind him.",
     "The Lisbon catalogue identifies the man at Christ’s head as Joseph of Arimathea. In the Gospel account he obtains permission to take the body away for burial.",
     "Notice the faces just above the heads of the bearers. Some of the people best placed to see what needs doing have almost no room to help.",
     "One woman has found room for an immense gesture. Both arms go straight up."
@@ -1001,11 +1001,11 @@ const discoveryReadings = [
     "A viewer at the Saxon court might have known at a glance whose shields these were. Down below, Paris still has to choose between three goddesses."
   ], "discover/43_17", "See how much of a story a coat of arms can carry", 3],
   ["137_2", "Too close for comfort", "The princess has survived the dragon. How far is she from the point of George’s sword?", [
-    "Follow the blade out from George’s fist. It points towards the very person he’s come to save.",
-    "Now look at the joins in the paving. The further back you put the princess, the more room there is between steel and flesh.",
-    "The blocks of tone help make the danger legible. A printer could use one woodblock for the outlines and another for a field of colour. Cutting away part of the second block let the paper supply a highlight.",
+    "It’s the direction of the blade that worries me.",
+    "The joins in the paving give us a way of estimating how far back she is.",
+    "The printer had another way to keep the two apart. One woodblock could supply the outlines and a second a field of colour. Cutting away part of the second block let the paper supply a highlight.",
     "A pale gap between two dark edges can therefore do two jobs. It catches the light and gives the princess a little breathing space.",
-    "Ask the horse to take a single step. The paving that helped us work out how far away the princess stands will also tell us where a hoof might come down."
+    "Ask the horse to take a single step. The paving that helped us judge the distance to the kneeling princess will also tell us where a hoof might come down."
   ], "discover/23_4", "Look up at another heavily armed horseman", 3],
   ["6_10", "Six prophets, one monument", "Which side is the front of the Well of Moses?", [
     "The photographer makes a persuasive case for Zechariah. He has the middle of the picture to himself and ample headroom for his tall hat.",
@@ -1014,7 +1014,7 @@ const discoveryReadings = [
     "Go the other way and the reader takes centre stage. He hasn’t even looked up from his book."
   ], "discover/6_11", "Walk round to give King David his turn", 4],
   ["6_11", "The king under the cloak", "David’s scroll speaks of a man who can count his bones. Try finding even the king’s knees.", [
-    "The cloak opens like a pair of curtains. Broad bands of blue run across the garment between them.",
+    "Follow one of the blue bands across David’s tunic.",
     "A gathering of cloth almost hides the feet. At the height where we expect the knees to push the fabric forward, the long vertical folds seem undisturbed.",
     "The scroll carries words from the psalm numbered 21 in the Latin tradition and 22 in many English Bibles. They speak of pierced hands and feet and of bones that can be counted.",
     "The words were understood by Christians as anticipating the Crucifixion. For someone able to read them, the scroll evokes a figure whose limbs would be exposed to view.",
@@ -1051,7 +1051,7 @@ const discoveryReadings = [
     "Take away the shadow under a single fold and the bishop loses a little of his lap."
   ], "discover/165_4", "Measure four enormous figures against a doorway", 4],
   ["142_1", "How old is the man inside the hood?", "Cover the two little points of beard with a fingertip. How many years have you taken off him?", [
-    "The edge of the hood dips above the forehead and runs almost straight down each cheek. At the bottom the beard spills over it, like a sitter leaning out of a frame.",
+    "At the bottom of the opening the beard spills over the edge of the hood.",
     "The figure measures only 12.7 centimetres across and is deeper than it is wide. From the side the projection of the hood becomes a large part of the shape of the head.",
     "Seen from the front, its edge acts like a frame round a miniature portrait. A slight change in our position can let the stone hide the very detail we were using to estimate his age.",
     "Only one other part of his body tells us much about the man under all that cloth.",
@@ -1079,10 +1079,10 @@ const discoveryReadings = [
     "To see the rest of the stonework a Parisian used to have to turn the corner. Today the corner itself is a good place to stand."
   ], "discover/26_1", "Take a circular route through a very tight courtyard", 4],
   ["167_1", "Is there another house on the roof?", "How many times can you reach the roof of Wollaton Hall and still have another storey to go?", [
-    "Start at the post in the foreground and look up the middle of the building. Above the lowest opening, follow the lines as they get shorter until you reach the two figures on the balustrade.",
+    "Look up the middle of the building for the two figures on the balustrade.",
     "Stop there and you have a respectable skyline. Above the heads of the two figures rises what looks like another house.",
     "The great block in the middle contains a room with a view. Its height also solves a problem a long way below.",
-    "How do you get daylight into a hall buried deep inside a house? Bring it in over the surrounding roofs. The same height that admits the light lets someone upstairs look out across the countryside.",
+    "How do you get daylight into a hall buried deep inside a house? Bring it in over the surrounding roofs.",
     "The corner towers each have a convincing roof of their own. It takes those long lines of windows across the front to persuade us we’re looking at a single house."
   ], "discover/167_2", "Compare the long glass front of Hardwick", 4],
   ["167_3", "Two Hardwicks", "The photographer is standing inside one house to take a picture of another.", [
@@ -1116,7 +1116,7 @@ const discoveryReadings = [
     "Seven heads are one thing. Seven complete sets of legs may take a little longer."
   ], "discover/43_6", "Count the hooves of the four horsemen", 5],
   ["145_1", "The lion in the wind", "On a still day, from a distance, you could be forgiven for missing a lion.", [
-    "At the wide end of the flag a white skirt stands out. Enlarge it until the dark spots are distinct. Now draw back slowly. I lose the spots first, then the separation between the hands, then most of the lion.",
+    "At the wide end of the flag a white skirt stands out. Enlarge it until the dark spots are distinct. Draw back slowly and see how much of the lion you can keep in sight.",
     "The skirt is still there. Would it have been the first thing to catch your eye when this flag was new?",
     "The museum has found traces of silver leaf. Parts of the flag would once have shone when the sun caught them.",
     "Imagine seeing the flag carried across a square on a windy day. Each time the cloth changed direction, a flash of silver might have drawn your eye away from the white skirt.",
@@ -1139,7 +1139,7 @@ const discoveryReadings = [
   ], "discover/14_1", "Catch four guards still asleep", 5],
   ["169_3", "A street built for the stage", "An actor taking a stroll down this street would have to know exactly when to stop.", [
     "The giveaway is underneath the paving. There are openings in the structure holding the whole street up.",
-    "Lay a straight edge along one of the joints in the paving leading away from a front corner. Try another from the opposite side. Where do they meet in relation to the narrow building at the back?",
+    "Where do the lines of paving from the two front corners seem to meet?",
     "Serlio’s book on architecture includes a problem familiar to anyone who has built scenery. The audience must believe in a long street. The stage may be only a few paces deep.",
     "The buildings can shrink faster than they would along a real street. An actor walking too far up it would grow alarmingly tall beside the doors.",
     "The drawing has a good seat in mind for the spectator, too. Given the choice of the entire front row, where would you sit?"
@@ -1197,16 +1197,16 @@ const discoveryReadings = [
     "Follow the gold edging down Lawrence’s robe to the fingers of the man in grey. For all the wealth on display, the success of the transaction depends on the saint bending down a little further."
   ], "discover/157_1", "See how a mounted man can reach a pedestrian", 6],
   ["20_1", "A resting place for gold", "There’s a small practical difficulty with kneeling to pay homage. First you have to put everything down.", [
-    "A gold vessel rests on a stone at the bottom of the picture. A jewelled headdress lies beside it. Behind them a long red train spreads towards a pointed green shoe.",
-    "Which is taller, the gift or the rough block it stands on?",
-    "A gift at court might be carried forward on a cushion or set out on a table. Here the king has to find a resting place for it while he kneels.",
-    "The stone serves the purpose. Its rough surface gives the polished metal a background against which every glint shows. The poorer the surroundings, the more conspicuous the value of what has been brought into them.",
-    "Follow the folds of the kneeling king’s train. He has brought a great deal of splendour down to ground level with him.",
-    "The child has a lap to sit on. For the visitors’ most precious possessions there’s a patch of bare ground."
+    "The jewelled headdress lies on the ground. The gold vessel has a stone all to itself.",
+    "At court a gift like this might be carried in on a cushion or set out on a table.",
+    "The stone has its advantages.",
+    "Against that rough grey surface every glint of polished metal shows. The poorer the surroundings, the more conspicuous the value of the gift.",
+    "Look at the sweep of the king’s red train, with its fine white edge. He’s brought a great deal of splendour down to ground level with him.",
+    "The child, at least, has a lap to sit on."
   ], "discover/20_5", "Find two more vessels left near a newborn", 6],
   ["22_4", "Halfway round Leonardo’s crowd", "At what point does the crowd dissolve into a handful of lines?", [
-    "Men and animals form a ring round a patch of light. Start with the kneeling man on the left and work clockwise. The first few heads are easy to count.",
-    "A little further round, a stray arm appears beside a face. Whose shoulder does it belong to? By the kneeling figure on the right there’s room to move again.",
+    "Follow the ring of men and animals clockwise from the kneeling man on the left.",
+    "A stray arm appears beside a face. Whose shoulder does it belong to?",
     "An unfinished painting can be misleading if we treat it as a set of instructions to be followed in order. The painter may bring one face close to completion while still moving an entire group elsewhere.",
     "Here our eyes pass between several stages of work in the course of a few inches. We can see how little information Leonardo needed to suggest a person turning towards the child.",
     "Notice the distance between the palest patch and the darkest. Some faces have acquired rounded cheeks and deep sockets. Others are still little more than a direction in which a head might turn.",
@@ -1236,14 +1236,14 @@ const discoveryReadings = [
   ], "discover/43_9", "Look for a hunter behind his dogs", 6],
   ["42_10", "A poor place to sit down", "Of all the people in this Festival of Fools, I’m most worried about the man who’s decided to sit down.", [
     "On the left a player holds a bowl between his knees. Allow him a straight run and he has a little space to play in.",
-    "His neighbour in the pointed hood appears to be bowling and dancing at the same time. Beyond him lie several bowls and a pair of shoes pointing in opposite directions.",
+    "Just beyond the man in the pointed hood lie several bowls and a pair of shoes pointing in opposite directions.",
     "Everybody seems to have brought a private bowling green to the party. Unfortunately they overlap.",
     "The balls are small enough to lose among the feet. A bent back or an arm drawn back to throw lets us predict a route even before we find the ball itself.",
     "Try plotting two throws at once. How much notice do you suppose our seated friend will get?"
   ], "discover/4_10", "Make way for dancers in a busy street", 6],
   ["42_14", "Keeping time at the wheel and in the dance", "On one side of the tree a wheel turns. On the other, women dance.", [
-    "The rim almost touches the tree trunk. Its spokes catch the light. A woman sits at the wheel, and her neighbour bends over her work.",
-    "Look at the light spreading out from the little lamps. Here, at least, there’s work enough to keep five people busy until nightfall.",
+    "The spinner has found just enough room for the wheel beside the tree.",
+    "There’s work enough here for five women. Look at the great fans of light spreading out from the little lamps.",
     "A wheel must keep turning in one place. The dancers have to carry their turning bodies across the ground without letting go of one another.",
     "The title takes us to the parable of the wise and foolish virgins. Ten women wait for a bridegroom. Only five have brought enough oil to keep their lamps burning when he is late.",
     "The print supplies two ways to pass the waiting hours. The workers and the dancers both know how to keep time. The difference lies in who has made provision for the night."
@@ -1279,11 +1279,11 @@ const discoveryReadings = [
     "Which would give away a slip at the join first, a horse’s back or the line of a roof?"
   ], "discover/62_2", "Watch a Venetian procession turn a corner", 6],
   ["3_2", "What the saw made possible", "Today you can see Gabriel and the Crucifixion side by side. Once you had to choose.", [
-    "Take two scraps of paper. Write Gabriel on the front of one and Crucifixion on the back.",
-    "On the other write Mary, with Descent from the Cross on the back. Lay out the Annunciation. Can you show someone the Crucifixion without disturbing the angel?",
-    "Turn Gabriel over and the angel disappears. The Crucifixion is now visible in his place. The museum can show both faces of each panel together because the panels were later sawn apart.",
+    "Gabriel and Mary occupied the fronts of two panels. Together they made up the Annunciation.",
+    "The Crucifixion was on the back of Gabriel’s panel. Behind Mary was the Descent from the Cross.",
+    "The museum can show all four pictures together because the panels were later sawn apart, separating each front from its back.",
     "The Annunciation begins the story of Christ’s life. The Crucifixion and the lowering of the body from the cross belong close to its end. A thickness of wood once separated those widely distant moments.",
-    "The museum lets us compare the two faces down to the last brushstroke. With the scraps of paper we have to remember what was there a second ago."
+    "The museum lets us compare the two faces down to the last brushstroke. Anyone turning a panel over had to remember what was there a second ago."
   ], "discover/66_6", "Watch a second altarpiece change as it opens", 7],
   ["10_1", "Reading over a bishop’s shoulder", "The bishop is reading Psalm 109. How much of it did the painter really need to write?", [
     "At the edge of a gathering around the Virgin and Child, the bishop is deep in his book. From the other end of a church a few rows of short strokes would have passed for writing.",
@@ -1336,10 +1336,10 @@ const discoveryReadings = [
   ], "discover/65_7", "See how much space Maurice takes up on his own", 7],
   ["135_1", "What would you put on the end of a monster’s leg?", "One of the monsters attacking Anthony seems to have run out of foot. Did the artist run out of ideas?", [
     "At the top right two legs kick up out of the mêlée. One foot is clear against the paper.",
-    "The edge of the image cuts across the other foot. How much would you have to invent to make a little model of this creature?",
+    "The edge of the image cuts across the other foot.",
     "A claw would let the animal hold on. A hoof might let it land. There are enough scales, tufts and bristles scattered about to furnish a small natural history collection.",
     "Another impression of the print in Washington gives the foot more room. Paper extends beyond the toes. The difference is a useful reminder that two sheets printed from the same plate can have quite different edges by the time we see them.",
-    "You can give the beast as many toes as you like in your model. For a closer likeness it might be worth consulting the sheet in Washington first."
+    "Before you decide how many toes to give the beast, it might be worth consulting the sheet in Washington."
   ], "discover/21_4", "See what happens when Anthony comes back to earth", 7],
   ["157_4", "Is Christ carrying the cross or embracing it?", "How would you get a good grip on a beam this thick?", [
     "El Greco turns the end of the crossbar towards us, just above Christ’s shoulder. You can judge the thickness of the wood against the span of a hand.",

@@ -40,7 +40,7 @@ const Discover=(()=>{
     ['42_1','A little space under the pear tree', 'At midday under a pear tree, one man has secured an extravagant amount of space.',
      [
        "His companions have tucked their feet out of one another’s way. The sleeper has a stretch of stubble all to himself.",
-       "Just beyond him a man carrying a load comes towards us through a narrow opening in the grain. He can probably see very little of what lies ahead. We can see all the way to the water.",
+       "Just beyond him a man carrying a load comes towards us through a narrow opening in the grain.",
        "The Antwerp merchant Nicolaes Jongelinck owned a series of landscapes in which Bruegel followed the work of the year. Here you can tell how far the harvest has got by the amount of stubble.",
        "Somebody had to cut quite a lot of grain to make room for that nap."
      ],
@@ -66,7 +66,7 @@ const Discover=(()=>{
     ['30_4','The missing elbow', 'It’s a magnificent sleeve. Where inside it is the arm?',
      [
        "Try continuing the stone ledge across the width of the picture. Quite a stretch of it is missing.",
-       "Titian has put an elbow in the way. The blue cloth flattens where it meets the stone, then billows out again.",
+       "Titian has put an elbow in the way.",
        "The stitching ought to help us locate the joint. The tailor isn’t co-operating.",
        "For years the sitter was thought to be the poet Ariosto. His identity remains uncertain. The painter was more forthcoming about his own. The National Gallery points out Titian’s initials on the parapet, just where the sleeve has left him room to sign.",
        "The elbow seems to rest on the very edge of the space we occupy. The man can keep his distance behind the stone and still give the impression of leaning out to meet us."
