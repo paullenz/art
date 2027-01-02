@@ -10,7 +10,7 @@
   ],
   "285_3": [
     "An arm in a green sleeve shoots out from behind the woman in a white headdress. The fingertips reach almost to the first storey of the building across the way. On the far side of the picture Christ raises his hand a little higher still.",
-    "Both gestures are wonderfully clear against the pale stone and sky. Lower down, a hand emerges between a red scarf and a beard, the fingers spread. The wrist is hidden. There are so many people leaning in from either side that for a moment the hand seems to belong to nobody."
+    "Lower down, fingers spread between a red scarf and a beard. The wrist is hidden and for a moment the hand seems to belong to nobody. Matthew’s calling takes place in a crowd where everyone seems to be signalling to someone. Christ’s hand stands clear of the confusion."
   ],
   "282_2": [
     "Luke has stepped out of his shoes. One is still caught on the edge of the platform beneath his desk and the other lies flat on the patterned floor.",
@@ -52,7 +52,7 @@
   ],
   "54_1": [
     "It’s an exceptionally good view of the scaffold. People have drawn back on either side to let us see right through the criss-cross of supports. The platform at the top is empty.",
-    "Very few of the spectators can be enjoying the view quite as much as we are. Those at the back have their noses in other people’s hats. Over on the left a man has raised an arm, perhaps to point out the flying magician to somebody behind him. His hand makes it harder still to see."
+    "Above the platform Simon flies in a green coat with red sleeves. Down at the ruler’s feet a man in the same colours lies face down. Gozzoli gives us time to see the magician fall while some of the crowd are still looking up."
   ],
   "235_2": [
     "The little roofs over the stories change shape as they climb the wall. At the bottom they come in threes on either side of the Virgin. By the top row there’s room for two broad gables on each side, with long, slender points reaching up towards the cornice.",
@@ -64,7 +64,7 @@
   ],
   "201_1": [
     "At the left edge of the photograph a musician with a lute has almost been cut in half. A second player sits a little further back, and a third figure with tall red wings holds a book open. All three have been fitted in on the far side of a column. It’s just possible to see a little of the landscape through the arches beyond them.",
-    "Gabriel has a room almost to himself. One wing rises against the wall and the other spreads into the darkness close to the white dove."
+    "Gabriel has a room almost to himself. One wing rises against the wall and the other spreads into the darkness close to the white dove. The column separates the musicians from the messenger. For all the company he’s brought, Gabriel seems to speak to Mary alone."
   ],
   "51_2": [
     "It takes a while for the blue of Mary’s skirts to subside. One fold comes down over a knee, opens out and turns a corner just above the grass. A little further along the hem has turned right over, showing a deep pink lining.",

@@ -25,7 +25,7 @@ const pictureNotes = {
   ],
   "29_7": [
     "A little polished sunlight has found its way into the shadow on the left. It travels from the warrior’s shoulder across his breastplate and down his shin in a succession of broken strokes.",
-    "Across the tiles the friar has only a narrow cord at his waist to catch the light. Inside the wide sleeve, the cloth falls away into deep shadow."
+    "Across the tiles the friar has only a narrow cord at his waist to catch the light. Inside the wide sleeve the cloth falls away into deep shadow. The two men stand in the same sunlight. The broken gleam on one and the deep shade on the other tell us how differently steel and wool would feel under the hand."
   ],
   "29_11": [
     "A sharp crease runs across the bright white cloth on the woman’s shoulder. It stays almost straight despite the pull of her arm.",
@@ -42,7 +42,7 @@ const pictureNotes = {
   "31_1": [
     "Two men at the right have made a knot of their bodies. One arm shoots out over their heads towards the column. A bare leg stretches away in the other direction, almost to the edge of the picture.",
     "The executioner was to have a sword in his right hand and a live baby in his left. Sebastiano left the picture unfinished. He never painted either child.",
-    "One woman leans so far forward that she has to brace a bare foot against the floor. Her outstretched arm almost reaches the edge of the king’s blue robe. All that beautiful empty marble lies between the two mothers."
+    "One mother leans so far forward that she has to brace a bare foot against the floor. Her outstretched arm almost reaches the king’s blue robe. Solomon has threatened to divide the living child. Across all that empty marble between the mothers we can already see which of them will beg him to stop."
   ],
   "31_10": [
     "Over the heads of the crowd a little bridge crosses a dark stretch of water. Through each of its arches we can see a piece of the sunny bank on the other side.",
@@ -59,7 +59,7 @@ const pictureNotes = {
   ],
   "32_3": [
     "The green curtain has come down behind the figures like a screen round a bed. At the left edge, just beyond the shoulder of the man in brown, there’s still a strip of blue sky.",
-    "The little boy leaning in from the left has his chin so close to the sleeper’s head he could almost whisper in his ear. His own eyes are wide open and fixed on Mary."
+    "The little boy leaning in from the left has his chin so close to the sleeper’s head he could almost whisper in his ear. Yet his eyes are fixed on Mary. Even here, with the curtain drawn, she has someone watching her watch her child."
   ],
   "32_5": [
     "The brim of the young man’s cap comes down at a sharp angle to the eyebrow. Lower down there’s a second, smaller triangle, this time of white linen. A fine cord hangs from its point, ending in a tiny flash of silver.",
@@ -135,7 +135,7 @@ const pictureNotes = {
   ],
   "80_1": [
     "Two animals have poked their heads out of a hollow high up on the right. They have a good view of the child in the manger. A whole ridge of rough stone comes down over their ears.",
-    "Just below them the folds of Mary’s clothing have been drawn into long, smooth ridges. Seen alongside the stone just above, the fabric has the softness of a well shaken pillow."
+    "Just below them the folds of Mary’s clothing run in long, smooth ridges. The cloth seems soft enough to sink into. The sculptor has cut the manger’s rough shelter and the yielding folds beneath it from the same stone."
   ],
   "83_1": [
     "The slender column on the Annunciation page has a great deal to carry. Two arches come down on it together and a tiny third opening has been squeezed in above them, right up against the border.",
@@ -165,7 +165,7 @@ const pictureNotes = {
   ],
   "138_2": [
     "A handful of birds have crossed the open sky above Saint George. Three are no more than dark flecks of ink. A second group flies low enough on the left to be mistaken for a few marks blown off the tree.",
-    "The sky occupies an astonishing amount of this small sheet. It’s only at the very top of the mountain on the right that a line of rock threatens to touch the frame."
+    "Below them Saint George and the dragon have scarcely room to fight. The shaft of the spear cuts across the saint’s body and the dragon’s tail curls back on itself. It takes just those few flecks of ink to make the sky above the scuffle seem miles deep."
   ],
   "141_1": [
     "The boy’s ear has only just made it into the portrait. A dark lock of hair comes down in front of it. Another tucks in behind, leaving the little curl of the lobe in full light.",
@@ -177,11 +177,11 @@ const pictureNotes = {
   ],
   "177_1": [
     "A thin pipe passes through the shepherd’s beard. Four fingers curl over it and the end pokes out above his breeches. The firm grip is a surprise when you see how loosely the rest of his body stretches out.",
-    "Above him a row of little windows has been cut into a wall of hanging timbers. The black openings are scarcely longer than the marks the engraver used for the shepherd’s fingers."
+    "Above him a row of little windows opens in a wall of hanging timbers. Look back at the hand on the pipe. Much the same stroke of the engraver’s tool gives us the width of a finger down here and a whole window up there."
   ],
   "177_2": [
     "There is a boat on the river, low down on the left, in the clear water between two dark banks. The stroke for the mast is finer than some of the blades of grass in the tuft in front of us.",
-    "Against the nearest tree the mast would scarcely reach the first branch. It takes surprisingly little ink to send a boat a very long way off. The Met traces this stretch of country to an engraving by Dürer. A reader who knows the house with the steep roof may be waiting for a Virgin and Child to turn up on the bank, accompanied by a monkey."
+    "The Met traces this stretch of country to Dürer’s engraving of the Virgin and Child with a monkey. The steep roof and the river have survived a remarkable change of subject. Above the familiar landscape an eagle is carrying Ganymede away."
   ],
   "177_3": [
     "Two animals have squeezed past the musicians to get a drink. The lower one has managed to get its nose down to the water. A man beside it has put out a long stick, apparently to test the depth for himself.",
@@ -198,11 +198,11 @@ const pictureNotes = {
   ],
   "179_1": [
     "Off to the left two long handles cross at a curious angle. No hand has hold of either tool. Suspended in the little triangle of white paper beside the bridge, they look light enough to float.",
-    "A few inches further up the page there is hardly a weapon without a rival for the space. Among the attacking soldiers even the flag has got tangled up with the spears."
+    "On the bridge a soldier raises his spear to hold off the men coming up the other side. Below him a swimmer struggles to keep his head above water. Both are Horatius. The tools belong to the part of the story in between, when the Romans broke up the bridge behind him."
   ],
   "179_2": [
     "At the back of the room a woman is coming through a doorway with a dish. Just in front of her another woman holds a basket at her waist. In the gap between the two a third load is being carried overhead.",
-    "High up on the wall a figure leans right out over a sill. From there the figure can see the activity below but is well out of reach."
+    "High up on the wall a figure leans out over a sill. From there the whole business of getting food and supplies to the bedside must be visible at once. The birth of one child has set a household in motion."
   ],
   "180_1": [
     "A piece of paper has established itself among the rocks at the bottom right. Three rows of letters follow the tilt of its upper edge. Turn the sheet just far enough to level the writing and see what happens to the ground.",
@@ -218,7 +218,7 @@ const pictureNotes = {
   ],
   "181_1": [
     "At the top of the picture a row of poles sticks up against the sky. Men have got out on the timbers over the tiled roof. One stands so high that the frame has cut him in two.",
-    "Halfway down, the view narrows to a little square window on the left. The whole opening is scarcely wider than a head."
+    "Halfway down, the view narrows to a little square window scarcely wider than a head. There are spectators wherever a person can find a foothold. Before we’ve picked out the relic, we know what an event its passage through the square has become."
   ],
   "181_2": [
     "Two red shoes stand side by side on the pavement close to the sandals of Saint Mark. Beside them an open box is full of tools. The cobbler still has a long strap dangling from one hand.",
@@ -226,7 +226,7 @@ const pictureNotes = {
   ],
   "182_1": [
     "The boy down at the water’s edge has turned away from the doge. His bare feet dangle over the rim of the boat and one hand reaches back to the stone ledge. His head comes barely level with the first step.",
-    "Carved into the stone across from him are two figures with a diamond between them. Their arms echo the boy’s gesture. One has taken hold of the sloping edge while the other rests an arm against it."
+    "Carved into the stone across from him are two figures with a diamond between them. One grips the sloping edge while the other rests an arm against it. Beside the dangling feet of the boy, even the stone figures look as though they’ve settled down to wait for the ceremony to end."
   ],
   "182_2": [
     "The word LUX has come to rest on the crest of a wave. Just before it, the letters of SUM have had to climb quite a steep slope. The very beginning of the sentence curls back on itself.",
@@ -243,7 +243,7 @@ const pictureNotes = {
   ],
   "184_1": [
     "A dark ribbon holds the woman’s hair back. It follows the curve of her head almost to the ear, where it takes a sudden little kink. The fine curls at the temple have escaped it altogether.",
-    "Below her ear the pearls pick up the light one at a time. The last few are just visible where the necklace disappears behind the raised edge of her collar."
+    "Below her ear the pearls pick up the light one at a time until the necklace disappears behind her collar. The music is much more obligingly displayed. The open pages face us so squarely that we could join in, while the woman at the keyboard would struggle to read a note."
   ],
   "185_1": [
     "There are two different whites round Lucrezia’s face. The cloth over her head has a yellow cast to it, most apparent where it doubles back over her shoulder. The stuff tucked into her dress has a cool, almost blue light.",
@@ -317,7 +317,7 @@ const pictureNotes = {
   ],
   "192_1": [
     "A row of black letters turns sharply round the curve of the dish. At the left a much larger red letter comes so close to the fine red line at the rim that the two appear to be joined.",
-    "The lettering stops well short of the hair. A few pointed locks dip down out of the ring into the forehead. It makes an unexpectedly ragged inner edge to that very regular circle."
+    "A few pointed locks of hair break the smooth curve inside the lettering. The eye can travel quite comfortably round the ornamental rim until it meets that hair and has to reckon with what the dish contains."
   ],
   "192_2": [
     "A gold background dotted with dark spots survives in the gaps between the men at the top. Lower down a second patch of spots appears, this time on something solid with a broad base on the ground.",
@@ -325,7 +325,7 @@ const pictureNotes = {
   ],
   "192_3": [
     "Beside the seated woman a little pot with a knob on its lid stands on an outcrop of rock. Its shadow makes a dark patch on the side of the tomb. There is enough room to lift the lid.",
-    "Just overhead a man grips the shroud. His fingers look long enough to reach nearly halfway down the side of the pot. The great bulge of cloth beside them is very nearly as deep as the vessel itself."
+    "Just overhead a man grips the shroud. The cloth bulges out beside his fingers almost as far as the pot projects from the rock. That little vessel gives us a measure of how deeply the carver cut into the stone to make a handful of cloth stand out."
   ],
   "193_1": [
     "A deep hollow opens between the cushion and the hair on either side of Eleanor’s face. The nearest lock makes three turns on the way down to the shoulder. At each bend a bright streak gives way to almost complete darkness.",
@@ -342,7 +342,7 @@ const pictureNotes = {
   ],
   "195_2": [
     "Count the beds along the front. Three times a figure lies back against a pillow. The curtains pull away from the middle of each little room as if someone had hung them specially for the benefit of a spectator.",
-    "The room at the left is the narrowest and looks the most spacious. The crowd in the second bedroom makes it feel smaller by comparison."
+    "The room at the left is the narrowest and looks the most spacious. A crowd presses in around the next bed. The curtains give us the same privileged view each time, even when someone standing in the doorway would scarcely see the pillow."
   ],
   "195_3": [
     "On the front a lion has sat down with its back to a seated woman. There is a narrow upright between the two. The lion’s mane has been dressed in row upon row of remarkably neat waves.",
@@ -363,7 +363,7 @@ const pictureNotes = {
   ],
   "197_3": [
     "At the right a horse is waiting round the corner of a tower. The red band of its bridle comes down to a gold disc. A matching disc decorates the red sleeve of the man just behind.",
-    "A floor up, the scabbard of a long sword reaches across a narrow gap to the same tower. Its owner, in blue, seems comfortably at home behind the walls. His weapon has nearly got away from him."
+    "A floor up, the scabbard of a long sword reaches across a narrow gap to the same tower. While Andromache and Priam are still pleading with Hector to stay, the sword and the waiting horse have already drawn our eyes towards the way out."
   ],
   "198_1": [
     "The last few lines of the black paragraph get shorter and shorter until the writing comes to a point. A pair of tiny buds sits just underneath, one on either side of a stem as fine as a piece of thread.",
@@ -392,7 +392,7 @@ const pictureNotes = {
   ],
   "200_2": [
     "A heavy book with red covers lies on the bench at the right. It has been pushed up close to the wall. A neat little arch cut in the wood below it lets a patch of darkness into the room.",
-    "Outside the room an elaborate canopy comes down almost to the head of a little stone figure. The maker of this grand entrance and the maker of the bench seem to have shared a taste for arches."
+    "The little arch under the book echoes the grand entrance framing the scene. But the book itself gives us a better clue to what has happened inside. Mary has put it aside. Her son has come back from the dead and both her hands are free."
   ],
   "200_3": [
     "Two paper labels have been fixed to the gold beneath the saints. Their edges curl up a little and a dark spot at either end suggests the head of a nail.",
@@ -540,7 +540,7 @@ const pictureNotes = {
   ],
   "212_4": [
     "The cook’s thumb is just about to fit into the centre of a stone spiral. Behind her back on the other side of the fireplace you can make out part of its twin.",
-    "The light on her forearm is much the same colour as the light on the carving. A lovely interval of velvety black between her elbow and the stone brings the whole arm forward into the room."
+    "The light on her forearm is much the same colour as the light on the carving. A strip of velvety black between elbow and stone brings the arm forward. With both hands on the spit, she’ll need room to turn. Some of that space seems to be on our side of the picture."
   ],
   "213_1": [
     "At the far right of the shore a horse has put its nose straight into a basket. The rider rests one leg across the horse’s neck while it feeds.",
@@ -548,7 +548,7 @@ const pictureNotes = {
   ],
   "213_2": [
     "On the left a large bird hangs over a cabbage with the tips of its claws just brushing the leaves. A fan of barred feathers stretches down to the fruit. The dark bands run almost without a break from one feather to the next.",
-    "Beside the bird the handle of a basket bends away in the opposite direction. Here every turn of a strand of wicker carries a stripe of light across the curve."
+    "Beside the bird every twist of wicker in the basket handle catches the light. It takes a second look to find Christ in the opening on the right. The two disciples at supper with him will only recognise him when he breaks bread. Beuckelaer gives us some idea of their difficulty. We too can look straight at the scene and miss him."
   ],
   "213_3": [
     "One of the smallest fish in the market has been put across its companions at right angles, its head sticking out over the edge of what looks like a sheet of brown paper. Anyone wanting to take home the lot could do it in one hand.",
@@ -564,7 +564,7 @@ const pictureNotes = {
   ],
   "214_3": [
     "There are ducks on the stream at the bottom right. One has got quite a way ahead of the others, almost as far as the end of a fallen tree. The little strokes of its wake join the long straight lines drawn across the water.",
-    "Between the trunks we glimpse a church tower. Beyond it the water opens out again. The dark specks look like another flock of birds until we make out the sails."
+    "Between the trunks we glimpse a church tower. Beyond it the water opens out again. The dark specks look like another flock of birds until we make out the sails. We’ve travelled quite a distance by now, right past Christ and the tempter in the bottom left corner. The temptation takes up less of our attention than the ducks."
   ],
   "215_1": [
     "Someone is already enjoying the garden. At the top left, in the shelter of a leafy roof, a party has sat down round a table. A little nearer to us a flock of sheep is working its way towards the buildings.",
@@ -580,7 +580,7 @@ const pictureNotes = {
   ],
   "216_1": [
     "There’s a fine line running from behind Diericx’s ear, out into the empty space beside her neck and round to the front of her collar. A whole series of little loops rests against it. Seen from this angle the ruff resembles a paper fan still half folded.",
-    "The edge of her cap takes another excursion into the space beside her face. There the lines are so fine and far apart that the cloth seems almost transparent."
+    "At the edge of her cap the lines are so fine and far apart that the cloth seems almost transparent. Compare the closely ruled background. The engraver can change the apparent thickness of the cloth simply by letting more of the white paper show through."
   ],
   "216_2": [
     "A soldier in a sack on the left has got his hands on a crossbow. His head pokes up through the mouth of the sack, his chin all but buried in a great ruff of coins.",
@@ -604,7 +604,7 @@ const pictureNotes = {
   ],
   "218_1": [
     "Joseph has a foot planted on the ground and the heel of the other well up in the air. His pursuer has spread her feet almost as far apart as his. The toes of the further foot are already up against the right edge.",
-    "Over her head the curtains are still in exquisite order. The scallops of the canopy follow one another in a regular little procession across the top of the bed."
+    "Above them the scallops of the bed canopy hang in perfect order. Against that steady row of curves we can see how far the two bodies strain in opposite directions. Joseph has almost run out of room to escape."
   ],
   "218_2": [
     "There’s a second garment coming loose here. A sleeve has slipped down the woman’s upper arm and bunched into a tight roll. Beneath it her arm comes down to a hand planted firmly on the bed.",
@@ -616,7 +616,7 @@ const pictureNotes = {
   ],
   "219_1": [
     "The three girls have dressed their hair in much the same way. A strand of jewels runs in an arc from ear to ear. On the girl in profile we can even see the little plait running up alongside it.",
-    "At the far right a fourth head comes into the picture. There’s a broad white cloth over this woman’s hair, and the grey at her temples catches just as much light as the girls’ pearls."
+    "At the far right a fourth head comes into the picture. The grey at the woman’s temples catches just as much light as the girls’ pearls. To find a fourth sister we have to look down. Sofonisba Anguissola signed the edge of the chessboard."
   ],
   "219_2": [
     "A row of bright studs on a red cushion gives us some idea of the richness of the chair. It takes longer to see what Lucia is wearing. Dark stripes run down her sleeves and catch a little light where she bends her arms.",
@@ -628,7 +628,7 @@ const pictureNotes = {
   ],
   "219_4": [
     "The name LVCIA begins just beyond the round end of the armrest. Each pale letter has a sliver of darkness along its edge. It’s particularly clear on the two As at the beginning of ANGVISOLA and AMILCARIS.",
-    "On the next line a single word, ADOLESCENS, takes up almost all the available space. A solitary F stands at either end of it."
+    "On the next line a solitary F stands at either end of ADOLESCENS, meaning young. The first F belongs with her father’s name above it, for filia, daughter. The second stands for fecit, made it. In the space of a chair arm Lucia tells us whose daughter she is and claims the portrait as her work."
   ],
   "220_1": [
     "A little clasp catches up Catherine’s sleeve on the point of her shoulder. Fine folds spread out from it and open into a broad expanse of yellow before the cloth bunches again at her elbow.",
@@ -656,19 +656,19 @@ const pictureNotes = {
   ],
   "221_4": [
     "The older woman has tied her headcloth in a great knot. A few inches away there’s another gathering of fabric, high up on Judith’s arm. The light on the sleeve is so strong it almost washes out the creases.",
-    "The faces in shadow turn towards the light on the left. Catch the thin gleam on the bridge of each nose and it becomes clear how far the woman has to tip her head back to look at Judith."
+    "The faces in shadow turn towards the light on the left. A thin gleam along each nose shows how far the older woman tips her head back to look at Judith. Her gaze draws ours up too, away from the severed head and towards the woman who wielded the sword."
   ],
   "221_5": [
     "A gold sprig on the skirt grows right up to the sword. There’s enough light on the blue silk to show us a row of leaves opening out on either side of the stem. Further up the dress the sprig appears again, upside down.",
-    "At the hilt it’s easy to mistake the jewelled guard for an extension of the bracelet. There’s a strip of bare skin between the two."
+    "At the hilt it’s easy to mistake the jewelled guard for an extension of the bracelet. Follow the gold along the blade and the ornament turns into writing. Fede Galizia has signed her name on the instrument of Judith’s victory."
   ],
   "222_1": [
     "Joseph has thrown both hands out in front of him. At the right his fingers have almost reached the edge of the sheet. His face is turned back towards the woman leaning out from the bed.",
-    "Between their heads, in what looks like an opening in the curtains, a bearded face peers out. Two little horns stand out against the dark."
+    "Between their heads a bearded face with two little horns peers out of the dark. But the strongest link between the pair is lower down. A length of cloth still stretches back to the bed. Joseph can get away only by leaving something of his behind."
   ],
   "222_2": [
     "Two extraordinary pieces of headgear mark the edges of the crowd. A man’s tall hat has tipped so far back that we can see right across its flat top. Across from him a woman wears a great folded structure which nearly touches the frame.",
-    "Above them there’s another gathering. Pairs of little creatures turn towards one another at intervals all the way round the arch."
+    "Above them pairs of little creatures turn towards one another all round the arch. Amid the crush of onlookers it takes a moment to find the couple. Up in the ornament the whole gathering has already paired off."
   ],
   "222_3": [
     "One visitor has come down on both knees so close to the front that the soles of his shoes project over the edge of the boards. Another, still in his great bell of a hat, looks past him.",
@@ -718,7 +718,7 @@ const pictureNotes = {
   ],
   "226_1": [
     "On either side of the two great bishops is a column of saints, each in a little arch of gold. Measured against either column, the kneeling man’s staff is almost three saints high.",
-    "Its curling head is silhouetted against a patch of gold just below the cross. Close by, an open book sits at such an angle that we can see the lines on both pages."
+    "The curl of the staff stands out against the gold just below the cross. It belongs to the ceremony taking place on a grand scale in the middle. Anianus, the shoemaker whose story begins in the smaller scenes at the side, is receiving a bishop’s mitre."
   ],
   "226_2": [
     "Saint Mark appears at both ends of the bench. On the left his halo stands out against his dark robe. Further along the street we nearly lose sight of the gold against a yellow wall.",
@@ -739,7 +739,7 @@ const pictureNotes = {
   ],
   "227_3": [
     "The little shields tucked into the top corners divide into four, with a dark lion in each of the two pale quarters. Two more lions stand on their hind legs at the very bottom of the picture.",
-    "The king has raised his hands high enough to show the dark strips of armour that cover his forearms. His son, kneeling beside him, has an outfit to match, right down to the pair of straps crossing his chest."
+    "The king’s raised hands reveal the dark strips of armour on his forearms. His son kneels beside him in an outfit to match, right down to the straps across his chest. Even in prayer, we can pick out the family as easily by what the boy wears as by the shields above."
   ],
   "227_4": [
     "The four pairs of hands make a shallow V. Each child holds both hands at much the same angle as the parent behind, though the girl has drawn hers closer to her chin.",
@@ -792,7 +792,7 @@ const pictureNotes = {
   ],
   "230_4": [
     "At the left, a kneeling woman has caught hold of the trunk of a tree. She looks up past it to the face of Christ. The leaves overhead are so thick that they almost join those of the next tree.",
-    "Across on the right a man leans forward to put a hand to Christ’s side. Christ has raised his arm so high to give him access that the fingers reach the moulding overhead."
+    "On the right a man reaches towards Christ’s side. Christ raises his arm so high to give him access that his fingers touch the moulding. Between these two encounters stands the Resurrection. Just above the risen Christ, Cardinal Petroni still lies at full length."
   ],
   "231_1": [
     "The shrine seems well supplied with little roofs. There are five roundels along the lid, each large enough to give shelter to one of the figures below. Downstairs, however, there are only three rooms.",
@@ -863,7 +863,7 @@ const pictureNotes = {
   ],
   "236_1": [
     "A blow is coming from somewhere outside the surviving piece of stone. There’s a sudden twist in Christ’s shoulders. His face has come round just far enough to look back across the break.",
-    "There is precious little room for manoeuvre between the two men. Christ’s leg slopes down towards the other man’s raised heel. The two feet have come within inches of treading on each other."
+    "Lower down, Christ’s leg slopes towards the other man’s raised heel. Their feet almost touch. The missing stone has taken away part of the attack, but the twist of the shoulders and the tangle of feet still tell us where the force of the blow comes from."
   ],
   "236_2": [
     "An enormous amount of the king’s authority seems to reside in a few inches of beard. The locks sweep away from his lips in different directions, catch the light along their edges and come to a series of sharp points above the white collar.",
@@ -924,7 +924,7 @@ const pictureNotes = {
   ],
   "241_1": [
     "From a little way off, the easiest thing to follow across the top of the altar is the growth of the trees. At first there’s an expanse of gold with hardly a leaf in sight. By the third group of pictures the branches meet over the heads of Adam and Eve.",
-    "The couple have very little of that shelter left by the time they reach the far right. Down in the last picture below them, another family is on the move. There’s a single tree beside the donkey."
+    "Down in the last picture below them another family is on the move, with a single tree beside the donkey. The two journeys line up at the edge of the altar. Above, Adam and Eve leave Eden. Below, Mary and Joseph flee with their child."
   ],
   "241_2": [
     "The white beard and red cap give away the fact that we’ve met this elderly man twice. In the middle picture below, Isaac holds both hands out to a man equipped with a bow and a quiver full of arrows. In the next he can barely get an arm round the young man bringing him a dish.",
@@ -944,7 +944,7 @@ const pictureNotes = {
   ],
   "242_3": [
     "The three men in black on the right have drawn so close that the foremost seems to be resting his head against his neighbour’s. Across the narrow gap the archbishop has turned his face towards the men with weapons. Only his head has managed the turn.",
-    "His gloved hands are still together in prayer. Two narrow strips of pink lining show where the heavy patterned cloth has parted to let them through. You can follow one strip all the way down to the white folds pooled on the tiles."
+    "Only his head has turned. His gloved hands are still together in prayer. The narrow strips of pink lining where they emerge from the heavy cloth lead the eye straight back to them. Becket has seen the weapons. He has yet to lift a hand to defend himself."
   ],
   "242_4": [
     "One of the guards has woken up just in time to see the Resurrection. At the right he’s thrown a hand across his forehead to shade his eyes. The man beside him, his head quite comfortably propped on a hand, still has his eyes shut.",
@@ -968,7 +968,7 @@ const pictureNotes = {
   ],
   "244_2": [
     "A man in pink at the extreme right has turned his back on us. His sword sticks out behind him and the pole of a blue banner runs up close beside his nose. Another blue flag flies across the heads on the left.",
-    "The little company above Mary has also brought along a handsome piece of cloth. Two blue angels hold it up between them. With their wings spread wide, each of them fits neatly into the space between a pair of golden points."
+    "Above Mary two blue angels hold up another handsome piece of cloth. The flags at the edges tell us where the kings’ retinues are. Here the cloth hangs directly behind a woman with a baby on her lap, giving them a court of their own."
   ],
   "244_3": [
     "Just below Christ’s feet two little angels have flown in from opposite directions to blow their trumpets. The trumpets cross high above the heads of the crowd.",
@@ -985,7 +985,7 @@ const pictureNotes = {
   ],
   "245_3": [
     "The Queen of Sheba’s white headdress turns a tight corner at her chin and fans out across her shoulder. The edge doubles back on itself several times. A little dark stitching lets us follow it even where white lies on white.",
-    "The king has taken up nearly as much room with the brim of his hat as he has with both shoulders. It casts a shadow across his forehead. Below it a row of pearls is still catching the light."
+    "Solomon’s hat casts a shadow across his forehead, though a row of pearls still catches the light. Between these two splendid heads the gold of the vessel almost disappears against the gold behind it. It’s the queen’s steadying hand and the king’s open palm that let us see the gift about to change hands."
   ],
   "246_1": [
     "From this far back in the church the place to catch a glimpse of the baby in the stable is high up on the left. He’s a fleck of white at the foot of a kneeling figure. The upper room on the opposite wing looks full of sunlight.",
@@ -997,7 +997,7 @@ const pictureNotes = {
   ],
   "246_3": [
     "The devil has a very large book to hold open. Its two straps hang down, buckles and all, so we get a good view of the thick block of yellow pages between the red covers. A green finger hooks over the top edge.",
-    "Behind one of the buckles a little bridge spans the street. Three people have come to a halt on it. The one in red has a fine view of the devil’s elbow."
+    "The devil has brought Augustine a register of sins. Behind one buckle a bridge spans the street, with three people standing on it. A whole neighbourhood fits into the gap behind a single volume. It’s a daunting measure of how much the devil has found to write down."
   ],
   "247_1": [
     "A lock of hair has come loose over the man’s forehead. At its root there’s a deep pocket of shadow. The tip is thin enough to cast a second, very sharp little shadow of its own.",
@@ -1021,7 +1021,7 @@ const pictureNotes = {
   ],
   "248_3": [
     "Two of the visitors seem to have agreed that red would be a good colour to wear. The youngest has a pair of scarlet stockings to match his sleeves. His companion has thrown a red cloak over a green coat.",
-    "The kneeling man has left the colour to his companions. His long white robe lies in very straight folds until they reach the floor. There’s a little heap of cloth by his knee, just beside the box."
+    "The kneeling man leaves the colour to his companions. His long white robe falls in straight folds until it heaps up beside the box on the floor. He has put his gift down. What draws him closer now is the little hand he lifts to his lips."
   ],
   "249_1": [
     "The tallest spire seems to come into flower just as it reaches the ceiling. A spray of green leaves breaks out in all directions from its tip. Move across to the right and the same thing happens over a window.",
@@ -1033,7 +1033,7 @@ const pictureNotes = {
   ],
   "249_3": [
     "In the narrow gap between the saints a deep blue panel comes down as far as their elbows. A paler patch of blue at the bottom takes the shape of a pointed window. It looks just big enough for another little figure.",
-    "Beside it we get a good view of the ends of the fingers turned up over the edge of a book. A little dark vessel sits quite level on top."
+    "Beside it a few fingers curl over the edge of a book. A little dark vessel sits quite level on top. The book has become a shelf, bringing the object that might help us identify its owner out into clear view."
   ],
   "249_4": [
     "At the front a man in a pointed cap has tipped his head right back. His eyes go up past the shoulder of the person behind him. It’s a long way up to Mary’s face and she herself is looking higher still.",
@@ -1127,7 +1127,7 @@ const pictureNotes = {
   ],
   "256_1": [
     "Two pale statues stand at the front of the square, each safely above the fighting on a dark pedestal. At the foot of the statue on the right a woman has thrown both arms over her head. Her hands reach just as high as the toes above her.",
-    "Across the square another woman, in pink, looks up. A small child has caught hold of her skirt. He too has an arm over his head."
+    "Across the square a small child clings to the skirt of a woman in pink. He too has an arm over his head. The two pedestals give the square a handsome symmetry. Down below, terror has made two people at opposite ends of it strike the same pose."
   ],
   "256_2": [
     "The soldiers standing on either side of the steps are easy to tell apart by colour. There are pink legs and a dark flag on the left, blue legs and a pink flag on the right. Both flags stream out in the same direction.",
@@ -1157,7 +1157,7 @@ const pictureNotes = {
   ],
   "258_2": [
     "A lock of hair sticks out on each side of Aymeric’s head. On the left it comes up in a point to meet the peak of his cap. Across the picture a little patch of green separates the two, just above a half-hidden ear.",
-    "On the back of this little panel Aymeric’s inscription names Corneille de La Haye. The Louvre attributes the painting to his workshop."
+    "Aymeric tells us more on the back. He wrote that Corneille de La Haye painted him in Lyon in 1534. Such a precise statement from a customer might seem to settle the question of authorship. The Louvre gives the portrait to the workshop. We know whom Aymeric engaged more securely than we know who painted each detail."
   ],
   "258_3": [
     "The gloves have been rolled together so tightly that you can follow the edge in and out of the roll. One narrow end has sprung free and curls back towards the white cuff.",
@@ -1177,7 +1177,7 @@ const pictureNotes = {
   ],
   "259_4": [
     "A narrow band of pleated cloth passes under the chin of Temperance. As it runs up her cheek it gets tighter and tighter, until there’s scarcely a crease left by her temple.",
-    "The sleeve has been gathered up in much the same way. A row of tiny beads circles the wrist, just where the flesh presses against the cuff."
+    "A row of tiny beads circles the wrist, just where the flesh presses against the cuff. The clock that Temperance carries has a single hand. On a tomb it seems an odd thing to bring along. Its advice is for those of us who still have to decide how to spend our time."
   ],
   "259_5": [
     "Only a narrow gap separates the blade from Justice’s cheek. Near the crown a little fold comes over the tip. A narrow strip of cloth follows the blade almost all the way back to the guard.",
@@ -1185,7 +1185,7 @@ const pictureNotes = {
   ],
   "259_6": [
     "The oval in Prudence’s hand is the back of a mirror. We get a much better view of the cloth she holds with it. A long crease runs down through the cloth from the spot where her fingers pinch it against the handle.",
-    "At her waist we can follow a cord through every loop and knot down to the tassel on her hip."
+    "The face we can’t see is more surprising still. On the back of the young woman’s head the sculptor has carved the face of an elderly man. If age brings the experience that Prudence needs, it takes a walk round the tomb to discover where she keeps it."
   ],
   "260_1": [
     "Behind René a great piece of patterned cloth hangs from a pair of bows. The corners turn back to show a dark lining. Follow the white border down and it curls into a tight roll on either side.",
@@ -1201,7 +1201,7 @@ const pictureNotes = {
   ],
   "261_1": [
     "With a vessel of that size to carry, you might expect at least one of the Graces to put up a hand to steady it. The arms of the woman facing us hang so low that her fingertips reach well below her hips.",
-    "The light from the window has found a narrow gap between her arm and her hip on our right. On the other side it takes a moment to tell which folds of cloth belong to her neighbour."
+    "On one side daylight slips between her arm and her hip. On the other the folds of her clothes merge with her neighbour’s. Standing back to back, the three women make a single support for the vessel made to hold the heart of Henri II."
   ],
   "261_2": [
     "A row of beads runs round the rim of Henri’s crown. Above them each fleur-de-lis has its own narrow band of raised dots. Each tiny bead stands proud of the surface because the carver cut away the material all round it.",
@@ -1334,7 +1334,7 @@ const pictureNotes = {
   ],
   "270_1": [
     "A minute interruption in the outline of the hand, very close to the bottom of the painting, turns out to be a gold ring. Its brightest speck of light is barely clear of the rim.",
-    "The white cuff on the other side of the wrist has expanded into a fan. Each pleat has its own streak of light, right out to the last little frill against the fur."
+    "The white cuff at the wrist opens into a fan, every pleat picked out in light. Held so close to the bulging mirror, the hand has grown almost as wide as the face is long. Try looking at the face alone. It’s remarkably easy to forget there’s anything odd about the mirror."
   ],
   "270_2": [
     "The spotted skin comes down over John’s thigh in a long tapering strip. Its tip curls up on the ground between a knee pressed into the earth and a foot planted squarely in front of us.",
@@ -1388,7 +1388,7 @@ const pictureNotes = {
   ],
   "273_2": [
     "On the near side of the table one guest has drawn back a foot, heel well up. The other has stretched both legs out into the room. Between them the ends of the carpet hang down over the front of the table.",
-    "There is one small obstacle to a hasty departure. A grey flask stands on the paving in front of the stool on the right, within easy reach of a bare heel."
+    "A grey flask stands on the paving within easy reach of a bare heel. The two disciples are about to recognise their companion as the risen Christ. If either man jumps to his feet, that flask may be the first thing to go."
   ],
   "273_3": [
     "The striped cloth hangs straight down past a bare knee, one end almost touching the ground. A short distance to the right the white cloth round the injured man’s hips has twisted into a thick rope.",
@@ -1406,7 +1406,7 @@ const pictureNotes = {
   ],
   "274_2": [
     "From this side of the salt cellar the muzzle of a sea horse appears to be tickling a bare foot. A second animal has pushed its head up under the sea god’s elbow.",
-    "Over on the roof of the temple a much smaller figure has made himself comfortable. He too has propped himself up and turned his head. From here he appears to be watching the larger pair."
+    "The god of the sea and the figure of Earth face one another, their legs intertwined. Each has brought something for the king’s table. A little ship carries the salt and the temple holds the pepper. All this rises barely twenty-six centimetres above the tablecloth."
   ],
   "274_3": [
     "The nymph lets her fingers trail over a patch of rippling water. At her elbow the waves have curled up into a series of tight spirals. Along the length of her legs they flatten out into long, shallow ridges.",
@@ -1419,7 +1419,7 @@ const pictureNotes = {
   ],
   "275_1": [
     "A few fingertips peep round the woman’s thigh. To find the arm they belong to you have to go up past her elbow to the round bulge behind her shoulder.",
-    "Her own arm is much easier to follow. It makes a sharp angle out to the left and comes back to press so hard on her captor’s shoulder that the fingers spread."
+    "Her own arm is easier to follow. It bends sharply out to the left and comes back to press so hard on her captor’s shoulder that the fingers spread. From this angle the two hands almost tell the story between them. His pulls her close, hers pushes him away."
   ],
   "275_2": [
     "Two small jets of water leave the mouths of the creatures in the children’s arms at the bottom of this photograph. The fine pale threads stand out best where they cross the dark bronze. There are thirty-eight outlets for spring water in the bronze figures.",
@@ -1427,7 +1427,7 @@ const pictureNotes = {
   ],
   "275_3": [
     "From the knee on the left a long rusty streak runs down the shin to the ankle. There is enough smooth surface on this stretch of leg to suggest a taut muscle under the skin.",
-    "Across the narrow gap beside it, much the same colour breaks up into countless scraps of shadow among the points of the beard. The two come together down by the foot, where it becomes surprisingly difficult to count the toes."
+    "Across the gap the same rusty colour breaks up into countless scraps of shadow among the points of the beard. Down by the foot it’s hard to tell where the toes end and the rock begins. The longer we follow the giant’s body, the more of the mountainside we find in it."
   ],
   "275_4": [
     "A slip of daylight separates the tail from the hindquarters. It widens towards the bend of the leg, narrows abruptly, then disappears where the bronze strands of hair meet the hock.",
@@ -1457,7 +1457,7 @@ const pictureNotes = {
   ],
   "277_1": [
     "The horizon goes straight through the smoke. For a little way you can still follow the pale blue of the sky into the black cloud rising on the right. It takes an effort to see where the bad weather ends and the fires of hell begin.",
-    "Over on the left, a little white building shines through the haze. As you look, one pale spire after another begins to appear along the ridge of the hill behind it."
+    "The little white building on the left shines through the haze, but the way in by water looks treacherous. Over on the right a green bank offers Charon and his passenger an easy landing. From the boat, the most inviting route is the one that leads to hell."
   ],
   "277_2": [
     "Two white birds have the pond to themselves. Beside them the water comes almost to the doorstep of a house.",
@@ -1477,7 +1477,7 @@ const pictureNotes = {
   ],
   "278_1": [
     "The town on the left has two tall blue towers and a wall the colour of fresh butter. Behind them a bank of pink cloud makes the steeper of the spires stand out beautifully.",
-    "On the opposite hill the walls of another town are so pale they hardly register against the sky. Quite a distance separates those two patches of yellow."
+    "On the opposite hill the walls of another town are so pale they almost disappear into the sky. Somewhere on the road between these stretches of country two disciples are telling a stranger about the death of Christ. We can lose sight of all three in the landscape. The disciples have Christ beside them and still haven’t recognised him."
   ],
   "278_2": [
     "The first respectable-sized people we meet are coming out of the palace. A few steps down, on the terrace to the left, everybody has shrunk. By the time we reach the fountain it would take a good many of these people standing on one another’s shoulders to see over the hedge.",
@@ -1530,7 +1530,7 @@ const pictureNotes = {
   ],
   "281_2": [
     "The child has one hand firmly closed. With the other he has got hold of a little orange. His fingers, curled round the bottom of the fruit, don’t reach halfway up the sides.",
-    "There is a particularly nice bit of painting at the far left of the ledge. Mary’s red mantle comes down behind a standing glass and through the thin wall of the vessel we can see the cloth change colour."
+    "At the far left of the ledge Mary’s red mantle passes behind a glass. The cloth changes colour just where we see it through the vessel. The little orange gives the fingers something solid to close round. The painter makes the glass equally convincing by showing us what’s behind it."
   ],
   "282_3": [
     "The two little girls have been given an orange apiece. One fruit sits on the green cloth, the other has been gathered up into a small fist. The cherries are still available.",
@@ -1539,7 +1539,7 @@ const pictureNotes = {
   ],
   "282_4": [
     "It is raining inside the building. Against the pale sky the gold is hard to see, but where the shower crosses the dark cornice it separates into hundreds of tiny drops. They come to rest in the folds of Danaë’s blue gown.",
-    "There is scarcely any gold on the bare legs just below. Danaë gathers the cloth in her left hand to make a pocket in her lap. Her far knee rises just above its blue edge."
+    "Danaë gathers the blue cloth in one hand to catch the drops. Her father had shut her away to prevent the birth of a grandson who, he was warned, would kill him. Jupiter has found a way in through the weather. The gold collecting in Danaë’s lap is the god himself."
   ],
   "283_1": [
     "The people in the front of the procession have started down a slope. Follow the line of their heads from the trees on the left to the lower right corner. A few steps further and they will be out of sight.",
@@ -1563,7 +1563,7 @@ const pictureNotes = {
   ],
   "286_3": [
     "Start with the white cloth. One corner hangs down over the front of the table a good deal further than the rest. On either side of it the pattern of the carpet reappears.",
-    "At the right the same rich browns and yellows go on up the side of the instrument. Just above the player’s fingers the pattern breaks up into the regular little steps of a keyboard."
+    "The rich browns and yellows of the carpet continue up the side of the keyboard. The woman playing it accompanies her husband on the lute. His mother is peeling an apple. To see his father we have to look up at the portrait on the wall. Painting has brought the dead man back into the family gathering."
   ],
   "287_2": [
     "Mor has a whole afternoon’s work in one hand. The handles of the brushes spread out like the sticks of a fan. Above the thumb sits a palette, already set out with small dabs of paint.",
@@ -1579,7 +1579,7 @@ const pictureNotes = {
   ],
   "288_1": [
     "At the lower edge of the picture a man has got his back to us. His legs are spread wide and he has twisted round to look up, shielding his head with a bent arm.",
-    "His other hand is down on the ground, hard up against the ankle of his neighbour. Try tracing the legs of these two men. Between them they have taken up nearly the entire width of the foreground."
+    "Between them the two men take up nearly the whole width of the foreground. Through the gap in the trees there’s still a vast stretch of land in view. Here on the rock, long before the last of it goes under, there’s scarcely room for one more person."
   ],
   "289_1": [
     "A white line runs straight across the red hanging, disappears behind the queen’s head and comes out again on the other side. There are more creases where the cloth has been folded the other way. Mary appears between two of the folds.",
@@ -1613,7 +1613,7 @@ const pictureNotes = {
   ],
   "292_2": [
     "The satyr has both hands on the table. His nearest fingers hook over the edge and the muscles of his arm stand out as he leans in for a closer look at his companion’s dinner.",
-    "Even his seat seems to be springing to life. It takes some unravelling to separate the satyr’s shaggy legs from the wood beneath him. The peasant has secured a much more comfortable perch on an upturned tub."
+    "In the fable the man has blown on his hands to warm them. Now he blows on his soup to cool it. The satyr wants nothing to do with someone who can blow hot and cold from the same mouth. The one thing the artist can’t show us is the temperature of a breath. Those fingers gripping the table give us the satyr’s opinion of it."
   ],
   "292_3": [
     "A map of a city is a good place to go looking for people who thought they were alone. Here, beside the hedge, a tiny figure has squatted down by the side of the road.",
@@ -1661,7 +1661,7 @@ const pictureNotes = {
   ],
   "297_1": [
     "There are two sorts of bread here. Small brown rolls lie within easy reach of the company. The piece Christ holds up is a thin white disc, immediately recognisable to anybody who had ever seen a priest raise the Host at Mass.",
-    "The men at either end have begun to turn on their seats. Below the cloth we can see just how crowded the bench on the far side must be. Bare toes show at intervals all the way along."
+    "Below the cloth, bare toes show at intervals along the crowded bench. Above it the company has parted just enough for us to see the white disc clearly. A worshipper in front of the altar could see the same gesture twice, in the painted supper and in the hands of the priest."
   ],
   "297_2": [
     "A great length of green silk hangs behind Alfonso. Just above his shoulder something pale catches the light in the folds. Two sets of leaves fan out from a straight line down the middle.",
@@ -1673,7 +1673,7 @@ const pictureNotes = {
   ],
   "298_2": [
     "Look for a pair of small children, one below the other. The upper one has leant out so far that his chin is almost on his companion’s head. Both little arms stretch out to the left, towards Adam’s knee.",
-    "There is a third child at the top of the picture. Safely tucked up against his mother’s shoulder, he would have to lean a long way out to see the other two."
+    "High above them a third child nestles against Mary’s shoulder. The crowded space between Adam and Mary contains a family history and a puzzle. How could Mary belong to the family of Adam and Eve and yet be free from the original sin passed on to their descendants? The Immaculate Conception refers to Mary’s own beginning."
   ],
   "299_1": [
     "At Astorga the altarpiece turns two corners. The outer sections come forward to meet us and the gilded ledges run back into the church at such an angle that they seem to dip in the middle.",
@@ -1689,7 +1689,7 @@ const pictureNotes = {
   ],
   "300_2": [
     "A great expanse of pale cloth has settled in folds round the knees of St James. The executioner has planted one red boot on the edge of it. The other foot is well out to the side, on clear ground.",
-    "On the other side of the fold, down by a rock, lies a dark hat with the pilgrim’s shell on it. The man has put it well out of the way."
+    "Down by a rock lies a hat with the pilgrim’s shell that helps us recognise James. The executioner leans towards him almost as if to help him up. Then there’s that boot again, pinning the saint’s cloak to the ground."
   ],
   "300_3": [
     "The shepherd on the left has stopped so abruptly that the cloth round his legs still seems to be swinging forward. One hand is up against his chest. He has turned his head to look across the picture.",
@@ -1705,7 +1705,7 @@ const pictureNotes = {
   ],
   "302_1": [
     "There is very little sky left in the top right corner. Even the gaps between the lances are filling up with flags. The square one has swung round so far that we get a good view of its gold fringe.",
-    "The horse has bent its neck and dropped its nose. Set against the dark press of men, the broad white patch under the mane almost shines."
+    "The horse bows its head and a white patch under the mane shines against the dark press of men. The striped jacket of the man in front catches the light too. By the time we pick out the emperor carrying the cross we’ve had much the same difficulty as a spectator at the back of a procession."
   ],
   "302_2": [
     "Christ’s hands rest one over the other on the white sheet. Directly above them another pair of hands emerges between two women in white veils. On the far right a kneeling woman has charge of the crown of thorns.",
@@ -1729,7 +1729,7 @@ const pictureNotes = {
   ],
   "305_1": [
     "A strip of sea runs across the page, the waves breaking into little white curls one behind another. Above them on the right a tongue of flame blows out sideways.",
-    "The wind seems to have changed on the other side of the sheet. A great length of pink drapery streams away to the left, a few fine red strokes turning it over at the hem."
+    "The wind seems to have changed on the other side of the sheet. A great length of pink drapery streams away to the left. Between the two currents a figure stretches out both arms. On the second day of Creation even the waters above and below the sky have to be held apart."
   ],
   "305_2": [
     "The hills on the far side of the bridge have such faint outlines that we can easily lose the river among them. A little hook of land comes out from the right. Below it is water, above it the slope of a hill.",
@@ -1737,7 +1737,7 @@ const pictureNotes = {
   ],
   "306_1": [
     "The stone arch above the doors has a curious dip in the middle. On either side the curve rises again, as though the whole weight of the little company assembled at the top had made it sag.",
-    "Look just below the dip. Two deep rectangular panels, each made up of a succession of smaller frames, fill the space above the open doors. It is a relief to find a straight line."
+    "Directly beneath the dip, nested rectangles frame the open doors. The opening gives us a remarkably straight view through the long church to the high altar. There’s the reward for standing squarely in front of all those restless curves."
   ],
   "306_2": [
     "A helmet stands upright just behind the king’s elbow, with the visor down. Beside it, the head on the cushion looks very small.",
