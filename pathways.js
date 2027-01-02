@@ -1,11 +1,11 @@
 // A short introduction, followed by one picture, a guide and two longer readings.
 // The last field also connects each guide to a subject and its neighbours.
 const paths = {
- renaissance:['The Renaissance','17_13','Why did ancient stories turn up in Italian homes?',
+ renaissance:['The Renaissance','17_13','How did a painter bring an ancient story to life?',
  'Venus is on her way to shore. A woman waits with a cloak, as though the goddess had just stepped out of a cold bath. Botticelli made an ancient story feel close enough to touch. What we call the Renaissance took quite different forms in different places. A Florentine painter could borrow a pose from an ancient statue while a painter in Bruges was discovering how to catch a reflection in a window.',
  'wind','t10','t58','wind heroes stone oddities'],
  making:['How pictures were made','4_5','Gold leaf, wet plaster and the time it takes paint to dry.',
- 'A patch of gold can blaze as you walk past it. The painted floor beside it hardly changes. That difference mattered in a church where daylight moved across an altar. The choice of materials also shaped a working day. A painter had only so long to get a face right before a fresh patch of plaster began to dry.',
+ 'A patch of gold can blaze as you walk past it. That mattered in a church where daylight moved across an altar. The choice of materials also shaped a working day. A painter had only so long to get a face right before a fresh patch of plaster began to dry.',
  'artifice','t1','t4','artifice drawing tools buildings'],
  faith:['Religion and belief','2_7','Recognising stories from a gesture or a familiar face.',
  'A crowd gathers round a dead man. Two people have their backs to us, and one of the best views of his face belongs to the woman holding him. Giotto gives anyone who has stood at a bedside a way into the story of Christ’s death. Familiarity with that story changes what you see in earlier scenes, even in pictures of him as a baby.',
@@ -32,7 +32,7 @@ const paths = {
  'Bruegel’s hunters still have a long way to walk. From where we stand we can already see what people are doing on the ice below. A landscape gives us the peculiar pleasure of being in two places at once. The further the eye travels, the fewer marks a painter needs to suggest a person, a boat or a distant town.',
  'snow','seasons','a51','snow woods water earth animals flowers light']
 }
-const routeNames={imprints:'Women who made books and embroidery',seasons:'Bruegel’s year in six paintings'}
+const routeNames={imprints:'Whose name is on the page?',seasons:'Bruegel’s year in six paintings'}
 function pathFor(id){
  return Object.keys(paths).find(k=>paths[k][7].split(' ').includes(id))
 }
@@ -137,19 +137,19 @@ const pairReadings={
 const openings={
  t10:'A painter in Florence could find ancient Rome in the folds of a stone tunic. The more interesting difficulty was how to get the figure inside those folds to move.',
  t58:'A traveller could carry a print across a frontier tucked between the pages of a book. The artist who borrowed an idea from it might never leave home.',
- t1:'The gold on a panel and the yellow of a painted robe can look much alike in a photograph. Walk past the original and only one will flash as you go by.',
- t4:'A patch of fresh plaster sets a limit on a painter’s working day. Sometimes you can still see where yesterday’s work ends and today’s begins.',
- t21:'Everybody at this table has just heard the same piece of news. The extraordinary variety of reactions gives us a way of finding our bearings among thirteen men.',
- t28:'Who had the last word about a picture once it was hanging in a church? An artist could finish a painting and still find himself having to explain the company he had put in it.',
+ t1:'Is the yellow on a painted robe gold leaf or paint? A photograph can make the two look remarkably alike.',
+ t4:'In a fresco you can sometimes see where yesterday’s work ends and today’s begins.',
+ t21:'Has the news reached both ends of the table? The variety of reactions gives us a way of finding our bearings among thirteen men.',
+ t28:'Who had the last word once a picture was on the wall? An artist could finish a painting and still find himself having to explain the company he had put in it.',
  t36:'A court portrait could have an audience in a place the sitter had never visited. The painter had to decide how much a stranger could learn from a face, a costume and the space around them.',
  t44:'A portrait on a copper plate could give hundreds of people the experience of meeting the same pair of eyes. Each new impression raised a practical question. Who would buy it?',
- t11:'The ceiling of Masaccio’s chapel looks high because we can see so much of its underside. The rows of square recesses tell us where the painter expected us to stand. Their edges seem to meet at a point level with our eyes. That simple relationship between a ceiling and a spectator is a good place to begin.',
+ t11:'Look up into Masaccio’s painted chapel and down at the skeleton beneath it. For years no visitor to the church could do both.',
  t17:'An arm reaching out towards you can look surprisingly short. The painter has to persuade you that the missing length lies in the distance between the shoulder and the fingertips.',
  t33:'A guild could pay for a painting collectively. Giving all those people a share in what went on the altar was a much trickier business.',
  t26:'Venice had many more customers for pictures than it had palaces. The destination of a painting gives us a first clue to who helped pay the bill.',
  t46:'A table laid for dinner gives us an unusually good view of what people owned. It takes a little more detective work to decide what they actually ate.',
  t48:'A painted room can leave us with the uncomfortable feeling that we have walked in halfway through a conversation. How much of the missing half can we supply?',
- t6:'Some of the best evidence for good government in this room is a journey made safely from the countryside to the city.',
+ t6:'A traveller gets safely to market in Siena. How much can that tell us about the city’s government when the road is painted on a wall?',
  t29:'An emperor could bring together artists who had learnt to paint in different ways. A small painted page gives us room to see how closely they studied one another’s work.',
  t50:'On a clear day the far bank can seem almost within reach. A little haze pushes it miles away. Painters could do much the same thing by varying the strength of a colour.'
 }
