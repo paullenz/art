@@ -1962,6 +1962,7 @@ const Comparisons=(()=>{
    const browser=$('.pairBrowser'),custom=$('.workPicker'),search=browser.querySelector('input')
    search.value=state.q||''
    let mode=state.mode??(first?2:0),limit=state.limit||12
+   const unread=ReaderNav.readingFilter(search,[...readings,...prompts].map(k=>'compare/'+k),()=>{limit=12;refresh()})
    function refresh(){
      history.replaceState({...history.state,comparisons:{mode,q:search.value,limit}},'')
      tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===mode))
@@ -1970,10 +1971,11 @@ const Comparisons=(()=>{
      if(mode===2)return picker(custom,first?[first]:[])
      custom.replaceChildren()
      const terms=words(search.value)
-     const filtered=(mode?prompts:readings).filter(k=>fits(cleanTitle([pairReadings[k]?.[0],...k.split('/').map(subject),comparisonNotes[k]].join(' ')),terms))
+     const matches=(mode?prompts:readings).filter(k=>fits(cleanTitle([pairReadings[k]?.[0],...k.split('/').map(subject),comparisonNotes[k]].join(' ')),terms))
+     const filtered=matches.filter(k=>unread.allows('compare/'+k))
      $('.comparisonCards').innerHTML=filtered.slice(0,limit).map(k=>card(k,mode===1)).join('')
      $('.morePairs').hidden=limit>=filtered.length
-     $('.pairBrowser .hint').textContent=filtered.length?filtered.length+(filtered.length===1?' comparison':' comparisons')+(mode?' · Read the comparison when you’re ready':' · About two minutes each'):'No matches here. Try another name or choose a different list.'
+     $('.pairBrowser .hint').textContent=filtered.length?filtered.length+(filtered.length===1?' comparison':' comparisons')+(mode?' · Read the comparison when you’re ready':' · About two minutes each'):matches.length?'You’ve opened all the matches. Clear the tick to see them again.':'No matches here. Try another name or choose a different list.'
    }
    tabs.forEach((t,i)=>t.onclick=()=>{mode=i;limit=12;refresh()})
    search.oninput=()=>{limit=12;refresh()}
@@ -2002,24 +2004,83 @@ const Comparisons=(()=>{
  function medium(id){
    return objectFiles[id]?.[1]?.toLowerCase().match(/\b(?:bronze|marble|terracotta|woodcut|etching|engraving|oil|tempera|fresco|vellum|embroid\w+|tapestry|stained glass|chalk|ink)\b/)?.[0]
  }
- function suggestedPair(ids,key){
-   const subject=pairReadings[key]?.at(-1)
-   const media=ids.map(medium).filter(Boolean)
-   let next,highest=-1,nearest=Infinity
-   for(const k of readings){
-     if(k===key||ReadingRoom.visited('compare/'+k))continue
-     const pair=k.split('/')
-     const score=pair.reduce((n,id)=>n+(ids.includes(id)?5:ids.some(i=>W[i].a===W[id].a)?2:0),0)
-       +(subject&&pairReadings[k].at(-1)===subject?1:0)
-       +(media.length&&pair.some(id=>media.includes(medium(id)))?0.5:0)
-     const distance=Math.min(...ids.flatMap(i=>pair.map(j=>Math.abs(W[i].year-W[j].year))))
+ // Index recognisable details in the actual readings. An incidental word such
+ // as "blue" or "hand" shouldn't be enough to send a reader across the site.
+ const details=[
+   ['mirrors','mirrors?'],['the direction of a glance','gaze|glance|eye contact'],
+   ['receding lines','vanishing point|perspective|parallel lines'],
+   ['an inscription','inscriptions?|lettering|signature|latin words'],
+   ['the edges of a page','margins?|parchment|vellum'],
+   ['a reflection','reflect(?:s|ed|ions?)'],['a window','windows?'],
+   ['the source of the light','lit from|source of (?:the )?light|candle(?:light)?|glows?'],
+   ['a doorway','doorways?|thresholds?|open door'],['a staircase','steps|stairs|staircase'],
+   ['the shape of a ceiling','ceilings?|vaults?|coffers'],['a column','columns?|pillars?'],
+   ['an arch','arch(?:es)?'],['a bridge','bridges?'],
+   ['a sleeve','sleeves?|cuffs?'],['a glove','gloves?'],['a necklace','necklaces?|strings? of pearls'],
+   ['an elbow','elbows?'],['a pointing finger','pointing finger|index finger|forefinger'],
+   ['a horse','horses?|riders?|reins'],['a dog','dogs?|hounds?'],
+   ['a bird','birds?|doves?|finch|parrot'],['a wing','wings?|feathers?'],
+   ['snow','snow|ice|frozen'],['a boat','boats?|ships?'],['the horizon','horizon'],
+   ['a river','rivers?|riverbank'],['a flower','flowers?|blossoms?|lilies|roses?'],
+   ['a crown','crowns?'],['a sword','swords?|blades?'],['a skull','skulls?'],
+   ['a halo','halos?|haloes'],['a musical instrument','lutes?|violins?|musical instrument'],
+   ['a book','books?'],['a chair','chairs?|stools?'],['bread','bread|loaves|loaf'],
+   ['a plate','plates?|dishes'],['a tablecloth','tablecloths?'],
+   ['a child’s gesture','little hand|small hand|child’s hand|baby’s hand']
+ ].map(([label,pattern])=>[label,new RegExp('\\b(?:'+pattern+')\\b','i')])
+ let connections
+ function connection(ids,key){
+   const text=(pairReadings[key]?.slice(0,-1)||ids.map(i=>W[i].title)).join(' ')
+   return {ids,key,topic:pairReadings[key]?.at(-1),media:ids.map(medium).filter(Boolean),
+     tags:details.filter(([,pattern])=>pattern.test(text)).map(([topic])=>topic)}
+ }
+ function recommendations(ids,key,skip=new Set()){
+   if(!connections)connections=readings.map(k=>connection(k.split('/'),k))
+   const from=connection(ids,key)
+   let next,highest=-Infinity,nearest=Infinity
+   for(const p of connections){
+     if(p.key===key||skip.has(p.key)||ReadingRoom.visited('compare/'+p.key))continue
+     const same=p.ids.find(id=>ids.includes(id))
+     const artistId=p.ids.find(id=>ids.some(i=>W[i].a===W[id].a))
+     const common=from.tags.filter(tag=>p.tags.includes(tag))
+     const topic=from.topic&&from.topic===p.topic
+     const material=p.media.find(m=>from.media.includes(m))
+     const distance=Math.min(...ids.flatMap(i=>p.ids.map(j=>Math.abs(W[i].year-W[j].year))))
+     const score=(same?12:artistId?5:0)+(topic?6:0)+Math.min(8,common.length*4)
+       +(material?1:0)-(p.ids.every(i=>ReadingRoom.visited(i))?6:0)
      if(score>highest||score===highest&&distance<nearest){
        highest=score
        nearest=distance
-       next=k
+       next={key:p.key,same,artistId,detail:common[0],topic:topic?p.topic:null,material}
      }
    }
    return next
+ }
+
+ function reason(next){
+   const {same,artistId,detail,topic,material}=next
+   if(same)return 'Another look at '+W[same].title
+   if(detail)return 'Look again for '+detail
+   if(topic?.startsWith('guide/'))return 'From the same picture guide · '+ReaderNav.articles[topic.slice(6)].name
+   if(artistId)return 'From the same artist profile · '+artist(W[artistId]).title
+   if(material)return 'A shared material or technique · '+material
+   return 'A change of subject'
+ }
+ function continueWith(section,ids,key){
+   const slot=document.createElement('div')
+   slot.className='continuePair'
+   slot.innerHTML='<div aria-live="polite"></div><button type="button" hidden>Suggest a different pair</button>'+link('compare','All comparisons →')
+   const [panel,change]=slot.children,skipped=new Set()
+   function show(next){
+     if(!next)return
+     panel.innerHTML='<small>'+htmlText(reason(next))+'</small>'+card(next.key)
+     skipped.add(next.key)
+     change.hidden=!connections.some(p=>p.key!==key&&!skipped.has(p.key)&&!ReadingRoom.visited('compare/'+p.key))
+     if(change.hidden&&document.activeElement===change)panel.querySelector('a').focus({preventScroll:true})
+     change.onclick=()=>show(recommendations(ids,key,skipped))
+   }
+   show(recommendations(ids,key))
+   section.append(slot)
  }
  function detail(ids,section){
    const key=readingKey.get(canonical(ids.join('/')))
@@ -2081,9 +2142,7 @@ const Comparisons=(()=>{
    source.innerHTML='<summary>Image credits and object records</summary>'
    source.append(noteBox)
    section.append(source)
-   const next=suggestedPair(ids,key)
-   const suggestion=next?'<small>Another comparison</small>'+card(next):''
-   section.insertAdjacentHTML('beforeend','<div class="continuePair">'+suggestion+link('compare','All comparisons →')+'</div>')
+   continueWith(section,ids,key)
    if(key){
      const back=document.createElement('button')
      back.className='returnPicture'

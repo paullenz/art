@@ -50,6 +50,18 @@ const PictureViewer=(()=>{
   caption.hidden=true
   caption.setAttribute('role','status')
   hint.before(caption)
+  const angleControl=document.createElement('label')
+  angleControl.className='viewAngle'
+  angleControl.hidden=true
+  angleControl.innerHTML='Front <input type="range" min="0" max="100" aria-label="Simulated viewing angle"> Side'
+  const angleSlider=angleControl.querySelector('input')
+  angleSlider.oninput=()=>{
+    const p=panes[0]
+    p.oblique=+angleSlider.value/100
+    p.x=p.y=0
+    render(p)
+  }
+  caption.before(angleControl)
   let studySpec,studying=false
   const limit=(x,max)=>Math.max(-max,Math.min(max,x))
   const clamp=z=>Math.max(1,Math.min(8,z))
@@ -64,7 +76,12 @@ const PictureViewer=(()=>{
     if(!img.naturalWidth||!w||!h)return
     const sideways=p.turn===90
     const iw=sideways?img.naturalHeight:img.naturalWidth,ih=sideways?img.naturalWidth:img.naturalHeight
-    const fit=Math.min(w/iw,h/ih)
+    // Compress the long axis of the anamorphosis, keeping its centre fixed.
+    // This is an optical demonstration on the reproduction, not a measured
+    // reconstruction of a spectator's exact position in front of the panel.
+    const t=p.oblique
+    const squeeze=1-.868*t
+    const fit=t==null?Math.min(w/iw,h/ih):Math.min(w/(900*squeeze+70),h/(430*squeeze+100))
     p.width=iw*fit
     p.height=ih*fit
     p.x=limit(p.x,Math.max(0,(p.width*z-w)/2))
@@ -72,6 +89,7 @@ const PictureViewer=(()=>{
     img.style.width=img.naturalWidth*fit+'px'
     img.style.height=img.naturalHeight*fit+'px'
     img.style.transform='translate(-50%,-50%) translate('+p.x+'px,'+p.y+'px) scale('+z+')'
+    if(t!=null)img.style.transform+=' rotate('+(-24.5-10*t)+'deg) scaleX('+squeeze+') rotate(24.5deg) translate(2.2%,-38%)'
     if(p.turn)img.style.transform+=' rotate('+p.turn+'deg)'
     if(p.overlay){
       p.overlay.style.width=img.style.width
@@ -99,11 +117,13 @@ const PictureViewer=(()=>{
   }
   function resetStudy(){
     studying=false
+    angleControl.hidden=true
     caption.hidden=true
     caption.textContent=''
     hint.hidden=!guide.hidden
     action.textContent=studySpec?.label||''
     for(const p of panes){
+      p.oblique=null
       p.turn=0
       if(p.detailPhoto){
         p.detailPhoto=false
@@ -121,29 +141,41 @@ const PictureViewer=(()=>{
   function inspect(){
     if(!studySpec)return
     if(studying){
-      if(studySpec.mode==='lines'){
-        // Leave the painting in exactly the same place when hiding the lines.
-        resetStudy()
+      if(studySpec.mode==='lines'||studySpec.mode==='mask'){
+        // Flick between the two views without disturbing the reader’s zoom.
+        const hide=studying===true
+        for(const p of panes)if(p.overlay)p.overlay.style.visibility=hide?'hidden':'visible'
+        action.textContent=hide?studySpec.label:studySpec.mode==='mask'?'Uncover':'Hide lines'
+        studying=hide?'uncovered':true
       }else fit()
       return
     }
     studying=true
-    reading.open=false
     guide.hidden=hint.hidden=true
     caption.textContent=studySpec.note
     caption.hidden=false
     if(linked)together.click()
     const angle=studySpec.mode==='quarter'?90:studySpec.mode==='turn'?180:0
-    action.textContent=studySpec.mode==='lines'?'Hide lines':angle?'Turn back':panes.length===2?'Both pictures in full':'Whole picture'
+    action.textContent=studySpec.mode==='lines'?'Hide lines':studySpec.mode==='mask'?'Uncover':angle?'Turn back':panes.length===2?'Both pictures in full':'Whole picture'
     for(const p of panes){
       p.turn=angle
+      if(studySpec.mode==='skull'){
+        p.oblique=1
+        p.preset=null
+        p.z=1
+        p.x=p.y=0
+        angleControl.hidden=false
+        angleSlider.value=100
+        render(p)
+        continue
+      }
       const photo=LookingTools.detailPhoto(p.id,studySpec)
       if(photo){
         p.detailPhoto=true
         p.img.src=photo.src
       }
-      if(studySpec.mode==='lines'){
-        p.overlay=LookingTools.diagram(p.id)
+      if(studySpec.mode==='lines'||studySpec.mode==='mask'){
+        p.overlay=studySpec.mode==='mask'?LookingTools.cover(studySpec,p.id):LookingTools.diagram(p.id)
         if(p.overlay)p.area.append(p.overlay)
       }
       render(p)
@@ -338,6 +370,8 @@ const PictureViewer=(()=>{
   function open(items,spec){
     alongside(items.every(item=>item.id&&!item.box&&!item.blind)?items.map(item=>item.id):null)
     studySpec=spec
+    if(spec?.mode==='mask'||spec?.mode==='lines')action.dataset.keepWidth=spec.label
+    else delete action.dataset.keepWidth
     action.hidden=!spec
     action.disabled=false
     action.textContent=spec?.label||''
@@ -404,7 +438,7 @@ const PictureViewer=(()=>{
   for(const btn of controls.querySelectorAll('[data-zoom]'))btn.onclick=()=>change(active,active.z*Number(btn.dataset.zoom))
   close.onclick=()=>dialog.close()
   dialog.addEventListener('keydown',e=>{
-    if(e.ctrlKey||e.metaKey||e.altKey||!active||reading.contains(e.target))return
+    if(e.ctrlKey||e.metaKey||e.altKey||!active||reading.contains(e.target)||e.target===angleSlider)return
     const p=active
     if(['+','=','-','_'].includes(e.key))change(p,p.z*('+='.includes(e.key)?1.5:1/1.5))
     else if(e.key==='0')fit()

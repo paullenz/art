@@ -369,6 +369,26 @@ const ReaderNav=(()=>{
     }
     if(['compare','ideas','gallery','artists','search','notebook','guide','discover','study'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
   }
+  // The catalogue remains browsable in full. Filtering out opened readings is
+  // an explicit choice per list, retained when the reader comes back to it.
+  function readingFilter(anchor,urls,refresh){
+    const opened=new Set(urls.filter(url=>ReadingRoom.visited(url)))
+    if(!opened.size)return {allows:()=>true,report:()=>{}}
+    const row=document.createElement('div')
+    row.className='readingFilter'
+    row.innerHTML='<label><input type="checkbox"> Hide ones I’ve opened</label><span role="status"></span>'
+    const box=row.querySelector('input'),status=row.querySelector('span')
+    box.checked=!!history.state?.unopened
+    box.onchange=()=>{
+      history.replaceState({...history.state,unopened:box.checked},'')
+      refresh()
+    }
+    anchor.after(row)
+    return {
+      allows:url=>!box.checked||!opened.has(url),
+      report:n=>{status.textContent=box.checked?(n?n+' left to explore':'You’ve opened all the matches. Clear the tick to see them again.') : ''}
+    }
+  }
   function guides(){
     const entries=Object.entries(articles)
     const themes=[...new Set(entries.map(([,a])=>a.theme))].sort()
@@ -387,8 +407,14 @@ const ReaderNav=(()=>{
       ${cards}
       <details class="quiz"><summary>Try the artist quiz</summary><h2>Who made this?</h2><div id="quiz"></div></details></section>`
     const filter=$('#guideTheme')
+    const unread=readingFilter(filter.parentElement,entries.map(([id])=>'guide/'+id),refresh)
     function refresh(){
-      for(const card of main.querySelectorAll('.guideCard'))card.hidden=!!filter.value&&card.dataset.theme!==filter.value
+      let count=0
+      for(const card of main.querySelectorAll('.guideCard')){
+        card.hidden=!!filter.value&&card.dataset.theme!==filter.value||!unread.allows(card.hash.slice(1))
+        if(!card.hidden)count++
+      }
+      unread.report(count)
       history.replaceState({...history.state,guideTheme:filter.value},'')
     }
     filter.value=history.state?.guideTheme||''
@@ -396,5 +422,5 @@ const ReaderNav=(()=>{
     refresh()
     quiz()
   }
-  return {articles,setupMenu,begin,after,catalogue,suggest,guide,guides}
+  return {articles,setupMenu,begin,after,catalogue,suggest,guide,guides,readingFilter}
 })()

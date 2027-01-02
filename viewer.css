@@ -47,6 +47,8 @@ button.lookAction:hover,button.lookAction:focus-visible{border-color:#763428;bac
 #viewer .viewArea svg{position:absolute;left:50%;top:50%;pointer-events:none;max-width:none;max-height:none;transform-origin:center}
 dialog .viewObservation{color:#eee4ce;text-align:center;padding:6px 14px 12px;font:17px/1.4 Georgia,serif;background:#282721;max-height:21dvh;overflow:auto}
 dialog #controls [data-study]{color:#ffdf9e;border-color:#ad905e}
+/* The shorter "Uncover" label mustn't move the controls to a different row. */
+dialog #controls [data-keep-width]::after{content:attr(data-keep-width);visibility:hidden;height:0;overflow:hidden}
 @media(max-width:600px){
  .comparePage .openBoth+button.lookAction{display:flex;margin:8px 0}
  dialog #controls [data-study]{order:1}
@@ -67,3 +69,6 @@ dialog .viewReading[open]~.viewHint,dialog .viewReading[open]~.viewObservation,d
  dialog .viewReading summary{font-size:14px;padding:5px 10px}
  dialog .viewReading p{font-size:16px}
 }
+dialog .viewAngle:not([hidden]){display:flex;align-items:center;justify-content:center;gap:.85em;padding:0 14px;background:#282721;color:#ffdf9e;font:15px/1.4 system-ui}
+dialog .viewAngle input{width:min(410px,55vw);min-width:60px;min-height:42px;margin:0;cursor:pointer;accent-color:#d9b96f}
+dialog .viewAngle:not([hidden])+.viewObservation{padding-top:0}

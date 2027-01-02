@@ -226,6 +226,13 @@ const DetailRoom=(()=>{
         sync()
       }
       art.onclick=()=>PictureViewer.works([id],false,box)
+      if(id==='44_1'){
+        const side=document.createElement('button')
+        side.textContent='View the skull from the side'
+        side.setAttribute('aria-haspopup','dialog')
+        side.onclick=()=>PictureViewer.study([id])
+        root.querySelector('.dgActions').before(side)
+      }
       const replay=root.querySelector('.dgReplay')
       function show(from){
         const r=art.getBoundingClientRect()

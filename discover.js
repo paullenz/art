@@ -190,10 +190,13 @@ const Discover=(()=>{
       <div class="discoverGrid"></div>
       </section>`
     const filter=$('#discoveryTheme')
+    const unread=ReaderNav.readingFilter(filter.parentElement,ids.map(id=>'discover/'+id),refresh)
     function refresh(){
       const value=filter.value
       history.replaceState({...history.state,discoveryTheme:value},'')
-      $('.discoverGrid').innerHTML=list.filter(row=>!value||String(row[6])===value).map(card).join('')
+      const matches=list.filter(row=>(!value||String(row[6])===value)&&unread.allows('discover/'+row[0]))
+      $('.discoverGrid').innerHTML=matches.map(card).join('')
+      unread.report(matches.length)
     }
     filter.value=history.state?.discoveryTheme||''
     filter.onchange=refresh

@@ -80,7 +80,14 @@ const Journeys=(()=>{
 
   const key='looking.routes.v1'
   let state={}
-  try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}
+  function load(){
+    try{
+      const data=JSON.parse(localStorage.getItem(key))
+      state=data&&typeof data==='object'&&!Array.isArray(data)?data:{}
+    }catch{}
+  }
+  load()
+  addEventListener('storage',e=>{if(e.key===key||e.key===null)load()})
   const write=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{ReadingRoom.unavailable()}}
   function catalog(){
     if(routes)return routes
@@ -97,9 +104,11 @@ const Journeys=(()=>{
     write()
   }
   function progress(k,i,done=false){
-    if(!catalog().has(k))return
+    if(!catalog().has(k)||!Number.isInteger(i)||i<0||i>=catalog().get(k).length)return
     const prior=info(k)
-    update(k,{step:i,done,at:Date.now(),visited:[...new Set([...(prior.visited||[]),i])]})
+    const viewed=Array.isArray(prior.visited)?prior.visited:[]
+    // Reopening a pair via “Revisit” does not undo a completed trail.
+    update(k,{step:i,done:done||!!prior.done,at:Date.now(),visited:[...new Set([...viewed,i])]})
   }
   function saveButton(k){
     const saved=!!info(k).saved
@@ -370,7 +379,7 @@ const Journeys=(()=>{
     const [k,box,q]=DetailRoom.details.find(row=>row[0]===DetailRoom.daily())
     const list=VisualTrails.trails
     const options=list.slice(day%list.length).concat(list.slice(0,day%list.length)).filter(t=>t.pictures.slice(0,2).every(([v])=>![id,daily,k].includes(v)))
-    const t=options.find(t=>!info('trails/'+t.slug).at&&!main.querySelector('.also a[href^="#trails/'+t.slug+'/"]'))||options.find(t=>!info('trails/'+t.slug).at)||options[0]
+    const t=options.find(t=>!info('trails/'+t.slug).at)||options.find(t=>info('trails/'+t.slug).done)||options[0]
     const html=`<section class="jrFeatures">
       <article><a href="#details/${k}"><small>Detail of the day</small><div class="jrCrop">${Explore.crop(k,box,'A detail to identify').replace('style="','style="--ratio:'+((W[k].size||artworkSize[k])[0]*box[2]/((W[k].size||artworkSize[k])[1]*box[3]))+';')}</div><h2>${q} →</h2></a>
       <a href="#details">Guess the detail · A set of five →</a></article>
@@ -382,6 +391,8 @@ const Journeys=(()=>{
     arrangeHome()
     editions.classList.add('jrWeekly')
     if($('.newWork'))$('.newWork').after($('.ownShelf'))
+    // Reserve every featured image and route before selecting fresh cards.
+    ReadingRoom.suggestHome([id,daily,k,...t.pictures.slice(0,2).map(p=>p[0])])
   }
   function shelves(){
     $('.savedRoom').insertAdjacentHTML('beforeend',collection()+PictureViewer.savedNotes())
