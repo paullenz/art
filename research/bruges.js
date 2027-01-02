@@ -134,7 +134,7 @@ In the Seven Sacraments in Antwerp some faces entered the picture on their own s
   ]
 })
  extend("a12",`#A commission with a back to it
-Even a commission on this scale required decisions about the reverse of the panel. The oak board is streaked with green, yellow and black to imitate marble, a particularly revealing comparison with the reverse of Margareta’s small portrait in Bruges. The painter could provide the appearance of expensive stone on comparatively modest wooden supports.
+Turn back to Nicolas Rolin in the Louvre. What did Jan paint on the other side of the chancellor’s panel? The oak board is streaked with green, yellow and black to imitate marble, a particularly revealing comparison with the reverse of Margareta’s small portrait in Bruges. The painter could provide the appearance of expensive stone on comparatively modest wooden supports.
 ^q3rlx
 ^mar
 The chancellor’s blue desk covering rests against the patterned pavement. Above the open book his hands are already raised in prayer; between them and the infant the space opens on to enough country for a long journey. Two little figures have reached the garden wall and stopped to take in the view.
@@ -157,7 +157,7 @@ Rogier’s workshop might have drawn on established patterns for the eyelid or m
 At the left of the Columba Altarpiece’s central panel a kneeling man has almost disappeared behind Joseph. Only a strip of dark clothing beyond the red mantle remains conspicuous. The donor whose identity is uncertain has been given much less space than the sleeve of a king.
 The painting was in the Lady Chapel of Saint Columba in Cologne. Johann Rinck had the chapel built between 1458 and 1464. The Alte Pinakothek dates the painting about 1455 and doubts that Rinck is the man represented. A round date for a painting has some give in it. Even so, a chapel, the man who paid for building work and a painted worshipper make three distinct starting points for an enquiry into how a Brussels painter found business in Cologne.
 ^q3rogx
-A more certain relationship joins the buildings in the picture. The temple seen from outside on the central panel becomes the interior of the Presentation on the right. As the spectator’s eye crosses to the next panel, the painter supplies another view of the same building. The Antwerp Seven Sacraments, in comparison, extends a single church interior across three panels.
+A more certain relationship joins the buildings in the picture. The temple we see from outside in the central panel of the Columba Altarpiece opens to show us the Presentation on the right. The Antwerp Seven Sacraments, in comparison, extends a single church interior across three panels.
 !13_6
 ^q3sa`)
  extend("a19",`#Two men called Jan

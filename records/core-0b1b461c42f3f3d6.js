@@ -1,0 +1,72 @@
+// research/catalogue.js
+let registerArtist
+// Catalogue additions are independent of the syllabus. Keep numeric IDs stable.
+;(()=>{
+function artistPage(i,name,life,city,region,wiki,events,works,refs,opening,lines,topics,relation){
+ const id='a'+i,keys=works.map(([title,year,date,medium,place,path,size,file,note,url,credit],j)=>{
+ const key=i+'_'+(j+1)
+ W[key]={id:key,a:i,title,year,path:'plates/'+path+'.jpg',size,file,credit:credit||'Public domain · Wikimedia Commons',rights:file?null:url}
+ objectFiles[key]=[date,medium,place,note,['Museum record',url]]
+ return key
+ })
+ const [p,q,r]=opening
+ // Unpublished batches leave gaps. Keep later URLs and saved notes attached to their original IDs.
+ A[i]={id,title:name,life,city,region,wiki,ev:events,keys,im:keys[0],link:refs[0][1],year:W[keys[0]].year,kind:'Artist',p,q,r,noArchive:true}
+ library.chapters[id]={lines,refs:refs.map((ref,j)=>{const k='cat'+i+'_'+j;library.sources[k]=ref;return k})}
+ for(const t of topics)library.subjects[t].push(i)
+ const [type,text,pic,own=keys[0]]=relation
+ library.ties.push({ids:[id,'a'+W[pic].a],type,text,group:4,pics:[own,pic]})
+}
+const harvest='https://www.metmuseum.org/art/collection/search/435809',kings='https://www.nationalgallery.org.uk/paintings/pieter-bruegel-the-elder-the-adoration-of-the-kings'
+artistPage(42,'Pieter Bruegel the Elder','c. 1525–1569','Antwerp and Brussels','Northern Europe','Pieter_Bruegel_the_Elder',
+ [['1551–52','Master in the Antwerp Guild of Saint Luke'],['1556','Dates the drawing for Big Fish Eat Little Fish'],['1564','The Adoration of the Kings'],['1565','The Harvesters'],['1569','Dies in Brussels']],
+ [['The Harvesters',1565,'1565','Oil on oak','Metropolitan Museum of Art, New York, 19.164','harvest',[1650,1216],null,'One panel from a six-part seasonal cycle. The annual pattern is difficult to recover from a single harvest.',harvest,'The Metropolitan Museum of Art · Open Access, public domain'],
+ ['The Adoration of the Kings',1564,'1564','Oil on oak','National Gallery, London, NG3556','kings',[1159,1550],'Adoration_of_the_Kings_London_National_Gallery_Presse.jpg','An upright painting. A proposed use as an altarpiece remains uncertain.',kings]],
+ [['Metropolitan Museum · Pieter Bruegel the Elder','https://www.metmuseum.org/essays/pieter-bruegel-the-elder-ca-1525-1569'],['Metropolitan Museum · The Harvesters',harvest],['Metropolitan Museum · Big Fish Eat Little Fish','https://www.metmuseum.org/art/collection/search/338694'],['National Gallery · The Adoration of the Kings',kings],['Lorne Campbell · Catalogue entry and later versions','https://www.nationalgallery.org.uk/paintings/catalogues/campbell-2014/the-adoration-of-the-kings-2']],
+ ['Under a tree somebody has given up sitting upright. Start at the spread legs and follow the body back towards the trunk. It takes a surprising amount of room to sleep in this painting. The workers still cutting grain have been given far less space apiece.',
+ 'Bruegel became a master in Antwerp in 1551–52 and travelled to Italy. His subsequent work for the Antwerp print publisher Hieronymus Cock made his designs available to people who would never enter the house of a merchant with a roomful of his paintings. These two audiences had different opportunities to look.',
+ 'In The Harvesters try to find a continuous path from the cut stalks in the foreground to the ships on the horizon. Where does the scale change too quickly to follow a person? Here looking is extraordinarily easy. Travelling across the same land with a load is another matter.'],
+ ['#Who is entitled to a rest?',
+ "§55§",
+ '§56§',
+ '§57§',
+ '!42_1',
+ '#Looking in London',
+ '§60§',
+ '§61§',
+ '!42_2','#The family business after 1569',
+ '§64§',
+ '§65§',
+ '~42_1/42_2'],['t16','t22','t15'],['Who owns a monster?','Compare the distribution of small incidents. Does the eye move through the harvest as freely as through Bosch’s inventions?','21_3'])
+const adam='https://www.metmuseum.org/art/collection/search/336222'
+artistPage(43,'Albrecht Dürer','1471–1528','Nuremberg','Northern Europe','Albrecht_Dürer',
+ [['1504','Engraves Adam and Eve'],['1525','Publishes his manual of measurement'],['1528','Four Books on Human Proportion appears after his death']],
+ [['Adam and Eve',1504,'1504','Engraving','Metropolitan Museum of Art, New York, impression 68.793.16','adam',[1180,1550],'Adam_and_Eve_MET_DP815431.jpg','The museum record below is for this impression. The source note compares a second sheet. Different impressions can vary in the strength of fine lines.','https://www.metmuseum.org/art/collection/search/360385','Metropolitan Museum of Art · CC0']],
+ [['National Gallery · Albrecht Dürer','https://www.nationalgallery.org.uk/artists/albrecht-durer'],['Metropolitan Museum · Adam and Eve',adam],['The Print in the North · Met Bulletin 54, 1997','https://resources.metmuseum.org/resources/metpublications/pdf/The_Print_in_the_North_The_Age_of_Albrecht_Durer_and_Lucas_van_Leyden_The_Metropolitan_Museum_of_Art_Bulletin_v_54_no_4_Spring_1997.pdf#page=8']],
+ ['Look at the ankle against the forest floor. The white of the paper has to stand for skin. Nearby the same paper, broken into smaller intervals by ink, becomes animal fur or wood. What appears to be a difference of substance begins as a decision about spacing.',
+ 'Dürer first learned metalworking in the world of his goldsmith father. He was then apprenticed to Michael Wolgemut in Nuremberg. An engraving brings the two trades into unusually close contact. A tool cuts the metal and the resulting groove carries the ink that will make a drawing on paper.',
+ 'Follow the contour from one hip to the bent knee, then make the same journey on the other figure. Where does an apparent symmetry break?'],
+ ['!43_1','#The print in the hand','Imagine lifting the sheet towards your face. The forest dissolves into an accumulation of short decisions. Move it away and a pale figure detaches itself from the trees. A large public picture can require visitors to walk. Here a flex of the wrist makes an equivalent change of scale.',
+ 'Compare this with Bruegel’s work for a publisher. Which tasks did Dürer combine in the making of this engraving? Which further tasks would still be necessary to put an impression in a collector’s hands?'],['t16','t11'],['A printed forest and a painted field','Trace how the ground meets the feet in each work. Where does a body detach from a dark background?','42_1'])
+const amb='https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors'
+artistPage(44,'Hans Holbein the Younger','1497/8–1543','Basel and London','Northern Europe','Hans_Holbein_the_Younger',
+ [['1519','Joins the Basel painters’ guild'],['1533','Dates The Ambassadors in England'],['1543','Dies in London']],
+ [['The Ambassadors',1533,'1533','Oil on oak','National Gallery, London, NG1314','amb',[1546,1550],'Holbein_Ambassadors.jpg','The distorted skull becomes legible when seen obliquely from close to the right edge.',amb]],
+ [['National Gallery · Hans Holbein the Younger','https://www.nationalgallery.org.uk/artists/hans-holbein-the-younger'],['National Gallery · The Ambassadors',amb],['National Gallery · Martin Wyld on the painting’s restoration','https://www.nationalgallery.org.uk/media/15654/wyld1998.pdf']],
+ ['Start at the floor. Something long, pale and apparently weightless cuts across a carefully ordered pavement. Its edges are as purposeful as the edges of the books on the shelves. What if it is the only thing in the room you are looking at from the wrong place?',
+ 'Born in Augsburg, Holbein learned from his father Hans the Elder. In Basel he joined the guild in 1519. Designs for woodcuts and work on walls demanded quite different estimates of viewing distance. He brought to England experience of asking what a spectator could see at a particular scale.',
+ 'In The Ambassadors Jean de Dinteville and Georges de Selve offer two sumptuous surfaces for inspection. Compare the pale fur at the left with the patterned fabric at the right. How much of your impression of each man belongs to his clothes?'],
+ ['#Testing two readings',
+ 'Write an account that begins with a diplomatic friendship, then one that begins with mortality. Give the strongest piece of evidence for each to the rival account. Which details can both readings explain, and which require independent evidence?'],['t11','t14'],['Company in a room','Compare the things these two men share with the objects between the couple in the Arnolfini Portrait. Which objects intervene in our own space?','12_1'])
+const mad='https://www.uffizi.it/en/artworks/lippi-madonna-and-child-with-two-angels'
+artistPage(45,'Fra Filippo Lippi','c. 1406–1469','Florence, Prato and Spoleto','Italy','Filippo_Lippi',
+ [['c. 1406','Born in Florence'],['c. 1460–65','Madonna and Child with Two Angels'],['1469','Dies in Spoleto']],
+ [['Madonna and Child with Two Angels',1463,'c. 1460–65','Tempera on wood','Uffizi, Florence','virgin',[1038,1550],'Fra_Filippo_Lippi_-_Madonna_and_Child_with_two_Angels_-_Uffizi.jpg','The proposed identification of Mary with Lucrezia Buti is unconfirmed.',mad]],
+ [['National Gallery · Fra Filippo Lippi','https://www.nationalgallery.org.uk/artists/fra-filippo-lippi'],['Uffizi · Madonna and Child with Two Angels',mad],['National Gallery · The Annunciation','https://www.nationalgallery.org.uk/paintings/fra-filippo-lippi-the-annunciation']],
+ ['Look at the angel who grins at us. His elbow and shoulder have to do real work. Without their support the child reaching towards Mary would fall. The least solemn face belongs to somebody on whom the stability of the group depends.',
+ 'Orphaned as a child, Filippo entered the Carmelite community in Florence. The Medici later commissioned paintings from him. The intimate distance of his sacred figures can obscure how much institutional and family support went into making a picture feel like a private encounter.',
+ 'Follow the white veil from the forehead down towards the shoulder. How does Lippi keep a transparent edge visible when both the ground and the cloth are pale?'],
+ ['!45_1','#Teaching a contour','Botticelli studied with Lippi. Put one of Botticelli’s faces beside Mary’s profile. Describe the line from forehead to nose without using the word delicate. Does the transition require a change in the pressure of a contour, a passage of shadow or both?',
+ 'In London compare the National Gallery’s Annunciation. Which architectural boundary keeps a messenger apart from Mary? In the Uffizi picture the angel has already crossed into our space.'],['t10','t19'],['Learning to draw an edge','Compare the boundary between hair and air. What could Botticelli learn from Lippi and still make distinctive?','17_12'])
+registerArtist=artistPage
+})()

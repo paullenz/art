@@ -77,7 +77,7 @@
   chapter.lines.splice(at,0,...lines)
  }
  insert('a82','Reading across the three rooms',[
-  'The first surviving notice of his son Agnolo at work takes us away from Florence again. In 1369, three years after Taddeo’s death, Agnolo was assisting his brother Giovanni at the Vatican. A family tree drawn downwards from Giotto through Taddeo to Agnolo misses that sideways relationship. At the moment we can first put Agnolo on a particular job, the other painter we can put beside him is his brother. Agnolo would return to Santa Croce to paint the story of the True Cross. The family’s association with the church survived an interval in which its painters found employment together elsewhere.',
+  'The first surviving notice of his son Agnolo at work takes us away from Florence again. In 1369, three years after Taddeo’s death, Agnolo was assisting his brother Giovanni at the Vatican. A family tree drawn downwards from Giotto through Taddeo to Agnolo misses that sideways relationship. Agnolo would return to Santa Croce to paint the story of the True Cross. The family’s association with the church survived an interval in which its painters found employment together elsewhere.',
   '^cat82_2'
  ])
  insert('a31','A banker recruits in Venice',[
@@ -395,7 +395,7 @@
   for(const line of lines)if(line.startsWith('^')&&!ch.refs.includes(line.slice(1)))ch.refs.push(line.slice(1))
  }
  insertAt(cenni,'^cen','^cimContract',
-  'In the apse of Pisa Cathedral the difficulty is almost reversed. Saint John the Evangelist survives beside payments to Cenni for the mosaic. From the pavement John’s face has to make sense beside the figure of Christ. The records narrow the distance between an artist’s name and a surviving figure. They cannot guide the eye to the last piece of glass he set himself.',
+  'In the apse of Pisa Cathedral the difficulty is almost reversed. The figure of Saint John the Evangelist survives, and so do the records of payments to Cenni for the mosaic. From the pavement John’s face has to make sense beside the figure of Christ. The records narrow the distance between an artist’s name and a surviving figure. They cannot guide the eye to the last piece of glass he set himself.',
   '^cimRecords')
  insertAt(cenni,'^0.0','^cimRecords')
  insertAt(cenni,'#The painter at the choir screen','^r7Dante',
@@ -411,7 +411,7 @@
  cross.refs.push('edCroce','croceTreatment','edDep')
  cross.lines.splice(floor+3,0,
   '^edCroce',
-  'John at the right end of the cross, in the church’s detail, The red of his mantle is interrupted by patches of a quieter colour. About sixty per cent of the paint on the cross was lost. Umberto Baldini’s method, called astrazione cromatica, used strokes of colour related to the surviving paint around a loss. From the floor the eye can carry the red across the gap. Close up, the strokes stop well short of inventing the path of a fold through it. A garment can become legible again while the drawing of it remains lost.',
+  'Look at the church’s detail of John at the right end of the cross. Patches of a quieter colour interrupt the red of his mantle. About sixty per cent of the paint on the cross was lost. Umberto Baldini’s method, called astrazione cromatica, used strokes of colour related to the surviving paint around a loss. From the floor the eye can carry the red across the gap. Close up, the strokes stop well short of inventing the path of a fold through it. A garment can become legible again while the drawing of it remains lost.',
   '^croceTreatment',
   '~0_4/5_4',
   'In the earlier photograph Christ’s fingertips almost touch the little compartments occupied by Mary and John. John rests his head in his hand. What looks at first like another hand against his cheek belongs to Christ, separated from him by the narrow gold border. The bare beam in Pietro Lorenzetti’s Deposition at Assisi offers a comparison. Below it on the left a mourner bends to press a face against the hand hanging down. A small interval that the Florentine painter kept open has closed.',

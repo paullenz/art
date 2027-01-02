@@ -80,7 +80,7 @@ extend(10,{
     "https://search.smb.museum/object/obj-863076?involved=Masaccio"
   ]
 },`#A commission that might be turned over
-The small round painting in Berlin puts the two sons of the notary within touching distance of one another. On the front, attributed to Masaccio, a household is receiving callers after a birth. On the reverse a little boy plays with a dog. The second painting has been attributed to Giovanni, whom we know as Scheggia. The thickness of the support separates a fairly confident judgement about one brother from a much more speculative judgement about the other.
+The small round painting in Berlin puts the two sons of Giovanni di Mone within touching distance of one another. On the front, attributed to Masaccio, a household is receiving callers after a birth. On the reverse a little boy plays with a dog. The second painting has been attributed to Giovanni, whom we know as Scheggia. The thickness of the support separates a fairly confident judgement about one brother from a much more speculative judgement about the other.
 The object belongs to a class of presents called deschi da parto, trays given to families on the birth of a child. Neville Rowley, writing for the Berlin gallery, suggests from its fine condition that this example may have been treasured too much ever to carry anything. If so, the owner would have had the particular pleasure of looking at the picture of a man bringing a birth tray on the very surface that a gift might otherwise have concealed.
 ^italy10_j10
 #The men waiting outside
@@ -135,7 +135,7 @@ extend(7,{
     "https://www.museodeglinnocenti.it/en/museo/storia/"
   ]
 },`#Twenty-six years to admit a child
-In 1419 Florence’s silk guild entrusted Brunelleschi with a building for abandoned children. Money left by the merchant Francesco Datini of Prato helped make the foundation possible. The first child arrived on 5 February 1445. She was given the names Agata and Smeralda. The distance between the decision to build and the arrival of that one little girl was long enough for a baby born at the foundation to have children of her own.
+In 1419 Florence’s silk guild entrusted Brunelleschi with a building for abandoned children. Money left by the merchant Francesco Datini of Prato helped make the foundation possible. The first child arrived on 5 February 1445. She was given the names Agata and Smeralda. The distance between the decision to build and the arrival of that one little girl was long enough for a baby born in 1419 to have children of her own.
 ^italy10_p10k
 The long interval can disappear in a photograph of the façade. Columns, arches and the pale surfaces between them look so thoroughly thought out in relation to one another that it is easy to assume the institution opened its doors as soon as its architect had finished drawing it. The hospital’s own account of the building separates the work into campaigns. Brunelleschi directed construction from 1419 to 1427. His responsibilities included a church and a dormitory for the children as well as the famous covered walk.
 ^italy10_i7
@@ -166,7 +166,7 @@ At the right Priapus is lifting the dress of the sleeping Lotis. At the left is 
 ^italy10_j18
 After Bellini died in 1516 two other painters had an opportunity to change the setting. The attribution of the delicate foliage at upper right to Dosso Dossi depends in part on comparison with trees elsewhere in his work. The bird high among the branches may also be his. The great mass of rocky country that now rises behind the company belongs to the history of alteration in which Titian also participated.
 ^italy10_j18
-It is a curious reversal of the position Giovanni had occupied when he inherited an unfinished canvas from his brother. At Ferrara others had the freedom to open up the distance behind figures for which he had already been paid. The duke possessed the surface on which these reputations met. The painter who had done most to establish the action could exercise no control over the view behind the guests.
+It is a curious reversal of the position Giovanni had occupied when Gentile left him an unfinished canvas. At Ferrara others had the freedom to open up the distance behind figures for which he had already been paid. The duke possessed the surface on which these reputations met. The painter who had done most to establish the action could exercise no control over the view behind the guests.
 ^italy10_l18
 ^italy10_j18`)
 extend(9,{
@@ -190,7 +190,7 @@ A continuous pale background would make each dancing body easy to pick out. The 
 ^italy10_k9
 Across the crossing Luca supplied words as well as bodies. The text of Psalm 150 runs beneath the musicians, calling on a succession of instruments to praise God. Reading a list and watching the dancers afford two ways of anticipating a sound. With Luca we can wait for the next instrument to have its turn. With Donatello we can feel a recurrent accent even when the organ is silent.
 ^italy10_i9
-Compare the two heads below the gallery with the children in the frieze. A head can stand alone against the support where the other figures need a stretch of marble in which to dance. The Opera’s catalogue identifies a reference to the second bronze head in an account of October 1439. A 1456 entry concerns the gilding of the heads. The accounts give those pieces a history at the level of casting and finishing. Whether they are prophets and how much work to assign to Donatello or to another sculptor remain questions to put to the objects and compare with other evidence.
+Compare the two heads below Donatello’s gallery with the children in the frieze. A head can stand alone against the support where the other figures need a stretch of marble in which to dance. The Opera’s catalogue identifies a reference to the second bronze head in an account of October 1439. A 1456 entry concerns the gilding of the heads. The accounts give those pieces a history at the level of casting and finishing. Whether they are prophets and how much work to assign to Donatello or to another sculptor remain questions to put to the objects and compare with other evidence.
 ^r5Choir
 ^italy10_k9`)
 extend(23,{
@@ -205,7 +205,7 @@ extend(23,{
 },`#Three generations at San Lorenzo and a young man in armour
 By the time Giuliano de’ Medici was old enough to take a conspicuous part in a Florentine tournament, Andrea had already been occupied for years with the commemoration of his family. The National Gallery of Art dates the tomb of Cosimo to 1467 or earlier and the double monument to Giovanni and Piero to about 1470–73. Both were for San Lorenzo. The family had repeatedly trusted the same workshop to decide what sort of presence its dead should have in a church.
 ^italy10_j23
-The terracotta bust in Washington offered a quite different problem. Giuliano was Lorenzo’s younger brother. At a joust in 1475 he could present himself to Florence as a young man with a future of his own. The museum suggests a connection between the portrait and that occasion. Its broader dating of about 1475–78 leaves room for other circumstances. An image of a man in armour can prolong the memory of a particular day or give him the appearance he would like to have on every day of the year.
+The terracotta bust in Washington offered a quite different problem. Giuliano was the younger brother of Lorenzo de’ Medici. At a joust in 1475 he could present himself to Florence as a young man with a future of his own. The museum suggests a connection between the portrait and that occasion. Its broader dating of about 1475–78 leaves room for other circumstances. An image of a man in armour can prolong the memory of a particular day or give him the appearance he would like to have on every day of the year.
 ^italy10_i23
 #Two mouths in the same portrait
 The mouth on the breastplate is open wide enough to show the teeth and tongue. Wings sweep up beside the head and the hair moves in waves. Above this noisy little face Giuliano keeps his lips together. The contrast is particularly effective from directly in front. The shoulders offer the armour squarely to the spectator while the chin lifts and the head turns away. The ornament addresses us with an energy the young man can apparently afford to withhold.
@@ -264,7 +264,7 @@ The lower scenes were detached in the second half of the sixteenth century, poss
 After the Second World War the lower panels went to San Marco and the upper one to the Uffizi. Their reunion in 2024 restored a direction of looking. It could hardly restore the position of a person approaching the hospital screen. Try the sequence once more, this time beginning with the tiny stone above Mary’s head. How much further does Christ’s hand seem from the funeral when you have to travel down through all those faces to reach it?
 ^italy10_u11b
 #An attribution that changed rooms
-The Thebaid now shown with Angelico’s works at San Marco carries a different kind of history. The Uffizi records that it entered the collection attributed to Gherardo Starnina, was associated with Angelico’s early career by Roberto Longhi in 1940 and only gained wider acceptance later. That change of mind is part of the painting’s history.
+The Thebaid now shown with Angelico’s works at San Marco entered the Uffizi collection under the name of Gherardo Starnina. The Uffizi records that Roberto Longhi associated it with Angelico’s early career in 1940. That attribution gained wider acceptance only later.
 ^italy10_u11b
 A landscape crowded with monks, animals and small acts of care can look like a catalogue of Angelico’s interests. It is safer to say that the panel fits a Florentine taste for images of monastic life and that its attribution has been debated. We can speak with much greater confidence about the period’s appetite for contemplative narrative than we can about what this picture adds to Angelico’s range.
 ^italy10_desert`)

@@ -180,7 +180,7 @@ On 30 March 1423 the consuls authorised the gilding of the reliefs. On 19 April 
 
 passage('a8','#The man on the other side of the glass',0,`
 #The price of a second pour
-In the summer of 1419 Lorenzo acquired a client who had worked out a particularly effective way to specify the size of a statue. The bankers of the Cambio wanted Saint Matthew at Orsanmichele. They had a committee of four, including Cosimo de’ Medici, a sculptor with a record of achievement on the site and a measuring stick more than eight feet tall. Matthew must be at least as big as the bronze John the Baptist which Lorenzo had made for the merchants of the Calimala.
+In the summer of 1419 Lorenzo acquired a client who had worked out a particularly effective way to specify the size of a statue. The bankers of the Cambio wanted Saint Matthew at Orsanmichele. Cosimo de’ Medici sat on their committee of four. They had a sculptor with a record of achievement on the site and a measuring stick more than eight feet tall. Matthew must be at least as big as the bronze John the Baptist which Lorenzo had made for the merchants of the Calimala.
 The merchants had supplied a formidable precedent. John has a garment of animal skin under his mantle. Find the small irregular shapes at the neck and follow the fabric down across the chest. A succession of great slung folds soon takes over from the little locks of hair. The change is wonderfully economical. A person close enough to see the skin can identify a man who has lived in the wilderness. A spectator coming along the street sees a figure dressed with almost ceremonial grandeur.
 ^fJohn
 ^ghi
@@ -192,7 +192,7 @@ Getting the bronze to take the form of that upper body proved expensive. The int
 By 30 January 1422 the new casting was ready for the work of cleaning and chasing. Michelozzo appears among the collaborators. Five years later his tax return still listed money owing to him for Saint Matthew from the time he had been Lorenzo’s associate. An account for the commission could be drawn up in March 1423 while a craftsman who helped to execute it still had a claim worth declaring years afterwards. The goldsmith carried some of the risk of a failed casting. One of the people who helped to make good the order carried some of the cost of waiting to be paid.
 ^fMatt
 ^ghi
-The original figures can now be compared indoors. The museum guide marks John with a K and Matthew with an F. Indoors we can inspect the two guilds’ investments at the same level, but we lose the street. To recover the oddity of that stipulation about size you have to go back outside, round the corner of the building, and see how much of the appearance of a tall man in a narrow street belongs to the architecture supplied to frame him.
+The museum guide marks John with a K and Matthew with an F. Indoors we can compare the two original figures at the same level, but we lose the street. To recover the oddity of that stipulation about size you have to go back outside, round the corner of the building, and see how much of the appearance of a tall man in a narrow street belongs to the architecture supplied to frame him.
 ^fOrs
 `)
 
@@ -282,7 +282,7 @@ The Baptist has climbed onto a bank. Christ stands below him in the water. The d
 ^siViews
 !8_10
 ~8_9/8_10
-The same man who needs such care over the placing of a hand in the Baptism is now almost lost in a crowd. Herod reaches out from the left. A soldier takes a stride across the front of the throne and reaches in from the other side of the divide. The arm of one man seems to continue in the other. In this commission Lorenzo had to show first what it meant to entrust your body to somebody else and then what it was to have all say in the matter taken away.
+John the Baptist, whose hand had to be so carefully placed in the Baptism, is now almost lost in a crowd. Herod reaches out from the left. A soldier takes a stride across the front of the throne and reaches in from the other side of the divide. The arm of one man seems to continue in the other. In this commission Lorenzo had to show first what it meant to entrust your body to somebody else and then what it was to have all say in the matter taken away.
 ^siViews
 By May 1427 the difficulty was gold. Siena had supplied enough for one scene. Lorenzo said he could not afford to supply the rest himself. The letter which makes this admission, written on the last day of May, still allows him the confidence to promise that the remaining gilding could be done in a day. In the autumn Siena finally took delivery. The author who tells us how completely he once satisfied a panel of judges could spend years trying to satisfy the customers of his maturity.
 ^siGold

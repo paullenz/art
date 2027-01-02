@@ -37,7 +37,7 @@ A.push(...[
   ],
   "p": "A few weeks after Giorgione died, one of the most formidable collectors in Italy tried to buy a nocturnal scene by him. Her agent found two. Neither owner would sell.",
   "q": "The two broken columns in The Tempest look like the remains of a disaster. Yet there is hardly enough masonry here to reconstruct a building, let alone what happened to it.",
-  "r": "The town looks close enough to walk to. There is even a bridge. Where would you put your foot next if you were the man on the bank?"
+  "r": "The town in The Tempest looks close enough to walk to. There is even a bridge. Where would you put your foot next if you were the man on the bank?"
  },
  {
   "id": "a30",
@@ -126,7 +126,7 @@ A.push(...[
   ],
   "p": "One of the most famous collaborations in Italian painting survives in the shape of a man trying to get his leg out of a bandage.",
   "q": "Find the man unwrapping Lazarus. Which of the two seems to be doing the heavier work? Now find the first person who appears to have noticed the smell.",
-  "r": "Stand back and follow Christ’s pointing arm. How many heads and hands intervene before you reach the person he is addressing?"
+  "r": "Stand back from The Raising of Lazarus and follow Christ’s pointing arm. How many heads and hands intervene before you reach the person he is addressing?"
  },
  {
   "id": "a32",
@@ -215,7 +215,7 @@ A.push(...[
   ],
   "p": "A man lies naked on the ground. The instruments intended to maim him have broken. Directly above him another man is hurtling towards the pavement head first.",
   "q": "The best places to see what has happened are already taken. Even the people at the back of the crowd are trying to get a better view.",
-  "r": "The executioner has a piece of evidence to offer his superior. He holds up the broken implement. From down here, how much of the miracle could either man have seen?"
+  "r": "In the Miracle of the Slave the executioner holds up the broken tool as evidence for his superior. From down here, how much of the miracle could either man have seen?"
  },
  {
   "id": "a34",
@@ -803,14 +803,14 @@ Object.assign(library.chapters,{
    "^r7Costanzo",
    "The history of the commission may be longer than that of Matteo’s memorial. Lorenzo Finocchi Ghersi relates archival records about the chapel to evidence of an earlier state recovered during conservation. He proposes that the Franciscan Francesco di Guglielmo of Cologne could have commissioned the first version. The documentary argument has a different status from the visible Costanzo arms and the tomb’s inscription. It is possible to explain how the family used the painting without assigning its entire design to a single bereaved patron.",
    "^r7Pala",
-   "The distance between the two saints creates a broad passage. A visitor could walk between them, cross the tiled floor and come up against that block. Now try to find a way of getting from there to the Virgin. Giorgione has raised her to an extraordinary height. Even the red screen which cuts off the view of the country comes nowhere near the top of her throne.",
+   "The distance between the two saints creates a broad passage. A visitor could walk between them, cross the tiled floor and come up against the pedestal bearing the Costanzo arms. Now try to find a way of getting from there to the Virgin. Giorgione has raised her to an extraordinary height. Even the red screen which cuts off the view of the country comes nowhere near the top of her throne.",
    "The effect becomes stranger when you follow her eyes. The tilt of her head invites you to look down again, towards the level at which the family had buried its son. Whether or not you accept a precise identification of the armoured saint, you can recover something of the work the picture did in that room.",
    "#A name and a branch of laurel",
    "!29_1",
-   "An inscription on the back of the portrait called Laura supplies a date in June 1506, names Giorgio of Castelfranco and describes him in relation to Vincenzo Catena. The word usually translated as colleague has had to carry a considerable weight of speculation about workshop arrangements. It is at least contemporary evidence that someone thought the association worth recording.",
+   "An inscription on the back of the portrait called Laura links Giorgione with Vincenzo Catena. The word usually translated as colleague has had to carry a considerable weight of speculation about workshop arrangements. It is at least contemporary evidence that someone thought the association worth recording.",
    "On the front a woman draws open a fur-lined garment. Behind her head individual laurel leaves catch the light. The Vienna museum offers several readings of the laurel. It could play on her name, stand for poetry or recall the transformation of Daphne into a tree. Turn the picture over and the precision is startling. A note names Giorgio da Castelfranco and gives the day, 1 June 1506. We can place the picture in the working life of the painter without deciding what a Venetian viewer would have called the sitter.",
    "^r7Laura",
-   "Covering the leaves reveals how the fur would sit against the skin. A very precise piece of information survives. You can tell which surface of the fur would be warm against the skin. Now cover the hand. It becomes decidedly harder to decide whether the woman is in the act of uncovering herself or drawing the garment round her.",
+   "Cover the leaves. You can still tell which side of the fur would lie warm against the skin. Now cover the hand. It becomes decidedly harder to decide whether the woman is in the act of uncovering herself or drawing the garment round her.",
    "#A public painter in a trading city",
    "In 1508 a dispute over the valuation of his frescoes puts Giorgione on the exterior of the Fondaco dei Tedeschi, the headquarters of German merchants near the Rialto. Titian worked on the building too. Imagine the contrast in the audiences for the two jobs. Someone had to take Laura off the wall and turn her round to read the inscription. A boatload of strangers could see the façade.",
    "Very little of that enormous public undertaking survives. The discrepancy matters. An artist whose reputation now rests on a handful of small, exceptionally private pictures was trusted with one of the most conspicuous surfaces in the commercial centre of Venice.",
@@ -825,7 +825,7 @@ Object.assign(library.chapters,{
    "!29_4",
    "Michiel recorded The Three Philosophers in Taddeo Contarini’s house in 1525. He credited Giorgione with beginning it and Sebastiano with finishing it. The Kunsthistorisches Museum considers Contarini the probable commissioner, while the early account establishes possession. Look at the pools of light on the ground by the seated young man. His attention travels towards the dark rock and away from the tall figures at the right. A reader may follow Michiel’s fascination with rock and light without treating any of the proposed names for the philosophers as part of the documented commission.",
    "^r7Philosophers",
-   "The brightest patch of sky here and the fork of lightning create a useful comparison. In each case a long interval of open country separates people close enough for us to touch from a distant world whose scale we have to work out for ourselves.",
+   "Compare the brightest patch of sky in The Three Philosophers with the fork of lightning in The Tempest. In each case a long interval of open country separates people close enough for us to touch from a distant world whose scale we have to work out for ourselves.",
    "~29_3/29_4"
   ]
  },
@@ -850,11 +850,11 @@ Object.assign(library.chapters,{
    "Accounts of Tiziano’s education begin with Sebastiano Zuccato, a specialist in mosaic. In a mosaic workshop the colour of a cheek has to be decided piece by piece. A pink cube, a brown one and a little piece of gold can look absurdly separate at arm’s length. A good deal depends on the distance between the finished face and its eventual spectator.",
    "^ng30",
    "#An elbow at the window",
-   "The brothers Gentile and Giovanni Bellini figure in accounts of his subsequent training. Then, in the first decade of the new century, his work comes so close to Giorgione’s that the attribution of some of the most celebrated pictures of the period has swung between the two men.",
+   "Gentile and Giovanni Bellini figure in accounts of his subsequent training. Then, in the first decade of the new century, his work comes so close to Giorgione’s that the attribution of some of the most celebrated pictures of the period has swung between the two men.",
    "!30_4",
    "The sleeve swells over the narrow ledge, giving a bodily reason for the head to turn from us and the eyes to turn back. Infrared examination published by Jill Dunkerton and Marika Spring found the main shape established in long curves. Titian adjusted the shoulder seam and reduced the part of the cloth projecting over the ledge. His revisions to the face were smaller. Much of the expressive change came through the arm and silhouette beside it. The sitter has been called Ariosto and Titian himself. The National Gallery now proposes a member of the Barbarigo family and gives the proposed forename with a question mark.",
    "^r7Sleeve",
-   "Laura offers a useful comparison. Both painters have given us someone turning towards us, with a piece of clothing caught up in the action. In one case a hand opens a garment. In the other almost the whole arm has been given over to an exhibition of what a painter can do with blue.",
+   "Compare Giorgione’s Laura. Both sitters turn towards us, catching a piece of clothing up in the action. In one case a hand opens a garment. In the other almost the whole arm has been given over to an exhibition of what a painter can do with blue.",
    "~29_1/30_4",
    "#What an apostle could see",
    "!30_7",
@@ -912,7 +912,7 @@ Object.assign(library.chapters,{
    "^lazarus",
    "#The journey to France",
    "The two paintings were seen together in Rome in 1520, around the time of Raphael’s death. Sebastiano’s travelled to Narbonne. The Transfiguration stayed in Rome. The competition so familiar from accounts of the Renaissance was consequently an experience denied to the congregation for whom the two pictures had been ordered.",
-   "The National Gallery’s first inventory number came from the Angerstein collection in 1824. By then the altarpiece had undergone a profound material change. The paint had been transferred from wood to canvas in Paris. A later treatment begun in 1958 transferred it again, onto a synthetic support. Dunkerton and Howard used paint samples saved during that treatment to examine changes in several pigments. The darks we now see belong in part to the picture’s life after Sebastiano. Altered tones tell us less about his choices than a comparison with surviving unaltered particles in a paint sample.",
+   "The Raising of Lazarus came from the Angerstein collection in 1824. The National Gallery gave it the first number in its inventory. By then the altarpiece had undergone a profound material change. The paint had been transferred from wood to canvas in Paris. A later treatment begun in 1958 transferred it again, onto a synthetic support. Dunkerton and Howard used paint samples saved during that treatment to examine changes in several pigments. The darks we now see belong in part to the picture’s life after Sebastiano. Altered tones tell us less about his choices than a comparison with surviving unaltered particles in a paint sample.",
    "^r7Lazarus",
    "#A face on stone",
    "!31_27",
@@ -954,7 +954,7 @@ Object.assign(library.chapters,{
    "In 1513 Lotto secured the commission for the Martinengo altarpiece in Bergamo. The city was under Venetian rule for much of this period, but its patrons, family networks and religious foundations offered opportunities quite distinct from those of the capital. He remained for roughly thirteen years. An itinerant career could contain very long stretches of local intimacy.",
    "One partnership outlasted his residence. In Bergamo the Consorzio della Misericordia commissioned designs for choir inlays in Santa Maria Maggiore. Its records distinguish Lotto’s cartoons from Giovan Francesco Capoferri’s cutting and assembling of veneers. In the cover for the scene of Pharaoh’s drowning, Lotto used a man wearing a cage over his head and looking at a mirror while riding a donkey. The Fondazione MIA reads the mirror through Paul’s description of imperfect knowledge in the First Letter to the Corinthians. The image therefore did more than protect the larger scene underneath. A worshipper who saw only the cover would have to work out a narrative from indirect clues, with the grain of cut wood doing some of the work of drawing.",
    "^r7Tarsie",
-   "Translating the fur in Odoni’s portrait into wood You could select a veneer whose grain runs in the direction of the hair. You might fit a narrow strip of lighter timber against it. At what point does a change of tone require another piece of wood? The person answering that question is making decisions about the picture at almost every cut.",
+   "How would you translate the fur in Odoni’s portrait into wood? You could select a veneer whose grain runs in the direction of the hair. You might fit a narrow strip of lighter timber against it. At what point does a change of tone require another piece of wood? The person answering that question is making decisions about the picture at almost every cut.",
    "^lotto",
    "#A fist and a book",
    "!32_10",
@@ -993,7 +993,7 @@ Object.assign(library.chapters,{
    "^v25r5",
    "!33_3",
    "The distribution of information is remarkable. A spectator at the back can see very little of the man on the pavement. The executioner can inspect the broken tool from a few inches away. The official on the right has a good view of the executioner. We alone enjoy an uninterrupted view of the enormous saint arriving from above.",
-   "Rotating the picture half a turn The saint becomes much easier to understand as a solid man in space. Turn it back again. The effort of mentally reconstructing his body is a small physical shock, delivered just as you are beginning to make sense of the crowd.",
+   "Give the picture half a turn and the saint becomes much easier to understand as a solid man in space. Turn it back again. The effort of mentally reconstructing his body is a small physical shock, delivered just as you are beginning to make sense of the crowd.",
    "^mark",
    "#A board meeting with an unexpected exhibit",
    "The great scuole were lay confraternities. They organised charitable assistance, worship, processions and funerals. They also had elected officials, committee rooms and procedures for spending money. In May 1564 the officers of the Scuola Grande di San Rocco decided to pay for the decoration of the ceiling of their meeting room, beginning with its central oval.",
@@ -1010,11 +1010,11 @@ Object.assign(library.chapters,{
    "^chrono",
    "#The escape route",
    "!33_4",
-   "In the companion painting of Saint Mark’s body the pavements lead a running crowd into a very dark distance while the bearers hurry in the other direction. The Accademia calls the scene the rescue of the body. The paint now visible in the distance has a troubled history. An intervention substituted architecture for the funeral pyre and the canvas was trimmed at the left after leaving the Scuola. The museum links those changes to the older identification as the removal or theft of the body. The charge through the foreground is legible today, while evidence for exactly where the men are going includes what is recoverable about the original setting and paint.",
+   "In The Rescue of Saint Mark’s Body, painted for the Scuola Grande di San Marco, the pavements lead a running crowd into a very dark distance while the bearers hurry in the other direction. The Accademia calls the scene the rescue of the body. The paint now visible in the distance has a troubled history. An intervention substituted architecture for the funeral pyre and the canvas was trimmed at the left after leaving the Scuola. The museum links those changes to the older identification as the removal or theft of the body. The charge through the foreground is legible today, while evidence for exactly where the men are going includes what is recoverable about the original setting and paint.",
    "^r7Rescue",
    "~33_3/33_4",
    "!33_13",
-   "The late Last Supper at San Giorgio Maggiore belongs beside the companion canvas of the Israelites in the Desert on the side walls of the presbytery. The table crosses the scene obliquely, leaving floor for servants on the viewer’s side, and the lamps break the darkness above. Save Venice records the participation of Domenico near the end of Jacopo’s life. The conditions of an approaching spectator and the handling of the largest forms tell us something about the artist’s planning. The survival of a household enterprise also gives us a reason to be cautious about assigning each brushstroke of a late canvas to one hand.",
+   "The late Last Supper at San Giorgio Maggiore belongs beside the companion canvas of the Israelites in the Desert on the side walls of the presbytery. The table crosses the scene obliquely, leaving floor for servants on the viewer’s side, and the lamps break the darkness above. Save Venice records the participation of Domenico near the end of Jacopo’s life. The great diagonal of the table tells us something about how Tintoretto expected people to approach the painting. It gives us little help in deciding which member of the family laid on a particular stroke of paint.",
    "^r7SanGiorgio"
   ]
  },
@@ -1058,7 +1058,7 @@ Object.assign(library.chapters,{
    "%",
    "One early exchange concerned the suggestion that the dog might be replaced with Mary Magdalene. Paolo explained his difficulty in terms of the composition. A dog occupies a low horizontal patch of pavement. A kneeling woman has a head which must go somewhere, a face capable of attracting attention and an important relationship to the man seated immediately above her. Try making the substitution.",
    "The examiners were particularly interested in the licence a painter might claim to introduce incidental figures. Paolo invoked the liberties taken by poets and madmen. He could also be painstakingly literal about his trade. When there was space to spare he filled it with inventions. A patron who paid for a vast canvas expected to receive a great deal of painting.",
-   "The order required changes at the painter’s expense within three months. The title by which it is known today is secured by the inscription referring to Levi’s feast in Luke. The surviving dwarfs, guards and dog show that the features discussed at the hearing were present in the work that came down to us. The sequence of any material alterations and the relation of the inscription to compliance should be kept open. The tribunal’s words show what was demanded, while the object and its inscription show what a later visitor could identify.",
+   "The order required changes at the painter’s expense within three months. The painting takes its present title, Feast in the House of Levi, from the inscription referring to Luke’s account of the meal. The dwarfs, guards and dog are still there. We know what the tribunal demanded. In what order any alterations were made, and whether the inscription was intended to satisfy the tribunal, remain open questions.",
    "^v26Lev",
    "^lev",
    "#The heirs of Paolo",

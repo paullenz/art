@@ -10,7 +10,7 @@ const lines=library.chapters.a5.lines
 const night=lines.indexOf('#Night work in Assisi')
 if(night<0 || lines[night+2]!=='!5_4' || lines[night+4]!=='#Two brothers, two interiors')throw Error('Check the Assisi passage')
 lines.splice(night+2,2,'!5_2',
-'The man with the cloth has turned his head, though his hands are still at work on a plate. His companion bends down to him. At the other end of the picture John has brought his head against Christ. Pietro has found room for an intimate exchange on each side of the wall. With the faces alone to go on, which of the two conversations would you expect to hear?',
+'The man with the cloth has turned his head, though his hands are still at work on a plate. His companion bends down to him. At the centre of the table John has brought his head against Christ. Pietro has found room for an intimate exchange on each side of the wall. With the faces alone to go on, which of the two conversations would you expect to hear?',
 '^itKitchen')
 
 // Keep the photographed face of the pulpit distinct from the one in the film.
@@ -92,6 +92,6 @@ The distinction between taking care of money and supplying it matters here. Fran
 ^itInter
 Giovanni’s part of the inscription sets a puzzle of its own. Valerio Ascani prints the words that identify the sculptor as Nicola’s son and credit him with superior knowledge. Superior to whose? The proximity of the father’s name invites a comparison with him. Read as a public commendation of the sculptor’s learning, the lines can also do their work without requiring the son to pass judgement on his father. A public claim to distinction tells us very little about how the two got on.
 ^edGio
-The woman pouring bathwater on the first relief gives a clue to how Giovanni adapted his father’s design. In Pisa the woman to the right of the basin kneels and tips a little vessel towards the baby in the bath. Her head comes very close to the great sweep of Mary’s mantle. At Pistoia her counterpart stands to pour the water. The jug is so far below her face that we can follow the fall of her arm and then the short descent of the stream. Above her, Mary stretches a hand out to the baby in the manger. For an instant the two women seem to reach in opposite directions from a single waist.
+The woman pouring bathwater on the first relief gives a clue to how Giovanni adapted his father’s design. On Nicola’s Baptistery pulpit in Pisa the woman to the right of the basin kneels and tips a little vessel towards the baby in the bath. Her head comes very close to the great sweep of Mary’s mantle. At Pistoia her counterpart stands to pour the water. The jug is so far below her face that we can follow the fall of her arm and then the short descent of the stream. Above her, Mary stretches a hand out to the baby in the manger. For an instant the two women seem to reach in opposite directions from a single waist.
 The change gives the pourer an extraordinary responsibility. Put a finger over her and there is little to connect the bed with the water below except the fact that one partly conceals the other. Leave her in place and she bends across the division as easily as someone leaning over the side of a real bed.`)
 })()
