@@ -14,7 +14,7 @@ const VisualTrails=(()=>{
       steps:[
         ["Two ways to frame a face", "Follow the white linen from the woman’s temple down to her chin. Marie’s sculptor gets much the same outline with two rolls of hair. How much of either woman’s ear can you see?"],
         ["Where the hair goes", "Marie’s hair hangs in matching bundles beside her cheeks. Turn to the profile and the whole weight has shifted behind the ear. A line of pearls takes the long way round to the knot."],
-        ["A loop gets larger", "Imagine enlarging the loop at the back of the young woman’s head and giving her another on the opposite side. You’re well on the way to the extraordinary width of the next headdress."],
+        ["A loop gets larger", "In profile the loop of hair carries the eye back from the face. The Duchess has a loop on either side. Her headdress spreads so far beyond her cheeks that the face we’ve come to see looks surprisingly small."],
         ["Where does the face end?", "The patterned headdress makes a sharp boundary with the forehead. In Winter, try to draw that boundary. A piece of bark that looks like hair above the eye becomes skin as you follow it down."]
       ]
     },
@@ -30,8 +30,8 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["Safe enough to sleep", "The little dog has curled up within inches of a trailing dress. Dürer gives his sleeping dog a more surprising neighbour. Find the second pair of paws stretched out in front of the desk."],
-        ["Keeping a saint company", "Jerome has to get past a lion to leave his study. Francis would have quite a walk to reach his donkey. Open the whole pictures and see how far each animal is from the saint."],
-        ["Room for four feet", "Bellini leaves a strip of land for the donkey between the rocks and the town. On the iron plate there’s scarcely a strip of ground left for the dog. Which foot would you least like to see move?"],
+        ["Keeping a saint company", "Jerome would have to step past a lion to leave his study. Open the whole of Bellini’s picture and look for Francis’s donkey. A saint alone in the open air can seem much further from company than a man shut up in a little room."],
+        ["Room for four feet", "There’s enough ground between the rocks and the town for the donkey to stand quite undisturbed. The dog has to find room for four feet among the soldiers’ boots. Suddenly a perfectly ordinary stride looks dangerous."],
         ["Out for a walk", "The dog weaves between the soldiers’ legs. A much more alarming animal seems perfectly willing to walk beside a princess. Follow the fine line from her hand to see what keeps them together."]
       ]
     },
@@ -64,8 +64,8 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["At the end of the street", "Run a finger along the cornices towards the far end of the street. Perugino gives your eye a much smaller target. There’s a patch of daylight inside the dark doorway of the temple."],
-        ["Two weddings, two doors", "Both painters leave the door open behind the wedding. Switch to the whole works. How much pavement would you have to cross to reach each doorway, and where would the steps begin?"],
-        ["When the roof goes", "Raphael allows us a glimpse of sky right through the building. Among the Roman ruins the sky has got in almost everywhere. Try completing one of the broken arches in your mind."],
+        ["Two weddings, two doors", "Open the whole pictures and follow the paving from each wedding party to the temple steps. The further back the steps begin, the more of the square the guests seem to have to themselves."],
+        ["When the roof goes", "Raphael gives us a carefully framed glimpse of sky through the temple. In the Roman baths the sky has got in almost everywhere. It takes just the beginning of a curve to show how much roof has gone."],
         ["What can an arch carry?", "The broken masonry gives a good view of the thickness of a Roman wall. In Lyon, follow the curve up from the courtyard. It carries a passage where people could walk straight across the gap."]
       ]
     },
@@ -83,7 +83,7 @@ const VisualTrails=(()=>{
         ["Unexpected company", "The bean eater has looked straight at whoever is across the table. Take that same seat at Ghirlandaio’s supper and you’ll find it occupied. Judas has his back to us."],
         ["How to pick out a guest", "Judas is easy to spot because of all the space on either side of him. The duke is surrounded by guests. Look for the great circular screen that singles out one head in the crush."],
         ["The other side of dinner", "At the duke’s table a stream of people brings the meal within reach. In Assisi you can follow the service all the way back to a separate room beside the supper."],
-        ["Before the table is laid", "Lorenzetti has squeezed the kitchen into a narrow space at the edge. Open the whole of Beuckelaer’s painting and the kitchen takes up almost all of it. Start at the stack of folded linen and see how long it takes to find Christ and his companions."]
+        ["Before the table is laid", "Lorenzetti tucks the kitchen away at the edge of the Last Supper. Open Beuckelaer’s whole painting. This time it’s Christ and his companions who have to make do with a corner of the kitchen."]
       ]
     },
     {
@@ -97,7 +97,7 @@ const VisualTrails=(()=>{
         ["314_2", [11, 13, 81, 40], "The open book in Francis’s hands"]
       ],
       steps:[
-        ["A room in a circle", "Two men in the street fit inside the goldsmith’s mirror. Now look at the little rectangles of light in the writer’s spectacles. What can you work out about the room beyond the frame?"],
+        ["A room in a circle", "Two men in the street fit inside the goldsmith’s mirror. The little rectangles of light in Morigia’s spectacles give us a window. Even with our noses almost up against the glass we can see a little of the world behind us."],
         ["An interruption", "Morigia has lifted his spectacles but kept his pen in place. Joseph too has paused over a text. In the full pictures, follow each man’s gaze to see whether the interruption comes from inside the picture or outside it."],
         ["Keeping your place", "Joseph has a child close enough to distract him from the page. Lucia can keep her book open with one hand. In the full portrait we can see who has her attention."],
         ["A book for someone else", "Lucia’s fingers cover a good deal of the writing. Francis has turned his book squarely towards us. Even his thumb curls round the edge in a way that leaves the big red letters free."]
@@ -116,8 +116,8 @@ const VisualTrails=(()=>{
       steps:[
         ["A private nuisance", "The boy can give a sore foot his undivided attention. Brunelleschi finds room for much the same pose in a scene where a child’s life is at stake. Open both works to see what the servant is missing."],
         ["An ankle worth a second look", "The servant has pulled his foot up to where he can examine it. Carpaccio brings a foot closer by drawing it again in the spare space on the sheet. Look for the short projection at the heel."],
-        ["Where the toes point", "The separate study makes it easy to see where the heel would touch the ground. Beneath Mary’s robe only the tips of two shoes emerge. Could you put your own feet at those angles?"],
-        ["At the very edge", "Mary’s shoes occupy a narrow ledge below a great expanse of cloth. Mantegna brings two bare feet to the lip of a slab. Open both pictures and see how far your eye has to travel from the feet to the face in each."]
+        ["Where the toes point", "Carpaccio gives us a separate view of the heel, just where it would take the weight. Beneath Mary’s robe only the tips of two shoes emerge. Those few inches of leather have to tell us where her knees might be under all that cloth."],
+        ["At the very edge", "Mary’s shoes just peep out below a great spread of cloth. Mantegna puts Christ’s bare feet right at the lip of the slab. Open the whole painting. We can look from the wounds in his feet to his face almost without lifting our eyes."]
       ]
     },
     {
@@ -134,7 +134,7 @@ const VisualTrails=(()=>{
         ["Just outside", "An open door offers the kneeling couple a glimpse of Mary’s room. Joachim sits in the room next to his newborn daughter. We have the privilege of seeing through a wall that blocks his view."],
         ["News at the door", "A small visitor has reached the seated father. In Barocci’s Nativity it’s Joseph who goes to meet the visitors. Look for the narrow strip of light where the door opens."],
         ["How far inside?", "Joseph keeps the newcomers at the edge of a dark room. In the Annunciation an angel has come right into a bedchamber. The curtains are open far enough for us to see the pillow."],
-        ["A house with a missing wall", "A curtain gives us a glimpse of a private space. Broederlam goes a step further and opens up the front of the building. Where would a wall have to go to shut us out?"]
+        ["A house with a missing wall", "An open curtain lets us see as far as the pillow. Broederlam opens up the whole front of the room. We have the view of someone standing a few feet from Mary and the quite different pleasure of seeing the house from outside."]
       ]
     },
     {
@@ -165,7 +165,7 @@ const VisualTrails=(()=>{
         ["73_1", [50, 0, 49, 43], "The easel in the background"]
       ],
       steps:[
-        ["The best light in the room", "The block cutter has his work close to the window. Mor turns his canvas towards us so we can see how the light falls on a piece of paper pinned to it. Which surface looks easier to work on?"],
+        ["The best light in the room", "The block cutter needs the window light to see what he’s doing. Mor turns his canvas towards us. The light falls on a piece of paper pinned to it, just where we might have hoped to see a painting in progress."],
         ["Before and after the first stroke", "Mor holds his brushes clear of the canvas. Catharina van Hemessen lets us catch the brush at the very point of contact. A second version of her face has begun to appear."],
         ["How far can you reach?", "Catharina sits close enough for her hand to cover much of the little portrait. Luke has a larger piece of work in front of him. Look at the distance from the back of his chair to the easel."],
         ["An empty easel", "Luke occupies the centre of his workshop. Lavinia Fontana has left the easel in shadow and taken a seat at a keyboard. Open the full portrait and see how quietly she has included a second accomplishment."]
@@ -200,7 +200,7 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["A level flight", "Piero’s dove holds its wings almost parallel to the pale clouds. Botticelli gives us a much gustier day. Trace the longest strand of Venus’s hair to find the direction of the wind."],
-        ["Which way is down?", "Even in a strong wind the hair falls back towards Venus’s shoulder. Goltzius gives Icarus very little to orient us. Try deciding which part of him will reach the ground first."],
+        ["Which way is down?", "Even in a strong wind the ends of Venus’s hair fall back towards her shoulder. In Goltzius’s print we know Icarus is falling, yet there’s so little to tell us which way is down that the whole sheet seems to turn with him."],
         ["A fall becomes a crowd", "Icarus has room to throw out an arm. The falling angels keep getting in one another’s way. Find one hand and try to follow it all the way back to its owner."],
         ["Looking for a foothold", "In the crush of falling bodies there’s hardly a level surface to stand on. In the Flood everyone is trying to reach one. How much free space can you find on the rock?"]
       ]
@@ -250,7 +250,7 @@ const VisualTrails=(()=>{
         ["247_2", [13, 13, 72, 51], "The body against the cross"]
       ],
       steps:[
-        ["Three backs", "Walk round the monument in your mind. Each woman takes a share of the weight above her. In the relief the load stretches sideways. See how far apart the bearers have to stand."],
+        ["Three backs", "The three Graces stand back to back. Their shoulders make a single support for the vessel overhead. In the relief the men have to stand apart to take the weight of a body stretched out between them."],
         ["A hand under the shoulder", "Look for the point where Christ’s shoulder comes to rest against another body. Procris still has someone bending over her, but one arm has slipped away towards the ground."],
         ["A stirring in the limbs", "Procris’s arm hangs from the shoulder. Across the way Lazarus is beginning to bend his limbs again. The men leaning in have a new job to do as the wrappings come loose."],
         ["Left hanging", "There are hands everywhere around Lazarus. Step back from the crucifix and look at the space under each arm. The weight seems to hang from the two ends of the cross."]
@@ -285,7 +285,7 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["A bed prepared", "The gardeners have cut very straight edges into the ground. Below Mary’s blue robe the flowers grow in a strip so regular you could almost roll it up and carry it away."],
-        ["Walking on flowers", "Mary’s hem comes down to the edge of the flowers. Botticelli sends a whole party across them. Look for a bare foot and see how many blossoms survive between the toes and the next heel."],
+        ["Walking on flowers", "Mary’s hem comes down neatly at the edge of the flowers. In Botticelli’s garden bare feet come down among the blossoms. One step further and the flowers we can see so clearly would be under a heel."],
         ["A garden indoors", "There hardly seems an inch of bare earth in Primavera. At the wedding feast a whole patch of green has to make do with a corner beside a piece of furniture. Look low on the left."],
         ["A plant at the window", "The little plant spreads unevenly towards the light. The glazier had a much more orderly planting scheme. Follow a diagonal across the window and see where the next yellow flower comes up."]
       ]
@@ -354,7 +354,7 @@ const VisualTrails=(()=>{
       steps:[
         ["Who can see the trouble?", "The statue has a splendid view of the violence below. In the altarpiece a woman in a dark habit kneels in front of the musician. Follow her gaze up towards the child."],
         ["A place in the front row", "We can see clear through to the sky above the kneeling woman. The councillors gather so closely together that a face in the second row has to find a space between two heads in front."],
-        ["Room for one more", "Count the heads that fit between the nearest pair of uprights. Under the great canopy the company spreads out in both directions. The poles give us a handy measure of the crowd."],
+        ["Room for one more", "The councillors’ faces fit into the spaces between the uprights. Under the great canopy the company spreads out on either side of Mary. Follow the poles up from the crowd and you can see just how much room it takes to shelter all those heads."],
         ["An audience of one", "Look for the crowned figure at the centre of the company. Charles has a throne and a crown too. With all the attendants gone, the space immediately in front of him is ours."]
       ]
     },
@@ -457,7 +457,7 @@ const VisualTrails=(()=>{
         ["Tiny travellers", "There’s a little travelling party almost lost in the brown and green of the wood. Now look beyond the dangling hand in Carpaccio. Something much less leisurely is happening among the trees."],
         ["From here to the bridge", "The chase is so far back that a hand in front could cover it. Giorgione gives us a man on the near bank. Use his height to judge the distance to the bridge."],
         ["A strip of blue", "Try covering the figure on the bank with a finger. What’s left of the view? In the palace a column does the covering for us, leaving a sliver of blue beside it."],
-        ["One step sideways", "Move a little to the side in the palace and you might get a better view of the town. Imagine making the same move round the pulpit. Which of the columns would slide across another first?"]
+        ["One step sideways", "A column cuts off part of the painted town. However far we lean to one side, that’s all we’ll ever see of it. A step sideways in front of the pulpit really would let us see behind a column."]
       ]
     },
     {
@@ -507,7 +507,7 @@ const VisualTrails=(()=>{
       steps:[
         ["How small can a person be?", "The kneeling pair scarcely reach the level of the great figures beside them. Look for the man in the patterned robe in the next painting. Open the whole picture to compare his head with the child’s."],
         ["A private audience", "The little donor’s joined hands point into a scene we can see. Memling comes so close to Tommaso that the hands nearly reach the edge. Whoever he’s addressing is outside the frame."],
-        ["Meeting halfway", "Imagine pushing the portraits together until the two dark edges touch. His fingers slope up to the right, hers to the left. How far apart would their fingertips be?"],
+        ["Meeting halfway", "Tommaso’s fingers slope up to the right, Maria’s to the left. Put the two portraits side by side and their prayers seem to meet in the empty space between the frames."],
         ["An open hand", "Maria’s fingers lie closely together below her necklace. Catherine spreads hers lightly across the edge of her dress. The little gaps let the colour of the dress show through."]
       ]
     },
@@ -524,7 +524,7 @@ const VisualTrails=(()=>{
       steps:[
         ["A place to stand", "Start at a pair of feet and follow the nearest joint in the floor. The painted stripes lead us towards the throne. Among the wedding guests there’s hardly a scrap of floor to spare."],
         ["Room to dance", "At the betrothal everyone seems to have found a place and settled there. The dancers have persuaded a whole street to give them room. Try tracing the path of the chain across the ground."],
-        ["Keeping in line", "The dancers can pull their line into a curve by joining hands. Open the whole view of the square in Venice and follow the line of men across the front. Where could you squeeze in?"],
+        ["Keeping in line", "The dancers can turn their line into a curve by joining hands. In Venice the long line of men stretches across the front of the square. The dancers leave room to pass. The procession makes a barrier of the people taking part."],
         ["A square in miniature", "Use the long lines of the square to carry your eye towards the buildings. In the mosaic a few steps and a handful of sloping roof edges have to do much of that work."]
       ]
     },
@@ -591,7 +591,7 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["Room to spare", "The padded arm of Mary Tudor’s chair extends towards us beside her elbow. The Virgin has company on her seat. Look for the point where the child’s weight comes down on her knee."],
-        ["A restless sitter", "The first child sits upright, fitted into the curve of an arm. Longhi’s child has one foot at the edge and a hand resting on a globe. Where could he put his foot next?"],
+        ["A restless sitter", "The first child settles into the crook of an arm. Longhi’s child has one foot at the edge and a hand resting on a globe. That little foot makes it look as though the child with the world at his command might need catching."],
         ["Where to lay the baby", "Follow the pale cloth over the carved edge beneath the child. In the stone Nativity there are bodies and folds everywhere. Start at the reclining mother to find the much smaller bundle."],
         ["A quiet interval", "The carver has filled the space above the arch almost to the last corner. Piero leaves a great stretch of air above the sleeping child. In the middle of it hangs a single pale egg."]
       ]
@@ -610,7 +610,7 @@ const VisualTrails=(()=>{
         ["A blow has landed", "The man in yellow on the fountain steps has lowered his sword. Look what he’s holding up in the other hand. In the print the struggle has reached the ground. Find the leg sticking out of the strongbox."],
         ["What’s down there?", "The fighters press in from either side of the box. In the crowd around Saul the horses make it particularly difficult to see what’s happened. Open the whole print and look along the road on the left."],
         ["Clearing the ground", "Saul nearly disappears among the onlookers. The painter gives us a splendid view of the fallen magician. Some of the people at the back must be struggling to see over the hats in front."],
-        ["A warning from above", "The magician lies face down in front of Peter. The shepherd on the hillside has flung up a hand to shield his face. How far can you follow his gaze?"]
+        ["A warning from above", "The fallen magician lies face down at Peter’s feet. The shepherd is still on the ground too, but one hand has shot up to shield his eyes. Even in this small part of the fresco we can tell where the light has come from."]
       ]
     }
   ]
@@ -703,7 +703,7 @@ const VisualTrails=(()=>{
   ],
   "feet": [
     "floor",
-    "The boy’s sore foot was well clear of the ground. We could still feel the thorn.",
+    "The boy bends over his foot and we bend with him, looking for the thorn. Mantegna brings us just as close to Christ’s wounds. This time we can see the face of a mourner looking down at the same body from the other end.",
     "Follow the ground out into the street."
   ],
   "doors": [
@@ -718,7 +718,7 @@ const VisualTrails=(()=>{
   ],
   "painters": [
     "mark",
-    "From the tilt of a board or the reach of a hand we can work out how close each artist sat to the work.",
+    "Catharina van Hemessen has to show us only the beginning of a face on a panel and we know her trade. Fontana gives us a finished performance at the keyboard. How long did it take you to notice the empty easel?",
     "Look beneath an artist’s hand for his name."
   ],
   "margins": [
@@ -758,7 +758,7 @@ const VisualTrails=(()=>{
   ],
   "fruit": [
     "hair",
-    "A single pear was quite enough to suggest a nose. The last plate is so evenly arranged that we can turn it any way up. Somewhere between those two things a face ceased to be a face.",
+    "Turn the plate and there’s always another tree standing upright. Try that with the emperor. A pear will do very nicely for a nose, but only if the stalk points the right way.",
     "Find another face hidden in a tree."
   ],
   "mark": [
@@ -778,7 +778,7 @@ const VisualTrails=(()=>{
   ],
   "vault": [
     "distance",
-    "A few stones are enough to set us tracing the rest of the arch against the sky.",
+    "In Florence a white rib lets us trace the whole curve of the dome. Among the ruins our eyes go on following the curve of an arch long after the stones run out.",
     "Look through five more openings."
   ],
   "battle": [
@@ -803,7 +803,7 @@ const VisualTrails=(()=>{
   ],
   "landscape": [
     "distance",
-    "A few strokes of paint in a wood can set a whole journey in motion. In the final work it’s our own imagined movement that changes the view between the columns.",
+    "The tiny travellers and the distant chase reward a closer look. The town behind the painted column can be as large and clear as you please and still keep its secrets.",
     "Test the depth of a view through an arch."
   ],
   "portrait": [
@@ -848,7 +848,7 @@ const VisualTrails=(()=>{
   ],
   "peril": [
     "air",
-    "The shepherd is still lying on the ground. One raised hand is enough to send our eyes upwards in search of the cause.",
+    "Saul is so hard to find among the horses that we can miss the moment his life changes. The shepherd’s raised hand gives us the other half of such an encounter, the first shock of seeing something overhead.",
     "Follow the next movement into the air."
   ]
 }
