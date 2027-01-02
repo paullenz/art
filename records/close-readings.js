@@ -117,7 +117,7 @@
     "Mary’s hands meet just above the sleeping child. The museum in Kraków compares the way he lies on the white cloth to the body of Christ in a Pietà."
   ],
   "33_5": [
-    "According to Vasari, Tintoretto entered the competition by putting his finished painting up on the ceiling. Anyone who preferred another entry now had to argue for taking down a gift to the patron saint."
+    "According to Vasari, Tintoretto entered a competition to decorate a ceiling by putting the finished picture in place ahead of his rivals. It was a gift to the patron saint."
   ],
   "63_2": [
     "Christ faces us squarely across a narrow ledge, his lips slightly parted. The Met points out that the rope visible in some other images of the sorrowful Christ is missing here."

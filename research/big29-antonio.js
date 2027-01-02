@@ -11,7 +11,7 @@
  const linesC=[
   "#A name inside the stone",
   "The doctor’s name was Giovanni di Antonio Chellini. In his journal for 1456 he recorded Donatello’s gift, a small bronze relief of the Madonna and Child.",
-  "The same year another Florentine sculptor, Antonio Rossellino, made a marble portrait of the doctor. This time the record of the encounter is in the marble itself. To read it you would have to get underneath the bust and look inside the hollow base. There, out of sight of almost everyone who came face to face with Chellini, are his name, the sculptor’s name and the date.",
+  "The same year another Florentine sculptor, Antonio Rossellino, made a marble portrait of the doctor. This time the record of the encounter is in the marble itself. Inside the hollow base, out of sight of almost everyone who came face to face with Chellini, are his name, the sculptor’s name and the date.",
   "^cat176_0",
   "The Victoria and Albert Museum now has both the portrait and the little bronze Donatello gave in return for treatment. They preserve two moments in the life of a physician who also lectured at the University of Florence. The little bronze tells us something about the company he kept. The bust lets us meet him at an age when the veins stood out at his temples and the flesh hung loose beneath his jaw. He died six years later, in 1462, aged eighty-three or eighty-four.",
   "The Florentines of Chellini’s generation were rediscovering a form of portraiture familiar to them from antiquity. A man who had made his reputation in the lecture room or at the bedside could have his features preserved in marble in his own house. The question of where to put him was a practical one. According to the V&A, a favourite place for a portrait bust was above a door.",
