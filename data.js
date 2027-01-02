@@ -21,7 +21,7 @@ const [A,W,T]=[
    ],
    "p": "Look under the seat. Four men have squeezed themselves into the arches of an enormous throne. They are prophets, and their position beneath Mary makes an argument about the Old Testament as the foundation of the New.",
    "q": "Almost everything we know about the Florentine painter called Cimabue has had to be pieced together around a handful of documents. In Pisa he was paid for mosaic work. In Assisi his painted whites have darkened in places, leaving passages that look like photographic negatives. Even the surface on which we judge his style can be deceptive.",
-   "r": "Follow the gold lines on the Virgin’s mantle. They insist on the precious surface, while the knees beneath push towards us. Both effects mattered. Set this beside Giotto’s Ognissanti Madonna and look at how much room each painter allows the angels.",
+   "r": "In the Santa Trinita Maestà follow the gold lines on the Virgin’s mantle. They insist on the precious surface, while the knees beneath push towards us. Both effects mattered. Set this beside Giotto’s Ognissanti Madonna and look at how much room each painter allows the angels.",
    "keys": [
     "0_1",
     "0_4",
@@ -227,7 +227,7 @@ const [A,W,T]=[
     ]
    ],
    "p": "A stone book has pages you feel you could turn. The men reading and arguing around this hexagonal pier seem to have been caught at different points in a long conversation.",
-   "q": "Born in Haarlem, Sluter became the chief sculptor of Philip the Bold, Duke of Burgundy. At Champmol near Dijon, a monastery intended to keep the dynasty in the prayers of its monks, he inherited work on a portal and later directed an immense Calvary.",
+   "q": "Sluter, probably from Haarlem, became the chief sculptor of Philip the Bold, Duke of Burgundy. At Champmol near Dijon, a monastery intended to keep the dynasty in the prayers of its monks, he inherited work on a portal and later directed an immense Calvary.",
    "r": "What we call the Well of Moses is largely the surviving base. Prophets once supported a Crucifixion high above them. Look for traces of colour. Painting and gilding by Jean Malouel and colleagues helped turn carved limestone into skin, cloth and metal.",
    "keys": [
     "6_10",
@@ -411,9 +411,9 @@ const [A,W,T]=[
      "Papal work in Rome"
     ]
    ],
-   "p": "A man climbing the dormitory stairs at San Marco would reach the landing and find an angel waiting for him. The painted loggia looks remarkably like the building he has just walked through.",
+   "p": "Climb the dormitory stairs at San Marco today and you find an angel waiting for you on the landing. The painted loggia looks remarkably like the building you have just walked through.",
    "q": "Guido di Pietro became Fra Giovanni when he entered religious life. The name Angelico came to express later admiration. His Dominican community gave him an unusually intimate understanding of how an image might be used repeatedly by the same people.",
-   "r": "Look at the crossed arms. Mary and Gabriel echo one another before we have read a word. In the richly furnished San Marco Altarpiece the same painter addresses a larger audience. Try to find where the patterned carpet invites you to stand.",
+   "r": "Look at the crossed arms in the Annunciation. Mary and Gabriel echo one another before we have read a word. In the richly furnished San Marco Altarpiece the same painter addresses a larger audience. Try to find where the patterned carpet invites you to stand.",
    "keys": [
     "11_1",
     "11_2",
@@ -683,8 +683,8 @@ const [A,W,T]=[
     ]
    ],
    "p": "Cover the saint with a hand. Can you still tell that something extraordinary has happened? Try the laurel bending at the left and the light breaking across the rock.",
-   "q": "Giovanni worked in a Venetian family of painters that included Jacopo and Gentile. Compare his early interest in rock formations with the landscape of his brother-in-law Mantegna. Over a long career the sharp edges softened and light began to join things across great distances.",
-   "r": "Here Francis has stepped out of a carefully equipped place of study. His sandals stay behind. From the rabbit in the rocks to the distant town, everything remains available to inspection. Scholars still debate exactly which moment of Francis’s life we are witnessing.",
+   "q": "Giovanni worked in a Venetian family of painters that included Jacopo and Gentile. Compare his early interest in rock formations with the landscape of Andrea Mantegna, who married Nicolosia Bellini. Over a long career the sharp edges softened and light began to join things across great distances.",
+   "r": "In Saint Francis in the Desert the saint has stepped out of a carefully equipped place of study. His sandals stay behind. From the rabbit in the rocks to the distant town, everything remains available to inspection. Scholars still debate exactly which moment of Francis’s life we are witnessing.",
    "keys": [
     "18_8",
     "18_10",
@@ -722,7 +722,7 @@ const [A,W,T]=[
    ],
    "p": "This picture was going to Italy. It got as far as a privateer from Gdańsk. A painting of the final distribution of souls became the subject of a very earthly dispute over ownership.",
    "q": "Born around Seligenstadt in the German lands, Memling settled in Bruges. His clients included Italian merchants who wanted portraits and works for family chapels back home. The Last Judgement, ordered by Angelo Tani, remained in Gdańsk after its capture.",
-   "r": "Look at the scales held by Michael. Individual bodies register terror or relief while the arrangement as a whole remains almost perfectly balanced. In the paired Portinari portraits, try putting the two sitters face to face and imagining a devotional image between them.",
+   "r": "In the Last Judgement look at the scales held by Michael. Individual bodies register terror or relief while the arrangement as a whole remains almost perfectly balanced. In the paired Portinari portraits, try putting the two sitters face to face and imagining a devotional image between them.",
    "keys": [
     "19_1",
     "19_4",
