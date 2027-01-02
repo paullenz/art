@@ -1114,6 +1114,31 @@ function catalogueNote(w){
  }
  return htmlText(note)
 }
+// These close-ups are attached by Explore after the chapter has rendered.
+// Match by heading, just as for the corresponding illustrations.
+const pictureCloseUps={
+ '15_2':'The anecdote that swallowed a career',
+ '65_1':'The writing below the habit',
+ '83_1':'Two ways to mark time',
+ '128_2':'How much is a repeat?',
+ '141_1':'Two boys and a strip of wall',
+ '141_2':'Two boys and a strip of wall'
+}
+// Link to the passage that actually illustrates the work. Count visible
+// headings so that an editorial change to the chapter cannot shift the link.
+function pictureReading(w,owner){
+ let section=0,heading=''
+ const paragraphs=pictureNotes[w.id].map(p=>'<p>'+htmlText(p)+'</p>').join('')
+ if(!essays[owner.id])return paragraphs
+ for(const line of periodEssay(owner.id).lines){
+  if(line.startsWith('#')){section++;heading=line.slice(1)}
+  if(heading&&(line==='!'+w.id||heading===pictureCloseUps[w.id])){
+   const more=link(owner.id+'/section/'+section,htmlText(heading)+' →')
+   return paragraphs+'<p class="links picturePassage">'+more+'</p>'
+  }
+ }
+ return paragraphs
+}
 function detail(o){
  let a=o.kind?o:A[o.a],id=o.im||o.id,w=W[id],owner=artist(w),second=o.keys?.find(k=>k!==id),n=topics.indexOf(o)
  let related=topics.filter(x=>x!==o&&W[x.im].a===w.a)
@@ -1122,7 +1147,7 @@ function detail(o){
  const guided=!o.kind&&guidedWorks[id]
  const study=guided||(!o.kind&&portraitStudies[id])
  const featuredPair=o.id==='35_2'?'359_1':inPeriod(W[study?.pair])?study.pair:null
- let narrative=guided?StudyText.show(id,guided):study?`<h2>${study.heading}</h2>${study.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<p class="links">${study.refs.map(([name,url])=>outside(url,name)).join('<br>')}</p>`:o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:w.reading?w.reading.map(paragraph=>'<p>'+paragraph+'</p>').join(''):guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${w.veneto?catalogueNote(w):id===owner.im?owner.p:!inPeriod(owner)?'This drawing dates from the artist’s early career.':owner.keys[1]===id?owner.r:w.specificPrompt||'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
+ let narrative=guided?StudyText.show(id,guided):study?`<h2>${study.heading}</h2>${study.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<p class="links">${study.refs.map(([name,url])=>outside(url,name)).join('<br>')}</p>`:o.kind?`<p>${o.p}</p><p>${o.q}</p>${second?figure(second):'<small>Look closely</small>'}<p>${o.r}</p>`:pictureNotes[id]?pictureReading(w,owner):w.reading?w.reading.map(paragraph=>'<p>'+paragraph+'</p>').join(''):guide?`<p>${guide.p}</p><p>${guide.q}</p><p>${guide.r}</p>`:`<p>${w.veneto?catalogueNote(w):id===owner.im?owner.p:!inPeriod(owner)?'This drawing dates from the artist’s early career.':owner.keys[1]===id?owner.r:w.specificPrompt||'Choose a detail in this work and compare the way '+owner.title+' handles it in '+W[owner.im].title+'. What changes when you see both at the same scale?'}</p>`
  main.innerHTML=`<section class="detailPage"><small>${label(o)} &nbsp; / &nbsp; ${o.life||(!o.kind&&objectFiles[id]?.[0])||'c. '+o.year} ${o.city?' / '+o.city:''}</small><h1>${o.title}</h1>${essayLinks(o)}${/^a(35[5-9]|35)$/.test(o.id)?'<p>'+link('threshold','Italy at the turn of 1600 →')+'</p>':''}${/^a(34[3-9]|35[0-4])$/.test(o.id)?'<p>'+link('imprints','Whose name is on the page? →')+'</p>':''}${/^a(33[1-9]|34[0-2])$/.test(o.id)?'<p>'+link('retables','From Barcelona to Ferrara →')+'</p>':''}${/^a(319|32[0-9]|330)$/.test(o.id)?'<p>'+link('chapels','Chapels and courts →')+'</p>':''}${/^a31[3-8]$/.test(o.id)?'<p>'+link('earlygold','Gold on wood, walls and parchment →')+'</p>':''}${/^a(30[7-9]|31[0-2])$/.test(o.id)?'<p>'+link('printshops','From plate to press →')+'</p>':''}${/^a30[1-6]$/.test(o.id)?'<p>'+link('portugalcourt','The king’s painters and sculptors →')+'</p>':''}${/^a(289|29[0-9]|300)$/.test(o.id)?'<p>'+(Number(o.id.slice(1))<295?link('tudorfaces','Who sat for this portrait? →'):link('spanishcourt','From court to cathedral →'))+'</p>':''}${o.lowRooms||['a50','a68','a214'].includes(o.id)?'<p>'+link('lowroads','Roads, rivers and rooms →')+' · '+link('lowstudios','Inside the painter’s studio →')+'</p>':''}${o.italianRooms||['a16','a22','a26','a27','a28','a29','a30','a263'].includes(o.id)?'<p>'+link('italianfigures','Figures in Florence and Parma →')+' · '+link('italianplaces','From table to town square →')+'</p>':''}${o.courtShop||['a83','a153','a154','a155','a164','a165','a166'].includes(o.id)?'<p>'+link('frenchfaces','Faces at court →')+' · '+link('frenchstone','Building in France →')+'</p>':''}${o.northShop||['a43','a140','a51','a82','a234','a229'].includes(o.id)?'<p>'+link('northwings','Painted wings →')+' · '+link('northcarving','Northern carving →')+'</p>':''}${o.stoneTrade||['a79','a80','a8','a225','a226','a227','a228'].includes(o.id)?'<p>'+link('stoneitaly','Italian sculpture →')+' · '+link('stonearagon','The Crown of Aragon →')+'</p>':''}${o.earlyShop||['a0','a1','t3','t4','a202'].includes(o.id)?'<p>'+link('before1400','Before 1400 →')+'</p>':''}${o.italianHands||['a72','a73','a179','a43','a28'].includes(o.id)?'<p>'+link('workshopsitaly','Whose hand? →')+'</p>':''}${o.marketArtist||['a42','t59','a68'].includes(o.id)?'<p>'+link('markets','Antwerp at work →')+'</p>':''}${o.bronzeRoomArtist||['a9','a23','a27','a62'].includes(o.id)?'<p>'+link('bronzes','Who made the bronze? →')+'</p>':''}${o.iberian||['a160','a161','a162','a157','a194','a197'].includes(o.id)?'<p>'+link('iberia','Iberia · From Cervera to Évora →')+'</p>':''}${o.bookArts||['a191','a153','t12','t15','t26'].includes(o.id)?'<p>'+link('bookarts','Books, ivory and tapestry · Changing hands →')+'</p>':''}${o.gothicWorkshop||['t0','t12','a79','a142','t26'].includes(o.id)?'<p>'+link('gothicwork','Gothic workshops · From the floor to the scaffold →')+'</p>':''}${o.circulation||['a43','a181','a179','t16','t25','t26'].includes(o.id)?'<p>'+link('circulation','Glass, music and a city on paper →')+'</p>':''}${/^(?:a(?:17[7-9]|18[0-2])$|(?:17[7-9]|18[0-2])_)/.test(o.id)||['t18','t25','t26','t16'].includes(o.id)?'<p>'+link('veneto','Six artists · Venice and the print trade →')+'</p>':''}${id==='177_3'?link('a180','Read about Domenico Campagnola →'):''}${guided?.seasonStudy||["a42","t58","t13","42_1","42_9","42_11","69_1"].includes(o.id)?'<p><a class="more" href="#seasons">A year in six paintings →</a></p>':""}${guided?.bruegelStudy||["a42","t59","21_3"].includes(o.id)?'<p><a class="more" href="#antwerp">Bruegel · Who drew the fish? →</a></p>':""}${guided?.measureStudy||["a43","t11","t28","43_14","43_15","43_25"].includes(o.id)?'<p><a class="more" href="#measure">Dürer · Drawing with a thread →</a></p>':""}${guided?.paintingStudy||["a43","t26","43_1"].includes(o.id)?'<p><a class="more" href="#paintings">Dürer in paint · Turn the panel over →</a></p>':""}${guided?.printStudy||['a43','t59'].includes(o.id)?'<p><a class="more" href="#prints">Dürer · Compare impressions in the print room →</a></p>':''}${o.kind?"":visits.work(id)}<div class="split">${figure(id)}<article>${narrative}
  ${o.ev?'<h3>Life &amp; work</h3>'+o.ev.map(([y,e])=>`<div class="life"><b>${y}</b>${e}</div>`).join(''):''}
  ${guided?.weeks?.length?'<div class="row">'+guided.weeks.map(n=>link('course/'+n,'Week '+n+' · '+syllabus[n-1].title)).join(' ')+'</div>':''}
@@ -1144,15 +1169,30 @@ function catalogue(page){
  main.innerHTML=`<section><small>1250 — ${lastYear} &nbsp; / &nbsp; Index</small><h1>${title}</h1>${page==='gallery'?'<p><a class="more" href="#prints">Dürer · The print room →</a> &nbsp; <a class="more" href="#paintings">Dürer in paint →</a> &nbsp; <a class="more" href="#measure">Drawing with a thread →</a> &nbsp; <a class="more" href="#antwerp">Bruegel · Who drew the fish? →</a> &nbsp; <a class="more" href="#seasons">A year in six paintings →</a></p>'+routeIndex():''}${page==='ideas'?'<div class="row"><a class="more" href="#t1">In the workshop · Five essays →</a><a class="more" href="#t11">Time and space · Four guided essays →</a><a class="more" href="#t21">Leonardo and Bosch · Two interpretations to test →</a><a class="more" href="#t23">The High Renaissance →</a><a class="more" href="#t24">The Sack of Rome →</a><a class="more" href="#t25">Venice and the Veneto →</a></div>':''}<div class="row"><a class="more" href="#commons">Browse the Commons catalogue →</a><a class="more" href="#connections">Explore artist connections →</a><a class="more" href="#threshold">Italy at the turn of 1600 →</a><a class="more" href="#imprints">Whose name is on the page? →</a><a class="more" href="#retables">From Barcelona to Ferrara →</a><a class="more" href="#chapels">Chapels and courts →</a><a class="more" href="#earlygold">Gold on wood, walls and parchment →</a><a class="more" href="#printshops">From plate to press →</a><a class="more" href="#portugalcourt">The king’s painters and sculptors →</a><a class="more" href="#tudorfaces">Who sat for this portrait? →</a><a class="more" href="#spanishcourt">From court to cathedral →</a><a class="more" href="#lowroads">Roads, rivers and rooms →</a><a class="more" href="#lowstudios">Inside the painter’s studio →</a><a class="more" href="#italianfigures">Figures in Florence and Parma →</a><a class="more" href="#italianplaces">From table to town square →</a><a class="more" href="#frenchfaces">Faces at court →</a><a class="more" href="#frenchstone">Building in France →</a><a class="more" href="#northwings">Painted wings →</a><a class="more" href="#northcarving">Northern carving →</a><a class="more" href="#stoneitaly">Italian sculpture →</a><a class="more" href="#stonearagon">The Crown of Aragon →</a><a class="more" href="#before1400">Before 1400 →</a><a class="more" href="#workshopsitaly">Whose hand? →</a><a class="more" href="#markets">Antwerp at work →</a><a class="more" href="#bronzes">Who made the bronze? →</a><a class="more" href="#iberia">Iberia · From Cervera to Évora →</a><a class="more" href="#bookarts">Books, ivory and tapestry · Changing hands →</a><a class="more" href="#gothicwork">Gothic workshops · From the floor to the scaffold →</a><a class="more" href="#circulation">Glass, music and a city on paper →</a><a class="more" href="#veneto">Six artists · Venice and the print trade →</a></div><div class="row"><input id="query" type="search" placeholder="Try ‘van Eyck’, ‘perspective’ or ‘Annunciation before 1450’" aria-label="Search collection" oninput="query=this.value;find()"><select id="type" aria-label="Filter entries" onchange="category=this.value;find()">${options(['Everything','Gallery','Ideas','Artist','Movement','History','Technique','Work'],category)}</select><select aria-label="Region" onchange="region=this.value;find()">${options(['All regions','Italy','Northern Europe',...new Set(publishedArtists.map(a=>a.region).filter(r=>r&&r!=='Italy'&&r!=='Northern Europe'))],region)}</select><span id="count"></span></div><div id="results"></div></section>`
  ReaderNav.catalogue(page);$('#query').value=query;find();if(page==='search')$('#query').focus()
 }
-function find(){
+// Only offer a spelling when a single transposition points to one
+// unambiguous word in the published titles and the original search is empty.
+function transposedTitleWord(text){
+ if(!/^[a-z]{6,32}$/.test(text))return ''
+ const vocabulary=new Set(all.flatMap(o=>cleanTitle(o.title).split(' ')))
+ if(vocabulary.has(text))return ''
+ const suggestions=new Set()
+ for(let i=1;i<text.length;i++){
+  const word=text.slice(0,i-1)+text[i]+text[i-1]+text.slice(i+1)
+  if(vocabulary.has(word))suggestions.add(word)
+ }
+ return suggestions.size===1?[...suggestions][0]:''
+}
+function find(){searchCatalogue('')}
+function searchCatalogue(correction){
+ const searchText=correction||query
  const focused=main.querySelector("#results .tile:focus")?.hash
  ReaderNav.suggest()
- let before=9999,after=0,active=0,terms=cleanTitle(query).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
+ let before=9999,after=0,active=0,terms=cleanTitle(searchText).replace(/(before|after|active in|alive in) (\d{4})/g,(_,m,y)=>{if(m==='before')before=+y;else if(m==='after')after=+y;else active=+y;return ''}).replace(/\b(the|of|in|by|and|paintings?|artists?|painters?|works?)\b/g,' ').trim().split(/\s+/).filter(Boolean)
  if(typeof ChapterText!=="undefined")ChapterText.search(terms.length)
  else StudyText.search(terms.length && ['Everything','Gallery','Work'].includes(category))
- const routes=Journeys.search(cleanTitle(query))
- const extras=routes.concat(shortMatches(query))
- const title=cleanTitle(query)
+ const routes=Journeys.search(cleanTitle(searchText))
+ const extras=routes.concat(shortMatches(searchText))
+ const title=cleanTitle(searchText)
  const ranks=new Map()
  const patterns=terms.map(t=>new RegExp('(?:^|[^\\p{L}\\p{N}])'+t+'s?(?![\\p{L}\\p{N}])','u'))
  let hits=all.filter(o=>{
@@ -1160,7 +1200,7 @@ function find(){
  if(category!=='Everything'&&(category==='Ideas'?!T.includes(o):category==='Gallery'?!!o.kind:category!==(o.kind||'Work')))return false
  if(region!=='All regions'&&region!==(a.region|| (a.id==='a37'?'Mughal India':north?'Northern Europe':'Italy')))return false
  if(active&&(!o.keys||active<Number(o.ev[0][0].match(/\d{4}/)?.[0]||o.year)||active>+(o.life.match(/\d{4}/g).at(-1))))return false
- let s=norm([o.title,o.displayYear||o.year,o.attribution,o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,typeof ChapterText==="undefined"?o.extra:ChapterText.extra(o),a.region||(a.id==='a37'?'mughal india':north?'northern europe burgundy netherlandish':'italian italy'),o.keys?.map(k=>W[k].title)].join(' '))
+ let s=norm([o.title,o.displayYear||o.year,o.attribution,pictureNotes[o.id]?.join(" "),o.kind,a.title,a.city,o.p,o.q,o.r,o.ev,typeof ChapterText==="undefined"?o.extra:ChapterText.extra(o),a.region||(a.id==='a37'?'mughal india':north?'northern europe burgundy netherlandish':'italian italy'),o.keys?.map(k=>W[k].title)].join(' '))
  if(o.year>=before||o.year<=after)return false
  if(!terms.length)return true
  const name=cleanTitle(o.title),by=cleanTitle(a.title)
@@ -1173,7 +1213,11 @@ function find(){
  if(terms.length)hits.sort((a,b)=>ranks.get(a)-ranks.get(b))
  else hits.sort(category==='Artist'?(a,b)=>a.title.localeCompare(b.title):byDate)
  const total=hits.length+extras.length
- $('#count').textContent=total+(total===1?' result':' results')
+ if(!total&&!correction&&category==='Everything'&&region==='All regions'){
+  const suggestion=transposedTitleWord(title)
+  if(suggestion)return searchCatalogue(suggestion)
+ }
+ $('#count').textContent=total+(total===1?' result':' results')+(correction&&total?' for “'+correction+'”':'')
  if(total&&!terms.length&&!extras.length)Wayfinding.browse(hits)
  else $('#results').innerHTML=total?Explore.results(hits,extras,ranks,title):'No matches. Try fewer words or change the filters.'
  if(focused)Array.from($('#results').querySelectorAll('.tile')).find(a=>a.hash===focused)?.focus({preventScroll:true})
