@@ -342,7 +342,7 @@ const [A,W,T]=[
     ]
    ],
    "p": "The sword looks almost too heavy for the boy who has just used it. Follow the descending line from his hand to the enormous head under his foot.",
-   "q": "Donato di Niccolò di Betto Bardi worked on Florence’s cathedral and on public sculpture for its guilds. His early marble David was intended for a high position on the cathedral. It ended up in the seat of civic government instead.",
+   "q": "Donatello worked on Florence’s cathedral and on public sculpture for the city’s guilds. His early marble David was intended for a high position on the cathedral. It ended up in the seat of civic government instead.",
    "r": "Compare the clothed youth in marble with the bronze once displayed in the Medici palace courtyard. As you move, the outline of the bronze figure changes and you can see more or less of Goliath’s helmet. When Donatello made this David and who commissioned it are still open questions.",
    "keys": [
     "9_1",
