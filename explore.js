@@ -1131,7 +1131,7 @@ const Explore=(()=>{
         break
       case 'a239':
         replace("Ten pounds of alabaster",'239_1',closeup('239_1',[14,2,73,60],"The mourner’s hood and folded drapery"))
-        replace("Four years at Vic",'239_2',closeup('239_2',[27,4,48,88],"The central division of the altarpiece"))
+        replace("The deadline at Vic",'239_2',closeup('239_2',[27,4,48,88],"The central division of the altarpiece"))
         break
       case 'a307':
         replace("The dog changes sides",'307_1',closeup('307_1',[54,19,46,80],"The soldier stepping over the dog"))

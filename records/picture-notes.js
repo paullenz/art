@@ -1,7 +1,8 @@
 // Short illustrated readings, keyed to individual views including details.
 const pictureNotes = {
   "13_5": [
-    "There’s a piece of the dark background caught between the sitter’s arm and her waist on the left. A second patch shows up at the other end of the red belt. Higher up, that blue has all but disappeared behind the linen.",
+    "There’s a piece of the dark background caught between the sitter’s arm and her waist on the left. A second patch shows up at the other end of the red belt. Higher up, the colour has all but disappeared behind the linen.",
+    "We know very little about this woman. We do know roughly how much of her forehead she wanted to show. At the Burgundian court it was fashionable to pluck the hairline as well as the eyebrows. The generous sweep of bare skin between the two took some keeping up.",
     "The edge of her veil runs across her forehead so close to the eyebrows that you might mistake it for a crease in the skin. At her ear it lifts clear, in a little pointed flap."
   ],
   "14_7": [
@@ -19,7 +20,8 @@ const pictureNotes = {
   ],
   "29_4": [
     "The two standing men have dressed for quite different temperatures. One is wrapped almost to the toes in a great fall of golden cloth. The other has a red coat just short enough to show us the lavender hem of a second garment.",
-    "Two brown sandals show beneath it. They stand side by side on a little shelf of rock. At the hem of the golden robe only the tips of the toes have made it into the daylight."
+    "Two brown sandals show beneath it. They stand side by side on a little shelf of rock. At the hem of the golden robe only the tips of the toes have made it into the daylight.",
+    "The old man has brought a means of telling the time after dark. Low down on his sheet of paper is a little toothed wheel. The museum in Vienna identifies it as a drawing of a nocturnal, an instrument for reading the hour by the stars. The crucial star is Polaris."
   ],
   "29_7": [
     "A little polished sunlight has found its way into the shadow on the left. It travels from the warrior’s shoulder across his breastplate and down his shin in a succession of broken strokes.",
@@ -35,15 +37,17 @@ const pictureNotes = {
   ],
   "30_20": [
     "Two small patches of fur have appeared on opposite banks of the pool. Actaeon has brought a hunting dog. A much smaller animal has got right up against Diana’s feet and seems about to make a considerable noise.",
-    "News of the hunter’s arrival is travelling across the pool at several different speeds. The woman nearest him has twisted round to see who it is. Further along, another is still absorbed in drying a foot."
+    "News of the hunter’s arrival is travelling across the pool at several different speeds. The woman nearest him has twisted round to see who it is. Further along, another is still absorbed in drying a foot. The water itself has further to go than you might suppose. Titian designed this picture to hang beside Diana and Callisto. Put the two bathing parties together and the stream seems to run straight through the intervening frames."
   ],
   "31_1": [
     "Two men at the right have made a knot of their bodies. One arm shoots out over their heads towards the column. A bare leg stretches away in the other direction, almost to the edge of the picture.",
+    "The executioner was to have a sword in his right hand and a live baby in his left. Sebastiano left the picture unfinished. For all the difficulty of disentangling the grown-ups, you can be quite sure you have missed neither of the babies. He never painted them.",
     "One woman leans so far forward that she has to brace a bare foot against the floor. Her outstretched arm almost reaches the edge of the king’s blue robe. All that beautiful empty marble lies between the two mothers."
   ],
   "31_10": [
     "Over the heads of the crowd a little bridge crosses a dark stretch of water. Through each of its arches we can see a piece of the sunny bank on the other side.",
-    "The light reaches one or two buildings on the nearer bank as well. It has picked out the whole face of a house in such sharp detail that the bank of heavy cloud just above looks decidedly temporary."
+    "The light reaches one or two buildings on the nearer bank as well. It has picked out the whole face of a house in such sharp detail that the bank of heavy cloud just above looks decidedly temporary.",
+    "How much of a landscape can you get into the space left over by more than forty people? In July 1518 there was one man Sebastiano was anxious to keep from finding out. He wrote to Michelangelo that he was holding back the nearly finished picture. Raphael, who owed the same cathedral a Transfiguration, had yet to start."
   ],
   "31_27": [
     "Clement’s ear is scarcely distinguishable from the curls behind it. The small patch of grey hair above it is much clearer. A stroke or two of light has been enough to carry the curve of the skull round into the shadow.",
@@ -71,7 +75,8 @@ const pictureNotes = {
   ],
   "33_5": [
     "The enormous gold frame gives the impression that a lid has been taken off the ceiling. The people above Saint Roch have come crowding round the opening. Several have leant in far enough for their faces to catch the light.",
-    "We see so much of the underside of the saint’s chin that his face all but disappears. To see it properly you would have to be up there with the grey-bearded figure bending down to greet him."
+    "We see so much of the underside of the saint’s chin that his face all but disappears. To see it properly you would have to be up there with the grey-bearded figure bending down to greet him.",
+    "Back at floor level it is a surprise how little we learn about Roch. In the very room where the officers of his confraternity met, the paintings on the walls follow the last hours of Christ. The Scuola suggests a practical reason. They had already gone to the trouble of illustrating Roch’s life in their church."
   ],
   "34_2": [
     "A little audience has collected along the balustrade. The spectators can lean over and see straight down into the space between Alexander and the kneeling women. From here we can scarcely see the ground at all.",
@@ -84,7 +89,8 @@ const pictureNotes = {
   ],
   "34_7": [
     "From a seat at the wedding table it would be easy to keep an eye on the progress of the next course. Through the openings in the balustrade you can see the legs of the men at work above.",
-    "Downstairs, beside the musicians, a patch of floor has been kept clear for the dogs. One has curled up for a nap, apparently quite undisturbed by the instruments playing just above its head."
+    "Downstairs, beside the musicians, a patch of floor has been kept clear for the dogs. One has curled up for a nap, apparently quite undisturbed by the instruments playing just above its head.",
+    "It is possible to stand in the room in Venice for which Veronese painted the wedding and judge how far above a diner’s head those dogs would be. In September 2007 a facsimile was unveiled in the refectory at San Giorgio Maggiore. The original stayed in Paris."
   ],
   "44_1": [
     "The two elbows at either end of the upper shelf seem to have been placed there by agreement. In between, the smooth ball of a globe and the sharp edges of a jumble of instruments rise against the curtain.",
@@ -137,15 +143,17 @@ const pictureNotes = {
   ],
   "127_1": [
     "The kneeling king’s train spreads out behind him across the floor. It comes so close to the border that for a moment the pattern on the cloth joins the flowers and leaves in the frame.",
-    "At the other end of the train it’s almost as difficult to tell where the king’s garments leave off and the gifts begin. Even a fold turned back on itself can look like the lip of a golden cup."
+    "At the other end of the train it’s almost as difficult to tell where the king’s garments leave off and the gifts begin. Even a fold turned back on itself can look like the lip of a golden cup.",
+    "How much gold should we allow the king for his journey? The weaver had to settle a version of that question before he could begin. He had two sorts of silver thread at his disposal, one left its own colour and the other gilded. A long train could be expensive even in a picture."
   ],
   "127_2": [
     "The sky on either side of Christ is full of sweeping curves. Wings, the edges of robes and the streaming ends of cloth run together in a continuous belt of movement.",
-    "A woman clings to the upright of the cross. Look how far back she has to tip her head to see Christ’s face. From where she kneels his feet are just about level with her chin."
+    "A woman clings to the upright of the cross. Look how far back she has to tip her head to see Christ’s face. From where she kneels his feet are just about level with her chin.",
+    "It would be easy enough to give her a name if Mary Magdalene hadn’t already arrived on the right, wringing her hands. The Virgin is here too. The Met has a tentative suggestion for the third woman, Mary of Cleophas. The one thing we can be quite certain of is which of the three has come closest to Christ."
   ],
   "128_1": [
     "Two men have drawn their seats up to our side of the table. Between them a great round jug stands on the floor. It looks rather a long way down for anyone wanting to pour another drink.",
-    "The man on the right has found another use for the space in front of the table. He can turn round and put a hand on the jug without getting up from his seat."
+    "The man in red is reaching down. From the direction of his arm he might almost be offering to deal with the jug. There’s a much smaller container to account for. The Met identifies him as Judas, with the money for betraying Christ already in his purse. Follow the long diagonal of Christ’s arm across the table. He seems to be showing us out by the very route Judas is about to take."
   ],
   "128_2": [
     "Just left of centre two pale shapes curl inwards like a pair of ears. Each has a red line running round the inside, with a little dot of the same colour in the middle.",
@@ -153,7 +161,7 @@ const pictureNotes = {
   ],
   "138_1": [
     "Above the inscription the paper comes to an abrupt end. Immediately below it, a patch of light spreads out across the vault, broken by a single dark curve.",
-    "Well above the men in the passage a succession of sharp points runs down the length of the vault. On the left a row of much narrower arches stands at right angles to them. The engraver has had to crowd his lines together to get them all in."
+    "Well above the men in the passage a succession of sharp points runs down the length of the vault. On the left a row of much narrower arches stands at right angles to them. In the darkest patches the strokes begin to run together. The Met finds signs of haste in the uneven bite of the acid on the plate and suspects that Altdorfer drew the vaults freehand. Follow one curve to the top, then try coming down the other side at the same rate."
   ],
   "138_2": [
     "A handful of birds have crossed the open sky above Saint George. Three are no more than dark flecks of ink. A second group flies low enough on the left to be mistaken for a few marks blown off the tree.",
@@ -173,7 +181,7 @@ const pictureNotes = {
   ],
   "177_2": [
     "There is a boat on the river, low down on the left, in the clear water between two dark banks. The stroke for the mast is finer than some of the blades of grass in the tuft in front of us.",
-    "Against the nearest tree the mast would scarcely reach the first branch. It takes surprisingly little ink to send a boat a very long way off."
+    "Against the nearest tree the mast would scarcely reach the first branch. It takes surprisingly little ink to send a boat a very long way off. The boat has made a particularly long journey. The Met traces this stretch of country to an engraving by Dürer. A reader who knows the house with the steep roof may be waiting for a Virgin and Child to turn up on the bank, accompanied by a monkey."
   ],
   "177_3": [
     "Two animals have squeezed past the musicians to get a drink. The lower one has managed to get its nose down to the water. A man beside it has put out a long stick, apparently to test the depth for himself.",
@@ -181,7 +189,8 @@ const pictureNotes = {
   ],
   "178_1": [
     "A handful of flowers has just made it into the bottom corner of the painting. The colours are so bright that the hand holding them almost escapes notice. Only the fingertips come out from behind the petals.",
-    "Across the picture a second hand lies on a great heap of green cloth. One finger points down towards the deepest fold, as though the missing stems might be found in there."
+    "Across the picture a second hand lies on a great heap of green cloth. One finger points down towards the deepest fold, as though the missing stems might be found in there.",
+    "A much smaller hollow may help us recognise her again in Cambridge. The National Gallery points to the dimple in her chin. Palma gave just such a dimple to the reclining Venus in the Fitzwilliam Museum, where the woman who holds out flowers to us here may be about to receive an arrow from Cupid."
   ],
   "178_2": [
     "A scrap of white paper lies on the ground to the left of the opening at the foot of the picture. On the other side a clump of flowers has come up alongside a sandal.",
@@ -205,7 +214,7 @@ const pictureNotes = {
   ],
   "180_3": [
     "A bare stump sticks up on the near side of the road. A few steps beyond it a traveller has a forked stick over one shoulder. The two little forks, drawn in almost identical strokes, stand out sharply against the pale road.",
-    "A second pair of travellers could be hiding under the tree on the left. Its branches come down so close to the ground that the gaps between the leaves have almost filled with ink."
+    "A second pair of travellers could be hiding under the tree on the left. Its branches come down so close to the ground that the gaps between the leaves have almost filled with ink. High above the mountains at the right a few marks in the empty sky look rather like a flight of birds. There may have been an accident in the print shop. Another print may have touched this corner of the sheet while its ink was still wet."
   ],
   "181_1": [
     "At the top of the picture a row of poles sticks up against the sky. Men have got out on the timbers over the tiled roof. One stands so high that the frame has cut him in two.",
@@ -221,7 +230,8 @@ const pictureNotes = {
   ],
   "182_2": [
     "The word LUX has come to rest on the crest of a wave. Just before it, the letters of SUM have had to climb quite a steep slope. The very beginning of the sentence curls back on itself.",
-    "A thumb holds one end of the scroll in place. The other end has already begun to slip out of the picture. The remaining words of the sentence are going to need some help from the reader’s memory."
+    "A thumb holds one end of the scroll in place. The other end has already begun to slip out of the picture. The remaining words of the sentence are going to need some help from the reader’s memory.",
+    "“I am the light of the world.” In John’s Gospel the next few words promise anyone who follows Christ that they will never have to walk in the dark. Pictures of this kind were sometimes hung in bedrooms. There would be a moment every evening when the writing itself became quite impossible to read."
   ],
   "183_1": [
     "A man in blue has folded his arms on top of a white wall. He seems to have got the best view in Rome. There is even room to spell out his name along the curve of the masonry.",
@@ -257,7 +267,8 @@ const pictureNotes = {
   ],
   "187_2": [
     "The angel has got the tips of a few toes down on the step. A fine dark line beneath them thickens towards the ball of the foot, then trails off into the light under the arch.",
-    "The old man’s fingers have spread out on the broad ledge in front of him. They look quite heavy by comparison. One can almost feel them beginning to slip."
+    "The old man’s fingers have spread out on the broad ledge in front of him. They look quite heavy by comparison. One can almost feel them beginning to slip.",
+    "The British Museum once had more guardian angels than it wanted. It parted with this sheet as a duplicate. The toes would have fallen in much the same place on both impressions. The amount of ink in that fine line under the foot could vary each time the plate went through the press."
   ],
   "187_3": [
     "A man with a trident has found a fine spot among the ships in front of Venice. His head is almost level with the tops of the masts. A boat putting out from the waterfront might have to give him quite a wide berth.",
@@ -292,11 +303,13 @@ const pictureNotes = {
   ],
   "190_2": [
     "The great staircase at the end of the hall comes down in instalments. A bright line of handrail starts directly beneath the window, stops halfway down and starts again a little to one side.",
-    "At the bottom the stairs spread almost the whole width of the hall. It takes a moment to spot the little flight on the left where a visitor can slip up close to the wall."
+    "At the bottom the stairs spread almost the whole width of the hall. It takes a moment to spot the little flight on the left where a visitor can slip up close to the wall.",
+    "A visitor to Richard II’s hall could have saved himself the trouble of looking for either staircase. About 1850 Charles Barry moved the whole end of the hall back several yards. Those steps belong to the entrance he was making to his new St Stephen’s Hall."
   ],
   "191_1": [
     "There is a hole in the band above the middle of the forehead. A pair of smaller holes, one above the other, lies on either side of it. The dark points are among the first things to catch the eye.",
-    "After the holes it comes as a surprise to reach the eyes themselves. The eyelids are quite precisely drawn, yet neither eye has a dark point to fix a gaze on us."
+    "After the holes it comes as a surprise to reach the eyes themselves. The eyelids are quite precisely drawn, yet neither eye has a dark point to fix a gaze on us.",
+    "A pillow would help. Marie used to lie with her head on a cushion carved in stone and a metal crown round her forehead. Lay her back again and the row of holes runs round the spot where the crown once sat. Those very level eyes have the whole height of the church to look into."
   ],
   "191_2": [
     "The fingers on the lid are so close together that they look like a single smooth slope until the light catches the narrow grooves between them. The other hand has all but disappeared under the jar.",
@@ -316,11 +329,12 @@ const pictureNotes = {
   ],
   "193_1": [
     "A deep hollow opens between the cushion and the hair on either side of Eleanor’s face. The nearest lock makes three turns on the way down to the shoulder. At each bend a bright streak gives way to almost complete darkness.",
-    "The camera has caught the same glint along the bridge of the nose. Seen from down by the queen’s feet, the shadow under the tip of the nose looks almost as deep as the hollows by the cushion."
+    "The camera has caught the same glint along the bridge of the nose. From down here by the queen’s feet one misses a lovely piece of work. On the original in Westminster Abbey the pillows carry a pattern of little diamonds, each with a castle or a lion in it. Eleanor has laid her head on the arms of Castile and León."
   ],
   "194_1": [
     "Under a blue roof on the right, five small faces appear in a row. One has the gable to itself. The other four have an arch apiece along the front.",
-    "Below them a tall column comes down almost on top of the first letter of the text. A whole person has got into that letter. For a book this small the house has an extraordinary number of storeys."
+    "Below them a tall column comes down almost on top of the first letter of the text. A whole person has got into that letter. For a book this small the house has an extraordinary number of storeys.",
+    "In her will Jeanne d’Évreux picked this little book out for Charles V. How would anyone sorting through the royal possessions know which one to give him? Jeanne specified the one Pucelle had illuminated. A queen making quite sure the right book went to the right person has done the painter an immense service."
   ],
   "195_1": [
     "A sword tilts up towards the edge of the lid. Three faces have crowded in behind the blade. One man has got so far forward that the steel seems to pass directly in front of his eye.",
@@ -332,6 +346,7 @@ const pictureNotes = {
   ],
   "195_3": [
     "On the front a lion has sat down with its back to a seated woman. There is a narrow upright between the two. The lion’s mane has been dressed in row upon row of remarkably neat waves.",
+    "By 1800 the box had lost this entire front panel. One of the pleasures of having it back is the change in the fortunes of the man on the far left. Aristotle has the serious business of educating Alexander the Great. In the very next scene the philosopher is down on all fours giving Phyllis a ride. His head comes about level with the lion’s bottom.",
     "A tree spreads over its head. Follow the leaves round to the right. By the time we reach the next compartment there is room under the branches for two people to bend almost double."
   ],
   "196_1": [
@@ -372,7 +387,8 @@ const pictureNotes = {
   ],
   "200_1": [
     "There’s a round gleam on the green hanging above the couple. Its bright rim echoes the mouths of the big earthenware jars at the front of the picture. Here we’re looking at the circle straight on.",
-    "Three small hooks carry the hanging. The two at the ends pull the corners outwards, leaving a narrow strip of wall visible above the cloth."
+    "Three small hooks carry the hanging. The two at the ends pull the corners outwards, leaving a narrow strip of wall visible above the cloth.",
+    "There’s someone else at the wedding. On the extreme left, between the edge of the picture and a pillar, a man has put his head round the corner. The Met offers two candidates, an official at the Spanish court and Juan de Flandes himself. If it is Juan he has allowed himself just enough room to get into his own picture."
   ],
   "200_2": [
     "A heavy book with red covers lies on the bench at the right. It has been pushed up close to the wall. A neat little arch cut in the wood below it lets a patch of darkness into the room.",
@@ -408,6 +424,7 @@ const pictureNotes = {
   ],
   "203_3": [
     "A curtain offers its designer a difficulty which a wall seldom presents. Somebody is quite likely to pull it into folds and leave it that way.",
+    "We have a curious idea of how the well-to-do in medieval Spain furnished their houses. Written accounts are full of silk curtains. When the Met came to describe this one it could count just four surviving examples. Here, for once, we can see what a weaver thought worth putting three metres from the floor.",
     "Imagine bringing the two long edges of this one towards each other. The little squares down either side could vanish in a single pleat. The narrow bands running all the way across the top and bottom stand a much better chance of being recognised from the other side of the room."
   ],
   "204_1": [
@@ -492,7 +509,8 @@ const pictureNotes = {
   ],
   "210_4": [
     "Cleopatra seems to be wearing a bangle. A loop of silver light travels round her wrist just above the knuckles of a tightly closed fist.",
-    "Trace the light through to the other side of the fist and the bangle has a head. It has reached her breast. Across the body the fingers of the other hand still hang apart, as if there were something within reach to take hold of."
+    "Trace the light through to the other side of the fist and the bangle has a head. It has reached her breast. Across the body the fingers of the other hand still hang apart, as if there were something within reach to take hold of.",
+    "There are two Cleopatras at the Met. In comparing them the cataloguer gives one the advantage of a rather better diadem. The other has the better snake. On that one the scales come out beautifully, just what we need to save us from mistaking it for a piece of jewellery."
   ],
   "211_1": [
     "Only the tips of the toes on his good foot seem to be in touch with the ground. A sliver of daylight under the heel gives a surprisingly good idea of how small the boy is in relation to his seat.",
@@ -504,11 +522,13 @@ const pictureNotes = {
   ],
   "211_3": [
     "Just above the emperor’s ear on the left a pointed leaf emerges from a mass of curls. There is another just above it, then a gap where the thread of the wreath gets lost.",
-    "The hair has been allowed to grow through it with considerable freedom. A whole row of locks has escaped on to the forehead, each with a little hollow of shadow at its centre."
+    "The hair has been allowed to grow through it with considerable freedom. A whole row of locks has escaped on to the forehead, each with a little hollow of shadow at its centre.",
+    "Try finding a white as bright as the little slips on either side of the brown in the eyes. The sculptor went to the expense of setting silver into the bronze just here. A glint on the forehead will go when the light changes. The distinction between the brown and the white has been built into the head."
   ],
   "212_1": [
     "A corner of white cloth has found its way into the earthenware bowl. The end of a string of sausages comes down almost as far on the right. A thin dark line comes out of the bowl between the two.",
-    "It looks like the handle of a spoon. It runs straight back up into the tangle of links. You could spend quite a while working out how to get a spoonful out of this dish without disturbing the butcher’s arrangements."
+    "It looks like the handle of a spoon. It runs straight back up into the tangle of links. You could spend quite a while working out how to get a spoonful out of this dish without disturbing the butcher’s arrangements.",
+    "What would single this stall out from the other versions Aertsen’s customers could buy? The conservators in Raleigh make a case for theirs having come first. In infrared they could see the drawing underneath and, more tellingly, the places where Aertsen had changed his mind. A copyist would have been spared quite a lot of the trouble of laying out the stock."
   ],
   "212_2": [
     "The writer has had to squeeze the last few letters of the second line up against the edge of the frame. Much the same difficulty arises on the line below.",
@@ -680,11 +700,13 @@ const pictureNotes = {
   ],
   "224_3": [
     "A row of small openings punctuates the garden wall. Starting just below the branches and working to the right we get a pair of slits, a diamond and another pair of slits. Each has a fine bright edge on one side.",
-    "The same shapes turn up high on the pink tower. The little circle there catches a shaft of light that comes all the way from the top of the picture."
+    "The same shapes turn up high on the pink tower. The little circle there catches a shaft of light that comes all the way from the top of the picture.",
+    "To find a very close neighbour of this little building we should have to go underground. Beneath Siena Cathedral a fresco has come to light with so much of the same arrangement that Princeton suggests the painter of the panel may have taken it for his model. One would love to know how many of the windows went with it."
   ],
   "225_1": [
     "The men in the top left corner have a patch of rather spiky plants to negotiate. Their feet are at much the same height as those of the people in the next scene. In spite of the painted border it looks an easy step from one patch of ground to the other.",
-    "Below, the mountain on the left and the great mass of rock on the right rise almost to the ceiling of each scene. Between them the angels are packed in rows right up to the border."
+    "Below, the mountain on the left and the great mass of rock on the right rise almost to the ceiling of each scene. Between them the angels are packed in rows right up to the border.",
+    "This photograph stops just when the wall is about to change its material. In the last stage of the restoration, in 2017 and 2018, a coat of later paint came off the lower part of the chapel. Underneath was a very grand facing of marble. Bassa’s workshop had supplied it with a brush."
   ],
   "225_2": [
     "Two angels play pipes at the very top, each with both hands raised to the mouth. To get a better idea of the size of the company making music we need to look below Mary’s knees.",
@@ -708,7 +730,8 @@ const pictureNotes = {
   ],
   "227_1": [
     "The darkest corner of the picture has a small drama of its own. At the very bottom a devil lies flat on his back with one knee up and the other leg stretched out along the jaw. Both chains lead straight to him.",
-    "Only a sliver of ground separates his face from the advancing foot of Christ. A little higher there’s a glimpse of another bare leg. Adam has made it as far as the devil’s nose."
+    "Only a sliver of ground separates his face from the advancing foot of Christ. A little higher there’s a glimpse of another bare leg. Adam has made it as far as the devil’s nose.",
+    "There were even supposed to be eyewitnesses who got out of here alive to give an account of the proceedings. The museum in Zaragoza relates the picture to an apocryphal story told by two sons of Simeon. Both had risen from their graves. It would be an enterprising reader who tried to pick out the two reporters in that crush."
   ],
   "227_2": [
     "There are several ways of dressing in brown here. Thin pale lines run up the old man’s sleeve and down the folds over his knee. On the next figure each line winds back and forth in a series of tight curls.",
@@ -760,7 +783,8 @@ const pictureNotes = {
   ],
   "230_2": [
     "Light falls steeply on the seven figures high up on the wall. Each casts a dark shadow below its little shelf. The shadows are so regular that it takes a moment to see how differently the men are standing.",
-    "Lower down a broad step runs under the seated emperor and the two figures closest to him. The men at either end stand on the level below."
+    "Lower down a broad step runs under the seated emperor and the two figures closest to him. The men at either end stand on the level below.",
+    "In Pisa in 2004 the emperor’s court went on show a second time, on a screen. The research team had made three-dimensional records of thirteen statues from the tomb and used them to show visitors different suggestions for putting it back together. A particularly useful experiment would be to move one man at the end up a step. Who has lost the best view of Henry?"
   ],
   "230_3": [
     "A carefully made bed can present a sculptor with an awkward stretch of straight line. Here the cloth along the front has been caught up at intervals. In one of the gaps below we can just make out a shield.",
@@ -772,7 +796,8 @@ const pictureNotes = {
   ],
   "231_1": [
     "The shrine seems well supplied with little roofs. There are five roundels along the lid, each large enough to give shelter to one of the figures below. Downstairs, however, there are only three rooms.",
-    "Only in the middle does a figure above sit squarely over the centre of a scene below. Trace the two upright partitions between the stories into the lid. Both cut through the little circles."
+    "Only in the middle does a figure above sit squarely over the centre of a scene below. Trace the two upright partitions between the stories into the lid. Both cut through the little circles.",
+    "Anyone coming in by the main door of the cathedral has had a chance to get to know Cerbone already. There are scenes from his life carved on the lintel. Think what a relief it must have been to a sculptor with a succession of little stories to tell to have the whole width of a doorway and no lid."
   ],
   "231_2": [
     "The light has picked out the end of the journey particularly well. The riders come up to a tall opening and, in the bright space beyond it, two men in long robes meet face to face.",
@@ -784,7 +809,7 @@ const pictureNotes = {
   ],
   "232_1": [
     "Coming up to the cathedral, you might expect to go straight in through the middle door. Several smaller versions of that doorway get there ahead of you. Each arch sits a little further back than the one outside it, until the actual entrance begins to look quite modest.",
-    "Immediately above the point of the arch is the great wheel of the window. Here the pleasure in fitting one curve inside another can go on all the way round."
+    "Immediately above the point of the arch is the great wheel of the window. Here the pleasure in fitting one curve inside another can go on all the way round. Up against the square enclosing the wheel are fifty-two heads of saints. The cathedral guide points out that there is one for every week of the year. A single head at the very centre of the wheel belongs to Christ."
   ],
   "232_2": [
     "Eve’s fingers come to rest on a thin shelf of stone. Below her hand the cliff breaks up into a succession of sharp edges. It would take some care to put a bare foot down there.",
@@ -812,11 +837,13 @@ const pictureNotes = {
   ],
   "233_4": [
     "The roll at the front of the loom rests on two trestles. There are three little holes in a row at one end and another set at the other. Look closely and you can even see the fine parallel grooves running round the roll itself.",
-    "The wall behind has a rough, pebbly surface. Under the trestles, in the tapering space left at the bottom of the hexagon, the sculptor has found room for several courses of brick."
+    "The wall behind has a rough, pebbly surface. Under the trestles, in the tapering space left at the bottom of the hexagon, the sculptor has found room for several courses of brick.",
+    "For a remarkably exalted view of the work going on in this little room we can turn to the Florentine friar Remigio de’ Girolami. Of all human occupations weaving seemed to him the closest to Christ’s own. Christ had a dress to weave for his bride, the Church. The woman in the middle has just raised her shuttle."
   ],
   "234_1": [
     "The view down the church looks almost symmetrical until you get to the narrow window behind the altar. It’s well to the left of the Virgin and Child. The two figures have a dark strip of wall to themselves.",
-    "The standing figure on the right has a small round window just overhead. It takes rather longer to find the corresponding statue across the room, deep in the shadow of the left arch."
+    "The standing figure on the right has a small round window just overhead. It takes rather longer to find the corresponding statue across the room, deep in the shadow of the left arch.",
+    "There is another mother and child directly behind us. On the inside of the entrance wall is a copy of Andrea Pisano’s Madonna nursing her child. The original has gone to the museum of San Matteo. Somebody standing at the altar looking back down the church has a Madonna to look at too."
   ],
   "234_2": [
     "There’s a small family resemblance between the two necklines. Beneath the child’s chin the edge of his garment sags into a series of little curves. A much broader curve runs from shoulder to shoulder on his mother.",
@@ -840,7 +867,8 @@ const pictureNotes = {
   ],
   "236_2": [
     "An enormous amount of the king’s authority seems to reside in a few inches of beard. The locks sweep away from his lips in different directions, catch the light along their edges and come to a series of sharp points above the white collar.",
-    "Below the belt the central opening of his tunic takes up the same pattern in reverse. A narrow slit spreads out into a dark triangle between his knees."
+    "Below the belt the central opening of his tunic takes up the same pattern in reverse. A narrow slit spreads out into a dark triangle between his knees.",
+    "It took two bishops of Girona, more than five centuries apart, to get this king into the museum. One extended the cult of Charlemagne to his diocese in 1345. Long after the veneration of the emperor as a saint had been forbidden, another bishop found the statue still in the chapel of the Four Martyrs. In 1883 he ordered its removal."
   ],
   "236_3": [
     "A long strip of writing hangs from one man’s hands almost to his knees. Beside him a bearded figure has a similar strip running diagonally across his body. The end curls away from his robe just above the knee.",
@@ -848,15 +876,18 @@ const pictureNotes = {
   ],
   "237_1": [
     "Under the feet of the main company a row of decorated triangles hangs upside down. The points make a splendid fringe to the scene above and a rather prickly ceiling for the one below.",
-    "At either end of the fragment there is someone downstairs. Each of these small figures has a pointed arch to itself. Their size gives some idea of the length of the procession that could have passed between them."
+    "At either end of the fragment there is someone downstairs. Each of these small figures has a pointed arch to itself. Their size gives some idea of the length of the procession that could have passed between them.",
+    "There is still a lovely deep blue behind the upper row. For two children’s tombs at Poblet in 1380 the abbot had something blue to hand over to Jordi de Déu. A supply of coloured glass and gold leaf belonging to his former master had been left at the monastery. We can follow the materials as far as the workshop door."
   ],
   "237_2": [
     "Five heads lie towards the left and five pairs of feet towards the right. The bodies line up in two rows until we get to the last compartment, where the lower space is filled with a pattern of interlocking curves.",
-    "The two neighbours at the left are the only pair who seem to agree about how to lie down. In the middle the lower figure has settled at such an angle that the feet almost reach the strip of carving below."
+    "The two neighbours at the left are the only pair who seem to agree about how to lie down. In the middle the lower figure has settled at such an angle that the feet almost reach the strip of carving below.",
+    "At first the king and his wives were to lie at floor level. Seven metres looked like a generous allowance until somebody tried to get past. In 1360 it was decided to put the tombs up on an arch. When the first design reached Pere the Ceremonious he thought it too high and stopped the work until he could go and see for himself."
   ],
   "238_1": [
     "Two figures have succeeded in getting a good deal nearer to the street than the horse. They lean out on either side of the relief, their weight apparently well forward of the wall.",
-    "Up on the skyline a row of big leaves stands out. The two at the ends have grown so tall that from below they have quite the air of a pair of trees."
+    "Up on the skyline a row of big leaves stands out. The two at the ends have grown so tall that from below they have quite the air of a pair of trees.",
+    "There really was a garden here. The new front of the Palau de la Generalitat took the place of its old enclosure, and the garden soon became a courtyard. Across the stonework below the horse twenty-seven little human heads now have the job of carrying the arches. Only a few of them have made it into this photograph."
   ],
   "238_2": [
     "The horse is going one way and almost everything loose about the rider is going the other. A long piece of cloth streams out behind the rider, its tip blown up against the curve of the frame.",
@@ -872,7 +903,8 @@ const pictureNotes = {
   ],
   "239_2": [
     "There are two ways of making a procession across the front of this altarpiece. You can go from one crowded scene to the next, pausing each time to see where the action has moved to.",
-    "Or give the stories a miss for a moment and visit only the narrow strips of stone between them. Quite a company of solitary figures has been waiting there, each with a tiny roof overhead."
+    "Or give the stories a miss for a moment and visit only the narrow strips of stone between them. Quite a company of solitary figures has been waiting there, each with a tiny roof overhead.",
+    "Getting all this stone to Vic was the customer’s problem. The nine hundred florins agreed with Oller included buying the alabaster at Segueró. The canon who placed the order had to pay for the transport separately. Oller for his part had to move his family and his workshop to Vic. He stayed for more than ten years."
   ],
   "239_3": [
     "Somebody has raised an open book high in the air on the right. Its upper edges fit under the point of an arch. The seated man tips his head so far back that his beard almost meets the edge of a page.",
@@ -1061,11 +1093,12 @@ const pictureNotes = {
   ],
   "253_3": [
     "At the back of the stable the wall changes halfway down. The boards are set upright. Below them are rows of brown wickerwork, each rod woven so tightly round the stakes that you could count the uprights in the shadows.",
-    "There’s a good view through the gap above the boards. The furthest tower on the hill is such a pale blue that you could easily mistake it for a patch of sky."
+    "There’s a good view through the gap above the boards. The furthest tower on the hill is such a pale blue that you could easily mistake it for a patch of sky. The king could already be saying his midday prayers while he looked at that tower. Across the bottom of the golden frame run the opening words of Sext, the appeal to God to come to the reader’s aid."
   ],
   "254_1": [
     "Two angels at the bottom of the central panel have turned their faces out towards the people on the wings. The one on the right points back up to the Virgin. Between them the pair hold up a band of writing.",
-    "Its lowest point comes just below the golden crescent at Mary’s feet. The two curves fit together so well that the words seem to have been given a share in supporting her. This photograph shows the triptych before treatment."
+    "Its lowest point comes just below the golden crescent at Mary’s feet. The two curves fit together so well that the words seem to have been given a share in supporting her. This photograph shows the triptych before treatment.",
+    "The most alarming part of getting a picture like this ready for a journey may be the precautions taken to protect it. Before the three panels left Moulins the conservators stuck paper to the painted surface. Anything inclined to come loose on the road would have something to hold on to."
   ],
   "254_2": [
     "The slender reed in Christ’s hand leans towards the right corner. Against the light skin of his arm it looks dark. Higher up, where it crosses the black background, we have to follow a thread of light along its edge.",
@@ -1077,7 +1110,8 @@ const pictureNotes = {
   ],
   "254_4": [
     "Above the pillow, deep in the curtained bed, hangs a tiny picture of a face. A little to the left of it the white dove glows against the wall. The two are almost exactly level.",
-    "Now come forward to the desk. A strip of red hangs over the edge of the open book and there’s a glimpse of tiled floor through an arch in the woodwork. Even Mary’s furniture has a little doorway."
+    "Now come forward to the desk. A strip of red hangs over the edge of the open book and there’s a glimpse of tiled floor through an arch in the woodwork. Even Mary’s furniture has a little doorway.",
+    "There used to be part of a man standing at the left edge of this picture. Most of him went with the missing centre of the altarpiece. Somebody then scraped away what was left and painted over the gap. X-rays and infrared images show where he stood. A few crumbs of ultramarine suggest he wore a long blue robe."
   ],
   "255_1": [
     "A scattering of acorns lies between the toe of a shoe and the snout of a pig. A second snout is almost there. The bristles change direction as they go over the ridge of each back, picked out one by one in tiny strokes of the brush.",
@@ -1118,7 +1152,8 @@ const pictureNotes = {
   ],
   "258_1": [
     "At the throat there’s a knot so small it would take some patience to undo it. A loop of white thread stands up against the skin. The shirt opens a little below it, then the two edges of the black garment come together.",
-    "The opening is almost directly under the man’s chin. Give the slant of his beret a moment and then go back to that knot. It’s surprising how upright he’s holding his head."
+    "The opening is almost directly under the man’s chin. Give the slant of his beret a moment and then go back to that knot. It’s surprising how upright he’s holding his head.",
+    "There may be more than one frame round this portrait. The museum in Lyon points out a habit of Corneille’s. A slight darkening of the coloured ground near the edges can suggest a shadow cast by a projecting frame. The space left above the beret suddenly looks rather snug."
   ],
   "258_2": [
     "A lock of hair sticks out on each side of Aymeric’s head. On the left it comes up in a point to meet the peak of his cap. Across the picture a little patch of green separates the two, just above a half-hidden ear.",
@@ -1177,12 +1212,13 @@ const pictureNotes = {
     "Compare the dog’s coat with the stuff of the skirt just beyond it. Both catch the light in little curls. Only on the skirt can you find the same curl twice, several inches apart, as the pattern comes round again over a fold."
   ],
   "261_4": [
-    "One of the smallest shadows on the figure falls across Christ’s shoulder, where a lock of hair has come loose and the end rests against the skin.",
+    "One of the smallest shadows on the figure falls across Christ’s shoulder, where a lock of hair has come loose and the end rests against the skin. That hair has done service for two people. After the figure went to a Paris church in 1802 the unfinished Christ was turned into John the Baptist. The city eventually agreed to part with him in exchange for a statue of Saint Geneviève.",
     "Pilon left the figure unfinished. At the very bottom a fold of cloth trails down the rough block and touches the ground. The deep hollow inside the fold almost disappears in the shadow beside Christ’s foot."
   ],
   "262_1": [
     "The opening in the helmet makes an unusually severe frame for a portrait. The nose stands well clear. There’s just enough room above the eyes to see the rise of the brow. The chin has disappeared altogether.",
-    "A line of tiny marks runs over the top of the helmet. At the back of the head, where a helmet might be expected to dig into the pillow, the cushion has obligingly given way."
+    "A line of tiny marks runs over the top of the helmet. At the back of the head, where a helmet might be expected to dig into the pillow, the cushion has obligingly given way.",
+    "One detail of the dress is well out of our picture. A visitor intent on reading the motto of an English order of chivalry has to walk along the recumbent Frenchman until he comes to the left knee. Just below it is the inscription of the Order of the Garter."
   ],
   "262_2": [
     "Two of the bronze figures stand out almost black against the wall. From this distance they give a useful measure of the climb ahead.",
@@ -1210,7 +1246,8 @@ const pictureNotes = {
   ],
   "264_1": [
     "The shadow of a chimney makes a splendid diagonal across the roof. Below it the tall front of the portico ends in a straight line, leaving the windows in the roof to go their separate ways.",
-    "The two little doors at pavement level have a pair of windows almost directly above them. Higher still, the windows go on in pairs right up to the two small gables outlined against the slate."
+    "The two little doors at pavement level have a pair of windows almost directly above them. Higher still, the windows go on in pairs right up to the two small gables outlined against the slate.",
+    "A visitor entering this court once passed under a portrait of the owner. The constable sat on horseback in the middle of a gateway three storeys high. In 1787 the Condé family had the entire wing pulled down. They wanted a better view of the plain."
   ],
   "264_2": [
     "There’s a fan of white lines at the top of the great central window. A smaller fan opens up on either side. Draw a line from the handle of one small fan to the other. It runs right through the tall rectangular panes in the middle.",
@@ -1218,7 +1255,8 @@ const pictureNotes = {
   ],
   "264_3": [
     "From here the column seems to have grown out of the middle of the Bourse de Commerce. One long groove in the shaft carries on across the balustrade, over the dome and well into the sky.",
-    "At the top a square slab sits on a ring of deeply carved leaves. Seen from this angle the projecting corner neatly bisects the little cage of metal hoops up on the platform."
+    "At the top a square slab sits on a ring of deeply carved leaves. Seen from this angle the projecting corner neatly bisects the little cage of metal hoops up on the platform.",
+    "The story that Catherine de’ Medici’s astrologer observed the heavens from up there has proved hard to verify. We are on firmer ground about a service the column once offered to people in the street. In 1764 it acquired a sundial designed by Alexandre-Guy Pingré. A Parisian who wanted the time had only to look up."
   ],
   "265_1": [
     "Two books in this painting are in some danger of sliding to the floor. John has tilted his towards us and got his fingers under the lower edge. Mary holds hers by the top.",
@@ -1262,7 +1300,8 @@ const pictureNotes = {
   ],
   "267_3": [
     "A gust of wind seems to have caught the pink cloak at the top left. The cloth has blown up into a magnificent arch over the man’s head. Inside it we get a clear view of his face in profile.",
-    "Across the picture a woman in blue has turned to face him. Between their two open mouths Rosso has fitted in quite another struggle, small enough to be missed in the tumult below."
+    "Across the picture a woman in blue has turned to face him. Between their two open mouths Rosso has fitted in quite another struggle, small enough to be missed in the tumult below.",
+    "The Uffizi reads the two men at the left, one bent over his opponents and one running towards the woman in blue, as successive appearances by Moses. She is Zipporah, his future wife. She has had very little time to discover whose side he is on."
   ],
   "267_4": [
     "A little white bird stands among the elephant’s feet. The curve of its neck goes one way and the curl of the trunk the other. Further down the wall a pair of great white scrolls curl away from one another.",
@@ -1270,7 +1309,8 @@ const pictureNotes = {
   ],
   "268_1": [
     "A broad band of almost pure black goes round the black sleeve. It has a wonderfully clear edge on the lit side of the arm. Round the outside of the elbow we soon lose the distinction between one black and the next.",
-    "At the wrist Bronzino has almost done away with the white cuff. He has saved the finery for the collar, where you can pick out the tiny teeth of its edge against the black."
+    "At the wrist Bronzino has almost done away with the white cuff. He has saved the finery for the collar, where you can pick out the tiny teeth of its edge against the black.",
+    "Behind the curtain even the sculpture has a decidedly pinkish cast. Vasari says that Pierino da Vinci made a clay model of his Bacchus and satyr before he carved it. If this is indeed Pierino’s work we may be enjoying a glimpse of the sculpture at a stage when you could still make alterations with a thumb."
   ],
   "268_2": [
     "It would be quite possible to count the pearls. The thread takes a gentle dip at the front of Bia’s neck, just above several rows of very fine stitching. The much heavier gold chain comes down to a point well below them.",
@@ -1286,7 +1326,7 @@ const pictureNotes = {
   ],
   "269_2": [
     "The blue cloth that comes over Mary’s head drops almost vertically towards the straw. Halfway down, her fingers cross its edge. A little further and the narrow band of gold inside the fold comes within reach of the baby.",
-    "The breadth of the mantle behind her gives very little idea of its weight. That one hanging length tells us how far she has leant forward."
+    "The breadth of the mantle behind her gives very little idea of its weight. That one hanging length tells us how far she has leant forward. How far could she straighten up? Correggio has put the baby down on a piece of her own robe. Even if the little outstretched hand fails to catch hold of the cloth, he has secured a considerable length of it under him."
   ],
   "269_3": [
     "A donkey has got its nose remarkably close to the Virgin’s hair. Behind the two heads a bearded man has extended an arm into the shadows. For a moment it looks as though he could lead the animal right into the light.",
@@ -1338,11 +1378,13 @@ const pictureNotes = {
   ],
   "272_3": [
     "The stalls on the left, already in full sunlight, have their parasols up. There are parasols open in the shade too. Further along, a pedestrian is almost exactly on the dividing line.",
-    "The shadow cuts a path down the paving as straight as either of the cornices overhead. It brings the height of one wing down to ground level, where you could measure its reach in paces."
+    "The shadow cuts a path down the paving as straight as either of the cornices overhead. It brings the height of one wing down to ground level, where you could measure its reach in paces.",
+    "Counting the windows is a poor way of finding out how many rooms there are upstairs. Vasari built long, continuous vaults over which the dividing walls could go wherever the occupants needed them. Two offices quite unlike one another in size could present the street with an admirably uniform face."
   ],
   "273_1": [
     "There are two knives close together on the left of the table. A fist closes round the handle of one. Its blade points up towards the elbow of a man asleep. The other lies quite flat beside a folded napkin.",
-    "Try carrying the line of that second blade across the cloth. It leads straight to the loaf and on towards the very same elbow. Bassano has done very little to keep the cutlery out of the conversation."
+    "Try carrying the line of that second blade across the cloth. It leads straight to the loaf and on towards the very same elbow. Bassano has done very little to keep the cutlery out of the conversation.",
+    "The sleeper, at any rate, has had some practice. The Borghese catalogue traces him to a Last Supper that Dürer printed in 1523. There John had made a pillow of his folded arms. Here he props his cheek on one hand. He has brought a piece of the household equipment with him. The basin at our feet comes from the same German print."
   ],
   "273_2": [
     "On the near side of the table one guest has drawn back a foot, heel well up. The other has stretched both legs out into the room. Between them the ends of the carpet hang down over the front of the table.",
@@ -1350,10 +1392,12 @@ const pictureNotes = {
   ],
   "273_3": [
     "The striped cloth hangs straight down past a bare knee, one end almost touching the ground. A short distance to the right the white cloth round the injured man’s hips has twisted into a thick rope.",
+    "The stripes on the Samaritan’s scarf have gone from green to brown. A change of colour further up has all but deprived him of his transport. The greens in the foliage have darkened so much that it takes some finding the mule against the trees.",
     "Those two bits of cloth make it possible to sort out whose legs are whose. Try doing it with the knees alone. The Samaritan has had to get so close that his leg is practically a seat for the other man."
   ],
   "273_4": [
     "A handful of silver coins lies spread out on a dark patterned cloth at the right. The man behind them has got a firm grip on the corner of his table. Below him a dog is making off over a dish on the floor.",
+    "The bearded man clinging to his takings has often been taken for Titian. If the likeness is intentional, the joke depends on the extraordinary tenacity of those fingers. All the livestock in the Temple can go. He means to hang on to the table.",
     "A few small dabs of light give us the money, the white coat of the dog and a glint of metal in the dish. The legs of the table between them have all but disappeared."
   ],
   "274_1": [
@@ -1366,7 +1410,8 @@ const pictureNotes = {
   ],
   "274_3": [
     "The nymph lets her fingers trail over a patch of rippling water. At her elbow the waves have curled up into a series of tight spirals. Along the length of her legs they flatten out into long, shallow ridges.",
-    "At the other end of the relief the bronze is almost smooth. A single stroke of light runs along the nymph’s thigh and another, much shorter, picks out her shin."
+    "At the other end of the relief the bronze is almost smooth. A single stroke of light runs along the nymph’s thigh and another, much shorter, picks out her shin.",
+    "For a time a visitor to the Louvre could see the nymph in two places. In 1849 the bronze moved out of the Salle des Caryatides into the sculpture galleries. A cast by Barye took her place. A turn of the head on the way through the old room would still have caught that long leg."
   ],
   "274_4": [
     "The beads just inside the rim grow progressively harder to see as we come round to the light at the left. Every so often a larger dot appears a little way in, marking a break in the inscription.",
@@ -1377,7 +1422,7 @@ const pictureNotes = {
     "Her own arm is much easier to follow. It makes a sharp angle out to the left and comes back to press so hard on her captor’s shoulder that the fingers spread."
   ],
   "275_2": [
-    "Two small jets of water leave the mouths of the creatures in the children’s arms at the bottom of this photograph. The fine pale threads stand out best where they cross the dark bronze.",
+    "Two small jets of water leave the mouths of the creatures in the children’s arms at the bottom of this photograph. The fine pale threads stand out best where they cross the dark bronze. There are thirty-eight outlets for spring water in the bronze figures. A Bolognese coming here to draw water had a practical interest in finding out which of the sculptor’s creatures gave the most convenient jet.",
     "The two children turn their heads away from one another. Yet each seems to have the same idea about what to do with the fish. Tuck it under an arm and aim it out into the square."
   ],
   "275_3": [
@@ -1386,7 +1431,8 @@ const pictureNotes = {
   ],
   "275_4": [
     "A slip of daylight separates the tail from the hindquarters. It widens towards the bend of the leg, narrows abruptly, then disappears where the bronze strands of hair meet the hock.",
-    "The mane has been dressed quite differently. A row of neat divisions follows the arch of the neck from the ears almost to the back. At the very end of the row a little tuft curls up."
+    "The mane has been dressed quite differently. A row of neat divisions follows the arch of the neck from the ears almost to the back. At the very end of the row a little tuft curls up.",
+    "A horse with just such a mane had its portrait painted in the company of Giambologna’s patron Bernardo Vecchietti. The Met points out that the painted horse too has an oval base and carries no saddle. Between identifying a model and proving that two collectors owned the very same horse there is a formidable gap in the paperwork."
   ],
   "276_1": [
     "There is a pair of statues together at the corner by the brick tower. Then for quite a distance each figure along the roof stands alone, with the green curve of the roof behind it.",
@@ -1398,7 +1444,7 @@ const pictureNotes = {
   ],
   "276_3": [
     "The shadow of a statue stands on the wall of the house, just below a square upper window. Its feet run into the sloping shadow of the porch. For once we can see the outline of the pediment on the very surface it usually conceals.",
-    "Round the corner, the second porch is already in shade. Over there the columns stand out as a row of pale uprights against the dark recess behind them."
+    "Round the corner, the second porch is already in shade. Over there the columns stand out as a row of pale uprights against the dark recess behind them. Put a compass on the plan and it is the corners of the house that point north, south, east and west. To give the front door a definite bearing we should first have to settle which of the four doors we meant."
   ],
   "276_4": [
     "The upper drawing has a join straight down the middle. At the top it runs through the little structure on the roof. At the bottom, halfway across the house, square windows give way to arches.",
@@ -1406,7 +1452,8 @@ const pictureNotes = {
   ],
   "276_5": [
     "A white sofa on the left and a table and chair on the right have taken up temporary residence in front of the city. They look a perfectly sensible size beside the first pair of columns.",
-    "Between them a rectangle of white at the foot of the middle street looks oddly like a doorstep. Cover it and the dark paving of the street begins to run out on to the floor of the stage."
+    "Between them a rectangle of white at the foot of the middle street looks oddly like a doorstep. Cover it and the dark paving of the street begins to run out on to the floor of the stage.",
+    "For Palladio that middle street would have been the only one to recede in depth. The Palladio Museum reports that his plans allowed for painted scenery in the side openings. It took a change of architect and the opening production in 1585 to give the people sitting at the sides quite so much of Thebes to see."
   ],
   "277_1": [
     "The horizon goes straight through the smoke. For a little way you can still follow the pale blue of the sky into the black cloud rising on the right. It takes an effort to see where the bad weather ends and the fires of hell begin.",
@@ -1478,7 +1525,8 @@ const pictureNotes = {
   ],
   "281_1": [
     "Gabriel appears to have touched down on the tips of a few bare toes. The shadow of the foot falls across the join between two of the tiles.",
-    "One could use those tiles to measure the little strip of floor still available to the angel. Mary’s blue skirt has come all the way across from her reading desk. Another step and he’ll be standing on it."
+    "One could use those tiles to measure the little strip of floor still available to the angel. Mary’s blue skirt has come all the way across from her reading desk. Another step and he’ll be standing on it.",
+    "Somebody has hung a print between the altar and the bed. There are now two pictures facing us at the back of the room, one elaborate enough to merit its own little roof and the other a woodcut that would tuck under an arm. In both, the Met identifies Old Testament prophets. They have had rather longer to prepare for this visit than Mary has."
   ],
   "281_2": [
     "The child has one hand firmly closed. With the other he has got hold of a little orange. His fingers, curled round the bottom of the fruit, don’t reach halfway up the sides.",
@@ -1486,7 +1534,8 @@ const pictureNotes = {
   ],
   "282_3": [
     "The two little girls have been given an orange apiece. One fruit sits on the green cloth, the other has been gathered up into a small fist. The cherries are still available.",
-    "John’s forefinger has come down very precisely on an empty patch of green. On the right there is a small difficulty with the count of hands. Two little white cuffs, side by side, seem to come out of the same black sleeve."
+    "John’s forefinger has come down very precisely on an empty patch of green. On the right there is a small difficulty with the count of hands. Two little white cuffs, side by side, seem to come out of the same black sleeve.",
+    "The little girl on the right is Christina. Twelve years later she sat for Holbein in Brussels. Henry VIII was considering a fourth marriage and had sent his painter to see what the sixteen-year-old looked like. Holbein had to find something for those hands to do too. He gave her a pair of gloves."
   ],
   "282_4": [
     "It is raining inside the building. Against the pale sky the gold is hard to see, but where the shower crosses the dark cornice it separates into hundreds of tiny drops. They come to rest in the folds of Danaë’s blue gown.",
@@ -1534,6 +1583,7 @@ const pictureNotes = {
   ],
   "289_1": [
     "A white line runs straight across the red hanging, disappears behind the queen’s head and comes out again on the other side. There are more creases where the cloth has been folded the other way. Somebody has had the good sense to put Mary between two of them.",
+    "The Society of Antiquaries traces that handsome pattern to a saddlebag. A cloth of estate travelled with its owner. Unpack the velvet, put up the canopy and an otherwise unremarkable room was fit for a royal audience. One could even make a virtue of the creases. See how beautifully they show off the pile.",
     "Even so, Eworth has had to draw back quite a way to get the sleeves in. They take up nearly the whole width of the panel."
   ],
   "289_2": [
@@ -1542,7 +1592,8 @@ const pictureNotes = {
   ],
   "289_3": [
     "Lady Dacre and her son have turned very slightly towards one another. Neither has turned quite far enough to catch the other’s eye. Look at the two high foreheads and the long straight noses.",
-    "The difference comes at the mouths. Gregory’s upper lip has a fine shadow on it. His mother’s lips are so tightly pressed together that a single dark stroke would almost have done for the pair of them."
+    "The difference comes at the mouths. Gregory’s upper lip has a fine shadow on it. His mother’s lips are so tightly pressed together that a single dark stroke would almost have done for the pair of them.",
+    "The man who painted that fine line had also trained as a jeweller. It is worth following the chain round Lady Dacre’s neck to see what he could do with a speck of lead-tin yellow. A link turns ever so slightly and catches the light."
   ],
   "290_1": [
     "The brim of the cap comes down over one ear at such an angle that the whole head seems slightly askew. The letters on either side of it give us a useful level against which to measure the tilt.",
@@ -1566,19 +1617,22 @@ const pictureNotes = {
   ],
   "292_3": [
     "A map of a city is a good place to go looking for people who thought they were alone. Here, beside the hedge, a tiny figure has squatted down by the side of the road.",
-    "Compare the lively marks that make up her skirts with the little hooks of foliage beside her. A single dark stroke under her feet is enough to separate her from the hedge."
+    "Compare the lively marks that make up her skirts with the little hooks of foliage beside her. A single dark stroke under her feet is enough to separate her from the hedge.",
+    "If you wanted a map made in sixteenth-century Bruges you went to a painter. The men who knew how to draw a street going away from you belonged to the same guild as the saddlers. Here is the very smallest of the jobs their training in perspective fitted them for. How rapidly should those strokes get shorter as the hedge recedes?"
   ],
   "293_1": [
     "Elizabeth’s skirt hangs in a series of great round folds. Each has an ornament at the bottom, and up each runs a row of jewels, spaced so regularly that one might use them to count the folds.",
-    "Towards the waist some of the rows run into difficulties. Where the cloth bunches under the queen’s hand, several jewels seem to have slipped into the cracks."
+    "Towards the waist some of the rows run into difficulties. Where the cloth bunches under the queen’s hand, several jewels seem to have slipped into the cracks. The most serious loss comes a little further to the right. Somebody has cut down the canvas. A few missing inches of storm cloud might easily have escaped detection. The unfortunate poet who supplied the verses beside the queen has lost the ends of his lines."
   ],
   "293_2": [
     "The helmet under Captain Lee’s arm has caught a wonderfully clear streak of light. Directly behind it a curve of reddish brown begins at his shoulder and comes round to meet his elbow.",
-    "A second bright curve, a good deal smaller, marks the end of the sword hilt. From there the weapon goes off at such an angle that it all but cuts the hem of the captain’s shirt in two."
+    "A second bright curve, a good deal smaller, marks the end of the sword hilt. From there the weapon goes off at such an angle that it all but cuts the hem of the captain’s shirt in two.",
+    "For the most alarming suggestion of violence in the picture we have to go across to the hand round the long shaft on our left. The Roman hero named up in the tree, Mucius Scaevola, put his own right hand into a fire to show his captors how little he feared them. Lee has kept a very good grip with his."
   ],
   "293_3": [
     "In the deep shade under the trees it is hard to tell where the branches leave off and the stag’s antlers begin. Against the light on the right, individual leaves show up so clearly that we could almost count them.",
-    "On the woman’s dress the light is better still. Here the branches wind round one another all the way to the hem and have put out an astonishing variety of flowers."
+    "On the woman’s dress the light is better still. Here the branches wind round one another all the way to the hem and have put out an astonishing variety of flowers.",
+    "How much of this could one have enjoyed at St James’s Palace in 1710? The lady was then hanging over a door in the Blue Passage Room. Of the two heads in the picture, the one a visitor had a reasonable chance of inspecting belonged to the stag."
   ],
   "294_1": [
     "The Earl of Essex has a very small piece of writing for company. It floats in splendid isolation at the top right, the shadow along its lower edge so sharp that one feels inclined to try lifting it off.",
@@ -1586,7 +1640,8 @@ const pictureNotes = {
   ],
   "294_2": [
     "The same winding stem that runs across the enormous sleeves appears again on the front of the bodice. Here it has to find a way past a formidable quantity of jewellery before it reaches the point at the waist.",
-    "There is a quiet joke in the proportions of this costume. One sleeve would comfortably accommodate the sitter’s head, cap and all. The little black cap itself seems in imminent danger of sliding off."
+    "There is a quiet joke in the proportions of this costume. One sleeve would comfortably accommodate the sitter’s head, cap and all. The little black cap itself seems in imminent danger of sliding off.",
+    "Down at the other end of that sleeve, on our left, the lady has hold of a little fur. The name sometimes given to such things, a flea fur, preserves the agreeable theory that a flea offered the choice would leave the lady and go and live in it. Quite what was in it for the flea is harder to see."
   ],
   "295_1": [
     "At first sight Philip II seems to have ordered two of everything. The same ruffs, the same bands of gold round the sleeves and two great bells of stiff cloth reaching right down to the floor.",
@@ -1698,6 +1753,74 @@ const pictureNotes = {
 // An optional source for the history told in a short reading. Include the
 // source in the object record when it goes beyond the collection entry.
 const pictureNoteSources = {
+  "210_4": ["The Met · two snakes and two diadems","https://www.metmuseum.org/art/collection/search/203926"],
+  "211_3": ["The Met · silver in the eyes","https://www.metmuseum.org/art/collection/search/204587"],
+  "224_3": ["Princeton University Art Museum · beneath the cathedral","https://artmuseum.princeton.edu/art/collections/objects/18583"],
+  "234_1": ["Comune di Pisa · the view back towards the door","https://www.turismo.pisa.it/luogo/chiesa-di-santa-maria-della-spina-gioiello-di-arte-gotica?context=6596"],
+  "231_1": ["Diocese of Massa Marittima · a second life of Cerbone","https://www.diocesimassamarittima.it/diocesi/cattedrale-di-san-cerbone/"],
+  "232_1": ["Opera del Duomo di Orvieto · a year of faces","https://duomoorvieto.it/duomo-di-orvieto/la-facciata"],
+  "233_4": ["Opera del Duomo · the friar and the weaver","https://catalogo.duomo.firenze.it/operedarte/980"],
+  "230_2": ["CNR · rebuilding the tomb in Pisa","https://www.cnr.it/it/news/4145/ricostruzione-virtuale-del-monumento-funebre-dell-imperatore-arrigo-vii"],
+  "30_20": ["National Gallery · a stream across two pictures","https://www.nationalgallery.org.uk/paintings/titian-diana-and-actaeon"],
+  "31_10": ["National Gallery · Sebastiano’s letter of July 1518","https://www.nationalgallery.org.uk/paintings/sebastiano-del-piombo-incorporating-designs-by-michelangelo-the-raising-of-lazarus"],
+  "31_1": ["National Gallery · the executioner’s hands","https://www.nationalgallery.org.uk/research/publications/exhibition-catalogues/building-the-picture/architectural-time/sebastiano-del-piombo-judgement-of-solomon"],
+  "178_1": ["National Gallery · a possible second appearance in Cambridge","https://www.nationalgallery.org.uk/paintings/palma-vecchio-a-blonde-woman"],
+  "182_2": ["National Gallery · reading the scroll at home","https://www.nationalgallery.org.uk/paintings/paris-bordone-christ-as-the-light-of-the-world"],
+  "268_1": ["National Gallery · Vasari and the clay model","https://www.nationalgallery.org.uk/paintings/bronzino-portrait-of-a-young-man"],
+  "273_3": ["National Gallery · the effect of the darkening greens","https://www.nationalgallery.org.uk/paintings/jacopo-bassano-the-good-samaritan"],
+  "273_4": ["National Gallery · a proposed likeness of Titian","https://www.nationalgallery.org.uk/paintings/jacopo-bassano-and-workshop-the-purification-of-the-temple"],
+  "267_3": ["Uffizi · Moses and Zipporah","https://www.uffizi.it/en/artworks/rosso-fiorentino-moses"],
+  "269_2": ["Uffizi · the cloth under the child","https://www.uffizi.it/en/artworks/correggio-virgin-adoring-child"],
+  "177_2": ["Met · the landscape borrowed from Dürer","https://www.metmuseum.org/art/collection/search/359763"],
+  "180_3": ["Met · a possible transfer of ink","https://www.metmuseum.org/art/collection/search/372182"],
+  "187_2": ["Met · the British Museum duplicate","https://www.metmuseum.org/art/collection/search/372245"],
+  "275_4": ["Met · a horse in Vecchietti’s portrait","https://www.metmuseum.org/art/collection/search/195196"],
+  "29_4": ["Kunsthistorisches Museum · the nocturnal","https://zeitendernatur.khm.at/en/chapter-i-a-new-way-of-looking-at-the-world/"],
+  "272_3": ["Uffizi · the rooms behind the windows","https://www.uffizi.it/en/artworks/ll-palazzo-degli-uffizi"],
+  "273_1": ["Galleria Borghese · John’s borrowed pose","https://www.collezionegalleriaborghese.it/en/opere/last-supper"],
+  "274_3": ["Louvre · the cast in the Salle des Caryatides","https://collections.louvre.fr/en/ark%3A/53355/cl010091932"],
+  "275_2": ["Italia.it · water for Bologna","https://www.italia.it/en/emilia-romagna/bologna/fountain-neptune"],
+  "276_3": ["Palladio Museum · the orientation of La Rotonda","https://mediateca.palladiomuseum.org/palladio/opera.php?id=41"],
+  "276_5": ["Palladio Museum · the original stage design","https://mediateca.palladiomuseum.org/palladio/opera.php?id=39"],
+  "33_5": ["Scuola Grande di San Rocco · the choice of subjects","https://www.scuolagrandesanrocco.org/en/tintoretto/sala-dellalbergo/"],
+  "34_7": ["Fondazione Giorgio Cini · the refectory facsimile","https://www.cini.it/en/eventi/the-miracle-of-cana-originality-through-re-production/"],
+  "289_1": ["Society of Antiquaries · travelling with a Cloth of Estate","https://collections.sal.org.uk/object-ldsal336"],
+  "289_3": ["National Portrait Gallery · Eworth’s training as a jeweller","https://www.npg.org.uk/collections/search/portrait/mw07263/Mary-Neville-Lady-Dacre-Gregory-Fiennes-10th-Baron-Dacre"],
+  "293_1": ["National Portrait Gallery · where the canvas was cut","https://www.npg.org.uk/assets/files/pdf/learning/Tudors_TeachersNotes.pdf#page=12"],
+  "293_2": ["Wellcome Collection · the hand of Mucius Scaevola","https://content.www.wellcomecollection.org/works/empx9884"],
+  "293_3": ["Royal Collection · a place above a door","https://www.rct.uk/collection/406024/portrait-of-an-unknown-woman"],
+  "294_2": ["Ferens Art Gallery · the fur in her hand","https://www.mylearning.org/stories/the-painted-lady--tudor-portraits-at-the-ferens/william-segar---a-noblewoman-1590s"],
+  "190_2": ["UK Parliament · Barry moves the end of the hall","https://www.parliament.uk/about/living-heritage/building/palace/westminsterhall/architecture/restoration/"],
+  "193_1": ["Westminster Abbey · Eleanor’s pillows","https://www.westminster-abbey.org/about/abbey-review/stories/on-the-trail-of-love-the-eleanor-crosses/"],
+  "292_3": ["Musea Brugge · who made the maps","https://www.museabrugge.be/en/en/collection/work/id/0000_gro1283_i"],
+  "138_1": ["The Met · the irregular vaults","https://www.metmuseum.org/art/collection/search/336256"],
+  "253_3": ["Louvre · the prayer on the frame","https://collections.louvre.fr/ark%3A/53355/cl020513306"],
+  "254_1": ["Ministère de la Culture · preparing the triptych for travel","https://www.culture.gouv.fr/regions/drac-auvergne-rhone-alpes/architecture-et-patrimoines/conservation-regionale-des-monuments-historiques/le-triptyque-de-moulins-histoire-de-sa-restauration"],
+  "254_4": ["National Gallery · the figure erased from the Chicago panel","https://www.nationalgallery.org.uk/paintings/catalogues/campbell-2014/the-meeting-at-the-golden-gate-charlemagne"],
+  "258_1": ["Musée des Beaux-Arts de Lyon · a painted shadow","https://www.mba-lyon.fr/fr/fiche-oeuvre/homme-au-beret-noir-tenant-une-paire-de-gants"],
+  "261_4": ["Louvre · the exchange for Saint Geneviève","https://collections.louvre.fr/en/ark%3A/53355/cl010094362"],
+  "262_1": ["Louvre · the motto below the knee","https://collections.louvre.fr/ark%3A/53355/cl010091133"],
+  "264_1": ["Musée national de la Renaissance · the lost entrance wing","https://musee-renaissance.fr/jean-bullant"],
+  "264_3": ["Bourse de Commerce · Pingré’s sundial","https://www.pinaultcollection.com/en/boursedecommerce/preserved-heritage-brought-back-life"],
+  "225_1": ["Monestir de Pedralbes · the marble below the stories","https://www.monestirpedralbes.barcelona/en/monastery/lespai/st-michaels-chapel"],
+  "227_1": ["Museo de Zaragoza · the witnesses to the descent","https://artsandculture.google.com/asset/mAGrRACkeqdD5Q"],
+  "236_2": ["Girona Cathedral · from chapel to museum","https://catedraldegirona.cat/obres/estatua-de-carlemany/"],
+  "237_1": ["Enciclopèdia Catalana · blue glass left at Poblet","https://www.enciclopedia.cat/lart-gotic-a-catalunya/jordi-de-deu-entre-la-tradicio-trescentista-i-lestil-internacional"],
+  "237_2": ["Enciclopèdia Catalana · the first design for the arch","https://www.enciclopedia.cat/lart-gotic-a-catalunya/el-panteo-reial-de-poblet"],
+  "238_1": ["Enciclopèdia Catalana · the garden wall","https://www.enciclopedia.cat/lart-gotic-a-catalunya/pere-joan"],
+  "239_2": ["Enciclopèdia Catalana · the cost of moving the alabaster","https://www.enciclopedia.cat/lart-gotic-a-catalunya/pere-oller"],
+  "195_3": ["The Met · the return of the front panel","https://www.metmuseum.org/art/collection/search/464125"],
+  "200_1": ["The Met · a possible self-portrait in the courtyard","https://www.metmuseum.org/art/collection/search/436801"],
+  "203_3": ["The Met · the survival of silk furnishings","https://www.metmuseum.org/art/collection/search/451094"],
+  "191_1": ["The Met · the position of Marie’s head at Saint-Denis","https://www.metmuseum.org/art/collection/search/467705"],
+  "194_1": ["The Met · Jeanne’s bequest to Charles V","https://www.metmuseum.org/art/collection/search/470309"],
+  "13_5": ["National Gallery of Art · a fashion at the Burgundian court","https://www.nga.gov/artworks/51-portrait-lady"],
+  "127_1": ["The Met · the threads in the kings’ clothes","https://www.metmuseum.org/art/collection/search/192746"],
+  "127_2": ["The Met · the woman at the foot of the cross","https://www.metmuseum.org/art/collection/search/226697"],
+  "128_1": ["The Met · Judas and the payment","https://www.metmuseum.org/art/collection/search/459205"],
+  "212_1": ["North Carolina Museum of Art · what infrared revealed in Raleigh","https://learn.ncartmuseum.org/artwork/a-meat-stall-with-the-holy-family-giving-alms/"],
+  "281_1": ["The Met · the woodcut on the bedroom wall","https://www.metmuseum.org/art/collection/search/436791"],
+  "282_3": ["National Gallery · Christina sits for Holbein in Brussels","https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-christina-of-denmark-duchess-of-milan"],
   "14_7": ["National Gallery · the walnut and Sansepolcro’s foundation legend","https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ"],
   "15_2": ["National Gallery · the princess’s bridal clothes and the dragon’s lead","https://www.nationalgallery.org.uk/paintings/paolo-uccello-saint-george-and-the-dragon"],
   "206_3": ["National Gallery · the wounds of Sebastian and protection against plague","https://www.nationalgallery.org.uk/paintings/antonio-del-pollaiuolo-and-piero-del-pollaiuolo-the-martyrdom-of-saint-sebastian"],
@@ -1728,4 +1851,35 @@ const pictureNoteSources = {
 for (const [id, ref] of Object.entries(pictureNoteSources)) {
   const refs = objectFiles[id]
   if (refs && !refs.slice(4).some(item => item[1]?.split('?cmp=')[0] === ref[1])) refs.push(ref)
+}
+
+// The numbered study texts are fetched separately. Append references in the
+// same order on every visit, without renumbering the original citations.
+const additionalStudySources = {
+  "24_2": ["Museo del Capitolo di Perugia · the Holy Ring","https://isolasanlorenzo.it/i-luoghi/museo-del-capitolo/"],
+  "22_100": ["Museo del Cenacolo Vinciano · the kitchen door","https://cenacolovinciano.org/wp-content/uploads/2019/07/DescriVedendo-Cenacolo.pdf#page=4"],
+  "44_5": ["Harvard Classics · the speech after the storm","https://classics.fas.harvard.edu/publications/virgil-aeneid-1195-207-read-latin-wendell-clausen"],
+  "65_6": ["Cranach Digital Archive · bells on a soldier’s skirt","https://lucascranach.org/en/US_MMANY_57-22"],
+  "135_2": ["Cleveland Museum of Art · the dragon tree and the parrot","https://www.clevelandart.org/art/1954.260"],
+  "43_9": ["Royal Collection · a tracing and a change of scale","https://www.rct.uk/collection/912177/a-greyhound"],
+  "43_10": ["Royal Collection · a note on German armour","https://www.rct.uk/collection/stories/european-armour-in-the-royal-collection/a-knight-death-and-the-devil"],
+  "43_11": ["National Galleries of Scotland · Dürer explains two objects","https://www.nationalgalleries.org/art-and-artists/34333/melencolia-i"],
+  "43_13": ["Royal Collection · the troublesome gourd","https://www.rct.uk/collection/402999/saint-jerome"],
+  "43_18": ["British Museum · trying out the wings","https://artsandculture.google.com/asset/albrecht-d%C3%BCrer-study-for-nemesis/VwHcrVhO3XjoHQ?hl=en"],
+  "43_4": ["Spencer Museum of Art · copying the monogram","https://spencerart.ku.edu/art/collections-online/object/24490"],
+  "43_6": ["Royal Collection · the publisher’s occupation","https://www.rct.uk/collection/800135/the-apocalypse-the-four-horsemen"],
+  "43_7": ["Royal Collection · buying a single scene","https://www.rct.uk/collection/800135/the-apocalypse-the-four-horsemen"],
+  "43_12": ["Ashmolean Museum · Ruskin’s back-to-front nine","https://ruskin.ashmolean.org/collection/8979/per_page/100/offset/0/sort_by/cabinets/object/14829"],
+  "43_16": ["Cleveland Museum of Art · a customer for the eggs","https://www.clevelandart.org/art/1958.117"],
+  "42_8": ["Wisdom, Knowledge & Magic · the writing in the open book (PDF)","https://agnes.queensu.ca/site/uploads/1996/03/Wisdom-Knowledge-Magic_300dpi_web.pdf#page=28"],
+  "42_25": ["Reindert Falkenburg · the inn sign in Bruegel’s winter landscape","https://www.academia.edu/5166673/Pieter_Bruegels_Series_of_the_Seasons_on_the_Perception_of_Divine_Order"],
+  "42_26": ["Royal Museums of Fine Arts of Belgium · the gathering outside the inn","https://artsandculture.google.com/story/sAWxGcrY3z1hKQ?hl=en"],
+  "42_9": ["Bruegel · The Complete Graphic Works, St George’s Gate (PDF)","https://www.belspo.be/belspo/brain-be/projects/FinalReports/Fingerprint_Annex3.pdf#page=200"],
+  "42_15": ["Städel Museum · Hope’s headgear","https://sammlung.staedelmuseum.de/en/work/spes-hope"]
+}
+for (const [id, ref] of Object.entries(additionalStudySources)) {
+  const sources = guidedWorks[id].refs
+  if (!sources.some(item => item[1] === ref[1])) sources.push(ref)
+  const file = objectFiles[id]
+  if (file && !file.slice(4).some(item => item[1] === ref[1])) file.push(ref)
 }

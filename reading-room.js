@@ -1,6 +1,9 @@
 const ReadingRoom=(()=>{
   // Add dated entries at publication. These are release dates, not dates of artworks.
   const releases=[
+    ['2027-01-02','42_9','42_9','On the ice at Antwerp','One boy has found an ingenious use for part of a horse.'],
+    ['2027-01-02','12_1','12_1','A promise in Bruges','Two lines of Latin once made it rather difficult to take this man at his word.'],
+    ['2027-01-02','30_7','30_7','When the organ played','In Venice the conservators watching Titian’s Assumption noticed something move.'],
     ['2027-01-02','compare/19_8/20_4','19_8','Maria’s necklace','Maria wears it in two paintings. Did the family still own it when the second reached Florence?'],
     ['2027-01-02','7_6','7_6','Half a medal','What a family might bring to the door of the Foundling Hospital in Florence.'],
     ['2027-01-02','44_1','44_1','A globe in the great hall','How did the tiny village of Polisy earn a place on the globe in Holbein’s Ambassadors?'],
