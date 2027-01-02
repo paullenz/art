@@ -291,7 +291,7 @@ const ReaderNav=(()=>{
       ${pictures}
       <p class="guideConclusion">${article.conclusion}</p>
       ${article.sources?`<aside class="credit guideSources">Museum notes · ${article.sources.map(([name,url])=>outside(url,name)).join(' · ')}</aside>`:''}
-      ${id==='body'?link('compare/0_4/66_1','Compare Cimabue and Grünewald side by side →'):''}
+      ${id==='body'?link('compare/0_4/66_1','Compare Cimabue and Grünewald →'):''}
       ${onward(id,article)}
       <div class="guideLinks">${link('study','← All picture guides')}
         ${id==='glass'?link('mirrors/ideas','Further reading on mirrors →'):''}

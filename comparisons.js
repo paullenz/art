@@ -441,7 +441,7 @@ Object.assign(pairReadings,{
  "The wooden panels give us a clear division between scenes. Bosch makes it remarkably difficult to decide which side of that division we’d rather be on.",
  "guide/heaven"],
  "12_1/12_2":["A window and two recesses",
- "The window in the Arnolfini room appears a second time on the far wall. In the round mirror a strip of white light bends into a curve. The glass has caught the window as well as the two people standing beside it.",
+ "The window in the Arnolfini room appears a second time on the far wall. In the round mirror a strip of white light bends into a curve. The glass has caught the window as well as the couple standing beside it.",
  "In the open Ghent Altarpiece, made by Hubert and Jan van Eyck, look at the extreme ends of the upper row. Adam and Eve each stand alone in what looks like a narrow stone recess. Light picks out a knee, a shoulder, the curve of a stomach. Behind each body the space is almost black.",
  "Look particularly at Adam’s foot, poised at the lower edge of his compartment. The toes seem perilously close to coming out over the frame. Where would you expect a window to be if you saw a figure lit like that in a church?",
  "In the couple’s room we can find the source of the daylight twice over. At Ghent the window we instinctively look for might be in the building where we’re standing.",
@@ -1954,7 +1954,7 @@ const Comparisons=(()=>{
    const prompts=availablePrompts()
    const state=history.state?.comparisons||{}
    main.innerHTML=`<section class="comparePage compareIndex"><h1>Compare two works</h1>
-   <p>Read about a pair, start with a question or put any two works from the collection side by side.</p>
+   <p>Read about a pair, start with a question or choose two works to compare.</p>
    <div class="pairModes"><button>Read a comparison</button><button>Start with a question</button><button>Choose my own</button></div>
    <div class="pairBrowser"><input type="search" aria-label="Search comparisons" placeholder="Find an artist or a work"><p class="hint" role="status"></p><div class="comparisonCards"></div><button class="morePairs">Show more ↓</button></div>
    <div class="workPicker" hidden></div></section>`

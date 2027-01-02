@@ -34,33 +34,33 @@ const visits=(()=>{
  practical:'The permanent collection is free. Book free fast-track entry or walk up. Normally 10am–7pm, Fridays until 9pm. Closed 24–26 December and 1 January. Allow extra time for entry.',
  access:'For step-free entry use the Getty Entrance. Lifts and folding stools are available. Ask staff for help finding one. Use pencil on paper no larger than A3, clear of doorways. Take personal photos only where allowed. Follow signs and separate exhibition rules.',
  links:[['Admission, hours and photography',ng+'visiting/plan-your-visit'],['Level 2 map and closures',ng+'visiting/floorplans'],['Access and seating',ng+'visiting/access/'],['Sketching rules',ng+'visiting/sketching-in-the-gallery'],['Room 62',ng+'visiting/floorplans/level-2/room-62'],['Room 15',ng+'visiting/floorplans/level-2/room-15']],
- break:'Before leaving Room 62, find a seat or use a stool. Draw the two long weapons from memory or from your written descriptions. One conducts force towards a target. What, precisely, is the other doing?',
+ break:'Before leaving Room 62, find a seat or use a stool. Draw the two long weapons from memory or from your written descriptions. George’s lance has found its target. What, precisely, are the satyrs doing with the spear?',
  long:'In Room 15, choose another portrait with a turning sitter. Start with the lower edge. Can you tell what the person is leaning on? Look back at Titian’s parapet. Write a label explaining how the second painter has made it easier or harder for a stranger to approach. Use another nearby portrait if the hang changes.',
  finish:'If the three scenes came to life, which action would be over first? What gave you that sense of timing?'}
  }
  const stops={
  '11_14':{room:'42',work:'A little building in gold',weeks:[3,5,6,9,15],essay:'a11',pair:'1_6',url:early,
  predict:'From across the room, will you notice the seated figures first or the gold around them?',
- look:['Stand far enough away to see the outer tips of both wings at once. Two men have almost a whole panel each. How many people share the middle? Who would you take for the most important person here if you went by space alone?','Move a little to one side, or turn your head from a seat. As the light catches the gold, does the painted shadow in a fold of cloth change too?','Without touching the frame, follow the hinges and imagine the wings swinging shut. Who would disappear first? The hinges show us how the picture could fold up. How often it travelled is harder to tell.'],
- compare:'On screen this triptych looks much the same size as Duccio’s panel, which stands 4.5 metres high. How far back would you have to go to see the top of that one?',
+ look:['Stand far enough away to see the outer tips of both wings at once. Two men have almost a whole panel each. How many people share the middle? Who would you take for the most important person here if you went by space alone?','Move a little to one side, or turn your head from a seat. As the light catches the gold, does the painted shadow in a fold of cloth change too?','Without touching the frame, follow the hinges and imagine the wings swinging shut. Who would disappear first? How often the picture travelled is harder to tell.'],
+ compare:'On screen it’s easy to miss a difference in size. Duccio’s panel stands 4.5 metres high. How far back would you have to go to see the top of it?',
  other:'In Gallery 42 look for Fra Angelico’s Crucifixion, WA2024.83. Follow a gold boundary past a painted body. Without hinges, what else marks the limit of the sacred space?',
  revise:'What did you notice about the gold, the frame or the figures here that you missed in the photograph?'},
  '18_11':{room:'43',work:'How quiet is the desert?',weeks:[3,12,15,22],essay:'a18',pair:'18_2',url:renaissance,
  predict:'Will the reader seem cut off from other people, or within easy reach of them?',
- look:['Across the bright page and beyond the edge of the rock, a glimpse of road or buildings gives away the world outside. How far would Jerome have to turn to see it?','Is the ground below his feet as bright as the distant town? Where could you get a foothold on the way there?','Step sideways or shift your seated view. The light on the gilded frame moves with you. The shadow in the mouth of the cave stays put.'],
+ look:['Across the bright page and beyond the edge of the rock, a glimpse of road or buildings gives away the world outside. How far would Jerome have to turn to see it?','Is the ground below his feet as bright as the distant town? Where could you get a foothold on the way there?','In the gallery, step sideways or shift in your seat. The light on the gilded frame moves with you. The shadow in the mouth of the cave stays put.'],
  compare:'In another painting of Jerome, Bellini gives the saint an animal companion. Which Jerome seems more absorbed in his own company?',
  other:'In Gallery 43 look between two trees at the front of Uccello’s Hunt. What gets in the way of a clear path into the distance?',
  revise:'How much of the world outside his shelter can Jerome see? Would you still describe him as solitary?'},
  '15_7':{room:'43',work:'The horse that refuses to vanish',weeks:[7,10,12,17,18,20,24],essay:'t11',pair:'15_2',url:ox+'hunt-forest',
- predict:'The panel is 177 cm wide and 73.3 cm high. That’s about an adult’s arm span. From the middle, will you be able to take in both ends at once?',
- look:['Begin several paces back, if space permits. Pick the point where you expect the hunters to disappear. Use one spear, one fallen branch and the diminishing dogs to test whether all three really take you there.','A rump, a turning neck, a flash of red. Which of these near the edges catches your eye just as the hunt is racing away from you?','From one side, or seated with the panel off centre, try the same three lines again. Find the smallest highlight in the foliage you can reliably see. The museum records traces of gold. Which glints could equally well be yellow paint or reflected gallery light?'],
+ predict:'The panel is 177 cm wide, about an adult’s arm span. From the middle, will you be able to take in both ends at once?',
+ look:['Begin several paces back, if space permits. Pick the point where you expect the hunters to disappear. Use one spear, one fallen branch and the diminishing dogs to test whether all three really take you there.','A rump, a turning neck, a flash of red. Which of these near the edges catches your eye just as the hunt is racing away from you?','From one side, or seated with the panel off centre, follow the spear, fallen branch and dogs again. Find the smallest highlight in the foliage you can reliably see. The museum records traces of gold. Which glints could equally well be yellow paint or reflected gallery light?'],
  compare:'In London you can see exactly where Uccello’s lance will strike. Here, how far into the forest can you follow the line of a spear?',
  other:'In Gallery 43 look for Bellini’s Saint Jerome. Follow a bank or path from near to far and find the point where it disappears. If the room is closed, use the long painted furniture panels in 42 or the image here.',
  revise:'If this painting hung in a house, how large a room would it need? Which details of that room can we only guess at?'},
  '15_2':{room:'62',work:'Two endings for one dragon',weeks:[11,12,18,19],essay:'a15',pair:'15_7',url:ng+'paintings/paolo-uccello-saint-george-and-the-dragon',
  predict:'Which will you spot first, the knight’s lance or the princess’s lead?',
  look:['The cave curves much like the dragon. Is the animal coming out of the rock or heading back in?','Trace the line from the princess’s hand to the dragon. Then follow the lance from the opposite side. Which of the two people appears to have the animal under control?','From further back, which line disappears first? Who seems to be winning now? You can also try this seated by reducing the image on screen.'],
- compare:'In the Oxford Hunt the spears point into the depths of the forest. Here the lance and the princess’s lead take us to the same dragon, apparently at different moments in the story.',
+ compare:'In the Oxford Hunt the spears point into the depths of the forest. Here the lance and the princess’s lead take us to the same dragon.',
  other:'In Room 62 the little satyrs in Venus and Mars have a long shaft to carry and a shell to blow. Which comes closer to the sleeping man’s head?',
  revise:'How could the princess already have the dragon on a lead while George is still fighting it?'},
  '17_14':{room:'62',work:'A joke nearly six feet wide',weeks:[5,10,17,18],essay:'a17',pair:'15_7',url:ng+'paintings/sandro-botticelli-venus-and-mars',
@@ -76,7 +76,7 @@ const visits=(()=>{
  other:'In Room 15 choose another portrait with a turning head. What comes between you and the sitter where Titian put his parapet?',
  revise:'When you first saw the portrait, how close did the sitter seem? Has that changed now you’ve seen the size of his sleeve?'},
  '16_2':{room:'63',work:'How long can three men sleep?',weeks:[11,15,19,22],essay:'a16',pair:'19_4',url:ng+'paintings/andrea-mantegna-the-agony-in-the-garden',
- predict:'The picture is only eighty centimetres wide. From the opposite side of the room, which danger will you register first, the weapons in the sky or the people coming along the road?',
+ predict:'The picture is only eighty centimetres wide. From the opposite side of the room, where do you first spot danger? In what the angels carry or in the people coming along the road?',
  look:['Spend four minutes at a distance. Where does the ground fall away most sharply? Follow the ledge as far as you can and reckon how many strides separate the nearest soldier from the nearest sleeper.',
  'For the next four minutes come closer. Could you direct a friend to a bend in the path using a bird or an animal as a landmark? Online, return to the whole panel after each enlargement.',
  'Give the edges four minutes. What time of day is it beyond the kneeling figure? Is there a colour or shadow that makes you hesitate? If people block your view, start with the sky and come back to the feet.'],
@@ -527,7 +527,7 @@ const visits=(()=>{
    <div class="fieldLinks">${link('a18','Giovanni Bellini')}${link('18_8','Francis and the direction of light')}</div></div>`
   if(id==='18_11')return `<div class="courseBox"><h3>Five more minutes · where the frame ends</h3>
    <p>Keep the same viewing distance. With a piece of paper held close to your own eye, mask the gilding along one side. Leave a margin so that you can still see the edge of the paint. Which is easier to locate now, the lip of the rock or the beginning of the road?</p>
-   <p>Compare the whole photograph here with the detail on the museum page. What has the photographer left outside the frame? At home, try the same test on the edge of the shelter in New York.</p>
+   <p>Compare the whole photograph here with the detail on the museum page. What has the photographer left outside the frame? At home, try the same test on the edge of Francis’s shelter in New York.</p>
    <div class="fieldLinks">${link('compare/18_11/18_8','Compare Jerome and Francis')}${link('visits/london/16_2','Try the two London gardens')}</div></div>`
   if(id==='12_1')return `<div class="courseBox"><h3>Five more minutes · a change of mind</h3>
    <p>Sketch the angle of the woman’s glance with one line. Add a second line showing the earlier direction reported in the ${outside(ng+'paintings/jan-van-eyck-the-arnolfini-portrait','National Gallery account of the underdrawing')}. Name which of your lines you could draw from the painting alone.</p>
@@ -536,7 +536,7 @@ const visits=(()=>{
  }
  function stopPage(id,i,one){
   const st=stops[id],w=W[id],rec=objectFiles[id]
-  const place=id==='12_1'?ticket():city(id)==='oxford'?'Listed by the museum as a gallery highlight.':'Room listed in the National Gallery catalogue.'
+  const place=id==='12_1'?'Check admission details before visiting.':city(id)==='oxford'?'Listed by the museum as a gallery highlight.':'Room listed in the National Gallery catalogue.'
   return `<article class="visitStop" data-stop="${id}">
   <small>${one?'Single study':'Stop '+(i+1)+' · 15 minutes'} · ${room(id)}</small><h2>${st.work}</h2>
   <p><b>${heading(id)}</b> · ${rec[0]}<br>${rec[1]} · ${rec[2]}</p>
@@ -544,7 +544,7 @@ const visits=(()=>{
   <div class="fieldPair"><div class="fieldImage">${figure(id)}</div><div><h3>Before you look</h3><p>${st.predict}</p>
   <h3>In front of the work</h3><ol>${st.look.map(x=>'<li>'+x+'</li>').join('')}</ol></div></div>
   <p class="planB"><b>If it’s missing</b> · ${st.other}</p>
-  <h3>Another work to compare</h3><p>${st.compare}</p>
+  <h3>For comparison</h3><p>${st.compare}</p>
   <div class="fieldLinks">${link('compare/'+id+'/'+st.pair,'Compare with '+W[st.pair].title+' →')}${link(st.essay,entry(st.essay).title)}${st.weeks.map(n=>link('course/'+n,'Week '+n)).join('')}</div>
   ${one?secondLook(id):''}
   <h3>Notes for later · optional</h3><p>${st.revise}</p>

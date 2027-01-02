@@ -1453,13 +1453,13 @@ const Explore=(()=>{
   // Pair a recognisable subject with a specific question. A title alone never supplies the answer.
   const themes=[
     [/self[- ]portrait/i,'270_1 43_22','Who is looking at whom? How far is the nearest hand from the painter’s face?'],
-    [/portrait|duke of|duchess|earl of|emperor |princess |king henry|lady with|lady in|elizabeth i\b|man with a|man in a/i,'30_4 12_0 44_4','How close does the sitter let you come? Start with the things between you and the face.'],
+    [/portrait|duke of|duchess|earl of|emperor |princess |king henry|lady with|lady in|elizabeth i\b|man with a|man in a/i,'30_4 12_0 44_4','How close does the sitter let you come?'],
     [/maestà|enthroned|coronation of the virgin/i,'0_1 2_10 4_4','Follow the edges of the throne. Where would you have to stand to see it from this angle?'],
-    [/madonna|virgin (and|with) (the )?child|holy family/i,'45_1 4_2 55_1','Who supports the child’s weight? Follow the hands, then see whether the child seems ready to move.'],
+    [/madonna|virgin (and|with) (the )?child|holy family/i,'45_1 4_2 55_1','Whose hands take the child’s weight?'],
     [/annunciation(?! to the shepherds)/i,'11_1 12_4 17_18','How much space is left between Gabriel and Mary? Look for the first thing that crosses it.'],
     [/adoration of the (kings|magi)|epiphany/i,'17_5 42_2 22_4','Find a face in the crowd that looks away from the child. Where does its gaze take you?'],
     [/nativity|adoration of the (child|shepherds)/i,'48_3 144_2 32_3','Who has the clearest view of the baby? Look at the gaps the artist leaves between the visitors.'],
-    [/flight into egypt|journey|pilgrim|travell?er/i,'49_1 1_10 135_2','A journey can be painted as a pause. What tells you how far these travellers still have to go?'],
+    [/flight into egypt|journey|pilgrim|travell?er/i,'49_1 1_10 135_2','A journey can be painted as a pause. What tells you these travellers are still on their way?'],
     [/lamentation|pietà|entombment|burial of christ|deposition|descent from the cross/i,'2_7 16_8 27_2','Compare the hands that carry the body with those that express grief. Can one gesture do both?'],
     [/crucifix|calvary|carrying the cross/i,'66_1 0_4 2_5','What carries the weight of the body? Trace the pull from the shoulders down through the torso.'],
     [/last supper|supper at emmaus|banquet|feast of|dinner|wedding at cana/i,'22_100 25_3 43_5','Which seat would give you the best view of the table? How much of the meal could you see from there?'],
@@ -1469,11 +1469,11 @@ const Explore=(()=>{
     [/resurrection|risen christ/i,'14_1 146_2','Which of the soldiers, if any, has noticed that Christ has risen?'],
     [/judg[e]?ment|apocalypse|hell panel/i,'19_1 13_4 244_3','How quickly can you find a single face in a multitude? Compare the way the crowd is divided into groups.'],
     [/adam and eve|creation of|fall of man|garden of eden/i,'43_1 43_25','Look at the space between the two bodies. What role do the tree and its branches play in separating them?'],
-    [/landscape|river|mountain|valley|village|bridge at|panorama|view of |haymaking|winter|harvest|snow/i,'42_25 42_1 22_6','Follow a route from the foreground into the distance. Where does the artist let the path disappear?'],
+    [/landscape|river|mountain|valley|village|bridge at|panorama|view of |haymaking|winter|harvest|snow/i,'42_25 42_1 22_6','Follow a route from the foreground into the distance. Where do you lose sight of it?'],
     [/saint sebastian|st sebastian/i,'16_1 301_1','Look at the angle of Sebastian’s body against the support. How far can he turn?'],
     [/tomb|mourner|funerary|effigy/i,'239_1 230_3 229_2','What makes someone look still in stone? Compare the movement in the folds of clothing.'],
-    [/vault|ceiling|dome|cupola|great hall|chapel interior/i,'271_3 27_3 240_3','Imagine looking straight up. Which lines lead your eye back to the walls?'],
-    [/window|tracery|stained glass/i,'189_2 189_1 266_2','Follow the pattern across a window. Where does the structure of the opening determine the shape of the image?'],
+    [/vault|ceiling|dome|cupola|great hall|chapel interior/i,'271_3 27_3 240_3','Imagine looking straight up. Can you tell where the ceiling ends?'],
+    [/window|tracery|stained glass/i,'189_2 189_1 266_2','How does the window shape the picture?'],
     [/flower|herb|botanical|plant|fruit|insect|pear\b/i,'20_5 198_1 199_1','Look at the edge of a leaf before you look at the colour. How much can you tell from its shape?'],
     [/music|concert|lute|singer/i,'35_3 228_2','Can you tell if the music has begun? Look at the players’ fingers and mouths.'],
     [/mirror|reflection|arnolfini/i,'270_1 12_10','How much extra space can be squeezed into a curved reflection? Look for the most distorted edge.'],
@@ -1481,7 +1481,7 @@ const Explore=(()=>{
     [/fish|draught of fishes|fishermen/i,'42_3 213_3 28_4','How much effort does it take to handle a catch? Look at the scale of the fish beside the hands.'],
     [/skull|dance of death|vanitas/i,'44_1 43_17','How long before you notice the skull? Look at what else competes for your attention.'],
     [/venus|diana|bacchus|nymph|mytholog/i,'17_13 30_9 17_14','What tells you that something extraordinary is happening? Follow the movement of hair and cloth.'],
-    [/triptych|altarpiece|retable|polyptych|predella|painted wing/i,'12_2 19_1 10_1','What happens at the edge of a panel? Follow a line across the frame and see where it continues.']
+    [/triptych|altarpiece|retable|polyptych|predella|painted wing/i,'12_2 19_1 10_1','Follow a line to the edge of a panel. Does it continue on the other side of the frame?']
   ]
   const further={
     "6_10":["6_16", "How much of Jeremiah’s expression is still legible when you step back far enough to see his neighbour?"],
