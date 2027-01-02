@@ -47,7 +47,7 @@ for(const key of Object.keys(profiles)){
 for(const [l,r,title,prompt] of [
 
  ['265_4','266_1','Moving the body','Which pair of hands is still available to comfort someone?'],
- ['266_4','267_1','Buonafede and two painters','The Uffizi identifies the prior among the monks at Emmaus. In Rosso’s altarpiece we can see the faces said to have upset him.'],
+ ['266_4','267_1','Buonafede and two painters','The Uffizi identifies the prior among the monks at Emmaus. The faces of Rosso’s saints are said to have upset him while the altarpiece was still unfinished.'],
  ['266_3','268_1','Unexpected company','Who has caught sight of the spectator?'],
  ['269_1','270_1','Curved surfaces','Which curves are painted and which belong to the surface underneath?'],
  ['267_4','274_3','Made for Fontainebleau','What happens to a frame when an animal outgrows it?'],
