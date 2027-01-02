@@ -3,7 +3,7 @@ const Discover=(()=>{
   const original=[
     ['35_2','Keeping a straight face', 'The most useful thing the cardsharp can do just now is keep looking at his opponent.',
      [
-       "The boy on the left has a good view of the other player’s face. What he can’t see is the older man reading his cards over his shoulder.",
+       "The boy on the left has a good view of the other player’s face. What he can’t see is the older man behind him reading the same cards.",
        "A gloved hand goes up beside the boy’s head. His opponent can read the signal without appearing to take his eyes off the game.",
        "At the lower right black stripes run the length of the young man’s yellow doublet. Where they meet his belt, the pattern breaks up into smaller patches of red and black. Among them are the marks on the spare cards.",
        "Follow the sweep of the feather in his hat. It points us towards the hand he’s keeping behind his back.",
@@ -25,7 +25,7 @@ const Discover=(()=>{
        "An Indian rhinoceros reached Lisbon in May 1515. Dürer was in Nuremberg. Working at second hand, probably from a description and a sketch, he published this woodcut the same year.",
        "Just behind the head a broad plate edged with raised studs looks for all the world like armour. Lower down the plates give way to small, overlapping scales.",
        "A woodcut begins with a raised surface. The cutter removes the wood wherever the paper is to stay white. Each fine black line round a scale has to survive that cutting, standing just high enough to take the ink.",
-       "Just where the foreleg needs to swing, the curved plate comes to an end. You can almost see one sheet sliding under the next. Dürer has worked out how to give his imaginary armour a serviceable joint."
+       "The curved plate ends just above the foreleg. You can almost see one sheet sliding under the next. Dürer has worked out how to give his imaginary armour a serviceable joint."
      ],
      '43_10','Find the moving joints in a knight’s armour'],
     ['7_4','The instant the knife stops', 'Which of Abraham’s hands has the angel managed to stop?',
@@ -34,7 +34,7 @@ const Discover=(()=>{
        "From the left an angel catches the arm holding the knife. Three hands crowd into a space scarcely larger than Isaac’s head.",
        "The two movements meet in a grip. In a story about a voice calling out from heaven, Brunelleschi has made the interruption something Abraham can feel.",
        "Below them, a seated man bends over his foot and a donkey lowers its head. The line of the donkey’s back separates the urgency of the struggle from the stillness of the two servants.",
-       "Brunelleschi made this bronze relief in a competition for the doors of the Florentine baptistery. His rival had the same story and the same cramped outline. Watch what happens to the gap between those two arms."
+       "Brunelleschi made this bronze relief in a competition for the doors of the Florentine baptistery. His rival had the same story and the same cramped outline. Watch what happens to the gap between the angel’s arm and Abraham’s."
      ],
      'compare/7_4/8_8','Compare Ghiberti’s entry with Brunelleschi’s'],
     ['42_1','A little space under the pear tree', 'At midday under a pear tree, one man has secured an extravagant amount of space.',
@@ -48,7 +48,7 @@ const Discover=(()=>{
     ['44_1','A change of position', 'There’s a place from which Holbein’s ambassadors are almost impossible to see. From there the object at their feet looks perfectly ordinary.',
      [
        "Face the picture squarely first. The pattern in the paving tells you which way the floor runs. A long pale shape seems to float across it.",
-       "Try looking almost along the surface from the right. Move slowly. Somewhere along the way the pale streak gathers itself into a skull. If the screen catches too much glare, enlarge the painting and try again.",
+       "Try looking almost along the surface from the right. Move slowly. Somewhere along the way the pale streak gathers itself into a skull.",
        "This kind of distortion is called anamorphosis. Holbein has put two different viewing positions into a single painting. From one you can inspect the globes, books and musical instruments. From the other the skull makes sense and the two beautifully dressed men have become difficult to see.",
        "Face the picture squarely again. Can you still see the skull now you know what it is?",
        "A skull was a familiar reminder of mortality. Holbein gives that reminder a peculiar timing. It can arrive just as a visitor who has finished admiring the two men turns to leave."
@@ -67,7 +67,7 @@ const Discover=(()=>{
      [
        "Try continuing the stone ledge across the width of the picture. Quite a stretch of it is missing.",
        "Titian has put an elbow in the way. The blue cloth flattens where it meets the stone, then billows out again.",
-       "The stitching ought to help us locate the joint. Unfortunately the tailor has given the sleeve a shape quite independent of the man wearing it.",
+       "The stitching ought to help us locate the joint. The tailor isn’t co-operating.",
        "For years the sitter was thought to be the poet Ariosto. His identity remains uncertain. The painter was more forthcoming about his own. The National Gallery points out Titian’s initials on the parapet, just where the sleeve has left him room to sign.",
        "The elbow seems to rest on the very edge of the space we occupy. The man can keep his distance behind the stone and still give the impression of leaning out to meet us."
      ],
@@ -78,7 +78,7 @@ const Discover=(()=>{
        "They’re on opposite sides of a sloping case. A compositor picks out the pieces of type one at a time and assembles a line. Count the e’s in this paragraph for a small sample of the work.",
        "On the finished page a line reads from left to right. On the surface that prints it, the letters face backwards. The impression reverses them, just as a stamp leaves a readable word on an envelope.",
        "A single misplaced letter could be lifted out of a line of type and replaced. Correcting a word cut into a wooden block was a different order of work.",
-       "In front, the man on the right holds a round pad in each hand to spread ink over the type. His neighbour handles the sheet in a hinged frame. Once the paper and the type meet, the press can apply the pressure needed to transfer the ink.",
+       "In front, the man on the right holds a round pad in each hand to spread ink over the type. His neighbour handles the sheet in a hinged frame. The press brings paper and type together to transfer the ink.",
        "Jost Amman’s woodcut of the workshop could go through a press like this one. Changing a man’s hat in the picture would have been a much bigger job than replacing a letter in a line of type."
      ],
      'imprints','Investigate whose name reached the page'],
@@ -86,11 +86,11 @@ const Discover=(()=>{
      [
        "At the right-hand end of the counter a little round mirror catches two men and a falcon. Behind them runs a street.",
        "The shelves are so full and the customers so close that it comes as a surprise to find a whole town at our backs. The glass bulges towards us, squeezing the buildings into the curve of its rim.",
-       "The Met has a suggestion about the couple in the shop. In 1449, the date on the painting, Philip the Good commissioned a wedding gift for Mary of Guelders from the Bruges goldsmith Willem van Vleuten. Could these customers be Mary and James II of Scotland? The coincidence is tantalising. Their identities remain uncertain.",
+       "The Met has a suggestion about the couple in the shop. In 1449, the date on the painting, Philip the Good commissioned a wedding gift for Mary of Guelders from the Bruges goldsmith Willem van Vleuten. Could these customers be Mary and James II of Scotland? Their identities remain uncertain.",
        "The goldsmith has two delicate instruments within reach. With his balance he can detect minute differences in weight. With a slight turn of the mirror he could make two men disappear."
      ],
      'compare/12_1/48_1','Compare the street at the counter with the doorway in Van Eyck’s mirror'],
-    ['20_5','Where the stems go', 'One of these vessels is keeping a secret. The other would give away the length of every stalk.',
+    ['20_5','Where the stems go', 'One of these vessels is keeping a secret. The other nearly gives away the length of every stalk.',
      [
        "On the left the tall leaves disappear into the mouth of a decorated jar. There’s no telling how far down inside it they reach.",
        "The smaller glass on the right gives us a view of the stems all the way down to the water. A streak of reflected light cuts across the dark lines and makes the glass itself visible.",
@@ -102,7 +102,7 @@ const Discover=(()=>{
      '20_4','Pull back to see the whole altarpiece'],
     ['43_6','Four riders abreast', 'Which horse is winning the race to the edge of the sheet?',
      [
-       "Start with the thin animal closest to us. Follow the diagonal of heads up towards the right. Counting to four is easy enough. Now try matching the forelegs to the heads.",
+       "Start with the thin animal closest to us. Follow the diagonal of heads up towards the right.",
        "Short, closely spaced lines darken the sky behind the riders. Against them the pale flanks and raised legs stand out, repeating the same few curves at slightly different heights.",
        "The archer in the distance has nearly reached the right edge. The gaunt horse closest to us is still some way behind. The further back into the picture we look, the further the charge has advanced.",
        "This sheet was one of fifteen narrative woodcuts in the Apocalypse that Dürer published in 1498. A reader could turn a page and find the space ahead suddenly filled with horses.",
@@ -136,10 +136,10 @@ const Discover=(()=>{
     ["49_1","19_4","8_4","Follow Adam through several episodes on a single panel"],
     ["3_1","17_18","3_2","Discover what was painted on the back of an Annunciation"],
     ["6_14","142_2","2_7","Compare the grief of angels and mourners on the ground"],
-    ["149_2","149_1","150_2","Identify a queen in miniature by her hands"],
-    ["44_7","137_1","43_17","Find a skull among the trappings of a knight"],
+    ["149_2","149_1","150_2","Pick out one miniature of Elizabeth among several"],
+    ["44_7","137_1","43_17","Whose coat of arms is on Dürer’s shield?"],
     ["42_6","42_7","66_7","Find the men bringing food to Saint Anthony"],
-    ["0_1","1_2","11_2","Look for a tiny Crucifixion at the foot of a throne"],
+    ["0_1","1_2","11_2","Follow the carpet up to Mary’s throne"],
     ["65_9","43_17","43_20","Consider what a prickly plant might tell us about a sitter"],
     ["164_1","164_2","167_1","Count the storeys of a house with a surprise on its roof"],
     ["21_4","135_1","21_1","Pick an owl out of a tree in another strange landscape"],
