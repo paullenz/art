@@ -114,11 +114,11 @@ function pictureReturn(){
 const pairReadings={
  '359_1/35_2':['An extra place at the table',
  'The man eating beans has got as far as lifting a spoonful to his mouth. It would take him a second to finish the journey. In that second he has caught sight of somebody on our side of the table. His other hand rests on the bread. I can easily imagine him drawing it a little closer.',
- 'If the boy at Caravaggio’s table looked up in quite that way, the game might be over. We have seen the spare cards. We can also see the fingers of the older man signalling to his accomplice. The boy they are cheating could learn a great deal from a glance in our direction.',
+ 'If the boy studying his cards at Caravaggio’s table looked up in quite that way, the game might be over. We have seen the spare cards. We can also see the fingers of the older man signalling to his accomplice. The boy they are cheating could learn a great deal from a glance in our direction.',
  'Carracci sets us directly across from a man eating alone. Caravaggio lets us stand a little behind one of the players. We are close enough to warn the boy, and in an excellent position to keep quiet.',
  'guide/food'],
  '7_4/8_8':['The distance between two hands',
- 'In Brunelleschi’s bronze the angel has had to get a grip on Abraham. Cover the top left of the panel and there seems very little hope for Isaac. The blade is at his throat. Even the way his father holds his head makes it hard to imagine him escaping.',
+ 'In Brunelleschi’s bronze the angel has had to get a grip on Abraham. Cover the top left of the panel and there seems very little hope for Isaac. The blade is at his throat. With his head held so firmly in his father’s hand, Isaac has little chance of escape.',
  'In Ghiberti’s version there is still air between the angel and the hand with the knife. Abraham has drawn his arm back. An urgent voice might be enough to stop him. The small gap leaves time for the father to change his mind.',
  'The two sculptors were competing for work on the doors of the Baptistery in Florence. Both had to fit an angel, a father and son, a ram, two servants and a donkey into the same awkward outline. With all that ingenuity devoted to fitting everyone in, a few inches of empty bronze can change our sense of how close a child has come to death.',
  't9'],
