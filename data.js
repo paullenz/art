@@ -268,7 +268,7 @@ const [A,W,T]=[
     ]
    ],
    "p": "At the centre of Florence was a building with an embarrassingly large hole in the roof. How could anyone support the weight of the dome while it was going up?",
-   "q": "Trained as a goldsmith, Brunelleschi had competed with Ghiberti for the Baptistery doors. On the cathedral the two men found themselves appointed to the same enterprise. Brunelleschi became its dominant technical intelligence, designing machinery as well as masonry.",
+   "q": "Trained as a goldsmith, Brunelleschi had competed with Ghiberti for the Baptistery doors. On the cathedral the two men found themselves appointed to the same enterprise. Brunelleschi took the lead, designing machinery as well as masonry.",
    "r": "Two shells, ribs and carefully arranged brickwork enabled construction without a conventional timber framework filling the span. At the Foundling Hospital his thinking is easier to test on foot. Count the arches and imagine matching your stride to the interval between columns.",
    "keys": [
     "7_1",
@@ -306,7 +306,7 @@ const [A,W,T]=[
    ],
    "p": "How many times does the same person appear in this square? Read the episodes of Genesis across the panel and the apparent crowd begins to thin out.",
    "q": "Ghiberti’s victory in the Florence Baptistery competition brought him decades of work. The first pair of doors kept a traditional lobed frame around each scene. For the next pair his workshop had ten large squares in which to tell much longer stories.",
-   "r": "Foreground bodies project far enough to cast strong shadows. In the distance a shallow incision can stand for a building. The eye reads different depths of bronze as different distances in a landscape. The original gilded panels are now protected indoors in Florence.",
+   "r": "Foreground bodies project far enough to cast strong shadows. Behind the trees a few shallow lines mark the distant hills. The eye reads different depths of bronze as different distances in a landscape. The original gilded panels are now protected indoors in Florence.",
    "keys": [
     "8_4",
     "8_5",
@@ -343,7 +343,7 @@ const [A,W,T]=[
    ],
    "p": "The sword looks almost too heavy for the boy who has just used it. Follow the descending line from his hand to the enormous head under his foot.",
    "q": "Donato di Niccolò di Betto Bardi worked on Florence’s cathedral and on public sculpture for its guilds. His early marble David was intended for a high position on the cathedral. It ended up in the seat of civic government instead.",
-   "r": "Compare the clothed youth in marble with the bronze once displayed in the Medici palace courtyard. Moving around the latter changes the silhouette of the limbs and the visibility of Goliath’s helmet. Its date and the circumstances of its commission remain debated.",
+   "r": "Compare the clothed youth in marble with the bronze once displayed in the Medici palace courtyard. As you move, the outline of the bronze figure changes and you can see more or less of Goliath’s helmet. When Donatello made this David and who commissioned it are still open questions.",
    "keys": [
     "9_1",
     "9_8"
@@ -379,7 +379,7 @@ const [A,W,T]=[
    ],
    "p": "Stand in front of a wall and imagine seeing the underside of a vaulted ceiling through it. Masaccio’s trick depends on knowing roughly where your eyes will be.",
    "q": "Born Tommaso in the Valdarno, he shared work at the Brancacci Chapel with Masolino. In the Tribute Money a tax demand sets off a sequence in which Peter appears three times. The direction of the shadows helps persuade us that all three moments belong to one place.",
-   "r": "In Santa Maria Novella the painted donors kneel on our side of an architectural threshold. Beneath them lies a skeleton. From floor level to the top of the cross the wall offers a compressed itinerary from death to salvation.",
+   "r": "Back at the Trinity in Santa Maria Novella, the donors kneel on our side of the painted threshold. Beneath them lies a skeleton. Raise your eyes from the skeleton to the top of the cross and you have travelled from death to salvation.",
    "keys": [
     "10_7",
     "10_3",
@@ -450,7 +450,7 @@ const [A,W,T]=[
      "Arnolfini Portrait dated"
     ]
    ],
-   "p": "There are two people facing us. Now count the people in the mirror. Where would you have to stand to be one of them?",
+   "p": "The man by the window is holding the woman’s hand. Now count the people in the mirror. Where would you have to stand to be one of them?",
    "q": "As court painter to Philip the Good, Jan travelled to Portugal in connection with a proposed marriage and painted the prospective bride. A portrait could carry information across a continent when the sitter could not. Back in the Low Countries, Jan completed the Ghent Altarpiece begun by his brother Hubert.",
    "r": "In the London panel, a flourish of writing announces that Jan was here. The mirror contains two further figures. Neither clue settles whether this is a wedding, a commemoration or another kind of double portrait. Oil was already familiar to European painters. Watch how precisely Jan varies its handling between brass, fur and glass.",
    "keys": [
@@ -492,7 +492,7 @@ const [A,W,T]=[
    ],
    "p": "Trace the line from Christ’s head to his dangling hand. Directly below, his mother has collapsed into almost exactly the same shape.",
    "q": "Trained in Tournai with Robert Campin, Rogier moved to Brussels and became its city painter. His great panels of justice for the town hall have been lost. A work made for the crossbowmen of Leuven survives in Madrid, with little crossbows worked into the corners.",
-   "r": "The figures in the Descent have barely enough space to stand. Painted tracery makes them look like sculptures in a box. Look for the tears on individual faces and then step back. A private physical sensation has been organised into a public pattern.",
+   "r": "The figures in the Descent have barely enough space to stand. Painted tracery makes them look like sculptures in a box. Look for the tears on individual faces and then step back. The tears disappear long before you lose the double curve of mother and son.",
    "keys": [
     "13_1",
     "13_5",
@@ -529,7 +529,7 @@ const [A,W,T]=[
     ]
    ],
    "p": "A white dove has spread its wings so flat that it could almost be one of the clouds. Below it the bowl, the water and Christ’s joined hands mark out a vertical line.",
-   "q": "Piero moved between his native town, Florence and the courts of central Italy. He wrote about commercial arithmetic as well as the geometrical problem of projecting solid objects onto a plane. Calculation was useful to merchants and painters alike.",
+   "q": "Piero moved between his native Sansepolcro, Florence and the courts of central Italy. He wrote about commercial arithmetic as well as the geometrical problem of projecting solid objects onto a plane. Calculation was useful to merchants and painters alike.",
    "r": "Cover the tree in the Baptism. The stillness changes as soon as Christ loses that pale upright companion. In the Resurrection, the upright body again finds its force through contrast, this time with the untidy knot of sleeping soldiers at the bottom.",
    "keys": [
     "14_7",
@@ -606,7 +606,7 @@ const [A,W,T]=[
    ],
    "p": "You have arrived at the wrong end of the bed. The first things you see are wounds in the soles of the feet. Only after passing over the whole length of a dead body do you reach the face.",
    "q": "Mantegna grew up as an artist in Padua, where Roman fragments and inscriptions rewarded close study. Marriage brought him into the Bellini family. At Mantua the Gonzaga put his delight in architectural illusion at the disposal of a living dynasty.",
-   "r": "In the painted chamber, people peer down through a fictitious opening in the ceiling. In the Dead Christ the direction of looking is reversed. Imagine how large those feet might appear in a photograph taken from here. The painter has left us an unexpectedly clear view of the head.",
+   "r": "Mantegna painted the horse on a wall of the Camera degli Sposi. From a painted opening in the ceiling people peer down at us. Look back at the Dead Christ. Imagine how large those feet might appear in a photograph taken from the end of the slab. The painter has left us an unexpectedly clear view of the head.",
    "keys": [
     "16_8",
     "16_5",
@@ -722,7 +722,7 @@ const [A,W,T]=[
    ],
    "p": "This picture was going to Italy. It got as far as a privateer from Gdańsk. A painting of the final distribution of souls became the subject of a very earthly dispute over ownership.",
    "q": "Born around Seligenstadt in the German lands, Memling settled in Bruges. His clients included Italian merchants who wanted portraits and works for family chapels back home. The Last Judgement, ordered by Angelo Tani, remained in Gdańsk after its capture.",
-   "r": "In the Last Judgement look at the scales held by Michael. Individual bodies register terror or relief while the arrangement as a whole remains almost perfectly balanced. In the paired Portinari portraits, try putting the two sitters face to face and imagining a devotional image between them.",
+   "r": "In the Last Judgement look at the scales held by Michael. Individual bodies register terror or relief while the arrangement as a whole remains almost perfectly balanced. Find the portraits of Tommaso and Maria Portinari among Memling’s selected works. Try setting them face to face with a devotional image between them.",
    "keys": [
     "19_1",
     "19_4",
@@ -758,7 +758,7 @@ const [A,W,T]=[
      "Portinari Altarpiece reaches Florence"
     ]
    ],
-   "p": "The flowers are almost close enough to knock over. The newborn child lies a little farther back on the ground. Now compare the size of the adults with that of the kneeling patrons.",
+   "p": "The flowers are almost close enough to knock over. The newborn child lies a little farther back on the ground. Now compare the size of the shepherds with that of the kneeling patrons on the wings.",
    "q": "Hugo was a leading painter in Ghent before he entered a religious community. A fellow member later described an episode of acute distress during a journey. It is a rare personal account, though a precarious basis for explaining the appearance of the paintings.",
    "r": "Tommaso Portinari, a Florentine banker in Bruges, commissioned the triptych for a hospital church in Florence. When it arrived, local painters could examine the abrupt entry of the shepherds and the patient description of the vessels at their feet. An entire painting workshop could learn from a single shipment.",
    "keys": [
