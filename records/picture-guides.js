@@ -210,7 +210,7 @@ const pictureGuides = {
         "4_11",
         "Through the gate",
         "The city and the countryside are parts of one long wall painting. The two views here overlap at the city wall. From the gate on the left the road winds out into the hills.",
-        "A rider leaving town for pleasure and a trader coming to market have quite different reasons to take an interest in the slope of that road. Having balanced a bulky load all the way downhill, the trader still has to squeeze it through the gate."
+        "For the rider setting out for pleasure it’s downhill. The trader bringing a bulky load up to market still has to squeeze past the horse at the gate."
       ],
       [
         "4_1",
@@ -566,7 +566,7 @@ const pictureGuides = {
         "42_2",
         "A foot in our way",
         "There’s just room to kneel between the toe of Balthasar’s red boot and the dark hat on the floor. Which of the gifts would you have to turn your back on?",
-        "The toe cost Bruegel some thought. In the National Gallery’s catalogue Lorne Campbell reports two earlier positions for it in the drawing under the paint, both further up the panel. There are adjustments to the child’s hand as well. Why take as much trouble over the end of a shoe?"
+        "Bruegel made changes to the child’s hand. In the National Gallery’s catalogue Lorne Campbell describes two earlier positions for the toe of Balthasar’s boot in the drawing beneath the paint. Why take as much trouble over the end of a shoe?"
       ]
     ],
     "conclusion": "The young man who looks out of Botticelli’s gathering briefly makes us the attraction. Bruegel brings a single shoe so far forward that we have practically joined the crush. Where would you stand to get as good a view of the proceedings as that young man has of you?"
@@ -580,14 +580,14 @@ const pictureGuides = {
       [
         "47_1",
         "The little fastening",
-        "Look just to the left of the crown of the head. A dot, a tiny stroke coming out of it and a dash some way off. Then a second dot, slightly lower, on the right. The National Gallery catalogue identifies two pins.",
-        "The first three marks belong to a single pin. How thick is the fold of linen it passes through? All we have to go on is a gap in a line."
+        "The National Gallery catalogue identifies two pins in the headdress. Just to the left of the crown of the head a short stroke runs out of a dot. A little way beyond it there’s a dash. Lower down on the right, a second dot.",
+        "The first three marks belong to one pin. A gap in the line gives the fold of linen its thickness."
       ],
       [
         "12_3",
         "An architecture of linen",
         "The ridge of linen almost touches the top of the picture. Where the two ends part there’s a little valley of brown fur. Are the folds on either side of Margareta’s face equally wide?",
-        "On our left the edge of the linen stands out sharply against the dark ground. Can you find an equally abrupt transition anywhere between cheek and chin? Where white falls across white, minute changes of grey keep the folds distinct."
+        "On our left the edge of the linen stands out sharply against the dark ground. Where white falls across white, minute changes of grey keep the folds distinct."
       ],
       [
         "30_4",
@@ -879,8 +879,8 @@ const pictureGuides = {
       [
         "7_6",
         "A sheltered approach",
-        "From across the square the arcade looks like a row of dark semicircles cut into a pale wall. The people on the steps give us the scale. Walk into one of those dark shapes and there’s room for a private exchange at the edge of a public square.",
-        "The hospital records that a bequest from the merchant Francesco Datini helped finance the enterprise. Work began in 1419 under the patronage of the silk guild. From 1445 children could be left in a receptacle under the loggia. Anyone bringing a child had to be able to find the place and might have good reasons for wishing to go unobserved."
+        "The people on the steps give us a measure of the arches. From the far side of the square you might take each one for a dark semicircle cut out of a pale wall. Walk into it and you’re under cover.",
+        "How much privacy did that give you? The hospital records that from 1445 a child could be left in a receptacle under the loggia. The receptacle had to be easy to find. The person bringing the child might prefer to go unnoticed."
       ],
       [
         "26_4",
@@ -947,7 +947,7 @@ const pictureGuides = {
         "28_6",
         "The view past the curtain",
         "An almost absurdly practical curtain rod runs across the top of the picture. Where could you stand to pull the green curtains closed? The first solid foothold below them would be the ledge on which two winged children are leaning. There’s a very elaborate piece of headgear in the way as well.",
-        "The tiara belongs to the pope on the left. He reaches across a patch of cloud to point at something on our side of the picture. Opposite him Saint Barbara looks down. In a church you could walk from the spot where one saint seems to be looking at you to the place where you might catch the eye of the other. Mary and her child look further out still."
+        "The tiara belongs to the pope on the left. He looks up at Mary while pointing across the cloud towards us. On the other side Saint Barbara looks down."
       ]
     ],
     "conclusion": "After the upward rush of arms and wings in Titian, Raphael’s figures seem to be coming straight towards us, past the curtains and over the ledge. Where would you expect the next movement to take place, high in the painting or out in the church?"
@@ -1131,8 +1131,8 @@ const pictureGuides = {
       [
         "135_2",
         "Where to stop",
-        "How would you get past this little party? A tree grows almost out of the left margin. On the right the ground is broken and uninviting. The one passable stretch of path is taken up by a donkey with all the time in the world.",
-        "Between the donkey’s front feet dark parallel strokes run almost flat across the ground. Towards the bottom edge the hatching opens up and stops. Among a scattering of stones one seems to hover just above its shadow. Choose a place for your own foot. Does the ground look any firmer there than on the dark bank behind the donkey?"
+        "How would you get past this little party? The one passable stretch of path is taken up by a donkey.",
+        "Look at the patch of ground between its front feet. The parallel strokes lie close together. Towards the bottom of the sheet the hatching opens out and stops."
       ],
       [
         "65_5",

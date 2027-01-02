@@ -118,7 +118,7 @@ const pairReadings={
  'Carracci sets us directly across from a man eating alone. Caravaggio lets us stand a little behind one of the players. We are close enough to warn the boy, and in an excellent position to keep quiet.',
  'guide/food'],
  '7_4/8_8':['The distance between two hands',
- 'In Brunelleschi’s bronze the angel has had to get a grip on Abraham. Cover the top left of the panel and there seems very little hope for Isaac. The blade is at his throat. With his head held so firmly in his father’s hand, Isaac has little chance of escape.',
+ 'In Brunelleschi’s bronze the angel has seized Abraham’s wrist. Cover the top left corner of the panel and Isaac has little chance of escape. The knife is at his throat and his father has a firm hold on his head.',
  'In Ghiberti’s version there is still air between the angel and the hand with the knife. Abraham has drawn his arm back. An urgent voice might be enough to stop him. The small gap leaves time for the father to change his mind.',
  'The two sculptors were competing for work on the doors of the Baptistery in Florence. Both had to fit an angel, a father and son, a ram, two servants and a donkey into the same awkward outline. With all that ingenuity devoted to fitting everyone in, a few inches of empty bronze can change our sense of how close a child has come to death.',
  't9'],

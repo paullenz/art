@@ -388,7 +388,7 @@ const VisualTrails=(()=>{
       steps:[
         ["An elbow in the way", "Choose a weapon and trace it back to the hand that holds it. The engraved outlines give you a sporting chance. Among the coloured threads a sleeve can disappear into a horse almost at once."],
         ["A clearing in the fight", "The fighters leave scarcely a scrap of ground showing. Tintoretto opens up a patch of light at their feet. Follow the ring of leaning shoulders to the man stretched out inside it."],
-        ["A crowd in miniature", "The nearest backs leave us a remarkably good view of the man on the ground. The medal gives us a little more height. Look past the first row of heads to the attack inside the building."],
+        ["A crowd in miniature", "The nearest backs leave us a good view of the man on the ground. The medal gives us a little more height. Look past the first row of heads to the attack inside the building."],
         ["Two sides of an attack", "Use the columns to get your bearings as you turn from Giuliano’s side of the medal to Lorenzo’s. The building stays remarkably still while the little knots of people shift across the floor."]
       ]
     },
@@ -405,7 +405,7 @@ const VisualTrails=(()=>{
       steps:[
         ["A fold above the brow", "The mourner’s hood comes so far forward that the eyes are almost in darkness. A bright band arches over Mary’s forehead. You can follow it even where the cloth turns away from the light."],
         ["How close to the cheek?", "The broad band makes a firm corner beside the temple. Duccio brings a much finer edge down the side of the face. Try following it past the point where cheek and veil are nearly the same colour."],
-        ["Moving the pattern", "There’s a fine strip of decoration to follow along the veil. In the next painting the pattern spreads over the gold behind Mary. Look for the first little curl that touches her hair."],
+        ["Moving the pattern", "A fine strip of decoration runs along the veil. In the next painting the pattern spreads over the gold behind Mary. Look for the first little curl that touches her hair."],
         ["The bare neck", "Follow the slope from the ear to the red dress. Giovanna’s profile gives us almost the whole length of the same slope. A slender dark cord crosses it on the way to the collar."]
       ]
     },

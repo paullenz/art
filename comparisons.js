@@ -1729,7 +1729,7 @@ Object.assign(pairReadings,{
     "The elbow of the nymph",
     "At the right of Cellini’s bronze relief an elbow comes to rest just inside the curve of the arch. The nymph has propped herself up high enough to turn towards anyone approaching the gateway. Her other arm is much harder to account for among the animals.",
     "Cellini made the salt cellar for Francis I at much the same time. Here the woman leans back so far that we can trace the whole length of the arm which takes her weight. Her hand comes down beside a little blue ornament, just clear of the building. A guest sitting opposite would have had a different set of details to enjoy.",
-    "Anyone going through the gateway passed directly under the nymph. The view at the back of the bronze was the one thing no amount of walking would secure.",
+    "Anyone going through the gateway at Anet passed directly under the nymph. The view at the back of the bronze was the one thing no amount of walking would secure.",
     "a274"
   ],
   "239_3/240_3": [

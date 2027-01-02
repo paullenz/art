@@ -48,7 +48,7 @@ const Discover=(()=>{
     ['44_1','A change of position', 'There’s a place from which Holbein’s ambassadors are almost impossible to see. From there the object at their feet looks perfectly ordinary.',
      [
        "Face the picture squarely first. The pattern in the paving tells you which way the floor runs. A long pale shape seems to float across it.",
-       "Try looking almost along the surface from the right. Move slowly. Somewhere along the way the pale streak gathers itself into a skull.",
+       "Move slowly to the right until you’re looking almost along the surface. Somewhere along the way the pale streak gathers itself into a skull.",
        "This kind of distortion is called anamorphosis. Holbein has put two different viewing positions into a single painting. From one you can inspect the globes, books and musical instruments. From the other the skull makes sense and the two beautifully dressed men have become difficult to see.",
        "Face the picture squarely again. Can you still see the skull now you know what it is?",
        "A skull was a familiar reminder of mortality. Holbein gives that reminder a peculiar timing. It can arrive just as a visitor who has finished admiring the two men turns to leave."
