@@ -28,7 +28,7 @@ const library={
   "^1.2",
   "^90.1",
     "#Taking the cathedral apart",
-    "A walk all the way round the Maestà when it was new would have changed the order of attention. Under the Virgin’s feet an inscription asks her to bring peace to Siena and life to Duccio, who painted her. Near the front kneel local saints. Behind, in the Passion sequence, the organisation of attention changes radically. You have to move from incident to incident, sometimes reading upwards before moving sideways. The entry into Jerusalem occupies an unusually generous space. The Crucifixion arrests the whole procession of little rectangles.",
+    "Imagine walking all the way round the Maestà when it was new. Under the Virgin’s feet an inscription asks her to bring peace to Siena and life to Duccio, who painted her. Near the front kneel local saints. Behind, in the Passion sequence, you have to move from incident to incident, sometimes reading upwards before moving sideways. The entry into Jerusalem occupies an unusually generous space. The Crucifixion arrests the whole procession of little rectangles.",
     "!1_9",
     "Below the main tier, episodes from the childhood of Christ once alternated with prophets. In this Annunciation a column stands almost on the line separating the visitor from the woman he addresses. Can your eye get round it? A little architectural obstruction makes the distance between them feel real.",
     "The altarpiece was dismantled in the eighteenth century. Cutting the painted faces apart and dispersing sections turned parts of a single argument into independent works. The National Gallery in London and the National Gallery of Art in Washington now give us quite different fragments of the experience. Matching woods, mouldings, scale and the direction of a glance can all help reconstruct a lost neighbour.",
@@ -51,8 +51,8 @@ const library={
     "The building occupies ground once used for public spectacle. Inside, the narrative begins with the humiliation of Joachim, turned away from the Temple because he has no children. There is a long wait before we reach the birth of Christ. Giotto gives the childless couple time to separate, receive news and meet again at the Golden Gate. The meeting works because we have already seen what it cost them to be apart.",
     "#What holds a crowd together?",
     "In the arrest of Christ, isolate the heads along the skyline. Almost all are seen in fragments. We supply bodies for them and so invent a much larger crowd than the painter has actually had to accommodate. Farther down, Peter slices off an ear while the central pair remain almost motionless. One square of plaster can contain several speeds of action.",
-    "Giotto makes an equally subtle calculation in the fictive marble dado below the stories. Virtues and Vices masquerade as stone figures along the two walls. At the end of the walk, the Last Judgement gives their opposition a destination. It is possible to read the chapel horizontally as a history, across the nave as a set of correspondences, or bodily as a route towards a decision.",
-    "#The itinerant employer",
+    "Giotto makes an equally subtle calculation below the stories, where the dado is painted to look like marble. Virtues and Vices masquerade as stone figures along the two walls. At the end of the walk, the Last Judgement gives their opposition a destination. It is possible to read the chapel horizontally as a history, across the nave as a set of correspondences, or bodily as a route towards a decision.",
+    "#Two families at Santa Croce",
     "For the Bardi chapel at Santa Croce, the story was the life of Francis. The renunciation of worldly goods must have carried a particular charge in a chapel belonging to a banking family. In another chapel the Peruzzi celebrated the two Saint Johns. Damage to the more fragile dry painting in the Peruzzi cycle makes comparison between the two commissions exceptionally treacherous."
    ],
    "refs": [
@@ -101,7 +101,7 @@ const library={
     "In Florence Ambrogio painted stories of Saint Nicholas for San Procolo. In one, the saint secretly provides money to save three impoverished daughters. How can the audience see a charitable act whose moral excellence depends upon its going unseen? The painter lets us look through the side of a house. We have access to the room that the donor himself stays outside.",
     "!4_5",
     "Follow the receding lines of the pavement in the Annunciation of 1344. Where does the room end? The gold behind the two figures refuses to become a distant wall. Ambrogio could construct an extraordinarily persuasive patch of floor and still want a field of light beyond it. Both choices are active.",
-    "The dates matter. The city, the house and the tiled floor all precede Brunelleschi’s experiments by generations. Anyone using the word “discovery” about perspective needs to explain exactly what was discovered."
+    "The dates matter. The painted city, the house in the story of Saint Nicholas and the tiled floor of the Annunciation all precede Brunelleschi’s experiments by generations. Anyone using the word “discovery” about perspective needs to explain exactly what was discovered."
    ],
    "refs": [
     "4.0",
@@ -139,7 +139,7 @@ const library={
   "^r5Tomb",
     "A visitor who came to pray for the founder had to walk past the founder already at prayer. The duke’s permanent submission at the doorway made it almost impossible to enter the church without noticing who had paid for it.",
     "#A collaboration in colour",
-    "An account that names Jean Malouel as responsible for colour preserves a fact that the present appearance of the stone can easily obscure. Look at the surviving colour on the folds of Jeremiah’s mantle. Compare it with the stretch of hard stone left exposed at the turn of his head. His lost spectacles add metal to the materials needed to give a prophet the appearance of reading. The finished figure belonged in the accounts of several trades.",
+    "One account names Jean Malouel as responsible for the colour. Look at what survives on the folds of Jeremiah’s mantle. Compare it with the stretch of hard stone left exposed at the turn of his head. His lost spectacles add metal to the materials needed to give a prophet the appearance of reading. The finished figure belonged in the accounts of several trades.",
   "^r5Site",
     "Follow the curl at the edge of the scroll. It prepares you to move from one face of the monument to another. Yet a visitor who knows how to walk round the surviving base still has to ask what happened overhead. Susie Nash reconstructs the kneeling Magdalene as the sole figure at the foot of the cross rather than part of a standard mourning group. Her proposal changes where you would expect to stop and what you would have seen when you looked up above Jeremiah and David. The present stone supplies evidence for an orientation. To recover the work as commissioned we also need the accounts and the history of the lost figures.",
   "^r5Cross",
@@ -232,7 +232,7 @@ const library={
   "^r5Pisa",
   "The notes turn a familiar museum picture back into one part of a chapel. Giuliano had paid for building, for holders for lights and for a curtain. A painted cover and frontal belonged to the altar itself. The small lutes in the London panel extend the equipment into the painted space. Look at the angles at which the lute bodies turn across the steps. Some of the objects paid for in the accounts would have projected towards a person approaching the altar. Masaccio could achieve a comparable effect with the short edges visible on a flat board.",
   "^r5Pisa",
-  "The current room was subsequently remodelled. The original position of the chapel is debated. Proposals for reconstructing the painted panels also depend on what is accepted as part of the commission. Gordon distinguishes several identifications of family name saints from what can be recovered of the main framing. A proposed name can guide the search for a panel. It cannot supply a missing edge, or tell us how high the figure was visible above the altar.",
+  "The room has since been remodelled. The original position of the chapel is debated. Proposals for reconstructing the painted panels also depend on what is accepted as part of the commission. Gordon keeps the evidence for the main frame separate from the attempts to identify saints who shared the family’s names. A proposed name can guide the search for a panel. It cannot supply a missing edge or tell us how high above the altar the figure could be seen.",
   "^r5Pisa"
    ],
    "refs": [
@@ -389,7 +389,7 @@ const library={
     "72.0",
     "83.2"
    ],
-   "shop": "Squarcione was master and adoptive father. Nicolò Pizzolo was a colleague at the Ovetari Chapel. Giovanni Bellini became a brother-in-law. In Mantua Andrea’s own sons, including Francesco and Ludovico, helped carry the family business through large undertakings and the difficulties following his death."
+   "shop": "Squarcione was master and adoptive father. Nicolò Pizzolo was a colleague at the Ovetari Chapel. The traditional family tree makes Giovanni Bellini Andrea’s brother-in-law. In Mantua Andrea’s own sons, including Francesco and Ludovico, helped carry the family business through large undertakings and the difficulties following his death."
   },
   "a17": {
    "lines": [

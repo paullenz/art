@@ -75,7 +75,7 @@ extend(12,{
     "https://www.museabrugge.be/volumes/general/PERSMAP_DEF_EN_mail_update.pdf#page=9"
   ]
 },`#A second employer in Bruges
-Joris van der Paele, a canon of Saint Donatian’s, could endow services in the church long after his own death. A painted likeness kept his identity before those who used the church in subsequent years. Van Eyck represented the canon kneeling near the Virgin, with his reading momentarily interrupted.
+Joris van der Paele, a canon of Saint Donatian’s, could endow services to be held in the church long after his own death. A painted likeness kept his identity before those who used the church in subsequent years. Van Eyck represented the canon kneeling near the Virgin, with his reading momentarily interrupted.
 Musea Brugge interprets the picture as a memorial for the canon. The striking thing about this memorial is that its subject was still alive when the painter finished it. Joris had time to make further provision for the future. And here a discrepancy opens up between two of the best sources we have.
 ^study11_f12
 #A sentence with two authors
@@ -119,7 +119,7 @@ At the head of the bed an angel tries to draw the man’s attention towards a cr
 ^study11_e21
 An illustrated tradition of teaching people how to die well, the Ars moriendi, gave Bosch an audience accustomed to thinking of the last moments as a contest. A painter could keep that contest open as long as a picture remained on view. Every return to the room catches the same man with just enough time left.
 #The age of an oak
-In Washington’s account of the technical research, boards associated with the dispersed ensemble came from the same oak, felled sometime after 1486. The year supplies an earliest limit for the use of the wood. It cannot tell us how long a merchant held the boards, when a joiner prepared them or who stood in front of the finished work to accept delivery.
+According to the National Gallery of Art in Washington, boards associated with Death and the Miser and its now scattered companion panels came from the same oak, felled sometime after 1486. That date sets a limit on how early the wood could have been used. It cannot tell us how long a merchant held the boards, when a joiner prepared them or who stood in front of the finished work to accept delivery.
 ^study11_h21
 Even the position of the panel has a history of disagreement. The gallery’s object entry entertains a left wing. In the recorded discussion Kaywin Feldman puts it on the inside of the right. Describing the picture as a surviving wing leaves room to investigate an important consequence of that difference. When the work opened, did Death enter from the outer edge of the whole ensemble or from the direction of the lost central scene?
 ^study11_e21

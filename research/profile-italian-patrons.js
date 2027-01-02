@@ -37,7 +37,7 @@ extend(16,{
   ]
 },`#A duke comes to see work in progress
 On 26 August 1486 a letter about the visit of Ercole d’Este to Mantua recorded a stop on the Duke of Ferrara’s itinerary. He had been taken to see Mantegna’s Triumphs of Caesar. In the life of a court artist there must have been many occasions when an important guest wanted to see something before it was ready. Few can have been quite as revealing as this one. The cycle probably occupied Mantegna intermittently until shortly before his death in 1506.
-What could Ercole have seen? The letter leaves us without a count of finished pictures. Even the identity of the original commissioner is less secure than one might expect. The Royal Collection favours Francesco II Gonzaga, who had succeeded as marquis in 1484. The letter gives us a firmer foothold in the social life of the paintings. Whatever stage the work had reached, the Gonzaga already had something worth showing a neighbouring ruler.
+What could Ercole have seen? The letter leaves us without a count of finished pictures. Even the identity of the original commissioner is less secure than one might expect. The Royal Collection favours Francesco II Gonzaga, who had succeeded as marquis in 1484. Whatever stage the work had reached, the Gonzaga already had something worth showing a neighbouring ruler.
 ^italy10_m16
 ^italy10_i16
 There is an advantage to a court in showing a visitor an unfinished undertaking. A completed painting testifies to money once spent. A whole procession gradually taking shape under the eye of a resident artist gives a visitor some idea of the resources a household can continue to command. For Andrea it meant that the spectacle of his own industry could form part of the entertainment.
@@ -190,7 +190,7 @@ A continuous pale background would make each dancing body easy to pick out. The 
 ^italy10_k9
 Across the crossing Luca supplied words as well as bodies. The text of Psalm 150 runs beneath the musicians, calling on a succession of instruments to praise God. Reading a list and watching the dancers afford two ways of anticipating a sound. With Luca we can wait for the next instrument to have its turn. With Donatello we can feel a recurrent accent even when the organ is silent.
 ^italy10_i9
-Compare the two heads below Donatello’s gallery with the children in the frieze. A head can stand alone against the support where the other figures need a stretch of marble in which to dance. The Opera’s catalogue identifies a reference to the second bronze head in an account of October 1439. A 1456 entry concerns the gilding of the heads. The accounts give those pieces a history at the level of casting and finishing. Whether they are prophets and how much work to assign to Donatello or to another sculptor remain questions to put to the objects and compare with other evidence.
+Compare the two heads below Donatello’s gallery with the children in the frieze. A head can stand alone against the support where the other figures need a stretch of marble in which to dance. The Opera’s catalogue identifies a reference to the second bronze head in an account of October 1439. A 1456 entry concerns the gilding of the heads. The accounts tell us about casting and finishing. To decide whether the heads represent prophets and how much of the work to attribute to Donatello or to another sculptor, we still have to compare the heads themselves with other evidence.
 ^r5Choir
 ^italy10_k9`)
 extend(23,{
@@ -266,6 +266,6 @@ After the Second World War the lower panels went to San Marco and the upper one 
 #An attribution that changed rooms
 The Thebaid now shown with Angelico’s works at San Marco entered the Uffizi collection under the name of Gherardo Starnina. The Uffizi records that Roberto Longhi associated it with Angelico’s early career in 1940. That attribution gained wider acceptance only later.
 ^italy10_u11b
-A landscape crowded with monks, animals and small acts of care can look like a catalogue of Angelico’s interests. It is safer to say that the panel fits a Florentine taste for images of monastic life and that its attribution has been debated. We can speak with much greater confidence about the period’s appetite for contemplative narrative than we can about what this picture adds to Angelico’s range.
+A landscape crowded with monks, animals and small acts of care can look like a catalogue of Angelico’s interests. Given the history of the attribution, the panel is firmer evidence of a Florentine taste for stories of monastic life than of Angelico’s own range.
 ^italy10_desert`)
 })()
