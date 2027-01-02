@@ -8,3 +8,5 @@
 .reading .optionalReading[open]>summary{font-weight:600}
 .reading .optionalReading>p{font-size:clamp(17px,1.3vw,19px);margin:14px 0}
 .reading .optionalReading>.reading-link{margin-block:6px 16px}
+.studyChoice{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer;font:16px/1.5 system-ui}
+.studyChoice input{flex:none;width:20px;height:20px;accent-color:var(--red)}

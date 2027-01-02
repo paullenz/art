@@ -334,7 +334,7 @@ const pictureNotes = {
   "194_1": [
     "Under a blue roof on the right, five small faces appear in a row. One has the gable to itself. The other four have an arch apiece along the front.",
     "Below them a tall column comes down almost on top of the first letter of the text. A whole person has got into that letter. For a book this small the house has an extraordinary number of storeys.",
-    "In her will Jeanne d’Évreux picked this little book out for Charles V. How would anyone sorting through the royal possessions know which one to give him? Jeanne specified the one Pucelle had illuminated. A queen making quite sure the right book went to the right person has done the painter an immense service."
+    "Jeanne d’Évreux left the whole houseful to Charles V. In her will she singled out this book by naming the man who illuminated it, Jean Pucelle."
   ],
   "195_1": [
     "A sword tilts up towards the edge of the lid. Three faces have crowded in behind the blade. One man has got so far forward that the steel seems to pass directly in front of his eye.",
@@ -528,7 +528,7 @@ const pictureNotes = {
   "212_1": [
     "A corner of white cloth has found its way into the earthenware bowl. The end of a string of sausages comes down almost as far on the right. A thin dark line comes out of the bowl between the two.",
     "It looks like the handle of a spoon. It runs straight back up into the tangle of links. You could spend quite a while working out how to get a spoonful out of this dish without disturbing the butcher’s arrangements.",
-    "What would single this stall out from the other versions Aertsen’s customers could buy? The conservators in Raleigh make a case for theirs having come first. In infrared they could see the drawing underneath and, more tellingly, the places where Aertsen had changed his mind. A copyist would have been spared quite a lot of the trouble of laying out the stock."
+    "How much of that tangle would survive a second attempt at painting the stall? In Raleigh the conservators could see Aertsen having second thoughts even as he worked. In places the drawing they found in infrared differs from the finished painting. That is one reason they believe this version came first."
   ],
   "212_2": [
     "The writer has had to squeeze the last few letters of the second line up against the edge of the frame. Much the same difficulty arises on the line below.",

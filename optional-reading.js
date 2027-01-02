@@ -1,6 +1,30 @@
 // Keep assignments beside the passages and sources they use. readPart can
 // still find the original heading, even when a whole section is optional.
 const OptionalReading=(()=>{
+ // A lesson can lend its context to a reading without enrolling the visitor
+ // on their next trip to the site. Only the explicit switch persists in a tab.
+ const key='looking.activities.v1'
+ let enabled=false
+ try{enabled=sessionStorage.getItem(key)==='on'}catch{}
+ const courseLink=hash=>/^#course(?:\/|$)/.test(hash||'')
+ function active(){
+  return enabled||courseLink(location.hash)||courseLink(history.state?.origin?.hash)||history.state?.fromLesson===true
+ }
+ function settings(){
+  const cover=main.querySelector('.courseCover')
+  if(!cover)return
+  const label=document.createElement('label')
+  label.className='studyChoice'
+  const input=document.createElement('input')
+  input.type='checkbox'
+  input.checked=enabled
+  input.onchange=()=>{
+   enabled=input.checked
+   try{sessionStorage.setItem(key,enabled?'on':'off')}catch{}
+  }
+  label.append(input,'Show course links and activities when I browse the site in this tab')
+  cover.after(label)
+ }
  const names={
   'A courtroom exercise':'Who ordered paintings after the plague?',
   'An attribution exercise':'Whose drawing is it?',
@@ -124,6 +148,32 @@ const OptionalReading=(()=>{
     else if(prompts[page]||page==='a44')mixed(page,p)
    }
   }
+  if(active())return
+  // Keep the original section ids. Saved places, walk steps and links from
+  // pictures all refer to these numbers, including on older bookmarks.
+  for(const block of reading.querySelectorAll('.optionalSection')){
+   const id=block.querySelector('h2[id^="part-"]')?.id.slice(5)
+   reading.querySelector('.essay-list button[onclick="readPart('+id+')"]')?.closest('li')?.remove()
+   block.remove()
+  }
+  reading.querySelectorAll('.optionalReading').forEach(el=>el.remove())
+  const contents=reading.querySelector('.essay-list')
+  if(contents)contents.querySelector('summary').textContent='In this essay · '+contents.querySelectorAll('button').length+' sections'
  }
- return {prepare,title}
+ // Dürer’s geometry can be read in the room or tried with a pencil.
+ const lute=[
+  ['There is an easier way to begin. Draw a line','Imagine the table from above. The frame stands between your eye and the lute. A thread leads from your eye through the frame to a point on the lute, a little to the left of centre. Your colleague marks the spot where the thread passes through.'],
+  ['Join the eye to the cross.', 'Now slide the lute twice as far away, keeping it the same distance to the left. At the frame the thread passes only half as far from the centre. A piece of wood that has moved directly away from you appears to have moved sideways.'],
+  ['Try making a third cross', 'Move the lute twice as far to the left as well and the thread comes straight back to the first mark. Two points, quite a distance apart on the table, have given your colleague exactly the same place to put a dot. Which can you actually see?'],
+  ['It is worth trying the change from the overhead view on our piece of paper to the side view in the woodcut.', 'Dürer now gives us a view from the side.'],
+  ['The taut line supplies two pieces of information', 'A thread running from the wall to the lute settles two questions at once. Where does it cross the frame from left to right, and how far up? We could have put two points on top of one another in our view from above. Seen from the side, one might belong to the belly of the lute and the other to a string.'],
+  ['Now put a piece of string through a real opening and consider what happens when you try to take it to a point on the instrument hidden behind the swelling body of the lute. There is no particular difficulty in drawing such a ray on our plan.', 'Suppose the assistant tries to take the end of the string to a point on the far side of the lute. On paper a line could go straight through the instrument.']
+ ]
+ function prose(id,line){
+  if(id!=='t11'||active())return line
+  const row=lute.find(([start])=>line.startsWith(start))
+  if(!row)return line
+  return row[0].endsWith('woodcut.')||row[0].endsWith('plan.')?line.replace(...row):row[1]
+ }
+ return {prepare,title,active,settings,courseLink,prose}
 })()

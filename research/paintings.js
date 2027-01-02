@@ -16,7 +16,7 @@ function paintingRoom(){
  main.innerHTML=`<section class="paintRoom"><small><a href="#gallery">Gallery</a> / Albrecht Dürer</small>
  <h1>Dürer in paint</h1>
  <div class="paintDesk"><div id="paintFrame"></div>
- <article><label for="sequence">Looking exercise</label><select id="sequence">${groups.map(([name],i)=>'<option value="'+i+'">'+name+'</option>').join('')}</select>
+ <article><label for="sequence">Choose a view</label><select id="sequence">${groups.map(([name],i)=>'<option value="'+i+'">'+name+'</option>').join('')}</select>
  <div id="panelText" aria-live="polite"></div>
  <button id="turnPanel"></button>
  <div id="panelActions" class="row"></div>

@@ -17,7 +17,7 @@ function printRoom(){
  <p>Start with both photographs at equal height. Push the slider to either end. Then align the printed areas and try again. The edges of the photographs now fall outside the frame.</p>
  <p>The two sheets are in The Metropolitan Museum of Art. Each accession number opens a study with measurements and the source photograph. The screen gives no absolute scale. A shift in position or tone can come from the camera or this rough alignment. What would persuade you that the plate itself had changed?</p>
  <h2>From copper to wood</h2>
- <p>Follow a white gap between two hairs in <a href="#43_15">Frederick’s beard</a>. Find another in the mane of a horse in <a href="#43_6">The Four Horsemen</a>. In which case could the cutter have made the white line with a stroke of the tool? Sketch a cross-section through each surface and mark where the ink would sit.</p>
+ <p>Follow a white gap between two hairs in <a href="#43_15">Frederick’s beard</a>. Find another in the mane of a horse in <a href="#43_6">The Four Horsemen</a>. In which case could the cutter have made the white line with a stroke of the tool? On the wood the ink catches the raised surface. In the copper it sits down in the cuts.</p>
  </article></div>
  <h2>Who paid for the journey?</h2>
  <p>For <a href="#a43">Dürer’s Venice letters</a>, look in section 13 of his biography, <i>The amethyst and the dish of fish</i>. You’ll find <i>The bishop’s pass</i> in section 20 of the essay on <a href="#t59">the print trade</a>. Keep a running account for one of the journeys. Give gifts their own column. Which would have cost the most to replace with money?</p>

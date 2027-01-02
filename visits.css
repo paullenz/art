@@ -94,7 +94,15 @@
 }
 @media screen{.paperInfo{display:none}}
 @media print{
- .field div.pause{break-before:page}
+ .field div.coursePause{break-before:page}
  .field div.pause~p:first-of-type{break-inside:avoid}
- .field:has(div.pause)::after{content:"Written comparison";display:block;font-weight:bold;margin-top:8mm;line-height:10mm;height:150mm;background:repeating-linear-gradient(transparent 0 9.8mm,#ccc 9.8mm 10mm);print-color-adjust:exact}
+ .field:has(div.coursePause)::after{content:"Written comparison";display:block;font-weight:bold;margin-top:8mm;line-height:10mm;height:150mm;background:repeating-linear-gradient(transparent 0 9.8mm,#ccc 9.8mm 10mm);print-color-adjust:exact}
+}
+.field .visitNotebook{margin-block:1.3em;border-block:1px solid var(--line)}
+.field .visitNotebook>summary{padding:13px 0}
+.field .visitNotebook[open]{padding-bottom:16px}
+.field .fieldTools [hidden]{display:none}
+.field .fieldTools:not(:has(button:not([hidden]))){margin:0}
+@media print{
+ .field .visitNotebook:not([open]){display:none}
 }

@@ -90,7 +90,7 @@ const Explore=(()=>{
       ["Making the impossible work", "43_18", "guide/oddities"],
       ["From a capital A to a human body", "43_31", "guide/drawing"],
       ["Holding still in stone", "165_4", "guide/stone"]],
-    20:[['Who else is in the room?','12_1','discover/12_1','guide/glass','compare/12_1/48_1'],['The working year','42_23','guide/harvest','42_25','compare/42_1/42_25'],['Reading a portrait','44_4','discover/44_4','guide/faces','30_4'],
+    20:[['Who else is in the room?','12_1','discover/12_1','guide/glass','compare/359_1/35_2'],['The working year','42_23','guide/harvest','42_25','compare/42_1/42_25'],['Reading a portrait','44_4','discover/44_4','guide/faces','30_4'],
       ["The price of gold", "50_2", "discover/50_2", "guide/money", "compare/12_1/48_1"],
       ["Painting yourself at work", "68_1", "discover/68_1", "guide/self", "155_2"],
       ["How to look prosperous", "32_7", "discover/32_7", "guide/dress", "compare/30_4/32_7"],

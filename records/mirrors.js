@@ -13,7 +13,8 @@ const MirrorRoute = (() => {
   ]
   const titles = new Map([['ideas','Ideas'],['compare/12_1/12_10','Room and detail'],['compare/12_1/48_1','The two mirrors'],['course/14','Week 14 · The problem of symbols']])
   const name = key => titles.get(key) || entry(key).title
-  const known = key => key==='ideas'||steps.some(([target])=>target===key)
+  const available = ([target]) => target!=='course/14'||OptionalReading.active()
+  const known = key => key==='ideas'||steps.some(step=>step[0]===key&&available(step))
   let origin = 'ideas'
   function render(key) {
     origin = known(key) ? key : 'ideas'
@@ -22,7 +23,7 @@ const MirrorRoute = (() => {
       <h1>Mirrors and spectatorship</h1>
       <p class="lead">Where does the painter put you? Start with the room in the Arnolfini Portrait or the street outside a goldsmith’s shop. Each reflection shows something beyond the picture’s edge.</p>
       <p>${link(origin,'← Back to '+name(origin))}</p>
-      <ol class="mirrorStops">${steps.map(([id,title,why],i)=>`<li class="thread">
+      <ol class="mirrorStops">${steps.filter(available).map(([id,title,why],i)=>`<li class="thread">
         <small>0${i+1} · ${title}</small><h2>${link(id,name(id))}</h2><p>${why}</p>
       </li>`).join('')}</ol>
       <p>${link(origin,'← Back to '+name(origin))}</p>

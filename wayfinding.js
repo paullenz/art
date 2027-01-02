@@ -42,13 +42,18 @@ const Wayfinding=(()=>{
     if(!a||e.defaultPrevented||e.ctrlKey||e.altKey||e.shiftKey||e.metaKey||e.button||a.hash===location.hash)return
     const hash=location.hash||'#home'
     const name=main.querySelector('h1')?.innerText.trim()||document.title.split(' · ')[0]
-    pending={target:a.hash,origin:{hash,name:hash==='#home'?'Home':name}}
+    // Keep the lesson on the same field trip, including changes of duration.
+    const fromLesson=hash.startsWith('#visits')&&a.hash.startsWith('#visits')&&
+      (OptionalReading.courseLink(history.state?.origin?.hash)||history.state?.fromLesson===true)
+    const nav=pending={target:a.hash,origin:{hash,name:hash==='#home'?'Home':name},fromLesson}
+    // Some return links use history.back(). Keep the stored origin on those entries.
+    setTimeout(()=>{if(pending===nav&&e.defaultPrevented)pending=null},0)
     history.replaceState({...history.state,place:{hash,y:scrollY,target:a.hash}},'')
   },true)
   function begin(){
     watch?.disconnect()
     controller?.abort()
-    if(pending&&pending.target===location.hash)history.replaceState({...history.state,origin:pending.origin},'')
+    if(pending&&pending.target===location.hash&&!history.state?.visit)history.replaceState({...history.state,origin:pending.origin,fromLesson:pending.fromLesson},'')
     pending=null
   }
   function wayBack(page,l){
@@ -125,13 +130,16 @@ const Wayfinding=(()=>{
   }
   function reader(page){
     const reading=main.querySelector('.reading')
-    const sections=[...main.querySelectorAll('.reading .passage h2[id^="part-"]')]
+    let sections=[...main.querySelectorAll('.reading .passage h2[id^="part-"]')]
     if(!reading||!sections.length)return
     // On a first visit the chapter arrives after the detail page.
     reading.querySelectorAll('.guided[data-guide]').forEach(initLooking)
     if(page==='a42')BruegelPlates.illustrate(sections)
     Explore.illustrate(page,sections)
     OptionalReading.prepare(page,reading)
+    const optional=sections.filter(h=>h.closest('.optionalSection')).map(h=>h.textContent)
+    sections=sections.filter(h=>h.isConnected)
+    if(!sections.length)return
     const id=entry(page).im||page
     const mins=Math.max(1,Math.round([...reading.querySelectorAll('.passage p:not(.optionalReading p)')].reduce((n,p)=>n+p.textContent.trim().split(/\s+/).length,0)/220))
     const bar=document.createElement('div')
@@ -164,7 +172,7 @@ const Wayfinding=(()=>{
       const i=Math.max(0,sections.findLastIndex(h=>h.getBoundingClientRect().top<=threshold))
       if(remembered!==i&&sections[i].getBoundingClientRect().top<innerHeight*.6&&reading.getBoundingClientRect().bottom>100){
         remembered=i
-        ReadingRoom.bookmark(page,sections[i],i)
+        ReadingRoom.bookmark(page,sections[i],Number(sections[i].id.slice(5)),optional)
       }
       if(current!==i){
         current=i
@@ -177,8 +185,9 @@ const Wayfinding=(()=>{
     window.addEventListener('scroll',update,{passive:true,signal:controller.signal})
     update()
     const [,part,n]=location.hash.split('/')
-    if(part==='section'&&sections[Number(n)-1]&&!history.state?.place){
-      requestAnimationFrame(()=>{if(reading.isConnected)readPart(sections[n-1].id.slice(5))})
+    if(part==='section'&&Number(n)>0&&!history.state?.place){
+      const target=sections.find(h=>Number(h.id.slice(5))>=Number(n)-1)||sections.at(-1)
+      requestAnimationFrame(()=>{if(reading.isConnected)readPart(target.id.slice(5))})
     }
   }
   function after(page,l,r){

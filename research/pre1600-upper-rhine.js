@@ -73,6 +73,6 @@ work(336237,'Group of Seven Horses',1534,'1534','Woodcut','33.54.2',[600,404],'S
 'The museum suggests that stallions might be competing for a mare. Test the suggestion. Make a little diagram with an arrow for the direction in which each head faces. Mark any point at which teeth actually meet flesh. How far can you get in explaining the violence before you need information from the other two sheets?',
 '^cat136_5',
 '~136_1/43_1',
-'Return to Dürer’s Adam and Eve and inventory the animals in his forest. A viewer who knows Genesis can identify the animal whose intervention will change everything. Bring that expectation back to Baldung’s two forests in turn. In one a human gathering has commandeered the powers of the natural world. In the other it is difficult to find any place for a human being at all. Try writing a caption for the horses which preserves that difficulty even after you have supplied a possible explanation for the fight.'],
+'Dürer has quite a menagerie in the forest around Adam and Eve. A viewer who knows Genesis can identify the animal whose intervention will change everything. Bring that expectation back to Baldung’s two forests in turn. In one a human gathering has commandeered the powers of the natural world. In the other it is difficult to find any place for a human being at all.'],
 ['A forest in two workshops','Compare the passages of light that separate bodies from trees in Baldung’s woodcut and Dürer’s engraving. Which effects depend on the printing process?','43_1'])
 })()

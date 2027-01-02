@@ -84,7 +84,7 @@ const BrugesPilot = (() => {
     const other=lesson.views.find(k=>k!==id)
     return lines.map(([label,c])=>'<p><strong>'+label+'</strong> · '+htmlText(c.statement)+' '+
       c.sources.map(k=>sourceLink(get(k).url,k==='ng'?'Gallery':'Campbell')).join(' · ')+'</p>').join('')+
-      '<p>'+link(other,id==='12_1'?'Look into the mirror':'Return to the full panel')+' · '+link(lesson.route.slice(1),lesson.label)+'</p>'
+      '<p>'+link(other,id==='12_1'?'Look into the mirror':'Return to the full panel')+(OptionalReading.active()?' · '+link(lesson.route.slice(1),lesson.label):'')+'</p>'
   }
   function scaleRecord(){
     if(!ready) return null

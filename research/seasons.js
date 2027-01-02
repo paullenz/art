@@ -39,7 +39,7 @@ function seasonsRoom(){
  <h2>The working day</h2>${shelf('83_2','82_1','67_1')}
  <h2>Roads and processions</h2>${shelf('51_1','67_2','54_2','62_2')}
  <h2>Through an opening</h2>${shelf('45_1','55_1','64_1')}
- <p><a href="#course/9">Week 9 · Courts, workshops and portable splendour →</a></p></section>`
+ ${OptionalReading.active()?'<p><a href="#course/9">Week 9 · Courts, workshops and portable splendour →</a></p>':''}</section>`
  const buttons=[...document.querySelectorAll('#yearRoom button')]
  function show(i){
   const [,s,k,q]=slots[i]

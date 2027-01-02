@@ -377,9 +377,9 @@ const [A,W,T]=[
      "Dies in Rome"
     ]
    ],
-   "p": "Stand in front of a wall and imagine seeing the underside of a vaulted ceiling through it. Masaccio’s trick depends on knowing roughly where your eyes will be.",
+   "p": "At twenty Masaccio was a member of the painters’ guild in Florence. By the time he died in Rome his younger brother, also a painter, was barely older than that.",
    "q": "Born Tommaso in the Valdarno, he shared work at the Brancacci Chapel with Masolino. In the Tribute Money a tax demand sets off a sequence in which Peter appears three times. The direction of the shadows helps persuade us that all three moments belong to one place.",
-   "r": "Back at the Trinity in Santa Maria Novella, the donors kneel on our side of the painted threshold. Beneath them lies a skeleton. Raise your eyes from the skeleton to the top of the cross and you have travelled from death to salvation.",
+   "r": "In the Trinity in Santa Maria Novella the journey runs up the wall. A skeleton lies beneath two kneeling Florentines. Above them are Mary and John, then Christ on the cross and finally the face of God the Father, just below the crown of the vault.",
    "keys": [
     "10_7",
     "10_3",
@@ -1797,7 +1797,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/masaccio-holy-trinity/",
    "p": "A convincing hole in a wall begins with a decision about the height of somebody’s eyes.",
    "q": "Brunelleschi’s lost demonstrations are known through later accounts. Alberti described a construction in writing in the 1430s. In a central perspective, parallel edges running directly away from the viewer appear to meet at one point. The horizontal line through it gives the eye level.",
-   "r": "Extend two long edges of the rows of squares in Masaccio’s ceiling with a ruler. Where do they meet in relation to the kneeling donors? What happens if you crouch?"
+   "r": "In a church that line has a curious consequence. A visitor of the right height can walk up the nave and arrive, for an instant, in precisely the place a painter had in mind several hundred years earlier."
   },
   {
    "id": "t12",

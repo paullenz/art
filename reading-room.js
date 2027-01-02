@@ -86,11 +86,11 @@ const ReadingRoom=(()=>{
     const next=[...new Set([...valid,...recent()])].slice(0,18)
     if(changed||next.join()!==recent().join()){state.recent=next;write()}
   }
-  function bookmark(page,h,i){
+  function bookmark(page,h,i,optional){
     const section=h.closest('.passage')
     const ids=[...(section?.querySelectorAll('img[data-picture]')||[])].map(img=>img.dataset.picture)
     focusOn([...ids,entry(page)?.im])
-    state.essay={at:Date.now(),page,title:h.textContent,part:i+1}
+    state.essay={at:Date.now(),page,title:h.textContent,part:i+1,optional}
     opened.add(page+'/section/'+(i+1))
     write()
   }
@@ -106,7 +106,14 @@ const ReadingRoom=(()=>{
     const headings=periodEssay(o.id).lines.filter(x=>x.startsWith('#')).map(x=>OptionalReading.title(x.slice(1)))
     const part=headings.indexOf(OptionalReading.title(last.title))+1||Math.min(last.part,headings.length)
     if(!headings[part-1])return ''
-    return `<a class="resumeReading" href="#${o.id}/section/${part}"><strong>Continue reading</strong><span>${o.title} · ${part}. ${htmlText(headings[part-1])}</span><b>→</b></a>`
+    // The URL counts every section. The number on the card counts the
+    // same headings as the reader menu. Old bookmarks still open the essay.
+    const hidden=OptionalReading.active()?[]:last.optional
+    const visible=headings.map((title,i)=>({title,part:i+1})).filter(h=>!Array.isArray(hidden)||!hidden.includes(h.title))
+    const target=visible.find(h=>h.part>=part)||visible.at(-1)
+    if(!target)return ''
+    const label=Array.isArray(hidden)?' · '+(visible.indexOf(target)+1)+'. '+htmlText(target.title):''
+    return `<a class="resumeReading" href="#${o.id}/section/${target.part}"><strong>Continue reading</strong><span>${o.title}${label}</span><b>→</b></a>`
   }
   function favourite(id){
     return `<button type="button" class="savePicture" data-save="${id}" aria-pressed="${!!store[id]?.Favourite}">${store[id]?.Favourite?'♥ Saved':'♡ Favourite'}</button>`
@@ -145,7 +152,7 @@ const ReadingRoom=(()=>{
       <div class="roomCards">${list.map(([date,url,id,name,why])=>card(url,id,name,why,pretty(date))).join('')}</div></section>`
   }
   const invitations={
-    '12_1/48_1':'Van Eyck hangs his mirror on a wall. Petrus Christus puts his on the counter, just where a customer might lean over it.',
+    '12_1/48_1':'Two painters have given us a very good view of the glass. Who made the frames?',
     '19_8/20_4':'Look for the white fur of Maria’s collar. It’s easier to pick out in the crowded altarpiece than her face.',
     '210_2/210_3':'The outline of Mercury’s back gives no hint of the elbow pointing straight at us in the other photograph.',
     '219_1/219_2':'Lucia looks up from a chessboard in her sister’s painting. Two years later she paints herself looking up from a book.',

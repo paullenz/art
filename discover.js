@@ -37,12 +37,12 @@ const Discover=(()=>{
        "Brunelleschi made this bronze relief in a competition for the doors of the Florentine baptistery. His rival had the same story and the same cramped outline. Watch what happens to the gap between the angel’s arm and Abraham’s."
      ],
      'compare/7_4/8_8','Compare Ghiberti’s entry with Brunelleschi’s'],
-    ['42_1','A little space under the pear tree', 'At midday under a pear tree, one man has secured an extravagant amount of space.',
+    ['42_1','A little space under the pear tree', 'A whole working day in white shirts and bits of linen.',
      [
-       "His companions have tucked their feet out of one another’s way. The sleeper has a stretch of stubble all to himself.",
-       "Just beyond him a man carrying a load comes towards us through a narrow opening in the grain.",
-       "The Antwerp merchant Nicolaes Jongelinck owned a series of landscapes in which Bruegel followed the work of the year. Here you can tell how far the harvest has got by the amount of stubble.",
-       "Somebody had to cut quite a lot of grain to make room for that nap."
+       "The whitest patch under this tree is quite low down in the picture. All round it are patches of much the same shape but different colours. The harvesters have brought their lunch out into the field.",
+       "A little way up the slope a second patch of white catches the light. A person in a white shirt is still at work, bent almost double. Further on there’s another.",
+       "What a lot you can tell about the progress of the meal from the position of a white shirt. At the right a back bends towards the food. Further back somebody has tilted a jug up for a drink.",
+       "And on the left of the trunk one white sleeve has found its way behind a head. I hope its owner gets a good long sleep."
      ],
      'seasons','Follow the year through Bruegel’s landscapes'],
     ['44_1','A change of position', 'There’s a place from which Holbein’s ambassadors are almost impossible to see. From there the object at their feet looks perfectly ordinary.',
@@ -85,10 +85,10 @@ const Discover=(()=>{
      [
        "At the right-hand end of the counter a little round mirror catches two men and a falcon. Behind them runs a street.",
        "The shelves are so full and the customers so close that it comes as a surprise to find a whole town at our backs. The glass bulges towards us, squeezing the buildings into the curve of its rim.",
-       "The Met has a suggestion about the couple in the shop. In 1449, the date on the painting, Philip the Good commissioned a wedding gift for Mary of Guelders from the Bruges goldsmith Willem van Vleuten. Could these customers be Mary and James II of Scotland? Their identities remain uncertain.",
+       "For the benefit of a man coming along the street a goldsmith might choose a splendid piece of work to put in the window. The one thing these two men could hardly fail to notice as they passed would be a small, rapidly approaching likeness of themselves.",
        "The goldsmith has two delicate instruments within reach. With his balance he can detect minute differences in weight. With a slight turn of the mirror he could make two men disappear."
      ],
-     'compare/12_1/48_1','Compare the street at the counter with the doorway in Van Eyck’s mirror'],
+     'compare/12_1/48_1','Which mirror would you rather own?'],
     ['20_5','Where the stems go', 'One of these vessels is keeping a secret. The other nearly gives away the length of every stalk.',
      [
        "On the left the tall leaves disappear into the mouth of a decorated jar. There’s no telling how far down inside it they reach.",

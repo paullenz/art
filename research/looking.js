@@ -3,7 +3,7 @@ Object.assign(library.chapters, {
   "t11": {
     "lines": [
       "#A skeleton comes back to work",
-      "In 1570 Masaccio’s Trinity disappeared behind Vasari’s altar and Rosary altarpiece, installed under the terms of Camilla Capponi’s will. Santa Maria Novella’s own accounts of what happened next disagree by a century. The Italian page puts the rediscovery of the upper fresco and its move to the inside of the façade in the nineteenth century. The English page gives the eighteenth. Both the date given, 1861, and the name of the restorer, Gaetano Bianchi, support the Italian account. The skeleton stayed where it was, under the plaster.",
+      "For a time it was possible to see Masaccio’s Trinity in Santa Maria Novella and miss the tomb altogether. The upper part of the fresco, once hidden behind Vasari’s altar, had been detached and taken to the inside of the façade. The skeleton was still on the original wall, under the plaster.",
       "^r9TrinityItalian",
       "The church dates the discovery of the skeleton to 1952. Francesca Interguglielmi separates the discovery under Ugo Procacci in 1951 from the return of the upper fresco to this wall in 1952. Whichever discovery date we accept, the two parts could be seen together again in 1952. Leonetto Tintori distinguished work done on separate patches of fresh plaster and identified later repainting. Those observations matter when we use the architectural edges to recover the painter’s construction. A line traced on a reproduction may belong to an original painted edge, a retouching or the optical distortion introduced while photographing a high wall.",
       "^r9TrinityRepair",
