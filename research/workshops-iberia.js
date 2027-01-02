@@ -212,7 +212,7 @@ A Dominican friary in Ávila displayed the names and punishments of people conde
 ^cat159_2
 ^cat160_1
 ^cat160_3
-Try adding just one piece of information to each display. For the painting supply the fact that actual penitential garments hung in the church. For the sculpture give the patron’s office as chronicler to the emperor. Which information changes the identity of a spectator you can imagine standing there? The answer may depend on whether the spectator comes to pray for a dead benefactor or has to walk past a reminder of a sentence passed on a relative. We know much more about the provision made for memory than about any single act of remembering.`)
+In the church in Ávila actual penitential garments hung on the walls. In Valladolid the patron held the office of chronicler to the emperor. Whom do you now picture standing in front of each work? The answer may depend on whether the spectator comes to pray for a dead benefactor or has to walk past a reminder of a sentence passed on a relative. We know much more about the provision made for memory than about any single act of remembering.`)
  const vaSet=['Museu Nacional Grão Vasco · Viseu high altar, proposed team and evidence of framing','https://artsandculture.google.com/asset/altarpiece-of-the-chancel-of-viseu-cathedral-vasco-fernandes/QwGIlnkP6NPMsQ?hl=en']
  const vaMag=['Museu Nacional Grão Vasco · Adoration of the Magi · interpretation of the costume and gifts','https://artsandculture.google.com/asset/adoration-of-the-magi-0101-et-0104/ywFz7PTSYwA3oQ']
  const vaLam=['Museu de Lamego · contract programme and five surviving panels, including the Annunciation','https://museudelamego.gov.pt/colecao/grao-vasco/']

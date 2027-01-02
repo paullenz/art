@@ -334,7 +334,7 @@ passage('t9',opening('t9','There are two surviving entries.'),1,`
 Only two trials survive. Ghiberti’s list of names and his own count of the competitors are difficult to reconcile, as the discussion of his Commentaries in the Ghiberti chapter shows. Manetti’s much later concentration on the two protagonists leaves the field looking very like the display in the Bargello. We cannot assume that a merchant present at the judging had so few possibilities to consider.
 `)
 passage('t9',opening('t9','The contract of 1403 involved'),1,`
-Lorenzo and Bartolo di Michele took on the job in November 1403. By August 1405 Lorenzo had gathered eleven collaborators, Donatello among them. Carlo La Bella puts the workforce at twenty-five after the guild tightened its supervision in 1407. Paolo Uccello appears as a shop boy. Numbers give us some idea of the cost of an interruption in such a business. If metal or fuel failed to arrive on time, the person at the furnace was unlikely to be the only one who had to find something else to do.
+Lorenzo Ghiberti and Bartolo di Michele took on the job in November 1403. By August 1405 Lorenzo had gathered eleven collaborators, Donatello among them. Carlo La Bella puts the workforce at twenty-five after the guild tightened its supervision in 1407. Paolo Uccello appears as a shop boy. Numbers give us some idea of the cost of an interruption in such a business. If metal or fuel failed to arrive on time, the person at the furnace was unlikely to be the only one who had to find something else to do.
 ^ghi
 The public got the use of the doors in 1424. The change of subject from the Old Testament to the life of Christ had made the sample redundant.
 `)
@@ -343,7 +343,7 @@ The gilded square with Abraham belongs to the subsequent doors. A sacrifice whic
 `)
 passage('t9','#How to put four beginnings in a square',0,`
 #Where the money went
-On the side of the baptismal font in Siena the water in the Jordan comes down an uneven slope of metal and appears to run out over the edge. When a priest held a child over the basin there were two baptisms going on within inches of one another. In June 1425 it paid a carrier forty-five soldi to bring a relief from Florence so that someone could look at the work in progress.
+On the side of the baptismal font in Siena the water in the Jordan comes down an uneven slope of metal and appears to run out over the edge. When a priest held a child over the basin there were two baptisms going on within inches of one another. In June 1425 the cathedral administration paid a carrier forty-five soldi to bring a relief from Florence so that someone could look at the work in progress.
 !8_9
 ^siViews
 ^siTerms
@@ -361,10 +361,10 @@ That May Donatello and Michelozzo had also been writing to Bartolomeo. They were
 ^siPartners
 ~8_10/9_9
 #An entry in two currencies
-The entry of 8 October credits Donatello with 720 lire for the Feast of Herod. The account gives the conversion, four lire to the florin. For Ghiberti’s two histories a later entry gives 1,680 lire, 210 florins apiece at the same rate. The difference between the work of two famous rivals comes to thirty florins a panel. There is no reason to think that the figures tell us how much more highly one artist was esteemed than the other. We would need comparable accounts of the provision of the metal, assistance, finishing, transport and any payments made outside those entries even to begin to compare their returns.
+The entry of 8 October credits Donatello with 720 lire for the Feast of Herod. At the rate given in the account, four lire to the florin, that comes to 180 florins. For Ghiberti’s two histories a later entry gives 1,680 lire, or 210 florins apiece. The difference is thirty florins a panel in Ghiberti’s favour. That hardly amounts to a ranking of the two sculptors in their employers’ esteem. We would need comparable accounts of the provision of the metal, assistance, finishing, transport and any payments made outside those entries even to begin to compare their returns.
 ^siPartners
 ^siTerms
-Ghiberti recalled an offer of 220 for a scene and his own demand for 240. The price actually recorded was lower than either figure. His appeal to the officials’ memory of a conversation and to a particular long account book belongs to a negotiation. The record of the settlement names the official who agreed it with him in Florence, Berto d’Antonio. It also records ratification on Berto’s return. Delivery took place in Florence on 30 October. La Bella dates the arrival of the reliefs at the Opera in Siena to 15 November. There was time for a fortnight of history between handing over an object and getting it to the building.
+Ghiberti recalled an offer of 220 florins for a scene and his own demand for 240. The price actually recorded was lower than either figure. His appeal to the officials’ memory of a conversation and to a particular long account book belongs to a negotiation. The record of the settlement names the official who agreed it with him in Florence, Berto d’Antonio. It also records ratification on Berto’s return. Delivery took place in Florence on 30 October. La Bella dates the arrival of the reliefs at the Opera in Siena to 15 November. There was time for a fortnight of history between handing over an object and getting it to the building.
 ^siGold
 ^siTerms
 ^ghi

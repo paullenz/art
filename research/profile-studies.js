@@ -3,12 +3,12 @@
 const prompts=[
  'What does the throne tell us about the weight of the sitter?',
  'How much of a family likeness can a city commission?',
- 'What changes when the same patron is seen in stone and paint?',
+ 'What happens to the founders of a hospital when the wings of the altarpiece open?',
  'Who could have learnt from a work under construction in a public square?',
  'How much can a painter learn by looking at another artist’s finished wall?',
  'Can two versions of a subject tell us who shared designs within a family?',
  'What does a patron acquire when a painter leaves the work unfinished?',
- 'Which features of a picture help it survive a journey to an unexpected destination?'
+ 'How did a painting bound for Tuscany come to hang on a pillar in Gdańsk?'
 ]
 const groups=new Map()
 for(const a of A.filter(Boolean)){

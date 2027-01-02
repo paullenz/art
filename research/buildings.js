@@ -450,6 +450,6 @@ Reproductions bring a French palace and a house in Nottinghamshire down to the s
 ^cat166_1
 ^cat167_1
 Du Cerceau’s first volume appeared in 1576. Work at Wollaton began in 1580. An opportunity for influence is easy to construct. A useful test would be to find a detail in the plate that a builder would be unlikely to arrive at independently and then look for it in an early drawing for Wollaton. The regular spacing of windows has too many good practical explanations to carry much weight. Even a convincing match would leave the question of who produced the book at a meeting, if there was one.
-Payment for plastering at Chatsworth, a patron’s correspondence about a craftsman and the subsequent employment of a team at Hardwick document the prospects and progress of skilled workers. Together with the publication of architectural designs, these records reveal a geography of the trades in which the extent of actual movement varies greatly.
+A payment for plastering at Chatsworth, a patron’s letters about a craftsman and the later employment of a team at Hardwick give us a way of following the people who did the work. A design in a book could travel much further than any of them.
 ^cat168_2`)
 })()
