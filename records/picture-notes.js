@@ -123,7 +123,7 @@ const pictureNotes = {
   ],
   "66_5": [
     "Christ’s feet are almost directly above a second picture. Down here the body has been laid out at full length and the people attending to it are obliged to kneel. There’s a strip of clear blue sky behind them.",
-    "At the foot of the cross the little white lamb beside the man with the book stands out against what looks, at first, like a black sky. For years the sky looked that way in Colmar too. Under the darkened varnish the conservators found midnight blue streaked with grey and black clouds. They could even make out a tear on the Virgin’s cheek. You will have better luck with the weather than with the tear at this distance."
+    "At the foot of the cross the little white lamb beside the man with the book stands out against what looks, at first, like a black sky. For years the sky looked that way in Colmar too. Under the darkened varnish the conservators found midnight blue streaked with grey and black clouds. They could even make out a tear on the Virgin’s cheek. From this distance the change of colour in the sky is much easier to see than the tear."
   ],
   "79_1": [
     "A round bath stands on a remarkably small foot at the bottom of the relief. One woman leans in from either side. The rim comes just high enough to hide their laps.",
@@ -527,7 +527,7 @@ const pictureNotes = {
   ],
   "212_1": [
     "A corner of white cloth has found its way into the earthenware bowl. The end of a string of sausages comes down almost as far on the right. A thin dark line comes out of the bowl between the two.",
-    "It looks like the handle of a spoon. It runs straight back up into the tangle of links. You could spend quite a while working out how to get a spoonful out of this dish without disturbing the butcher’s arrangements.",
+    "It looks like the handle of a spoon. It runs straight back up into the tangle of links.",
     "How much of that tangle would survive a second attempt at painting the stall? In Raleigh the conservators could see Aertsen having second thoughts even as he worked. In places the drawing they found in infrared differs from the finished painting. That is one reason they believe this version came first."
   ],
   "212_2": [
@@ -797,7 +797,7 @@ const pictureNotes = {
   "231_1": [
     "The shrine seems well supplied with little roofs. There are five roundels along the lid, each large enough to give shelter to one of the figures below. Downstairs, however, there are only three rooms.",
     "Only in the middle does a figure above sit squarely over the centre of a scene below. Trace the two upright partitions between the stories into the lid. Both cut through the little circles.",
-    "Anyone coming in by the main door of the cathedral has had a chance to get to know Cerbone already. There are scenes from his life carved on the lintel. Think what a relief it must have been to a sculptor with a succession of little stories to tell to have the whole width of a doorway and no lid."
+    "Anyone coming in by the main door of the cathedral has had a chance to get to know Cerbone already. There are scenes from his life carved on the lintel. There the stories run across the full width of the doorway, free of the competing rhythm of the roundels."
   ],
   "231_2": [
     "The light has picked out the end of the journey particularly well. The riders come up to a tall opening and, in the bright space beyond it, two men in long robes meet face to face.",
@@ -948,7 +948,7 @@ const pictureNotes = {
   ],
   "242_4": [
     "One of the guards has woken up just in time to see the Resurrection. At the right he’s thrown a hand across his forehead to shade his eyes. The man beside him, his head quite comfortably propped on a hand, still has his eyes shut.",
-    "Up above them Christ has planted a hand on the rim of the tomb. Imagine trying to leave so deep a box with one hand already occupied by a flag. A surprisingly large share of the work falls to that slender wrist."
+    "Up above them Christ has planted a hand on the rim of the tomb. His other hand holds the flag. Much of the weight of his rising body seems to rest on that one slender wrist."
   ],
   "243_1": [
     "Mary is easy to find in the bottom left corner. A king kneels in front of her and the blue of her dress spreads out to make a lap for the child. At the Crucifixion, under the cross of the thief on the left, the same blue trails along the ground. It takes two women to hold her up.",
@@ -1169,7 +1169,7 @@ const pictureNotes = {
   ],
   "259_2": [
     "Fortitude has a second pair of nostrils just above her eyebrows. A muzzle projects from the front of the helmet, with a feathery wing to either side.",
-    "The light comes up under the rim and picks out the lower edges of her eyelids. She is looking down, presumably at the dangerous business in hand. The creature on her forehead seems quite free to look about."
+    "The light comes up under the rim and picks out the lower edges of her eyelids. Her eyes are lowered. Above them the light catches a second face."
   ],
   "259_3": [
     "For an idea of the size of this dragon, compare its eye with Fortitude’s thumbnail. The impression of a formidable animal owes quite a lot to the length of the scaly body slung between the hand and the tower.",
@@ -1180,7 +1180,7 @@ const pictureNotes = {
     "The sleeve has been gathered up in much the same way. A row of tiny beads circles the wrist, just where the flesh presses against the cuff. The weight of the clock must be considerable."
   ],
   "259_5": [
-    "The blade runs up so close to Justice’s cheek that you might worry about the edge. Near the crown a little fold comes over the tip. A narrow strip of cloth follows the blade almost all the way back to the guard.",
+    "Only a narrow gap separates the blade from Justice’s cheek. Near the crown a little fold comes over the tip. A narrow strip of cloth follows the blade almost all the way back to the guard.",
     "The book hangs much lower, on our right. Its centre fold makes a second vertical line, just far enough out of true to tip the scales a little."
   ],
   "259_6": [
@@ -1582,7 +1582,7 @@ const pictureNotes = {
     "His other hand is down on the ground, hard up against the ankle of his neighbour. Try tracing the legs of these two men. Between them they have taken up nearly the entire width of the foreground."
   ],
   "289_1": [
-    "A white line runs straight across the red hanging, disappears behind the queen’s head and comes out again on the other side. There are more creases where the cloth has been folded the other way. Somebody has had the good sense to put Mary between two of them.",
+    "A white line runs straight across the red hanging, disappears behind the queen’s head and comes out again on the other side. There are more creases where the cloth has been folded the other way. Mary appears between two of the folds.",
     "The Society of Antiquaries traces that handsome pattern to a saddlebag. A cloth of estate travelled with its owner. Unpack the velvet, put up the canopy and an otherwise unremarkable room was fit for a royal audience. One could even make a virtue of the creases. See how beautifully they show off the pile.",
     "Even so, Eworth has had to draw back quite a way to get the sleeves in. They take up nearly the whole width of the panel."
   ],
@@ -1622,7 +1622,7 @@ const pictureNotes = {
   ],
   "293_1": [
     "Elizabeth’s skirt hangs in a series of great round folds. Each has an ornament at the bottom, and up each runs a row of jewels, spaced so regularly that one might use them to count the folds.",
-    "Towards the waist some of the rows run into difficulties. Where the cloth bunches under the queen’s hand, several jewels seem to have slipped into the cracks. The most serious loss comes a little further to the right. Somebody has cut down the canvas. A few missing inches of storm cloud might easily have escaped detection. The unfortunate poet who supplied the verses beside the queen has lost the ends of his lines."
+    "Towards the waist some of the rows run into difficulties. Where the cloth bunches under the queen’s hand, several jewels seem to have slipped into the cracks. The most serious loss comes a little further to the right. Somebody has cut down the canvas. A few missing inches of storm cloud might easily have escaped detection. The verses beside the queen give the cut away. The ends of the lines are missing."
   ],
   "293_2": [
     "The helmet under Captain Lee’s arm has caught a wonderfully clear streak of light. Directly behind it a curve of reddish brown begins at his shoulder and comes round to meet his elbow.",
@@ -1669,7 +1669,7 @@ const pictureNotes = {
   ],
   "298_1": [
     "Two small feet stick up in the air on the left. A baby lies on a white cloth, a pool of light in a dark corner. Behind him an ox has got considerably closer than any of the visitors.",
-    "Behind the kneeling shepherd there is a second, smaller face quite close to the ground. A child on the right has found a way of getting underneath an outstretched arm. It is an excellent place from which to make the acquaintance of a lamb."
+    "Behind the kneeling shepherd there is a second, smaller face quite close to the ground. A child on the right has found a way of getting underneath an outstretched arm. From there the child has a clear view of the lamb."
   ],
   "298_2": [
     "Look for a pair of small children, one below the other. The upper one has leant out so far that his chin is almost on his companion’s head. Both little arms stretch out to the left, towards Adam’s knee.",
@@ -1697,7 +1697,7 @@ const pictureNotes = {
   ],
   "301_1": [
     "A round building with open arches rises above the town. At the base of it there is quite a commotion. Riders, lances and men on foot can barely get past one another.",
-    "Nearer Sebastian a little group has stopped to confer. One of the men, beautifully dressed in green, is standing so close to the unfortunate saint that he could almost have offered him a coat."
+    "Nearer Sebastian a little group has stopped to confer. One man stands almost within arm’s reach of Sebastian. His fine green clothes make the saint’s nakedness all the more conspicuous."
   ],
   "301_2": [
     "The oldest-looking visitor has sunk to his knees with his face almost level with the baby’s feet. All we can see of his companion opposite is the back of a white head and a magnificent expanse of gold cloth.",
