@@ -1600,12 +1600,12 @@ const essayComparisons = {
     "Try arriving late for Alexander’s reception of the Persian royal family. The great block of stone in the middle brings us to a bearded man bending over the women. The two men we have to choose between are already some way off to one side. Veronese has let us share the queen mother’s predicament."
   ],
   "179_1/42_4": [
-    "On Scultori’s bridge a man has lifted a weapon high over his head. Below him the swimmer has his shield up in good time. In the other print a ladder gives a man just about enough height to make a similar assault on a fish.",
+    "On Scultori’s bridge a man has lifted a weapon high over his head. Below him the swimmer has his shield up in good time. In the other print somebody’s had to fetch a ladder to make a similar assault on a fish.",
     "There’s another surprise down near the water. Among the small letters is the name of Bosch. Bruegel’s surviving drawing for the fish makes it worth asking just what a name on a print can guarantee."
   ],
   "288_3/295_2": [
     "A raised arm gives Sebastian a little shade across his face in Wtewael’s painting. Follow the curve of the arm and you come to the wrist held fast against the tree.",
-    "Sánchez Coello has hung the saint by one wrist almost within reach of a man in a white habit. It feels quite extraordinary that the man should be able to stand there so quietly."
+    "Sánchez Coello has tied the saint up almost within reach of Bernard in his white habit. It feels quite extraordinary that a man should be able to kneel there so quietly when he could be undoing the knot."
   ],
   "43_19/43_23": [
     "Dürer gives himself a walk-on part in the Feast. Over on the right, under a tree, he holds up a notice announcing five months’ work.",
@@ -1633,15 +1633,15 @@ const essayComparisons = {
   ],
   "216_1/217_1": [
     "You could recognise Volcxken Diericx some way off by the stripes on those sleeves. Try looking for them at the Four Winds, down below the great hanging sign.",
-    "The engravers of the street have taken the trouble to show us the mouldings round the windows. The person in the doorway gets rather less attention. Knowing who ran the business is a considerable help in seeing a likeness."
+    "The engravers of the street have taken the trouble to show us the mouldings round the windows. The people at the shop get rather less attention. How much of a likeness could we see if nobody had told us who ran the business?"
   ],
   "216_2/42_10": [
     "The fools have left a good patch of level ground for a ball to run across. A small group of letters down there is in some danger of being bowled over.",
     "In the battle the loose coins have rolled almost as far as the writing. There’s a useful address among them. Aux quatre Vents, the Four Winds, was the firm from which you could have bought either print."
   ],
   "350_1/356_1": [
-    "Somebody in Barocci’s crowd could reach over and touch the little dog at the front. To get to the family asking for charity in the engraving you’d have to climb across half a workshop and out through a window.",
-    "The woman emptying her purse in the workshop has a long way to go yet. We can already see where she’ll end up."
+    "Barocci brings an act of charity so close to us that we could almost reach over and stroke the little dog at the front of the crowd. To get to the family asking for help in the engraving we’d have to climb across half a workshop and out through a window.",
+    "The woman with the empty purse is still indoors. Through the window we can already see what’s to become of her."
   ],
   "353_1/356_2": [
     "Joseph has opened the door a crack. Even if he let us in immediately we’d have to walk past Mary and right across Barocci’s picture to reach the baby.",
@@ -1664,7 +1664,7 @@ const essayComparisons = {
     "Those empty windows give a deceptive impression of the time between the two. For several years in the 1590s you could have watched the builders at work on both."
   ],
   "356_2/357_1": [
-    "In Ludovico Carracci’s Annunciation a pale patch of wall behind Mary’s head gives us the neatest possible account of the parting in her dark hair. Her face is in half shadow.",
+    "In Ludovico Carracci’s Annunciation, Mary’s dark hair against the pale wall gives us an excellent idea of the angle at which she’s holding her head. Her face is in half shadow.",
     "Turn to Barocci’s stable and it’s the tip of her nose, her cheek and her chin that catch the light. You could cover up the baby and still make a very good guess at where he was lying."
   ],
   "340_1/357_2": [
@@ -1696,7 +1696,7 @@ const essayComparisons = {
     "Agostino Carracci knew Cort’s work well. Find the horse on the extreme right of his Crucifixion. It’s turned its back on us quite as obligingly as the elephant."
   ],
   "351_1/358_2": [
-    "The man behind Christ has taken the weight of his shoulders. His head has rolled so far to one side that the bearer can look straight over it.",
+    "Christ’s head has rolled so far to one side that the man who’s taken the weight of his shoulders can look straight over it.",
     "Jerome still has the use of his neck. Agostino Carracci has brought the priest’s hand almost level with the old man’s mouth. There’s just enough space left between them for Jerome to make a movement of his own."
   ],
   "150_1/151_1": [
@@ -1705,7 +1705,7 @@ const essayComparisons = {
   ],
   "151_1/151_2": [
     "The little ring above the plain oval would have taken a cord. Hilliard has given us a very fair idea of how the thing might have hung by painting a pendant on the woman inside it.",
-    "Follow the line down the middle of the other miniature and you arrive at a jewel too. This one’s outside the picture. It hangs from the goldsmith’s elaborate addition to the foot of the oval."
+    "Follow the line down the middle of the other miniature and you arrive at a jewel too. This one’s outside the picture, set in the goldsmith’s elaborate addition to the foot of the oval."
   ],
   "152_1/294_1": [
     "The Earl of Essex has grown a beard. It comes so far down over the collar in Isaac Oliver’s little portrait that it takes a moment to see how little of the collar has actually been painted.",
@@ -1741,7 +1741,7 @@ const essayComparisons = {
   ],
   "157_3/157_4": [
     "Watch what happens to Christ’s fingers in the two pictures by El Greco. In the square a hand comes down from a pink sleeve to touch the blind man’s face. You have to pick it out from a considerable number of hands belonging to other people.",
-    "Against the wood of the cross there’s room to see daylight between the fingers. The man whose eyes we’re interested in now is Christ himself."
+    "On the cross the fingers are spread so wide that we can see the wood between them. The man whose eyes we’re interested in now is Christ himself."
   ],
   "356_1/35_3": [
     "There’s a small boy down at the front of Barocci’s crowd who’s found something much more interesting than the proceedings overhead. Follow the direction of his gaze across the picture to the musician.",
