@@ -64,3 +64,5 @@
   if(!refs.some(item=>item[1]===ref[1])) refs.push(ref)
  }
 })()
+;guidedWorks["7_1"].refs.push(["Opera del Duomo · the fall of Verrocchio’s copper ball","https://duomo.firenze.it/it/opera-magazine/post/4469/lightning-collapses-and-mysteries_-chronicle-of-dome-pains"])
+;guidedWorks["18_8"].refs.push(["Frick Collection · Francis’s palms under the microscope, figs. 52–54","https://www.frick.org/sites/default/files/shop/preview/new-light-bellini-sample-pages.pdf#page=23"])

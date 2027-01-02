@@ -135,7 +135,7 @@ const CollectionSearch=(()=>{
    // The internal place in a sorted list is not evidence for an exact date.
    const set=work&&pictureSets.get(o.id)
    const record=[card,...fields,o.displayYear||o.year,set?.name].join(' ')
-   const copy=work?(pictureNotes[o.id]||o.reading||[o.specificPrompt]).join(' '):[o.p,o.q,o.r].join(' ')
+   const copy=work?(pictureNotes[o.id]||portraitStudies[o.id]?.paragraphs||o.reading||[o.specificPrompt]).join(' '):[o.p,o.q,o.r].join(' ')
    const text=[copy,description,o.ev,o.aliases,o.keys?.map(k=>W[k].title).join(' ')].join(' ')
    remember(title);if(artistPage)remember(a.city)
    const priority=makeSet(card)

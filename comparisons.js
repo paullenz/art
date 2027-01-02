@@ -1,5 +1,9 @@
 // The order in each reading is title, paragraphs, then a related route.
 // Both orientations of a pair share one reading.
+const comparisonSources = {
+  "19_8/20_4": [["Uffizi · Maria’s necklace, section 19 (Italian)","https://www.uffizi.it/mostre-virtuali/trittico-portinari"],["Uffizi · the loan and the voyage to Florence (English)","https://www.uffizi.it/en/online-exhibitions/portinari-triptych"],["Susanne Franke · the sale in Rome and the loan for transport, p. 31 (PDF)","https://archiv.ub.uni-heidelberg.de/artdok/445/1/Franke_Portinari2008.pdf#page=32"]],
+  "19_1/20_4": [["Technè · examination of the head on the scales","https://doi.org/10.4000/techne.756"],["Web Gallery of Art · detail of the scales and proposed identification","https://www.wga.hu/html_m/m/memling/1early3/02last23.html"]]
+}
 Object.assign(pairReadings,{
  "219_1/219_2":["Lucia, twice",
  "The girl in the red sleeves has looked up from the game. One hand is still among the pieces. Across the board her opponent has raised a palm and the youngest girl is smiling broadly. Have we been let in on a joke?",
@@ -627,10 +631,10 @@ Object.assign(pairReadings,{
  "There’s barely space for two men to stand face to face. Judas has drawn his yellow cloak round Christ to identify him with a kiss. The distance we’re measuring now is the gap between their faces.",
  "guide/danger"],
  "19_1/20_4":["Who towers over the crowd?",
- "The two saints in red and cream on the right wing of the Portinari Altarpiece are tall enough to look straight over the heads of the kneeling family. Even allowing for the difference between standing and kneeling, something is decidedly odd about the proportions. Compare the size of the hands.",
- "Hugo van der Goes has let the Portinari family, who paid for the painting, kneel very close to the newborn Christ. Their heavenly protectors tower over them. In the middle, lying on the bare ground, the person who matters most is the smallest of the lot.",
- "In Memling’s Last Judgement the naked men and women scrambling out of the earth look tiny beside the angel holding the scales. But compare them with one another. Who among them might have been rich enough to pay for an altarpiece?",
- "A carefully chosen robe, a family group and a position beside a patron saint can tell us a great deal about a person in life. Memling strips away all three at the moment of judgement.",
+ "On the left wing of the Nativity, Tommaso Portinari kneels in black in front of his two sons. The hand of the saint above him is big enough to cover most of his head. On the opposite wing two enormous women stand guard over his wife and daughter.",
+ "In Memling’s Last Judgement the naked men and women scrambling out of the earth look tiny beside the angel holding the scales. But compare them with one another. Which of them might have been rich enough to pay for an altarpiece?",
+ "There is a candidate in one of the pans. Just to the left of Michael’s feet a naked man kneels with his hands together. In the enlarged detail linked below you can see why he has so often been taken for the banker. Conservators have found that somebody painted his head separately on a scrap of tin foil and stuck it over the paint already there.",
+ "We know more about the metal than we do about the sitter. If the identification is right, Tommaso has lost his fine clothes and his entire household. He does, however, appear to have been saved.",
  "guide/patrons"],
  "22_100/26_3":["What happens when Christ can no longer reach out?",
  "Christ’s arms make a broad triangle in the middle of the Last Supper. One hand lies open, palm upwards. The other turns towards the food. Even with the table crowded with plates, glasses and other people’s hands, there’s room for him to do both things at once.",
@@ -664,9 +668,9 @@ Object.assign(pairReadings,{
  "guide/sleep"],
  "19_8/20_4":["Finding Maria in a crowd",
  "In Memling’s portrait of Maria Portinari a broad band of white fur curves down from her shoulders and crosses on her chest. That collar makes her easy to pick out near the bottom left of the altarpiece’s right wing. There she is in black, with a little girl kneeling behind her.",
- "Memling has painted the necklace in such detail that you can see how each loop hangs against the skin. There’s just enough light on the veil to show where its outer edge falls against the dark.",
- "Hugo van der Goes has a much smaller share of our attention to spend on Maria. Two splendidly dressed saints tower over her. A party of shepherds is arriving in the next panel and angels are kneeling on the ground.",
- "What survives at a distance is the outline of her tall headdress, the bright white collar and the direction of her prayers. For once it’s possible to recognise a familiar face before we’re near enough to see it.",
+ "The necklace is another matter. Memling has left enough space between her chin and the collar for us to see how each little loop hangs against her skin. Hugo van der Goes has fitted the same piece of jewellery into a few bright strokes.",
+ "The triptych arrived in Florence in May 1483. Tommaso Portinari, who had managed the Medici bank in Bruges, had to borrow the money to ship it. A few months earlier he had sold jewellery in Rome to help pay his debts.",
+ "Did the necklace go too? The art historian Susanne Franke suggests that some of the jewels worn by Maria and her daughter may have been in that sale. The people who unpacked the picture in Florence could have seen the family wearing things they no longer owned.",
  "guide/dress"],
  "22_100/2_7":["What can you tell from someone’s back?",
  "The two people closest to us in Giotto’s Lamentation have turned their backs. One wears a pale yellow cloak. The other sits hunched inside a great mound of green cloth. All we get of the head above it is a patch of white.",
@@ -2139,7 +2143,10 @@ const Comparisons=(()=>{
    }
    const source=document.createElement('details')
    source.className='pairSources'
-   source.innerHTML='<summary>Image credits and object records</summary>'
+   const evidence=comparisonSources[key]
+   source.innerHTML=evidence
+     ?'<summary>Sources, image credits and object records</summary><p>'+evidence.map(([title,url])=>outside(htmlText(url),htmlText(title))).join('<br>')+'</p>'
+     :'<summary>Image credits and object records</summary>'
    source.append(noteBox)
    section.append(source)
    continueWith(section,ids,key)

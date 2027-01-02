@@ -1,6 +1,9 @@
 const ReadingRoom=(()=>{
   // Add dated entries at publication. These are release dates, not dates of artworks.
   const releases=[
+    ['2027-01-02','compare/19_8/20_4','19_8','Maria’s necklace','Maria wears it in two paintings. Did the family still own it when the second reached Florence?'],
+    ['2027-01-02','7_6','7_6','Half a medal','What a family might bring to the door of the Foundling Hospital in Florence.'],
+    ['2027-01-02','44_1','44_1','A globe in the great hall','How did the tiny village of Polisy earn a place on the globe in Holbein’s Ambassadors?'],
     ['2027-01-01','trails','47_1','Visual trails','Follow a pointing finger, a fold of cloth or a sleeping dog through five works.'],
     ['2027-01-01','editorial','29_3','How this site is made','Who ordered the storm? What we can learn from a Venetian collector’s study.'],
     ['2027-01-01','details','35_2','Guess the detail','Explore five details at a time. Watch the picture open out and save the ones you love.'],
