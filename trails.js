@@ -25,13 +25,13 @@ const VisualTrails=(()=>{
         ["280_2", [5, 61, 49, 39], "The dog asleep on the floor"],
         ["43_13", [19, 24, 80, 73], "The lion in Jerome’s study"],
         ["18_8", [0, 10, 48, 53], "The donkey and the distant town"],
-        ["307_1", [54, 19, 46, 80], "The soldier stepping over the dog"],
+        ["307_1", [54, 19, 46, 80], "The dog behind the soldier’s legs"],
         ["15_2", [0, 45, 61, 49], "The cord between the princess and the dragon"]
       ],
       steps:[
         ["Safe enough to sleep", "The little dog has curled up within inches of a trailing dress. Dürer gives his sleeping dog a more surprising neighbour. Find the second pair of paws stretched out in front of the desk."],
-        ["Further from the fire", "Jerome has to get past a lion to leave his study. Francis would have quite a walk to reach his donkey. Open the whole pictures and see how far each animal is from the saint."],
-        ["Room for four feet", "Bellini leaves a strip of land for the donkey between the rocks and the town. In the print there’s scarcely a strip of ground left for the dog. Which foot is about to come down?"],
+        ["Keeping a saint company", "Jerome has to get past a lion to leave his study. Francis would have quite a walk to reach his donkey. Open the whole pictures and see how far each animal is from the saint."],
+        ["Room for four feet", "Bellini leaves a strip of land for the donkey between the rocks and the town. On the iron plate there’s scarcely a strip of ground left for the dog. Which foot would you least like to see move?"],
         ["Out for a walk", "The dog weaves between the soldiers’ legs. A much more alarming animal seems perfectly willing to walk beside a princess. Follow the fine line from her hand to see what keeps them together."]
       ]
     },
@@ -83,7 +83,7 @@ const VisualTrails=(()=>{
         ["Unexpected company", "The bean eater has looked straight at whoever is across the table. Take that same seat at Ghirlandaio’s supper and you’ll find it occupied. Judas has his back to us."],
         ["How to pick out a guest", "Judas is easy to spot because of all the space on either side of him. The duke is surrounded by guests. Look for the great circular screen that singles out one head in the crush."],
         ["The other side of dinner", "At the duke’s table a stream of people brings the meal within reach. In Assisi you can follow the service all the way back to a separate room beside the supper."],
-        ["Before the table is laid", "Lorenzetti has squeezed the kitchen into a narrow space at the edge. Beuckelaer gives it almost the whole picture. Start at the stack of folded linen and see how long it takes to find the diners."]
+        ["Before the table is laid", "Lorenzetti has squeezed the kitchen into a narrow space at the edge. Open the whole of Beuckelaer’s painting and the kitchen takes up almost all of it. Start at the stack of folded linen and see how long it takes to find Christ and his companions."]
       ]
     },
     {
@@ -98,8 +98,8 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["A room in a circle", "Two men in the street fit inside the goldsmith’s mirror. Now look at the little rectangles of light in the writer’s spectacles. What can you work out about the room beyond the frame?"],
-        ["An interruption", "Morigia has lifted his spectacles but kept his pen in place. Joseph too has paused over a text. Follow each man’s gaze to find out whether the interruption comes from inside the picture or outside it."],
-        ["Keeping your place", "Joseph has a child close enough to distract him from the page. Lucia looks straight out at us. Her book is small enough for one hand to keep it open while she gives us her attention."],
+        ["An interruption", "Morigia has lifted his spectacles but kept his pen in place. Joseph too has paused over a text. In the full pictures, follow each man’s gaze to see whether the interruption comes from inside the picture or outside it."],
+        ["Keeping your place", "Joseph has a child close enough to distract him from the page. Lucia can keep her book open with one hand. In the full portrait we can see who has her attention."],
         ["A book for someone else", "Lucia’s fingers cover a good deal of the writing. Francis has turned his book squarely towards us. Even his thumb curls round the edge in a way that leaves the big red letters free."]
       ]
     },
@@ -117,7 +117,7 @@ const VisualTrails=(()=>{
         ["A private nuisance", "The boy can give a sore foot his undivided attention. Brunelleschi finds room for much the same pose in a scene where a child’s life is at stake. Open both works to see what the servant is missing."],
         ["An ankle worth a second look", "The servant has pulled his foot up to where he can examine it. Carpaccio brings a foot closer by drawing it again in the spare space on the sheet. Look for the short projection at the heel."],
         ["Where the toes point", "The separate study makes it easy to see where the heel would touch the ground. Beneath Mary’s robe only the tips of two shoes emerge. Could you put your own feet at those angles?"],
-        ["At the very edge", "Mary’s shoes occupy a narrow ledge below a great expanse of cloth. Mantegna brings two bare feet to the lip of a slab. Look how much further your eye has to travel to reach the face."]
+        ["At the very edge", "Mary’s shoes occupy a narrow ledge below a great expanse of cloth. Mantegna brings two bare feet to the lip of a slab. Open both pictures and see how far your eye has to travel from the feet to the face in each."]
       ]
     },
     {
@@ -141,7 +141,7 @@ const VisualTrails=(()=>{
       slug:"cloth", title:"A sleeve bends",
       teaser:"Track a line through a sleeve, a robe, a piece of silk and a ruff.",
       pictures:[
-        ["216_1", [29, 36, 69, 64], "The striped sleeve and the hand on the chair"],
+        ["216_1", [29, 36, 69, 64], "The striped sleeve on the arm of the chair"],
         ["27_5", [7, 12, 86, 64], "The Persian Sibyl’s sleeve"],
         ["333_2", [8, 46, 84, 53], "The hem of the vestment against the tiled floor"],
         ["203_1", [0, 1, 73, 51], "The lions flanking the fruit"],
@@ -151,7 +151,7 @@ const VisualTrails=(()=>{
         ["Finding the elbow", "On the striped sleeve, the lines bunch up as the arm bends. Michelangelo needs no stripes. Follow the changes from light to dark across the Sibyl’s sleeve to find the joint underneath."],
         ["When a pattern meets a fold", "The Sibyl’s cloth changes colour as it turns. Saint Baldiri’s robe carries a pattern through the folds as well. Look for the place where a piece of ornament slips out of sight."],
         ["Laid flat", "The hem of the robe comes down against a second pattern on the pavement. The surviving silk gives us a chance to see a repeat spread out flat. How much of a lion might vanish in a single pleat?"],
-        ["Making a repeat", "In the silk, pairs of lions give the eye a way to measure the cloth. In the portrait, each loop of the ruff does much the same job. Watch how quickly the intervals shrink under the chin."]
+        ["Making a repeat", "In the silk, pairs of lions give the eye a way to measure the cloth. In the portrait, each loop of the ruff does much the same job. Follow one in from the edge until you lose it in the beard."]
       ]
     },
     {
@@ -185,7 +185,7 @@ const VisualTrails=(()=>{
         ["Whose side of the picture?", "The fly seems to have settled on the ledge in front of the monk. The two insects above the writing come close to stepping on the letters. Which would you be most tempted to brush away?"],
         ["Six legs or a pen stroke?", "Try tracing a single insect leg through the tangle. Then follow one of the faint lines beside the black letter f. Here the fine strokes are instructions for making a much heavier one."],
         ["A shape made of writing", "The letter f grows out of a network of straight lines and circles. In the Cervera Bible the lines of text themselves grow longer and shorter. Step back until you can see the shape of the whole page."],
-        ["Words for the passer-by", "The page has a decorated border on every side. The wooden notice has to make do with its own rough edges. Someone has put it up to advertise land for sale in the middle of a picture of a meat stall."]
+        ["Words for the passer-by", "The page has a decorated border on every side. The notice has to make do with a wooden frame. Someone has put it up to advertise land for sale in the middle of a picture of a meat stall."]
       ]
     },
     {
@@ -253,7 +253,7 @@ const VisualTrails=(()=>{
         ["Three backs", "Walk round the monument in your mind. Each woman takes a share of the weight above her. In the relief the load stretches sideways. See how far apart the bearers have to stand."],
         ["A hand under the shoulder", "Look for the point where Christ’s shoulder comes to rest against another body. Procris still has someone bending over her, but one arm has slipped away towards the ground."],
         ["A stirring in the limbs", "Procris’s arm hangs from the shoulder. Across the way Lazarus is beginning to bend his limbs again. The men leaning in have a new job to do as the wrappings come loose."],
-        ["Left hanging", "There are hands everywhere around Lazarus. Step back from the crucifix and look at the long uninterrupted space under each arm. The two ends of the wood now carry the weight."]
+        ["Left hanging", "There are hands everywhere around Lazarus. Step back from the crucifix and look at the space under each arm. The weight seems to hang from the two ends of the cross."]
       ]
     },
     {
@@ -268,8 +268,8 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["A bronze triangle", "David has planted his hand firmly on his hip. A neat triangle opens up beside his waist. Try finding a gap with three such tidy sides among the sea monster’s outspread limbs."],
-        ["A branch with fingers", "The monster’s limbs divide into smaller and smaller points. Follow the long arm beside the tree in Dürer’s engraving. For a moment it’s surprisingly easy to lose a finger among the twigs."],
-        ["Almost touching", "Leave the tree and look at the small interval between the reaching hands. The stone carver has a delicate problem here. How much stone can come away before a little finger loses its support?"],
+        ["A branch with fingers", "The monster’s limbs divide into smaller and smaller points. Follow Adam’s arm down beside the tree in Dürer’s engraving. His fingers stand out against a patch of darkness."],
+        ["Almost touching", "Look at the little gap between Mary’s hand and her child’s. The carver has a delicate problem here. How much stone can come away before a little finger loses its support?"],
         ["A canopy of hands", "Mary can reach her child without straightening her arm. Look high above the baptism for another pair of hands. There’s room beneath them for a bird, a shower of gold and a stretch of sky."]
       ]
     },
@@ -279,7 +279,7 @@ const VisualTrails=(()=>{
       pictures:[
         ["215_1", [0, 32, 56, 68], "The gardeners at work"],
         ["51_2", [6, 44, 88, 54], "The plants around Mary’s seat"],
-        ["17_12", [5, 61, 90, 37], "The painted garden above the furniture"],
+        ["17_12", [5, 61, 90, 37], "Bare feet and flowers in Primavera"],
         ["200_1", [0, 51, 45, 49], "The plant at the lower left"],
         ["188_1", [8, 7, 36, 47], "Yellow flowers in the lattice"]
       ],
@@ -311,14 +311,14 @@ const VisualTrails=(()=>{
       slug:"mark", title:"Leave your mark",
       teaser:"From a name under a hand to a word in the middle of a fishing trip.",
       pictures:[
-        ["354_1", [24, 45, 57, 49], "The signature below the palm"],
+        ["354_1", [24, 45, 57, 49], "The signature below the hand"],
         ["348_1", [15, 19, 70, 53], "The printer’s device"],
         ["311_2", [2, 11, 62, 63], "The type cases by the windows"],
         ["198_1", [5, 54, 62, 41], "The black initial beside the insect"],
         ["42_4", [4, 55, 70, 43], "The lettering between the figures in the boat"]
       ],
       steps:[
-        ["Who made this?", "The writing beneath the palm is fine enough to pass for another crease in the skin. The printer gives his mark a shield and a pair of supporters. You could recognise it from across the room."],
+        ["Who made this?", "The writing beneath the hand is fine enough to pass for another crease in the skin. The printer’s device has a shield and a pair of supporters. You could recognise it from across the room."],
         ["Behind the imprint", "A whole business fits inside that little device. Step inside the printing shop and see how much room the work takes up. The cases nearest the windows get the best of the daylight."],
         ["Making a letter", "A worker at the case can reach for a ready-made letter. The great black initial on the page has the freedom of a pen stroke. Look at the thin line curling away from the heavy ink."],
         ["A word goes boating", "The big initial tells us where to begin reading. Find the tiny word ECCE between the figures in the boat. It means ‘look’. The pointing hand tells us where."]
@@ -335,7 +335,7 @@ const VisualTrails=(()=>{
         ["189_2", [22, 0, 56, 61], "The narrowing spaces at the apex"]
       ],
       steps:[
-        ["One rung at a time", "Look beneath the figure in yellow for a glimpse of the rungs against the blue cross. In the chapel painting the ladder leans into a corner. Open the whole scene to see how high above us he already is."],
+        ["One rung at a time", "Look beneath the figure in yellow for a glimpse of the rungs against the blue cross. In the chapel painting the ladder leans into a corner. Open the whole view of the wall to see how high the foot of this ladder already is."],
         ["Another storey", "Below the ladder a horizontal border cuts off the scene. Step down across it and a new story begins. The painted panels next door give us several places to stop on each level."],
         ["A tall neighbour", "One row of little scenes sits neatly on another. Now follow the central strip of the carved altarpiece from bottom to top. The sculptor has made room for figures several times the height of their neighbours."],
         ["Running out of room", "The carver can keep the compartments square almost to the top. Watch what happens to the glazier’s little pictures as the two sides of the great window begin to close in."]
@@ -348,19 +348,19 @@ const VisualTrails=(()=>{
         ["256_1", [8, 54, 47, 46], "The figures at the foot of the statue"],
         ["357_2", [0, 4, 94, 93], "The figures gathered below the Virgin"],
         ["333_1", [1, 33, 41, 64], "The councillors to the Virgin’s right"],
-        ["3_7", [7, 14, 84, 64], "The canopy above the council"],
+        ["3_7", [7, 14, 84, 64], "The canopy above the crowd"],
         ["229_1", [17, 4, 64, 56], "The king seated in judgement"]
       ],
       steps:[
-        ["Who can see the trouble?", "The statue has a splendid view of the violence below. In the altarpiece a man in a dark habit kneels with his back to us. Follow the turn of his head to find the figures high above her."],
-        ["A place in the front row", "The kneeling man has clear air above her head. The councillors gather so closely together that a face in the second row has to find a space between two heads in front."],
+        ["Who can see the trouble?", "The statue has a splendid view of the violence below. In the altarpiece a woman in a dark habit kneels in front of the musician. Follow her gaze up towards the child."],
+        ["A place in the front row", "We can see clear through to the sky above the kneeling woman. The councillors gather so closely together that a face in the second row has to find a space between two heads in front."],
         ["Room for one more", "Count the heads that fit between the nearest pair of uprights. Under the great canopy the company spreads out in both directions. The poles give us a handy measure of the crowd."],
         ["An audience of one", "Look for the crowned figure at the centre of the company. Charles has a throne and a crown too. With all the attendants gone, the space immediately in front of him is ours."]
       ]
     },
     {
       slug:"vault", title:"What holds the roof up?",
-      teaser:"Look inside a dome and follow an arch until it gives way.",
+      teaser:"Trace the curve of a dome and follow an arch until it gives way.",
       pictures:[
         ["263_2", [10, 2, 65, 63], "The chapel dome and its flanking towers"],
         ["7_1", [39, 0, 26, 46], "The white lantern above the dome"],
@@ -388,7 +388,7 @@ const VisualTrails=(()=>{
       steps:[
         ["An elbow in the way", "Choose a weapon and trace it back to the hand that holds it. The engraved outlines give you a sporting chance. Among the coloured threads a sleeve can disappear into a horse almost at once."],
         ["A clearing in the fight", "The fighters leave scarcely a scrap of ground showing. Tintoretto opens up a patch of light at their feet. Follow the ring of leaning shoulders to the man stretched out inside it."],
-        ["A crowd in miniature", "The nearest backs cut off our view of the man on the ground. The medal gives us a little more height. Look past the first row of heads to the attack taking place inside the building."],
+        ["A crowd in miniature", "The nearest backs leave us a remarkably good view of the man on the ground. The medal gives us a little more height. Look past the first row of heads to the attack inside the building."],
         ["Two sides of an attack", "Use the columns to get your bearings as you turn from Giuliano’s side of the medal to Lorenzo’s. The building stays remarkably still while the little knots of people shift across the floor."]
       ]
     },
@@ -414,7 +414,7 @@ const VisualTrails=(()=>{
       teaser:"From playing a tune to cheating at cards, a lot depends on the fingers.",
       pictures:[
         ["177_3", [3, 21, 63, 62], "Shepherds making music beneath a tree"],
-        ["228_2", [2, 19, 58, 72], "The players on the opposite side"],
+        ["228_2", [2, 19, 58, 72], "The angels playing one above another"],
         ["219_1", [24, 39, 58, 61], "Hands over the chessboard"],
         ["35_2", [64, 60, 36, 40], "The hand, belt and cards"],
         ["50_2", [23, 37, 55, 42], "The balance and the open book"]
@@ -422,7 +422,7 @@ const VisualTrails=(()=>{
       steps:[
         ["Getting a tune out of it", "The shepherds have settled themselves under a tree with plenty of room for their elbows. The angels have to fit one above another. Look at the angle each instrument makes across its player’s body."],
         ["Whose turn is it?", "A player needs both hands to get a tune out of those strings. At the chessboard one hand is enough to move a piece. Spare a glance for the other hands waiting round the edge."],
-        ["Below the table", "Every move on the chessboard takes place in full view. Caravaggio gives us a privileged seat at the card game. We can see the fingers picking out a card behind the player’s back."],
+        ["Behind his back", "Every move on the chessboard takes place in full view. Caravaggio gives us a privileged seat at the card game. We can see the fingers picking out a card behind the player’s back."],
         ["A very delicate operation", "The card has to come out without disturbing its neighbours. The man weighing money has an equally good reason to keep his fingers steady. Look for the fine line hanging from them."]
       ]
     },
@@ -473,7 +473,7 @@ const VisualTrails=(()=>{
       steps:[
         ["Two views of Luther", "Put the two chins level in your mind. In the first portrait we can see round the nose to the far cheek. The second gives Luther a cap and takes almost half his face away."],
         ["The return of an eye", "Follow Luther’s forehead down over the bridge of his nose. On the young man there’s room for an eye beyond that line. Compare the patches of cheek beneath the two eyes."],
-        ["Looking straight at us", "The young man’s mouth sits a little to one side of the space between his eyes. On Christ’s face the nose comes much closer to dividing the picture down the middle. Look where the pupils point."],
+        ["Looking straight at us?", "The young man’s mouth sits a little to one side of the space between his eyes. On Christ’s face the nose comes much closer to dividing the picture down the middle. Look where the pupils point."],
         ["Where the gaze goes", "Christ’s eyes lift towards the upper edge. Mary lowers hers, and the line from her forehead to the tip of her nose leads us down too. Open the whole painting to meet the child."]
       ]
     },
@@ -481,7 +481,7 @@ const VisualTrails=(()=>{
       slug:"kings", title:"Visitors for a baby",
       teaser:"Follow a flash of gold into a crowd of kings and out into a busy bedroom.",
       pictures:[
-        ["211_2", [23, 14, 61, 54], "The gilded head of Paris"],
+        ["211_2", [23, 14, 61, 54], "The gilded hair of Paris"],
         ["51_1", [23, 36, 48, 46], "The crowns among the visitors"],
         ["17_5", [12, 25, 72, 61], "The kings and their company"],
         ["22_4", [23, 25, 57, 58], "The gathering around the child"],
@@ -496,7 +496,7 @@ const VisualTrails=(()=>{
     },
     {
       slug:"balance", title:"Hands together",
-      teaser:"Two tiny donors grow to fill the picture. Watch what happens to their hands.",
+      teaser:"Watch what happens to a donor’s hands as the portraits get larger.",
       pictures:[
         ["336_1", [1, 44, 49, 51], "The two kneeling donors"],
         ["61_1", [11, 37, 55, 51], "The kneeling donor and the child"],
@@ -505,7 +505,7 @@ const VisualTrails=(()=>{
         ["220_1", [3, 43, 65, 55], "Catherine’s hand at her breast"]
       ],
       steps:[
-        ["How small can a person be?", "The kneeling pair scarcely reach the level of the great figures beside them. Look for the man in the patterned robe in the next painting. Compare his head with the child’s."],
+        ["How small can a person be?", "The kneeling pair scarcely reach the level of the great figures beside them. Look for the man in the patterned robe in the next painting. Open the whole picture to compare his head with the child’s."],
         ["A private audience", "The little donor’s joined hands point into a scene we can see. Memling comes so close to Tommaso that the hands nearly reach the edge. Whoever he’s addressing is outside the frame."],
         ["Meeting halfway", "Imagine pushing the portraits together until the two dark edges touch. His fingers slope up to the right, hers to the left. How far apart would their fingertips be?"],
         ["An open hand", "Maria’s fingers lie closely together below her necklace. Catherine spreads hers lightly across the edge of her dress. The little gaps let the colour of the dress show through."]
@@ -522,9 +522,9 @@ const VisualTrails=(()=>{
         ["81_2", [6, 3, 90, 82], "The converging rooflines"]
       ],
       steps:[
-        ["A place to stand", "Start at a pair of feet and follow the nearest joint in the floor. The painted stripes lead us towards the throne. Among the wedding guests the shoes keep interrupting the lines."],
+        ["A place to stand", "Start at a pair of feet and follow the nearest joint in the floor. The painted stripes lead us towards the throne. Among the wedding guests there’s hardly a scrap of floor to spare."],
         ["Room to dance", "At the betrothal everyone seems to have found a place and settled there. The dancers have persuaded a whole street to give them room. Try tracing the path of the chain across the ground."],
-        ["Keeping in line", "The dancers can pull their line into a curve by joining hands. In Venice the participants have to keep their distance. Find a corner where the procession starts to turn."],
+        ["Keeping in line", "The dancers can pull their line into a curve by joining hands. Open the whole view of the square in Venice and follow the line of men across the front. Where could you squeeze in?"],
         ["A square in miniature", "Use the long lines of the square to carry your eye towards the buildings. In the mosaic a few steps and a handful of sloping roof edges have to do much of that work."]
       ]
     },
@@ -542,21 +542,21 @@ const VisualTrails=(()=>{
         ["Under the horse", "Follow the white horse’s forelegs down to the creature on the ground. In the stone version the dragon has very little depth to retreat into. Its body curls back under the horse."],
         ["A dangerous opening", "Look for the gap between the dragon’s jaws. The painter of Hell has enlarged that opening until a whole group of people can stand inside. See where the teeth come down above their heads."],
         ["Getting out", "The people in the dark opening look towards the light. On the bronze door a figure overhead directs two people out of a gateway. This time leaving is the terrible part of the story."],
-        ["The walk away", "Find the narrow strip between the couple and the upright edge of the gate. Masaccio gives us that same moment from close enough to see what each of them does with their hands."]
+        ["The walk away", "On the bronze door the couple are pressed up against the edge of the gateway. Masaccio brings us close enough to see what each of them does with their hands."]
       ]
     },
     {
       slug:"red", title:"The weight of cloth",
-      teaser:"Follow a loose end from a fleeing man’s arm to the foot of a throne.",
+      teaser:"Follow a loose end from a fleeing man’s robe to the foot of a throne.",
       pictures:[
-        ["218_2", [6, 8, 69, 69], "The loop of cloth below the elbow"],
+        ["218_2", [6, 8, 69, 69], "The folds of Joseph’s robe at the left"],
         ["205_1", [0, 39, 68, 58], "The grey sleeve across Christ’s body"],
         ["52_1", [14, 16, 71, 51], "Anne’s red mantle behind Mary"],
         ["81_1", [13, 27, 69, 51], "The folds across Anna’s lap"],
         ["224_2", [3, 12, 90, 88], "The folds at the base of the throne"]
       ],
       steps:[
-        ["Caught at the elbow", "A little loop of cloth swings free under Joseph’s arm. The grey sleeve across Christ’s body has come to rest. You can see where the folds flatten as they meet the body underneath."],
+        ["In full flight", "On the left, the folds of Joseph’s robe swing out behind him. The grey sleeve has come to rest across Christ’s body. You can see where the folds flatten against him."],
         ["An arm around someone", "The grey arm runs diagonally across the man it supports. Step back from the three figures in the next painting. Anne’s red mantle wraps round the smaller blue shape almost as an arm would."],
         ["Unfolding the red", "Anne’s red rises behind Mary on both sides. In the bedroom it spreads sideways over the bed. Follow the narrow bright ridges to find the shape of the knees below."],
         ["Still falling", "The folds on the bed have room to run out gently. At the base of the throne a sharp change of level makes the cloth turn a corner. Look along the bottom for the letters."]
@@ -574,7 +574,7 @@ const VisualTrails=(()=>{
       ],
       steps:[
         ["An awkward hole", "The maker of the casket had to leave a space for the lock. Look at the figures pressed up against it. Above the doorway the carver has the opposite problem of filling the space left over by a curve."],
-        ["A flowering arch", "Follow the little points of stone above the horse. The painted arch on the page sprouts finer tendrils. See how far one of them can travel down the side before it meets the writing."],
+        ["A flowering arch", "Little points of stone run round the arch above the horse. On the page, finer tendrils curl round the painted arch. See how far you can follow them down the side of the writing."],
         ["When the edge runs out", "The first page has a garden’s worth of colour around its scene. On the open book look at the drawing above the red writing on the left. Where exactly does that crowd come to an end?"],
         ["Neighbours", "The gutter of the book keeps the two pictures apart when the pages lie open. The gilded uprights give the saints their own spaces too. Look up to see which figures get a second storey."]
       ]
@@ -590,27 +590,27 @@ const VisualTrails=(()=>{
         ["14_4", [12, 4, 77, 76], "The egg above Mary"]
       ],
       steps:[
-        ["Room to spare", "The padded arm of Mary Tudor’s chair extends towards us beyond her hand. The Virgin has company on her seat. Look for the point where the child’s weight comes down on her knee."],
-        ["A restless sitter", "The first child sits upright, fitted into the curve of an arm. Longhi’s child has one leg dangling over the edge and a hand resting on a globe. Where could he put his foot?"],
+        ["Room to spare", "The padded arm of Mary Tudor’s chair extends towards us beside her elbow. The Virgin has company on her seat. Look for the point where the child’s weight comes down on her knee."],
+        ["A restless sitter", "The first child sits upright, fitted into the curve of an arm. Longhi’s child has one foot at the edge and a hand resting on a globe. Where could he put his foot next?"],
         ["Where to lay the baby", "Follow the pale cloth over the carved edge beneath the child. In the stone Nativity there are bodies and folds everywhere. Start at the reclining mother to find the much smaller bundle."],
         ["A quiet interval", "The carver has filled the space above the arch almost to the last corner. Piero leaves a great stretch of air above the sleeping child. In the middle of it hangs a single pale egg."]
       ]
     },
     {
-      slug:"peril", title:"The instant before a fall",
+      slug:"peril", title:"Who’s still standing?",
       teaser:"Watch a raised arm set off a chain of alarms.",
       pictures:[
-        ["256_2", [21, 31, 58, 45], "The figure with a raised weapon"],
-        ["216_2", [26, 46, 63, 50], "The fallen strongbox"],
+        ["256_2", [21, 31, 58, 45], "The man in yellow on the fountain steps"],
+        ["216_2", [26, 46, 63, 50], "The strongbox with a leg sticking out"],
         ["67_2", [39, 29, 60, 67], "The crowd around Saul"],
         ["54_1", [14, 24, 63, 72], "Peter and the fallen magician"],
         ["82_1", [3, 3, 93, 81], "A shepherd shielding his face"]
       ],
       steps:[
-        ["A blow about to land", "The man in yellow has lifted his weapon high above the fountain steps. In the print the struggle has already reached the ground. Look for the corner of the box poking out from beneath the fighters."],
-        ["What’s down there?", "The men press in from either side of the box. In the crowd around Saul the horses make it particularly difficult to see what’s happened. Look for a gap between their legs."],
-        ["Clearing the ground", "Saul nearly disappears among the onlookers. The painter gives the fallen magician an extraordinary amount of room. Even the people at the back have a good view of him."],
-        ["A warning from above", "Peter stands beside a man who has fallen. The shepherd is almost horizontal in the air. Look at the hand he’s flung up to shield his face. Open the whole scene to see what has startled him."]
+        ["A blow has landed", "The man in yellow on the fountain steps has lowered his sword. Look what he’s holding up in the other hand. In the print the struggle has reached the ground. Find the leg sticking out of the strongbox."],
+        ["What’s down there?", "The fighters press in from either side of the box. In the crowd around Saul the horses make it particularly difficult to see what’s happened. Open the whole print and look along the road on the left."],
+        ["Clearing the ground", "Saul nearly disappears among the onlookers. The painter gives us a splendid view of the fallen magician. Some of the people at the back must be struggling to see over the hats in front."],
+        ["A warning from above", "The magician lies face down in front of Peter. The shepherd on the hillside has flung up a hand to shield his face. How far can you follow his gaze?"]
       ]
     }
   ]
@@ -678,7 +678,7 @@ const VisualTrails=(()=>{
   ],
   "animals": [
     "monster",
-    "The most reassuring creature here may be the lion. A dog among marching feet makes us anxious, while a great cat dozing beside a desk makes the room feel safe.",
+    "The most reassuring creature here may be the lion. A dog among soldiers’ feet makes us anxious, while a great cat dozing beside a desk makes the room feel safe.",
     "See what happens when a dragon fills the frame."
   ],
   "hands": [
@@ -693,7 +693,7 @@ const VisualTrails=(()=>{
   ],
   "dinner": [
     "trade",
-    "Think of the hands that had to work before anyone could sit down. The cleanest table here conceals the greatest amount of labour.",
+    "Of all the people it took to get a meal to the table, how many got a place at it?",
     "Meet some of the people who did the work."
   ],
   "glass": [
@@ -703,12 +703,12 @@ const VisualTrails=(()=>{
   ],
   "feet": [
     "floor",
-    "Feet give us a surprisingly good idea of what the ground feels like. Even on stone, we can imagine a sharp point against the sole or the strain of taking a step.",
+    "The boy’s sore foot was well clear of the ground. We could still feel the thorn.",
     "Follow the ground out into the street."
   ],
   "doors": [
     "bed",
-    "A doorway comes with a small social decision. We’ve been invited to see a good deal more of these rooms than a stranger standing on the threshold could politely inspect.",
+    "We’ve been invited to see a good deal more of these rooms than a stranger standing on the threshold could politely inspect.",
     "Step closer to the most private part of a room."
   ],
   "cloth": [
@@ -718,8 +718,8 @@ const VisualTrails=(()=>{
   ],
   "painters": [
     "mark",
-    "The finished picture is only part of what these artists chose to show us. The angle of a support or a working hand lets us reconstruct the stretch of space between painter and picture.",
-    "Look beneath an artist’s palm for his name."
+    "From the tilt of a board or the reach of a hand we can work out how close each artist sat to the work.",
+    "Look beneath an artist’s hand for his name."
   ],
   "margins": [
     "frame",
@@ -729,7 +729,7 @@ const VisualTrails=(()=>{
   "air": [
     "peril",
     "The dove hangs in an interval of clear air. By the end every patch of empty space looks precious. We’ve come to measure it by the number of people trying to get there.",
-    "Catch a figure just as the ground gives way."
+    "See who’s managed to stay on their feet."
   ],
   "bed": [
     "red",
@@ -743,7 +743,7 @@ const VisualTrails=(()=>{
   ],
   "support": [
     "arms",
-    "We can often feel the weight of a body most keenly where it loses support. Remember the arm that slips towards the earth and the empty space beneath the crucifix.",
+    "We can often feel the weight of a body most keenly where it loses support. Think of the arm slipping towards the ground and the space beneath Christ’s outstretched arms.",
     "Look at the shapes left by an arm in the air."
   ],
   "arms": [
@@ -778,7 +778,7 @@ const VisualTrails=(()=>{
   ],
   "vault": [
     "distance",
-    "A complete arch sets up such a strong expectation that even a broken spring of stone can make us see the curve continuing through the sky.",
+    "A few stones are enough to set us tracing the rest of the arch against the sky.",
     "Look through five more openings."
   ],
   "battle": [
@@ -813,12 +813,12 @@ const VisualTrails=(()=>{
   ],
   "kings": [
     "bed",
-    "The gold at the start made it easy to pick out an important visitor. In the last room the person worth watching is carrying a jug. The baby needs water.",
+    "Gold made it easy to spot Paris and rather harder to pick out a king among so many haloes. In the last room the person worth watching is carrying a jug. The baby needs water.",
     "Join another gathering round a bed."
   ],
   "balance": [
     "hands",
-    "The donors grew from figures small enough to overlook into people close enough for us to see the gaps between their fingers. Their gesture survived the change of scale.",
+    "The first donors were small enough to overlook. By the time we reach Tommaso and Maria we can see how tightly they hold their fingers together. The gesture has survived the change of scale.",
     "Watch a single finger take charge of a picture."
   ],
   "floor": [
@@ -828,27 +828,27 @@ const VisualTrails=(()=>{
   ],
   "monster": [
     "doors",
-    "A dragon’s jaws first threatened to swallow us. By the end we’ve seen an ordinary rectangular opening become a place two people will never be able to enter again.",
+    "At first the danger lay in being swallowed up. The last two people have walked through an ordinary gateway and will never be allowed back in.",
     "Stand on the threshold of a family gathering."
   ],
   "red": [
     "cloth",
-    "A fold can keep the shape of an arm that’s moving away, or betray a knee hidden under a blanket. At the throne the cloth even tells us where the furniture ends.",
+    "A fold can give away a man in flight, or betray a knee hidden under a blanket. At the throne the cloth even tells us where the furniture ends.",
     "Try reading the bend of a covered arm."
   ],
   "frame": [
     "margins",
-    "The lock took a bite out of the first story. The last frame gives each figure a little room of its own. Those edges have organised almost everything we’ve seen.",
+    "The lock took a bite out of the first story. The last frame gives each figure a little room of its own.",
     "Look for a visitor who ignores the border."
   ],
   "throne": [
     "crowd",
-    "An empty chair arm made room for a queen. The stretch of air below the egg gives a sleeping child a much larger domain, right up to the ceiling.",
+    "Mary Tudor has a little room to spare at the elbow. The stretch of air below the egg gives a sleeping child a much larger domain, right up to the ceiling.",
     "See how an audience makes space for a ruler."
   ],
   "peril": [
     "air",
-    "The last figure seems to have lost contact with the ground altogether. The little raised hand is enough to send our eyes upwards in search of the cause.",
+    "The shepherd is still lying on the ground. One raised hand is enough to send our eyes upwards in search of the cause.",
     "Follow the next movement into the air."
   ]
 }

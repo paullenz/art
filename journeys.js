@@ -156,104 +156,104 @@ const Journeys=(()=>{
   }
   const reflections={
   "2": [
-    "The card behind the boy’s back changes our position at the table. We know more than the person who stands to lose his money.",
+    "The cards behind the boy’s back change our position at the table. We know more than the person who stands to lose his money.",
     "Even in a crowd of heads and weapons, that great patch of yellow gives us a way straight back to the kiss.",
     "The tree divides work from rest. The sleeper’s legs reach well across the boundary.",
     "How much space is there between the fly and the sitter? The distance seems to grow as soon as you notice the ledge.",
-    "Look away for a moment. How quickly can you separate the owl from the tree when you look back?",
+    "The better you know this tree, the worse a hiding place it makes.",
     "Follow the thread down past the egg in your imagination. Where would the line meet the figures below?",
     "An imaginary place becomes surprisingly convincing once you know where to bring a boat ashore.",
     "The furniture tells us this is a study. The sleeping animals tell us how quiet it is.",
     "Consider how little room a visitor needs when a ray of light can serve as a road.",
     "The folds look wonderfully complicated. The pins bring us back to the ordinary business of getting dressed.",
-    "A corner can keep two figures apart while letting us see both sides of a conversation.",
-    "Try drawing the outline in the air. At what point do the two views of the goblet part company?",
-    "Somebody has had to fetch that water. What does the journey across the room tell us about the size of the household?",
+    "I’m still not sure Isaiah’s listening.",
+    "Trace the outline in the air. Where do the two cups meet?",
+    "Somebody had to fetch the water. Have we seen enough to say who?",
     "Allow the horse another step. How much room will the rider have left to turn?",
     "Once you’ve found the extra head, see which of the faces you recognise first from a distance.",
     "The big fish looks like the end of a long chain of meals. A moment later it’s on the menu itself.",
     "The converging edges give the street a depth the stage could never accommodate.",
-    "The small shadow cast by the curl is part of the carving. Imagine how it would travel as the light changed."
+    "Give the upper eyelid a shadow as deep as the one under the curl. What would it do to his expression?"
   ],
   "5": [
     "The two people in the mirror have arrived from much the same direction as we have. The room now extends behind our backs.",
     "Even with the face covered, the sleeve gives us a good idea of the space this sitter expects to occupy.",
     "Once Venus reaches the shore the wind will still be blowing. Which part of the picture would settle last?",
-    "The flash lasts an instant. The figures on the bank seem to have all the time in the world.",
-    "From the street the ribs draw the eye upwards. From the lantern those same lines divide the city into directions.",
-    "Step back from Jeremiah. Which of the small changes around his eyes and mouth still carries across the distance?",
+    "The flash lasts an instant. The figures by the water seem to have all the time in the world.",
+    "The white ribs draw the eye up to the lantern. The ones on the far side we have to imagine.",
+    "Step back from Jeremiah. What can you still make out around his eyes and mouth?",
     "Look for the person taking the greatest strain. The angle of a wrist can tell us as much as a grieving face.",
-    "The fight is already over. How much of the story would survive if you could see David only from the waist up?",
+    "How much of the fight could you reconstruct if you could see David only from the waist up?",
     "The hands belong to someone who can make music. What tells us that the same person can paint?",
-    "Once the flock has settled into the dark, even a small patch of light can claim an astonishing amount of attention.",
-    "Picture the climb one landing at a time. At what point would you have the best view of somebody following?",
+    "The flock has settled for the night. A little light picks out a single raised head.",
+    "Picture the climb one step at a time. When would you get the best view of somebody following?",
     "A shield usually tells us who somebody is. A skull tells us something its owner shares with everyone else.",
-    "At the scale of the boat the crossing seems manageable. At the scale of the whole landscape it becomes a very small incident.",
-    "The midwife’s hands are occupied. Who else in the room has something useful to do?",
+    "I wonder how short the crossing would seem to one of those tiny figures in the boat.",
+    "It’s the midwife who needs the baby’s help.",
     "The beam of the scales allows us to see a judgement in the making, even before we know the outcome.",
     "Take the creature apart in your mind. Which piece would look most familiar on its original owner?",
     "The water gives the eye somewhere to go beyond the edge of the terrace.",
     "A sleeping guard leaves us free to inspect the very place he’s supposed to be watching."
   ],
   "10": [
-    "A frozen surface turns a boundary into a meeting place. Which of these journeys would still be possible in spring?",
+    "When the ice goes, quite a few people will have to take the long way round.",
     "The easiest face to remember may belong to somebody with a very small part in the story.",
-    "The smaller animals have good reasons to keep an eye on their neighbours. Which pairing makes the peace seem most precarious?",
+    "That mouse has good reason to keep an eye on the cat’s paw.",
     "Imagine handing each likeness to another person. Which would they need to bring closest to their eyes?",
     "A few inches of table can decide whether Judas belongs to the company or has already left it.",
     "Compare the direction of each horse’s head with its rider’s hands. Where do the two seem most likely to disagree?",
     "The flowers have lasted for centuries. Which still gives the strongest impression of having just been picked?",
-    "Three arrivals leave three different amounts of time for Mary to collect herself.",
+    "How close would you stand to someone if you had Gabriel’s news to break?",
     "A good place to live needs room for work and for people who have paused to watch it.",
     "The seats tell us how close we could come to Mary. Which would be easiest to approach on foot?",
-    "The weight is easiest to feel where a hand is about to lose its grip.",
-    "Each picture gives us a reason to doubt the surface in front of us. Which illusion lasts longest once you know how it works?",
-    "Try placing a single walker in the square. The height you give that person decides the scale of everything around them.",
+    "The thought of a hand slipping can be enough to make you feel the weight.",
+    "Each picture gives us a reason to doubt the surface in front of us. Which mark took you longest to account for?",
+    "Try placing one more walker in the square. How tall would you make them to fit in with the others?",
     "The eye can finish a movement in a fraction of a second. The artist can keep us waiting there for years.",
-    "Clothing has given us a shape. What further evidence would we need before turning it into a biography?",
+    "What could you tell about Mary from her clothes if you’d never heard the story?",
     "Which small piece of everyday experience makes the most extraordinary event seem possible?",
-    "A line drawn to help construct a shape can be almost as interesting as the outline that survives.",
+    "Take away the little circles. Could you still give the A the same feet?",
     "Choose the pose that looks easiest and try it briefly. Which muscles did the picture allow you to forget?"
   ],
   "20": [
     "The mirror makes space for visitors. How much would we know about them from the behaviour of the people in front of us?",
     "Put the workers back into the winter landscape. Which tools would they have left behind?",
-    "What impression of the sitter survives when you cover the face and leave the hands in view?",
+    "Cover the faces. What can you still tell from Wedigh’s hands or the sweep of Titian’s blue sleeve?",
     "Gold can be weighed. The difficulty comes in deciding what the objects around it are worth to their owners.",
-    "An artist painting at work has to decide where to put the spectator. At which easel are we closest to the model’s place?",
-    "An expensive surface is a very public claim. What small detail would convince you that the sitter was accustomed to wearing it?",
+    "When the artist is also the model, where does that leave us?",
+    "What would convince you that a man was used to wearing such an expensive coat?",
     "The smallest patch of shelter can make the landscape around it seem enormous.",
-    "The painted room borrows depth from the wall. Decide where you’d stand to make the join disappear.",
+    "Go back to Masaccio’s chapel. Decide where you’d stand to make the join between the painted room and the real wall disappear.",
     "A knight’s equipment is designed to keep danger at a distance. How close has Death managed to get?",
     "Imagine a visitor walking past the trees indoors. Which part of the landscape would seem to move with them?",
     "An idle tool can tell us what someone has just done or what they’ve decided to put off.",
-    "There’s a difference between being able to see the food and being close enough to reach it. Who occupies that gap?",
-    "A turning head can admit us to a group even when the other mourners have closed ranks.",
+    "Who can see the food but can’t quite reach it?",
+    "Imagine him back in the procession. That turn of the head might just let us in.",
     "How much of George’s victory depends on what the horse is doing beneath him?",
-    "An extended hand sets up an expectation. Which picture keeps us waiting longest for a response?",
-    "A tiny insect makes the book seem solid enough to land on. Where would you put a finger to turn the page?",
-    "The child gives us a human measure of a long journey. Who is carrying the weight?",
+    "Which outstretched hand waits longest for an answer?",
+    "Where would you put a finger to turn the page without disturbing the insects?",
+    "Somebody has to carry the child every mile of the way. Who gets a rest?",
     "How many clues to a queen’s identity would survive a change of dress?"
   ],
   "45": [
-    "The shade of a tree in summer and a track in the snow both tell us where somebody has been. What survives the change of season?",
+    "A track in the snow tells us where somebody has been. What would give them away under the tree in summer?",
     "Look for a patch of almost untouched paper. How much light has the printmaker made by leaving it alone?",
-    "Leonardo can make an edge disappear in shadow and bring it back with a few strokes. Which edge do you find yourself supplying?",
+    "Leonardo lets an outline slip into shadow. How far can you follow it before you have to supply it yourself?",
     "Of all the gestures of grief, which could you recognise from the far end of a chapel?",
     "The air is invisible. Hair, sleeves and the edges of garments have to tell us which way it’s moving.",
     "A line of trees can offer a route into the woods or close it off. Where would you lose sight of the rider ahead?",
-    "A finger holding a place in a book tells us that the reader expects to come back to it.",
+    "Suppose the Sibyl had to close her book. Where could she slip in a finger to keep her place?",
     "Look again at the figures left on the ground. Their lifted faces carry some of the movement upwards.",
     "Think back to the pleasures of the garden. Which familiar object has undergone the most alarming change of use?",
-    "A narrow strip of shore is enough for Duccio to separate the life of the boat from what comes next.",
+    "Only a sliver of water separates the fishermen from a very different life on shore.",
     "The small distance between the knife and Isaac is all the time the angel has left.",
-    "One wall has held three moments. How far did your eyes have to travel to put them in order?",
-    "The sleeping figures give us a way of measuring how long the watch has lasted.",
-    "Stand the two Davids side by side in your mind. Which one seems more conscious of being watched?",
+    "In The Tribute Money, how far did your eyes have to travel to put Peter’s three appearances in order?",
+    "With the soldiers already on the road, there’s a limit to how long the disciples can sleep.",
+    "Which of the two Davids seems more conscious of being watched?",
     "How close could you get to the duke’s table before somebody asked what you were doing there?",
-    "A place at court has a visible geography. Who can approach the centre without crossing another person’s path?",
-    "The family came to the picture from the world of business. Which details make them seem at home in a sacred scene?",
-    "The adjoining room leaves the father close enough to hear what’s happening. We can see more than he can."
+    "How many people would you have to squeeze past to reach the middle of the Portuguese crowd?",
+    "What makes a banker and his family seem at home in a sacred scene?",
+    "Joachim may well hear the baby before he sees her."
   ]
 }
   function plan(k,finish=false){
@@ -265,7 +265,7 @@ const Journeys=(()=>{
     const used=new Set()
     main.innerHTML=`<section class="wander jrPlan"><div class="vtTop"><a href="#wander/${time}">← All ${time} min walks</a>${saveButton(k)}</div>
       <small>${time} min · ${stops.length} ${stops.length===1?'stop':'stops'}</small><h1>${name}</h1>
-      ${finish?`<p>${a.length===1?'One last look':s.visited.length===a.length?'You’ve visited every stop.':'You reached the last stop.'} · ${reflection(a)}</p>`:s.at&&!s.done?recentItem(k):'<p>Open any stop below. You can come back to this overview at any time.</p>'}
+      ${finish?`<p>${a.length===1?'One last look':s.visited.length===a.length?'You’ve visited every stop.':'You reached the last stop.'} · ${reflection(a)}</p>`:s.at&&!s.done?recentItem(k):'<p>You can come back to this overview at any time.</p>'}
       <div class="roomCards">${stops.map((p,i)=>{
         const [first,title,type]=stop(p)
         const [kind,key]=p.split('/')
@@ -284,9 +284,9 @@ const Journeys=(()=>{
   function recommendWalk(k){
     const a=catalog().get(k)
     const t=VisualTrails.forWork(a.id)
-    if(t)return `<a class="vtMore" href="${t.href}">Follow ${W[a.id].title} into a visual trail · ${t.title} →</a>`
+    if(t)return `<a class="vtMore" href="${t.href}">Follow ${W[a.id].title} on a visual trail · ${t.title} →</a>`
     const w=W[a.id],same=[...catalog()].find(([key,b])=>key!==k&&b.stops&&W[b.id].a===w.a&&b.id!==a.id)
-    return same?`<a class="vtMore" href="#${same[0]}">More by ${artist(w).title} · ${same[1].name} →</a>`:`<a class="vtMore" href="#wander/${a.time}">Another ${a.time} minute walk →</a>`
+    return same?`<a class="vtMore" href="#${same[0]}">More by ${artist(w).title} · ${same[1].name} →</a>`:`<a class="vtMore" href="#wander/${a.time}">Another ${a.time}-minute walk →</a>`
   }
   const tags={
     animals:'dogs pets lions donkey dragons animals',fish:'fishing boats whales fish sea water',
