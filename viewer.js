@@ -22,7 +22,7 @@ const PictureViewer=(()=>{
     if(page==='compare'&&a&&b&&ids.every(id=>id===a||id===b)){
       const pair=pairReadings[a+'/'+b]||pairReadings[b+'/'+a]
       title='Read the comparison'
-      paragraphs=pair?.slice(1,-1)
+      paragraphs=pair?.slice(1,-1)||essayComparisons[[a,b].sort().join('/')]
     }else if(page==='discover'&&a===ids[0]){
       title='Read about this picture'
       paragraphs=[...main.querySelectorAll('.discoveryText > p')].map(p=>p.textContent)

@@ -1985,22 +1985,92 @@ const Comparisons=(()=>{
    $('.morePairs').onclick=()=>{limit+=12;refresh()}
    refresh()
  }
- // For pairs with very long credits, keep the full attributions beside the pictures.
+ // Short titles leave the full attributions beside the pictures.
  const shortHeadings={
-   '167_2/167_3':'Two views of Hardwick New Hall',
-   '167_2/168_1':'Hardwick Old Hall and New Hall',
-   '168_1/168_3':'The stag above the fire and the deer among the trees',
-   '196_1/197_1':'The gateway and the tent',
-   '215_1/216_2':'Spring and The Battle about Money',
-   '216_2/42_10':'The Battle about Money and The Festival of Fools',
-   '229_4/249_1':'The high altars in Rome and Blaubeuren',
-   '236_3/237_1':'Tarragona and Poblet',
-   '246_2/249_2':'St Wolfgang and Blaubeuren',
-   '272_3/276_5':'The Uffizi and the Teatro Olimpico',
-   '317_1/318_1':'Evidence beyond the painted border',
-   '343_1/344_1':'Evidence on cloth and parchment',
-   '343_2/345_1':'The chasuble and the Franciscan family tree',
-   '343_2/345_2':'Angels in embroidery and paint'
+   "167_2/167_3": "Two views of Hardwick New Hall",
+   "167_2/168_1": "Hardwick Old Hall and New Hall",
+   "168_1/168_3": "The stag above the fire and the deer among the trees",
+   "196_1/197_1": "The gateway and the tent",
+   "215_1/216_2": "Spring and The Battle about Money",
+   "216_2/42_10": "The Battle about Money and The Festival of Fools",
+   "229_4/249_1": "The high altars in Rome and Blaubeuren",
+   "236_3/237_1": "Tarragona and Poblet",
+   "246_2/249_2": "St Wolfgang and Blaubeuren",
+   "272_3/276_5": "The Uffizi and the Teatro Olimpico",
+   "317_1/318_1": "Evidence beyond the painted border",
+   "343_1/344_1": "Evidence on cloth and parchment",
+   "343_2/345_1": "A family in the branches",
+   "343_2/345_2": "Wings between the branches",
+   "334_1/343_1": "The embroidery when worn",
+   "0_4/314_1": "Taking him down",
+   "0_1/0_9": "A throne with a ground floor",
+   "313_1/316_1": "Across the page or down it?",
+   "191_1/193_1": "What the fingers held",
+   "4_10/4_11": "Where the road goes",
+   "319_2/6_12": "The back of a scroll",
+   "316_1/317_1": "Furnishing a margin",
+   "194_1/317_2": "A second story at the foot of the page",
+   "320_2/322_2": "At the foot of the cross",
+   "315_1/321_2": "Two views of Mary’s last days",
+   "318_1/328_2": "A knee beneath the cloth",
+   "1_9/325_1": "On the threshold",
+   "318_1/330_2": "How to recognise an absent owner",
+   "326_1/6_16": "The shadow under an eye",
+   "10_5/8_4": "Why are there two Adams?",
+   "327_1/329_2": "Picking out the cross",
+   "226_1/331_2": "An extra storey for the saints",
+   "323_2/327_1": "Within reach of Christ",
+   "12_3/13_5": "One thickness of linen",
+   "13_5/19_8": "The outline of a face",
+   "327_1/332_2": "A task for two hands",
+   "14_4/14_7": "Suspended above a head",
+   "227_3/333_1": "At Mary’s feet",
+   "16_2/16_7": "An unfortunate place to sleep",
+   "16_7/21_1": "A feather and a curl",
+   "332_1/334_2": "A place among the spectators",
+   "11_1/17_18": "Time to step back",
+   "337_1/338_1": "The animals round a throne",
+   "333_1/335_1": "An empty space in the middle",
+   "338_2/339_1": "How high is the seat?",
+   "24_2/28_2": "The priest’s view of the ring",
+   "333_1/342_2": "The child’s reach",
+   "21_1/21_5": "Who lives inside the tree?",
+   "21_3/22_100": "A very different centre",
+   "42_1/44_1": "Somewhere to rest an elbow",
+   "12_0/341_1": "Interrupted at a letter",
+   "10_5/43_1": "The interval between steps",
+   "42_1/67_2": "Where the traveller disappears",
+   "31_27/31_28": "A face emerging from the dark",
+   "44_4/44_5": "Which paper could you take?",
+   "344_2/348_1": "Two ways to mark a book",
+   "290_1/44_4": "What the saw took away",
+   "34_2/34_7": "Picking out the guest of honour",
+   "345_1/351_2": "How to find a name",
+   "354_1/354_3": "The engraver’s hand",
+   "1_10/325_2": "The road into Egypt",
+   "142_1/142_2": "Turning in a hood",
+   "142_1/142_3": "The weight of an elbow",
+   "43_38/43_39": "A sitter who keeps still",
+   "48_1/48_2": "Over the edge",
+   "48_1/48_3": "How close can we get?",
+   "13_4/19_1": "What to wear in heaven",
+   "43_1/43_2": "One mouse on two sheets",
+   "43_14/43_15": "Where to put the inscription",
+   "43_20/43_21": "The gift in Dürer’s hand",
+   "43_40/43_45": "How many heads tall?",
+   "43_1/43_25": "Where did Adam get the fruit?",
+   "66_3/66_4": "What the saints are holding",
+   "66_5/66_6": "What stays put at Isenheim",
+   "42_6/42_7": "The guest at the door",
+   "42_4/42_5": "One plate, two impressions",
+   "65_1/65_8": "Luther in profile and three-quarter view",
+   "65_3/65_9": "The horse behind Paris",
+   "290_1/44_3": "The edge of a black cap",
+   "157_1/157_2": "The palm and the sword",
+   "43_46/43_47": "Who speaks first?",
+   "43_19/43_23": "Five months and five days",
+   "43_19/43_24": "A crown for the emperor",
+   "157_3/157_4": "The hands of Christ"
  }
  // Keep a bronze beside another bronze when the reader has already seen
  // every pair by the sculptor. Use catalogue descriptions for other media too.
@@ -2033,7 +2103,7 @@ const Comparisons=(()=>{
  ].map(([label,pattern])=>[label,new RegExp('\\b(?:'+pattern+')\\b','i')])
  let connections
  function connection(ids,key){
-   const text=(pairReadings[key]?.slice(0,-1)||ids.map(i=>W[i].title)).join(' ')
+   const text=(pairReadings[key]?.slice(0,-1)||essayComparisons[canonical(ids.join('/'))]||ids.map(i=>W[i].title)).join(' ')
    return {ids,key,topic:pairReadings[key]?.at(-1),media:ids.map(medium).filter(Boolean),
      tags:details.filter(([,pattern])=>pattern.test(text)).map(([topic])=>topic)}
  }
@@ -2085,15 +2155,50 @@ const Comparisons=(()=>{
    show(recommendations(ids,key))
    section.append(slot)
  }
+ // Index the headings and pair markers once. They are present before the
+ // chapter prose loads. Count sections in the same edition as chapters().
+ let essayLinks
+ function supportingPassages(pairKey){
+   if(!essayLinks){
+     essayLinks=new Map()
+     for(const topic of topics){
+       if(!essays[topic.id])continue
+       let number=0,heading=''
+       for(const line of periodEssay(topic.id).lines){
+         if(line.startsWith('#')){
+           heading=OptionalReading.title(line.slice(1))
+           number++
+         }
+         if(!heading||!line.startsWith('~'))continue
+         const key=canonical(line.slice(1))
+         if(!essayComparisons[key])continue
+         if(!essayLinks.has(key))essayLinks.set(key,new Map())
+         essayLinks.get(key).set(topic.id+'/section/'+number,[topic.title,heading])
+       }
+     }
+   }
+   const links=[]
+   for(const [url,[name,heading]] of essayLinks.get(pairKey)||[]){
+     const label=name===heading?'In the essay':'In the essay · '+htmlText(name)
+     links.push('<div class="picturePassage"><small>'+label+'</small>'+
+       link(url,htmlText(heading)+' →')+'</div>')
+   }
+   return links.join('')
+ }
  function detail(ids,section){
-   const key=readingKey.get(canonical(ids.join('/')))
+   const pairKey=canonical(ids.join('/'))
+   const key=readingKey.get(pairKey)
+   const brief=!key&&essayComparisons[pairKey]
    const pair=section.querySelector('.pair')
    const title=section.querySelector('h1')
    const question=location.hash.split('/')[3]==='question'&&openingQuestions[canonical(ids.join('/'))]
-   title.textContent=question||(key?pairReadings[key][0]:shortHeadings[canonical(ids.join('/'))]||names(ids))
+   title.textContent=question||(key?pairReadings[key][0]:shortHeadings[pairKey]||names(ids))
    title.insertAdjacentHTML('beforebegin','<a class="pairBack" href="#compare">← All comparisons</a>')
    const note=section.querySelector('.pairQuestion')
-   if(key)note.textContent=names(ids)
+   if(key||brief){
+     note.textContent=names(ids)
+     note.hidden=note.textContent===title.textContent
+   }
    const tools=section.querySelector('.compareTools')
    const actions=document.createElement('div')
    actions.className='pairActions'
@@ -2139,6 +2244,10 @@ const Comparisons=(()=>{
      section.insertAdjacentHTML('beforeend',question
        ?`<details class="pairReading"><summary>Read the comparison</summary><h2>${heading}</h2>${text}</details>`
        :`<article class="pairReading">${text}</article>`)
+   }else if(brief){
+     const text=brief.map(p=>'<p>'+htmlText(p)+'</p>').join('')
+     section.insertAdjacentHTML('beforeend','<article class="pairReading essayPair">'+
+       text+supportingPassages(pairKey)+'</article>')
    }
    const source=document.createElement('details')
    source.className='pairSources'
@@ -2149,7 +2258,7 @@ const Comparisons=(()=>{
    source.append(noteBox)
    section.append(source)
    continueWith(section,ids,key)
-   if(key){
+   if(key||brief?.length>1){
      const back=document.createElement('button')
      back.className='returnPicture'
      back.textContent='View both pictures ↑'
