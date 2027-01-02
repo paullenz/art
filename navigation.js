@@ -69,7 +69,7 @@ const ReaderNav=(()=>{
         ['12_10','Two visitors in the glass',
           'Here they are again, this time with their backs to us. Between them, in the distance, are two tiny figures in a doorway. The curved glass has squeezed almost the entire room into a circle.',
           'Above the glass Van Eyck has written that he was here. It’s tempting to give one of the visitors his name. But which one? Neither face is clear enough to settle the question.',
-          'With the window on your left, imagine turning round to face the doorway. The window changes sides. Find the bright opening in the reflection and use it to get your bearings before counting heads.'],
+          'If you turned round to face the doorway, the window would be on your right. Which side is it on in the mirror?'],
         ['48_1','The street comes indoors',
           'In Petrus Christus’s shop the mirror has come down from the wall to the counter, beside the money on the right. Two people appear in the glass with a street behind them.',
           'Imagine leaning in to inspect the goldsmith’s wares. Your face would be very close to that mirror. Are you standing in the street with the passers-by or have you already stepped inside?',
