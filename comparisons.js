@@ -178,7 +178,7 @@ Object.assign(pairReadings,{
  "287_1/287_3":["The view from the other chair",
  "Quite a lot of Mary’s chair has made it into her portrait. The patterned back rises beside her head and the padded arm ends in a fringe. Just beyond it, her elaborate cuff stands out against a dark sleeve.",
  "Under Thomas Gresham’s elbow there’s a plain curve of wood. It goes almost all the way round his arm. His sleeve bulges over the edge and the hand hanging just beyond the little carved scroll looks comfortably settled for the afternoon.",
- "With Mary on the left and Gresham on the right, the two sitters turn away from one another. Swap the pictures round and they seem almost ready to talk. Their eyes, though, are still on us.",
+ "With Mary on the left and Gresham on the right, the two sitters turn away from one another. Imagine swapping the pictures round and they seem almost ready to talk. Their eyes, though, are still on us.",
  "Mor also painted Gresham’s wife Anne. The two portraits were meant to hang together. With Gresham on the left, the sweep from his elbow to his outstretched hand would carry our eye across the gap between the frames, towards Anne.",
  "guide/dress"],
  "141_1/141_2":["A haircut and a turn of the head",
@@ -813,7 +813,7 @@ Object.assign(pairReadings,{
  "27_4/27_5":["A knee to lean on",
  "How long could you keep a book that close to your nose? Michelangelo’s Persian Sibyl has lifted hers almost to eye level and bent her head over the page. The bottom edge of the book comes so close to her chin that there’s barely room for a finger to turn the leaf.",
  "She could keep this up for some time. Follow the pale sleeve down to the elbow. It rests across her lap, well back from the knee under that great mound of pink fabric.",
- "Elsewhere on the Sistine Chapel ceiling Adam has found much the same use for a knee. His arm lies along it so comfortably that the wrist droops and the fingers fall away. God, coming towards him at speed, makes up nearly all the distance between their hands.",
+ "Elsewhere on the Sistine Chapel ceiling Adam has drawn his knee up to meet his elbow. His wrist droops and the fingers fall away. God, coming towards him at speed, makes up nearly all the distance between their hands.",
  "Both figures have a support for the arm. What a difference a wrist makes. The old prophet strains to bring the words within reach of her eyes. Adam barely lifts a finger to receive the gift of life.",
  "guide/books"],
  "42_22/42_23":["Can you tell the season from the tools?",
@@ -1658,7 +1658,7 @@ Object.assign(pairReadings,{
     "The distance to Bethlehem",
     "Kneeling on a blue cushion, the King of France is almost nose to nose with an archangel’s shoulder. One enormous green wing rises above his head. Louis can see out past the edge of the page. We can only guess what he sees.",
     "In another miniature from Louis’s prayer book an elderly king has got within touching distance of Christ. A little gold lid tilts back. The child leans out over Mary’s knee and extends a hand. The tips of his fingers are almost level with the lip of the vessel.",
-    "There’s an advantage to seeing the two paintings loose from the book, as they are today. Put the Adoration to the left of Louis and the king has something to look at. To take him all the way to Bethlehem we’d still have to persuade the archangel Michael to budge.",
+    "There’s an advantage to seeing the two paintings loose from the book, as they are today. Imagine the Adoration to the left of Louis and the king has something to look at. To take him all the way to Bethlehem we’d still have to persuade the archangel Michael to budge.",
     "a253"
   ],
   "274_1/274_4": [
