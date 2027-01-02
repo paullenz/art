@@ -1,7 +1,7 @@
 @313
 #A bishop in a hurry
 !313_1
-Open the whole painting and look just to the right of Mary’s skirt in the lower row. Three men kneel one behind another. Saint Nicholas has reached them before the sword can fall. It points straight up, where Margarito can leave it indefinitely.
+Open the whole painting and look just to the right of Mary’s skirt in the lower row. Three men kneel one behind another. Saint Nicholas has reached them before the sword can fall. It points skywards, where Margarito can leave it indefinitely.
 Next door a great black creature fills most of a square. Above and well to the left, a man sits in a pot. Through all eight emergencies the child stays squarely on his mother’s lap and Mary looks straight ahead.
 ^d0_1
 #An address in a signature
@@ -69,7 +69,7 @@ A central window would have sent light down the nave. Instead, between the two i
 Nicholas IV became pope in 1288 and died in 1292. In those four years he put Torriti to work in two of the most important churches in Rome. The commission for the cathedral of Rome, Saint John Lateran, probably reached completion in 1291. At Santa Maria Maggiore an inscription recorded a date of 1295. The patron would have missed seeing the finished effect by something like three years.
 ^d1_3
 The imbalance between the lives of these two men as we can recover them is enormous. We know which religious order Nicholas had joined, how far he had risen in it and what was unprecedented about his election. He had been minister general of the Friars Minor and was the first Franciscan to become pope. Torriti’s association with the Franciscans has sometimes been carried to the point of making him a friar. Commissions and a sympathy with the interests of an order are poor substitutes for a record of profession. Even the question of where he learnt to organise a mosaic on this scale has to be approached through the work.
-There is at least one clue to the nature of his occupation in the enormous surface overhead. Consider how many times a workman on a scaffold would have to descend to find out whether the pupil of an eye was visible from the pavement. Arranging for the work of many people, each close enough to the wall to see the gaps between the pieces of glass, to make sense at a distance was a considerable part of the commission. The basilica describes Torriti as directing the mosaic work.
+There is at least one clue to the nature of his occupation in the enormous surface overhead. Consider how many times a workman on a scaffold would have to descend to find out whether the pupil of an eye was visible from the pavement. Many people worked close enough to the wall to see the gaps between the pieces of glass. A considerable part of the job was to make their work hold together at a distance. The basilica describes Torriti as directing the mosaic work.
 ^315_1
 #Room for two
 !315_1
@@ -166,7 +166,7 @@ Bourgot could have been painting for years before anyone recorded her name. Equa
 Bonne of Luxembourg married John, duke of Normandy, in 1332. The Charles who rewarded the illuminator was their son. So was Jean, the future duke of Berry, whose enthusiasm for buying beautiful books was to provide a good living for a succession of artists. Bonne died in 1349 during the plague. John succeeded to the French throne the following year. For all the royal connections of her prayer book, its owner never became queen of France.
 ^318_1
 !318_1
-Find the two tiny shields near the foot of the opening. Each divides vertically into a blue half scattered with gold and a striped half with a red lion. The heraldry associates the volume with Bonne more persuasively than a resemblance between a painted face and a supposed portrait elsewhere could do. It also puts a mark of family ownership directly under a particularly pointed observation about the value of being born into a good family.
+Find the two tiny shields near the foot of the opening. On the left of each shield the gold stands out against the blue. It takes a closer look to pick out the red lion against the stripes on the right. The heraldry associates the volume with Bonne more persuasively than a resemblance between a painted face and a supposed portrait elsewhere could do. It also puts a mark of family ownership directly under a particularly pointed observation about the value of being born into a good family.
 Three well-dressed young men out riding have met three corpses willing to stop for a conversation. The old story gives the powerful a preview of an appointment they share with everybody else. Here it comes unusually close to the hand turning the leaf. The family arms appear under the dead as carefully as under the living.
 #How big is a surprise?
 Each leaf measures about twelve and a half centimetres by nine. Two postcards stood upright together would probably give the riders too much room. Their horses crowd against the red ground. Find the heads, then try sorting the legs into sets of four.
@@ -185,7 +185,7 @@ Now follow the birds. One hangs head down outside the party of riders. Another s
 ~318_1/317_1
 Compare the line that carries the chair in the Montbaston romance. In Bonne’s book the line has to turn a corner, make room for a shield, support a bird and keep the creatures outside from interfering with the words. A remarkably large proportion of a very small possession was given over to the pleasures of looking away from the main event.
 #The next generation of customers
-Bonne’s book seems to have passed to her son Charles. Around 1371 his brother Jean ordered a prayer book from the ageing Le Noir containing the same Passion texts as their mother’s. Several different kinds of continuity are possible here. A son might want to say the same prayers. He might remember the pleasure of a particular kind of painting. Or he might simply have access to a reliable supplier already familiar with the tastes of his family. The recurrence of the texts is especially valuable because we can check it independently of an opinion about the brushwork.
+Bonne’s book seems to have passed to her son Charles. Around 1371 his brother Jean ordered a prayer book from the ageing Le Noir. It contained the same Passion texts as their mother’s. Several different kinds of continuity are possible here. A son might want to say the same prayers. He might remember the pleasure of a particular kind of painting. Or he might simply have access to a reliable supplier already familiar with the tastes of his family. The recurrence of the texts is especially valuable because we can check it independently of an opinion about the brushwork.
 ^b4_4
 Jean Le Noir appears as a royal illuminator in 1371, in the duke of Berry’s accounts from 1372 and at Bourges in 1375. Bourgot is harder to follow. The Met has catalogued the prayer book under both names. Its present attribution to Jean and his workshop still leaves room for Bourgot in the accompanying account. We can name the family with more confidence than we can say who painted that outstretched hand.
 ^b4_0
