@@ -49,6 +49,7 @@ def exercise(browser, width):
         ('DaVinci Last Supper', '#22_100'), ('Annunciation before 1450', '#1_9'),
         ('The Birth of Venus', '#17_13'), ('St George and the dragon', '#15_2'),
         ('How do you paint the wind?', '#guide/wind'), ('What would give the cheat away?', '#discover/35_2'),
+        ('A difficult customer for a portrait painter', '#discover/44_4'),
         ('NG186', '#12_1'), ('perspectvie', '#t11')
     ]:
         assert search(term)[:1] == [first], (term, results.first.text_content() if results.count() else None)

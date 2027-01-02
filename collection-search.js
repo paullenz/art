@@ -38,7 +38,7 @@ const CollectionSearch=(()=>{
  // for comparison, contested attributions and artists represented by a sitter.
  const byWomenIds=new Set('68_1 72_1 73_1 74_1 179_1 179_2 218_1 218_2 219_1 219_2 219_3 219_4 220_1 220_2 220_3 221_1 221_2 221_3 221_4 221_5 344_1 344_2 345_1 345_2 346_1 347_1 347_2 348_1'.split(' '))
  const regionFor=a=>a.region||(['a6','a12','a13','a19','a20','a21'].includes(a.id)?'Northern Europe':'Italy')
- let rows,lexicon,more
+ let rows,lexicon,more,titles
  function index(){
   const names=new Map()
   for(const [name,id] of Object.entries(aliases)){
@@ -89,6 +89,7 @@ const CollectionSearch=(()=>{
   for(const [id,g] of Object.entries(ReaderNav.articles))add('guide/'+id,g.name,'Picture guide',g.pictures[0][0],[g.name,g.intro,...g.pictures.flatMap(p=>p.slice(1)),g.conclusion])
   for(const [id,title,prompt,body] of Discover.items)add('discover/'+id,title,'Discovery',id,[title,prompt,...body])
   for(const [key,parts] of Object.entries(pairReadings))add('compare/'+key,parts[0],'Comparison',key.split('/')[0],parts.slice(0,-1))
+  titles=new Set([...all.map(o=>o.title),...more.map(item=>item.row[1]),...Object.values(previousTitles)].map(cleanTitle))
  }
  // Only tokenise deferred terms again when the text index has arrived.
  function full(row){
@@ -125,10 +126,12 @@ const CollectionSearch=(()=>{
   const womenOnly=female.test(plain)
   if(womenOnly)plain=plain.replace(female,' ')
   let words=tokens(plain)
-  const paintingOnly=/\bpaintings? (?:of|by|in|from)\b|\bpaintings\s*$/.test(plain)
-  const workOnly=byWomen||paintingOnly||/\b(?:(?:art)?works?|pictures?) (?:of|by|in|from)\b|\b(?:artworks|pictures)\s*$/i.test(plain)
-  const artistOnly=womenOnly||/\b(?:artists?|painters?) (?:in|from|active)\b|\b(?:artists?|painters?)\s*$/i.test(plain)
-  if(words.length>1||workOnly||artistOnly)words=words.filter(w=>!['painting','work','works','artwork','artworks','picture','artist','painter'].includes(w))
+  // A title such as “Painting in Venice” takes precedence over a format filter.
+  const literal=words.length>1&&titles.has(cleanTitle(raw))
+  const paintingOnly=!literal&&/\bpaintings? (?:of|by|in|from)\b|\bpaintings\s*$/.test(plain)
+  const workOnly=byWomen||paintingOnly||!literal&&/\b(?:(?:art)?works?|pictures?) (?:of|by|in|from)\b|\b(?:artworks|pictures)\s*$/i.test(plain)
+  const artistOnly=womenOnly||!literal&&/\b(?:artists?|painters?) (?:in|from|active)\b|\b(?:artists?|painters?)\s*$/i.test(plain)
+  if(!literal&&(words.length>1||workOnly||artistOnly))words=words.filter(w=>!['painting','work','works','artwork','artworks','picture','artist','painter'].includes(w))
   words=[...new Set(words)]
   return {words,from,to,active,dated,workOnly,artistOnly,womenOnly,byWomen,paintingOnly,begin:words.slice(0,-1),last:words.at(-1)||''}
  }
@@ -273,6 +276,7 @@ const CollectionSearch=(()=>{
   const focused=main.querySelector('#results .tile:focus')?.hash
   ReaderNav.suggest()
   const text=correction||query
+  if(!rows&&text.trim())index()
   const q=parse(text)
   const phrase=q.words.join(' ')
   if(typeof ChapterText!=='undefined')ChapterText.search(!!phrase)
