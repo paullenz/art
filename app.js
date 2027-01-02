@@ -1127,17 +1127,20 @@ const pictureCloseUps={
 // Link to the passage that actually illustrates the work. Count visible
 // headings so that an editorial change to the chapter cannot shift the link.
 function pictureReading(w,owner){
- let section=0,heading=''
+ let section=0,heading='',comparison=''
  const paragraphs=pictureNotes[w.id].map(p=>'<p>'+htmlText(p)+'</p>').join('')
  if(!essays[owner.id])return paragraphs
  for(const line of periodEssay(owner.id).lines){
   if(line.startsWith('#')){section++;heading=line.slice(1)}
-  if(heading&&(line==='!'+w.id||heading===pictureCloseUps[w.id])){
-   const more=link(owner.id+'/section/'+section,htmlText(heading)+' →')
-   return paragraphs+'<p class="links picturePassage">'+more+'</p>'
-  }
+  const direct=line==='!'+w.id||heading===pictureCloseUps[w.id]
+  const pair=line.startsWith('~')&&line.slice(1).split('/').includes(w.id)
+  if(!heading||(!direct&&!pair))continue
+  const more=link(owner.id+'/section/'+section,htmlText(heading)+' →')
+  const next='<p class="links picturePassage">'+more+'</p>'
+  if(direct)return paragraphs+next
+  if(!comparison)comparison=next
  }
- return paragraphs
+ return paragraphs+comparison
 }
 function detail(o){
  let a=o.kind?o:A[o.a],id=o.im||o.id,w=W[id],owner=artist(w),second=o.keys?.find(k=>k!==id),n=topics.indexOf(o)
