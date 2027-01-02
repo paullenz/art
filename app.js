@@ -348,7 +348,7 @@ const checkedPassages={
  "t0": [
   "476–480",
   "Who paid for the glass?",
-  "At Chartres the shoemakers at work below the Good Samaritan belong to window 44. Their presence gives the trade a place in the story of charity. To reconstruct the finances we would also need to know who ordered the work, what was promised and how the money changed hands. Williams questions the inference from an occupational image to collective sponsorship.",
+  "At Chartres the shoemakers at work below the Good Samaritan belong to window 44. Their presence gives the trade a place in the story of charity. Does it follow that the shoemakers paid for the glass together? Williams questions that assumption. We would need to know who ordered the work, what was promised and how the money changed hands.",
   [
    "https://www.therosewindow.com/pilot/Chartres/donors.htm",
    "The Rose Window · Chartres, window 44"
@@ -374,7 +374,7 @@ const checkedPassages={
  "t8": [
   "486–490",
   "A badge changes company",
-  "Close the Wilton Diptych and the white hart rests alone. Open it and count the eleven angels, then look just below their shoulders. The repetition of Richard’s badge makes heaven look startlingly like a royal household. That last comparison is our reading of the distribution of an identifiable device.",
+  "Close the Wilton Diptych and the white hart rests alone. Open it and count the eleven angels, then look just below their shoulders. To us, the repetition of Richard’s badge makes heaven look startlingly like a royal household.",
   [
    "https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/the-wilton-diptych",
    "National Gallery · The Wilton Diptych, exterior and badges"
@@ -396,7 +396,7 @@ const checkedPassages={
  "t26": [
   "496–500",
   "A picture in a collection",
-  "When Marcantonio Michiel recorded the Tempest in 1530, Gabriele Vendramin owned it. The gap between that sighting and the making of the picture leaves room for a purchase or gift. Compare the Louvre’s evidence for where the Wedding at Cana was meant to hang. A refectory gives the interpreter a specific audience to consider.",
+  "When Marcantonio Michiel recorded the Tempest in 1530, Gabriele Vendramin owned it. The gap between that sighting and the making of the picture leaves room for a purchase or gift. Compare the Louvre’s evidence for where the Wedding at Cana was meant to hang. In a refectory, who would be looking up from one meal at another?",
   [
    "https://www.gallerieaccademia.it/opera/la-tempesta/",
    "Gallerie dell’Accademia · La tempesta, opening and Vendramin"
@@ -414,7 +414,7 @@ const checkedPassages={
  "t13": [
   "251–255",
   "A date borrowed from a copy",
-  "The museum in Leuven gives the Edelheere Triptych a date of 1443 in its catalogue fields and says “circa 1443” in the description. The copy tells us that Rogier’s composition was already available to another painter by about then. How much earlier could he have devised it?",
+  "The museum in Leuven gives the Edelheere Triptych a date of 1443 in its catalogue fields and says “circa 1443” in the description. The copy tells us that the composition of Rogier’s Descent from the Cross was already available to another painter by about then. How much earlier could he have devised it?",
   [
    "https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/collection/edelheere-triptych/",
    "M Leuven · Edelheere Triptych, S/85/V"
@@ -427,7 +427,7 @@ const checkedPassages={
  "t14": [
   "256–260",
   "What was behind the red hood?",
-  "Try to draw the outline of the sitter’s hood against blue paper. The National Gallery identifies the former colour of the background and considers the black almost certainly a later addition. A change to the background alone can change how sharply the red appears to turn at the edge.",
+  "Take Van Eyck’s Portrait of a Man (1433). Try drawing the outline of the sitter’s hood on blue paper. The National Gallery identifies the former colour of the background and considers the black almost certainly a later addition. How sharply does the red turn at the edge now?",
   [
    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-self-portrait",
    "National Gallery · NG222, changes in colour"
@@ -436,7 +436,7 @@ const checkedPassages={
  "t16": [
   "261–265",
   "Where a publisher signed",
-  "Look for Casper at the lower left. The Met identifies him as both woodcutter and publisher. The book cover tells us something quite different about the sheet’s history. It gives us one place where a reader actually encountered Florian.",
+  "Look for the name Casper at the lower left of the woodcut of Saint Florian. The Met identifies him as both woodcutter and publisher. The book cover tells us something quite different about the sheet’s history. It gives us one place where a reader actually encountered Florian.",
   [
    "https://www.metmuseum.org/art/collection/search/337951",
    "The Met · Saint Florian, signature and mounting"
@@ -493,7 +493,7 @@ const checkedPassages={
  "a149": [
   "286–290",
   "A gift with two recipients",
-  "John Parker and Susanna appear together in the record of royal gifts. Compare the black satin Princess Mary gave Susanna in 1544. Which record would be easier to find if you began your search with her husband’s name?",
+  "John Parker and his wife Susanna appear together in the record of royal gifts. Compare the black satin Princess Mary gave Susanna in 1544. Which record would be easier to find if you began your search with her husband’s name?",
   [
    "https://britishartstudies.ac.uk/issues/17/portrait-of-an-unknown-lady",
    "Polly Saltmarsh · New Year gifts and household service"
@@ -506,7 +506,7 @@ const checkedPassages={
  "a151": [
   "291–295",
   "Counting the months",
-  "The interval between 13 November 1562 and 29 July 1569 falls short of seven years. Edward Town’s discussion starts with that awkward interval. What evidence could tell us when training began if enrolment recorded a later stage?",
+  "Hilliard enrolled as an apprentice on 13 November 1562. He gained his freedom of the Goldsmiths’ Company on 29 July 1569, less than seven years later. Edward Town’s discussion starts with that awkward interval. What evidence could tell us when training began if enrolment recorded a later stage?",
   [
    "https://britishartstudies.ac.uk/issues/17/hilliard-and-the-painters-of-1560s-london/",
    "Edward Town · enrolment and freedom of the company"
@@ -519,7 +519,7 @@ const checkedPassages={
  "a152": [
   "296–300",
   "The setting travels",
-  "Follow the path towards the figures in the garden. The Royal Collection traces the setting to a pattern book published in 1568. That link is strong enough to question the old identification of a particular English garden. The sitter remains elusive.",
+  "In Young Man Seated under a Tree, follow the path towards the figures in the garden. The Royal Collection traces the setting to a pattern book published in 1568. That link is strong enough to question the old identification of a particular English garden. The sitter remains elusive.",
   [
    "https://artsandculture.google.com/asset/KAHUsW9tQO3WpQ",
    "Royal Collection · the proposed Sidney identification"
@@ -598,7 +598,7 @@ const checkedPassages={
  "t18": [
   "381–385",
   "From a relic to a procession",
-  "The Accademia gives the history of the relic in its entry for another picture in the cycle, Carpaccio’s miracle at the Rialto. Between the gift in 1369 and Bellini’s picture of 1496 lie 127 years. What did the confraternity choose to remember?",
+  "In 1369 the Scuola Grande di San Giovanni Evangelista received a relic of the True Cross. Gentile Bellini dated his Procession in Piazza San Marco in 1496, 127 years later. The Accademia records the gift in its entry for another picture in the cycle, Carpaccio’s miracle at the Rialto. What did the confraternity choose to remember?",
   [
    "https://www.gallerieaccademia.it/opera/processione-in-piazza-san-marco/",
    "Accademia · Processione, cat. 567"
@@ -632,7 +632,7 @@ const checkedPassages={
  "t24": [
   "391–395",
   "Who fired the shot?",
-  "Bourbon’s death early in the assault and Cellini’s claim to have fired the shot require separate judgements. Read the qualification in the account of the white cloak. What could a witness on the wall have recognised at that distance?",
+  "Bourbon’s death early in the assault and Cellini’s claim to have fired the shot require separate judgements. Read the qualification in Smarthistory’s account of the white cloak. What could a witness on the wall have recognised at that distance?",
   [
    "https://smarthistory.org/sack-of-rome/",
    "Smarthistory · the assault of 6 May"
@@ -715,7 +715,7 @@ const checkedPassages={
  "t1": [
   "126–130",
   "A ray changes course",
-  "Follow the ray that skirts an apostle’s face in plate 10. The photograph lets us trace a decision about placement. To establish what the ray was made of, Billinge and Gordon needed a sample and X-ray analysis.",
+  "In the Pentecost (plate 10), follow the ray that skirts an apostle’s face. The photograph lets us trace a decision about placement. To establish what the ray was made of, Billinge and Gordon needed a sample and X-ray analysis.",
   [
    "https://www.nationalgallery.org.uk/media/15530/billinge_gordon2008.pdf#page=4",
    "Billinge and Gordon · pp. 76–77 and note 17"
@@ -724,7 +724,7 @@ const checkedPassages={
  "t2": [
   "131–135",
   "Counting the frame",
-  "Start at the top with the four archangels. The Louvre counts 26 medallions, including the worn one in the middle of the lower rail. A list of figures we can name would give a different total.",
+  "On the frame of Cimabue’s Maestà in the Louvre, start with the four archangels at the top. The museum counts 26 medallions, including the worn one in the middle of the lower rail. A list of figures we can name would give a different total.",
   [
    "https://collections.louvre.fr/en/ark%3A/53355/cl010064463",
    "Louvre · description of the frame"
@@ -733,7 +733,7 @@ const checkedPassages={
  "t3": [
   "136–140",
   "Whose name can we trust?",
-  "The inscription gives the year and the names of both painters. The Uffizi rejects the name Judith beside the woman at the right and proposes two candidates, Maxima and Margaret. How much of a label can you accept before you need to know when it was added?",
+  "The inscription on the Annunciation gives the year and names both painters, Simone Martini and Lippo Memmi. The Uffizi rejects the name Judith beside the woman at the right and proposes two candidates, Maxima and Margaret. How much of a label can you accept before you need to know when it was added?",
   [
    "https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus",
    "Uffizi · inscriptions and saints"
@@ -742,7 +742,7 @@ const checkedPassages={
  "t6": [
   "141–145",
   "How long is an accounting year?",
-  "The inscription on the 1343 cover runs from July to January. Its three officials were responsible for six months of accounts. Try reading the picture as a record of their term of office before using it as an emblem of Siena.",
+  "The dates inscribed on the cover of a Sienese account book of 1343 run from July to January. Its three officials were responsible for six months of accounts. Try reading the picture as a record of their term of office before using it as an emblem of Siena.",
   [
    "https://www.metmuseum.org/art/collection/search/436757",
    "The Met · Sienese account book cover"
@@ -751,7 +751,7 @@ const checkedPassages={
  "t7": [
   "146–150",
   "Seven years in the making",
-  "George Bent distinguishes the commission of 1352 from the installation of 1359. He also reports Villani’s suspicions about the administrators. What sort of account would allow us to test the chronicler’s charge?",
+  "George Bent dates the commission for the tabernacle at Orsanmichele to 1352 and its installation to 1359. He also reports Villani’s suspicions about the administrators. What sort of account would allow us to test the chronicler’s charge?",
   [
    "https://florenceasitwas.wlu.edu/art/orsanmichele-tabernacle",
    "George Bent · Orsanmichele tabernacle"
@@ -822,7 +822,7 @@ const checkedPassages={
  "a22": [
   "206–210",
   "What does July 1481 date?",
-  "A document from July records a commission Leonardo had already received. It helps date his obligations to the monks. It leaves open the day he began drawing on the panel.",
+  "A document from July records a commission Leonardo had already received for the Adoration of the Magi. It helps date his obligations to the monks. It leaves open the day he began drawing on the panel.",
   [
    "https://www.uffizi.it/en/artworks/leonardo-adoration-of-the-magi",
    "Uffizi · Adoration of the Magi"
@@ -915,7 +915,7 @@ const checkedPassages={
  "47_1": [
   "026–030",
   "The original frames",
-  "Campbell found traces of green along the edges of both portraits. He suggests the lost frames once imitated marble. The evidence leaves the age of the replacement frame open.",
+  "Campbell found traces of green along the edges of this portrait and its companion. He suggests the lost frames once imitated marble. The evidence leaves the age of the replacement frame open.",
   [
    "https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/a-man-and-a-woman",
    "Campbell, Technical Notes · edges of the panels"
@@ -973,7 +973,7 @@ const checkedPassages={
  "a1": [
   "056–060",
   "Chests, covers and a cathedral commission",
-  "The November 1278 payment concerns twelve document chests. Bologna records book covers the following summer. He also flags a debate about the document of 9 October 1308. By then Duccio was working on the Maestà. When the parties first reached agreement is a separate question.",
+  "The November 1278 payment concerns twelve document chests. Ferdinando Bologna records a payment for book covers the following summer. He also draws attention to a debate about the document of 9 October 1308. By then Duccio was working on the Maestà. When the parties first reached agreement is a separate question.",
   [
    "https://www.treccani.it/enciclopedia/duccio-di-buoninsegna_%28Dizionario-Biografico%29/",
    "Ferdinando Bologna · search for “dodici casse” and “9 ott.”"
@@ -1021,7 +1021,7 @@ const checkedPassages={
  "a12": [
   "076–080",
   "The journey and the portraits",
-  "Van Eyck set out in 1428. The next entry records two portraits of Isabella sent to Philip by separate routes in February 1429. The diplomatic mission and the dispatch of the likenesses belong to different calendar years.",
+  "Van Eyck left for Portugal in 1428. The Flemish Art Collection dates the dispatch of two portraits of Isabella to February 1429. They went to Philip by separate routes.",
   [
    "https://vlaamseprimitieven.vlaamsekunstcollectie.be/en/biography/jan-van-eyck/",
    "Flemish Art Collection · 1428 and 1429"
@@ -1052,7 +1052,7 @@ const checkedPassages={
  "a49": [
   "091–095",
   "Different degrees of confidence",
-  "The Bruges guild provides a date. David’s early training is harder to reconstruct. The Met also qualifies the attribution of the landscape behind the Virgin and Child to Simon Bening.",
+  "David joined the Bruges guild in 1484. His early training is harder to reconstruct. The Met suggests that Simon Bening painted the landscape in David’s later Virgin and Child.",
   [
    "https://www.nationalgallery.org.uk/artists/gerard-david",
    "National Gallery · second paragraph"
