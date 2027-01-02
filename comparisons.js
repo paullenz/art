@@ -593,7 +593,7 @@ Object.assign(pairReadings,{
  "18_8/61_1":["The size of a prince",
  "The little man in the splendid red and gold robe has come to pray. He kneels beside Mary in Jacopo Bellini’s painting and looks up at a child who, if he stepped down from his mother’s knee, would be quite a match for the prince in height.",
  "You can just make out a landscape on either side of the group. Buildings climb the slopes, but they offer little help in deciding how tall anybody ought to be. The prince has been given a size appropriate to his position in the presence of the Virgin.",
- "In a painting by Jacopo’s son Giovanni, Saint Francis stands beside the entrance to a shelter. Behind him is a fence, and next to the reading desk a wooden stool. We could make a fair estimate of his height from any one of them.",
+ "In a painting by Giovanni Bellini, Saint Francis stands beside the entrance to a shelter. Behind him is a fence, and next to the reading desk a wooden stool. We could make a fair estimate of his height from any one of them.",
  "Behind him towers a great wall of rock. Giovanni can give Francis perfectly ordinary human proportions and still convey something of the humility of the kneeling prince. The small plants growing in the cracks come up to Francis’s ankles. The great slabs of rock rise far above his head.",
  "guide/woods"],
  "22_10/22_7":["The light behind Ginevra",

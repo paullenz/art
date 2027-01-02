@@ -415,18 +415,18 @@ const Explore=(()=>{
         replace("The smallest building wi",'26_1',closeup('26_1',[1,42,98,54],"The doorway between the columns"))
         break
       case 'a33':
-        replace("A broken instrument of p",'33_3',closeup('33_3',[19,42,58,56],"The crowd closing around the fallen man"))
+        replace("A broken instrument of p",'33_3',closeup('33_3',[19,42,58,56],"The crowd closing around the man on the pavement"))
         replace("A board meeting with an",'33_5',closeup('33_5',[19,17,63,67],"Saint Roch in the oval"))
         break
       case 'a54':
         replace("Giving a crowd a job",'54_2','')
-        place("Giving a crowd a job",2,closeup('54_1',[14,24,63,72],"Peter and the fallen magician"),closeup('54_2',[18,28,60,70],"Totila before the seated saint"))
+        place("Giving a crowd a job",2,closeup('54_1',[14,24,63,72],"Peter’s raised arm and the fallen magician"),closeup('54_2',[18,28,60,70],"Totila before the seated saint"))
         break
       case 'a127':
         replace("The king who has just st",'127_1',closeup('127_1',[48,43,51,56],"The train of the mantle and the flowered border"))
         break
       case 'a161':
-        replace("A place in a team",'161_1',closeup('161_1',[9,31,79,53],"The visitors gathered around the child"))
+        replace("A place in a team",'161_1',closeup('161_1',[9,31,79,53],"The visitor in the feathered headdress"))
         replace("A bishop’s two pieces of",'161_2',closeup('161_2',[8,36,85,53],"The angel and Mary in the lower half of the panel"))
         break
       case 'a56':
@@ -461,7 +461,7 @@ const Explore=(()=>{
         place("Another painter’s horizo",1,closeup('146_2',[44,18,54,50],"The horizon behind the soldiers"),closeup('49_2',[76,28,24,26],"Water beside the house in Gerard David’s landscape"))
         break
       case 'a163':
-        replace("Work in another city",'163_1',closeup('163_1',[11,21,80,42],"The saints beneath the carved arches"))
+        replace("Work in another city",'163_1',closeup('163_1',[11,21,80,42],"The two friars with their books"))
         place("A pair of saints in sear",2,closeup('163_1',[13,55,73,40],"The hems of the two habits"))
         place("The view along the grave",1,closeup('163_2',[2,23,93,53],"Carrying the body towards the grave"))
         break
@@ -471,7 +471,7 @@ const Explore=(()=>{
         break
       case 'a83':
         place("Guests who might be sold",1,closeup('83_2',[27,29,70,70],"The duke at table"))
-        place("Two ways to mark time",1,closeup('83_1',[8,6,80,67],"The arch and the flowering border"))
+        place("Two ways to mark time",1,closeup('83_1',[8,6,80,67],"The two arches and the flowering border"))
         break
       case 'a168':
         replace("A trade that could survi",'168_1',closeup('168_1',[14,9,68,55],"The surviving plaster above the fireplace"))
@@ -514,7 +514,7 @@ const Explore=(()=>{
         replace("Two beginnings",'164_2',closeup('164_2',[17,0,69,60],"The vault above the stair"))
         break
       case 'a150':
-        place("The fate of a name",2,closeup('150_1',[16,0,70,63],"The flower against the rim"),closeup('150_2',[13,0,76,70],"The blue ground on either side of the ruff"))
+        place("The fate of a name",2,closeup('150_1',[16,0,70,63],"The roses in Elizabeth’s hair"),closeup('150_2',[13,0,76,70],"The blue ground on either side of the ruff"))
         break
       case 'a139':
         replace("The empty space to the r",'139_1',closeup('139_1',[22,3,56,64],"The seated bishop’s turn"))
@@ -522,7 +522,7 @@ const Explore=(()=>{
         break
       case 'a137':
         replace("A mouthful of cloth",'137_1',closeup('137_1',[6,29,76,42],"The outstretched arm against the masonry"))
-        replace("The dragon under the hor",'137_2',closeup('137_2',[14,30,81,57],"The horse across the width of the street"))
+        replace("The dragon under the hor",'137_2',closeup('137_2',[14,30,81,57],"The fringe above the dragon"))
         break
       case 'a155':
         replace("How far could a portrait",'155_1',closeup('155_1',[7,6,86,54],"Charles between the curtains"))
@@ -540,14 +540,14 @@ const Explore=(()=>{
       case 'a138':
         replace("Two men on a stone floor",'138_1',closeup('138_1',[33,21,65,71],"The opening at the end of the passage"))
         replace("A town above a fight",'138_2','')
-        place("A town above a fight",2,closeup('138_2',[5,27,88,68],"Altdorfer’s knight and the dragon"),closeup('137_2',[7,25,90,69],"Burgkmair’s rider in the street"))
+        place("A town above a fight",2,closeup('138_2',[5,27,88,68],"Altdorfer’s knight and the dragon"),closeup('137_2',[7,25,90,69],"Burgkmair’s rider in front of the building"))
         break
       case 'a158':
         replace("How a saint acquired a p",'158_1',closeup('158_1',[26,18,48,63],"The two broad panels"))
-        replace("A prince seen twice",'158_2',closeup('158_2',[41,4,58,53],"The readers around the open book"))
+        replace("A prince seen twice",'158_2',closeup('158_2',[41,4,58,53],"The black hat beside the open book"))
         break
       case 'a179':
-        replace("Getting a man across a r",'179_1',closeup('179_1',[4,1,55,55],"The sword above the bridge"))
+        replace("Getting a man across a r",'179_1',closeup('179_1',[4,1,55,55],"The spear above the bridge"))
         replace("A house full of errands",'179_2',closeup('179_2',[2,46,78,51],"The women in the foreground"))
         break
       case 'a129':
@@ -574,7 +574,7 @@ const Explore=(()=>{
         replace("Two versions of the same",'180_2',closeup('180_2',[50,42,49,57],"The apostle at the edge of the group"))
         break
       case 'a192':
-        replace("The distance a block can",'192_2',closeup('192_2',[16,8,69,62],"The overlapping heads and shoulders"))
+        replace("The distance a block can",'192_2',closeup('192_2',[16,8,69,62],"The hands crowding in around Christ"))
         replace("A field of flowers",'192_1',closeup('192_1',[11,64,78,30],"The flowers below the head"))
         break
       case 'a176':
@@ -629,7 +629,7 @@ const Explore=(()=>{
         replace("Company arrives",'242_2',closeup('242_2',[8,31,87,66],"The kneeling king in red"))
         break
       case 'a262':
-        replace("The constable’s hands",'262_1',closeup('262_1',[13,10,55,67],"The lace at Montmorency’s wrist"))
+        replace("The constable’s hands",'262_1',closeup('262_1',[13,10,55,67],"Montmorency’s gauntlets"))
         replace("Two addresses for one ma",'262_2',closeup('262_2',[10,39,76,56],"The figures around the foot of the column"))
         break
       case 'a271':
@@ -638,7 +638,7 @@ const Explore=(()=>{
         break
       case 'a318':
         replace("The children of a Bohemi",'318_1',closeup('318_1',[24,54,59,35],"The shields near the foot of the pages"))
-        replace("Which one is speaking?",'318_2',closeup('318_2',[3,19,74,48],"A hand on a neighbour’s shoulder"))
+        replace("Which one is speaking?",'318_2',closeup('318_2',[3,19,74,48],"A hand raised towards a neighbour"))
         break
       case 'a235':
         replace("The tailors arrive late",'235_1',closeup('235_1',[3,0,94,45],"The gallery above the altar"))
@@ -649,8 +649,8 @@ const Explore=(()=>{
         replace("A gap in the road",'305_2',closeup('305_2',[1,41,97,40],"The arches across the river"))
         break
       case 'a185':
-        replace("The book nobody can read",'185_2',closeup('185_2',[6,47,73,41],"Bonghi’s hand in the book"))
-        replace("A founder at home",'185_1',closeup('185_1',[14,31,77,45],"Lucrezia’s book above the inscription"))
+        replace("The book nobody can read",'185_2',closeup('185_2',[6,47,73,41],"Bonghi’s hand and the hanging ribbon"))
+        replace("A founder at home",'185_1',closeup('185_1',[14,31,77,45],"The little book in Lucrezia’s hands"))
         break
       case 'a276':
         replace("A small adjustment in Vi",'276_1',closeup('276_1',[15,24,63,72],"The two storeys of arches"))
@@ -674,10 +674,10 @@ const Explore=(()=>{
         break
       case 'a254':
         replace("The other side",'254_2',closeup('254_2',[6,6,86,56],"Christ between the curtains"))
-        replace("A family visit",'254_1',closeup('254_1',[75,11,24,80],"The family on the right wing"))
+        replace("A family visit",'254_1',closeup('254_1',[75,11,24,80],"Anne of France and Suzanne with St Anne"))
         break
       case 'a340':
-        replace("Eleven children and room",'340_1',closeup('340_1',[5,45,90,54],"Children on either side of the steps"))
+        replace("Eleven children and room",'340_1',closeup('340_1',[5,45,90,54],"Children on either side of the stone tablet"))
         replace("A customer in Mantua",'340_2',closeup('340_2',[27,28,59,57],"The company in the clearing"))
         break
       case 'a250':
@@ -703,10 +703,10 @@ const Explore=(()=>{
       case 'a244':
         replace("A private performance",'244_1',closeup('244_1',[8,11,82,62],"The angels and the child in the garden"))
         replace("A council with visitors",'244_2',closeup('244_2',[26,30,49,66],"The company around Mary"))
-        place("The distribution of blue",1,closeup('244_1',[17,12,70,78],"Mary’s blue mantle in the garden"),closeup('244_3',[11,10,36,55],"The intercessor in the Last Judgement"))
+        place("The distribution of blue",1,closeup('244_1',[17,12,70,78],"Mary’s blue mantle in the garden"),closeup('244_3',[11,10,36,55],"Mary in blue above the crowd"))
         break
       case 'a337':
-        replace("The price of a comfortab",'337_1',closeup('337_1',[1,32,96,52],"The arms of the throne and the cushion"))
+        replace("The price of a comfortab",'337_1',closeup('337_1',[1,32,96,52],"The fish on the arms of the throne"))
         replace("What the congregation sa",'337_2',closeup('337_2',[48,14,51,82],"The mounted saint on the right"))
         break
       case 'a255':
@@ -722,11 +722,11 @@ const Explore=(()=>{
         replace("An angel takes a hand",'282_2',closeup('282_2',[40,44,56,53],"The angle of Luke’s drawing board"))
         break
       case 'a298':
-        replace("A visitor on his knees",'298_1',closeup('298_1',[8,31,83,65],"The visitor bending towards the child"))
+        replace("A visitor on his knees",'298_1',closeup('298_1',[8,31,83,65],"The shepherd kneeling beside the child"))
         replace("A family tree",'298_2',closeup('298_2',[8,47,68,51],"Adam lifting himself from the ground"))
         break
       case 'a184':
-        replace("Fifty ducats",'184_1',closeup('184_1',[14,7,66,50],"The sitter above the keyboard"))
+        replace("Fifty ducats",'184_1',closeup('184_1',[14,7,66,50],"The sitter’s face and necklace"))
         place("A page the right way up",1,closeup('184_1',[1,55,65,44],"The music turned towards us"))
         break
       case 'a335':
@@ -739,7 +739,7 @@ const Explore=(()=>{
         break
       case 'a265':
         replace("An unpopular name for a",'265_1',closeup('265_1',[22,53,56,45],"The pedestal and the figures at Mary’s feet"))
-        replace("A tailor’s son",'265_2',closeup('265_2',[14,33,84,62],"The linen and the baby by the fire"))
+        replace("A tailor’s son",'265_2',closeup('265_2',[14,33,84,62],"The baby and the folded linen"))
         break
       case 'a321':
         replace("Two presentations",'321_1',closeup('321_1',[22,22,56,56],"Christ between the two kneeling figures"))
@@ -755,19 +755,19 @@ const Explore=(()=>{
         break
       case 'a266':
         replace("The family chapel",'266_1',closeup('266_1',[0,31,97,64],"The bearers beneath Christ"))
-        replace("The width of a window",'266_2',closeup('266_2',[2,34,96,58],"The window between Gabriel and Mary"))
+        replace("The width of a window",'266_2',closeup('266_2',[2,34,96,58],"The gap between Gabriel and Mary"))
         break
       case 'a273':
         replace("An attribution by a cat",'273_1',closeup('273_1',[21,36,69,60],"The tablecloth and the floor below"))
-        replace("The people left standing",'273_2',closeup('273_2',[1,11,44,74],"The servant arriving with a cloth"))
+        replace("The people left standing",'273_2',closeup('273_2',[1,11,44,74],"The man in the white apron"))
         break
       case 'a313':
-        replace("A bishop in a hurry",'313_1',closeup('313_1',[61,21,19,30],"The kneeling men beside the throne"))
+        replace("A bishop in a hurry",'313_1',closeup('313_1',[61,21,19,30],"The red cloth one scene above the kneeling men"))
         replace("A figure the width of a",'313_2',closeup('313_2',[8,2,86,47],"The hands and the habit"))
         break
       case 'a306':
         replace("The king beside the door",'306_1',closeup('306_1',[11,12,75,55],"The carving over the west doorway"))
-        replace("Who made the king?",'306_2',closeup('306_2',[7,24,67,63],"The recumbent king beneath the canopy"))
+        replace("Who made the king?",'306_2',closeup('306_2',[7,24,67,63],"The recumbent king and the lion"))
         break
       case 'a275':
         replace("Three people in search o",'275_1',closeup('275_1',[10,51,78,48],"The man crouching at the base"))
@@ -799,7 +799,7 @@ const Explore=(()=>{
         replace("A lady in a ruff",'291_2',closeup('291_2',[12,5,77,61],"The ruff framing the sitter’s face"))
         break
       case 'a338':
-        replace("The agreeable occupation",'338_1',closeup('338_1',[13,24,71,73],"The couple beneath the trees"))
+        replace("The agreeable occupation",'338_1',closeup('338_1',[13,24,71,73],"The couple beside the rabbits"))
         replace("A very small harvest",'338_2',closeup('338_2',[12,8,78,62],"Lucy’s red sleeves and the palm"))
         break
       case 'a264':
@@ -819,7 +819,7 @@ const Explore=(()=>{
         break
       case 'a274':
         replace("The problem with a good",'274_1',closeup('274_1',[21,0,74,50],"The head held above Perseus"))
-        replace("Dinner with the king of",'274_2',closeup('274_2',[0,0,100,78],"The figures at either end of the table"))
+        replace("Dinner with the king of",'274_2',closeup('274_2',[0,0,100,78],"Land and sea with their legs intertwined"))
         break
       case 'a292':
         replace("An improbable local resi",'292_1',closeup('292_1',[5,50,91,48],"The animal stretched across the road"))
@@ -827,10 +827,10 @@ const Explore=(()=>{
         break
       case 'a284':
         replace("A second appearance",'284_1',closeup('284_1',[38,4,61,75],"The Colosseum beyond the painter"))
-        replace("A working woman",'284_2',closeup('284_2',[2,45,80,53],"The wheel and the sitter’s hands"))
+        replace("A working woman",'284_2',closeup('284_2',[2,45,80,53],"The carved wheel against the white sleeve"))
         break
       case 'a303':
-        replace("A second marriage",'303_1',closeup('303_1',[14,17,76,59],"The couple beneath the canopy"))
+        replace("A second marriage",'303_1',closeup('303_1',[14,17,76,59],"The couple beneath the crucifix"))
         replace("The width of a message",'303_2',closeup('303_2',[73,4,26,87],"Mary on the narrow right wing"))
         break
       case 'a342':
@@ -838,7 +838,7 @@ const Explore=(()=>{
         replace("A visitor in white",'342_2',closeup('342_2',[40,41,59,58],"The kneeling man in the white hood"))
         break
       case 'a285':
-        replace("What the glass ought to",'285_1',closeup('285_1',[35,20,61,57],"The face in the mirror"))
+        replace("What the glass ought to",'285_1',closeup('285_1',[35,20,61,57],"The skull in the mirror"))
         replace("An awkward picture for t",'285_2',closeup('285_2',[13,30,68,66],"The little space left for writing"))
         break
       case 'a323':
@@ -846,7 +846,7 @@ const Explore=(()=>{
         replace("A family at the foot of",'323_2',closeup('323_2',[5,69,90,30],"The three donors at the foot of the panel"))
         break
       case 'a329':
-        replace("A book made of wood",'329_1',closeup('329_1',[15,4,60,76],"Two studies of the turn of a head"))
+        replace("A book made of wood",'329_1',closeup('329_1',[15,4,60,76],"The bowed head and its neighbours"))
         replace("A street full of timber",'329_2',closeup('329_2',[2,19,88,75],"The crowd around the cross"))
         break
       case 'a231':
@@ -856,7 +856,7 @@ const Explore=(()=>{
       case 'a304':
         replace("A chair for a growing bo",'304_1',closeup('304_1',[4,38,89,61],"The king beside his chair"))
         replace("A dog takes an interest",'304_2',closeup('304_2',[1,38,67,61],"The dog’s muzzle at Sebastião’s hand"))
-        place("Two collections",2,closeup('304_1',[22,2,64,44],"The young king beside the curtain"),closeup('304_2',[20,2,63,44],"Sebastião in armour"))
+        place("Two collections",2,closeup('304_1',[22,2,64,44],"The young king in stripes"),closeup('304_2',[20,2,63,44],"Sebastião in armour"))
         break
       case 'a328':
         replace("A wheel small enough to",'328_1',closeup('328_1',[7,22,87,56],"Catherine’s hand and the edge of the wheel"))
@@ -869,7 +869,7 @@ const Explore=(()=>{
         break
       case 'a253':
         replace("The queen’s company",'253_1',closeup('253_1',[5,12,88,62],"The queen and the saints around her"))
-        replace("A king takes off his hat",'253_2',closeup('253_2',[4,53,75,45],"The crown and helmet at the king’s feet"))
+        replace("A king takes off his hat",'253_2',closeup('253_2',[4,53,75,45],"The crown and helmet beside the cushion"))
         place("A second king on his kne",3,closeup('253_2',[6,16,76,76],"Louis kneeling on the cushion"),closeup('253_3',[6,34,77,64],"The king offering his gift"))
         break
       case 'a315':
@@ -877,7 +877,7 @@ const Explore=(()=>{
         replace("An old face in a new chu",'315_2',closeup('315_2',[23,7,58,41],"The face above the cross"))
         break
       case 'a358':
-        replace("Three pieces of copper",'358_1',closeup('358_1',[3,6,94,86],"The great cross above the crowd"))
+        replace("Three pieces of copper",'358_1',closeup('358_1',[3,6,94,86],"The crowd at the foot of the cross"))
         replace("Five years over an altar",'358_2',closeup('358_2',[12,42,75,49],"The figures gathered for Communion"))
         break
       case 'a258':
@@ -899,7 +899,7 @@ const Explore=(()=>{
         break
       case 'a233':
         replace("The man who went into th",'233_1',closeup('233_1',[1,13,48,80],"The company on the left"))
-        replace("The end of the story",'233_2',closeup('233_2',[6,30,90,53],"The body across the lower lobes"))
+        replace("The end of the story",'233_2',closeup('233_2',[6,30,90,53],"Two mourners bending over the chest"))
         break
       case 'a310':
         replace("A better conducted proce",'310_1',closeup('310_1',[3,20,57,67],"The passenger beneath the standard"))
@@ -931,7 +931,7 @@ const Explore=(()=>{
         break
       case 'a245':
         replace("The laundry",'245_1',closeup('245_1',[9,28,57,31],"The far bank beyond the boat"))
-        replace("An order for water",'245_2',closeup('245_2',[5,15,87,59],"The vessels held out for the king"))
+        replace("An order for water",'245_2',closeup('245_2',[5,15,87,59],"The cup held out for the king"))
         break
       case 'a277':
         replace("A passenger with a decis",'277_1',closeup('277_1',[1,22,56,66],"The boat and the rocky passage"))
@@ -939,7 +939,7 @@ const Explore=(()=>{
         break
       case 'a267':
         replace("An unhappy customer",'267_1',closeup('267_1',[19,49,63,50],"The angels below the throne"))
-        replace("A job involving ladders",'267_2',closeup('267_2',[0,0,99,58],"The men working above the ladders"))
+        replace("A job involving ladders",'267_2',closeup('267_2',[0,0,99,58],"The men on the ladders"))
         place("The space between two bl",3,closeup('267_2',[0,51,56,45],"The mourner at Volterra"),closeup('267_3',[2,51,78,46],"The fallen figure at the well"))
         break
       case 'a248':
@@ -969,7 +969,7 @@ const Explore=(()=>{
         break
       case 'a334':
         replace("A very long wait for a b",'334_1',closeup('334_1',[6,16,81,66],"The vestments around the central figure"))
-        replace("A king on his knees",'334_2',closeup('334_2',[4,25,91,69],"The visitors beneath the roof"))
+        replace("A king on his knees",'334_2',closeup('334_2',[4,25,91,69],"The kings taking their turn"))
         break
       case 'a269':
         replace("The advantage of a dome",'269_1',closeup('269_1',[13,11,71,64],"The figures circling the light"))
@@ -977,13 +977,13 @@ const Explore=(()=>{
         place("Another account of a bir",3,closeup('269_2',[18,28,57,54],"Mary’s hands in the Florence painting"),closeup('269_3',[38,21,53,43],"The pool of light in Dresden"))
         break
       case 'a347':
-        replace("A lion at the foot of th",'347_1',closeup('347_1',[23,32,54,23],"The lion beneath the desk"))
+        replace("A lion at the foot of th",'347_1',closeup('347_1',[23,32,54,23],"The lion in the bottom right corner"))
         replace("The sun has a face",'347_2',closeup('347_2',[15,11,68,61],"The sun at the centre of the device"))
         break
       case 'a246':
         replace("The expensive part",'246_1',closeup('246_1',[27,10,48,82],"The carved shrine between the wings"))
-        replace("The space above the head",'246_2',closeup('246_2',[13,6,68,73],"The opening above the central figures"))
-        place("Two studies",1,closeup('246_3',[24,12,74,80],"The visitor at Augustine’s desk"),closeup('43_13',[19,24,80,73],"The lion in Jerome’s study"))
+        replace("The space above the head",'246_2',closeup('246_2',[13,6,68,73],"The folds of gold cloth"))
+        place("Two studies",1,closeup('246_3',[24,12,74,80],"Augustine’s visitor with the open book"),closeup('43_13',[19,24,80,73],"The lion in Jerome’s study"))
         break
       case 'a319':
         replace("The child who caught a v",'319_1',closeup('319_1',[14,6,79,58],"The child’s hand on the cloth"))
@@ -991,7 +991,7 @@ const Explore=(()=>{
         place("A family business in Sie",2,closeup('319_1',[21,8,51,42],"Ugolino’s band of pale cloth"),closeup('1_2',[32,16,33,32],"The edge of the veil in Duccio"))
         break
       case 'a251':
-        replace("A building for a piece o",'251_1',closeup('251_1',[0,6,100,64],"The spire rising into the vault"))
+        replace("A building for a piece o",'251_1',closeup('251_1',[0,6,100,64],"The spire beside a pillar of the church"))
         replace("An introduction to the c",'251_2',closeup('251_2',[5,17,89,73],"The figure crouched beneath the platform"))
         break
       case 'a349':
@@ -1028,7 +1028,7 @@ const Explore=(()=>{
         replace("The sole of a foot",'354_2',closeup('354_2',[8,11,59,73],"The upturned face and outstretched arm"))
         break
       case 'a316':
-        replace("A very expensive pig",'316_1',closeup('316_1',[13,43,43,39],"At the feet of Chastity"))
+        replace("A very expensive pig",'316_1',closeup('316_1',[13,43,43,39],"Judith and Holofernes beneath the canopy"))
         replace("A bed inside a letter",'316_2',closeup('316_2',[4,2,65,50],"A bed inside the initial"))
         break
       case 'a352':
@@ -1037,7 +1037,7 @@ const Explore=(()=>{
         break
       case 'a256':
         replace("A large square in Rome",'256_1',closeup('256_1',[8,54,47,46],"The figures at the foot of the statue"))
-        replace("A closer inspection",'256_2',closeup('256_2',[21,31,58,45],"The figure with a raised weapon"))
+        replace("A closer inspection",'256_2',closeup('256_2',[21,31,58,45],"The man holding up a severed head"))
         break
       case 'a359':
         replace("The cost of an interrupt",'359_1',closeup('359_1',[16,9,56,58],"The spoon suspended above the bowl"))
@@ -1053,7 +1053,7 @@ const Explore=(()=>{
         break
       case 'a288':
         replace("The last piece of dry la",'288_1',closeup('288_1',[3,44,63,56],"The crowded ledge"))
-        replace("A name overheard",'288_2',closeup('288_2',[20,23,72,60],"The hunter bending over Procris"))
+        replace("A name overheard",'288_2',closeup('288_2',[20,23,72,60],"The hunter’s arm around Procris"))
         break
       case 'a238':
         replace("Twenty gold florins",'238_1',closeup('238_1',[19,5,66,67],"The relief framed by stone tracery"))
@@ -1091,7 +1091,7 @@ const Explore=(()=>{
         replace("A cold wind in Vienna",'355_2',closeup('355_2',[15,12,76,58],"The profile in the gnarled trunk"))
         break
       case 'a333':
-        replace("Five vacancies next year",'333_1',closeup('333_1',[1,33,41,64],"The councillors to the Virgin’s right"))
+        replace("Five vacancies next year",'333_1',closeup('333_1',[1,33,41,64],"Three of the five councillors"))
         replace("Another surface entirely",'333_2',closeup('333_2',[8,46,84,53],"The hem of the vestment against the tiled floor"))
         break
       case 'a234':
@@ -1116,14 +1116,14 @@ const Explore=(()=>{
         break
       case 'a243':
         replace("A serviceable cross",'243_1',closeup('243_1',[25,0,49,100],"The central Crucifixion"))
-        replace("Two beds in Dortmund",'243_2',closeup('243_2',[0,41,72,58],"The bed beneath the red canopy"))
+        replace("Two beds in Dortmund",'243_2',closeup('243_2',[0,41,72,58],"Mary and the child in the red bed"))
         break
       case 'a311':
         replace("The best seat in the hou",'311_1',closeup('311_1',[2,2,66,78],"The block cutter beside the window"))
         replace("Four men and a press",'311_2',closeup('311_2',[2,11,62,63],"The type cases by the windows"))
         break
       case 'a229':
-        replace("A letter from the king",'229_1',closeup('229_1',[17,4,64,56],"The king seated in judgement"))
+        replace("A letter from the king",'229_1',closeup('229_1',[17,4,64,56],"The king between the lions"))
         replace("Two appointments with th",'229_2',closeup('229_2',[11,36,77,43],"The curtains drawn back at the tomb"))
         break
       case 'a356':
@@ -1190,7 +1190,7 @@ const Explore=(()=>{
         break
       case 'a211':
         replace("A very low viewpoint",'211_1',closeup('211_1',[21,23,57,47],"The boy bending over his foot"))
-        replace("A prize in the palm",'211_2',closeup('211_2',[23,14,61,54],"The gilded head of Paris"))
+        replace("A prize in the palm",'211_2',closeup('211_2',[23,14,61,54],"The gilded hair of Paris"))
         break
       case 'a212':
         replace("A customer at the counte",'212_1',closeup('212_1',[0,5,61,76],"A glimpse of the road through the stall"))
@@ -1218,7 +1218,7 @@ const Explore=(()=>{
         break
       case 'a218':
         replace("The wrong end of the sto",'218_1',closeup('218_1',[4,7,58,75],"Joseph turning as he leaves"))
-        replace("How to get out of a shir",'218_2',closeup('218_2',[6,8,69,69],"The loop of cloth below the elbow"))
+        replace("How to get out of a shir",'218_2',closeup('218_2',[6,8,69,69],"The folds beneath the outstretched arm"))
         break
       case 'a205':
         replace("What is holding him up?",'205_1',closeup('205_1',[0,39,68,58],"The grey sleeve across Christ’s body"))
@@ -1236,7 +1236,7 @@ const Explore=(()=>{
         replace("Which page?",'220_2',closeup('220_2',[12,49,88,51],"The Child and the gilt scroll"))
         break
       case 'a216':
-        replace("A lady with two surnames",'216_1',closeup('216_1',[29,36,69,64],"The striped sleeve and the hand on the chair"))
+        replace("A lady with two surnames",'216_1',closeup('216_1',[29,36,69,64],"The striped sleeve and the cuff"))
         replace("What the money does",'216_2',closeup('216_2',[26,46,63,50],"The fallen strongbox"))
         break
       case 'a227':
@@ -1249,15 +1249,15 @@ const Explore=(()=>{
         break
       case 'a195':
         replace("Where would you put the",'195_1',closeup('195_1',[29,34,56,59],"The lock on the front of the casket"))
-        replace("Where would you put the",'195_2',closeup('195_2',[32,27,56,57],"The carving around the lock"))
+        replace("Where would you put the",'195_2',closeup('195_2',[32,27,56,57],"The carving around the empty recess"))
         break
       case 'a225':
         replace("A room with a reading or",'225_1',closeup('225_1',[51,7,43,44],"The ladder in the upper register"))
-        replace("Somebody has to turn rou",'225_2',closeup('225_2',[14,9,79,60],"The kneeling Virgin"))
+        replace("Somebody has to turn rou",'225_2',closeup('225_2',[14,9,79,60],"The Virgin’s bowed head"))
         break
       case 'a228':
         replace("A concert at Tortosa",'228_1',closeup('228_1',[62,3,38,83],"The musicians on the right"))
-        replace("A concert at Tortosa",'228_2',closeup('228_2',[2,19,58,72],"The players on the opposite side"))
+        replace("A concert at Tortosa",'228_2',closeup('228_2',[2,19,58,72],"The players on the left"))
         break
       case 'a194':
         replace("The man on the ground",'194_1',closeup('194_1',[18,17,33,67],"The miniature on the left-hand page"))
@@ -1305,7 +1305,7 @@ const Explore=(()=>{
         replace('What Vittorio did','8_4',closeup('8_4',[44,32,29,47],'The figures at the gate of Eden'))
         break
       case 'a9':
-        replace('The distance betwee','9_8',closeup('9_8',[26,0,53,36],'David’s face and the fall of his cloak'))
+        replace('The distance betwee','9_8',closeup('9_8',[26,0,53,36],'David’s face and the fringe of his cloak'))
         break
       case 'a13':
         replace('A son in the shop','13_1',closeup('13_1',[1,31,40,54],'The mourners gathered around Mary'))
@@ -1318,7 +1318,7 @@ const Explore=(()=>{
       case 'a25':
         replace('A lesson with a','25_1',closeup('25_1',[59,49,37,50],'Water for the bath'))
         place('Feeding two dining',2,closeup('25_3',[33,42,36,57],'Judas on the near side of the table'))
-        replace('How far does a','25_2',closeup('25_2',[20,24,56,44],'The line from chin to collar'))
+        replace('How far does a','25_2',closeup('25_2',[20,24,56,44],'From chin to neckline'))
         break
       case 'a45':
         place('Teaching a contour',1,closeup('45_1',[19,13,40,32],'Mary in profile'),closeup('17_13',[46,6,17,24],'The turn of Venus’s head'))
@@ -1402,7 +1402,7 @@ const Explore=(()=>{
       a11:[['Who came along','11_1',[16,27,73,58],'Mary and Gabriel beneath the arcade']],
       a14:[['How he taught','14_7']],
       a15:[['The battle after','15_4',[0,56,60,44],'A fallen soldier among the lances']],
-      a20:[['Two scales','20_4',[26,34,46,53],'The shepherds and the child']],
+      a20:[['Two scales','20_4',[26,34,46,53],'The child below the shepherds’ hands']],
       a21:[['The outside','21_3',[0,10,76,50],'The horizon across the panels']],
       a28:[['What was the School','28_1',[64,49,24,32],'A lesson in geometry']],
       a30:[['A duke waiting','30_9',[0,0,39,69],'Ariadne, the departing ship and the stars']],
@@ -1417,7 +1417,7 @@ const Explore=(()=>{
     const additions={
       a0:[['What the workshop',1,'0_9']],
       a1:[['Taking the cathedral',2,'1_3','1_9']],
-      a3:[['What Mary told',1,closeup('3_7',[13,15,72,39],'The canopy above the council')]],
+      a3:[['What Mary told',1,closeup('3_7',[13,15,72,39],'The canopy above the Virgin and Child')]],
       a4:[['Does a dancer',1,closeup('4_10',[20,53,48,37],'The dancers in the street')]],
       a6:[['The colour of an old',2,'6_16','6_13']],
       a10:[['On either side',1,closeup('10_5',[40,0,60,75],'Adam and Eve')]],
@@ -1429,7 +1429,7 @@ const Explore=(()=>{
       a29:[['The man at the left',2,closeup('29_3',[0,38,44,61],'The man on the bank')]],
       a65:[['The writing below',1,closeup('65_1',[0,0,100,71],'Luther as a monk'),closeup('65_8',[0,0,100,71],'Luther wearing a cap')]],
       a68:[['Two young women',2,closeup('68_1',[0,25,52,58],'The painter’s hand at the easel')]],
-      a73:[['A tiny easel',1,closeup('68_1',[0,25,52,58],'The brush against the canvas'),closeup('73_1',[50,0,49,43],'The easel in the background')]],
+      a73:[['A tiny easel',1,closeup('68_1',[0,25,52,58],'The brush and the tiny face'),closeup('73_1',[50,0,49,43],'The easel in the background')]],
       a2:[['What holds a crowd',1,closeup('2_6',[5,9,90,52],'The heads beneath the torches')]],
       a12:[['The people who paid',1,closeup('12_2',[20,6,60,46],'The central figures with the wings open')]],
       a17:[['Buying a place',1,closeup('17_5',[12,25,72,61],'The kings and their company')],['The view above',1,closeup('17_12',[5,61,90,37],'The painted garden above the furniture')]],
@@ -1437,7 +1437,7 @@ const Explore=(()=>{
       a22:[['When is a commission',1,closeup('22_10',[32,38,64,43],'Paris · the pointing hand'),'22_102'],['An abandoned commission',1,closeup('22_4',[23,25,57,58],'The gathering around the child')],['The things he took',2,'22_101']],
       a27:[['A job for a model',3,closeup('27_5',[7,12,86,64],'The Persian Sibyl’s sleeve')]],
       a35:[['The evidence under',2,closeup('35_2',[64,60,36,40],'The hand, belt and cards')],['A window with',1,closeup('35_4',[44,0,56,64],'Window and raised hand')]],
-      a43:[['The Apocalypse,',1,'43_6'],['Melencolia,',1,'43_11'],['When a portrait travels',1,'43_30','43_21'],['The apple as',1,closeup('43_1',[23,12,56,51],'The reaching arm in the engraving'),'43_25']],
+      a43:[['The Apocalypse,',1,'43_6'],['Melencolia,',1,'43_11'],['When a portrait travels',1,'43_30','43_21'],['The apple as',1,closeup('43_1',[23,12,56,51],'Eve’s reaching arm'),'43_25']],
       a44:[['London’s Steelyard',2,'44_4','44_5'],['A dance whose',1,'44_6','44_7']]
     }
     if(page==='a1')replace('Taking the cathedral','1_9','')
