@@ -21,7 +21,7 @@ The panels are about the size of pages in a book, admittedly a good deal bigger 
 The National Gallery in London has one of the little panels. Christ has returned from the dead to visit his mother. Behind him he brings an extraordinary number of people, the souls released from limbo. The episode is absent from the biblical accounts. The gallery suggests a possible source in a life of Christ by the Catalan abbess Isabel de Villena. Open the London picture before looking at the next one.
 ^london
 !200_2
-In New York Christ has arrived alone. Look through the openings behind him and there he is again, rising from the tomb. The London and New York pictures have almost interchangeable titles. They do quite different jobs in the history of the queen’s collection. This larger painting reproduces a composition by Rogier van der Weyden which had belonged to Isabella’s father. Two companions to Juan’s copy are still at the royal chapel in Granada.
+In New York Christ has arrived alone. Look through the openings behind him and there he is again, rising from the tomb. The London and New York pictures have almost interchangeable titles. They do quite different jobs in the history of the queen’s collection. The larger painting, in New York, reproduces a composition by Rogier van der Weyden which had belonged to Isabella’s father. Two companions to Juan’s copy are still at the royal chapel in Granada.
 ^200_2
 An exact copy sounds an unpromising place to go looking for a painter’s habits. Under the figures the drawn contours do indeed follow a predetermined course quite stiffly. Under the architecture Juan was trying things out. Ainsworth describes curves struck with a compass alongside passages drawn freehand and adjustments to the way the lines of the building meet. The copyist had views of his own on perspective.
 ^life
@@ -47,7 +47,7 @@ In 1517 a man of Flemish origin took vows at the Hieronymite house of Nossa Senh
 ^201_1
 Compare his situation with that of Juan de Flandes. In Castile a geographical description served a court as a useful way of distinguishing one Juan from another. In Portugal a religious title has stuck to a painter through five centuries of changes of ownership. Both names tell us something about the people among whom the men found work. Neither will get us very far towards an address in the Low Countries.
 ~201_1/200_2
-Both artists had occasion to paint Christ appearing to his mother. The account of the Espinheiro pictures draws attention to the way Carlos divided the interior again in a treatment of that subject dated 1529. An artist supplying several altars in one building could offer a congregation the experience of recognising the house on a return visit years later in the story.
+The two visits to Mary in this comparison are a lifetime apart. Frei Carlos also painted Christ appearing to his mother, the subject of Juan’s panel in New York. The account of the Espinheiro pictures draws attention to the way Carlos divided the interior again in a treatment of that subject dated 1529. An artist supplying several altars in one building could offer a congregation the experience of recognising the house on a return visit years later in the story.
 #The little fire
 The date 1523 is painted on a small shield on Mary’s oratory. That is already a handsome return on the trouble of examining this little piece of furniture. It also contains a representation of Moses before the burning bush. In the present photograph the detail is hard to resolve. Its identification comes from the published description of the panel.
 ^201_1
@@ -69,9 +69,9 @@ Travel north to Viseu and back a couple of decades. There is another visitor to 
 This is an arresting consequence of Portuguese voyages to Brazil. An artist working on an altarpiece in the first years of the sixteenth century could place news of the people encountered across the Atlantic at the centre of a familiar story. Yet everything from the clothes to the part assigned to the visitor has been arranged for a congregation in Viseu. We can learn a good deal about the interests of that congregation from the picture. It would be a poor guide to what a particular person in Brazil actually wore.
 At Espinheiro a little burning bush may have helped to bring the history of the monastery into the Annunciation. At Viseu the conspicuous position of a feathered king allowed a cathedral to make room for a rapidly growing empire. The distance between the two details is also a measure of the different sorts of information an altarpiece could be expected to convey.
 #Under the floor
-A technical investigation at the University of Évora took the question of workshop practice down to the layers spread over the wood before the images were painted. Among the preparations examined in the study were two sorts based on different calcium compounds, sulphate and carbonate. It is a useful warning against expecting everything associated with one workshop to have an identical physical structure.
+Even the layers spread over the wood before anyone began to paint could vary within a workshop. Researchers at the University of Évora found two kinds of preparation among those they examined. One was based on calcium sulphate, the other on calcium carbonate.
 ^tech
-A Resurrection, catalogued by São Roque under the Espinheiro workshop, shows how the distinction plays out in ordinary looking. The writer recognises familiar models in the figures and the distant landscape but finds a difference in the delicacy and transparency of the paint. The proposed painter is an unnamed member of the circle.
+São Roque lists a Resurrection as the work of the Espinheiro workshop. In the catalogue account, the figures and the distant landscape follow familiar models. The clue to a different hand lies in the delicacy and transparency of the paint. The writer suggests an unnamed member of the circle.
 ^circle
 The Annunciation is generally given to Frei Carlos. Its proposed destination, an altar in the sacristy, carries rather less certainty. Even a date obligingly painted on the furniture leaves unanswered questions about who helped to prepare the oak, who painted the music party and who first had the opportunity to stand in front of a nearly life-size angel.
 @202
@@ -104,7 +104,7 @@ Begin on the right. The text expands a line at a time, gets into its stride and 
 The treatment of the corners is easier to see if you look at the two pages together. The shape of the text has created a series of awkwardly angled compartments. Put a creature with a sufficiently supple neck into one and it will fit beautifully. A rectangular block of text would have called for quite a different population.
 ^202_2
 !202_3
-A few leaves later the lines have acquired roofs, windows and battlements. Falconers have taken up positions on the towers. This time the lower lines are allowed almost the whole width of the space. The short lines at the top make a pointed arch. Anyone who has had to make a paragraph fit an awkward space will appreciate the foresight required to get the words into the building.
+A few leaves later the lines have acquired roofs, windows and battlements. On the left page a man has a falcon on his fist, high between two towers. This time the lower lines are allowed almost the whole width of the space. The short lines at the top make a pointed arch. Anyone who has had to make a paragraph fit an awkward space will appreciate the foresight required to get the words into the building.
 ~202_2/202_3
 #The missing name
 There are 451 leaves of parchment, each about twenty-eight centimetres high. In 1804 Francisco Maria de Brito, secretary to the Portuguese legation at The Hague, acquired the volume on the recommendation of the librarian António Ribeiro Santos. Santos worked at the Royal Public Library, which was the predecessor of the present national library in Lisbon. We even have some idea of the sort of reading the librarian thought it desirable to make available to the public.
@@ -117,7 +117,7 @@ Samuel wished the first owner joy of his book and sons who would study it. The b
 #A lion too many
 Count the animals along the upper edge. Two tawny lions face a very large fruit. Further along to the right a third lion has got most of its body into the picture. There is just enough of the next fruit to suggest what ought to come next. At the lower left a different fraction of a lion has survived the scissors.
 !203_1
-For once the most interesting part of a picture may be the bit where the edge has gone wrong. A slanting cut has taken out progressively more of the pattern on the left. The gap on the right allows us to replace some of it. Pick a point on the crown of the upper left lion. Find it on the next lion facing in the same direction. The distance between your two points gives you a working estimate of how far the design travels sideways before it starts again.
+For once the most interesting part of a picture may be the bit where the edge has gone wrong. A slanting cut has taken out progressively more of the pattern on the left. The extra lion on the right gives us a way of putting some of it back. Pick a point on the crown of the upper left lion. Find it on the next lion facing in the same direction. The distance between your two points gives you a working estimate of how far the design travels sideways before it starts again.
 Now go down. The two great dark fans almost meet in the middle of the cloth. Their tips make a shelter for another pair of lions. An entirely convincing piece of foliage turns out to have the useful job of joining one row of fruit to the next.
 #How many patterns?
 The Met knows of more than twenty surviving silks with versions of the lions and pomegranates. Details and colours vary. For a historian of a workshop this is considerably better news than finding twenty identical pieces. Some of the choices about the appearance of the cloth were evidently open to revision even when the main outlines of a successful pattern had been settled.
@@ -131,7 +131,7 @@ The Museum of the Alhambra cites the fourteenth-century writer Ibn Khaldun as ev
 The industry needed people to prepare threads of consistent strength, to dye a quantity of them to much the same shade and to arrange the loom so that the right combination rose at the right moment. Only a small part of the cost of an elaborate pattern can have been incurred on the day the first lion came into view. Think of the confidence in future sales implied by setting up for the next hundred.
 #Between the walls
 !203_2
-This fragment is scarcely more than eleven centimetres high. A flower sits in the middle of a series of interlocking bands. Follow the pale band along the bottom of the central figure. It doubles back, appears to dive under a neighbour and comes up again at a right angle. At the corners a narrower dark line keeps the pale strips distinct.
+This fragment is scarcely more than eleven centimetres high. A flower sits in the middle of a series of interlocking bands. Follow the pale band below the flower towards the lower left. At the corner it turns through a right angle. A narrow dark line keeps the pale strips distinct until one seems to disappear under another.
 The piece includes thread wrapped in metal. In moving light some of the lines could have announced themselves much more forcefully than they do in this photograph. There is another difficulty in comparing the cloth with the carved plaster or tiled walls of the Alhambra. The wall stays put. Bend the silk over an elbow and several apparently continuous lines will disappear at once.
 ^203_2
 ~203_2/203_1
@@ -178,7 +178,7 @@ The star in the middle makes a useful comparison with the flower framed by inter
 !204_3
 On the deep dish a single palm has taken the middle. The designer has made a surprisingly convincing little tree out of much the same elements as one of the four on the star plate. Four blue clusters punctuate the band around it. Between them are short panels of angular signs. In this instance the Met identifies a repeated device derived from the Arabic al-afiya, a wish for health or well-being.
 ^204_3
-There is a further piece of information on the back. The arms there are those of the Dazzi family of Florence. Objects with related designs have been excavated in Egypt. The trap would be to identify every likely purchaser from the language of the ornament. On the evidence of the front alone we might have sent the Dazzi family’s crockery to entirely the wrong end of the Mediterranean.
+The Met tells us what we would find if we could turn the dish over. On the back are the arms of the Dazzi family of Florence. Objects with related designs have been excavated in Egypt. The trap would be to identify every likely purchaser from the language of the ornament. On the evidence of the front alone we might have sent the Dazzi family’s crockery to entirely the wrong end of the Mediterranean.
 ~204_2/204_3
 The two dishes are within two millimetres of each other in diameter according to the museum’s measurements. The photographs make the second look quite a bit smaller. Use the rim as a common measure and see how much larger the palm has become, simply by being given the middle to itself.
 #The other face
@@ -203,7 +203,7 @@ The provincial museum in Badajoz places the busiest period of his altarpiece wor
 #A mother with a much smaller child
 In the National Gallery in London Mary holds a baby. He has tucked a hand into the opening of her dress in search of milk. Their eyes meet at very short range. It is worth opening that picture and tracing the line from her forehead to his before returning to the painting in New York.
 ^child
-The adult head has fallen backwards. The mouth has opened far enough for the uneven edge of the teeth to show. Mary can still bend her face towards his, but the little circuit made by the meeting of two glances in the London picture has been broken. The viewer looking for a pair of eyes to meet is offered instead the lowered ones of the mourners.
+In the Lamentation the dead man’s head has fallen back. The mouth has opened far enough for the uneven edge of the teeth to show. Mary can still bend her face towards his, but the little circuit made by the meeting of two glances in the London picture has been broken. The viewer looking for a pair of eyes to meet is offered instead the lowered ones of the mourners.
 There are good reasons for putting these two paintings together in a discussion of Morales. There is no evidence here that they were made to hang together. A contemporary patron could, however, be interested in both subjects. During the 1560s Juan de Ribera, bishop of Badajoz, employed Morales to paint small devotional pictures of the Virgin and scenes of the Passion.
 ^child
 #Four versions in Madrid
@@ -211,7 +211,7 @@ How does a painter cope with the demand for a particularly successful arrangemen
 Other versions came from the workshop. A prospective buyer might know precisely what he wanted from a picture he had seen elsewhere. A request for a slightly taller panel, though, would give the painter a new problem. Should he increase the scale of the heads, put more air above them or find out what the baby was doing with his feet?
 ^child
 ~205_1/157_2
-Look at how El Greco accommodates two more saints beneath a mother and child. In the New York Lamentation Morales has found room for two companions by cutting them off at the shoulders. The difference in the amount of a person we are permitted to see makes a remarkable difference to the space in which we imagine ourselves standing.
+Look at how El Greco accommodates two more saints beneath a mother and child. In the New York Lamentation the edges of the panel cut into the shoulders of both companions. How much of each person we can see makes a remarkable difference to the space in which we imagine ourselves standing.
 #An expenditure of tears
 The nickname El Divino can sit rather oddly with a painter prepared to show us the inside of a dead man’s mouth. The Met’s discussion of the Lamentation sets the picture alongside religious writing which encouraged a reader to imagine in detail what it would have been like to hold the injured body and weep over it. Some of the most closely observed things in this painting are the traces of liquid on skin.
 ^tears
