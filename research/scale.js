@@ -88,7 +88,7 @@ The Washington commentary reads a Jerusalem in the distance and an enactment of 
 ^q6portal
 ~48_3/48_1
 #A death entered twice
-Read the short National Gallery biography all the way past the reference to the printed catalogue of 1986. In the earlier account a March day in 1472 marked the end of the trail of documents in Bruges. A discovery by Maximiliaan Martens allowed the editors to add a remarkably different ending.
+Read the short biography from the National Gallery of Art in Washington all the way past the reference to the printed catalogue of 1986. In the earlier account a March day in 1472 marked the end of the trail of documents in Bruges. A discovery by Maximiliaan Martens allowed the editors to add a remarkably different ending.
 ^q6snow
 The confraternity of Our Lady of the Snow received dues for the accounting year 1475–76 from the painter’s wife on his behalf. It also contributed to the expense of a funeral Mass for him. Together the entries narrow the interval for the death to between 2 September 1475 and 19 December 1476. The name of the association matters. A search confined to the Dry Tree, the institution most readily associated with a surviving picture, would have missed the evidence.
 A woman settling an account could hardly be expected to know that she was extending her husband’s documented career. We still have to distinguish the years in which he was alive from those in which we can show him taking orders. Leave room between the last picture you can place with confidence and the expenditure on the Mass.`)
@@ -171,7 +171,7 @@ The museum reports that a transparent finish preceded the present colour. [1] Im
 At the Cloisters the two bishops share a gallery. [1] [2] Today you can test the idea by standing between them. Their present arrangement tells us little about whether one originally bent his head to listen to the other.`)
  library.sources.q6magda=['Bayerisches Nationalmuseum · Mary Magdalene and six angels, dimensions, provenance and photograph','https://www.bayerisches-nationalmuseum.de/sammlung/00238603']
  extend('a139',`#The angels arrived first
-Some of the angels entered the Bavarian National Museum five years before the woman they carry. Others took another twelve years to catch up with her. The group from the high altar at Münnerstadt, made in 1490–92, has a second history which can be followed with unusual precision in the museum’s acquisition record.
+Some of the angels entered the Bavarian National Museum five years before Mary Magdalene, the woman they carry. Others took another twelve years to catch up with her. The group from the high altar at Münnerstadt, made in 1490–92, has a second history which can be followed with unusual precision in the museum’s acquisition record.
 ^q6magda
 In 1896 the museum acquired angels from the Streit collection. Mary Magdalene came from the Sattler collection in 1901. Further acquisitions followed from the Wilczek collection in 1911 and through the Munich trade in 1913. Try writing the label for the work at each of those dates. At what point would you have risked specifying the width needed for a permanent place on the wall?
 In the Bavarian National Museum’s photograph, find the angels level with the saint’s thighs. Follow the tips of their wings outwards, then the much smaller hands inwards. The wings could describe a generous arc round the woman. The hands have a much less forgiving destination. A few centimetres make the difference between carrying somebody and reaching out in the hope of catching her.
