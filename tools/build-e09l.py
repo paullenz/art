@@ -54,7 +54,7 @@ for(const [l,r,title,prompt] of [
  ['283_2','284_2','A woman at work','How close to us are the jar and the spinning wheel?'],
  ['284_3','286_2','A model for Luke','Where would the Virgin have to sit in Floris’s studio?'],
  ['282_2','284_3','Help with a drawing','Who is watching the hand at work?'],
- ['285_1','68_1','Father and daughter','How far does a hand have to travel to reach the second face?'],
+ ['285_1','68_1','Father and daughter','In each picture, how far does a hand have to travel to reach the second face?'],
  ['287_4','283_1','A teacher and his pupil','Mor fitted Van Scorel’s likeness into a circle. Van Scorel’s portraits of the Lokhorst family are on the backs of the wings, hidden here.'],
  ['288_1','286_1','In mid air','Who can still find a foothold?']
 ]) library.ties.push({ids:['a'+W[l].a,'a'+W[r].a],type:title,text:prompt,group:4,pics:[l,r]})

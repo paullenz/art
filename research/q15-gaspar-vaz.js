@@ -24,7 +24,7 @@
   ['eViterbo · Gaspar Vaz, 1514 service record','https://eviterbo.fcsh.unl.pt/wiki/Gaspar_Vaz']
  ]
  const place='Museu Nacional Grão Vasco, Viseu'
- const note='Reproduction not embedded: the holding institution’s page provides the image and record; independent permission for reuse has not been established.'
+ const note='Open the collection record to see the picture. Independent permission for reuse has not been established.'
  registerArtist(170,'Gaspar Vaz','c. 1495–1569 (dates approximate)','Viseu and Lisbon','Portugal','Gaspar_Vaz',
  [['1514','Recorded in Lisbon as a witness to a lease for Gregório Lopes.'],['1515','Witnesses a property transaction alongside Vasco Fernandes; described as attached to Jorge Afonso.'],['c. 1529–40','Collaborates on the episcopal commissions at Viseu; later work includes Fontelo and the Cassurrães panels.'],['By c. 1540','Cristóvão de Figueiredo reports inspecting Vaz’s work at São João de Tarouca.'],['1569','Conventional date of death; the precise date and individual identity of some late records require caution.']],
  [
