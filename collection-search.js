@@ -15,11 +15,14 @@ const CollectionSearch=(()=>{
  const plurals='picture painter print engraving etching drawing manuscript book panel portrait landscape sculpture tapestry mirror dog cat horse animal bird flower tree ship river mountain tower hand window room angel king queen merchant monk donor sitter scene object town garden wing panel altarpiece triptych statue miniature woodcut study detail goddess image medal saint dragon tower head church face painting guide walk'.split(' ')
  for(const w of plurals)forms[w+'s']=w
  const alternate={
+  '12_0':'Portrait of a Man in a Red Turban red chaperon',
   '12_1':'Arnolfini wedding marriage couple',
+  '30_4':'Portrait of Gerolamo (?) Barbarigo',
   '21_3':'Garden of Earthly Delights triptych',
   '17_12':'Primavera Spring','22_100':'Last Supper Cenacolo',
   '17_13':'Nascita di Venere','42_25':'Hunters in the Snow winter',
   '42_26':'Census Bethlehem numbering',
+  '270_2':'The Madonna and Child with Saints John the Baptist and Jerome',
   't4':'fresco frescoes','t1':'egg tempera gold leaf','t16':'woodcut printmaking engraving',
   't18':'Venetian painting','t13':'Netherlandish Flemish painting','t11':'linear perspective',
   't19':'classical mythology','t15':'continuous narrative','t21':'last supper',
@@ -41,15 +44,24 @@ const CollectionSearch=(()=>{
  // For explicit "by …" searches use the maker credit, excluding sitters,
  // former attributions, source designs, examples and publisher credits.
  const separateCredit={
+  '8_4':'','22_101':'','29_12':'',
+  '26_2':'Giuseppe Vandoni','26_5':'Carlo Maderno',
+  '127_1':'Bernard van Orley · Pieter van Aelst the Younger workshop',
   '127_2':'Bernard van Orley · Pieter van Aelst the Younger workshop',
+  '128_1':'Bernard van Orley · Pieter de Pannemaker','128_2':'Willem de Pannemaker',
   '149_1':'','149_2':'','149_3':'','150_1':'','150_2':'',
+  '167_3':'Robert Smythson',
   '169_1':'','169_2':'','169_3':'Serlio',
   '183_1':'','183_2':'','193_1':'','197_1':'','197_2':'','197_3':'',
+  '217_1':'Van Doetecum workshop',
   '218_3':'','219_1':'Sofonisba Anguissola',
+  '228_3':'Pere Serra and workshop',
   '229_4':'Arnolfo di Cambio · Pietro','230_2':'Tino di Camaino and workshop',
   '232_1':'Lorenzo Maitani','232_2':'Lorenzo Maitani and cathedral workshop',
-  '234_2':'Andrea Pisano','237_2':'Frederic Marès',
+  '234_1':'','234_2':'Andrea Pisano','236_3':'','237_2':'Frederic Marès',
   '248_2':'','315_2':'','326_2':'French school',
+  '317_1':'Jeanne de Montbaston workshop','317_2':'Jeanne de Montbaston workshop',
+  '318_1':'Jean Le Noir and workshop','318_2':'Jean Le Noir and workshop',
   '343_1':'','343_2':'','349_2':'Hans Speckaert',
   '344_1':'Maria Ormani · Maria di Ormanno degli Albizzi','344_2':'Maria Ormani · Maria di Ormanno degli Albizzi',
   '347_1':'Charlotte Guillard','347_2':''
@@ -72,13 +84,23 @@ const CollectionSearch=(()=>{
  // Resolve abbreviated date ranges in documentary evidence such as
  // "documented 1239–56" and "active 1509–55" before testing a year.
  function profileYears(o){
-  const years=(o.life||'').replace(/(\d{4})\s*[–/-]\s*(\d{2})\b/g,(_,first,end)=>first+'–'+first.slice(0,2)+end).match(/\d{4}/g)?.map(Number)||[]
-  // An event can describe the history of the picture after the artist's
-  // death. Avoid treating the last event as a death date.
-  const recorded=Number(String(o.ev?.[0]?.[0]).match(/\d{4}/)?.[0])
+  const life=(o.life||'').replace(/(\d{4})\s*[–/-]\s*(\d{2})\b/g,(_,first,end)=>first+'–'+first.slice(0,2)+end)
+  const years=life.match(/\d{4}/g)?.map(Number)||[]
   const start=years.length>1?years[0]:Math.min(years[0]||o.year,o.year)
-  const finish=years.at(-1)||o.year
-  const active=recorded&&recorded>=start&&recorded<=finish?recorded:start
+  const decade=/\b(\d{3}0)s\b[^0-9]*$/.exec(life)
+  let finish=decade?+decade[1]+9:years.at(-1)||o.year
+  if(/\bdied before \d{4}/i.test(life))finish--
+  const lastRecord=/documented (?:from )?\d{4}–(\d{4}) .*dead by/i.exec(life)
+  if(lastRecord)finish=Number(lastRecord[1])
+  // Separate a first commission or apprenticeship from childhood and
+  // family events. A date attached to a later photograph is no evidence
+  // that the artist was still working then.
+  const personal=/\b(?:born|birth|schoolboy|baptised|baptized|parents|marries|married to|drawn beside|his brother, the|death of his father|exile of her father|listed in his grandfather)\b/i
+  const event=o.ev?.find(([date,detail])=>Number(String(date).match(/\d{4}/)?.[0])>=start&&!personal.test(detail))
+  const recorded=Number(String(event?.[0]).match(/\d{4}/)?.[0])
+  const documented=/^(?:active|recorded|documented)\b/i.test(life)&&years.length>0
+  const evidence=[recorded,o.year].filter(y=>y>=start&&y<=finish)
+  const active=documented?start:(evidence.length?Math.min(...evidence):finish)
   return [start,finish,active]
  }
  const regionFor=a=>a.region||(['a6','a12','a13','a19','a20','a21'].includes(a.id)?'Northern Europe':'Italy')
@@ -110,7 +132,9 @@ const CollectionSearch=(()=>{
    if(location==='Low Countries')fields.push('Netherlandish')
    if(/\b(Bruges|Antwerp|Brussels|Leiden|Ghent|Haarlem|Mechelen)\b/i.test(a.city))fields.push('Low Countries Netherlandish')
    const card=[named,by].join(' ')
-   const record=[card,...fields,o.displayYear||o.year,o.year].join(' ')
+   // The internal place in a sorted list is not evidence for an exact date.
+   const set=work&&pictureSets.get(o.id)
+   const record=[card,...fields,o.displayYear||o.year,set?.name].join(' ')
    const copy=work?(pictureNotes[o.id]||o.reading||[o.specificPrompt]).join(' '):[o.p,o.q,o.r].join(' ')
    const text=[copy,description,o.ev,o.aliases,o.keys?.map(k=>W[k].title).join(' ')].join(' ')
    remember(title);if(artistPage)remember(a.city)
@@ -118,7 +142,7 @@ const CollectionSearch=(()=>{
    const meta=makeSet(record)
    const body=makeSet(text)
    const titleWords=makeSet(title)
-   const parts=work?[material,place,by,a.city,copy,description]:[a.city,copy]
+   const parts=work?[material,place,by,a.city,set?.name,copy,description]:[a.city,copy]
    const section=artistPage?'Artists':work?'Pictures':'Essays and subjects'
    const makers=work?makerWords(o,names.get(o.a)||[]):null
    const years=artistPage?profileYears(o):null
@@ -200,6 +224,13 @@ const CollectionSearch=(()=>{
    const [first,last,recorded]=row.years
    return q.active>=(/active in/i.test(query)?recorded:first)&&q.active<=last
   }
+  if(work&&q.dated){
+   if(o.displayYear==='Undated')return false
+   if(q.from===q.to){
+    const date=String(o.displayYear).split(' · ')[0]
+    return !/^(after|before) /i.test(date)&&date.includes(String(q.from))
+   }
+  }
   return o.year>=q.from&&o.year<=q.to
  }
  function distance(a,b){
@@ -270,7 +301,12 @@ const CollectionSearch=(()=>{
   if(score===1&&title.startsWith(phrase+' '))score=.5
   if(score===2&&[...titleWords].some(w=>words.includes(w)))score=1.8
   if(row.work&&score===3&&has(makeSet(row.parts.slice(0,2).join(' ')),words))score=2.8
-  return {o,score,why,section:score>=4&&score<6?'Mentioned in the text':row.section}
+  let section=score>=4&&score<6?'Mentioned in the text':row.section
+  if(q.maker.length&&o.attribution){
+   if(/^(?:workshop of|circle of|attributed to the workshop of) /i.test(o.attribution))section='Workshop and circle'
+   else if(/\b(?:attributed|ascribed|proposed|possibly|probably|debated|disputed|tentative|uncertain)\b/i.test(o.attribution))section='Qualified attributions'
+  }
+  return {o,score,why,section}
  }
  function extras(text,q){
   if(q.womenOnly&&!q.dated&&!q.words.length)return shortMatches('women artists').map(row=>({row,score:1}))
@@ -290,25 +326,30 @@ const CollectionSearch=(()=>{
   }
   return [...found.values()].sort((a,b)=>a.score-b.score)
  }
- function tile(item,group){
+ function tile(item,group,groupedViews){
   const {o,row,why}=item
   const reason=why?'<span class="searchReason">'+htmlText(why)+'</span>':''
   if(group==='Artists'){
    const context=catalogueHeadings[o.id]||o.keys.length+' '+(o.keys.length===1?'picture entry':'picture entries')
    return `<a class="tile" href="#${o.id}"><span>${o.title} →</span><small>${[o.life,o.city,context].filter(Boolean).join(' · ')}</small>${reason}</a>`
   }
+  const set=o&&pictureSets.get(o.id)
+  const related=set&&set.ids.some(id=>id!==o.id&&groupedViews.has(id))?'<span class="searchReason">'+htmlText(set.relation+' · '+set.name)+'</span>':''
   const [href,title,by,id]=row||[o.id,o.title,[o.displayYear||o.year,label(o)].join(' · '),o.id==='t59'?'143_2':o.im||o.id]
-  return `<a class="tile" href="#${href}">${img(id,'')}<small>${htmlText(by)}</small><span>${htmlText(title)}</span>${reason}</a>`
+  return `<a class="tile" href="#${href}">${img(id,'')}<small>${htmlText(by)}</small><span>${htmlText(title)}</span>${related||reason}</a>`
  }
  const batch=12
  const stateKey=()=>JSON.stringify([route,category,region,query])
  function results(hits,routes){
   const groups=[]
-  for(const name of ['Artists','Pictures','Essays and subjects','Ways to explore','Mentioned in the text']){
+  const groupedViews=new Set(hits.filter(x=>!x.o.kind).map(x=>x.o.id))
+  for(const name of ['Artists','Pictures','Qualified attributions','Workshop and circle','Essays and subjects','Ways to explore','Mentioned in the text']){
    const list=name==='Ways to explore'?routes:hits.filter(x=>x.section===name)
    if(!list.length)continue
    let priority=list[0].score
    if(list===routes)priority=priority===0?-.1:priority===1?3.2:3.8
+   if(name==='Qualified attributions')priority=5.5
+   if(name==='Workshop and circle')priority=5.6
    if(name==='Mentioned in the text')priority=7
    groups.push({name,list,priority})
   }
@@ -318,7 +359,7 @@ const CollectionSearch=(()=>{
   return nav+groups.map(({name,list},i)=>{
    const shown=(state?.key===stateKey()&&state[name])||batch
    const tiles=list.map((item,n)=>{
-    const html=tile(item,name)
+    const html=tile(item,name,groupedViews)
     return n<shown?html:html.replace('<a ','<a hidden ')
    }).join('')
    const next=list.length-shown

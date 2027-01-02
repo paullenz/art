@@ -298,7 +298,7 @@ const Journeys=(()=>{
     const t=VisualTrails.forWork(a.id)
     if(t)return `<a class="vtMore" href="${t.href}">Follow ${W[a.id].title} on a visual trail · ${t.title} →</a>`
     const w=W[a.id],same=[...catalog()].find(([key,b])=>key!==k&&b.stops&&!info(key).at&&W[b.id].a===w.a&&b.id!==a.id)
-    return same?`<a class="vtMore" href="#${same[0]}">More by ${artist(w).title} · ${same[1].name} →</a>`:`<a class="vtMore" href="#wander/${a.time}">Another ${a.time}-minute walk →</a>`
+    return same?`<a class="vtMore" href="#${same[0]}">More on ${artist(w).title} · ${same[1].name} →</a>`:`<a class="vtMore" href="#wander/${a.time}">Another ${a.time}-minute walk →</a>`
   }
   const tags={
     animals:'dogs pets lions donkey dragons animals',fish:'fishing boats whales fish sea water',

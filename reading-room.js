@@ -156,6 +156,8 @@ const ReadingRoom=(()=>{
     if(typeof state.reading?.slug==='string')reserved.add(readingKey(state.reading.slug))
     const fresh=url=>!visited(url)&&!reserved.has(readingKey(url))
     const available=id=>!used.has(id)&&!opened.has(id)
+    // Direct links on each record already connect its other views.
+    const sameSet=id=>pictureSets.has(id)&&pictureSets.get(id).ids.some(i=>used.has(i)||opened.has(i))
     function add(url,id,title,why,label){
       if(url.startsWith('compare/')&&offered.has(id))return
       if(!inPeriod(W[id])||W[id].external||!available(id)||!fresh(url)||choices.length>=9)return
@@ -219,14 +221,15 @@ const ReadingRoom=(()=>{
     }
     const author=artist(w)
     for(const id of seeds){
-      const other=artist(W[id]).keys?.find(i=>available(i)&&!W[i].external)
-      if(other)add(other,other,captionTitle(W[other]),label(W[other])+' · '+(W[other].displayYear||objectFiles[other]?.[0]||'c. '+W[other].year),'Another work')
+      const other=artist(W[id]).keys?.find(i=>available(i)&&!sameSet(i)&&!W[i].external)
+      if(other)add(other,other,captionTitle(W[other]),label(W[other])+' · '+(W[other].displayYear||objectFiles[other]?.[0]||'c. '+W[other].year),'From the same profile')
       if(choices.length>=7)break
     }
     const related=works.filter(x=>!x.external&&x.a!==w.a&&artist(x).city&&artist(x).city===author.city).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))
-    for(const x of related.filter(x=>available(x.id)).slice(0,3))add(x.id,x.id,captionTitle(x),label(x)+' · '+author.city,'Place')
+    for(const x of related.filter(x=>available(x.id)&&!sameSet(x.id)).slice(0,3))add(x.id,x.id,captionTitle(x),label(x)+' · '+author.city,'Place')
     for(const x of works.filter(x=>!x.external&&x.a!==w.a).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))){
       if(choices.length>=7)break
+      if(sameSet(x.id))continue
       add(x.id,x.id,captionTitle(x),label(x)+' · '+(x.displayYear||objectFiles[x.id]?.[0]||'c. '+x.year),'In the same period')
     }
     if(!choices.length)return ''

@@ -14,7 +14,7 @@ const visits=(()=>{
  '11_14':['c. 1450–55','Tempera and gilding on panel · triptych','Ashmolean Museum, Oxford · WA1850.5','Fra Angelico and studio. Peter and Paul occupy the wings. Notice how the central group changes scale within its own architectural frame.',['Ashmolean · Early Italian Art',early]],
  '18_11':['c. 1480–90 · gallery dating','Tempera and possibly oil on panel','Ashmolean Museum, Oxford · WA1899.CDEF.P1','Bellini places the reader at the threshold of a rocky shelter. The Ashmolean describes the panel as recently reframed. Compare the edge of the opening with the physical frame.',['Ashmolean · Italian Renaissance',renaissance]],
  '15_2':['c. 1470','Oil on canvas · 55.6 × 74.2 cm','National Gallery, London · NG6294','The princess has already secured the dragon on a lead while the mounted saint strikes. Test how two episodes can coexist in a single space.',['National Gallery · Saint George and the Dragon',ng+'paintings/paolo-uccello-saint-george-and-the-dragon']],
- '15_4':['c. 1438–40','Panel · 182 × 320 cm','National Gallery, London · NG583','The London painting is one of three panels. Check the loan information before travelling.',['National Gallery · The Battle of San Romano',ng+'paintings/paolo-uccello-the-battle-of-san-romano']]
+ '15_4':['Probably about 1438–40','Egg tempera with some oil on poplar · 182 × 320 cm','National Gallery, London · NG583','The London painting is one of three panels. Check the loan information before travelling.',['National Gallery · The Battle of San Romano',ng+'paintings/paolo-uccello-the-battle-of-san-romano']]
  })
  const places={
  oxford:{city:'Oxford',name:'Ashmolean Museum',address:'Beaumont Street, Oxford OX1 2PH',image:'15_7',list:['11_14','18_11','15_7'],focus:'15_7',
@@ -196,7 +196,7 @@ const visits=(()=>{
  <h2>Ten minutes to test a name</h2>
  <p>In ${link('158_2','the third panel')} find the hat used in the argument about Prince Henry. Read ${link('a158','the history of the identification')}. What could a caption about court dress tell us from the hat alone? How much more would we need for a caption about the Avis dynasty?</p>`},
  chapel:{venue:'National Gallery of Art, Washington · online rehang',title:'Leave a space for Joseph',time:20,week:10,body:()=>`
- <p>Set ${link('compare/157_2/157_1','the two side paintings')} in their original order. On paper sketch two rectangles in the ratio given by the object records. Leave a space between them. Spend four minutes sketching the lines of the sword, the palm, the rein and the child’s arm.</p>
+ <p>Start with ${link('compare/157_2/157_1','the two side paintings')} in the order given by the Athens catalogue, the horse on your right. On paper sketch two rectangles in the ratio given by the object records. Leave a space between them. Spend four minutes sketching the lines of the sword, the palm, the rein and the child’s arm.</p>
  <h2>Eight minutes for the absent centre</h2>
  <p>Extend each line into the gap if it will go there. Which movements send your eye towards the main altar? Which bring it back to the worshipper? Swap the pictures. Which line changes most, and in which order does it make better sense?</p>
  <h2>Eight minutes with a patron</h2>

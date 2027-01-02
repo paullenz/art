@@ -103,6 +103,11 @@ body>header .primary{display:flex;align-items:center;gap:clamp(16px,2.1vw,36px);
  .readerTools .walkContext,.walkProgress{font-size:13px;gap:5px}
 }
 
+.linkedViews{margin:1.25rem 0;border-block:1px solid #86735455;padding:.65rem 0;overflow-wrap:anywhere}
+.linkedViews small,.linkedViews summary{font:15px/1.45 system-ui;color:#63574b;text-transform:none;letter-spacing:0}
+.linkedViews small,.linkedViews a{display:block}
+.linkedViews a{padding:7px 0;line-height:1.35;color:var(--red)}
+.linkedViews summary{cursor:pointer}
 .picturePassage{margin:20px 0;border-left:3px solid var(--red);padding:5px 0 4px 15px;overflow-wrap:anywhere}
 .picturePassage small{display:block;color:#665b4c;font:14px/1.4 system-ui;letter-spacing:0;text-transform:none}
 .picturePassage a{display:inline-block;padding:6px 0;font:21px/1.24 Georgia,serif;color:var(--red)}

@@ -81,7 +81,7 @@ def exercise(browser, width):
     assert page.locator('#type').input_value() == 'Gallery'
     links = search('National Gallery London')
     assert '#12_1' in links
-    page.locator('[data-group="Artworks"]').click()
+    page.locator('[data-group="Pictures"]').click()
     link = results.nth(12)
     assert link.is_visible()
     destination = link.get_attribute('href')

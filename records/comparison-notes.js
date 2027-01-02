@@ -55,7 +55,7 @@ const comparisonNotes = {
   "12_0/12_1": "One man looks straight out at us. In the room with the couple, where could a person making that same eye contact be standing?",
   "12_0/28_3": "Two men wear red headgear. How much of the pope’s apparent weariness comes from the angle at which we look down at him?",
   "12_0/33_2": "Compare the turn of each face with the direction of the eyes. Which sitter seems to have noticed you without moving his head?",
-  "12_0/6_13": "Daniel’s head is high above us. How much light reaches his eyes? In Van Eyck’s portrait, how much gets past the folds of the red turban?",
+  "12_0/6_13": "Daniel’s head is high above us. How much light reaches his eyes? In Van Eyck’s portrait, how much gets past the folds of his red chaperon?",
   "12_1/12_10": "Find the two visitors in the mirror, then return to the room. Which objects would they have passed on their way to the place where they stand?",
   "12_1/12_2": "Follow the light across the room with the couple. Which painted shadows on the altarpiece seem to depend on light falling into the real chapel?",
   "12_10/20_5": "One detail opens a view behind us. The other puts fragile stems almost within reach. Which effect survives when you return to the whole picture?",

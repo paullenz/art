@@ -700,7 +700,7 @@ const [A,W,T]=[
   {
    "id": "a19",
    "title": "Hans Memling",
-   "life": "c. 1430–1494",
+   "life": "c. 1435–1494",
    "city": "Bruges",
    "ev": [
     [
@@ -721,7 +721,7 @@ const [A,W,T]=[
     ]
    ],
    "p": "This picture was going to Italy. It got as far as a privateer from Gdańsk. A painting of the final distribution of souls became the subject of a very earthly dispute over ownership.",
-   "q": "Born around Seligenstadt in the German lands, Memling settled in Bruges. His clients included Italian merchants who wanted portraits and works for family chapels back home. The Last Judgement, ordered by Angelo Tani, remained in Gdańsk after its capture.",
+   "q": "Born in Seligenstadt on the Main, Memling settled in Bruges. Among his customers there was the Florentine banker Angelo Tani. He had ordered the Last Judgement for his family chapel at the Badia Fiesolana, just outside Florence.",
    "r": "In the Last Judgement look at the scales held by Michael. Individual bodies register terror or relief while the arrangement as a whole remains almost perfectly balanced. Find the portraits of Tommaso and Maria Portinari among Memling’s selected works. Try setting them face to face with a devotional image between them.",
    "keys": [
     "19_1",
@@ -1291,7 +1291,7 @@ const [A,W,T]=[
   },
   "12_0": {
    "id": "12_0",
-   "title": "Portrait of a Man in a Red Turban",
+   "title": "Portrait of a Man (Self Portrait?)",
    "year": 1433,
    "a": 12,
    "file": "Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg",
