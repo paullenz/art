@@ -57,4 +57,28 @@ dialog .viewHint:not([hidden]):has(button){display:block;padding:5px}
  .jrPlan .roomCards .roomCard{display:grid;grid-template-columns:32% minmax(0,1fr);gap:14px}
  .jrPlan .roomCard small{margin-top:0}
 }
-.browseWays .ways a:first-child{display:grid}
+/* On phones the timeline already has a prominent link in the hero. */
+@media(max-width:800px){
+ .welcome{display:block}
+ .welcome .browseWays{padding:18px var(--pad) 10px}
+ .welcome .browseWays h2{font:600 12px/1.4 system-ui;color:var(--red);letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+ .welcome .browseWays .ways{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(16px,5vw,34px)}
+ .welcome .browseWays .ways a{min-height:46px;padding:9px 20px 9px 0}
+ .welcome .ways span{font:clamp(18px,4.9vw,22px)/1.15 Georgia,serif;letter-spacing:-.022em}
+ .welcome .ways a:after{font:16px system-ui}
+ .welcome .ways small,.welcome .ways [href="#timeline"]{display:none}
+ .welcome .jrResume a{padding-inline:var(--pad)}
+ .welcome .hero p{max-width:19em}
+}
+@media(max-width:360px){
+ .welcome .ways span{font-size:17px}
+ .welcome .hero h1{font-size:40px}
+}
+@media(max-width:800px) and (max-height:680px){
+ .welcome .hero{padding-top:16px}
+ .welcome .hero h1{font-size:38px;margin:8px 0}
+ .welcome .hero p{font-size:16px;margin-block:7px}
+ .welcome .hero .row{margin-top:2px}
+ .welcome .browseWays{padding-top:12px}
+ .welcome .browseWays .ways a{min-height:44px}
+}

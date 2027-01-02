@@ -1,0 +1,10 @@
+.reading .passage.optionalSection{padding-block:6px}
+.reading .optionalReading{margin:4px 0;overflow-wrap:anywhere}
+.reading .optionalReading>summary{cursor:pointer;color:var(--red);font:16px/1.45 system-ui;padding:10px 0;scroll-margin-top:88px}
+.reading .optionalReading>summary:hover{text-decoration:underline;text-underline-offset:4px}
+.reading .optionalReading>summary h2{display:inline;margin:0;color:inherit;font:inherit;letter-spacing:normal}
+.reading .optionalReading>summary h2::before{content:"Optional study · "}
+.reading .optionalReading[open]{padding-bottom:12px}
+.reading .optionalReading[open]>summary{font-weight:600}
+.reading .optionalReading>p{font-size:clamp(17px,1.3vw,19px);margin:14px 0}
+.reading .optionalReading>.reading-link{margin-block:6px 16px}

@@ -50,11 +50,21 @@ function onward(id,article){
  const key=pathFor(id),[name,,,,,essay,,group]=paths[key]
  const choices=group.split(' ')
  const next=choices.length===1?'faces':choices[(choices.indexOf(id)+1)%choices.length]
- const painter=artist(W[article.pictures[2][0]])
+ const work=W[article.pictures[2][0]],painter=artist(work)
+ // Some guides finish with a print or fresco without a dedicated passage.
+ // Keep the link to that artist and offer a discussion of an earlier picture.
+ const first=article.pictures[0][0],second=article.pictures[1][0]
+ const earlier=['animals','snow','secrets'].includes(id)?[first,second]:[second,first]
+ const target=pictureSection(work)||pictureSection(W[earlier[0]])||pictureSection(W[earlier[1]])
+ const further=target&&target.page!==painter.id
+   ?['In the essay · '+entry(target.page).title,target.url,target.heading]
+   :[essay===painter.id?'Artist overview':'Read further',essay,entry(essay)?.title||routeNames[essay]]
+ const artistLink=target&&target.page===painter.id
+   ?['In the essay · '+painter.title,target.url,target.heading]
+   :['Meet the artist',painter.id,painter.title]
  return `<nav class="nextReads" aria-label="Keep exploring"><h2>Keep exploring</h2>${[
  ['Another guide','guide/'+next,ReaderNav.articles[next].name],
- ['Read further',essay,entry(essay)?.title||routeNames[essay]],
- ['Meet the artist',painter.id,painter.title],
+ further,artistLink,
  ['More on this subject','subject/'+key,name]
  ].map(([label,key,title])=>`<a href="#${key}"><small>${label}</small>${title} →</a>`).join('')}</nav>`
 }

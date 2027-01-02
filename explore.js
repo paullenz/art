@@ -34,7 +34,6 @@ const Explore=(()=>{
     const browse=document.createElement('section')
     browse.className='browseWays'
     browse.innerHTML='<h2>Explore the collection</h2>'
-    ways.insertAdjacentHTML('beforeend','<a href="#timeline"><span>Timeline</span><small>Explore art from 1250 to 1600</small></a>')
     browse.append(ways)
     editions.after(browse)
     welcome.append(editions.firstElementChild)
@@ -124,8 +123,11 @@ const Explore=(()=>{
       ["The Portinari family and Hugo van der Goes", "20_4", "guide/patrons", "a20", "compare/20_1/20_4"],
       ["Pietro Lorenzetti and the father next door", "5_9", "guide/birth", "a5", "compare/5_9/81_1"]]
   }
+  function destination(time,n,step){
+    return WalkSections.route(time,n,step,walks[time][n][+step+2])
+  }
   function trailLink(time,n,step,text){
-    const route=walks[time][n][step+2]
+    const route=destination(time,n,step)
     return `<a data-journey="${time}/${n}/${step}" href="#${route}">${text}</a>`
   }
   function wander(t){
@@ -150,10 +152,16 @@ const Explore=(()=>{
     if(journey?.hash===location.hash)history.replaceState({...history.state,trail:journey.key},'')
     journey=null
   }
-  function trail(){
+  function walkState(){
     if(!history.state?.trail)return
     const [t,n,s]=history.state.trail.split('/'),walk=walks[t]?.[n]
-    if(!walk||location.hash!=='#'+walk[+s+2])return
+    if(!walk||!walk[+s+2]||location.hash!=='#'+destination(t,n,s))return
+    return {t,n,s:+s,walk}
+  }
+  function trail(){
+    const state=walkState()
+    if(!state)return
+    const {t,n,s,walk}=state
     main.querySelectorAll(':scope > .walkBar,.pairBack,.pictureLesson>.guideLinks:first-child,.singleLook>.walkActions').forEach(node=>node.remove())
     const next=+s+1,k='wander/'+t+'/'+n
     Journeys.progress(k,+s)
@@ -1675,5 +1683,5 @@ const Explore=(()=>{
     if(['wander','details','editorial'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
     trail()
   }
-  return {walks,trailLink,render,after,begin,illustrate,related,enlargeEssay,crop}
+  return {walks,trailLink,walkState,render,after,begin,illustrate,related,enlargeEssay,crop}
 })()

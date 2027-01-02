@@ -81,3 +81,29 @@ body>header .primary{display:flex;align-items:center;gap:clamp(16px,2.1vw,36px);
  .bruegelPlates:has(figure+figure) .plate img{height:min(31vw,390px)}
 }
 @media(max-width:650px){.bruegelPlates{grid-template-columns:1fr;gap:26px}}
+
+/* Keep a route out of a long essay beside its section picker. */
+.readerTools:has(.readingContext){flex-wrap:wrap;row-gap:4px;padding-top:0}
+.readerTools .readingContext{display:flex;align-items:center;gap:14px;flex-basis:100%;min-width:0;border-bottom:1px solid var(--line)}
+.readerTools .readingContext span{display:block;font:18px/1.25 Georgia,serif;color:#463c30;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.readingContext a{display:flex;align-items:center;flex:none;min-height:44px}
+.readingContext:only-child,.readingContext span:only-child{padding-block:7px}
+.readerTools .walkContext{justify-content:space-between}
+.walkContext a:last-child{font-weight:600}
+@media(max-width:760px){
+ .readerTools .readingContext{font:14px/1.35 system-ui;gap:8px}
+ .walkProgress{column-gap:8px}
+ .walkProgress a{display:flex;align-items:center;min-height:44px}
+ .walkProgress{padding-block:3px}
+ .walkProgress span{margin:0}
+ .readerTools select{max-width:100%;width:0}
+ .readerTools:has(.readingContext) select{flex-basis:0}
+}
+@media(max-width:370px){
+ .readerTools .walkContext,.walkProgress{font-size:13px;gap:5px}
+}
+
+.picturePassage{margin:20px 0;border-left:3px solid var(--red);padding:5px 0 4px 15px;overflow-wrap:anywhere}
+.picturePassage small{display:block;color:#665b4c;font:14px/1.4 system-ui;letter-spacing:0;text-transform:none}
+.picturePassage a{display:inline-block;padding:6px 0;font:21px/1.24 Georgia,serif;color:var(--red)}
+.courseLinks summary{cursor:pointer;color:var(--red);font:16px/1.5 system-ui;padding:10px 0}

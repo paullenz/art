@@ -267,12 +267,15 @@ const Journeys=(()=>{
       <small>${time} min · ${stops.length} ${stops.length===1?'stop':'stops'}</small><h1>${name}</h1>
       ${finish?`<p>${a.length===1?'One last look':s.visited.length===a.length?'You’ve visited every stop.':'You reached the last stop.'} · ${reflection(a)}</p>`:s.at&&!s.done?recentItem(k):'<p>You can come back to this overview at any time.</p>'}
       <div class="roomCards">${stops.map((p,i)=>{
-        const [first,title,type]=stop(p)
+        const passage=WalkSections.get(time,n,i,p)
+        const [first,title,type]=passage
+          ?[passage.image,passage.title,'Essay · '+entry(passage.page).title]
+          :stop(p)
         const [kind,key]=p.split('/')
         const candidates=kind==='compare'?p.split('/').slice(1):kind==='guide'?ReaderNav.articles[key].pictures.map(pic=>pic[0]):entry(p)?.keys||[first]
         const reserved=new Set(stops.slice(i+1).flatMap(s=>s.startsWith('compare/')?s.split('/').slice(1):[]))
         const available=[first,...candidates].filter(x=>!used.has(x)&&W[x]&&!W[x].external)
-        const id=available.find(x=>!reserved.has(x))||available[0]||first
+        const id=passage?first:available.find(x=>!reserved.has(x))||available[0]||first
         used.add(id)
         return Explore.trailLink(time,n,i,`<div class="roomCard">${img(id,'')}<div><small>${i+1} · ${type}${s.visited?.includes(i)?' · Visited':''}</small><h3>${title} →</h3></div></div>`)
       }).join('')}</div>
@@ -338,6 +341,20 @@ const Journeys=(()=>{
     return index.filter(x=>x.title===phrase||words.every(w=>x.tags.has(w))).sort((a,b)=>score(b)-score(a)).map(x=>x.row)
     function score(x){return x.title===phrase?100:x.row[2]==='Visual trail'?35:x.row[2]==='Explore'?25:words.every(w=>tokens(x.title).includes(w))?20:0}
   }
+  // Move the actual links so focus follows their visible order after rotation.
+  const smallScreen=matchMedia('(max-width:800px)')
+  function arrangeHome(){
+    const intro=main.querySelector('.welcome'),browse=main.querySelector('.browseWays')
+    if(!intro||!browse)return
+    const resume=main.querySelector('.resumeReading'),walk=main.querySelector('.jrResume')
+    const active=[resume,walk].filter(Boolean)
+    if(smallScreen.matches)intro.querySelector('.hero').after(browse,...active)
+    else{
+      intro.after(...active)
+      main.querySelector('.jrFeatures').after(browse)
+    }
+  }
+  smallScreen.addEventListener('change',arrangeHome)
   function home(){
     const hero=$('.welcome .hero'),browse=$('.browseWays'),editions=$('.editions')
     const day=Math.floor(ReadingRoom.today()/86400000)
@@ -361,9 +378,7 @@ const Journeys=(()=>{
     const active=recent()
     editions.before(browse)
     browse.insertAdjacentHTML('beforebegin',active+html)
-    const ways=browse.querySelector('.ways')
-    ways.insertAdjacentHTML('afterbegin','<a href="#wander"><span>Take a wander</span><small>Choose a walk from 2 to 45 minutes</small></a>')
-    ways.insertAdjacentHTML('beforeend','<a href="#compare"><span>Compare pictures</span><small>Look at two works side by side</small></a>')
+    arrangeHome()
     editions.classList.add('jrWeekly')
     if($('.newWork'))$('.newWork').after($('.ownShelf'))
   }

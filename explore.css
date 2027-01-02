@@ -29,7 +29,6 @@
 .browseWays{padding-block:28px;border-bottom:1px solid var(--line)}
 .browseWays .ways{padding:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
 .browseWays .ways a{border-top:1px solid var(--line)}
-.browseWays .ways a:first-child{display:none}
 @media(max-width:850px){
  .welcome{display:block}
  .welcome>article{padding:20px var(--pad)}

@@ -57,10 +57,10 @@ const ReadingRoom=(()=>{
   function essayResume(){
     const last=state.essay, o=entry(last?.page)
     if(!o||!essays[o.id])return ''
-    const headings=periodEssay(o.id).lines.filter(x=>x.startsWith('#'))
-    const part=headings.findIndex(x=>x.slice(1)===last.title)+1||Math.min(last.part,headings.length)
+    const headings=periodEssay(o.id).lines.filter(x=>x.startsWith('#')).map(x=>OptionalReading.title(x.slice(1)))
+    const part=headings.indexOf(OptionalReading.title(last.title))+1||Math.min(last.part,headings.length)
     if(!headings[part-1])return ''
-    return `<a class="resumeReading" href="#${o.id}/section/${part}"><strong>Continue reading</strong><span>${o.title} · ${part}. ${htmlText(headings[part-1].slice(1))}</span><b>→</b></a>`
+    return `<a class="resumeReading" href="#${o.id}/section/${part}"><strong>Continue reading</strong><span>${o.title} · ${part}. ${htmlText(headings[part-1])}</span><b>→</b></a>`
   }
   function favourite(id){
     return `<button type="button" class="savePicture" data-save="${id}" aria-pressed="${!!store[id]?.Favourite}">${store[id]?.Favourite?'♥ Saved':'♡ Favourite'}</button>`

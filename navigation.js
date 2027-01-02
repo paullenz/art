@@ -91,12 +91,15 @@ const ReaderNav=(()=>{
   }
   let returnTo
   const choices=[
-    ['discover','Discover a picture','One work and its story in two minutes'],
-    ['study','Three pictures, one idea','Short illustrated guides'],
-    ['ideas','Explore a subject','From the Renaissance to everyday life'],
-    ['course','Take the course','Start or resume the weekly course'],
-    ['gallery','Browse the collection','Find an artist or artwork'],
-    ['visits','Visit a gallery','Plan a visit to Oxford or London']
+    ['gallery','Pictures','Browse the collection'],
+    ['artists','Artists','Find an artist and their work'],
+    ['ideas','Subjects','From the Renaissance to everyday life'],
+    ['study','Picture guides','Three pictures, one idea'],
+    ['discover','Discover','One work and its story in two minutes'],
+    ['wander','Walks','Choose a walk from 2 to 45 minutes'],
+    ['compare','Compare','Look at two works side by side'],
+    ['visits','Gallery visits','Plan a visit to Oxford or London'],
+    ['timeline','Timeline','Explore art from 1250 to 1600']
   ]
   function setupMenu(){
     const menu=document.getElementById('siteMenu')
@@ -123,6 +126,7 @@ const ReaderNav=(()=>{
         yours.querySelector('summary').after(a)
       }
       for(const group of nav.children)group.open=innerWidth>=740
+      nav.scrollTop=0
     })
     document.addEventListener('click',event=>{
       if(menu.open&&(!menu.contains(event.target)||event.target.closest('a')))menu.open=false
@@ -143,7 +147,7 @@ const ReaderNav=(()=>{
     intro.className='welcome'
     hero.before(intro)
     intro.append(hero)
-    intro.insertAdjacentHTML('beforeend',`<div class="ways">${choices.map(([key,label,hint])=>
+    intro.insertAdjacentHTML('beforeend',`<div class="ways" role="navigation" aria-label="Explore the collection">${choices.map(([key,label,hint])=>
       `<a href="#${key}"><span>${label}</span><small>${hint}</small></a>`).join('')}</div>`)
   }
   const suggestions=[

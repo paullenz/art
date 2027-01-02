@@ -90,6 +90,39 @@ const Wayfinding=(()=>{
     }
     if(bar.children.length)(detail||main.querySelector('section')||main).prepend(bar)
   }
+  function readingContext(page,bar){
+    if(location.hash.split('/')[1]!=='section')return
+    const trail=Explore.walkState()
+    const row=document.createElement('div')
+    row.className='readingContext'
+    const origin=history.state?.origin
+    if(trail){
+      const {t,n,s,walk}=trail
+      row.classList.add('walkContext')
+      row.innerHTML=Explore.trailLink(t,n,s-1,'← Guide')+
+        link('wander/'+t+'/'+n,'Walk · '+(s+1)+' of '+(walk.length-2))+
+        Explore.trailLink(t,n,s+1,'Compare →')
+      row.children[1].setAttribute('aria-label',walk[0]+' · Walk overview')
+    }else{
+      if(origin&&origin.hash!==location.hash){
+        const a=document.createElement('a')
+        a.href=origin.hash
+        a.textContent='← '+(W[origin.hash.slice(1)]?'Picture':origin.hash.startsWith('#guide/')?'Guide':'Back')
+        a.setAttribute('aria-label','Back to '+origin.name)
+        a.onclick=e=>{
+          if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return
+          e.preventDefault()
+          pending=null
+          history.back()
+        }
+        row.append(a)
+      }
+      const title=document.createElement('span')
+      title.textContent=entry(page).title
+      row.append(title)
+    }
+    bar.prepend(row)
+  }
   function reader(page){
     const reading=main.querySelector('.reading')
     const sections=[...main.querySelectorAll('.reading .passage h2[id^="part-"]')]
@@ -98,8 +131,9 @@ const Wayfinding=(()=>{
     reading.querySelectorAll('.guided[data-guide]').forEach(initLooking)
     if(page==='a42')BruegelPlates.illustrate(sections)
     Explore.illustrate(page,sections)
+    OptionalReading.prepare(page,reading)
     const id=entry(page).im||page
-    const mins=Math.max(1,Math.round([...reading.querySelectorAll('.passage p')].reduce((n,p)=>n+p.textContent.trim().split(/\s+/).length,0)/220))
+    const mins=Math.max(1,Math.round([...reading.querySelectorAll('.passage p:not(.optionalReading p)')].reduce((n,p)=>n+p.textContent.trim().split(/\s+/).length,0)/220))
     const bar=document.createElement('div')
     bar.className='readerTools'
     bar.innerHTML='<select aria-label="Jump to essay section"></select><span></span><button type="button">↑ Top</button>'
@@ -120,12 +154,14 @@ const Wayfinding=(()=>{
       }
       bar.insertBefore(button,top)
     }
+    readingContext(page,bar)
     reading.prepend(bar)
     const start=main.querySelector('.essayActions button')
     if(start)start.textContent='Read essay · ~'+mins+' min ↓'
     let current=-1,remembered=-1
     function update(){
-      const i=Math.max(0,sections.findLastIndex(h=>h.getBoundingClientRect().top<=95))
+      const threshold=bar.offsetHeight+32
+      const i=Math.max(0,sections.findLastIndex(h=>h.getBoundingClientRect().top<=threshold))
       if(remembered!==i&&sections[i].getBoundingClientRect().top<innerHeight*.6&&reading.getBoundingClientRect().bottom>100){
         remembered=i
         ReadingRoom.bookmark(page,sections[i],i)
