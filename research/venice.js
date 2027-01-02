@@ -83,7 +83,7 @@ A.push(...[
    ]
   ],
   "p": "A boy sent down from the mountains to learn a trade in Venice lived long enough to paint an emperor, his son and the pope who crowned the emperor.",
-  "q": "The blue of Ariadne’s skirt is almost as intense as the sky. A great sweep of red cloth marks the path of the god who has just caught sight of her.",
+  "q": "The blue of Ariadne’s skirt is almost as intense as the sky. A great sweep of rose-coloured cloth marks the path of the god who has just caught sight of her.",
   "r": "Bacchus has left the chariot. The awkward question, given how close he already is to Ariadne, is where he is going to land."
  },
  {
@@ -171,8 +171,8 @@ A.push(...[
    ]
   ],
   "p": "Andrea Odoni has quite a collection of sculpture. Given the choice of what to do with his hands while having his portrait painted, he has elected to hold two more things.",
-  "q": "One hand almost disappears against the fur. Give your eye a moment to adjust and a small cross comes into view.",
-  "r": "The other arm reaches out towards us. Is Odoni asking for your opinion, inviting your admiration or proposing an exchange?"
+  "q": "Follow the chain down to the hand on his chest. Against the fur, a small cross is just coming into view.",
+  "r": "Odoni holds out a little sculpture in his other hand. Is he asking for your opinion, inviting your admiration or proposing an exchange?"
  },
  {
   "id": "a33",
@@ -260,7 +260,7 @@ A.push(...[
    ]
   ],
   "p": "On a July day in 1573 a painter had to explain why, at the Last Supper, one of the servants appeared to be suffering from a nosebleed.",
-  "q": "Through the middle arch alone the meal looks quite orderly. Much of the trouble starts on the two staircases.",
+  "q": "Look through the middle arch of the painting now called the Feast in the House of Levi. The meal looks quite orderly. Much of the trouble starts on the two staircases.",
   "r": "At The Wedding at Cana you can spend quite some time looking for the two people who are getting married. Who would you take for the hosts?"
  }
 ]);

@@ -188,7 +188,7 @@ A.push(...[
     "Dies in Rome"
    ]
   ],
-  "p": "How large is the Tempietto? Look first at the dome and its ring of columns, then at the height of a step. The building lends the grandeur of a much larger monument to the spot where tradition placed a single death.",
+  "p": "How large is the Tempietto? Look first at the dome and its ring of columns, then at the height of a step. The building lends the grandeur of a much larger monument to the spot where, according to tradition, St Peter was crucified.",
   "q": "Follow a column upwards. The little balustrade lets you imagine somebody leaning out to look down. How would the proportions change if the whole building stood clear of its courtyard?",
   "r": "The façade of San Satiro belongs to a much later Milan. Behind it, a street deprived Bramante of room for a deep choir. How much of the impression of depth could a painter produce with less than a metre to spare?"
  },
@@ -253,7 +253,7 @@ A.push(...[
    ]
   ],
   "p": "The stone had defeated other sculptors. Michelangelo had to find a body in a tall, narrow block from which some of the marble had already been cut away.",
-  "q": "Stand where you can see the hands but imagine the face hidden. What makes one hand look busier than the other? The great event of the story still lies ahead.",
+  "q": "Look at David’s hands in the museum picture and imagine his face hidden. What makes one hand look busier than the other? The great event of the story still lies ahead.",
   "r": "Follow the folds across Mary’s knees in the Pietà. Estimate how wide her lap would have to be to carry an adult man. Then look for the devices which keep that width from troubling us."
  },
  {

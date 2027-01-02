@@ -21,7 +21,7 @@
  registerArtist(142,'Claus de Werve','active by 1396–1439','Dijon and Burgundy','Northern Europe','Claus_de_Werve',
  [['1396','Working with his uncle Claus Sluter in Dijon by December.'],['1406','Succeeds Sluter as ducal sculptor under John the Fearless.'],['1410','The tomb of Philip the Bold is installed at Champmol.'],['1439','Dies in Dijon.']],
  mourners,[tomb,poligny,...cm],
- ['By the time Claus de Werve took charge of Philip the Bold’s tomb, about a quarter of a century had passed since the duke ordered it. His task included giving a dead man open eyes.','Walk with the little figures below the tomb before deciding which of them could see the duke.','Three alabasters in Cleveland allow us to put a procession back together, if only for a few yards.'],
+ ['By the time Claus de Werve took charge of Philip the Bold’s tomb, about a quarter of a century had passed since the duke ordered it. His task included giving a dead man open eyes.','Walk with the little figures below the tomb before deciding which of them could see the duke.','Three alabaster mourners in Cleveland let us put a little of the procession back together.'],
  `#An inheritance with a deadline
 By the time Claus de Werve appears at work with his uncle in Dijon in December 1396, a good fifteen years had elapsed since Philip the Bold commissioned his tomb. Another fourteen years would go by before the monument was in place. A young man could have learnt his trade, begun earning wages and succeeded his master in the interval. In this case we can follow much of that progression in the career of a single member of the family.
 ^cat142_1
