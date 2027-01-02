@@ -126,7 +126,7 @@
     "The folds of Mary’s clothes make a long slope across the relief. The infant appears twice, high up in the manger and down below at his bath."
   ],
   "79_2": [
-    "A column, an arch and a projecting ledge intervene before you reach the first fold of a garment in the carved panels. Imagine a speaker up there. Which would catch your eye first, a moving hand or an outline cut in stone?"
+    "The panel facing us shows the Presentation in the Temple. Imagine a speaker up there, one hand moving above all those hands cut in stone."
   ],
   "83_1": [
     "Paul, Jean and Herman came from Nijmegen. If two patches of blue on this page match exactly, how much does that tell us about who painted them? The brothers could have shared a supply of colour. Their patron might simply have liked it."
@@ -155,6 +155,31 @@
   "30_16": [
     "At the end of his life Titian wanted something from the friars of the Frari. What could a painter offer in exchange for a grave?",
     "In the little picture at the bottom right, two men kneel before the Virgin and the dead Christ. They are usually identified as Titian and his son Orazio."
+  ],
+  "34_7": [
+    "The Benedictines of San Giorgio Maggiore ate in the company of a painted wedding party nearly ten metres across."
+  ],
+  "44_1": [
+    "Try looking almost along the surface from the right. By the time the pale streak on the floor makes sense, what has happened to the two men?"
+  ],
+  "61_1": [
+    "The humility in the title refers to how low Mary sits. How humble did the prince wish to look? Compare the size of his head with the care Jacopo lavished on his sleeve."
+  ],
+  "65_1": [
+    "The Latin lines give Luther’s writings the advantage over his mortal face. Look at the trouble Cranach has taken over the hollow of that cheek."
+  ],
+  "66_5": [
+    "Even the crossbeam seems to bend a little under Christ’s weight. The Virgin’s white dress carries the eye down as she collapses. Mary Magdalene’s hands bring it back up."
+  ],
+  "138_1": [
+    "We can pick out individual stones in Altdorfer’s etching. Nothing in the pavement tells us that in 1519 the city gave its Jewish community two hours to empty the synagogue and five days to leave Regensburg."
+  ],
+  "141_1": [
+    "Trace the outline from the boy’s forehead over his nose to his upper lip. How much of the likeness is there in that one line?"
+  ],
+  "22_10": [
+    "How far does Mary’s hand reach out over Christ’s head? The tips of her fingers catch a little light. The gradual shading underneath, Leonardo’s sfumato, tells us which way the palm faces.",
+    "We can see the interval of air between the hand and the child’s head without being able to measure it."
   ]
 }
  for(const [id,reading] of Object.entries(readings)){

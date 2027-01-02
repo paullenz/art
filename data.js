@@ -1709,7 +1709,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/period-culture-style/medieval/gothic/late-gothic/",
    "p": "A city devoted to the Virgin kept finding new ways to picture its protector.",
    "q": "In Siena you could meet the heavenly court twice, in Duccio’s altarpiece in the cathedral and under Simone’s canopy in the council palace. Gilding and costly cloth belonged to the ceremonies of the city too. In the hands of Pietro and Ambrogio Lorenzetti even the buildings begin to tell us where we stand in relation to the figures.",
-   "r": "Compare the throne here with Simone’s canopy. Which arrangement makes it easier to imagine the court getting up and moving?"
+   "r": "Duccio painted the Rucellai Madonna shown here for Florence. Look at the throne. How easy is it to imagine the whole court getting up and moving?"
   },
   {
    "id": "t4",
@@ -1797,7 +1797,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/masaccio-holy-trinity/",
    "p": "A convincing hole in a wall begins with a decision about the height of somebody’s eyes.",
    "q": "Brunelleschi’s lost demonstrations are known through later accounts. Alberti described a construction in writing in the 1430s. In a central perspective, parallel edges running directly away from the viewer appear to meet at one point. The horizontal line through it gives the eye level.",
-   "r": "Extend the edges of the coffers in Masaccio’s ceiling with a ruler. Where do they meet relative to the donors? What happens if you crouch?"
+   "r": "Extend two long edges of the rows of squares in Masaccio’s ceiling with a ruler. Where do they meet in relation to the kneeling donors? What happens if you crouch?"
   },
   {
    "id": "t12",
@@ -1840,7 +1840,7 @@ const [A,W,T]=[
    "im": "10_3",
    "link": "https://smarthistory.org/masaccio-holy-trinity/",
    "p": "The same man appears three times in the same landscape. Where should you start?",
-   "q": "In continuous narrative, a repeated costume or face carries us between episodes. In the Tribute Money the demand comes in the middle, the miraculous recovery of a coin at the left and the payment at the right. The arrangement was already centuries old when Masaccio used it.",
+   "q": "In continuous narrative, a repeated costume or face carries us between episodes. In the Tribute Money the demand comes in the middle, the miraculous recovery of a coin at the left and the payment at the right. Painters had been showing several moments in one picture for centuries.",
    "r": "Hide the gestures in the central group. Can you still work out where to look next?"
   },
   {
@@ -1852,7 +1852,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/technique/engraving/",
    "p": "One carved block could supply many homes with the same saint. It could also supply a distant workshop with a new pose.",
    "q": "In a woodcut, raised surfaces take ink. In an engraving, incised grooves hold it after the surface is wiped. Damp paper under pressure picks up the lines in reverse. A buyer could take home an image made hundreds of miles away.",
-   "r": "How many shades of grey can you find among the parallel strokes in this later engraving associated with Mantegna?"
+   "r": "How many shades of grey can you find among the parallel strokes in this engraving associated with Mantegna?"
   },
   {
    "id": "t17",
@@ -1863,7 +1863,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/andrea-mantegna-dead-christ/",
    "p": "A body pointing towards you takes up surprisingly little space from top to bottom.",
    "q": "The apparent shortening of a form depends on its angle to the viewer. Artists can depart from strict projection to keep an important feature visible. Mantegna puts us at the foot of a slab and still manages to show us a face.",
-   "r": "Hold a pencil sideways at arm’s length and slowly turn one end towards you. How short does it look by the time you can see the end face on?"
+   "r": "Hold a pencil sideways at arm’s length. Slowly turn one end towards you. How short does the pencil look by the time you’re looking straight down its length?"
   },
   {
    "id": "t18",
@@ -1918,7 +1918,7 @@ const [A,W,T]=[
    "link": "https://smarthistory.org/bosch-the-garden-of-earthly-delights",
    "p": "What would you expect to find inside a palace picture that opens like an altarpiece?",
    "q": "Open the wings of The Garden of Earthly Delights and paradise and punishment come into view together. A courtier looking at the naked bodies in between might have found a warning, a riddle or a source of pleasure.",
-   "r": "Pick one ordinary object in the right wing. Return to the centre and find something that might have become its instrument of punishment."
+   "r": "Pick an ordinary object being used to punish someone in the right wing. Can you find anything in the centre that might explain why?"
   }
  ]
 ]
