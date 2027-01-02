@@ -2,7 +2,7 @@
 #The flower with the missing seam
 !188_1
 Pick a yellow flower well away from the middle of the window. Follow the outside of one of its petals. There is a fine dark line, a little uneven in places, and then a patch of light so pale that one can almost forget there is any glass there at all.
-Now try to get from the red in the middle of the window to the blue immediately around it. This time there is a quite substantial black obstacle to cross. There is a reason for the difference. A glazier making the flower could change colour in the middle of a piece of glass. At the centre of the panel it made sense to put together several pieces of different colours. The strips of lead which hold them in place have become part of the drawing.
+Now try to get from the blue at the very centre of the panel to one of the four patches of red around it. This time there is a quite substantial black obstacle to cross. There is a reason for the difference. A glazier making the flower could change colour in the middle of a piece of glass. At the centre of the panel it made sense to put together several pieces of different colours. The strips of lead which hold them in place have become part of the drawing.
 For a little while cover the red and blue with the end of a finger. There are enough flowers left to give some idea of how much extra cutting and joining would have been involved in giving every yellow petal a lead outline of its own.
 ^188_1
 #An accident at the east end
@@ -67,7 +67,7 @@ In 2008 the window came out. The Minster counts 311 panels, of which 157 tell th
 ^189_1
 At the conservation bench a painter’s line could be examined from a few inches away. A conservator had to decide what had happened to it since it left the first bench. Some of the hazards of a second exposure to the world were dealt with by installing protective glazing which filters ultraviolet light. The window returned to view in 2018 with another layer between the medieval glass and the weather.
 ^189_1
-A photograph of the upper lights now gives us a view which would have been a privilege of the scaffold. The people who authorised the work could insist on the master’s personal intervention in a passage of painting. They might subsequently have had to take somebody else’s word for it that he had obliged.
+A photograph of the upper lights now gives us a view which would have been a privilege of the scaffold. The Dean and Chapter in 1405 could insist on the master’s personal intervention in a passage of painting. They might subsequently have had to take somebody else’s word for it that he had obliged.
 @190
 #When will the repairs be finished?
 On 18 February 1914 a member of the House of Commons asked when the repairs to the roof of Westminster Hall would be complete. Wedgwood Benn, answering for the Office of Works, had just supplied the House with a gratifying amount of detail. Eight trusses and six bays had been surveyed. In the next financial year the Office proposed to tackle two trusses and three bays. Drawings might be made available in the library.
@@ -98,7 +98,7 @@ Two angels to a truss gives us the company of twenty-six described by Parliament
 ^190_2
 The six stone kings now visible in niches were once rather easier to distinguish from the masonry. Conservators have found evidence for red and green robes and gilded crowns. Seen together with the timber angels and the repeated hart, they suggest a visitor having to negotiate a considerable audience before getting anywhere near the living king.
 ~190_1/190_2
-The two photographs give a very different impression of the height of the room. Use the great steps in the darker view to keep your bearings. The darker view, taken during work in 2018, gives the artificial lights an extraordinary prominence. In the brighter view we can follow the grain of the design almost to the ridge. Any argument about how easily a petitioner in Richard’s day could read a shield would need to reckon with a third set of lighting conditions.
+The two photographs give a very different impression of the height of the room. Use the great steps to keep your bearings. The darker view, taken during work in 2018, gives the artificial lights an extraordinary prominence. In the brighter view we can follow the grain of the design almost to the ridge. Any argument about how easily a petitioner in Richard’s day could read a shield would need to reckon with a third set of lighting conditions.
 #A price on coming home
 Among the expedients used to raise money for the work, Parliament records a particularly effective one. People who had gone abroad or been banished and wanted to come home had to buy permission to do so. A payment motivated by a passionate desire to see England again could end up contributing to the cost of a roof at Westminster.
 ^190_1
@@ -122,7 +122,7 @@ Jean came from the prince-bishopric of Liège and established his workshop in Pa
 ^stone
 For the maker of a tomb, having the future occupant available for consultation could bring a considerable advantage. It also brought a second sort of customer into the workshop. The person who ordered the monument might be dead before the last of the bills came in. Somebody else would have the pleasure of deciding whether the result was satisfactory.
 #Two sums of money
-In late 1364 or early 1365 a lady in the service of Philippa of Hainault, queen of England, received £133 13s 4d. Her name was Marie de St-Pol and she was sent to Paris on business concerning the tomb. A second payment, in 1366, went from the queen’s chancery to Jean de Liège. It amounted to £133 6s 8d. The difference between the two sums is six shillings and eightpence.
+In late 1364 or early 1365 a lady in the service of Philippa of Hainault, queen of England, received £133 13s 4d. Her name was Marie de St-Pol and she was sent to Paris on business concerning Philippa’s tomb. A second payment, in 1366, went from the queen’s chancery to Jean de Liège. It amounted to £133 6s 8d. The difference between the two sums is six shillings and eightpence.
 It would be easy to see the first payment turning into the second, less a little money for expenses. The documents give us two recipients and two occasions. They leave the journey of the money between them to our imagination. Sanne Frequin considers the possibility that Marie made contact with Jean on the Continent. The direct payment to the sculptor gives much firmer ground for believing that Philippa took an active interest in her own tomb.
 ^queen
 Philippa died in 1369. Seven years later Edward III was paying John Orchard, a worker in metal, for a grille and six angels for the tomb. The queen’s choice of sculptor had consequences for people who practised quite different trades and for a husband who outlived her. The addition of angels to a royal monument sounds like a matter of course until somebody asks where the six of them stood. Their original positions are uncertain.
@@ -143,7 +143,7 @@ In that position the braids settle along the sides of the face without obeying q
 !191_2
 The small Mary Magdalene holding a covered vessel belonged to a company of women at the tomb of Christ. There is a deep channel between the hanging folds below the jar. Higher up the edge of the cloth passes over the head and comes down beside the cheek. Compare that meeting of cloth and skin with the meeting of plait and cheek in Marie.
 ~191_1/191_2
-The Met catalogues the figure with an attribution to Jean and locates its making in the Meuse valley. The accompanying text draws attention to the softness of the folds and reservations about the finish. Its date range begins before Jean’s documented career. In other words, quite a lot of the interesting information in the entry comes after the artist’s name.
+The Met catalogues the Magdalene with an attribution to Jean and locates its making in the Meuse valley. The accompanying text draws attention to the softness of the folds and reservations about the finish. Its date range begins before Jean’s documented career. In other words, quite a lot of the interesting information in the entry comes after the artist’s name.
 ^191_2
 There is a danger of making life too easy for a famous sculptor. Give him the most refined passages in a group of related carvings, distribute the rest among his assistants and we shall eventually discover that he never had a bad day. A small standing figure and a royal effigy had different destinations, different neighbours and quite possibly very different allowances of time. The question of a second hand is worth keeping open.
 Jean died in 1381. In his last years he had helped equip the French royal dead with the appearance of a living court. The accident of survival has done something stranger still. A girl who should have been one of two people lying side by side now meets a visitor to New York face to face.
@@ -175,7 +175,7 @@ The sloping line has done the job of an entire second piece of stone. Had the ma
 ~192_2/192_3
 Look also at the panel of Christ carrying the cross in Cleveland. Some of the faces there have been deliberately darkened. The museum suggests a possible connection with the way performers distinguished villains on the medieval stage. Decisions about the character of a figure could still be taken after the carver had put his tools away.
 ^colour
-These two panels would occupy roughly comparable amounts of wall. There is still colour on the men who come to take Christ. The burial appears much more nearly the colour of the stone. It is tempting to read the difference as a change in the mood of a single narrative. The museum records give us no warrant for hanging these two particular panels next to one another in a medieval church. Their histories since leaving the workshop have a considerable say in the effect.
+The Taking of Christ and the Entombment would occupy roughly comparable amounts of wall. There is still colour on the men who come to take Christ. The burial appears much more nearly the colour of the stone. That change of colour could almost be a change of mood as the story moves from the arrest to the burial. The museum records give us no warrant for hanging these two particular panels next to one another in a medieval church. Their histories since leaving the workshop have a considerable say in the effect.
 #A field of flowers
 !192_1
 In the lower corners of the little plaque of John the Baptist, gold dots have collected in groups at the ends of stems. The flowers stand out against dark green. Higher up there are more gold dots, this time so close to the edge of the dish that a few might almost have fallen off it. The head on the dish is a particularly gruesome subject for a picture of Paradise.
