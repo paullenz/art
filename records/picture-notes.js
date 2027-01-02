@@ -161,7 +161,7 @@ const pictureNotes = {
   ],
   "138_1": [
     "Above the inscription the paper comes to an abrupt end. Immediately below it, a patch of light spreads out across the vault, broken by a single dark curve.",
-    "Well above the men in the passage a succession of sharp points runs down the length of the vault. On the left a row of much narrower arches stands at right angles to them. In the darkest patches the strokes begin to run together. The Met finds signs of haste in the uneven bite of the acid on the plate and suspects that Altdorfer drew the vaults freehand. Follow one curve to the top, then try coming down the other side at the same rate."
+    "Well above the men in the passage a succession of sharp points runs down the length of the vault. On the left a row of much narrower arches stands at right angles to them. In the darkest patches the strokes begin to run together. The Met finds signs of haste in the uneven bite of the acid on the plate and suspects that Altdorfer drew the vaults freehand. The slight differences in the slopes on either side of a point are easiest to see near the top."
   ],
   "138_2": [
     "A handful of birds have crossed the open sky above Saint George. Three are no more than dark flecks of ink. A second group flies low enough on the left to be mistaken for a few marks blown off the tree.",
@@ -202,7 +202,7 @@ const pictureNotes = {
   ],
   "179_2": [
     "At the back of the room a woman is coming through a doorway with a dish. Just in front of her another woman holds a basket at her waist. In the gap between the two a third load is being carried overhead.",
-    "High up on the wall a figure leans right out over a sill. An excellent position from which to see what is needed downstairs and a singularly poor one from which to help."
+    "High up on the wall a figure leans right out over a sill. From there the figure can see the activity below but is well out of reach."
   ],
   "180_1": [
     "A piece of paper has established itself among the rocks at the bottom right. Three rows of letters follow the tilt of its upper edge. Turn the sheet just far enough to level the writing and see what happens to the ground.",
@@ -251,7 +251,7 @@ const pictureNotes = {
   ],
   "185_2": [
     "A tree appears to be growing out of the top of a tower. The sprig of green that breaks the straight line of the roof is just about level with the lawyer’s forehead.",
-    "Down at shoulder height a much larger tree stands squarely in front of a building. For a sense of how far we are from the tower, try moving the nearer tree up there in imagination."
+    "Down at shoulder height a much larger tree stands squarely in front of a building. The difference in scale between the two trees gives a measure of the distance to the tower."
   ],
   "186_1": [
     "Apollo has got both feet on the ground. In the narrow strip of earth beneath him the strokes run almost level, breaking off at the toes. It is unusually easy here to see where the weight falls.",
@@ -342,7 +342,7 @@ const pictureNotes = {
   ],
   "195_2": [
     "Count the beds along the front. Three times a figure lies back against a pillow. The curtains pull away from the middle of each little room as if someone had hung them specially for the benefit of a spectator.",
-    "The room at the left is the narrowest and looks the most spacious. How many people would have to leave the second bedroom before it looked as quiet as the first?"
+    "The room at the left is the narrowest and looks the most spacious. The crowd in the second bedroom makes it feel smaller by comparison."
   ],
   "195_3": [
     "On the front a lion has sat down with its back to a seated woman. There is a narrow upright between the two. The lion’s mane has been dressed in row upon row of remarkably neat waves.",
@@ -370,7 +370,7 @@ const pictureNotes = {
     "Down at the bottom the long pink petals have begun to curl in all directions. It seems a pity to close the book. One more turn of the page and they would all be pressed flat."
   ],
   "198_2": [
-    "A leaf at the left of the rose has lost a bite out of one side. The veins come particularly close to the surface there. Further down the stem a small red thorn remains in excellent working order.",
+    "A leaf at the left of the rose has lost a bite out of one side. The veins come particularly close to the surface there. Further down the stem a small red thorn still looks sharp.",
     "At the other end a long green point curls up from behind the petals. The last stroke of writing above comes so close to touching it that one can run straight from a word into a flower."
   ],
   "199_1": [
@@ -423,9 +423,9 @@ const pictureNotes = {
     "In the middle of the flower the petals have kept their curves. Those pointed tips and swelling sides had to be made by people working their way across the cloth one row at a time. Only at close quarters do the little steps begin to show."
   ],
   "203_3": [
-    "A curtain offers its designer a difficulty which a wall seldom presents. Somebody is quite likely to pull it into folds and leave it that way.",
-    "We have a curious idea of how the well-to-do in medieval Spain furnished their houses. Written accounts are full of silk curtains. When the Met came to describe this one it could count just four surviving examples. Here, for once, we can see what a weaver thought worth putting three metres from the floor.",
-    "Imagine bringing the two long edges of this one towards each other. The little squares down either side could vanish in a single pleat. The narrow bands running all the way across the top and bottom stand a much better chance of being recognised from the other side of the room."
+    "A curtain spends much of its life in folds. How much of the pattern can we still see when the cloth is drawn back?",
+    "Silk curtains appear often in written accounts of wealthy households in medieval Spain. When the Met came to describe this one it could count just four surviving examples. Here, for once, we can see what a weaver thought worth putting three metres from the floor.",
+    "The little squares down either side could vanish in a single pleat. The narrow bands running all the way across the top and bottom stand a much better chance of being recognised from the other side of the room."
   ],
   "204_1": [
     "A little gold line goes right down the middle of the shield. On one side a chain of round links has been stretched out to make a star. On the other a set of sharp diagonals interrupts a perfectly respectable run of stripes.",
@@ -731,7 +731,7 @@ const pictureNotes = {
   "227_1": [
     "The darkest corner of the picture has a small drama of its own. At the very bottom a devil lies flat on his back with one knee up and the other leg stretched out along the jaw. Both chains lead straight to him.",
     "Only a sliver of ground separates his face from the advancing foot of Christ. A little higher there’s a glimpse of another bare leg. Adam has made it as far as the devil’s nose.",
-    "There were even supposed to be eyewitnesses who got out of here alive to give an account of the proceedings. The museum in Zaragoza relates the picture to an apocryphal story told by two sons of Simeon. Both had risen from their graves. It would be an enterprising reader who tried to pick out the two reporters in that crush."
+    "The museum in Zaragoza relates the picture to an apocryphal story in which two sons of Simeon give an eyewitness account. Both had risen from their graves."
   ],
   "227_2": [
     "There are several ways of dressing in brown here. Thin pale lines run up the old man’s sleeve and down the folds over his knee. On the next figure each line winds back and forth in a series of tight curls.",
@@ -784,7 +784,7 @@ const pictureNotes = {
   "230_2": [
     "Light falls steeply on the seven figures high up on the wall. Each casts a dark shadow below its little shelf. The shadows are so regular that it takes a moment to see how differently the men are standing.",
     "Lower down a broad step runs under the seated emperor and the two figures closest to him. The men at either end stand on the level below.",
-    "In Pisa in 2004 the emperor’s court went on show a second time, on a screen. The research team had made three-dimensional records of thirteen statues from the tomb and used them to show visitors different suggestions for putting it back together. A particularly useful experiment would be to move one man at the end up a step. Who has lost the best view of Henry?"
+    "In Pisa in 2004 the emperor’s court went on show a second time, on a screen. The research team had made three-dimensional records of thirteen statues from the tomb and used them to show visitors different suggestions for putting it back together. The position of each courtier affects the view the others have of Henry."
   ],
   "230_3": [
     "The sculptor breaks up the long straight edge of the bed by gathering the cloth at intervals. In one of the gaps below we can just make out a shield.",
@@ -971,7 +971,7 @@ const pictureNotes = {
     "The little company above Mary has also brought along a handsome piece of cloth. Two blue angels hold it up between them. With their wings spread wide, each of them fits neatly into the space between a pair of golden points."
   ],
   "244_3": [
-    "Just below Christ’s feet two little angels have flown in from opposite directions to blow their trumpets. The ends of the instruments cross. The sound ought to carry a considerable distance over the heads of the people below.",
+    "Just below Christ’s feet two little angels have flown in from opposite directions to blow their trumpets. The trumpets cross high above the heads of the crowd.",
     "Up in the sky on the right a pair of quite ordinary bare legs stick out of a tangle of blue wings and green spines, perilously close to the flames."
   ],
   "245_1": [
@@ -1098,7 +1098,7 @@ const pictureNotes = {
   "254_1": [
     "Two angels at the bottom of the central panel have turned their faces out towards the people on the wings. The one on the right points back up to the Virgin. Between them the pair hold up a band of writing.",
     "Its lowest point comes just below the golden crescent at Mary’s feet. The two curves fit together so well that the words seem to have been given a share in supporting her. This photograph shows the triptych before treatment.",
-    "The most alarming part of getting a picture like this ready for a journey may be the precautions taken to protect it. Before the three panels left Moulins the conservators stuck paper to the painted surface. Anything inclined to come loose on the road would have something to hold on to."
+    "Before the three panels left Moulins the conservators attached paper to the painted surface to hold any loose flakes of paint in place during the journey."
   ],
   "254_2": [
     "The slender reed in Christ’s hand leans towards the right corner. Against the light skin of his arm it looks dark. Higher up, where it crosses the black background, we have to follow a thread of light along its edge.",
@@ -1177,7 +1177,7 @@ const pictureNotes = {
   ],
   "259_4": [
     "A narrow band of pleated cloth passes under the chin of Temperance. As it runs up her cheek it gets tighter and tighter, until there’s scarcely a crease left by her temple.",
-    "The sleeve has been gathered up in much the same way. A row of tiny beads circles the wrist, just where the flesh presses against the cuff. The weight of the clock must be considerable."
+    "The sleeve has been gathered up in much the same way. A row of tiny beads circles the wrist, just where the flesh presses against the cuff."
   ],
   "259_5": [
     "Only a narrow gap separates the blade from Justice’s cheek. Near the crown a little fold comes over the tip. A narrow strip of cloth follows the blade almost all the way back to the guard.",
@@ -1204,7 +1204,7 @@ const pictureNotes = {
     "The light from the window has found a narrow gap between her arm and her hip on our right. On the other side it takes a moment to tell which folds of cloth belong to her neighbour."
   ],
   "261_2": [
-    "A row of beads runs round the rim of Henri’s crown. Above them each fleur-de-lis has its own narrow band of raised dots. Imagine how many times the carver had to go round a tiny bead with the point of a tool.",
+    "A row of beads runs round the rim of Henri’s crown. Above them each fleur-de-lis has its own narrow band of raised dots. Each tiny bead stands proud of the surface because the carver cut away the material all round it.",
     "Move along to the hollow of the throat. Another piece of jewellery lies in a long curve across the robe. The weight of it seems almost enough to hold the folds in place."
   ],
   "261_3": [
