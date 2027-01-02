@@ -105,16 +105,16 @@
  W['33_3'].credit='Photograph: Gleb Simonov · Wikimedia Commons · resized'
  W['33_4'].credit='Photograph: Gleb Simonov · Wikimedia Commons · Public Domain Mark · resized'
  const prompts={
-  '18_2':'Compare the seated reader beneath the red-brown cliff with the lion lifting its paw in front of him. How does the angle of Jerome’s arm and the ridge of rock draw attention to this intimate exchange against the expanses of distant countryside?',
-  '29_4':'Follow the seated figure’s gaze and the direction of the older man’s document. Which areas of the dark rock become the object of their scrutiny? Can a comparison between their gestures establish their identities, or only their differing modes of inquiry?',
-  '29_11':'Look from the pale folded cloth at the older woman’s head to the written strip near her hand, then to her open mouth. Which evidence supports a warning about elapsed time, and what would you need to know to distinguish that from a celebration of age?',
+  '18_2':'The lion lifts a paw in front of the seated reader. How do the angle of Jerome’s arm and the ridge of red-brown rock draw attention to their exchange?',
+  '29_4':'The seated man looks towards the dark rock. The older man holds a document. How much can their gestures tell us about who they are?',
+  '29_11':'The old woman opens her mouth as if to speak. On the strip of paper by her hand are the words ‘Col tempo’, with time. A warning about the passage of time, or a celebration of age?',
   '30_20':'Follow the broad red curtain and the hunter’s raised arm, then look at the varying directions of the bathers’ gazes. Which two figures seem to respond first, and how does the ruined architecture give the others time to notice the newcomer?',
-  '31_27':'Look at the illuminated forehead and where the edges of the neck and beard disappear into the dark field. Which forms establish the position of the head despite the absence of a finished costume? Compare this evidence of a study with the complete papal portrait linked in the object record.',
-  '31_28':'Follow Christ’s hands and the angle of the wooden beam and then the face behind his shoulder. How does the close framing distribute the viewer’s attention between the physical burden and the two figures’ relationship?',
+  '31_27':'Clement’s neck and beard almost disappear into the dark ground. A little light on the forehead and temple is enough to show which way his head turns.',
+  '31_28':'Christ grips the beam with both hands. How much of the man helping him can we see behind his shoulder?',
   '32_5':'Compare the sharply angled cap, the face turned towards us and the diagonal folds of the red curtain. Which parts establish a sense of an individual, and which details might instead describe the conventions of a commissioned portrait?',
-  '33_4':'Follow the tiled pavement into the square, then trace the sideways weight of Mark’s body across the men at the right. What happens to those two movements at the cut left edge? Use the museum’s account of the hidden pyre to explain what you can and cannot infer from the open space.',
-  '34_2':'Start with the kneeling woman’s hands, then follow the answering gestures of the two men. Which clues could lead a spectator to make her mistake? Check the Gallery’s identification and explain what the clothes communicate before you know the men’s names.',
-  '34_4':'Find the diagonal made by the faces around the kneeling woman. Trace the hands between her and the figure in blue, and look for the slipping necklace. Which marks establish a change in her attention, and which part of the conversion story only becomes clear after reading the object record?'
+  '33_4':'The tiled pavement leads deep into the square. The men carrying Mark’s body hurry across it to the right. The Accademia records two changes to the canvas. It was cut at the left and the funeral pyre at the back was painted over.',
+  '34_2':'Which of the two men would you take for Alexander? Darius’s mother, kneeling before them, mistook his friend Hephaestion for the king. Their clothes and gestures give us some idea why.',
+  '34_4':'The kneeling woman’s necklace hangs loose as she looks up at Christ. The National Gallery suggests that we are seeing Mary Magdalene’s conversion. What can we tell from her gesture alone?'
  }
  for(const [id,q] of Object.entries(prompts)){W[id].specificPrompt=q; W[id].extra+=' '+q}
 })()

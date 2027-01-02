@@ -97,6 +97,64 @@
   "82_2": [
     "The table runs on past the ends of the scene immediately above it. A diner at either end has a whole painted story overhead. Those nearer the middle sit beneath the spreading branches of the tree.",
     "The friars who ate in this room at Santa Croce had the advantage of seeing the painted supper by the light of the same windows that lit their own. Even in a photograph, the two bright openings at the ends of the table make it surprisingly easy to imagine the width of the room."
+  ],
+  "13_5": [
+    "Rogier’s sitter rests one hand across the other at the foot of the panel. Beside the brilliant white linen, the slightest changes of tone keep her cheek looking round."
+  ],
+  "15_2": [
+    "By the time Saint George strikes, the princess already has the dragon on a lead."
+  ],
+  "29_7": [
+    "There’s room to walk between the two saints, across the tiles and right up to the foot of the throne. How would you get any closer to the Virgin?"
+  ],
+  "30_9": [
+    "The ship carrying Theseus away is small enough to hide under a fingertip. One of Ariadne’s love affairs is over. Bacchus is still in mid-air."
+  ],
+  "31_1": [
+    "The steps do a splendid job of raising Solomon above his subjects. They also put him a long way from the two women whose dispute over the living child he must settle."
+  ],
+  "32_3": [
+    "Mary’s hands meet just above the sleeping child. The museum in Kraków compares the way he lies on the white cloth to the body of Christ in a Pietà."
+  ],
+  "33_5": [
+    "According to Vasari, Tintoretto entered the competition by putting his finished painting up on the ceiling. Anyone who preferred another entry now had to argue for taking down a gift to the patron saint."
+  ],
+  "63_2": [
+    "Christ faces us squarely across a narrow ledge, his lips slightly parted. The Met points out that the rope visible in some other images of the sorrowful Christ is missing here."
+  ],
+  "79_1": [
+    "The folds of Mary’s clothes make a long slope across the relief. The infant appears twice, high up in the manger and down below at his bath."
+  ],
+  "79_2": [
+    "A column, an arch and a projecting ledge intervene before you reach the first fold of a carved garment. Imagine a speaker up there. Which would catch your eye first, a moving hand or an outline cut in stone?"
+  ],
+  "83_1": [
+    "Paul, Jean and Herman came from Nijmegen. If two patches of blue on this page match exactly, how much does that tell us about who painted them? The brothers could have shared a supply of colour. Their patron might simply have liked it."
+  ],
+  "127_2": [
+    "Behind the figures at the foot of the cross are the journey to Calvary and the burial. The Met favours Pieter van Aelst the Younger as the man who directed the weaving. Pieter de Pannemaker is another possibility."
+  ],
+  "128_1": [
+    "The threads of the tapestry lie in a flat grid. How did the weavers make the pattern of the tablecloth turn over the edge of the table?"
+  ],
+  "128_2": [
+    "Where the blue line forks, how might the pattern repeat? The next fork could face the same way or be a mirror image of the first. Does enough survive here to tell?"
+  ],
+  "44_2": [
+    "The band of ornament turns a corner behind Benedikt’s head. In the narrow space below it an inscription gives the year and his age."
+  ],
+  "66_2": [
+    "Christ is blindfolded, his hands bound. Each man crowding round him seems to be moving in a different direction. Christ himself can scarcely move."
+  ],
+  "138_2": [
+    "Follow the weapon up from the dragon’s mouth, past George’s helmet and its extraordinary spray of feathers. High above the fight, a whole town stands on a rock."
+  ],
+  "141_2": [
+    "The boy has turned just far enough for us to see the curve of his further cheek beyond his nose."
+  ],
+  "30_16": [
+    "At the end of his life Titian wanted something from the friars of the Frari. What could a painter offer in exchange for a grave?",
+    "In the little picture at the bottom right, two men kneel before the Virgin and the dead Christ. They are usually identified as Titian and his son Orazio."
   ]
 }
  for(const [id,reading] of Object.entries(readings)){
