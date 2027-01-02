@@ -277,3 +277,20 @@ footer>span{white-space:nowrap}
  .welcome .hero{background-image:linear-gradient(90deg,#12120def 3%,#16140ebe 52%,#15140e42),url(17_12.webp)}
  .welcome .hero small{font-size:clamp(10px,2.95vw,12px)}
 }
+
+/* Keep result explanations readable beside the two-column mobile thumbnails. */
+.indexPage #results .tile[hidden],.searchExamples[hidden]{display:none}
+.indexPage #results .tile .searchReason{display:block;margin-top:6px;font:15px/1.43 system-ui;letter-spacing:0;text-transform:none;color:#605747;overflow-wrap:anywhere}
+.indexPage #results .tile,.indexPage #results .topicHeading{scroll-margin-top:86px}
+.indexPage #results .topicHeading{margin-top:26px}
+.indexPage #results .topicHeading+.grid{margin-top:14px}
+.indexPage #results .resultJumps{margin:12px 0 18px}
+.indexPage .searchExamples{margin:0 0 22px}
+.indexPage .searchExamples p,.indexPage .searchEmpty p{margin:8px 0 10px;color:#605747;font:16px/1.5 system-ui}
+.searchExamples button,.searchEmpty button{color:var(--red);font:15px/1.35 system-ui;border:1px solid var(--line);padding:9px 12px;margin:0 6px 6px 0}
+.searchExamples button:hover,.searchEmpty button:hover,.resultJumps button:hover{background:#f0ebdf}
+.searchEmpty h2{font-size:28px;margin:24px 0 8px}
+@media(max-width:600px){
+ .indexPage #results .tile .searchReason{font-size:14px}
+ .indexPage #results .topicHeading{margin-top:18px}
+}

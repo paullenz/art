@@ -56,11 +56,10 @@ const Discover=(()=>{
      'measure','Try constructing a viewpoint with thread'],
     ['194_1','After the last line of prayer', 'How do you fit a story into a strip of parchment scarcely high enough for a person to stand up in?',
      [
-       "Enlarge the bottom right corner. Now imagine having to paint what you see in a book small enough for a queen to hold in one hand.",
-       "On the left Christ is being arrested. On the right an angel has come to tell Mary that she will bear a child. Between the pictures and the figures at the bottom lie a few orderly lines of prayer.",
-       "The large pictures have the proportions of little upright panels. Beneath the words the painter has a strip of parchment several times wider than it is high. A figure standing upright here would have to be tiny.",
-       "The figures at the lower right stretch out sideways. A single extended arm takes you across the page in much the direction you were travelling when you read the line above.",
-       "The Metropolitan Museum counts about seven hundred pictures in the margins of this little book. Someone returning to the same prayers each day could still find an unfamiliar scene at the foot of a page."
+       "The last line on the right runs into a little winged figure. Keep going down the page and there’s another line you can read almost as easily, although there isn’t a word in it.",
+       "On the right, a trailing skirt stretches tight between two people who seem to be in a hurry to get away from one another. At the other end a woman bends low over a seated figure.",
+       "Stand the seated figure up and there’s a good chance of putting a head among the prayers.",
+       "The Metropolitan Museum counts about seven hundred pictures in the margins of this little book. A reader who knew every word of the prayers by heart could still meet a stranger at the foot of a page."
      ],
      'bookarts','Explore what changes when a book opens'],
     ['30_4','The missing elbow', 'It’s a magnificent sleeve. Where inside it is the arm?',
@@ -100,13 +99,11 @@ const Discover=(()=>{
        "The flowers easiest to overlook are the ones nobody has picked. Look on the ground in front of the two vessels."
      ],
      '20_4','Pull back to see the whole altarpiece'],
-    ['43_6','Four riders abreast', 'Which horse is winning the race to the edge of the sheet?',
+    ['43_6','The noise overhead', 'What could you hear above the din of sixteen hooves?',
      [
-       "Start with the thin animal closest to us. Follow the diagonal of heads up towards the right.",
-       "Short, closely spaced lines darken the sky behind the riders. Against them the pale flanks and raised legs stand out, repeating the same few curves at slightly different heights.",
-       "The archer in the distance has nearly reached the right edge. The gaunt horse closest to us is still some way behind. The further back into the picture we look, the further the charge has advanced.",
-       "This sheet was one of fifteen narrative woodcuts in the Apocalypse that Dürer published in 1498. A reader could turn a page and find the space ahead suddenly filled with horses.",
-       "In Revelation a seal opens and a rider appears. Another seal, another horse. Dürer has let all four loose at once."
+       "On the right a hand has pulled a bowstring taut. Farther left, a sword is at the top of its swing. Neither the twang of the string nor the blow of the blade has happened yet.",
+       "One rider carries a pair of scales. The little pans have swung wide apart. Imagine the thin metallic clatter of that apparatus going full tilt across country.",
+       "Above the riders an angel flies with wings outstretched. Down on the ground people have opened their mouths. In the narrow space between them Dürer has packed so much impending noise that it takes a moment to remember what a quiet business it is to turn the page of a book. This was one of the fifteen narrative woodcuts in the Apocalypse that Dürer published in 1498."
      ],
      '43_7','See what happens when the action changes direction']
   ]
@@ -136,10 +133,10 @@ const Discover=(()=>{
     ["49_1","19_4","8_4","Follow Adam through several episodes on a single panel"],
     ["3_1","17_18","3_2","Discover what was painted on the back of an Annunciation"],
     ["6_14","142_2","2_7","Compare the grief of angels and mourners on the ground"],
-    ["149_2","149_1","150_2","Pick out one miniature of Elizabeth among several"],
+    ["149_2","149_1","150_2","Fit Elizabeth into a circle"],
     ["44_7","137_1","43_17","Whose coat of arms is on Dürer’s shield?"],
     ["42_6","42_7","66_7","Find the men bringing food to Saint Anthony"],
-    ["0_1","1_2","11_2","Follow the carpet up to Mary’s throne"],
+    ["0_1","1_2","11_2","Meet the two men kneeling on Mary’s carpet"],
     ["65_9","43_17","43_20","Consider what a prickly plant might tell us about a sitter"],
     ["164_1","164_2","167_1","Count the storeys of a house with a surprise on its roof"],
     ["21_4","135_1","21_1","Pick an owl out of a tree in another strange landscape"],

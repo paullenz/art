@@ -153,8 +153,8 @@
     "The boy has turned just far enough for us to see the curve of his further cheek beyond his nose."
   ],
   "30_16": [
-    "At the end of his life Titian wanted something from the friars of the Frari. What could a painter offer in exchange for a grave?",
-    "In the little picture at the bottom right, two men kneel before the Virgin and the dead Christ. They are usually identified as Titian and his son Orazio."
+    "High inside the arch a patch of gold catches the light. The ceiling seems to glitter with hundreds of tiny sparks. Further down the wall, just behind Mary’s head, almost all that brilliance has gone.",
+    "Look for the same broken light on Christ’s chest and along the shin of the leg that hangs towards the step. The stone figures on either side stand up unaided. Here it takes two people to hold up a body that looks as light as a scrap of linen."
   ],
   "34_7": [
     "The Benedictines of San Giorgio Maggiore ate in the company of a painted wedding party nearly ten metres across."

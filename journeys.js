@@ -13,7 +13,7 @@ const Journeys=(()=>{
     if(order){orders.set(route,order.value);s.order=order.value}
     if($('#subjectMatches'))s.indexView={page:route,query,category,region,filters:$('.filters').open,open:$('.directory').open,y:s.y}
     if(listing(current)){
-      for(const k of ['guideTheme','discoveryTheme','comparisons','timelineFilter','fullTimeline','browse','trailFilter','discoveryStart']){
+      for(const k of ['guideTheme','discoveryTheme','comparisons','timelineFilter','fullTimeline','browse','searchLimits','trailFilter','discoveryStart']){
         if(history.state?.[k]!=null)s[k]=history.state[k]
       }
       views.set(current,s)

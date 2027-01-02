@@ -205,7 +205,10 @@ const ReaderNav=(()=>{
     const prompts={ideas:'Find a subject',gallery:'Picture title or artist',artists:'Find an artist',search:'Search the collection'}
     $('#query').placeholder=prompts[page]
     $('#query').setAttribute('aria-label',prompts[page])
-    if(page==='search')heading.insertAdjacentHTML('afterend','<p class="hint">Try a name, a subject or a date, such as “Annunciation before 1450”.</p>')
+    if(page==='search'){
+      const examples=['Arnolfini','Women artists','Woodcuts','Uffizi','Annunciation before 1450']
+      row.insertAdjacentHTML('afterend','<div class="searchExamples"><p>Try an artist, a title, a subject, a material or a museum. You can add a date range.</p>'+examples.map(q=>`<button type="button" data-example="${q}">${q}</button>`).join('')+'</div>')
+    }
     const filters=document.createElement('details')
     filters.className='filters'
     filters.open=page==='ideas'
@@ -350,7 +353,8 @@ const ReaderNav=(()=>{
       // Chromium can reset focus as history traversal finishes.
       requestAnimationFrame(()=>{
         if(!box.isConnected||![box,document.body].includes(document.activeElement))return
-        const target=[...main.querySelectorAll('a')].find(a=>a.hash===state.target&&!a.closest('details:not([open])')&&a.getClientRects().length)
+        const destination=state.target||history.state?.place?.target
+        const target=[...main.querySelectorAll('a')].find(a=>a.hash===destination&&!a.closest('details:not([open])')&&a.getClientRects().length)
         ;(target||box).focus({preventScroll:true})
         scrollTo(0,state.y)
       })

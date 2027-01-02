@@ -1,22 +1,5 @@
 // Reader-facing routes and presentation. Essay photographs supplement existing catalogue records.
 const Explore=(()=>{
-  function results(hits,extras,ranks,title){
-    const primary=hits.filter(o=>ranks.get(o)<3||!ranks.has(o))
-    const people=items=>'<div class="artistMatches">'+items.map(a=>`<a class="tile" href="#${a.id}"><span>${a.title} →</span><small>${[a.life,a.city,a.keys.length+' '+(a.keys.length===1?'work':'works')].filter(Boolean).join(' · ')}</small></a>`).join('')+'</div>'
-    const groups=[
-      ['Artists',primary.filter(o=>o.keys)],
-      ['Artworks',primary.filter(o=>!o.kind)],
-      ['Essays and subjects',primary.filter(o=>o.kind&&!o.keys)],
-      ['Ways to explore',extras,true],
-      ['Mentioned in the text',hits.filter(o=>ranks.get(o)===3)]
-    ].filter(([,items])=>items.length)
-    if((!primary.some(o=>o.keys||cleanTitle(o.title)===title)&&extras.some(([key])=>/^(trails|wander|details)/.test(key)))||extras.some(([key,name])=>cleanTitle(name)===title||cleanTitle(previousTitles[key.slice(9)]||'')===title)){
-      const i=groups.findIndex(g=>g[2])
-      if(i>0)groups.unshift(...groups.splice(i,1))
-    }
-    return (groups.length>1?'<div class="resultJumps">'+groups.map(([name,items],i)=>`<button onclick="document.getElementById('match-${i}').focus();document.getElementById('match-${i}').scrollIntoView()">${name} · ${items.length}</button>`).join('')+'</div>':'')+
-      groups.map(([name,items,short],i)=>`<h2 class="topicHeading" tabindex="-1" id="match-${i}">${name} · ${items.length}</h2>${short?resultCards(items):name==='Artists'?people(items):grid(items)}`).join('')
-  }
   function compare(){
     const pair=$('.comparePage .pair')
     if(!pair)return
@@ -1692,5 +1675,5 @@ const Explore=(()=>{
     if(['wander','details','editorial'].includes(page))document.title=main.querySelector('h1').textContent+' · The History of Looking'
     trail()
   }
-  return {walks,trailLink,render,after,begin,results,illustrate,related,enlargeEssay,crop}
+  return {walks,trailLink,render,after,begin,illustrate,related,enlargeEssay,crop}
 })()
