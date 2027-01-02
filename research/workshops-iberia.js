@@ -231,7 +231,7 @@ In the church in Ávila actual penitential garments hung on the walls. In Vallad
  ['Município de Viseu · history of research, note 210 · the chapter rents and the Lamego discovery','https://mhcviseu.pt/documentos/CMVINVESTIGACAOHISTORIOGRAFICAweb.pdf#page=65'],
  ['Larousse · Vasco Fernandes · approximate life dates','https://www.larousse.fr/encyclopedie/personnage/Vasco_Fernandes/119326'],
  ['Larousse · Dictionnaire de la peinture, p. 414 · earlier arguments over Viseu','https://www.larousse.fr/archives/peinture/page/414']],
- ['There are twenty places for paintings in the contract. There are five paintings in the museum. We can recover more of the view from the nave than either of those statements might suggest.','Which piece of evidence would let you decide how high a picture hung?','Follow the painter between two cathedral towns and the people who could turn several painted boards into a single prospect.'],
+ ['There are twenty places for paintings in the contract for Lamego Cathedral. There are five paintings in the museum. We can recover more of the view from the nave than either of those statements might suggest.','Which piece of evidence would let you decide how high a picture hung?','Follow the painter between two cathedral towns and the people who could turn several painted boards into a single prospect.'],
  `#The mill and the signature
 Tradition places the birth of the painter now called Grão Vasco in a house beside a mill. The art historian Dalila Rodrigues pointed to documents that mention the painter’s mill. They connect him with a mill, but can they take us back decades to the room where he was born?
 ^cat161_6

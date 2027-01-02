@@ -324,7 +324,7 @@ A blossom called a pink, a piece of fruit, milk and warm water offer a remarkabl
  [char,copper,dip,bn,fou,king,
  ['Louvre, arts graphiques · Fouquet, royal and civic work, discussion of François Avril on BnF fr. 247','https://arts-graphiques.louvre.fr/detail/artistes/1/1016-FOUQUET-Jean'],
  ['University of Tours · ARVIVA, account for the Portuguese entry, Archives municipales CC 42, extract 18','https://www.arviva.univ-tours.fr/personne/23']],
- ['In one of Jean Fouquet’s most ambitious works the painter has taken the curious step of putting himself in the frame. The frame has gone. His face survives.','Match the curve of the lettering beside the painter’s cheek to the turn of the king’s hat.','Begin in Tours, travel to Rome and return to the divided painting made for Melun.'],
+ ['In the Melun diptych Jean Fouquet took the curious step of putting himself in the frame. The frame has gone. His face survives.','Match the curve of the lettering beside the painter’s cheek to the turn of the king’s hat.','Begin in Tours, travel to Rome and return to the divided painting made for Melun.'],
  `#How far could a portrait take you?
 !155_1
 The trail from Jean Fouquet’s home in Tours to his first teacher soon goes cold. We next catch sight of him a long way from home. Around the middle of the 1440s he painted Pope Eugenius IV in Rome. A commission of that order makes it likely that someone could already speak for his abilities. It offers little help in naming the person who taught him.

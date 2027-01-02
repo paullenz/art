@@ -168,7 +168,7 @@ function topic(title,year,kind,im,p,q,r,ids,keys,lines){
 const northern=topic('The Northern Renaissance: images across borders',1500,'Movement','43_1',
  'An engraving by Dürer, a portrait by Holbein and a landscape by Bruegel may have little in common at first sight. Study what happened when a workshop, a court and a commercial market could all sustain artistic invention.',
  'Northern Renaissance is a modern organizing term for overlapping artistic traditions in the Low Countries, German-speaking lands, France and Britain. It does not imply a uniform style or straightforward imitation of Italy.',
- 'Compare the accessibility of a painted room, a print held at reading distance and a valley seen from above. How does each form construct a different experience of looking?',
+ 'You can hold a print at reading distance. Where would you have to stand to see as much of the valley as Bruegel shows us in Hunters in the Snow?',
  [12,13,19,21,42,43,44,47,48,50,65,66,67,68,69,70,83,127,129],['p1600DMet','p1600BMet','p1600NPrint','p1600NEtch','p1600NSculpt','p1600NGrand','p1600NRef'],[
  '#Regions, rather than one school',
  'A northern Renaissance is not a single movement that began on a specific day. In the fifteenth-century Low Countries, trade, court patronage and workshops supported sophisticated panel painting, illuminated manuscripts and sculpture. In the German-speaking lands carved and painted altarpieces stood beside book illustration and the developing market for printed multiples. The court of Burgundy had an itinerant character; an imperial free city or a maritime commercial centre offered different conditions of employment. A stylistic map is meaningful only when we also understand the institutions that allowed an artist to work.',

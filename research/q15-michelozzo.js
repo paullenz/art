@@ -58,7 +58,7 @@
  ],refs,
  ['Two sculptors have a mule. Two rows of readers have several hundred books fastened to benches. A family with a great deal of money has a courtyard through which strangers can see.',
  'In the life of Michelozzo a tax return, an agreement with the Dominicans and a small gift of stone all have a bearing on what we mean when we say a building is by somebody.',
- 'The museum photographs open at source. Keep the floor plan beside the photograph of the palace courtyard.'],
+ 'On the palace website, keep the floor plan beside the photograph of the courtyard. Both are on the same page.'],
  `#A mule worth ten florins
 Michelozzo has left us a rather good account of the difficulties of being in two places at once. In 1427 he and Donatello had a tomb to finish in Florence and another to send to Naples. They were making the second one in Pisa. A third customer had advanced them money to buy marble. Where in all this activity was the capital of the business? The two sculptors had a little animal in common. She had cost them ten florins. They explained to the tax authorities that they often had to go about on business.
 Donatello’s declaration is in the first person. The hand, according to the editor of the documents, is Michelozzo’s. For the state of their joint affairs Donatello refers the assessors to the return of his partner. In Michelozzo’s return we meet a man capable of taking responsibility for an enterprise extending over much of Italy, keeping track of the materials, estimating the proportion of a job already done and speaking for the two of them. One day the question of which man had carved which piece of marble would exercise some very good minds. It was well down the list of things the partners needed to explain that summer.

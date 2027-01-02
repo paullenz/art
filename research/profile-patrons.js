@@ -119,7 +119,7 @@ The mention of illumination matters. The Met relates a Nativity in a book of hou
 #What the congregation saw on a closed day
 The Mauritshuis displays two wooded outer faces on loan from the Rijksmuseum. Its entry for 843.b tells us that the two were separated from the altarpiece in New York between 1930 and 1932. Each narrow forest is roughly ninety centimetres tall and thirty-one wide. There is nobody in sight, yet the museum relates the trees to a biblical announcement of the Messiah. When the wings opened, the forests gave way to a group of scenes centred on the Nativity.
 ^davWood
-This is a useful extreme against which to judge the two pictures below. The presence of a tiny figure can be enough to turn a wood into a route. Its absence can make a modern viewer think they have found an independent landscape. In this instance the history of the support tells us exactly how dependent the apparently self-sufficient forest was.
+Keep the empty woods in mind when you come to the two pictures of the Virgin and Child. The presence of a tiny figure can be enough to turn a wood into a route. Its absence can make a modern viewer think they have found an independent landscape. In this instance the history of the support tells us exactly how dependent the apparently self-sufficient forest was.
 #Reading a working life
 Essential · Find the beggar behind Saint Martin. What has the painter gained by giving him a different scale from Salviati?
 ^davCanon

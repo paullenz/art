@@ -30,7 +30,7 @@ registerArtist(169,'Mayken Verhulst','1518 or c. 1520–late 1590s (dates vary)'
  refs,
  ['Her contemporaries knew Mayken Verhulst as a painter. She left a surer trail as a publisher. In 1553 she published a monumental frieze of Ottoman life. How much of the design, if any, was hers?',
  'Her story links a Mechelen family of painters, an Antwerp publishing business and the upbringing of two Bruegel grandsons.',
- 'Compare the wide sheets of the frieze with the gridded stage illustration in the book of architecture. What does a publisher enable a reader to do that a painting fixed in a room might not?'],
+ 'Compare the wide sheets of the frieze with the gridded stage in Serlio’s book, shown under ‘A publisher of architecture’. What does a publisher enable a reader to do that a painting fixed in a room might not?'],
  [
  '#A reputation without a securely identified painting',
  'Mayken Verhulst’s contemporaries knew her as a painter. Yet anyone trying to trace the development of her style meets a difficulty at the very first catalogue entry. Which painting can we confidently call hers? So far, none. This is an unusual position for a woman of the sixteenth century who appears repeatedly in the biographies of other artists. Her name has survived, as have tangible products of her business. The connection between her name and an individual painted surface is missing. In our eagerness to give her the attention she deserves, we risk illustrating her achievement with somebody else’s painting.',
