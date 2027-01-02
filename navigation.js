@@ -152,7 +152,7 @@ const ReaderNav=(()=>{
     [/mirror|reflection|arnolfini|spectator/,'guide/glass','What can a mirror reveal?'],
     [/manuscript|illumina|ivory|tapestr|books?/,'bookarts','Changing hands · books, ivory and tapestry'],
     [/manuscript|illuminat|women|female|embroider/,'imprints','Whose name is on the page?'],
-    [/rooms?|interior|perspective/,'guide/rooms','How does a room become believable?'],
+    [/rooms?|interior|perspective/,'guide/rooms','What makes a room believable?'],
     [/bruegh?el|harvest|seasons?/,'seasons','Bruegel · A year in six paintings'],
     [/durer|printmaking|engrav/,'prints','Dürer · The print room'],
     [/oil paint|glaze/,'t14','Oil, light and reflection'],
@@ -189,7 +189,7 @@ const ReaderNav=(()=>{
     const heading=main.querySelector('h1'),row=$('#query').parentElement
     const directory=document.createElement('details')
     directory.className='directory'
-    directory.innerHTML='<summary>All guided studies and themed collections</summary>'
+    directory.innerHTML=page==='gallery'?'<summary>Guided studies and themed collections</summary>':'<summary>Themed collections and related links</summary>'
     while(heading.nextSibling && heading.nextSibling!==row)directory.append(heading.nextSibling)
     heading.closest('section').classList.add('indexPage')
     heading.previousElementSibling?.remove()
@@ -202,7 +202,7 @@ const ReaderNav=(()=>{
       $('#results').before(Object.assign(document.createElement('h2'),{className:'topicHeading',textContent:'Movements, techniques and history'}))
     }
     if(page==='gallery')heading.insertAdjacentHTML('afterend','<div class="browseLinks">'+link('artists','Browse artists')+link('timeline','Timeline')+link('compare','Compare pictures')+'</div>')
-    const prompts={ideas:'Find a subject',gallery:'Find a picture or artist',artists:'Find an artist',search:'Search the collection'}
+    const prompts={ideas:'Find a subject',gallery:'Picture title or artist',artists:'Find an artist',search:'Search the collection'}
     $('#query').placeholder=prompts[page]
     $('#query').setAttribute('aria-label',prompts[page])
     if(page==='search')heading.insertAdjacentHTML('afterend','<p class="hint">Try a name, a subject or a date, such as “Annunciation before 1450”.</p>')

@@ -79,11 +79,11 @@ const ReadingRoom=(()=>{
     return `<div class="pictureSave">${favourite(id)}<a href="#collection">Your collection →</a></div>`
   }
   function shelf(items,buttons=false){
-    return '<div class="pictureShelf">'+items.map(o=>`<div><a href="#${o.id}">${img(o.im||o.id,'')}<span>${o.title}</span><small>${o.kind||artist(o).title}</small></a>${buttons?favourite(o.id):''}</div>`).join('')+'</div>'
+    return '<div class="pictureShelf">'+items.map(o=>`<div><a href="#${o.id}">${img(o.im||o.id,'')}<span>${captionTitle(o)}</span><small>${label(o)}</small></a>${buttons?favourite(o.id):''}</div>`).join('')+'</div>'
   }
   function personal(){
     const ids=recent(),saved=favourites()
-    return `<section class="ownShelf"><div class="roomHead"><h2>Recently viewed pictures</h2><a href="#collection">Your collection · <span data-save-count>${saved.length}</span> →</a></div>
+    return `<section class="ownShelf"><div class="roomHead"><h2>Recently viewed pictures</h2><a href="#collection">Your collection · Favourites (<span data-save-count>${saved.length}</span>) →</a></div>
     ${ids.length?shelf(ids.slice(0,6).map(i=>W[i]),true):'<p class="hint">Pictures you open will appear here. Choose ♡ Favourite to keep one in your collection on this browser.</p>'}</section>`
   }
   function card(url,id,title,reason,label){
@@ -117,13 +117,13 @@ const ReadingRoom=(()=>{
     const story=Object.keys(pairReadings).find(k=>k.split('/').includes(seed))
     if(story){
       const other=story.split('/').find(i=>i!==seed)
-      const reason=openingQuestions[story]||W[other].title+' · '+artist(W[other]).title
+      const reason=openingQuestions[story]||captionTitle(W[other])+' · '+label(W[other])
       add('compare/'+story,other,pairReadings[story][0],reason,'Compare')
     }
     for(const [slug,a] of Object.entries(ReaderNav.articles)){
       if(!a.pictures.some(([id])=>id===seed))continue
       const other=a.pictures.find(([id])=>!used.has(id))
-      if(other)add('guide/'+slug,other[0],a.name,a.teaser||a.intro.split('. ')[0]+'.','Picture guide')
+      if(other)add('guide/'+slug,other[0],a.name,a.teaser||a.intro.split('. ')[0].replace(/([^.!?])$/,'$1.'),'Picture guide')
       if(choices.length>=4)break
     }
     for(const [k,question] of Object.entries(comparisonNotes)){
@@ -135,12 +135,15 @@ const ReadingRoom=(()=>{
     Explore.related(seed,add)
     const author=artist(w)
     const other=author.keys?.find(i=>!used.has(i)&&!W[i].external)
-    if(other)add(other,other,W[other].title,Discover.items.find(([id])=>id===other)?.[2]||author.title+' · '+(W[other].displayYear||objectFiles[other]?.[0]||'c. '+W[other].year),'Artist')
+    if(other){
+      const teaser=Discover.items.find(([id])=>id===other)?.[2]
+      add(other,other,teaser?W[other].title:captionTitle(W[other]),teaser||label(W[other])+' · '+(W[other].displayYear||objectFiles[other]?.[0]||'c. '+W[other].year),'Another work')
+    }
     const related=works.filter(x=>!x.external&&x.a!==w.a&&artist(x).city&&artist(x).city===author.city).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))
-    for(const x of related.slice(0,3))add(x.id,x.id,x.title,artist(x).title+' · '+author.city,'Place')
+    for(const x of related.slice(0,3))add(x.id,x.id,captionTitle(x),label(x)+' · '+author.city,'Place')
     for(const x of works.filter(x=>!x.external&&x.a!==w.a).sort((a,b)=>Math.abs(a.year-w.year)-Math.abs(b.year-w.year))){
       if(choices.length>=7)break
-      add(x.id,x.id,x.title,artist(x).title+' · '+(x.displayYear||objectFiles[x.id]?.[0]||'c. '+x.year),'In the same period')
+      add(x.id,x.id,captionTitle(x),label(x)+' · '+(x.displayYear||objectFiles[x.id]?.[0]||'c. '+x.year),'In the same period')
     }
     return `<section class="also"><h2>You might also enjoy</h2><div class="roomCards jrLead">${choices.slice(0,3).join('')}</div>
       ${choices.length>3?`<details class="jrList"><summary>More connections (${choices.length-3})</summary><div class="roomCards">${choices.slice(3).join('')}</div></details>`:''}</section>`
@@ -151,7 +154,7 @@ const ReadingRoom=(()=>{
     intro.insertAdjacentHTML('beforebegin',resume())
     intro.insertAdjacentHTML('afterend',`<section class="editions">
       <article><div class="roomHead"><h2>Picture of the day</h2>${favourite(id)}</div>
-      <a href="#discover/${id}"><div class="editionArt">${img(id,'')}</div><small>${artist(W[id]).title} · ${W[id].title}</small><h3>${question}</h3><p>${prompt}</p><span>Look closer →</span></a></article>
+      <a href="#discover/${id}"><div class="editionArt">${img(id,'')}</div><small>${label(W[id])} · ${captionTitle(W[id])}</small><h3>${question}</h3><p>${prompt}</p><span>Look closer →</span></a></article>
       <article><div class="roomHead"><h2>Weekly exploration</h2><small>${pretty(epoch+n*7*day)}</small></div>
       <a href="#${issue(n)}"><div class="editionArt">${a.pictures.map(([i])=>img(i,'')).join('')}</div><small>Three pictures · ${a.theme}</small><h3>${a.name}</h3><p>${a.teaser||a.intro}</p><span>Read this week’s exploration →</span></a></article></section>
       ${personal()}${news()}${suggestions(recent()[0]||favourites().find(o=>W[o.id])?.id||id)}

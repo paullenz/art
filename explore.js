@@ -151,7 +151,7 @@ const Explore=(()=>{
     // Put the latest additions first without renumbering journeys in browser history.
     const cards=walks[time].map(([name,id,...stops],n)=>{
       const k='wander/'+time+'/'+n,progress=Journeys.status(k)
-      return `<a href="#${k}"><div class="roomCard">${img(id,'')}<small>${artist(W[id]).title}</small><h3>${name} →</h3><span class="jrMeta">${progress||stops.length+(stops.length===1?' stop':' stops')}</span></div></a>`
+      return `<a href="#${k}"><div class="roomCard">${img(id,'')}<small>${label(W[id])}</small><h3>${name} →</h3><span class="jrMeta">${progress||stops.length+(stops.length===1?' stop':' stops')}</span></div></a>`
     })
     main.innerHTML=`<section class="wander"><small>Time to look</small><h1>Take a wander</h1><p>Choose one of ${Object.values(walks).flat().length} walks through the collection. The times are approximate. Linger as long as you like.</p>
       <div class="times">${Object.keys(walks).map(k=>`<a href="#wander/${k}" ${time===k?'aria-current="page"':''}>${k} min</a>`).join('')}</div>

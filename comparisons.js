@@ -1881,7 +1881,10 @@ const Comparisons=(()=>{
  const canonical=k=>k.split('/').sort().join('/')
  const readingKey=new Map(readings.map(k=>[canonical(k),k]))
  const availablePrompts=()=>Object.keys(comparisonNotes).filter(k=>(openingQuestions[k]||!readingKey.has(canonical(k)))&&k.split('/').every(id=>inPeriod(W[id])&&!W[id].external))
- const names=ids=>[...new Set(ids.map(id=>artist(W[id]).title))].join(' · ')
+ const names=ids=>{
+   const credits=[...new Set(ids.map(id=>label(W[id])))]
+   return credits.join(credits.some(s=>s.includes(' · '))?' / ':' · ')
+ }
  const words=q=>cleanTitle(q).split(' ').filter(Boolean)
  const subject=id=>artist(W[id]).title+' '+W[id].title+' '+W[id].year
  const fits=(text,terms)=>terms.every(w=>text.includes(w))
@@ -1908,7 +1911,7 @@ const Comparisons=(()=>{
        for(const [id] of matches.slice(n,n+16)){
          const button=document.createElement('button')
          button.type='button'
-         button.innerHTML=`${W[id].external?'<small>Source only</small>':img(id,'')}<span>${W[id].title}<small>${artist(W[id]).title} · ${W[id].year}</small></span>`
+         button.innerHTML=`${W[id].external?'<small>Source only</small>':img(id,'')}<span>${captionTitle(W[id])}<small>${W[id].attribution||artist(W[id]).title} · ${W[id].year}</small></span>`
          button.onclick=()=>{
            chosen[active]=id
            if(!chosen[1-active])select(1-active)

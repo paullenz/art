@@ -28,6 +28,15 @@ const topics=[...T.filter(inPeriod),...publishedArtists].sort(byDate),all=[...to
 const lastYear=1600
 $('#rangeEnd').textContent=lastYear
 const entry=id=>all.find(o=>o.id===id), link=(id,label)=>closedRoute(id)?(label||''):`<a href="#${id}">${label||entry(id).title}</a>`,label=o=>o.kind||o.attribution||artist(o).title
+// Only on cards that also print the full work credit.
+const captionTitles={
+  '148_1':'Henry FitzRoy, Duke of Richmond and Somerset',
+  '150_1':'Elizabeth I with flowers',
+  '150_2':'Elizabeth I with folded hands',
+  '173_6':'Madonna and Child',
+  '349_2':'Portrait of Cornelis Cort'
+}
+const captionTitle=o=>captionTitles[o.id]||o.title
 const options=(list,val)=>list.map(x=>`<option ${x==val?'selected':''}>${x}</option>`).join('')
 function grid(list){return '<div class="grid">'+list.filter(inPeriod).map(o=>`<a class="tile" href="#${o.id}">${img(o.id==="t59"?"143_2":o.im||o.id)}<small>${o.id==="43_30"?"Possibly 1550–1600":(o.displayYear||o.year)} · ${label(o)}</small><span>${o.title}</span></a>`).join('')+'</div>'}
 function sourceCard(id,compact=false){

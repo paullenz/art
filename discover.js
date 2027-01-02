@@ -170,7 +170,7 @@ const Discover=(()=>{
     location.hash='discover/'+choices[Math.floor(Math.random()*choices.length)]
   }
   function card([id,title]){
-    return `<a href="#discover/${id}">${img(id)}<span>${title}</span><small>${artist(W[id]).title}</small></a>`
+    return `<a href="#discover/${id}">${img(id)}<span>${title}</span><small>${label(W[id])}</small></a>`
   }
   function menu(){
     let start=history.state?.discoveryStart
@@ -211,7 +211,7 @@ const Discover=(()=>{
     remaining=remaining.filter(x=>x!==id)
     save()
     main.innerHTML=`<section class="discover singleLook">
-      <div class="walkActions">${link('discover','← All discoveries')}<button id="surprise">Surprise me again →</button></div>
+      <div class="walkActions">${link('discover','← All discoveries')}<button id="surprise">Surprise me →</button></div>
       <div class="lookPair"><div><h1>${title}</h1><p>${prompt}</p></div>
       <figure><button type="button" class="enlargeLook" aria-label="Enlarge picture" onclick="show('${id}')">${img(id)}</button>
       <figcaption>${label(W[id])} · ${link(id,W[id].title)} · ${objectFiles[id]?.[0]||W[id].year}
